@@ -3,9 +3,29 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **475**
+Anzahl dokumentierter Commits: **477**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-11T00:51:28+01:00 · `444816aa6fb9`
+
+**Commit:** docs(youtube): replace Stormarn template with KI and German labor market, preserving only-user-modified shortcuts
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/444816aa6fb9b09f55bf8db1aba3c374d53a566f)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/YOUTUBE-SHORTCUTS.md` |
+
+## 2026-11-10T23:51:19Z · `5c3a84dc43ee`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/5c3a84dc43ee9d87cca2e5c02c2616d7531659a6)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-11T00:51:12+01:00 · `e87c8b1c5b99`
 
