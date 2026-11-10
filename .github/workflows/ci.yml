@@ -27,6 +27,8 @@ jobs:
           node --check maps.js
           node --check parties.js
           node --check media.js
+      - name: Regenerate derived party-coverage data for deterministic validation
+        run: python scripts/party_catalog.py report
       - name: JSON and country registry
         run: |
           python -m json.tool config/sources.json > /dev/null
