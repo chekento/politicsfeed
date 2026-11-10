@@ -3,9 +3,29 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **401**
+Anzahl dokumentierter Commits: **403**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T23:36:41+01:00 · `4049e9bd430f`
+
+**Commit:** test(browser): assert ranked topic summary follows personal settings and shows real source-backed topics
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/4049e9bd430fea22a79b3fd67819c4dd83e7f27e)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `tests/smoke_ui.py` |
+
+## 2026-11-10T22:36:34Z · `913293c37f30`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/913293c37f3074ce1363593ebd51f3d892f64504)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T23:36:26+01:00 · `9c19b7f65868`
 
