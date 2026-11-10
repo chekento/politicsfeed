@@ -3,9 +3,29 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **473**
+Anzahl dokumentierter Commits: **475**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-11T00:51:12+01:00 · `e87c8b1c5b99`
+
+**Commit:** docs(status): track 0.1.10 KI labour shortcut migration, 365-day title observations and ~39% overall estimate
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/e87c8b1c5b99120f475a87c117a2b6d953521560)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/STATUS.md` |
+
+## 2026-11-10T23:50:31Z · `fbb642f49d1e`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/fbb642f49d1ef80b7bdac72428a046398a54a06e)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-11T00:50:24+01:00 · `d5c3fc0c48be`
 
