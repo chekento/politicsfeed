@@ -17,6 +17,7 @@ import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from signals import enrich_articles, group_headlines
+from source_health import HISTORY_PATH, update_history, write_report
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 CONFIG = ROOT / "config" / "sources.json"
@@ -236,6 +237,15 @@ def main():
     previous = json.loads(OUTPUT.read_text(encoding="utf-8")) if OUTPUT.exists() else {}
     fresh, statuses, errors = collect(config["sources"])
     checked = now()
+    old_health = json.loads(HISTORY_PATH.read_text(encoding="utf-8")) if HISTORY_PATH.exists() else {}
+    health,health_metrics = update_history(old_health,statuses,checked)
+    for entry in statuses:
+        summary = health_metrics.get(entry["id"],{})
+        entry["consecutive_failures"]=summary.get("consecutive_failures",0)
+        entry["observed_success_pct"]=summary.get("observed_success_pct")
+        entry["observed_checks"]=summary.get("observed_checks",0)
+        if summary.get("last_success_at"):
+            entry["last_success_at"]=summary["last_success_at"]
     source_status = {s["id"]: s for s in statuses}
     cached = previous.get("articles", [])
     combined = list(fresh)
@@ -270,6 +280,7 @@ def main():
         "notice": "RSS titles and outbound publisher links only. Fresh vs stale marked. Title-based place mentions and similarity groups are unverified leads, NOT event locations or confirmed event identities. No verified election results. Source usage rights pending review.",
     }
     OUTPUT.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    write_report(health)
     print("PoliticsFeed:", result["summary"], "status=", result["status"])
 
 
