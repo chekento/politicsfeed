@@ -3,9 +3,29 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **280**
+Anzahl dokumentierter Commits: **282**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T22:54:38+01:00 · `ac0932db1e8d`
+
+**Commit:** docs(release): record full v0.1.6 international parties, multilingual Wikipedia and link-audit changes
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/ac0932db1e8dd5ace04ae39edee12c4c2ba3a2e8)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `CHANGELOG.md` |
+
+## 2026-11-10T21:54:23Z · `d00cf965b151`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/d00cf965b15105344f01b4bd4d2784284198b8f1)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T22:54:15+01:00 · `a86ceb3b5da4`
 
