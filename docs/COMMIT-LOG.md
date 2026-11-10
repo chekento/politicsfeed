@@ -3,9 +3,29 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **149**
+Anzahl dokumentierter Commits: **151**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T22:11:31+01:00 · `0f0a5cefd9b1`
+
+**Commit:** test: ensure 195-country honesty, party provenance, unverified social links and rights-gated CSV staging
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/0f0a5cefd9b1d55899db97fdc060950c3ac7e464)
+
+| Änderung | Pfad |
+|:--|:--|
+| A | `tests/test_party_catalog.py` |
+
+## 2026-11-10T21:11:14Z · `e7dc7a86d020`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/e7dc7a86d020846f4c8d50d8c6698a5ad161b06f)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T22:11:06+01:00 · `af1d4ca68939`
 
