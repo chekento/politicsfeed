@@ -3,9 +3,29 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **135**
+Anzahl dokumentierter Commits: **137**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T21:59:49+01:00 · `0973bed9fb04`
+
+**Commit:** docs: fix code formatting in published research-signal methodology
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/0973bed9fb0488abbb2860f1feddc95414a926d1)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/SIGNALS.md` |
+
+## 2026-11-10T20:59:25Z · `23f026ac0f2d`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/23f026ac0f2ddc77f4c5189821584fcd50dc79be)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T21:59:18+01:00 · `28c09642cb73`
 
