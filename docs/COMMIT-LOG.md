@@ -3,9 +3,29 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **231**
+Anzahl dokumentierter Commits: **233**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T22:45:48+01:00 · `cc46546ab777`
+
+**Commit:** feat(parties): add all 14 Canada federal party names from Elections Canada official register with provenance and review dates
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/cc46546ab7775dc3be3b7ef48f384c8239892f4d)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/parties.json` |
+
+## 2026-11-10T21:38:29Z · `b26f9fd7a664`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/b26f9fd7a664511307ff334c561e690d3aaf4057)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T22:38:21+01:00 · `f3a6501ec91a`
 
