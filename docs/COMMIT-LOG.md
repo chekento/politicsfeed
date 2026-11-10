@@ -3,9 +3,29 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **241**
+Anzahl dokumentierter Commits: **243**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T22:48:55+01:00 · `335cf311a0f1`
+
+**Commit:** feat(wikipedia): add respectful robots-aware Wikipedia article link audits with no API or content scraping
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/335cf311a0f1f0ea1d7e794049c0ada15574b213)
+
+| Änderung | Pfad |
+|:--|:--|
+| A | `scripts/wiki_link_audit.py` |
+
+## 2026-11-10T21:48:11Z · `21b471ebdae7`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/21b471ebdae794134dff224ef6b04e7c82c1838d)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T22:48:02+01:00 · `9986bc7a6eb2`
 
