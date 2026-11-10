@@ -18,6 +18,7 @@ import urllib.request
 import xml.etree.ElementTree as ET
 from signals import enrich_articles, group_headlines
 from source_health import HISTORY_PATH, update_history, write_report
+from news_history import OUTPUT as NEWS_HISTORY, aggregate as aggregate_news, write_report as write_news_history, classify_topics
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 CONFIG = ROOT / "config" / "sources.json"
@@ -262,6 +263,9 @@ def main():
     combined.sort(key=lambda a: a.get("published_at") or "", reverse=True)
     combined = combined[:MAX_TOTAL]
     combined = enrich_articles(combined)
+    # First-seen collection metrics are distinct from publication dates/events.
+    prior_history = json.loads(NEWS_HISTORY.read_text(encoding="utf-8")) if NEWS_HISTORY.exists() else {}
+    news_history = aggregate_news(prior_history,combined,checked,topic_classifier=classify_topics)
     groups = group_headlines(combined)
     active = [s for s in statuses if s["state"] != "disabled"]
     successful = sum(s["state"] == "ok" for s in statuses)
@@ -281,6 +285,7 @@ def main():
     }
     OUTPUT.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     write_report(health)
+    write_news_history(news_history)
     print("PoliticsFeed:", result["summary"], "status=", result["status"])
 
 
