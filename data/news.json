@@ -1,9 +1,53 @@
 {
   "schema": 1,
   "status": "partial",
-  "last_success_at": "2026-11-10T19:53:43.785960Z",
-  "checked_at": "2026-11-10T19:53:43.785960Z",
+  "last_success_at": "2026-11-10T20:21:33.684151Z",
+  "checked_at": "2026-11-10T20:21:33.684151Z",
   "articles": [
+    {
+      "id": "4923cafe7214cf1ca57aa53d",
+      "title": "\"Sterne des Sports\": Landessieg für Rellinger Trauersport",
+      "url": "https://www.tagesschau.de/inland/regional/schleswigholstein/sterne-des-sports-landessieg-fuer-rellinger-trauersport,sternedessports26-100.html",
+      "source_id": "ts-sh",
+      "source_name": "tagesschau · Schleswig-Holstein",
+      "type": "media",
+      "country": "DE",
+      "region": "SH",
+      "published_at": "2026-11-10T20:16:31Z"
+    },
+    {
+      "id": "d248a616cd0ba6cc77f73b91",
+      "title": "Flensburg: Telefonbetrüger bringen Seniorin um ihr Gold",
+      "url": "https://www.tagesschau.de/inland/regional/schleswigholstein/flensburg-telefonbetrueger-bringen-seniorin-um-viel-gold,regionflensburgnews-3790.html",
+      "source_id": "ts-sh",
+      "source_name": "tagesschau · Schleswig-Holstein",
+      "type": "media",
+      "country": "DE",
+      "region": "SH",
+      "published_at": "2026-11-10T20:14:42Z"
+    },
+    {
+      "id": "75e4a9984b169992d0c033cf",
+      "title": "Mehr Ausgaben: Schleswig-Holstein passt den Haushalt 2027 an",
+      "url": "https://www.tagesschau.de/inland/regional/schleswigholstein/mehr-ausgaben-schleswig-holstein-passt-haushalt-2027-an,nachschiebeliste-100.html",
+      "source_id": "ts-sh",
+      "source_name": "tagesschau · Schleswig-Holstein",
+      "type": "media",
+      "country": "DE",
+      "region": "SH",
+      "published_at": "2026-11-10T20:08:08Z"
+    },
+    {
+      "id": "39565582f0dcb4bcc0dc0bf8",
+      "title": "Chaos im Elmshorner Rathaus: 610 statt 506 geplanter Stellen",
+      "url": "https://www.tagesschau.de/inland/regional/schleswigholstein/chaos-im-elmshorner-rathaus-610-statt-506-geplanter-stellen,stellenchaos-100.html",
+      "source_id": "ts-sh",
+      "source_name": "tagesschau · Schleswig-Holstein",
+      "type": "media",
+      "country": "DE",
+      "region": "SH",
+      "published_at": "2026-11-10T20:06:08Z"
+    },
     {
       "id": "d45119cb5b3989242af1e63f",
       "title": "Zeugensuche: Gullydeckel auf Fahrbahn gefährdet Rettungswagen",
@@ -49,17 +93,6 @@
       "published_at": "2026-11-10T18:45:46Z"
     },
     {
-      "id": "4923cafe7214cf1ca57aa53d",
-      "title": "\"Sterne des Sports\": Landessieg für Rellinger Trauersport",
-      "url": "https://www.tagesschau.de/inland/regional/schleswigholstein/sterne-des-sports-landessieg-fuer-rellinger-trauersport,sternedessports26-100.html",
-      "source_id": "ts-sh",
-      "source_name": "tagesschau · Schleswig-Holstein",
-      "type": "media",
-      "country": "DE",
-      "region": "SH",
-      "published_at": "2026-11-10T18:30:45Z"
-    },
-    {
       "id": "87160816da8fe065e410f4a1",
       "title": "Klimaschutz: Gemeinde Henstedt-Ulzburg in Berlin ausgezeichnet",
       "url": "https://www.tagesschau.de/inland/regional/schleswigholstein/klimaschutz-gemeinde-henstedt-ulzburg-in-berlin-ausgezeichnet,regionnorderstedtnews-4166.html",
@@ -80,17 +113,6 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-10T16:51:08Z"
-    },
-    {
-      "id": "39565582f0dcb4bcc0dc0bf8",
-      "title": "Chaos im Elmshorner Rathaus: 610 statt 506 geplanter Stellen",
-      "url": "https://www.tagesschau.de/inland/regional/schleswigholstein/chaos-im-elmshorner-rathaus-610-statt-506-geplanter-stellen,stellenchaos-100.html",
-      "source_id": "ts-sh",
-      "source_name": "tagesschau · Schleswig-Holstein",
-      "type": "media",
-      "country": "DE",
-      "region": "SH",
-      "published_at": "2026-11-10T16:24:26Z"
     },
     {
       "id": "6572c54d844de6ab8eaa5eba",
@@ -247,17 +269,6 @@
       "published_at": "2026-11-10T13:16:24Z"
     },
     {
-      "id": "34b19773cfaf9023263733b5",
-      "title": "Neue Feuerwehrzentrale Segeberg: Frust über Hängepartie",
-      "url": "https://www.tagesschau.de/inland/regional/schleswigholstein/neue-feuerwehrzentrale-segeberg-frust-ueber-haengepartie,feuerwehrzentrale-100.html",
-      "source_id": "ts-sh",
-      "source_name": "tagesschau · Schleswig-Holstein",
-      "type": "media",
-      "country": "DE",
-      "region": "SH",
-      "published_at": "2026-11-10T12:57:34Z"
-    },
-    {
       "id": "745149e5a60259110737bc62",
       "title": "Aigner stellt sich Fraktionen vor - nicht bei AfD und Linken",
       "url": "https://www.tagesschau.de/inland/innenpolitik/aigner-vorstellung-bundestagsfraktionen-100.html",
@@ -368,28 +379,6 @@
       "published_at": "2026-11-10T12:13:48Z"
     },
     {
-      "id": "d0c10be203c2cc888dd193cc",
-      "title": "Nearly 64,000 flee Nigeria for Niger where a humanitarian crisis is deepening",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168779",
-      "source_id": "un-world",
-      "source_name": "UN News · Global",
-      "type": "official",
-      "country": "GLOBAL",
-      "region": "GLOBAL",
-      "published_at": "2026-11-10T12:00:00Z"
-    },
-    {
-      "id": "d736d806028c1262b305cf51",
-      "title": "Egypt: Fact-checking site’s entire newsroom jailed as assault on press freedom widens",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168778",
-      "source_id": "un-world",
-      "source_name": "UN News · Global",
-      "type": "official",
-      "country": "GLOBAL",
-      "region": "GLOBAL",
-      "published_at": "2026-11-10T12:00:00Z"
-    },
-    {
       "id": "132c4c5204081e0d58ab74bf",
       "title": "COP31: Energy transition takes centre stage as countries map path beyond fossil fuels",
       "url": "https://news.un.org/feed/view/en/story/2026/11/1168775",
@@ -424,7 +413,7 @@
     },
     {
       "id": "e46d78df8f21c244ed95f896",
-      "title": "Sudan war: First ‘suicide’ drone attacks, now long-range strikes are the norm",
+      "title": "Sudan war: First suicide bombers, now long-range drone strikes are the norm",
       "url": "https://news.un.org/feed/view/en/story/2026/11/1168771",
       "source_id": "un-world",
       "source_name": "UN News · Global",
@@ -478,17 +467,6 @@
       "published_at": "2026-11-10T10:51:02Z"
     },
     {
-      "id": "38e8fcb86afba6f3a803049d",
-      "title": "Hund auf Föhr angefahren und schwer verletzt zurückgelassen",
-      "url": "https://www.tagesschau.de/inland/regional/schleswigholstein/hund-auf-foehr-angefahren-und-schwer-verletzt-zurueckgelassen,regionflensburgnews-3780.html",
-      "source_id": "ts-sh",
-      "source_name": "tagesschau · Schleswig-Holstein",
-      "type": "media",
-      "country": "DE",
-      "region": "SH",
-      "published_at": "2026-11-10T10:11:57Z"
-    },
-    {
       "id": "c1286f9b49db5db918601d08",
       "title": "13 neue Erinnerungsorte an Bahnhöfen machen NS-Geschichte in ganz Deutschland sichtbar: „Erinnerung braucht jede und jeden von uns“",
       "url": "https://www.bundesregierung.de/breg-de/aktuelles/13-neue-erinnerungsorte-an-bahnhoefen-machen-ns-geschichte-in-ganz-deutschland-sichtbar-erinnerung-braucht-jede-und-jeden-von-uns--2460368",
@@ -498,17 +476,6 @@
       "country": "DE",
       "region": "DE",
       "published_at": "2026-11-10T10:10:00Z"
-    },
-    {
-      "id": "1a83e665378de5f1af00eb61",
-      "title": "Baustopp für Logistikzentrum in Ellerau: Das sind die Reaktionen",
-      "url": "https://www.tagesschau.de/inland/regional/schleswigholstein/baustopp-fuer-logistikzentrum-in-ellerau-das-sind-die-reaktionen,logistikzentrum-104.html",
-      "source_id": "ts-sh",
-      "source_name": "tagesschau · Schleswig-Holstein",
-      "type": "media",
-      "country": "DE",
-      "region": "SH",
-      "published_at": "2026-11-10T08:51:43Z"
     },
     {
       "id": "1b3e0407023ec39f0aaf10c0",
@@ -1666,6 +1633,28 @@
       "published_at": "2026-11-05T12:00:00Z"
     },
     {
+      "id": "05a73febba9c224386c2535b",
+      "title": "Abyei: Deadly drone strikes mark ‘new and concerning’ threat, UN peacekeeping chief warns",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168749",
+      "source_id": "un-world",
+      "source_name": "UN News · Global",
+      "type": "official",
+      "country": "GLOBAL",
+      "region": "GLOBAL",
+      "published_at": "2026-11-05T12:00:00Z"
+    },
+    {
+      "id": "05801dfef83d1073c2013b81",
+      "title": "Children at risk as war zone attacks on water and sanitation more than triple",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168743",
+      "source_id": "un-world",
+      "source_name": "UN News · Global",
+      "type": "official",
+      "country": "GLOBAL",
+      "region": "GLOBAL",
+      "published_at": "2026-11-05T12:00:00Z"
+    },
+    {
       "id": "e06346fd60c0a97a9df687a2",
       "title": "Straße von Hormus: Zwei Öltanker offenbar in Brand geraten",
       "url": "https://www.tagesschau.de/ausland/asien/iran-hormus-oeltanker-100.html",
@@ -2199,7 +2188,7 @@
     {
       "id": "ts-sh",
       "state": "ok",
-      "count": 21
+      "count": 20
     },
     {
       "id": "ts-fact",
