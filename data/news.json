@@ -1,8 +1,8 @@
 {
   "schema": 2,
   "status": "partial",
-  "last_success_at": "2026-11-10T20:29:14.483869Z",
-  "checked_at": "2026-11-10T20:29:14.483869Z",
+  "last_success_at": "2026-11-10T20:30:02.601622Z",
+  "checked_at": "2026-11-10T20:30:02.601622Z",
   "articles": [
     {
       "id": "4923cafe7214cf1ca57aa53d",
@@ -1973,6 +1973,30 @@
       "stale": false
     },
     {
+      "id": "d0c10be203c2cc888dd193cc",
+      "title": "Nearly 64,000 flee Nigeria for Niger where a humanitarian crisis is deepening",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168779",
+      "source_id": "un-world",
+      "source_name": "UN News · Global",
+      "type": "official",
+      "country": "GLOBAL",
+      "region": "GLOBAL",
+      "published_at": "2026-11-10T12:00:00Z",
+      "stale": false
+    },
+    {
+      "id": "d736d806028c1262b305cf51",
+      "title": "Egypt: Fact-checking site’s entire newsroom jailed as assault on press freedom widens",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168778",
+      "source_id": "un-world",
+      "source_name": "UN News · Global",
+      "type": "official",
+      "country": "GLOBAL",
+      "region": "GLOBAL",
+      "published_at": "2026-11-10T12:00:00Z",
+      "stale": false
+    },
+    {
       "id": "132c4c5204081e0d58ab74bf",
       "title": "COP31: Energy transition takes centre stage as countries map path beyond fossil fuels",
       "url": "https://news.un.org/feed/view/en/story/2026/11/1168775",
@@ -2010,7 +2034,7 @@
     },
     {
       "id": "e46d78df8f21c244ed95f896",
-      "title": "Sudan war: First suicide bombers, now long-range drone strikes are the norm",
+      "title": "Sudan war: First ‘suicide’ drone attacks, now long-range strikes are the norm",
       "url": "https://news.un.org/feed/view/en/story/2026/11/1168771",
       "source_id": "un-world",
       "source_name": "UN News · Global",
@@ -7193,30 +7217,6 @@
       "stale": false
     },
     {
-      "id": "bcc09b5f0dfe991b10d2433f",
-      "title": "15 years of ‘almost no progress’ in getting young people moving: WHO",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168736",
-      "source_id": "un-world",
-      "source_name": "UN News · Global",
-      "type": "official",
-      "country": "GLOBAL",
-      "region": "GLOBAL",
-      "published_at": "2026-11-04T12:00:00Z",
-      "stale": false
-    },
-    {
-      "id": "058e70e47725fd939574a012",
-      "title": "Afghan children face narrowing path to education, UN agencies report",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168732",
-      "source_id": "un-world",
-      "source_name": "UN News · Global",
-      "type": "official",
-      "country": "GLOBAL",
-      "region": "GLOBAL",
-      "published_at": "2026-11-04T12:00:00Z",
-      "stale": false
-    },
-    {
       "id": "1dec16a7b5b3506d1fd18237",
       "title": "Mendelssohn-Haus in Leipzig erhält 225.000 Euro für neue Dauerausstellung – Staatsminister Weimer: „Ein wertvolles Stück unseres musikalischen Erbes lebendig halten“",
       "url": "https://www.bundesregierung.de/breg-de/aktuelles/mendelssohn-haus-in-leipzig-erhaelt-225-000-euro-fuer-neue-dauerausstellung-staatsminister-weimer-ein-wertvolles-stueck-unseres-musikalischen-erbes-lebendig-halten--2459772",
@@ -9671,28 +9671,28 @@
       "state": "ok",
       "count": 15,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:28:56.662159Z"
+      "last_success_at": "2026-11-10T20:29:44.642636Z"
     },
     {
       "id": "bt-hib",
       "state": "ok",
       "count": 15,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:28:56.434247Z"
+      "last_success_at": "2026-11-10T20:29:44.461286Z"
     },
     {
       "id": "bt-press",
       "state": "ok",
       "count": 15,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:28:56.549900Z"
+      "last_success_at": "2026-11-10T20:29:44.557629Z"
     },
     {
       "id": "breg",
       "state": "ok",
       "count": 20,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:28:56.540170Z"
+      "last_success_at": "2026-11-10T20:29:44.530442Z"
     },
     {
       "id": "sh-press",
@@ -9713,42 +9713,42 @@
       "state": "ok",
       "count": 26,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:28:56.606160Z"
+      "last_success_at": "2026-11-10T20:29:44.497315Z"
     },
     {
       "id": "ts-europe",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:28:56.575162Z"
+      "last_success_at": "2026-11-10T20:29:44.480830Z"
     },
     {
       "id": "ts-world",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:28:57.015173Z"
+      "last_success_at": "2026-11-10T20:29:44.910730Z"
     },
     {
       "id": "ts-sh",
       "state": "ok",
       "count": 20,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:28:57.108434Z"
+      "last_success_at": "2026-11-10T20:29:44.823547Z"
     },
     {
       "id": "ts-fact",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:28:57.372078Z"
+      "last_success_at": "2026-11-10T20:29:44.985863Z"
     },
     {
       "id": "un-world",
       "state": "ok",
       "count": 30,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:28:56.742979Z"
+      "last_success_at": "2026-11-10T20:29:44.581168Z"
     },
     {
       "id": "un-geneva",
@@ -9761,161 +9761,161 @@
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:28:57.257083Z"
+      "last_success_at": "2026-11-10T20:29:45.008359Z"
     },
     {
       "id": "ts-state-by",
       "state": "ok",
       "count": 34,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:28:57.238175Z"
+      "last_success_at": "2026-11-10T20:29:44.935828Z"
     },
     {
       "id": "ts-state-be",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:28:57.398796Z"
+      "last_success_at": "2026-11-10T20:29:45.079292Z"
     },
     {
       "id": "ts-state-bb",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:28:57.693028Z"
+      "last_success_at": "2026-11-10T20:29:45.438823Z"
     },
     {
       "id": "ts-state-hb",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:28:57.668504Z"
+      "last_success_at": "2026-11-10T20:29:45.438808Z"
     },
     {
       "id": "ts-state-hh",
       "state": "ok",
       "count": 11,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:28:57.651792Z"
+      "last_success_at": "2026-11-10T20:29:45.322896Z"
     },
     {
       "id": "ts-state-he",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:28:57.867713Z"
+      "last_success_at": "2026-11-10T20:29:45.474116Z"
     },
     {
       "id": "ts-state-mv",
       "state": "ok",
       "count": 16,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:28:57.876725Z"
+      "last_success_at": "2026-11-10T20:29:45.386435Z"
     },
     {
       "id": "ts-state-ni",
       "state": "ok",
       "count": 25,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:28:57.962136Z"
+      "last_success_at": "2026-11-10T20:29:45.411128Z"
     },
     {
       "id": "ts-state-nw",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:28:58.217332Z"
+      "last_success_at": "2026-11-10T20:29:45.709307Z"
     },
     {
       "id": "ts-state-rp",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:28:58.226665Z"
+      "last_success_at": "2026-11-10T20:29:45.789488Z"
     },
     {
       "id": "ts-state-sl",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:28:58.313912Z"
+      "last_success_at": "2026-11-10T20:29:45.845101Z"
     },
     {
       "id": "ts-state-sn",
       "state": "ok",
       "count": 13,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:28:58.253160Z"
+      "last_success_at": "2026-11-10T20:29:45.759972Z"
     },
     {
       "id": "ts-state-st",
       "state": "ok",
       "count": 31,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:28:58.400688Z"
+      "last_success_at": "2026-11-10T20:29:45.820829Z"
     },
     {
       "id": "ts-state-th",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:28:58.496728Z"
+      "last_success_at": "2026-11-10T20:29:45.839064Z"
     },
     {
       "id": "ts-inland",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:28:58.754785Z"
+      "last_success_at": "2026-11-10T20:29:46.186790Z"
     },
     {
       "id": "ts-investigativ",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:28:58.897743Z"
+      "last_success_at": "2026-11-10T20:29:46.199396Z"
     },
     {
       "id": "ts-africa",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:28:58.758786Z"
+      "last_success_at": "2026-11-10T20:29:46.156556Z"
     },
     {
       "id": "ts-asia",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:28:58.793156Z"
+      "last_success_at": "2026-11-10T20:29:46.150068Z"
     },
     {
       "id": "ts-americas",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:28:58.868705Z"
+      "last_success_at": "2026-11-10T20:29:46.213946Z"
     },
     {
       "id": "ts-oceania",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:28:58.989642Z"
+      "last_success_at": "2026-11-10T20:29:46.184960Z"
     },
     {
       "id": "eu-commission-en",
       "state": "ok",
       "count": 10,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:28:59.599615Z"
+      "last_success_at": "2026-11-10T20:29:47.111346Z"
     },
     {
       "id": "eu-council-en",
       "state": "ok",
       "count": 20,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:28:59.189334Z"
+      "last_success_at": "2026-11-10T20:29:46.243972Z"
     },
     {
       "id": "ndr-sh",
