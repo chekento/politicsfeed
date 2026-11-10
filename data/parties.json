@@ -2,7 +2,7 @@
   "schema_version": 1,
   "version": "0.1.6-alpha",
   "generated_on": "2026-11-10",
-  "scope": "Germany: incomplete party-document collection; Canada: 14 listed federal registered parties at 2026-11-10. Neither country complete for all historical/subnational parties.",
+  "scope": "Source-attributed but not globally complete: initial Germany party documentation, 14 Canadian federal registrants, 16 Australian federal register entries including regional branch organizations. Party legal statuses remain subject to periodic review.",
   "source_policy": "Party entries remain unverified until checked against country-specific legal authority; public title-only facts with primary source. Social handles MUST be sourced before addition.",
   "parties": [
     {
@@ -1828,6 +1828,650 @@
         "last_checked_on": "2026-11-10",
         "next_check_on": "2026-12-10",
         "method": "read_federal_commission_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:au:affordable-housing-now-sustainable-australia-party",
+      "country": "AU",
+      "jurisdiction": "national",
+      "official_name": "Affordable Housing Now - Sustainable Australia Party",
+      "short_name": "Sustainable Australia Party",
+      "aliases": [
+        "Affordable Housing Now - Sustainable Australia Party",
+        "Sustainable Australia Party"
+      ],
+      "search_tags": [
+        {
+          "term": "Affordable Housing Now - Sustainable Australia Party",
+          "match_mode": "exact_phrase",
+          "origin": "australian_electoral_commission_registered_party_listing"
+        },
+        {
+          "term": "Sustainable Australia Party",
+          "match_mode": "exact_phrase",
+          "origin": "australian_electoral_commission_registered_party_listing"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_commission_registered_party_list",
+        "url": "https://www.aec.gov.au/Parties_and_Representatives/party_registration/Registered_parties/",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Name appears on Australian Electoral Commission public register updated 6 November 2026; federal-level registrations and some registered branches. Not a complete regional/state or historical party list."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2026-12-10",
+        "method": "read_current_aec_registration_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:au:animal-justice-party",
+      "country": "AU",
+      "jurisdiction": "national",
+      "official_name": "Animal Justice Party",
+      "short_name": "AJP",
+      "aliases": [
+        "Animal Justice Party",
+        "AJP"
+      ],
+      "search_tags": [
+        {
+          "term": "Animal Justice Party",
+          "match_mode": "exact_phrase",
+          "origin": "australian_electoral_commission_registered_party_listing"
+        },
+        {
+          "term": "AJP",
+          "match_mode": "exact_phrase",
+          "origin": "australian_electoral_commission_registered_party_listing"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_commission_registered_party_list",
+        "url": "https://www.aec.gov.au/Parties_and_Representatives/party_registration/Registered_parties/",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Name appears on Australian Electoral Commission public register updated 6 November 2026; federal-level registrations and some registered branches. Not a complete regional/state or historical party list."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2026-12-10",
+        "method": "read_current_aec_registration_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:au:australian-democrats",
+      "country": "AU",
+      "jurisdiction": "national",
+      "official_name": "Australian Democrats",
+      "short_name": "Australian Democrats",
+      "aliases": [
+        "Australian Democrats"
+      ],
+      "search_tags": [
+        {
+          "term": "Australian Democrats",
+          "match_mode": "exact_phrase",
+          "origin": "australian_electoral_commission_registered_party_listing"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_commission_registered_party_list",
+        "url": "https://www.aec.gov.au/Parties_and_Representatives/party_registration/Registered_parties/",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Name appears on Australian Electoral Commission public register updated 6 November 2026; federal-level registrations and some registered branches. Not a complete regional/state or historical party list."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2026-12-10",
+        "method": "read_current_aec_registration_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:au:australian-greens",
+      "country": "AU",
+      "jurisdiction": "national",
+      "official_name": "Australian Greens",
+      "short_name": "The Greens",
+      "aliases": [
+        "Australian Greens",
+        "The Greens"
+      ],
+      "search_tags": [
+        {
+          "term": "Australian Greens",
+          "match_mode": "exact_phrase",
+          "origin": "australian_electoral_commission_registered_party_listing"
+        },
+        {
+          "term": "The Greens",
+          "match_mode": "exact_phrase",
+          "origin": "australian_electoral_commission_registered_party_listing"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_commission_registered_party_list",
+        "url": "https://www.aec.gov.au/Parties_and_Representatives/party_registration/Registered_parties/",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Name appears on Australian Electoral Commission public register updated 6 November 2026; federal-level registrations and some registered branches. Not a complete regional/state or historical party list."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2026-12-10",
+        "method": "read_current_aec_registration_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:au:australian-greens-victoria",
+      "country": "AU",
+      "jurisdiction": "regional",
+      "official_name": "Australian Greens Victoria",
+      "short_name": "The Greens",
+      "aliases": [
+        "Australian Greens Victoria",
+        "The Greens"
+      ],
+      "search_tags": [
+        {
+          "term": "Australian Greens Victoria",
+          "match_mode": "exact_phrase",
+          "origin": "australian_electoral_commission_registered_party_listing"
+        },
+        {
+          "term": "The Greens",
+          "match_mode": "exact_phrase",
+          "origin": "australian_electoral_commission_registered_party_listing"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_commission_registered_party_list",
+        "url": "https://www.aec.gov.au/Parties_and_Representatives/party_registration/Registered_parties/",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Name appears on Australian Electoral Commission public register updated 6 November 2026; federal-level registrations and some registered branches. Not a complete regional/state or historical party list."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2026-12-10",
+        "method": "read_current_aec_registration_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:au:queensland-greens",
+      "country": "AU",
+      "jurisdiction": "regional",
+      "official_name": "Queensland Greens",
+      "short_name": "The Greens",
+      "aliases": [
+        "Queensland Greens",
+        "The Greens"
+      ],
+      "search_tags": [
+        {
+          "term": "Queensland Greens",
+          "match_mode": "exact_phrase",
+          "origin": "australian_electoral_commission_registered_party_listing"
+        },
+        {
+          "term": "The Greens",
+          "match_mode": "exact_phrase",
+          "origin": "australian_electoral_commission_registered_party_listing"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_commission_registered_party_list",
+        "url": "https://www.aec.gov.au/Parties_and_Representatives/party_registration/Registered_parties/",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Name appears on Australian Electoral Commission public register updated 6 November 2026; federal-level registrations and some registered branches. Not a complete regional/state or historical party list."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2026-12-10",
+        "method": "read_current_aec_registration_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:au:the-greens-wa-inc",
+      "country": "AU",
+      "jurisdiction": "regional",
+      "official_name": "The Greens (WA) Inc",
+      "short_name": "The Greens (WA)",
+      "aliases": [
+        "The Greens (WA) Inc",
+        "The Greens (WA)"
+      ],
+      "search_tags": [
+        {
+          "term": "The Greens (WA) Inc",
+          "match_mode": "exact_phrase",
+          "origin": "australian_electoral_commission_registered_party_listing"
+        },
+        {
+          "term": "The Greens (WA)",
+          "match_mode": "exact_phrase",
+          "origin": "australian_electoral_commission_registered_party_listing"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_commission_registered_party_list",
+        "url": "https://www.aec.gov.au/Parties_and_Representatives/party_registration/Registered_parties/",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Name appears on Australian Electoral Commission public register updated 6 November 2026; federal-level registrations and some registered branches. Not a complete regional/state or historical party list."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2026-12-10",
+        "method": "read_current_aec_registration_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:au:the-greens-nsw",
+      "country": "AU",
+      "jurisdiction": "regional",
+      "official_name": "The Greens NSW",
+      "short_name": "The Greens",
+      "aliases": [
+        "The Greens NSW",
+        "The Greens"
+      ],
+      "search_tags": [
+        {
+          "term": "The Greens NSW",
+          "match_mode": "exact_phrase",
+          "origin": "australian_electoral_commission_registered_party_listing"
+        },
+        {
+          "term": "The Greens",
+          "match_mode": "exact_phrase",
+          "origin": "australian_electoral_commission_registered_party_listing"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_commission_registered_party_list",
+        "url": "https://www.aec.gov.au/Parties_and_Representatives/party_registration/Registered_parties/",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Name appears on Australian Electoral Commission public register updated 6 November 2026; federal-level registrations and some registered branches. Not a complete regional/state or historical party list."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2026-12-10",
+        "method": "read_current_aec_registration_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:au:australian-labor-party-alp",
+      "country": "AU",
+      "jurisdiction": "national",
+      "official_name": "Australian Labor Party (ALP)",
+      "short_name": "ALP",
+      "aliases": [
+        "Australian Labor Party (ALP)",
+        "ALP"
+      ],
+      "search_tags": [
+        {
+          "term": "Australian Labor Party (ALP)",
+          "match_mode": "exact_phrase",
+          "origin": "australian_electoral_commission_registered_party_listing"
+        },
+        {
+          "term": "ALP",
+          "match_mode": "exact_phrase",
+          "origin": "australian_electoral_commission_registered_party_listing"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_commission_registered_party_list",
+        "url": "https://www.aec.gov.au/Parties_and_Representatives/party_registration/Registered_parties/",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Name appears on Australian Electoral Commission public register updated 6 November 2026; federal-level registrations and some registered branches. Not a complete regional/state or historical party list."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2026-12-10",
+        "method": "read_current_aec_registration_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:au:australian-labor-party-act-branch",
+      "country": "AU",
+      "jurisdiction": "regional",
+      "official_name": "Australian Labor Party (ACT Branch)",
+      "short_name": "Australian Labor Party",
+      "aliases": [
+        "Australian Labor Party (ACT Branch)",
+        "Australian Labor Party"
+      ],
+      "search_tags": [
+        {
+          "term": "Australian Labor Party (ACT Branch)",
+          "match_mode": "exact_phrase",
+          "origin": "australian_electoral_commission_registered_party_listing"
+        },
+        {
+          "term": "Australian Labor Party",
+          "match_mode": "exact_phrase",
+          "origin": "australian_electoral_commission_registered_party_listing"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_commission_registered_party_list",
+        "url": "https://www.aec.gov.au/Parties_and_Representatives/party_registration/Registered_parties/",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Name appears on Australian Electoral Commission public register updated 6 November 2026; federal-level registrations and some registered branches. Not a complete regional/state or historical party list."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2026-12-10",
+        "method": "read_current_aec_registration_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:au:australia-s-voice",
+      "country": "AU",
+      "jurisdiction": "national",
+      "official_name": "Australia's Voice",
+      "short_name": "Australia's Voice",
+      "aliases": [
+        "Australia's Voice"
+      ],
+      "search_tags": [
+        {
+          "term": "Australia's Voice",
+          "match_mode": "exact_phrase",
+          "origin": "australian_electoral_commission_registered_party_listing"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_commission_registered_party_list",
+        "url": "https://www.aec.gov.au/Parties_and_Representatives/party_registration/Registered_parties/",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Name appears on Australian Electoral Commission public register updated 6 November 2026; federal-level registrations and some registered branches. Not a complete regional/state or historical party list."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2026-12-10",
+        "method": "read_current_aec_registration_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:au:clive-palmer-s-united-australia-party",
+      "country": "AU",
+      "jurisdiction": "national",
+      "official_name": "Clive Palmer's United Australia Party",
+      "short_name": "UAP",
+      "aliases": [
+        "Clive Palmer's United Australia Party",
+        "UAP"
+      ],
+      "search_tags": [
+        {
+          "term": "Clive Palmer's United Australia Party",
+          "match_mode": "exact_phrase",
+          "origin": "australian_electoral_commission_registered_party_listing"
+        },
+        {
+          "term": "UAP",
+          "match_mode": "exact_phrase",
+          "origin": "australian_electoral_commission_registered_party_listing"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_commission_registered_party_list",
+        "url": "https://www.aec.gov.au/Parties_and_Representatives/party_registration/Registered_parties/",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Name appears on Australian Electoral Commission public register updated 6 November 2026; federal-level registrations and some registered branches. Not a complete regional/state or historical party list."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2026-12-10",
+        "method": "read_current_aec_registration_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:au:community-strong-australia",
+      "country": "AU",
+      "jurisdiction": "national",
+      "official_name": "Community Strong Australia",
+      "short_name": "Community Strong",
+      "aliases": [
+        "Community Strong Australia",
+        "Community Strong"
+      ],
+      "search_tags": [
+        {
+          "term": "Community Strong Australia",
+          "match_mode": "exact_phrase",
+          "origin": "australian_electoral_commission_registered_party_listing"
+        },
+        {
+          "term": "Community Strong",
+          "match_mode": "exact_phrase",
+          "origin": "australian_electoral_commission_registered_party_listing"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_commission_registered_party_list",
+        "url": "https://www.aec.gov.au/Parties_and_Representatives/party_registration/Registered_parties/",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Name appears on Australian Electoral Commission public register updated 6 November 2026; federal-level registrations and some registered branches. Not a complete regional/state or historical party list."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2026-12-10",
+        "method": "read_current_aec_registration_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:au:liberal-party-of-australia",
+      "country": "AU",
+      "jurisdiction": "national",
+      "official_name": "Liberal Party of Australia",
+      "short_name": "Liberal",
+      "aliases": [
+        "Liberal Party of Australia",
+        "Liberal"
+      ],
+      "search_tags": [
+        {
+          "term": "Liberal Party of Australia",
+          "match_mode": "exact_phrase",
+          "origin": "australian_electoral_commission_registered_party_listing"
+        },
+        {
+          "term": "Liberal",
+          "match_mode": "exact_phrase",
+          "origin": "australian_electoral_commission_registered_party_listing"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_commission_registered_party_list",
+        "url": "https://www.aec.gov.au/Parties_and_Representatives/party_registration/Registered_parties/",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Name appears on Australian Electoral Commission public register updated 6 November 2026; federal-level registrations and some registered branches. Not a complete regional/state or historical party list."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2026-12-10",
+        "method": "read_current_aec_registration_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:au:liberal-national-party-of-queensland",
+      "country": "AU",
+      "jurisdiction": "regional",
+      "official_name": "Liberal National Party of Queensland",
+      "short_name": "LNP",
+      "aliases": [
+        "Liberal National Party of Queensland",
+        "LNP"
+      ],
+      "search_tags": [
+        {
+          "term": "Liberal National Party of Queensland",
+          "match_mode": "exact_phrase",
+          "origin": "australian_electoral_commission_registered_party_listing"
+        },
+        {
+          "term": "LNP",
+          "match_mode": "exact_phrase",
+          "origin": "australian_electoral_commission_registered_party_listing"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_commission_registered_party_list",
+        "url": "https://www.aec.gov.au/Parties_and_Representatives/party_registration/Registered_parties/",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Name appears on Australian Electoral Commission public register updated 6 November 2026; federal-level registrations and some registered branches. Not a complete regional/state or historical party list."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2026-12-10",
+        "method": "read_current_aec_registration_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:au:national-party-of-australia",
+      "country": "AU",
+      "jurisdiction": "national",
+      "official_name": "National Party of Australia",
+      "short_name": "The Nationals",
+      "aliases": [
+        "National Party of Australia",
+        "The Nationals"
+      ],
+      "search_tags": [
+        {
+          "term": "National Party of Australia",
+          "match_mode": "exact_phrase",
+          "origin": "australian_electoral_commission_registered_party_listing"
+        },
+        {
+          "term": "The Nationals",
+          "match_mode": "exact_phrase",
+          "origin": "australian_electoral_commission_registered_party_listing"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_commission_registered_party_list",
+        "url": "https://www.aec.gov.au/Parties_and_Representatives/party_registration/Registered_parties/",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Name appears on Australian Electoral Commission public register updated 6 November 2026; federal-level registrations and some registered branches. Not a complete regional/state or historical party list."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2026-12-10",
+        "method": "read_current_aec_registration_listing",
         "manual_review_required": true
       }
     }
