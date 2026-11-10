@@ -3,9 +3,29 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **139**
+Anzahl dokumentierter Commits: **141**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T22:08:21+01:00 · `6b99f67a11c4`
+
+**Commit:** data: establish canonical 195-country scope for systematic party registry coverage checks
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/6b99f67a11c4269b58b79aecd6ce20eb2f0b49d3)
+
+| Änderung | Pfad |
+|:--|:--|
+| A | `config/countries.json` |
+
+## 2026-11-10T21:07:45Z · `42962173e221`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/42962173e221565f18b8f5754581701ea7e94c60)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T22:07:37+01:00 · `81fadb37ba91`
 
