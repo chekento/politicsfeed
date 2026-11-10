@@ -22,6 +22,7 @@ let catalog={sources:[]};
 let partyRegistry={parties:[]};
 let mediaSearch={terms:[],time_scopes:[]};
 let wikipediaLinks={direct_article_links:[]};
+let wikiLinkHealth={checks:[],checked_at:null};
 let partyCoverage={countries_in_scope:195,countries_with_candidate_entries:0,candidate_party_entries:0,reviewed_party_entries:0,country_rows:[]};
 const state={view:"news",country:"ALL",region:"DE",land:"Schleswig-Holstein",search:"",sourceType:"all",disabledSources:new Set(),watch:[],countryWatch:[],persist:false,worldSearch:"",partySearch:"",partyCountry:"DE",partyFocus:null};
 const view=document.getElementById("view");
@@ -275,9 +276,17 @@ function partyMediaResearch(party){
   const links=E("div","party-media-links");
   if(wikiList.length){
     for(const wiki of wikiList){
+      const health=wikiLinkHealth.checks.find(x=>x.party_id===party.id&&x.language===wiki.language&&x.original_url===wiki.url);
+      if(health?.result==="not_found"){
+        links.append(A("Artikel nicht erreichbar · Wikipedia-Suche "+wiki.language.toUpperCase()+" ↗",window.PoliticsMedia.wikiSearch(party,wiki.language),"btn small"));
+        links.append(badge("Link erneut prüfen","warn"));
+        continue;
+      }
       links.append(A("Wikipedia · "+wiki.language.toUpperCase()+" · "+wiki.article_title+" ↗",wiki.url,"btn small"));
+      if(health?.result==="redirected")links.append(badge("Weiterleitung","muted"));
+      else if(health&&health.result!=="reachable")links.append(badge("Live-Prüfung offen","muted"));
     }
-    links.append(E("span","media-note","Artikel-Zuordnung geprüft am "+wikiList[0].verified_on+". Wikipedia ist kein amtliches Parteienregister."));
+    links.append(E("span","media-note","Artikelidentität geprüft am "+wikiList[0].verified_on+". "+(wikiLinkHealth.checked_at?"Technischer Linkcheck: "+wikiLinkHealth.checked_at+". ":"Live-Erreichbarkeit noch nicht erneut geprüft. ")+"Wikipedia ist kein amtliches Parteienregister."));
   }else{
     links.append(E("span","media-note","Kein direkter Wikipedia-Artikel bisher verifiziert. Externe Wikipedia-Suche bleibt möglich."));
   }
@@ -470,6 +479,10 @@ async function boot(){
     ]);
     if(responses.some(r=>!r.ok))throw Error("Externe Rechercheinträge nicht erreichbar");
     mediaSearch=await responses[0].json();wikipediaLinks=await responses[1].json();
+    try{
+      const health=await fetch("data/wiki-link-health.json",{cache:"no-store"});
+      if(health.ok){const body=await health.json();if(Array.isArray(body.checks))wikiLinkHealth=body}
+    }catch(err){console.warn("Optional wiki link health unavailable:",err)}
     if(!Array.isArray(mediaSearch.terms)||!Array.isArray(mediaSearch.time_scopes)||
        !Array.isArray(wikipediaLinks.direct_article_links))throw Error("Ungültige Medienverknüpfungsdaten");
   }catch(err){console.warn("PoliticsFeed media research config not loaded:",err);}
