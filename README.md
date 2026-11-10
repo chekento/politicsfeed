@@ -1,12 +1,22 @@
 # PoliticsFeed — Global Political Intelligence
 
-**Current private release: v0.1.2-alpha (2026-11-10)**
+**Current private release: v0.1.3-alpha (2026-11-10)**
 
-[Erklärbare News-/Wahlanalytik](docs/ANALYTICS.md) · [Fortschritt & TODO mit Prozenten](docs/STATUS.md) · [Versions-Changelog](CHANGELOG.md) · [Vollständiges Commit-Protokoll](docs/COMMIT-LOG.md) · [Offene Karten-/Geodatenlizenzen](docs/MAPS.md) · [Rechtliche Freigabeliste](docs/COMPLIANCE.md) · [Roadmap](docs/ROADMAP.md)
+[Nachrichten-Geografie & Quellengruppen](docs/SIGNALS.md) · [Erklärbare News-/Wahlanalytik](docs/ANALYTICS.md) · [Fortschritt & TODO mit Prozenten](docs/STATUS.md) · [Versions-Changelog](CHANGELOG.md) · [Vollständiges Commit-Protokoll](docs/COMMIT-LOG.md) · [Offene Karten-/Geodatenlizenzen](docs/MAPS.md) · [Rechtliche Freigabeliste](docs/COMPLIANCE.md) · [Roadmap](docs/ROADMAP.md)
 
 ![PoliticsFeed App-Icon](assets/icon.svg)
 
 **Die GitHub-Startseite enthält dauerhaft die Links zu allen Versionen und jedem dokumentierten Änderungs-Commit.** Der genaue technische Änderungsverlauf wird nach Code-Pushes automatisch erzeugt. Die Versionshinweise werden für jedes Release zusätzlich im CHANGELOG.md geführt.
+
+### v0.1.3 source-linked political research signals
+
+- **Verknüpfte Schlagzeilenrecherche**: ausdrücklich in Titeln genannte Länder/Orte und konservative Gruppen fast gleicher Titel unterschiedlicher Publisher; nie als nachgewiesenes Einzelereignis ausgegeben.
+- **Bundesländerkarte mit Ortsnamen-Intensität**: nur Anzahl wörtlich erwähnter Ländernamen in aktuellen RSS-Titeln (0 / 1–3 / 4–9 / ab 10), keine Wahlergebnisse, Ereignisorte oder politische Bewertungen.
+- **Datenqualität**: Quelle/Land-Zuständigkeit strikt von tatsächlichem Geschehensort getrennt, jedes Signal mit Originalartikel verknüpft.
+- **805 aktuelle RSS-Titel / 83 direkte Ortsnennungen / 0 ausreichende Ähnlichkeitsgruppen** aus dem geprüften v3-Snapshot vom 10.11.2026 (20:55 UTC). 33 von 35 aktiven Feeds erfolgreich, zwei Schleswig-Holstein-Feeds bleiben defekt.
+- **Geprüft**: automatisierte Python-Signaltests, JavaScript-CI, echte Desktop-/Phone-Browser-Screenshots.
+
+**Grenzen:** Derzeit nur ein deutscher Ortsnamen-Pilot und heuristische Schlagzeilen-Ähnlichkeiten. Keine bestätigten Ereignisverknüpfungen, keine offizielle Kreis-/Gemeindekartografie oder Wahldaten. Siehe [Methodik](docs/SIGNALS.md).
 
 ### v0.1.2 monitoring and analytics
 
