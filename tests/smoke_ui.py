@@ -23,6 +23,7 @@ try:
             page.goto("http://127.0.0.1:8765",wait_until="networkidle",timeout=30000)
             page.locator(".articles").wait_for(timeout=15000)
             assert page.locator(".chart-card").count() >= 2,"No actual data charts"
+            assert page.locator(".signals-panel").count() == 1,"Missing evidence-labeled signals panel"
             assert page.locator("link[rel='icon']").count()==1
             page.screenshot(path=str(OUT/(device+"-newsroom.png")),full_page=True)
             def go(name):
@@ -35,6 +36,9 @@ try:
             page.screenshot(path=str(OUT/(device+"-worldmap.png")),full_page=True)
             go("germany")
             page.locator(".geo-map").wait_for(timeout=12000)
+            assert page.locator(".geo-mention-legend .legend-item").count()==4,"Missing headline mention legend"
+            assert page.locator(".signals-panel").count()==1,"Missing geo citation signals"
+            assert page.locator(".geo-region.low,.geo-region.mid,.geo-region.high").count()>=1,"No title-mention shading found"
             page.screenshot(path=str(OUT/(device+"-germany.png")),full_page=True)
             go("elections")
             assert "KEINE AMTLICHEN" in page.locator("#view").inner_text()
@@ -48,7 +52,7 @@ try:
             page.close()
         assert not errors,"Uncaught JavaScript errors: "+str(errors)
         browser.close()
-        print("Visual smoke passed: desktop + phone, charts, maps, election disclaimers and source status. Saved 10 actual app screenshots.")
+        print("Visual smoke passed: desktop + phone, evidence signals, headline mention map, charts, source health. Saved 10 actual app screenshots.")
 finally:
     process.terminate()
     process.wait(timeout=5)
