@@ -3,9 +3,40 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **373**
+Anzahl dokumentierter Commits: **376**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T23:30:34+01:00 · `f4237df68033`
+
+**Commit:** docs(status): add v0.1.8 transparent news priority, 106 party candidates, publisher blocks and 38% engineering estimate
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/f4237df68033ac731cfd2837a5c6564882dbc718)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/STATUS.md` |
+
+## 2026-11-10T22:30:04Z · `2526505945e4`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/2526505945e4f420e16a52eb07e78eea8f58f62d)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-10T22:29:43Z · `825acd2693f1`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/825acd2693f10d1f43ed6acce73c2dd22d5ae79f)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T23:29:34+01:00 · `113ccb392b44`
 
