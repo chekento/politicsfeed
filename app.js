@@ -1,5 +1,5 @@
 "use strict";
-/* PoliticsFeed v0.1.6-alpha: no telemetry, remote scripts, AI output or direct publisher fetches. */
+/* PoliticsFeed v0.1.7-alpha: no telemetry, remote scripts, AI output or direct publisher fetches. */
 const ISO = "AD AE AF AG AL AM AO AR AT AU AZ BA BB BD BE BF BG BH BI BJ BN BO BR BS BT BW BY BZ CA CD CF CG CH CI CL CM CN CO CR CU CV CY CZ DE DJ DK DM DO DZ EC EE EG ER ES ET FI FJ FM FR GA GB GD GE GH GM GN GQ GR GT GW GY HN HR HT HU ID IE IL IN IQ IR IS IT JM JO JP KE KG KH KI KM KN KP KR KW KZ LA LB LC LI LK LR LS LT LU LV LY MA MC MD ME MG MH MK ML MM MN MR MT MU MV MW MX MY MZ NA NE NG NI NL NO NP NR NZ OM PA PE PG PH PK PL PS PT PW PY QA RO RS RU RW SA SB SC SD SE SG SI SK SL SM SN SO SR SS ST SV SY SZ TD TG TH TJ TL TM TN TO TR TT TV TZ UA UG US UY UZ VA VC VE VN VU WS YE ZA ZM ZW".split(" ");
 const REGIONS = [
   ["DE","Bundespolitik","Deutschland"],
@@ -23,6 +23,7 @@ let partyRegistry={parties:[]};
 let mediaSearch={terms:[],time_scopes:[]};
 let wikipediaLinks={direct_article_links:[]};
 let wikiLinkHealth={checks:[],checked_at:null};
+let sourceHistory={days:{},source_state:{},updated_at:null};
 let partyCoverage={countries_in_scope:195,countries_with_candidate_entries:0,candidate_party_entries:0,reviewed_party_entries:0,country_rows:[]};
 let partyRegisters={registries:[]};
 const state={view:"news",country:"ALL",region:"DE",land:"Schleswig-Holstein",search:"",sourceType:"all",disabledSources:new Set(),watch:[],countryWatch:[],persist:false,worldSearch:"",partySearch:"",partyCountry:"DE",partyFocus:null};
@@ -430,13 +431,50 @@ function parties(){
   view.append(docs);
   view.append(createResearch("offizielle Parteienlisten Wahlbehörde "+(state.partyCountry==="ALL"?"weltweit":countryName(state.partyCountry))));
 }
+function sourceReliabilityPanel(){
+  const panel=E("section","reliability-panel");
+  append(panel,E("div","eyebrow","SOURCE HEALTH · DATENQUALITÄT"),E("h3","","Verlässlichkeit der Abrufe"));
+  const history=Object.entries(sourceHistory.days||{}).sort((a,b)=>a[0].localeCompare(b[0])).slice(-14);
+  const active=news.sources.filter(x=>x.state!=="disabled");
+  const critical=active.filter(x=>Number(x.consecutive_failures||0)>=3);
+  const last=history.length?history[0][0]:"Noch keine gespeicherten Tageswerte";
+  panel.append(info("Tatsächlich beobachtete Abrufe seit Einführung des Verlaufs (maximal 180 Tage). Keine nachträglich erfundene Uptime. Server-Ausfälle und 403/429 bleiben sichtbar; die übrigen Quellen werden weiter verarbeitet."));
+  const summary=E("div","health-stats");
+  for(const [label,value] of [
+     ["Aktuell ausgefallene Feeds",active.filter(x=>x.state!=="ok").length],
+     ["≥3 Fehlerläufe in Folge",critical.length],
+     ["Tage mit Beobachtungen",history.length],
+  ]){
+    const c=E("div","health-stat");
+    append(c,E("span","",label),E("strong","",value));summary.append(c);
+  }
+  panel.append(summary);
+  if(!history.length){panel.append(E("p","empty","Noch keine historische Messreihe vorhanden. Der nächste erfolgreiche RSS-Abruf legt den ersten Datentag an."));return panel}
+  const timeline=E("div","health-timeline");
+  for(const [day,detail] of history){
+    const values=Object.values(detail.sources||{});
+    const ok=values.reduce((sum,x)=>sum+Number(x.ok||0),0);
+    const errors=values.reduce((sum,x)=>sum+Number(x.failed||0)+Number(x.blocked||0)+Number(x.rate_limited||0)+Number(x.invalid||0),0);
+    const total=ok+errors;
+    const entry=E("div","health-day");
+    append(entry,E("span","health-day-label",day.slice(5)),E("strong","",total?Math.round(100*ok/total)+" %":"–"));
+    const bar=E("div","health-track"),fill=E("div","health-fill");
+    fill.style.width=total?(100*ok/total)+"%":"0%";
+    bar.title=day+": "+ok+" erfolgreiche von "+total+" tatsächlich ausgeführten Feed-Abfragen";
+    bar.append(fill);entry.append(bar);timeline.append(entry);
+  }
+  panel.append(timeline);
+  panel.append(E("p","media-note","Die Balken zeigen Feed-Abruf-Erfolg, NICHT die Qualität der Berichterstattung und nicht den Anteil aller verfügbaren politischen Nachrichten."));
+  return panel;
+}
+
 function sources(){
   view.append(hero("SOURCE CONTROL","Transparenz statt Blackbox","Eine kuratierte Liste ohne kommerzielle Nachrichten-APIs. Die automatisierte Pipeline ruft ausschließlich explizit konfigurierte öffentliche RSS-/Atom-Feeds ab. Individuelle Ausschlüsse bleiben im Browser."));
-  const stats=E("div","stats");append(stats,stat("Registriert",catalog.sources.length,"Quellenkatalog"),stat("Aktiv konfiguriert",catalog.sources.filter(s=>s.enabled).length,"Server-Pipeline"),stat("Aktuell erreichbar",news.sources.filter(s=>s.state==="ok").length,"Letzter Abruf"),stat("Fehlgeschlagen",news.sources.filter(s=>s.state==="failed").length,"Detailliert ausgewiesen"));view.append(stats);
+  const stats=E("div","stats");append(stats,stat("Registriert",catalog.sources.length,"Quellenkatalog"),stat("Aktiv konfiguriert",catalog.sources.filter(s=>s.enabled).length,"Server-Pipeline"),stat("Aktuell erreichbar",news.sources.filter(s=>s.state==="ok").length,"Letzter Abruf"),stat("Fehlgeschlagen",news.sources.filter(s=>["failed","blocked","rate_limited","invalid"].includes(s.state)).length,"Inkl. Sperren und Rate-Limits"));view.append(stats,sourceReliabilityPanel());
   const p=E("div","panel");append(p,E("h3","","Quellen und Abrufstatus"),info("Deaktivieren wirkt nur auf deine persönliche Ansicht, nicht auf die serverseitige Aggregation. Die Quellenrechte müssen vor öffentlicher Nutzung im Einzelfall geprüft werden."));
   for(const source of catalog.sources){
     const status=news.sources.find(s=>s.id===source.id);
-    const row=E("div","source-row");const label=E("div");append(label,E("strong","",source.name),E("small","",source.url));const tags=E("div","pill-row");append(tags,badge(source.type==="official"?"Institution":"Medienquelle",source.type==="official"?"":"muted"),badge(status?.state==="ok"?"Abruf OK":status?.state==="blocked"?"Gesperrt":status?.state==="rate_limited"?"Rate-Limit":status?.state==="failed"?"Fehler":!source.enabled?"Rechteprüfung":"Kein Abruf",status&&status.state==="ok"?"":"warn"));if(status?.attempts===2)tags.append(badge("2. Versuch","muted"));if(status?.error)tags.append(badge(status.error,"warn"));label.append(tags);
+    const row=E("div","source-row");const label=E("div");append(label,E("strong","",source.name),E("small","",source.url));const tags=E("div","pill-row");append(tags,badge(source.type==="official"?"Institution":"Medienquelle",source.type==="official"?"":"muted"),badge(status?.state==="ok"?"Abruf OK":status?.state==="blocked"?"Gesperrt":status?.state==="rate_limited"?"Rate-Limit":status?.state==="failed"?"Fehler":!source.enabled?"Rechteprüfung":"Kein Abruf",status&&status.state==="ok"?"":"warn"));if(status?.attempts===2)tags.append(badge("2. Versuch","muted"));if(status?.error)tags.append(badge(status.error,"warn"));if((status?.consecutive_failures||0)>=3)tags.append(badge(status.consecutive_failures+" Fehlerläufe","warn"));if(status?.observed_checks)tags.append(badge(status.observed_success_pct+" % Abrufe · "+status.observed_checks+" Messungen","muted"));label.append(tags);
     const wrap=E("label","switch");const check=E("input");check.type="checkbox";check.checked=source.enabled&&!state.disabledSources.has(source.id);check.disabled=!source.enabled;check.addEventListener("change",()=>{if(check.checked)state.disabledSources.delete(source.id);else state.disabledSources.add(source.id);persist();render()});append(wrap,check,E("span","",check.disabled?"Serverseitig aus":"Im Feed anzeigen"));append(row,label,wrap);p.append(row)
   }view.append(p);
   view.append(createResearch("site:bundestag.de Politik Parlament Pressemitteilung"));
@@ -504,6 +542,10 @@ async function boot(){
     const response=await fetch("config/party-registers.json",{cache:"no-store"});
     if(response.ok){const data=await response.json();if(Array.isArray(data.registries))partyRegisters=data}
   }catch(err){console.warn("Party registry navigation not loaded:",err)}
+  try{
+    const result=await fetch("data/source-health-history.json",{cache:"no-store"});
+    if(result.ok){const history=await result.json();if(history&&typeof history.days==="object")sourceHistory=history}
+  }catch(err){console.warn("Optional RSS source history unavailable:",err)}
   const hash=location.hash.replace("#","");
   if(["world","germany","elections","parties","sources","settings"].includes(hash))state.view=hash;
   changeView(state.view);
