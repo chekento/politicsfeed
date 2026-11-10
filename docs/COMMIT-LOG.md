@@ -3,9 +3,29 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **341**
+Anzahl dokumentierter Commits: **343**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T23:17:59+01:00 · `482a56e2af33`
+
+**Commit:** feat(UN): add official UN Geneva RSS press releases independently of failing global UN feed
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/482a56e2af3328a17569f2a926d9cc51275ee313)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `config/sources.json` |
+
+## 2026-11-10T22:17:53Z · `d80c8928e775`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/d80c8928e775f51d48c9615bbcce81faa53d661e)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T22:17:44Z · `0da5f0b90c0b`
 
