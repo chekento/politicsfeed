@@ -1,0 +1,27 @@
+# Maps and open geodata — PoliticsFeed v0.1.1-alpha
+
+## Current implementation
+- Local SVG engine (maps.js), no proprietary map services, SDKs, tile URLs, user geolocation or third-party scripts.
+- World: 177 simplified Natural Earth Admin-0 geometries in data/geo/world-110m.geojson. Source: https://github.com/datasets/geo-boundaries-world-110m/blob/main/countries.geojson; original dataset Natural Earth, public domain / ODC-PDDL distribution.
+- Germany: 16 states from https://github.com/BenPortner/geojson-atlas/blob/main/geojson/natural_earth/countries/10m/DE.geojson; Natural Earth Admin-1; derived collection published CC0.
+- Both copies were reduced by retaining sampled vertices, rounding coordinates to 3 decimal places, and removing extraneous properties. This is modified, non-official geometry. Not suitable for legal use or detailed municipality boundaries.
+- Coarse marker Ahrensburg at approximately 10.24 E / 53.68 N does not represent the user location. No location permissions.
+
+## Geographic quality / disputed borders
+- Natural Earth's presentation may differ from individual states' interpretations of disputed borders. PoliticsFeed endorses no border claims.
+- The 177 geometries are not equivalent to the 195-state selectable catalogue; low-resolution cartography omits small countries/areas. Accessible text list remains primary fallback.
+- Bundesland maps are not up-to-date administrative boundary determinations and have no connected electoral statistics.
+- No vote heatmaps or turnout maps without official geography-matched source data.
+
+## Roadmap: authoritative hyperlocal Germany
+1. Acquire and attribute current authoritative BKG or Länder geometry with explicit licence and version; suggested source © GeoBasis-DE / BKG, dl-de/by-2-0.
+2. Import federal states, districts, cities, municipality boundaries with AGS/ARS identifiers, validity dates and reconciliation rules.
+3. Model election districts separately from administrative geography, match official results and revisions.
+4. Add raster/vector street base map by self-hosting OSM-derived tiles or selecting a service that explicitly permits requested use; confirm ODbL attribution and obligations.
+5. Progressive layers, mobile performance, disputed-areas annotation, accessibility and quality testing.
+
+## Source / licence links
+- Natural Earth terms: https://www.naturalearthdata.com/about/terms-of-use/
+- OpenStreetMap tile usage: https://operations.osmfoundation.org/policies/tiles/
+- OSM tile servers are a volunteer-funded service, NOT unrestricted free infrastructure. In particular public OSM tiles prohibit bulk downloading and offline prefetch.
+- Before a public release, re-check each dataset's attribution, source and deployment licence.
