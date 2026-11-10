@@ -1,6 +1,6 @@
 # PoliticsFeed — Entwicklungsstand / TODO
 
-**Stand:** 2026-11-11 · **Version:** 0.1.9-alpha · **Status:** private engineering preview, not production release.
+**Stand:** 2026-11-11 · **Version:** 0.1.10-alpha · **Status:** private engineering preview, not production release.
 
 This is a feature-delivery estimate (not factual coverage, test coverage, legal approval, or official political-data completeness). Each estimate refers to the *long-term complete product vision*, including 195 countries plus subnational Germany, not just the small alpha milestone. The final global score is a weighted engineering planning estimate.
 
@@ -12,14 +12,28 @@ This is a feature-delivery estimate (not factual coverage, test coverage, legal 
 | Wahlzentrum und Ergebnisse | 12 % | 10 % | Länderfilter, echte Wahl-NEWS-Titel und Wahlradar, offizielle Links; keine Stimmzahlen | Amtliche Wahlimporte, Wahlkalender, Live-Ergebnisse, Auszählungsstand, Wahlhistorie, lizenzierte Prognosen |
 | Parteien & politische Entitäten | 10 % | 30 % | 106 historische/quellenbelegte Namen aus DE/CA/AU/NZ/IE, 8 amtliche Register-Einstiegsquellen, Status-/Alias-/Quellenplanung | Verifiziertes internationales Parteienregister, Parteienstatus, regionale Organisationen, historische Daten |
 | Responsive App, Branding & UX | 8 % | 95 % | Web-PWA, Premium-SVG-Icon, orbitaler Ladebildschirm, mobile Diagrammalternative; Chromium-Screenshots | Android-native Assets/Launchscreen, Endgerätetest, Feinschliff und Zugänglichkeit-Audit |
-| Diagramme & Statistikvisualisierung | 6 % | 76 % | Tatsächliche RSS-Titel, regional erwähnte Ortsnamen, vorsichtige Ähnlichkeitsgruppen, Wahl-Stichwort-Radar und zugängliche Tabellen | Echte Wahl-, Parlaments-, Gesellschafts- und Haushaltsdaten samt Diagrammtypen |
+| Diagramme & Statistikvisualisierung | 6 % | 82 % | Tatsächliche RSS-Titel, Wahl-Stichwortradar, Quelle/Ort, erste 365-Tage-Erfassungshistorie mit 180-Tage-Deduplizierung und barrierefreier Zeitreihe | Echte Wahl-, Parlaments-, Gesellschafts- und Haushaltsdaten samt Diagrammtypen |
 | Rechtskonformität / Datenschutzaudit | 8 % | 25 % | No-tracking Architektur, Quellenkennzeichnung, EU-AI-Act/DSGVO-Checkliste | Konkretes Betreiberimpressum, Datenschutzprüfung Hosting/Logs, Quellenrechte, juristische Freigabe |
-| Qualitätssicherung | 4 % | 88 % | Python-Retry-/Signaltests, Keywordtests, GeoJSON-CI und reale Desktop-/Mobil-Chromium-Screenshots | Browser-E2E, Accessibility/Screenreader, mobile Performance, Security Audit |
+| Qualitätssicherung | 4 % | 90 % | Python-Retry-/Signaltests, Keywordtests, GeoJSON-CI und reale Desktop-/Mobil-Chromium-Screenshots | Browser-E2E, Accessibility/Screenreader, mobile Performance, Security Audit |
 | Versionierung & Change-Dokumentation | 2 % | 95 % | Versioniertes CHANGELOG, alle Änderungen über Git-Commits, automatisierte Commit-Liste, Release-Branch | Regelmäßiges Release-Gate, Änderungsprüfung und weitere Release-Historie |
 | Einstellungen & Nutzerfokus | 3 % | 80 % | News-Prioritäten plus Untertab mit 3 YouTube-Vorlagen, 24 frei belegbaren Plätzen, Reihenfolge, Bearbeitung und einwilligungsbasierter lokaler Speicherung | Personalisierbares Dashboard, Geo-Fokus, Import/Export, granularer Datenschutz |
-| **Gewichteter Projektfortschritt (Schätzung)** | **100 %** | **ca. 38 %** | **Funktionsfähige Alpha-Grundlage** | **Großer Daten- und Compliance-Ausbau offen** |
+| **Gewichteter Projektfortschritt (Schätzung)** | **100 %** | **ca. 39 %** | **Funktionsfähige Alpha-Grundlage** | **Großer Daten- und Compliance-Ausbau offen** |
 
 Weighted estimate = sum(weight × delivery estimate) / 100, rounded; scores are planning judgements and will be re-evaluated as acceptance tests are implemented.
+
+## v0.1.10-alpha — KI/Arbeitsmarkt-Shortcut und langfristige RSS-Eingangshistorie
+- [x] Dritte YouTube-Startvorlage auf „KI & Arbeitsmarkt Deutschland“ mit Suchbegriffen zu KI, Jobs, Beschäftigung und Auswirkungen umgestellt (sehr speziell; illustrative 10 % unverändert)
+- [x] Nichtdestruktive Migration der **unveränderten** bisherigen Stormarn-Vorlage in bestehenden lokal gespeicherten Einstellungen; eigene Bearbeitungen, Reihenfolge, andere Shortcuts und Datenschutz-Einwilligung bleiben erhalten
+- [x] Eigens abgesicherte Tests für neuen Suchlink, nur bedingte Migration und keine Änderung ausdrücklich selbst bearbeiteter Vorlagen
+- [x] Neues `scripts/news_history.py`: bis zu 365 tatsächliche UTC-Tagesaggregate über erstmals beobachtete RSS-URL-Hashes, mit bis zu 180 Tagen exakter ID-Deduplizierung
+- [x] Historische Aufschlüsselung nach registriertem Quellenland, Feed und wörtlich erkanntem Titel-Thema, u. a. KI/Arbeitsmarkt; kein Nachrichtenvolltext, keine Nutzerprofile und keine erfundenen Wahl-/Ereignisstatistiken
+- [x] Frische Meldungen werden erstmals gezählt; gleiche URL über wiederholte RSS-Läufe nicht, mit ALT markierte Cache-Titel gar nicht
+- [x] Erster echter protokollierter Lauf: **814 erstmals beobachtete URL-Hashes am 10.11.2026 (UTC)**. Das sind keine nachträglich rekonstruierte historischen Ereignisse oder die Gesamtzahl aller politischen Nachrichten
+- [x] Neuer responsiver Newsroom-Verlauf mit bis zu 14 erfassten Tagen, barrierefreier Datentabelle und Quellenlandfilter; Veröffentlichungstag und Ereignisdatum ausdrücklich getrennt
+- [x] News- und Quellenqualitätsdaten werden in demselben Github-RSS-Workflow-Commit aktualisiert; Regressionstests und Browser-QA ergänzt
+- [ ] Produktionsfestes revisionsfähiges Artikel-/Ereignisarchiv, dokumentierte Korrekturen, unabhängige Backups und Restore-Tests
+- [ ] Historische Wahl- und Parlamentsstatistiken aus amtlichen Quellen und endgültige Rechte-/Datenschutzfreigabe
+- [ ] Weltweite Parteienerfassung weiter ausbauen (aktuell nur fünf Staaten mit quellenbelegten Namen), weiterhin fehlende kommunale Tiefendaten und zwei gestörte SH-Landesfeeds
 
 ## v0.1.9-alpha — Persönliche YouTube-Suchshortcuts
 - [x] Untertab „YouTube-Shortcuts“ im Party-Research-Bereich mit eigener responsiver Oberfläche; Parteikatalog und bestehende Medienlinks bleiben unverändert
