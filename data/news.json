@@ -1,9 +1,24 @@
 {
   "schema": 3,
   "status": "partial",
-  "last_success_at": "2026-11-10T20:49:55.826386Z",
-  "checked_at": "2026-11-10T20:49:55.826386Z",
+  "last_success_at": "2026-11-10T20:50:37.756389Z",
+  "checked_at": "2026-11-10T20:50:37.756389Z",
   "articles": [
+    {
+      "id": "b7ae138eb9aa64b710f7b064",
+      "title": "AfD-Kandidat fällt bei Wahl zum Landtagsvizepräsidenten erneut durch",
+      "url": "https://www.tagesschau.de/inland/regional/hessen/hr-afd-kandidat-faellt-bei-wahl-zum-landtagsvizepraesidenten-erneut-durch-100.html",
+      "source_id": "ts-state-he",
+      "source_name": "tagesschau · Hessen",
+      "type": "media",
+      "country": "DE",
+      "region": "HE",
+      "published_at": "2026-11-10T20:46:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
     {
       "id": "5e9d769dd7fe4d72a4f09146",
       "title": "Rüstungskonzern KNDS wird vollständig staatlich: Deutschland zahlt 6,6 Milliarden",
@@ -585,7 +600,7 @@
     },
     {
       "id": "0d5854f751c761326299ee41",
-      "title": "1.800 Menschen betroffen: Weltkriegsbombe in Bochum gefunden",
+      "title": "Weltkriegsbombe in Bochum gefunden",
       "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-1-800-menschen-betroffen-weltkriegsbombe-in-bochum-gefunden-100.html",
       "source_id": "ts-state-nw",
       "source_name": "tagesschau · Nordrhein-Westfalen",
@@ -883,9 +898,9 @@
       "source_scope_is_event_location": false
     },
     {
-      "id": "fddc3f883f6ac848ae80c8ac",
-      "title": "Video offenbart abgrundtiefe Grausamkeit",
-      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-misshandelte-frau-in-soest-video-offenbart-abgrundtiefe-grausamkeit-100.html",
+      "id": "867c13793416b1f6c5a06e67",
+      "title": "Keine Miele-Waschmaschinen mehr aus Gütersloh?",
+      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-ein-schwerer-fehler-keine-miele-waschmaschinen-mehr-in-guetersloh-100.html",
       "source_id": "ts-state-nw",
       "source_name": "tagesschau · Nordrhein-Westfalen",
       "type": "media",
@@ -898,9 +913,9 @@
       "source_scope_is_event_location": false
     },
     {
-      "id": "867c13793416b1f6c5a06e67",
-      "title": "Keine Miele-Waschmaschinen mehr aus Gütersloh?",
-      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-ein-schwerer-fehler-keine-miele-waschmaschinen-mehr-in-guetersloh-100.html",
+      "id": "fddc3f883f6ac848ae80c8ac",
+      "title": "Video offenbart abgrundtiefe Grausamkeit",
+      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-misshandelte-frau-in-soest-video-offenbart-abgrundtiefe-grausamkeit-100.html",
       "source_id": "ts-state-nw",
       "source_name": "tagesschau · Nordrhein-Westfalen",
       "type": "media",
@@ -4885,6 +4900,21 @@
       "source_scope_is_event_location": false
     },
     {
+      "id": "288a07fb2b6f4e9225ac602e",
+      "title": "Bisher deutlich mehr Wildschweine in diesem Jahr geschossen",
+      "url": "https://www.tagesschau.de/inland/regional/saarland/sr-bisher-deutlich-mehr-wildschweine-in-diesem-jahr-geschossen-102.html",
+      "source_id": "ts-state-sl",
+      "source_name": "tagesschau · Saarland",
+      "type": "media",
+      "country": "DE",
+      "region": "SL",
+      "published_at": "2026-11-09T13:47:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
       "id": "1ca8dc9b3558bb33f2072f5d",
       "title": "Im Saarland sind in diesem Jahr schon mehr Wildschweine geschossen worden",
       "url": "https://www.tagesschau.de/inland/regional/saarland/sr-im-saarland-sind-in-diesem-jahr-schon-mehr-wildschweine-geschossen-worden-100.html",
@@ -4903,21 +4933,6 @@
           "basis": "literal_headline_mention"
         }
       ],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "288a07fb2b6f4e9225ac602e",
-      "title": "Bisher deutlich mehr Wildschweine in diesem Jahr geschossen",
-      "url": "https://www.tagesschau.de/inland/regional/saarland/sr-bisher-deutlich-mehr-wildschweine-in-diesem-jahr-geschossen-102.html",
-      "source_id": "ts-state-sl",
-      "source_name": "tagesschau · Saarland",
-      "type": "media",
-      "country": "DE",
-      "region": "SL",
-      "published_at": "2026-11-09T13:47:00Z",
-      "stale": false,
-      "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
     },
@@ -6633,21 +6648,6 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-08T12:05:57Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "4ebc0f6ac1e61dce8da4b35a",
-      "title": "Ehemalige Taunuskaserne in Heidenrod soll Gefahrenabwehr-Campus werden",
-      "url": "https://www.tagesschau.de/inland/regional/hessen/hr-heidenrod-ehemalige-taunuskaserne-soll-gefahrenabwehr-campus-werden-100.html",
-      "source_id": "ts-state-he",
-      "source_name": "tagesschau · Hessen",
-      "type": "media",
-      "country": "DE",
-      "region": "HE",
-      "published_at": "2026-11-08T12:03:28Z",
       "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
@@ -12738,28 +12738,28 @@
       "state": "ok",
       "count": 15,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:49:38.000693Z"
+      "last_success_at": "2026-11-10T20:50:19.882091Z"
     },
     {
       "id": "bt-hib",
       "state": "ok",
       "count": 15,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:49:37.766680Z"
+      "last_success_at": "2026-11-10T20:50:19.643125Z"
     },
     {
       "id": "bt-press",
       "state": "ok",
       "count": 15,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:49:37.890698Z"
+      "last_success_at": "2026-11-10T20:50:19.783124Z"
     },
     {
       "id": "breg",
       "state": "ok",
       "count": 20,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:49:37.830081Z"
+      "last_success_at": "2026-11-10T20:50:19.772125Z"
     },
     {
       "id": "sh-press",
@@ -12780,42 +12780,42 @@
       "state": "ok",
       "count": 26,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:49:37.876029Z"
+      "last_success_at": "2026-11-10T20:50:19.667706Z"
     },
     {
       "id": "ts-europe",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:49:37.830098Z"
+      "last_success_at": "2026-11-10T20:50:19.661120Z"
     },
     {
       "id": "ts-world",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:49:38.336706Z"
+      "last_success_at": "2026-11-10T20:50:20.251747Z"
     },
     {
       "id": "ts-sh",
       "state": "ok",
       "count": 20,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:49:38.321088Z"
+      "last_success_at": "2026-11-10T20:50:22.009225Z"
     },
     {
       "id": "ts-fact",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:49:38.569854Z"
+      "last_success_at": "2026-11-10T20:50:21.513073Z"
     },
     {
       "id": "un-world",
       "state": "ok",
       "count": 30,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:49:37.959676Z"
+      "last_success_at": "2026-11-10T20:50:20.080621Z"
     },
     {
       "id": "un-geneva",
@@ -12828,161 +12828,161 @@
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:49:38.534653Z"
+      "last_success_at": "2026-11-10T20:50:20.892210Z"
     },
     {
       "id": "ts-state-by",
       "state": "ok",
       "count": 34,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:49:38.544547Z"
+      "last_success_at": "2026-11-10T20:50:20.676454Z"
     },
     {
       "id": "ts-state-be",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:49:38.595860Z"
+      "last_success_at": "2026-11-10T20:50:20.739577Z"
     },
     {
       "id": "ts-state-bb",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:49:38.939570Z"
+      "last_success_at": "2026-11-10T20:50:21.195918Z"
     },
     {
       "id": "ts-state-hb",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:49:38.883493Z"
+      "last_success_at": "2026-11-10T20:50:21.531829Z"
     },
     {
       "id": "ts-state-hh",
       "state": "ok",
       "count": 11,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:49:38.909432Z"
+      "last_success_at": "2026-11-10T20:50:21.201104Z"
     },
     {
       "id": "ts-state-he",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:49:39.141696Z"
+      "last_success_at": "2026-11-10T20:50:22.373943Z"
     },
     {
       "id": "ts-state-mv",
       "state": "ok",
       "count": 16,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:49:39.052765Z"
+      "last_success_at": "2026-11-10T20:50:21.794087Z"
     },
     {
       "id": "ts-state-ni",
       "state": "ok",
       "count": 25,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:49:39.081168Z"
+      "last_success_at": "2026-11-10T20:50:23.275045Z"
     },
     {
       "id": "ts-state-nw",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:49:39.425949Z"
+      "last_success_at": "2026-11-10T20:50:22.075436Z"
     },
     {
       "id": "ts-state-rp",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:49:39.469052Z"
+      "last_success_at": "2026-11-10T20:50:22.397045Z"
     },
     {
       "id": "ts-state-sl",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:49:39.534602Z"
+      "last_success_at": "2026-11-10T20:50:22.834181Z"
     },
     {
       "id": "ts-state-sn",
       "state": "ok",
       "count": 13,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:49:39.492883Z"
+      "last_success_at": "2026-11-10T20:50:22.463822Z"
     },
     {
       "id": "ts-state-st",
       "state": "ok",
       "count": 31,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:49:39.558337Z"
+      "last_success_at": "2026-11-10T20:50:22.607820Z"
     },
     {
       "id": "ts-state-th",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:49:39.653696Z"
+      "last_success_at": "2026-11-10T20:50:22.972561Z"
     },
     {
       "id": "ts-inland",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:49:40.005487Z"
+      "last_success_at": "2026-11-10T20:50:23.004139Z"
     },
     {
       "id": "ts-investigativ",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:49:40.171883Z"
+      "last_success_at": "2026-11-10T20:50:23.183185Z"
     },
     {
       "id": "ts-africa",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:49:39.924814Z"
+      "last_success_at": "2026-11-10T20:50:23.288957Z"
     },
     {
       "id": "ts-asia",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:49:39.994296Z"
+      "last_success_at": "2026-11-10T20:50:23.351126Z"
     },
     {
       "id": "ts-americas",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:49:39.982567Z"
+      "last_success_at": "2026-11-10T20:50:23.463031Z"
     },
     {
       "id": "ts-oceania",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:49:40.126976Z"
+      "last_success_at": "2026-11-10T20:50:23.626300Z"
     },
     {
       "id": "eu-commission-en",
       "state": "ok",
       "count": 10,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:49:41.161065Z"
+      "last_success_at": "2026-11-10T20:50:24.422774Z"
     },
     {
       "id": "eu-council-en",
       "state": "ok",
       "count": 20,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:49:40.523588Z"
+      "last_success_at": "2026-11-10T20:50:23.632700Z"
     },
     {
       "id": "ndr-sh",
