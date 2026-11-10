@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "updated_at": null,
+  "collection_days": 365,
+  "dedup_window_days": 180,
+  "first_observed_date": null,
+  "days": {},
+  "notice": "Not yet collected: source-attributed RSS URL hashes first observed by this collector per UTC day (NOT event dates, unique real-world events, popularity, or election results). No fabricated historical data.",
+  "observed_unique_title_count_in_retained_period": 0,
+  "last_run_new_titles": 0,
+  "last_run_stale_skipped": 0
+}
