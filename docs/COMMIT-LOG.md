@@ -3,9 +3,40 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **318**
+Anzahl dokumentierter Commits: **321**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T22:07:39Z · `9d4b17cd493d`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/9d4b17cd493d0fb1573673da7c6bf608f7ae39e0)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-10T23:07:37+01:00 · `0b7de9f3d5a7`
+
+**Commit:** test(browser): verify NZ election parties, official registry links, 51 feeds and RSS health dashboard
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/0b7de9f3d5a727b98c1d1d8f11ec4a3a9774cd06)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `tests/smoke_ui.py` |
+
+## 2026-11-10T22:07:30Z · `af66ded32cca`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/af66ded32ccaed786007e0f11dfcfafcfcb30279)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T23:07:21+01:00 · `32080d7407a9`
 
