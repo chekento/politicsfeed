@@ -250,3 +250,20 @@
   .priority-settings{padding:12px}
   .priority-weights,.priority-picks{padding:12px}
 }
+
+
+/* v0.1.8 topic pulse: explainable headline categories ordered by chosen mode. */
+.topic-overview{margin:18px 0 23px;border:1px solid #335767;border-radius:16px;padding:18px;background:radial-gradient(ellipse at 95% -10%,#1d676948,transparent 55%),linear-gradient(140deg,#112e40,#0a1e30)}
+.topic-overview h2{font-size:18px;color:#e6fff5;margin:8px 0 6px;letter-spacing:-.02em}
+.topic-overview-description{font-size:11px;color:#abc4d0;line-height:1.6;margin:0 0 14px}
+.topic-overview-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.topic-overview-item{padding:13px;border:1px solid #385b68;background:#112d3e;border-radius:12px;min-width:0;display:flex;flex-direction:column;gap:7px}
+.topic-overview-name{font-size:12px;font-weight:770;color:#defaf3}
+.topic-overview-count{font-size:19px;line-height:1.1;font-variant-numeric:tabular-nums;color:#86f6dc}
+.topic-overview-score{font-size:10px;color:#c3d9e2}
+.topic-overview-link{font-size:11px;line-height:1.5;text-decoration:none;color:#b7dded;overflow-wrap:anywhere}
+.topic-overview-link:hover{text-decoration:underline;color:#8affdb}
+.topic-overview-date{font-size:10px;color:#8baaba;margin-top:auto}
+.topic-overview-note{font-size:10px;line-height:1.5;color:#97b8c5;margin:13px 0 0}
+@media(max-width:950px){.topic-overview-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:550px){.topic-overview{padding:13px}.topic-overview-grid{grid-template-columns:1fr}}
