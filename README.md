@@ -1,12 +1,22 @@
 # PoliticsFeed — Global Political Intelligence
 
-**Current private release: v0.1.9-alpha (2026-11-11)**
+**Current private release: v0.1.10-alpha (2026-11-11)**
 
-[Meine YouTube-Shortcuts](docs/YOUTUBE-SHORTCUTS.md) · [News-Prioritäten](docs/PRIORITY.md) · [Quellenzuverlässigkeit](docs/RELIABILITY.md) · [YouTube-/Wikipedia-Quellen](docs/MEDIA.md) · [Globaler Parteienkatalog](docs/PARTIES.md) · [195-Länder-Erfassungsstand](docs/PARTY-COVERAGE.md) · [Nachrichten-Geografie & Quellengruppen](docs/SIGNALS.md) · [Erklärbare News-/Wahlanalytik](docs/ANALYTICS.md) · [Fortschritt & TODO mit Prozenten](docs/STATUS.md) · [Versions-Changelog](CHANGELOG.md) · [Vollständiges Commit-Protokoll](docs/COMMIT-LOG.md) · [Offene Karten-/Geodatenlizenzen](docs/MAPS.md) · [Rechtliche Freigabeliste](docs/COMPLIANCE.md) · [Roadmap](docs/ROADMAP.md)
+[Historische Nachrichten-Zeitreihe](docs/NEWS-HISTORY.md) · [Meine YouTube-Shortcuts](docs/YOUTUBE-SHORTCUTS.md) · [News-Prioritäten](docs/PRIORITY.md) · [Quellenzuverlässigkeit](docs/RELIABILITY.md) · [YouTube-/Wikipedia-Quellen](docs/MEDIA.md) · [Globaler Parteienkatalog](docs/PARTIES.md) · [195-Länder-Erfassungsstand](docs/PARTY-COVERAGE.md) · [Nachrichten-Geografie & Quellengruppen](docs/SIGNALS.md) · [Erklärbare News-/Wahlanalytik](docs/ANALYTICS.md) · [Fortschritt & TODO mit Prozenten](docs/STATUS.md) · [Versions-Changelog](CHANGELOG.md) · [Vollständiges Commit-Protokoll](docs/COMMIT-LOG.md) · [Offene Karten-/Geodatenlizenzen](docs/MAPS.md) · [Rechtliche Freigabeliste](docs/COMPLIANCE.md) · [Roadmap](docs/ROADMAP.md)
 
 ![PoliticsFeed App-Icon](assets/icon.svg)
 
 **Die GitHub-Startseite enthält dauerhaft die Links zu allen Versionen und jedem dokumentierten Änderungs-Commit.** Der genaue technische Änderungsverlauf wird nach Code-Pushes automatisch erzeugt. Die Versionshinweise werden für jedes Release zusätzlich im CHANGELOG.md geführt.
+
+### v0.1.10 – KI/Arbeitsmarkt und historischer Nachrichten-Eingangsverlauf
+
+- **KI & Arbeitsmarkt Deutschland** ist jetzt die dritte vordefinierte YouTube-Suche (Jobs, Beschäftigung, Effekte von Künstlicher Intelligenz in Deutschland). Die alte Stormarn-Vorlage wird nur ersetzt, wenn sie unverändert gespeichert war; selbst bearbeitete Shortcuts bleiben erhalten. 10 % ist weiterhin nur eine illustrative Vorlage.
+- **Neue RSS-Historie:** Tagesaggregierte, 365 Tage lang aufbewahrte Anzahl erstmals gesehener RSS-Link-Hashes. Innerhalb von 180 Tagen wird derselbe Hash nicht mehrfach gezählt; Cache-Altmeldungen sind ausgeschlossen.
+- **Neue historische Diagrammansicht** im Newsroom: bis zu 14 tatsächlich protokollierte Erfassungstage, Länderbezug der Publisher und zugängliche Datentabelle. Der Tag der ersten Erfassung ist weder Nachrichtenveröffentlichungs- noch Ereignisdatum.
+- **Erster echter gespeicherter Datentag:** 10. November 2026 UTC mit 814 erstmals beobachteten URLs. Kein zurückgerechnetes Mehrjahresarchiv und keine Zahl bestätigter Ereignisse.
+- **Qualität:** Offline-Python-Tests für Deduplizierung, 365-/180-Tage-Grenzen, fehlende Quellen, Themenbegriffe und Zeitpunkt sowie echte Desktop-/Smartphone-Browsertests.
+
+Details: [News-Historie](docs/NEWS-HISTORY.md) · [YouTube-Shortcuts](docs/YOUTUBE-SHORTCUTS.md) · [vollständiges Changelog](CHANGELOG.md).
 
 ### v0.1.9 – Eigene YouTube-Suchshortcuts im Untertab
 
