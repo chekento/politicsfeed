@@ -10,6 +10,8 @@
   <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
   <title>PoliticsFeed · Global Political Intelligence</title>
+  <script src="maps.js" defer></script>
+  <script src="charts.js" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body>
@@ -27,18 +29,18 @@
         <button type="button" data-view="sources" class="nav-link"><span>☷</span> Source Registry</button>
         <button type="button" data-view="settings" class="nav-link"><span>⚙</span> Privacy & Settings</button>
       </nav>
-      <div class="sidebar-bottom"><span class="state-dot"></span> <span>v0.1.0-alpha · SOURCE-FIRST</span><p>Private Entwicklervorschau. Kein amtlicher Wahl-Ergebnisdienst.</p></div>
+      <div class="sidebar-bottom"><span class="state-dot"></span> <span>v0.1.1-alpha · SOURCE-FIRST</span><p>Private Entwicklervorschau. Kein amtlicher Wahl-Ergebnisdienst.</p></div>
     </aside>
     <div class="workspace">
       <header class="topbar">
         <div class="topbar-left"><button id="menu" class="mobile-menu" aria-label="Menü öffnen" aria-controls="nav" aria-expanded="false">☰</button><span class="breadcrumb">POLITICSFEED <span>/</span> <span id="crumb">NEWSROOM</span></span></div>
-        <div class="topbar-right"><span id="sync" class="sync-pill" role="status">Keine Live-Verbindung</span><span class="build">BUILD 0.1.0</span></div>
+        <div class="topbar-right"><span id="sync" class="sync-pill" role="status">Keine Live-Verbindung</span><span class="build">BUILD 0.1.1</span></div>
       </header>
       <main id="content" tabindex="-1">
         <noscript><p>PoliticsFeed benötigt JavaScript, um lokale JSON-Daten und Einstellungen darzustellen. Nachrichtenquellen können direkt über die Websites von Bundestag, Bundesregierung, Tagesschau und UN News abgerufen werden.</p></noscript>
-        <div id="view" aria-live="polite"><div class="empty">PoliticsFeed wird initialisiert …</div></div>
+        <div id="view" aria-live="polite"><section class="splash" role="status" aria-label="PoliticsFeed startet"><div class="splash-bg" aria-hidden="true"></div><div class="splash-content"><div class="splash-logo-frame"><img src="assets/icon.svg" width="100" height="100" alt="PoliticsFeed Logo"></div><div class="eyebrow">GLOBAL POLITICAL INTELLIGENCE</div><h1 class="splash-title">Politics<span>Feed</span></h1><p>PoliticsFeed initialisiert den quellenbasierten Newsroom.</p><div class="splash-track" aria-hidden="true"><span></span></div><small>PRIVACY FIRST · SOURCE VERIFIED · v0.1.1-alpha</small></div></section></div>
       </main>
-      <footer class="footer"><span>PoliticsFeed · Quellen zuerst · Keine Werbung · Kein Tracking</span><span><a href="docs/COMPLIANCE.md" target="_blank" rel="noopener noreferrer">Compliance-Dokument</a> · <a href="https://github.com/chekento/politicsfeed" target="_blank" rel="noopener noreferrer">GitHub</a></span></footer>
+      <footer class="footer"><span>PoliticsFeed · Quellen zuerst · Keine Werbung · Kein Tracking</span><span><a href="docs/STATUS.md" target="_blank" rel="noopener noreferrer">Fortschritt</a> · <a href="CHANGELOG.md" target="_blank" rel="noopener noreferrer">Changelog</a> · <a href="docs/COMMIT-LOG.md" target="_blank" rel="noopener noreferrer">Commit-Protokoll</a> · <a href="docs/COMPLIANCE.md" target="_blank" rel="noopener noreferrer">Compliance</a> · <a href="https://github.com/chekento/politicsfeed" target="_blank" rel="noopener noreferrer">GitHub</a></span></footer>
     </div>
   </div>
 </body>
