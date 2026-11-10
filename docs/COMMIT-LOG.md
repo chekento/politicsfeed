@@ -3,9 +3,39 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **282**
+Anzahl dokumentierter Commits: **285**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T22:55:01+01:00 · `3fa74058a694`
+
+**Commit:** chore(app): mark new international wiki/party experience as v0.1.6-alpha
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/3fa74058a69466a7a96e61fc3ca8f8f18c909be9)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `index.html` |
+
+## 2026-11-10T22:54:58+01:00 · `ad370e0f566d`
+
+**Commit:** docs(home): promote worldwide party source and multilingual Wikimedia v0.1.6 milestones
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/ad370e0f566d571e326655794264959358316881)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `README.md` |
+
+## 2026-11-10T21:54:45Z · `cd707211a9c8`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/cd707211a9c8446f39a63e72bd47655c4525c0a2)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T22:54:38+01:00 · `ac0932db1e8d`
 
