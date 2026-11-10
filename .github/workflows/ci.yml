@@ -27,6 +27,7 @@ jobs:
           node --check maps.js
           node --check parties.js
           node --check media.js
+          node --check ranking.js
       - name: Regenerate derived party-coverage data for deterministic validation
         run: python scripts/party_catalog.py report
       - name: JSON and country registry
@@ -67,6 +68,8 @@ jobs:
           NODE
       - name: Election and newsroom analytics regression tests
         run: node tests/test_charts.cjs
+      - name: Explainable chronological, general and personal priority sorting
+        run: node tests/test_ranking.cjs
       - name: Worldwide party search integrity and no fabricated social accounts
         run: node tests/test_parties.cjs
       - name: Worldwide country and party evidence validation
@@ -108,6 +111,8 @@ jobs:
           test -s charts.js
           test -s parties.js
           test -s media.js
+          test -s ranking.js
+          test -s tests/test_ranking.cjs
           test -s data/wikipedia-links.json
           test -s data/wiki-link-health.json
           test -s config/party-registers.json
