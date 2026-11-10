@@ -1,12 +1,23 @@
 # PoliticsFeed — Global Political Intelligence
 
-**Current private release: v0.1.1-alpha (2026-11-10)**
+**Current private release: v0.1.2-alpha (2026-11-10)**
 
-[Fortschritt & TODO mit Prozenten](docs/STATUS.md) · [Versions-Changelog](CHANGELOG.md) · [Vollständiges Commit-Protokoll](docs/COMMIT-LOG.md) · [Offene Karten-/Geodatenlizenzen](docs/MAPS.md) · [Rechtliche Freigabeliste](docs/COMPLIANCE.md) · [Roadmap](docs/ROADMAP.md)
+[Erklärbare News-/Wahlanalytik](docs/ANALYTICS.md) · [Fortschritt & TODO mit Prozenten](docs/STATUS.md) · [Versions-Changelog](CHANGELOG.md) · [Vollständiges Commit-Protokoll](docs/COMMIT-LOG.md) · [Offene Karten-/Geodatenlizenzen](docs/MAPS.md) · [Rechtliche Freigabeliste](docs/COMPLIANCE.md) · [Roadmap](docs/ROADMAP.md)
 
 ![PoliticsFeed App-Icon](assets/icon.svg)
 
 **Die GitHub-Startseite enthält dauerhaft die Links zu allen Versionen und jedem dokumentierten Änderungs-Commit.** Der genaue technische Änderungsverlauf wird nach Code-Pushes automatisch erzeugt. Die Versionshinweise werden für jedes Release zusätzlich im CHANGELOG.md geführt.
+
+### v0.1.2 monitoring and analytics
+
+- **48 registrierte RSS-Quelleneinträge, 35 aktiviert**: inklusive aller 16 deutschen Bundesländer als regionale Quellen sowie EU-Primärquellen; NDR/BBC-Kandidaten aus Lizenzgründen zunächst deaktiviert.
+- **Zweistufige ausfallsichere Abfragen**: parallele Erstversuche, transiente Fehler am Ende erneut; HTTP 403 und 429 werden respektiert; fehlerhafte Quellen blockieren keine anderen.
+- **Aktueller geprüfter Snapshot**: 805 Titel, 33 erfolgreiche von 35 aktivierten Feeds, 2 ausgefallene Schleswig-Holstein-Feeds; Quellen- und Wiederholungsstatus sind sichtbar.
+- **Wahl-Nachrichtenradar**: länderbezogene Stichworttreffer, Quellen-, Themen- und Zeitdiagramme; keine fiktiven Stimmen oder Hochrechnungen.
+- **Mobile optimiert**: Grafiken nutzen bei geringer Bildschirmbreite besser lesbare Balkenlisten.
+- **Original-Screenshots**: die [Browser-Visual-QA](https://github.com/chekento/politicsfeed/actions/workflows/visual.yml) prüft die echte Oberfläche am Desktop und Smartphone und speichert Screenshots im Workflow-Artefakt. Die vorherigen Designillustrationen sind keine Screenshots aus der App.
+
+**Bisher nicht enthalten:** kommunale RSS-Vollständigkeit, valide globale Wahlresultate, 195 Länder mit eigenen Quellen, echte Android-Gerätetests und rechtliche Publikationsfreigabe.
 
 ### v0.1.1 visual modules
 - **Newsroom-Diagramme:** echte Publisher-Feed-Titel und Datumsverteilung aus lokalen RSS-Daten; keine fiktiven Wahlwerte.
@@ -27,17 +38,17 @@ A source-first, no-news-API political news PWA with a 195-state country selector
 
 ## Run locally
 
-1. \`python3 scripts/refresh.py\` to attempt collecting headlines from a curated list of public RSS/Atom feeds.
-2. \`python3 -m http.server 8000\`; open \`http://localhost:8000\`.
-3. \`python3 -m unittest discover -s tests -v\` to run the ingestion tests.
+1. `python3 scripts/refresh.py` to attempt collecting headlines from a curated list of public RSS/Atom feeds.
+2. `python3 -m http.server 8000`; open `http://localhost:8000`.
+3. `python3 -m unittest discover -s tests -v` to run the ingestion tests.
 
-The static PWA reads \`data/news.json\` and never makes client requests to news publishers. Research search links open an external search engine **only on explicit user click**. Scheduled refreshing is defined in \`.github/workflows/refresh.yml\`, but is not guaranteed to run until Actions is enabled.
+The static PWA reads `data/news.json` and never makes client requests to news publishers. Research search links open an external search engine **only on explicit user click**. Scheduled refreshing is defined in `.github/workflows/refresh.yml`, but is not guaranteed to run until Actions is enabled.
 
 ## Security, ethics and release gate
 
 No external JavaScript, cookies, trackers, remote fonts, embedded ads, accounts or political-opinion inference. All linked headlines stay with source attribution and original URLs. Date and fetch status are visible. No headlines or election numbers are fabricated.
 
-**IMPORTANT**: The v0.1.0-alpha repository build is not a legally certified public release. Before public launch, supply a complete §5 DDG / §18 MStV imprint if applicable, controller-specific GDPR disclosures, review each source's terms and syndication rights, confirm hosting and processing details, and complete an editorial/legal review. See \`docs/COMPLIANCE.md\`. Do not mistake RSS headlines for verified facts or research shortcuts for ingested coverage.
+**IMPORTANT**: The v0.1.0-alpha repository build is not a legally certified public release. Before public launch, supply a complete §5 DDG / §18 MStV imprint if applicable, controller-specific GDPR disclosures, review each source's terms and syndication rights, confirm hosting and processing details, and complete an editorial/legal review. See `docs/COMPLIANCE.md`. Do not mistake RSS headlines for verified facts or research shortcuts for ingested coverage.
 
 ## Status
 
