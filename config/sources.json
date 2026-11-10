@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "policy": "Title/link metadata only. Official RSS, rights review per source before public launch. Disabled sources are discovery candidates, not activated subscriptions; no paid news APIs. New Zealand Crown-ministerial official RSS items are attributed. RNZ candidate is not auto-enabled until reuse rights assessed. UN Geneva publishes explicit public RSS headlines in its own RSS directory; only metadata/links ingested.",
+  "policy": "Title/link metadata only. Official RSS, rights review per source before public launch. Disabled sources are discovery candidates, not activated subscriptions; no paid news APIs. New Zealand Crown-ministerial official RSS items are attributed. RNZ candidate is not auto-enabled until reuse rights assessed. UN Geneva publishes explicit public RSS headlines in its own RSS directory; only metadata/links ingested. Two NZ Beehive government feeds have been temporarily disabled after observed HTTP 403 from automated hosting; access restrictions are respected. No circumventing disabled endpoints.",
   "sources": [
     {
       "id": "bt-topics",
@@ -633,11 +633,11 @@
       "country": "NZ",
       "url": "https://www.beehive.govt.nz/releases/feed",
       "site": "beehive.govt.nz",
-      "enabled": true,
-      "rights_status": "crown_copyright_accurate_attribution",
+      "enabled": false,
+      "rights_status": "public_feed_documented_but_automated_access_http403_paused",
       "evidence": "https://www.beehive.govt.nz/feeds",
       "licence_url": "https://www.beehive.govt.nz/copyright",
-      "usage_note": "Only titles and publisher URLs. Crown content may be reproduced accurately with attribution; exclude third-party material, images and official logos."
+      "usage_note": "Only titles and publisher URLs. Crown content may be reproduced accurately with attribution; exclude third-party material, images and official logos. OBSERVED: HTTP 403 in GitHub Actions refresh 2026-11-10 22:26 UTC. Paused to respect publisher access controls; do not bypass. Retain feed as reference and reassess official syndication policy/other accessible approved channels."
     },
     {
       "id": "nz-beehive-localgov",
@@ -647,11 +647,11 @@
       "country": "NZ",
       "url": "https://www.beehive.govt.nz/taxonomy/term/6727/feed",
       "site": "beehive.govt.nz",
-      "enabled": true,
-      "rights_status": "crown_copyright_accurate_attribution",
+      "enabled": false,
+      "rights_status": "public_feed_documented_but_automated_access_http403_paused",
       "evidence": "https://www.beehive.govt.nz/feeds",
       "licence_url": "https://www.beehive.govt.nz/copyright",
-      "usage_note": "Official local-government portfolio RSS; original publisher attribution only."
+      "usage_note": "Official local-government portfolio RSS; original publisher attribution only. OBSERVED: HTTP 403 in GitHub Actions refresh 2026-11-10 22:26 UTC. Paused to respect publisher access controls; do not bypass. Retain feed as reference and reassess official syndication policy/other accessible approved channels."
     },
     {
       "id": "nz-rnz-political",
