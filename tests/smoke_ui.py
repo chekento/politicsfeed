@@ -68,11 +68,16 @@ try:
             assert canada.locator(".party-media-links a").count()>=2,"Missing multilingual English/German Wikipedia articles"
             page.locator('select[aria-label="Land des Parteienkatalogs"]').select_option("AU")
             assert page.locator(".party-entry").count()==16,"Missing Australian electoral-party candidates"
+            page.locator('select[aria-label="Land des Parteienkatalogs"]').select_option("NZ")
+            assert page.locator(".party-entry").count()==17,"Missing the 17 documented 2026 New Zealand election party list entries"
+            assert page.locator(".registry-panel a").count()==1,"Official NZ Electoral Commission register must be visible"
             page.locator('select[aria-label="Land des Parteienkatalogs"]').select_option("FR")
             assert page.locator(".party-entry").count()==0,"Countries without reviewed party inventory must not fabricate entries"
             assert "noch keine Parteieinträge" in page.locator("#view").inner_text()
             go("sources")
-            assert page.locator(".source-row").count() >= 35
+            assert page.locator(".source-row").count() >= 51,"New Zealand official RSS and disabled RNZ candidate must be visible"
+            assert page.locator(".reliability-panel").count()==1,"Missing RSS reliability dashboard"
+            assert "Verlässlichkeit" in page.locator(".reliability-panel").inner_text()
             page.screenshot(path=str(OUT/(device+"-sources.png")),full_page=True)
             w=page.evaluate("({scroll:document.documentElement.scrollWidth,view:innerWidth})")
             assert w["scroll"] <= w["view"] + 2, "Horizontal viewport overflow: "+str(w)
