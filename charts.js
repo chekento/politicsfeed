@@ -6,7 +6,7 @@
 (function(){
  const SVG="http://www.w3.org/2000/svg";
  const RULES=[
-   {id:"election",name:"Wahlen",terms:["wahl","wahlen","wahlkampf","wahlergebnis","votum","election","electoral","elections","ballot","polling","elección","elecciones","élection","élections","elezioni","elezione","eleição","eleições"]},
+   {id:"election",name:"Wahlen",terms:["wahl","wahlen","wahlkampf","wahlergebnis","landtagswahl","bundestagswahl","europawahl","kommunalwahl","bürgermeisterwahl","parlamentswahl","kreiswahl","gemeinderatswahl","präsidentschaftswahl","präsidentenwahl","stichwahl","votum","election","electoral","elections","ballot","polling","elección","elecciones","élection","élections","elezioni","elezione","eleição","eleições"]},
    {id:"parliament",name:"Parlament & Recht",terms:["parlament","parliament","bundestag","landtag","bundesrat","legislation","legislative","gesetzentwurf","gesetz","gesetze","verordnung","bill","lawmaker","congreso","parlamento","assemblée"]},
    {id:"economy",name:"Haushalt & Wirtschaft",terms:["haushalt","budget","steuer","steuern","tax","taxes","wirtschaft","economy","economic","inflation","finanzminister","finances","presupuesto","economía"]},
    {id:"foreign",name:"Außenpolitik",terms:["außenpolitik","diplomatie","diplomacy","diplomatic","foreign","nato","united nations","vereinte nationen","sanction","sanktion","geopolitik","international","diplomacia"]},
