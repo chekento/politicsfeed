@@ -1,5 +1,37 @@
 # Changelog
 
+## v0.1.6-alpha — 2026-11-10
+
+**Private engineering preview — expanding source-attributed international party data and multilingual encyclopaedia research. Not publicly deployed or legally cleared.**
+
+### Added — primary-source parties and international register leads
+- Added 14 names currently listed under *Registered Political Parties* on the public Elections Canada federal registry. Each record contains official source URL, country CA, source type, date, and a due-for-review flag; no claim of exhaustive Canadian provinces, historical changes or perpetual status.
+- Added 16 federal-level Australian Electoral Commission register entries, including selected registered state/territory party branches. All registered names have individual party records, country and jurisdiction; neither the full Australian register nor state/local coverage is claimed.
+- Initial data now covers **62 sourced names in 3 countries (DE 32, CA 14, AU 16)**. Another **192 countries remain unresearched** in the actual party catalogue; 195-country selection remains available.
+- Added six official primary-source entrypoints (`config/party-registers.json`) for DE, CA, AU, GB, SE and IN, with important distinctions between document collections, party registration, election participation and geographic eligibility. UK/Sweden/India have source links but no imported party records yet.
+
+### Added — multilingual Wikipedia article connections
+- Added 9 checked direct encyclopaedia article links (English, German, French) for Canadian and Australian party records. There are now **27 individual article URLs for 23 distinct parties**. Article identity checks are separate from primary-source political status.
+- The UI now lists every available verified Wikipedia language for a party and offers an explicit fallback *search*, with user-selectable DE/EN/FR/ES/IT search language. No nonexistent direct Wikipedia article URLs are generated.
+- Linked countries' official party registers appear directly in the party browser, including a meaningful empty-source state for countries without a catalog.
+
+### Added — robust future article-link health checks
+- Created `scripts/wiki_link_audit.py`, offline validation, robots-aware bounded live HTML reachability checks, URL/redirect allowlist and rate-limit/403 safeguards. No use of Wikipedia APIs, no complete article copying, no proxy/captcha circumvention.
+- Created `.github/workflows/wiki-audit.yml` for **weekly Monday 05:17 UTC** technical link review, with a separate `data/wiki-link-health.json` health report. The initial file explicitly records **no live auto-audit yet**.
+- The Wikipedia identity registry is never automatically changed by the probe; transient network failures cannot silently turn Wikipedia identity evidence into 'not a party'.
+- Added regression tests for robots exclusion, broken URLs, rate-limits and multilingual identity, plus desktop/mobile browser checks of Canadian/Australian filters.
+
+### Engineering and QA
+- Updated browser component versions, test coverage, party coverage regeneration in CI (prevents transient failures when the automatic party audit commits source plans later).
+- Preserved direct original URLs and transparent source licensing/provenance. No monetized news APIs, external scripts or user-profile tracking added.
+
+### Still outstanding
+- Actually run/inspect the first scheduled link-health probe; no verified real-time status is yet claimed.
+- Full international current/historical party lists; actual social accounts, metadata rights review, country and municipality coverage.
+- Real Android device review, operator-specific GDPR/AI Act/public hosting and external-platform terms checks.
+
+---
+
 ## v0.1.5-alpha — 2026-11-10
 
 **Private development release: modular voluntary YouTube searches and checked Wikipedia article links for the party registry.**
