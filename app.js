@@ -1,5 +1,5 @@
 "use strict";
-/* PoliticsFeed v0.1.0-alpha: no telemetry, remote scripts, AI output or direct publisher fetches. */
+/* PoliticsFeed v0.1.1-alpha: no telemetry, remote scripts, AI output or direct publisher fetches. */
 const ISO = "AD AE AF AG AL AM AO AR AT AU AZ BA BB BD BE BF BG BH BI BJ BN BO BR BS BT BW BY BZ CA CD CF CG CH CI CL CM CN CO CR CU CV CY CZ DE DJ DK DM DO DZ EC EE EG ER ES ET FI FJ FM FR GA GB GD GE GH GM GN GQ GR GT GW GY HN HR HT HU ID IE IL IN IQ IR IS IT JM JO JP KE KG KH KI KM KN KP KR KW KZ LA LB LC LI LK LR LS LT LU LV LY MA MC MD ME MG MH MK ML MM MN MR MT MU MV MW MX MY MZ NA NE NG NI NL NO NP NR NZ OM PA PE PG PH PK PL PS PT PW PY QA RO RS RU RW SA SB SC SD SE SG SI SK SL SM SN SO SR SS ST SV SY SZ TD TG TH TJ TL TM TN TO TR TT TV TZ UA UG US UY UZ VA VC VE VN VU WS YE ZA ZM ZW".split(" ");
 const REGIONS = [
   ["DE","Bundespolitik","Deutschland"],
@@ -118,6 +118,8 @@ function articleItem(a){
 function newsroom(){
   const h=hero("GLOBAL NEWS INTELLIGENCE","PoliticsFeed · Newsroom","Politische Schlagzeilen aus kuratierten, öffentlich angebotenen RSS-Feeds. Quellen und Abrufzeiten bleiben sichtbar. Keine Artikelvolltexte, keine synthetischen Nachrichten und keine vermeintlichen Live-Wahlergebnisse.");
   const actions=E("div","hero-actions");append(actions,B("Quellen verwalten",()=>changeView("sources"),"btn primary"),B("Deutsche Lokalpolitik",()=>changeView("germany"),"btn outline"));h.append(actions);view.append(h,topStats(),filters());
+  view.append(headline("Nachrichtenstatistik","Nur belegte RSS-Metadaten · keine Wahlwerte"));
+  if(window.PoliticsCharts)view.append(window.PoliticsCharts.render(visibleNews()));
   view.append(headline("Quellenmeldungen","Snapshot · "+(news.last_success_at?time(news.last_success_at):"noch kein Abruf")));
   if(news.status!=="ok")view.append(E("div","warning",news.status==="not_yet_fetched"?"Noch keine Daten geladen: Der Feed-Workflow muss zunächst ausgeführt werden.":"Quellenwarnung: "+news.errors.length+" Feed(s) fehlgeschlagen. Aktuelle Ergebnisse dürfen nicht aus fehlenden Daten abgeleitet werden."));
   const items=visibleNews();
@@ -130,7 +132,9 @@ function newsroom(){
   view.append(createResearch((state.country==="ALL"?"Politik aktuell":countryName(state.country)+" Politik aktuell")+(state.search?" "+state.search:"")));
 }
 function world(){
-  view.append(hero("GLOBAL RESEARCH","World Political Atlas","195 Staaten nach der UN-bezogenen Zählung. Auswahl und Stichwortrecherche sind funktionsfähig; umfassende nationale Parteienregister, Parlamente und Wahlstatistiken sind Ausbauziele und werden nicht vorgetäuscht."),topStats());
+  view.append(hero("GLOBAL RESEARCH","World Political Atlas","195 Staaten nach der UN-bezogenen Zählung. Die Open-Data-Karte zeigt generalisierte Länderflächen, während das Länderregister alle Staaten umfasst. Umfangreiche nationale Parteienregister und Wahlstatistiken bleiben Ausbauziele."),topStats());
+  const wm=E("section","geo-host");view.append(wm);
+  if(window.PoliticsMaps)window.PoliticsMaps.mount(wm,{mode:"world",codes:ISO,selected:state.country,onSelect:code=>{state.country=code;state.region="DE";persist();changeView("news")}});
   const p=E("div","panel");append(p,E("h3","","Land auswählen"),info("Wähle ein Land für Nachrichtenfilter und externe Quellenrecherche. Nachrichten werden einem Land nur zugeordnet, wenn die registrierte Quelle dies ausdrücklich definiert."));
   const form=E("form","toolbar");const inp=E("input","search-field");inp.type="search";inp.placeholder="Staat suchen …";inp.value=state.worldSearch;
   inp.setAttribute("aria-label","Land im Katalog suchen");
@@ -149,6 +153,8 @@ function world(){
 function germany(){
   view.append(hero("GERMANY · HYPERLOCAL PILOT","Von Berlin bis vor die Haustür","Das Datenmodell trennt Bundesländer, Kreise, Gemeinden und Wahlbezirke. Der erste Gebietspfad führt nach Schleswig-Holstein, Stormarn und Ahrensburg. Nicht verfügbare kommunale Live-Daten werden ausdrücklich als solche ausgewiesen."));
   const stats=E("div","stats");append(stats,stat("Bundesländer","16","Alle auswählbar"),stat("Pilotregion","Schleswig-Holstein","Offizielle Quellen + RSS"),stat("Kreis","Stormarn","Behördenverknüpfung"),stat("Gemeinde","Ahrensburg","Lokale Gremien-Recherche"));view.append(stats);
+  const gm=E("section","geo-host");view.append(gm);
+  if(window.PoliticsMaps)window.PoliticsMaps.mount(gm,{mode:"germany",selected:state.land,onSelect:land=>{if(STATES.includes(land)){state.land=land;persist();render()}}});
   const split=E("div","split");const left=E("div","panel");append(left,E("h3","","Gebietstiefe"),info("Bundesland auswählen (v0.1 unterstützt den Datenpfad Schleswig-Holstein, alle weiteren Bundesländer folgen)."));
   const select=E("select","field");select.setAttribute("aria-label","Bundesland");for(const name of STATES)select.append(new Option(name,name));select.value=state.land;select.addEventListener("change",()=>{state.land=select.value;persist();render()});left.append(select);
   if(state.land==="Schleswig-Holstein"){
