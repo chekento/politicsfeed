@@ -1,5 +1,5 @@
 "use strict";
-/* PoliticsFeed v0.1.9-alpha: no telemetry, remote scripts, AI output or direct publisher fetches. */
+/* PoliticsFeed v0.1.10-alpha: no telemetry, remote scripts, AI output or direct publisher fetches. */
 const ISO = "AD AE AF AG AL AM AO AR AT AU AZ BA BB BD BE BF BG BH BI BJ BN BO BR BS BT BW BY BZ CA CD CF CG CH CI CL CM CN CO CR CU CV CY CZ DE DJ DK DM DO DZ EC EE EG ER ES ET FI FJ FM FR GA GB GD GE GH GM GN GQ GR GT GW GY HN HR HT HU ID IE IL IN IQ IR IS IT JM JO JP KE KG KH KI KM KN KP KR KW KZ LA LB LC LI LK LR LS LT LU LV LY MA MC MD ME MG MH MK ML MM MN MR MT MU MV MW MX MY MZ NA NE NG NI NL NO NP NR NZ OM PA PE PG PH PK PL PS PT PW PY QA RO RS RU RW SA SB SC SD SE SG SI SK SL SM SN SO SR SS ST SV SY SZ TD TG TH TJ TL TM TN TO TR TT TV TZ UA UG US UY UZ VA VC VE VN VU WS YE ZA ZM ZW".split(" ");
 const REGIONS = [
   ["DE","Bundespolitik","Deutschland"],
@@ -24,6 +24,7 @@ let mediaSearch={terms:[],time_scopes:[]};
 let wikipediaLinks={direct_article_links:[]};
 let wikiLinkHealth={checks:[],checked_at:null};
 let sourceHistory={days:{},source_state:{},updated_at:null};
+let newsHistory={days:{},updated_at:null,first_observed_date:null};
 let partyCoverage={countries_in_scope:195,countries_with_candidate_entries:0,candidate_party_entries:0,reviewed_party_entries:0,country_rows:[]};
 let partyRegisters={registries:[]};
 const state={view:"news",country:"ALL",region:"DE",land:"Schleswig-Holstein",search:"",sourceType:"all",disabledSources:new Set(),watch:[],countryWatch:[],persist:false,worldSearch:"",partySearch:"",partyCountry:"DE",partyFocus:null,priorityMode:"latest",
@@ -355,11 +356,52 @@ function politicalSignalBoard(){
   return panel;
 }
 
+function newsCollectionHistory(){
+  const panel=E("section","news-history-panel");
+  append(panel,E("div","eyebrow","HISTORIE · ERSTE ERFASSUNG VON RSS-LINKS"),
+    E("h2","","Politik-News im Zeitverlauf"));
+  panel.append(info("Anzahl unterschiedlicher RSS-Links, die PoliticsFeed an einem UTC-Tag erstmals beobachtet hat. Keine belegten politischen Ereignisse, keine Veröffentlichungsdaten, keine vollständige Weltberichterstattung. Gleiche Link-IDs werden über 180 Tage nicht erneut gezählt."));
+  const rows=Object.entries(newsHistory.days||{}).sort((a,b)=>a[0].localeCompare(b[0])).slice(-14);
+  if(!rows.length){
+    panel.append(E("p","empty","Noch keine historischen News-Daten gemessen. Der erste neue RSS-Lauf legt den ersten Datentag an; es werden keine Werte rückdatiert."));
+    return panel;
+  }
+  const values=rows.map(([day,rec])=>({
+    day,count:state.country==="ALL"?Number(rec.observed_new_titles||0):Number(rec.new_titles_by_country?.[state.country]||0)
+  }));
+  const max=Math.max(1,...values.map(x=>x.count));
+  const grid=E("div","news-history-graph");
+  for(const row of values){
+    const item=E("div","news-history-day");
+    const bar=E("div","news-history-track");
+    const fill=E("div","news-history-fill");
+    fill.style.height=(100*row.count/max)+"%";
+    bar.append(fill);
+    bar.title=row.day+": "+row.count+" erstmals beobachtete RSS-Links";
+    append(item,E("strong","",row.count),bar,E("span","",row.day.slice(5)));
+    grid.append(item);
+  }
+  panel.append(grid);
+  const details=E("details","chart-data-list");
+  details.append(E("summary","","Zugängliche Historientabelle öffnen"));
+  const tbl=E("table","data-table"),thead=E("thead"),tr=E("tr");
+  append(tr,E("th","","Erfassungsdatum UTC"),E("th","","Erstmals beobachtete Titel"));
+  thead.append(tr);tbl.append(thead);
+  const tbody=E("tbody");
+  for(const item of values){const row=E("tr");append(row,E("td","",item.day),E("td","",item.count));tbody.append(row)}
+  tbl.append(tbody);details.append(tbl);panel.append(details);
+  panel.append(E("p","news-history-disclaimer",
+    "Aktueller Filter: "+(state.country==="ALL"?"alle registrierten Quellländer":countryName(state.country))+
+    ". Die Ländereinteilung beschreibt den registrierten Quellenbereich, NICHT den Ereignisort. Region-, Themen- und persönliche Prioritätsfilter wirken nicht auf die gespeicherte Zeitreihe. Erfasst seit: "+(newsHistory.first_observed_date||"unbekannt")+"."));
+  return panel;
+}
+
 function newsroom(){
   const h=hero("GLOBAL NEWS INTELLIGENCE","PoliticsFeed · Newsroom","Politische Schlagzeilen aus kuratierten, öffentlich angebotenen RSS-Feeds. Quellen und Abrufzeiten bleiben sichtbar. Keine Artikelvolltexte, keine synthetischen Nachrichten und keine vermeintlichen Live-Wahlergebnisse.");
   const actions=E("div","hero-actions");append(actions,B("Wahl-Nachrichtenradar",()=>changeView("elections"),"btn primary"),B("Länderkarte",()=>changeView("world"),"btn outline"),B("Quellenstatus",()=>changeView("sources"),"btn outline"));h.append(actions);view.append(h,topStats(),filters());view.append(countryBrief(),prioritizedTopicOverview(),politicalSignalBoard());
   view.append(headline("Nachrichtenstatistik","Unabhängig von der Prioritätensortierung · nur belegte RSS-Metadaten"));
   if(window.PoliticsCharts)view.append(window.PoliticsCharts.render(visibleNews().filter(a=>!a.stale),{mode:"news"}));
+  view.append(newsCollectionHistory());
   view.append(headline("Quellenmeldungen","Snapshot · "+(news.last_success_at?time(news.last_success_at):"noch kein Abruf")));
   if(news.status!=="ok")view.append(E("div","warning",news.status==="not_yet_fetched"?"Noch keine Daten geladen: Der Feed-Workflow muss zunächst ausgeführt werden.":"Quellenhinweis: "+news.errors.length+" Quelle(n) nicht verfügbar. Andere Quellen laufen weiter; gespeicherte Titel sind mit ALT markiert. Sperren und Rate-Limits werden nicht umgangen."));
   const items=rankedNews(visibleNews());
@@ -826,6 +868,10 @@ async function boot(){
     const result=await fetch("data/source-health-history.json",{cache:"no-store"});
     if(result.ok){const history=await result.json();if(history&&typeof history.days==="object")sourceHistory=history}
   }catch(err){console.warn("Optional RSS source history unavailable:",err)}
+  try{
+    const response=await fetch("data/news-history.json",{cache:"no-store"});
+    if(response.ok){const data=await response.json();if(data&&typeof data.days==="object")newsHistory=data}
+  }catch(err){console.warn("Optional first-observed news history unavailable:",err)}
   const hash=location.hash.replace("#","");
   if(["world","germany","elections","parties","sources","settings"].includes(hash))state.view=hash;
   changeView(state.view);
