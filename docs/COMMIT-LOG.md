@@ -3,9 +3,29 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **129**
+Anzahl dokumentierter Commits: **131**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T21:58:36+01:00 · `ecadc28a284b`
+
+**Commit:** chore(app): set v0.1.3-alpha identity and link transparent geography methodology
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/ecadc28a284b01c1eb6ac8cd7e8b0e81c5da9b2a)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `index.html` |
+
+## 2026-11-10T20:58:12Z · `14790e2f169a`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/14790e2f169ae684b021ebeb8535872b1ec2e3ed)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T21:58:03+01:00 · `3611ec1bfbfd`
 
