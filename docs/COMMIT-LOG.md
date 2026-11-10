@@ -3,9 +3,29 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **193**
+Anzahl dokumentierter Commits: **195**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T22:24:51+01:00 · `5bcfbf8ecd1b`
+
+**Commit:** docs(home): surface v0.1.4 party intelligence, 195-country gaps and sustainable maintenance links
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/5bcfbf8ecd1bfce1ee40e0ecf19dc7f6c946ad75)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `README.md` |
+
+## 2026-11-10T21:24:43Z · `cd5f50f1e39c`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/cd5f50f1e39c59962c3516b62563e58d56ee24fd)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T22:24:36+01:00 · `30e22ba289e6`
 
