@@ -12,6 +12,14 @@ Der Katalog ist Grundlage für Quellenfindung, Nachrichtenrecherche und später 
 - Quellenbeleg pro Eintrag: https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html.
 - Die Unterlagensammlung begründet keine allgemeingültige rechtliche Parteianerkennung, und Kommunalparteien/Wählervereinigungen sind dort nicht vollständig erfasst: https://www.bundeswahlleiterin.de/parteien/unterlagensammlung.html.
 
+## Neuer quellenbasierter Schritt v0.1.7-alpha
+
+Neuseeland erweitert die Startbasis um **17 Namen** aus einer datierten Veröffentlichung der dortigen Wahlkommission zur **Parlamentswahl 2026** (9. Oktober 2026). Primärquelle: https://elections.nz/media-and-news/2026/candidate-and-party-lists-released . Dieser Nachweis ist eine offizielle Wahlparteienliste zum damaligen Stand, **nicht** die Aussage, diese Parteien seien für alle künftigen Wahlen unverändert registriert. Die offizielle Registerseite ist getrennt verlinkt.
+
+Die internationale Datenbasis umfasst damit 79 Kandidateneinträge in vier Ländern (DE 32, CA 14, AU 16, NZ 17); 191 Länder sind noch ohne erfasste Parteidatensätze. Zu jeder Partei erzeugt der Audit eine eigene Quellen-Rechercheaufgabe. Die Zahl der tatsächlich aktivierten RSS-Feeds steigt nur, wenn eine Quelle überprüft und rechtlich zulässig eingebunden wird.
+
+Neu sind außerdem zwei offizielle neuseeländische Regierungs-RSS-Quellen mit eindeutiger Lizenz-/Quellenangabe. Abrufe und Ausfälle werden jetzt in der auf tatsächlich beobachtete Tage begrenzten Quellenhistorie überwacht. Details: [RELIABILITY.md](RELIABILITY.md).
+
 ## Langfristiges Identitäts- und Gültigkeitsmodell
 Jede Partei benötigt stabile ID, Land, geografische Zuständigkeit, Originalname, Abkürzung, Schreibvarianten, Such-Tags, Quellenbeleg, Erfassungsdatum, Prüfintervall, Rechtsstatus separat vom Erfassungsstatus und Gültigkeitsbeginn/-ende, soweit tatsächlich belegt. Namen und Beziehungen müssen später über historische Zeiträume (Gründung, Abspaltung, Fusion, Umbenennung, Auflösung, Regionalverband) versioniert werden. Nicht vorhandene Belege bleiben als unbekannt markiert.
 
