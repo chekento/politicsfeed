@@ -1,0 +1,36 @@
+name: PoliticsFeed · Application checks
+on:
+  push:
+    branches: [main, "release/**"]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: JavaScript syntax
+        run: node --check app.js
+      - name: JSON and country registry
+        run: |
+          python -m json.tool config/sources.json > /dev/null
+          python -m json.tool data/news.json > /dev/null
+          python -m json.tool manifest.webmanifest > /dev/null
+          node -e "const fs=require('fs'); const c=fs.readFileSync('app.js','utf8').match(/const ISO = \"([A-Z ]+)\"\\.split/); if(!c) process.exit(2);const a=c[1].split(' ');if(a.length!==195 || new Set(a).size!==195 || !a.includes('DE')|| !a.includes('VA')|| !a.includes('PS'))process.exit(3);console.log('Country registry: 195 unique codes')"
+      - name: Python tests
+        run: python -m unittest discover -s tests -v
+      - name: Check static critical files
+        run: |
+          test -s index.html
+          test -s styles.css
+          test -s app.js
+          test -s docs/COMPLIANCE.md
+          grep -q "Content-Security-Policy" index.html
