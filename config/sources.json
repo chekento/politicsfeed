@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "policy": "Title/link metadata only. Official RSS, rights review per source before public launch. Disabled sources are discovery candidates, not activated subscriptions; no paid news APIs.",
+  "policy": "Title/link metadata only. Official RSS, rights review per source before public launch. Disabled sources are discovery candidates, not activated subscriptions; no paid news APIs. New Zealand Crown-ministerial official RSS items are attributed. RNZ candidate is not auto-enabled until reuse rights assessed.",
   "sources": [
     {
       "id": "bt-topics",
@@ -620,6 +620,47 @@
       ],
       "rights_status": "permission_required_for_commercial_use",
       "evidence": "https://www.bbc.co.uk/news/10628494"
+    },
+    {
+      "id": "nz-beehive-releases",
+      "name": "New Zealand Government · Beehive releases",
+      "type": "official",
+      "region": "NZ",
+      "country": "NZ",
+      "url": "https://www.beehive.govt.nz/releases/feed",
+      "site": "beehive.govt.nz",
+      "enabled": true,
+      "rights_status": "crown_copyright_accurate_attribution",
+      "evidence": "https://www.beehive.govt.nz/feeds",
+      "licence_url": "https://www.beehive.govt.nz/copyright",
+      "usage_note": "Only titles and publisher URLs. Crown content may be reproduced accurately with attribution; exclude third-party material, images and official logos."
+    },
+    {
+      "id": "nz-beehive-localgov",
+      "name": "New Zealand Government · Local Government portfolio",
+      "type": "official",
+      "region": "NZ",
+      "country": "NZ",
+      "url": "https://www.beehive.govt.nz/taxonomy/term/6727/feed",
+      "site": "beehive.govt.nz",
+      "enabled": true,
+      "rights_status": "crown_copyright_accurate_attribution",
+      "evidence": "https://www.beehive.govt.nz/feeds",
+      "licence_url": "https://www.beehive.govt.nz/copyright",
+      "usage_note": "Official local-government portfolio RSS; original publisher attribution only."
+    },
+    {
+      "id": "nz-rnz-political",
+      "name": "Radio New Zealand · Political headlines",
+      "type": "media",
+      "region": "NZ",
+      "country": "NZ",
+      "url": "https://www.rnz.co.nz/rss/political.xml",
+      "site": "rnz.co.nz",
+      "enabled": false,
+      "rights_status": "rights_review_before_public_release",
+      "evidence": "https://www.rnz.co.nz/rss/political.xml",
+      "usage_note": "Feed exists, title/link syndication and public reproduction rights still to be reviewed; disabled until approved."
     }
   ]
 }
