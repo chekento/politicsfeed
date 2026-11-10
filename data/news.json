@@ -1,8 +1,8 @@
 {
-  "schema": 1,
+  "schema": 2,
   "status": "partial",
-  "last_success_at": "2026-11-10T20:22:39.651289Z",
-  "checked_at": "2026-11-10T20:22:39.651289Z",
+  "last_success_at": "2026-11-10T20:28:27.813413Z",
+  "checked_at": "2026-11-10T20:28:27.813413Z",
   "articles": [
     {
       "id": "4923cafe7214cf1ca57aa53d",
@@ -13,7 +13,8 @@
       "type": "media",
       "country": "DE",
       "region": "SH",
-      "published_at": "2026-11-10T20:16:31Z"
+      "published_at": "2026-11-10T20:16:31Z",
+      "stale": false
     },
     {
       "id": "d248a616cd0ba6cc77f73b91",
@@ -24,7 +25,8 @@
       "type": "media",
       "country": "DE",
       "region": "SH",
-      "published_at": "2026-11-10T20:14:42Z"
+      "published_at": "2026-11-10T20:14:42Z",
+      "stale": false
     },
     {
       "id": "75e4a9984b169992d0c033cf",
@@ -35,7 +37,8 @@
       "type": "media",
       "country": "DE",
       "region": "SH",
-      "published_at": "2026-11-10T20:08:08Z"
+      "published_at": "2026-11-10T20:08:08Z",
+      "stale": false
     },
     {
       "id": "39565582f0dcb4bcc0dc0bf8",
@@ -46,7 +49,8 @@
       "type": "media",
       "country": "DE",
       "region": "SH",
-      "published_at": "2026-11-10T20:06:08Z"
+      "published_at": "2026-11-10T20:06:08Z",
+      "stale": false
     },
     {
       "id": "d45119cb5b3989242af1e63f",
@@ -57,7 +61,8 @@
       "type": "media",
       "country": "DE",
       "region": "SH",
-      "published_at": "2026-11-10T19:12:06Z"
+      "published_at": "2026-11-10T19:12:06Z",
+      "stale": false
     },
     {
       "id": "fcbfbb2fe435b12c8bdb17df",
@@ -68,7 +73,8 @@
       "type": "media",
       "country": "DE",
       "region": "SH",
-      "published_at": "2026-11-10T19:11:08Z"
+      "published_at": "2026-11-10T19:11:08Z",
+      "stale": false
     },
     {
       "id": "0146a69c600fa71e42cc56ac",
@@ -79,7 +85,8 @@
       "type": "media",
       "country": "DE",
       "region": "SH",
-      "published_at": "2026-11-10T18:50:31Z"
+      "published_at": "2026-11-10T18:50:31Z",
+      "stale": false
     },
     {
       "id": "2c06fe9b37ab90d8a980806d",
@@ -90,7 +97,8 @@
       "type": "media",
       "country": "DE",
       "region": "SH",
-      "published_at": "2026-11-10T18:45:46Z"
+      "published_at": "2026-11-10T18:45:46Z",
+      "stale": false
     },
     {
       "id": "87160816da8fe065e410f4a1",
@@ -101,7 +109,8 @@
       "type": "media",
       "country": "DE",
       "region": "SH",
-      "published_at": "2026-11-10T17:05:39Z"
+      "published_at": "2026-11-10T17:05:39Z",
+      "stale": false
     },
     {
       "id": "5110c8b9a8252fac376cb813",
@@ -112,7 +121,8 @@
       "type": "media",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-10T16:51:08Z"
+      "published_at": "2026-11-10T16:51:08Z",
+      "stale": false
     },
     {
       "id": "6572c54d844de6ab8eaa5eba",
@@ -123,7 +133,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-10T15:52:00Z"
+      "published_at": "2026-11-10T15:52:00Z",
+      "stale": false
     },
     {
       "id": "b5876133c790cc137302f291",
@@ -134,7 +145,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-10T15:52:00Z"
+      "published_at": "2026-11-10T15:52:00Z",
+      "stale": false
     },
     {
       "id": "9ab6884d7a4b0c39bf367cd9",
@@ -145,7 +157,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-10T15:52:00Z"
+      "published_at": "2026-11-10T15:52:00Z",
+      "stale": false
     },
     {
       "id": "b39ff0fc0df50285dd1b8039",
@@ -156,7 +169,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-10T15:52:00Z"
+      "published_at": "2026-11-10T15:52:00Z",
+      "stale": false
     },
     {
       "id": "d4d130f5aef8008290265462",
@@ -167,7 +181,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-10T15:52:00Z"
+      "published_at": "2026-11-10T15:52:00Z",
+      "stale": false
     },
     {
       "id": "81c32c0e642c9310c66209d0",
@@ -178,7 +193,8 @@
       "type": "media",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-10T15:51:55Z"
+      "published_at": "2026-11-10T15:51:55Z",
+      "stale": false
     },
     {
       "id": "5303b972c64914d44457b51b",
@@ -189,7 +205,8 @@
       "type": "media",
       "country": "DE",
       "region": "SH",
-      "published_at": "2026-11-10T15:42:18Z"
+      "published_at": "2026-11-10T15:42:18Z",
+      "stale": false
     },
     {
       "id": "f21c46a8a70333e84ba4216d",
@@ -200,7 +217,8 @@
       "type": "media",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-10T14:42:40Z"
+      "published_at": "2026-11-10T14:42:40Z",
+      "stale": false
     },
     {
       "id": "af0b225de9c5b92937fead9c",
@@ -211,7 +229,8 @@
       "type": "media",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-10T14:22:54Z"
+      "published_at": "2026-11-10T14:22:54Z",
+      "stale": false
     },
     {
       "id": "f1a3d03a8f73392b659f84f6",
@@ -222,7 +241,8 @@
       "type": "media",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-10T14:18:25Z"
+      "published_at": "2026-11-10T14:18:25Z",
+      "stale": false
     },
     {
       "id": "35d161d4b3bacae79ae578d6",
@@ -233,7 +253,8 @@
       "type": "media",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-10T14:15:52Z"
+      "published_at": "2026-11-10T14:15:52Z",
+      "stale": false
     },
     {
       "id": "d286bda21489667591e967e1",
@@ -244,7 +265,8 @@
       "type": "media",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-10T14:09:14Z"
+      "published_at": "2026-11-10T14:09:14Z",
+      "stale": false
     },
     {
       "id": "e1fa8313116465481fe04cf8",
@@ -255,7 +277,8 @@
       "type": "media",
       "country": "DE",
       "region": "SH",
-      "published_at": "2026-11-10T14:04:02Z"
+      "published_at": "2026-11-10T14:04:02Z",
+      "stale": false
     },
     {
       "id": "18531d42fb0061b70cd517cc",
@@ -266,7 +289,8 @@
       "type": "media",
       "country": "DE",
       "region": "SH",
-      "published_at": "2026-11-10T13:16:24Z"
+      "published_at": "2026-11-10T13:16:24Z",
+      "stale": false
     },
     {
       "id": "745149e5a60259110737bc62",
@@ -277,7 +301,8 @@
       "type": "media",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-10T12:40:11Z"
+      "published_at": "2026-11-10T12:40:11Z",
+      "stale": false
     },
     {
       "id": "6d1d5f71d0b385104003d24a",
@@ -288,7 +313,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-10T12:38:00Z"
+      "published_at": "2026-11-10T12:38:00Z",
+      "stale": false
     },
     {
       "id": "36c2a14514d26ea07f93b674",
@@ -299,7 +325,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-10T12:38:00Z"
+      "published_at": "2026-11-10T12:38:00Z",
+      "stale": false
     },
     {
       "id": "fad2f30ea6869d719fa32b92",
@@ -310,7 +337,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-10T12:38:00Z"
+      "published_at": "2026-11-10T12:38:00Z",
+      "stale": false
     },
     {
       "id": "04d228ea489956f8e5c3dc44",
@@ -321,7 +349,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-10T12:38:00Z"
+      "published_at": "2026-11-10T12:38:00Z",
+      "stale": false
     },
     {
       "id": "707c4c086e04e7f0a67bd843",
@@ -332,7 +361,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-10T12:38:00Z"
+      "published_at": "2026-11-10T12:38:00Z",
+      "stale": false
     },
     {
       "id": "b0b6c691b8922c6675804e1e",
@@ -343,7 +373,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-10T12:38:00Z"
+      "published_at": "2026-11-10T12:38:00Z",
+      "stale": false
     },
     {
       "id": "8ca57d45bf5c651f57708efb",
@@ -354,7 +385,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-10T12:38:00Z"
+      "published_at": "2026-11-10T12:38:00Z",
+      "stale": false
     },
     {
       "id": "5665d65ca61ec708dac803bd",
@@ -365,7 +397,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-10T12:38:00Z"
+      "published_at": "2026-11-10T12:38:00Z",
+      "stale": false
     },
     {
       "id": "cc3ad6f6bf51b24edee25271",
@@ -376,29 +409,8 @@
       "type": "media",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-10T12:13:48Z"
-    },
-    {
-      "id": "d0c10be203c2cc888dd193cc",
-      "title": "Nearly 64,000 flee Nigeria for Niger where a humanitarian crisis is deepening",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168779",
-      "source_id": "un-world",
-      "source_name": "UN News · Global",
-      "type": "official",
-      "country": "GLOBAL",
-      "region": "GLOBAL",
-      "published_at": "2026-11-10T12:00:00Z"
-    },
-    {
-      "id": "d736d806028c1262b305cf51",
-      "title": "Egypt: Fact-checking site’s entire newsroom jailed as assault on press freedom widens",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168778",
-      "source_id": "un-world",
-      "source_name": "UN News · Global",
-      "type": "official",
-      "country": "GLOBAL",
-      "region": "GLOBAL",
-      "published_at": "2026-11-10T12:00:00Z"
+      "published_at": "2026-11-10T12:13:48Z",
+      "stale": false
     },
     {
       "id": "132c4c5204081e0d58ab74bf",
@@ -409,7 +421,8 @@
       "type": "official",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-10T12:00:00Z"
+      "published_at": "2026-11-10T12:00:00Z",
+      "stale": false
     },
     {
       "id": "d4a5b773f1531b19ebb0f793",
@@ -420,7 +433,8 @@
       "type": "official",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-10T12:00:00Z"
+      "published_at": "2026-11-10T12:00:00Z",
+      "stale": false
     },
     {
       "id": "30c987c3598b990807b28ba6",
@@ -431,18 +445,20 @@
       "type": "official",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-10T12:00:00Z"
+      "published_at": "2026-11-10T12:00:00Z",
+      "stale": false
     },
     {
       "id": "e46d78df8f21c244ed95f896",
-      "title": "Sudan war: First ‘suicide’ drone attacks, now long-range strikes are the norm",
+      "title": "Sudan war: First suicide bombers, now long-range drone strikes are the norm",
       "url": "https://news.un.org/feed/view/en/story/2026/11/1168771",
       "source_id": "un-world",
       "source_name": "UN News · Global",
       "type": "official",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-10T12:00:00Z"
+      "published_at": "2026-11-10T12:00:00Z",
+      "stale": false
     },
     {
       "id": "24a90a69335afe73941e92a7",
@@ -453,7 +469,8 @@
       "type": "official",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-10T12:00:00Z"
+      "published_at": "2026-11-10T12:00:00Z",
+      "stale": false
     },
     {
       "id": "c4c93d77ee4f79c5c9c50e78",
@@ -464,7 +481,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-10T10:58:00Z"
+      "published_at": "2026-11-10T10:58:00Z",
+      "stale": false
     },
     {
       "id": "ad001b15b602efc4d38e9293",
@@ -475,7 +493,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-10T10:58:00Z"
+      "published_at": "2026-11-10T10:58:00Z",
+      "stale": false
     },
     {
       "id": "ec7ce0c3eec1c2813c49500b",
@@ -486,7 +505,8 @@
       "type": "media",
       "country": "DE",
       "region": "SH",
-      "published_at": "2026-11-10T10:51:02Z"
+      "published_at": "2026-11-10T10:51:02Z",
+      "stale": false
     },
     {
       "id": "c1286f9b49db5db918601d08",
@@ -497,7 +517,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-10T10:10:00Z"
+      "published_at": "2026-11-10T10:10:00Z",
+      "stale": false
     },
     {
       "id": "1b3e0407023ec39f0aaf10c0",
@@ -508,7 +529,8 @@
       "type": "media",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-10T08:18:50Z"
+      "published_at": "2026-11-10T08:18:50Z",
+      "stale": false
     },
     {
       "id": "6565fde80e0f537c3ca68021",
@@ -519,7 +541,8 @@
       "type": "media",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-10T08:13:27Z"
+      "published_at": "2026-11-10T08:13:27Z",
+      "stale": false
     },
     {
       "id": "0d3ed05f4fd7f034e215dd97",
@@ -530,7 +553,8 @@
       "type": "media",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-10T07:39:59Z"
+      "published_at": "2026-11-10T07:39:59Z",
+      "stale": false
     },
     {
       "id": "2b57d234bffd9833b1df0d18",
@@ -541,7 +565,8 @@
       "type": "media",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-10T07:15:02Z"
+      "published_at": "2026-11-10T07:15:02Z",
+      "stale": false
     },
     {
       "id": "698d83eaf9b8db27ef390d77",
@@ -552,7 +577,8 @@
       "type": "media",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-10T06:12:18Z"
+      "published_at": "2026-11-10T06:12:18Z",
+      "stale": false
     },
     {
       "id": "f0d32971024c03849383eae4",
@@ -563,7 +589,8 @@
       "type": "media",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-10T04:10:12Z"
+      "published_at": "2026-11-10T04:10:12Z",
+      "stale": false
     },
     {
       "id": "9dec11afd67c003bd6d52321",
@@ -574,7 +601,8 @@
       "type": "media",
       "country": "DE",
       "region": "SH",
-      "published_at": "2026-11-10T04:00:00Z"
+      "published_at": "2026-11-10T04:00:00Z",
+      "stale": false
     },
     {
       "id": "6b4e96122c3b2bf1640bc94f",
@@ -585,7 +613,8 @@
       "type": "media",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-10T01:13:48Z"
+      "published_at": "2026-11-10T01:13:48Z",
+      "stale": false
     },
     {
       "id": "eda34baa972efb255d5ebd92",
@@ -596,7 +625,8 @@
       "type": "media",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-09T23:40:08Z"
+      "published_at": "2026-11-09T23:40:08Z",
+      "stale": false
     },
     {
       "id": "a3c129fa31c46d637ccdee8a",
@@ -607,7 +637,8 @@
       "type": "media",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-09T21:27:31Z"
+      "published_at": "2026-11-09T21:27:31Z",
+      "stale": false
     },
     {
       "id": "99c44a8607365b2ef1a793ec",
@@ -618,7 +649,8 @@
       "type": "media",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-09T19:34:13Z"
+      "published_at": "2026-11-09T19:34:13Z",
+      "stale": false
     },
     {
       "id": "12d7d4acc943f54eacac5dc2",
@@ -629,7 +661,8 @@
       "type": "media",
       "country": "DE",
       "region": "SH",
-      "published_at": "2026-11-09T19:31:20Z"
+      "published_at": "2026-11-09T19:31:20Z",
+      "stale": false
     },
     {
       "id": "d386bf99a4aab5ddf2810d7d",
@@ -640,7 +673,8 @@
       "type": "media",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-09T18:19:45Z"
+      "published_at": "2026-11-09T18:19:45Z",
+      "stale": false
     },
     {
       "id": "74f063f8ead1294cac175cf0",
@@ -651,7 +685,8 @@
       "type": "media",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-09T17:51:23Z"
+      "published_at": "2026-11-09T17:51:23Z",
+      "stale": false
     },
     {
       "id": "3bd097918b66d4c64dfa9855",
@@ -662,7 +697,8 @@
       "type": "media",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-09T17:19:07Z"
+      "published_at": "2026-11-09T17:19:07Z",
+      "stale": false
     },
     {
       "id": "c5aa41b262c8c52c1b8eab00",
@@ -673,7 +709,8 @@
       "type": "media",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-09T16:35:08Z"
+      "published_at": "2026-11-09T16:35:08Z",
+      "stale": false
     },
     {
       "id": "9a6b298b945d71e20fd0f0b9",
@@ -684,7 +721,8 @@
       "type": "media",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-09T16:25:48Z"
+      "published_at": "2026-11-09T16:25:48Z",
+      "stale": false
     },
     {
       "id": "5fbabaf7b6a7cc7ef64c03b9",
@@ -695,7 +733,8 @@
       "type": "media",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-09T16:25:22Z"
+      "published_at": "2026-11-09T16:25:22Z",
+      "stale": false
     },
     {
       "id": "b491c981a3dc58e9bab8e66c",
@@ -706,7 +745,8 @@
       "type": "media",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-09T16:24:36Z"
+      "published_at": "2026-11-09T16:24:36Z",
+      "stale": false
     },
     {
       "id": "4c2456a291a4edda0f846f0a",
@@ -717,7 +757,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-09T16:19:00Z"
+      "published_at": "2026-11-09T16:19:00Z",
+      "stale": false
     },
     {
       "id": "f90ffe7aed27aa7e24f17d6c",
@@ -728,7 +769,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-09T16:15:00Z"
+      "published_at": "2026-11-09T16:15:00Z",
+      "stale": false
     },
     {
       "id": "317b4d36c7cc92a0f49aa18b",
@@ -739,7 +781,8 @@
       "type": "media",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-09T15:56:52Z"
+      "published_at": "2026-11-09T15:56:52Z",
+      "stale": false
     },
     {
       "id": "f97469d190d0c6473fade834",
@@ -750,7 +793,8 @@
       "type": "media",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-09T14:48:54Z"
+      "published_at": "2026-11-09T14:48:54Z",
+      "stale": false
     },
     {
       "id": "e372285a4806ee06a7bfd865",
@@ -761,7 +805,8 @@
       "type": "media",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-09T14:45:20Z"
+      "published_at": "2026-11-09T14:45:20Z",
+      "stale": false
     },
     {
       "id": "6d047eecba51b7f3dbfe4f2c",
@@ -772,7 +817,8 @@
       "type": "media",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-09T14:21:47Z"
+      "published_at": "2026-11-09T14:21:47Z",
+      "stale": false
     },
     {
       "id": "f3095091d2ef9e8802d275ab",
@@ -783,7 +829,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-09T14:00:00Z"
+      "published_at": "2026-11-09T14:00:00Z",
+      "stale": false
     },
     {
       "id": "e1bc227c8ac33c6b486ccc7c",
@@ -794,7 +841,8 @@
       "type": "media",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-09T13:55:03Z"
+      "published_at": "2026-11-09T13:55:03Z",
+      "stale": false
     },
     {
       "id": "36385f77fcb6b2ca40530e66",
@@ -805,7 +853,8 @@
       "type": "media",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-09T13:52:00Z"
+      "published_at": "2026-11-09T13:52:00Z",
+      "stale": false
     },
     {
       "id": "db2070f7d7b301d246f857e9",
@@ -816,7 +865,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-09T13:00:00Z"
+      "published_at": "2026-11-09T13:00:00Z",
+      "stale": false
     },
     {
       "id": "e1b1eb96e2b52bd51195944c",
@@ -827,7 +877,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-09T13:00:00Z"
+      "published_at": "2026-11-09T13:00:00Z",
+      "stale": false
     },
     {
       "id": "abdb2322b8c2eed57583e23a",
@@ -838,7 +889,8 @@
       "type": "media",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-09T12:53:31Z"
+      "published_at": "2026-11-09T12:53:31Z",
+      "stale": false
     },
     {
       "id": "b2b5a06c4b4b099b29fb9853",
@@ -849,7 +901,8 @@
       "type": "media",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-09T12:04:38Z"
+      "published_at": "2026-11-09T12:04:38Z",
+      "stale": false
     },
     {
       "id": "24c2e7f08d6eab7a07aa830f",
@@ -860,7 +913,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-09T12:00:00Z"
+      "published_at": "2026-11-09T12:00:00Z",
+      "stale": false
     },
     {
       "id": "218a7ec8860b79d49d518583",
@@ -871,7 +925,8 @@
       "type": "official",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-09T12:00:00Z"
+      "published_at": "2026-11-09T12:00:00Z",
+      "stale": false
     },
     {
       "id": "fff849038eca5078098cc19f",
@@ -882,7 +937,8 @@
       "type": "official",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-09T12:00:00Z"
+      "published_at": "2026-11-09T12:00:00Z",
+      "stale": false
     },
     {
       "id": "c87f859afed345eb55da5bae",
@@ -893,7 +949,8 @@
       "type": "official",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-09T12:00:00Z"
+      "published_at": "2026-11-09T12:00:00Z",
+      "stale": false
     },
     {
       "id": "901504da9b55f540f063d829",
@@ -904,7 +961,8 @@
       "type": "official",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-09T12:00:00Z"
+      "published_at": "2026-11-09T12:00:00Z",
+      "stale": false
     },
     {
       "id": "09e5d00e40330e6ee0ed45bf",
@@ -915,7 +973,8 @@
       "type": "official",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-09T12:00:00Z"
+      "published_at": "2026-11-09T12:00:00Z",
+      "stale": false
     },
     {
       "id": "bc083116ff8f1cb0429f677f",
@@ -926,7 +985,8 @@
       "type": "official",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-09T12:00:00Z"
+      "published_at": "2026-11-09T12:00:00Z",
+      "stale": false
     },
     {
       "id": "5e0f748a0bf32043ac6fb824",
@@ -937,7 +997,8 @@
       "type": "official",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-09T12:00:00Z"
+      "published_at": "2026-11-09T12:00:00Z",
+      "stale": false
     },
     {
       "id": "732a955f434a21f95aae129d",
@@ -948,7 +1009,8 @@
       "type": "media",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-09T10:41:19Z"
+      "published_at": "2026-11-09T10:41:19Z",
+      "stale": false
     },
     {
       "id": "c15b50b7c21029ad541c8595",
@@ -959,7 +1021,8 @@
       "type": "media",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-09T09:59:46Z"
+      "published_at": "2026-11-09T09:59:46Z",
+      "stale": false
     },
     {
       "id": "f675521a129ccfe8b555db46",
@@ -970,7 +1033,8 @@
       "type": "media",
       "country": "DE",
       "region": "SH",
-      "published_at": "2026-11-09T09:36:26Z"
+      "published_at": "2026-11-09T09:36:26Z",
+      "stale": false
     },
     {
       "id": "c8775802b5152c80f56dc1df",
@@ -981,7 +1045,8 @@
       "type": "media",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-09T09:03:50Z"
+      "published_at": "2026-11-09T09:03:50Z",
+      "stale": false
     },
     {
       "id": "6446f39545d3072aa727503d",
@@ -992,7 +1057,8 @@
       "type": "media",
       "country": "DE",
       "region": "SH",
-      "published_at": "2026-11-09T08:14:38Z"
+      "published_at": "2026-11-09T08:14:38Z",
+      "stale": false
     },
     {
       "id": "28f3b59e17ff17f92dc9b588",
@@ -1003,7 +1069,8 @@
       "type": "media",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-09T08:05:32Z"
+      "published_at": "2026-11-09T08:05:32Z",
+      "stale": false
     },
     {
       "id": "24028e51867bcfba95d76ffc",
@@ -1014,7 +1081,8 @@
       "type": "media",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-09T07:06:15Z"
+      "published_at": "2026-11-09T07:06:15Z",
+      "stale": false
     },
     {
       "id": "72e73cfc21ac5d6c93688a76",
@@ -1025,7 +1093,8 @@
       "type": "media",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-09T04:01:12Z"
+      "published_at": "2026-11-09T04:01:12Z",
+      "stale": false
     },
     {
       "id": "18f0abd240fff814dc99cb66",
@@ -1036,7 +1105,8 @@
       "type": "media",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-09T03:34:40Z"
+      "published_at": "2026-11-09T03:34:40Z",
+      "stale": false
     },
     {
       "id": "4a6b17113bdfcbbf9d29aa87",
@@ -1047,7 +1117,8 @@
       "type": "media",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-09T02:02:19Z"
+      "published_at": "2026-11-09T02:02:19Z",
+      "stale": false
     },
     {
       "id": "56d52f26f32ec66177f30a6e",
@@ -1058,7 +1129,8 @@
       "type": "media",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-09T00:43:39Z"
+      "published_at": "2026-11-09T00:43:39Z",
+      "stale": false
     },
     {
       "id": "b9909a0a0941a39c04a17950",
@@ -1069,18 +1141,8 @@
       "type": "media",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-08T20:38:04Z"
-    },
-    {
-      "id": "5b14589544b1de4dd8a1a6ba",
-      "title": "Überschwemmungen in Gaza schüren Sorge vor neuer Katastrophe",
-      "url": "https://www.tagesschau.de/ausland/asien/gaza-regenfaelle-humanitaere-lage-100.html",
-      "source_id": "ts-world",
-      "source_name": "tagesschau · Ausland",
-      "type": "media",
-      "country": "GLOBAL",
-      "region": "GLOBAL",
-      "published_at": "2026-11-08T20:15:13Z"
+      "published_at": "2026-11-08T20:38:04Z",
+      "stale": false
     },
     {
       "id": "d6b6ef078fe6917372a04cf2",
@@ -1091,7 +1153,8 @@
       "type": "media",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-08T20:05:22Z"
+      "published_at": "2026-11-08T20:05:22Z",
+      "stale": false
     },
     {
       "id": "f1c3412639acdb0984930eb7",
@@ -1102,7 +1165,8 @@
       "type": "media",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-08T19:43:02Z"
+      "published_at": "2026-11-08T19:43:02Z",
+      "stale": false
     },
     {
       "id": "8d7f05175bf8f1237710eba1",
@@ -1113,18 +1177,8 @@
       "type": "media",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-08T17:02:14Z"
-    },
-    {
-      "id": "2958f99090605e135b4107d8",
-      "title": "Israel: Oppositionsführer Eisenkot soll neue Regierung bilden",
-      "url": "https://www.tagesschau.de/ausland/asien/israel-auftrag-regierungsbildung-eisenkot-100.html",
-      "source_id": "ts-world",
-      "source_name": "tagesschau · Ausland",
-      "type": "media",
-      "country": "GLOBAL",
-      "region": "GLOBAL",
-      "published_at": "2026-11-08T16:07:41Z"
+      "published_at": "2026-11-08T17:02:14Z",
+      "stale": false
     },
     {
       "id": "88aa0d3d372dee8e47109d94",
@@ -1135,7 +1189,8 @@
       "type": "media",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-08T12:05:57Z"
+      "published_at": "2026-11-08T12:05:57Z",
+      "stale": false
     },
     {
       "id": "cea2141e7651804a2d93438a",
@@ -1146,7 +1201,8 @@
       "type": "official",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-08T12:00:00Z"
+      "published_at": "2026-11-08T12:00:00Z",
+      "stale": false
     },
     {
       "id": "3669941c8f8cab1e5376711a",
@@ -1157,18 +1213,8 @@
       "type": "media",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-08T11:19:37Z"
-    },
-    {
-      "id": "e0c6f3e488af0cf33b5d5889",
-      "title": "US-Militär attackiert Handelsschiff im Golf von Oman",
-      "url": "https://www.tagesschau.de/ausland/asien/usa-iran-seeblockade-angriff-handelsschiff-100.html",
-      "source_id": "ts-world",
-      "source_name": "tagesschau · Ausland",
-      "type": "media",
-      "country": "GLOBAL",
-      "region": "GLOBAL",
-      "published_at": "2026-11-08T11:04:42Z"
+      "published_at": "2026-11-08T11:19:37Z",
+      "stale": false
     },
     {
       "id": "9c84b08bc9285f0dd139c563",
@@ -1179,7 +1225,8 @@
       "type": "media",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-08T09:58:10Z"
+      "published_at": "2026-11-08T09:58:10Z",
+      "stale": false
     },
     {
       "id": "29c892f49439dd5a067bc937",
@@ -1190,7 +1237,8 @@
       "type": "media",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-08T03:28:25Z"
+      "published_at": "2026-11-08T03:28:25Z",
+      "stale": false
     },
     {
       "id": "884f9b2526ad034b8792a938",
@@ -1201,18 +1249,8 @@
       "type": "media",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-08T02:28:44Z"
-    },
-    {
-      "id": "c1f59aad1e773bf5d5d92b4c",
-      "title": "Oppositionsführer Eisenkot soll Israels neue Regierung bilden",
-      "url": "https://www.tagesschau.de/ausland/asien/regierungsbildung-israel-eisenkot-100.html",
-      "source_id": "ts-world",
-      "source_name": "tagesschau · Ausland",
-      "type": "media",
-      "country": "GLOBAL",
-      "region": "GLOBAL",
-      "published_at": "2026-11-07T20:31:48Z"
+      "published_at": "2026-11-08T02:28:44Z",
+      "stale": false
     },
     {
       "id": "819af4c769f491f3ce54cadd",
@@ -1223,7 +1261,8 @@
       "type": "media",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-07T14:45:52Z"
+      "published_at": "2026-11-07T14:45:52Z",
+      "stale": false
     },
     {
       "id": "949eb78444ac615e4fbeba9a",
@@ -1234,7 +1273,8 @@
       "type": "media",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-07T12:13:38Z"
+      "published_at": "2026-11-07T12:13:38Z",
+      "stale": false
     },
     {
       "id": "61e25bbfe9ca02add303627f",
@@ -1245,7 +1285,8 @@
       "type": "official",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-07T12:00:00Z"
+      "published_at": "2026-11-07T12:00:00Z",
+      "stale": false
     },
     {
       "id": "72d23d2d79545fc29b0183ea",
@@ -1256,7 +1297,8 @@
       "type": "media",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-07T09:46:47Z"
+      "published_at": "2026-11-07T09:46:47Z",
+      "stale": false
     },
     {
       "id": "905bb82e06903b6961198fa0",
@@ -1267,7 +1309,8 @@
       "type": "media",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-07T09:28:52Z"
+      "published_at": "2026-11-07T09:28:52Z",
+      "stale": false
     },
     {
       "id": "b09407a6f4945c85970a2045",
@@ -1278,7 +1321,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-07T02:59:00Z"
+      "published_at": "2026-11-07T02:59:00Z",
+      "stale": false
     },
     {
       "id": "82918a1d59a531cec6ad6a87",
@@ -1289,7 +1333,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-07T02:57:00Z"
+      "published_at": "2026-11-07T02:57:00Z",
+      "stale": false
     },
     {
       "id": "87e17d35733ca53e66e5e8a6",
@@ -1300,7 +1345,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-07T02:56:00Z"
+      "published_at": "2026-11-07T02:56:00Z",
+      "stale": false
     },
     {
       "id": "8e427cf63ea0ad0bc45904e0",
@@ -1311,7 +1357,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-07T02:55:00Z"
+      "published_at": "2026-11-07T02:55:00Z",
+      "stale": false
     },
     {
       "id": "eb55473c19e18ea963da434a",
@@ -1322,7 +1369,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-07T02:51:00Z"
+      "published_at": "2026-11-07T02:51:00Z",
+      "stale": false
     },
     {
       "id": "30fec8d396d51f301da52461",
@@ -1333,7 +1381,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-07T02:47:00Z"
+      "published_at": "2026-11-07T02:47:00Z",
+      "stale": false
     },
     {
       "id": "83c90194f89ea62cbf453214",
@@ -1344,7 +1393,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-07T01:59:00Z"
+      "published_at": "2026-11-07T01:59:00Z",
+      "stale": false
     },
     {
       "id": "82f9a6b347c8a85998b4eeb8",
@@ -1355,7 +1405,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-07T01:57:00Z"
+      "published_at": "2026-11-07T01:57:00Z",
+      "stale": false
     },
     {
       "id": "e9d00c927b79b8003eea8607",
@@ -1366,7 +1417,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-07T01:55:00Z"
+      "published_at": "2026-11-07T01:55:00Z",
+      "stale": false
     },
     {
       "id": "1394d5f32290acf0a9a39254",
@@ -1377,7 +1429,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-07T01:53:00Z"
+      "published_at": "2026-11-07T01:53:00Z",
+      "stale": false
     },
     {
       "id": "9d580493a55a812b57d528e5",
@@ -1388,7 +1441,20 @@
       "type": "media",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-06T20:54:46Z"
+      "published_at": "2026-11-06T20:54:46Z",
+      "stale": false
+    },
+    {
+      "id": "8de38e57321f0aac2bfa387d",
+      "title": "Ilse Aigner soll laut ARD-Informationen Bundespräsidentin werden",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/cdu-csu-aigner-bundespraesidentin-100.html",
+      "source_id": "ts-politics",
+      "source_name": "tagesschau · Innenpolitik",
+      "type": "media",
+      "country": "DE",
+      "region": "DE",
+      "published_at": "2026-11-06T20:36:48Z",
+      "stale": false
     },
     {
       "id": "94c5c41b70acd3327448d1bd",
@@ -1399,7 +1465,8 @@
       "type": "media",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-06T18:53:38Z"
+      "published_at": "2026-11-06T18:53:38Z",
+      "stale": false
     },
     {
       "id": "e656764e1f3fc53f514801b0",
@@ -1410,7 +1477,8 @@
       "type": "media",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-06T17:48:38Z"
+      "published_at": "2026-11-06T17:48:38Z",
+      "stale": false
     },
     {
       "id": "411e34ab39525f18c2a9462a",
@@ -1421,7 +1489,8 @@
       "type": "media",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-06T17:04:16Z"
+      "published_at": "2026-11-06T17:04:16Z",
+      "stale": false
     },
     {
       "id": "54dba382ae12dc4c47a32cf5",
@@ -1432,7 +1501,8 @@
       "type": "official",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-06T12:00:00Z"
+      "published_at": "2026-11-06T12:00:00Z",
+      "stale": false
     },
     {
       "id": "5dc3421566c889391c9fd750",
@@ -1443,7 +1513,8 @@
       "type": "official",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-06T12:00:00Z"
+      "published_at": "2026-11-06T12:00:00Z",
+      "stale": false
     },
     {
       "id": "67c8c9001be009b5087cff21",
@@ -1454,7 +1525,8 @@
       "type": "official",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-06T12:00:00Z"
+      "published_at": "2026-11-06T12:00:00Z",
+      "stale": false
     },
     {
       "id": "bab74e9da2aaeb063670d59f",
@@ -1465,7 +1537,8 @@
       "type": "official",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-06T12:00:00Z"
+      "published_at": "2026-11-06T12:00:00Z",
+      "stale": false
     },
     {
       "id": "53bd7fe3f4332b5c82b266f4",
@@ -1476,7 +1549,8 @@
       "type": "official",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-06T12:00:00Z"
+      "published_at": "2026-11-06T12:00:00Z",
+      "stale": false
     },
     {
       "id": "d713d97579bb24dc81f604c5",
@@ -1487,7 +1561,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-06T11:50:00Z"
+      "published_at": "2026-11-06T11:50:00Z",
+      "stale": false
     },
     {
       "id": "a579e2d0f0e2ac10ddf2ea81",
@@ -1498,7 +1573,20 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-06T11:45:00Z"
+      "published_at": "2026-11-06T11:45:00Z",
+      "stale": false
+    },
+    {
+      "id": "7d4c65fba0ada96c12d8bf76",
+      "title": "Bundestag beschließt härtere Strafen für Einsatz von K.-o.-Tropfen",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/strafen-ko-tropfen-bundestag-100.html",
+      "source_id": "ts-politics",
+      "source_name": "tagesschau · Innenpolitik",
+      "type": "media",
+      "country": "DE",
+      "region": "DE",
+      "published_at": "2026-11-06T11:28:21Z",
+      "stale": false
     },
     {
       "id": "50bf58749dd3440f3200ce75",
@@ -1509,7 +1597,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-06T11:27:00Z"
+      "published_at": "2026-11-06T11:27:00Z",
+      "stale": false
     },
     {
       "id": "4c0342317f388ca8fbc07b15",
@@ -1520,7 +1609,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-06T10:53:47Z"
+      "published_at": "2026-11-06T10:53:47Z",
+      "stale": false
     },
     {
       "id": "b5fc7cdc8aca1c03afd83771",
@@ -1531,7 +1621,20 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-06T10:00:00Z"
+      "published_at": "2026-11-06T10:00:00Z",
+      "stale": false
+    },
+    {
+      "id": "b000a98052c48a210a353c4d",
+      "title": "Was Aiwangers Tod für Bayerns Koalition bedeutet",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/aiwanger-soeder-analyse-100.html",
+      "source_id": "ts-politics",
+      "source_name": "tagesschau · Innenpolitik",
+      "type": "media",
+      "country": "DE",
+      "region": "DE",
+      "published_at": "2026-11-06T09:30:52Z",
+      "stale": false
     },
     {
       "id": "b18b8c58e2b2af24b4ac93a5",
@@ -1542,7 +1645,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-06T09:30:00Z"
+      "published_at": "2026-11-06T09:30:00Z",
+      "stale": false
     },
     {
       "id": "bf3f2b179bac6f422433e37a",
@@ -1553,7 +1657,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-06T09:25:00Z"
+      "published_at": "2026-11-06T09:25:00Z",
+      "stale": false
     },
     {
       "id": "e570ef5dc3cd611e690da7e1",
@@ -1564,7 +1669,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-06T09:15:00Z"
+      "published_at": "2026-11-06T09:15:00Z",
+      "stale": false
     },
     {
       "id": "59a270f990415602d8cf6f7c",
@@ -1575,7 +1681,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-06T09:00:00Z"
+      "published_at": "2026-11-06T09:00:00Z",
+      "stale": false
     },
     {
       "id": "bf39fcc2dfd8812da0d0c7d8",
@@ -1586,18 +1693,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-06T08:45:47Z"
-    },
-    {
-      "id": "2a0157af644fde752bb3e0f5",
-      "title": "Israels Präsident nach Regierungskonsultationen mit ernüchterndem Fazit",
-      "url": "https://www.tagesschau.de/ausland/asien/israel-konsultationen-auftrag-100.html",
-      "source_id": "ts-world",
-      "source_name": "tagesschau · Ausland",
-      "type": "media",
-      "country": "GLOBAL",
-      "region": "GLOBAL",
-      "published_at": "2026-11-06T08:25:15Z"
+      "published_at": "2026-11-06T08:45:47Z",
+      "stale": false
     },
     {
       "id": "d82161671e277f2775c4e36e",
@@ -1608,7 +1705,20 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-06T07:06:24Z"
+      "published_at": "2026-11-06T07:06:24Z",
+      "stale": false
+    },
+    {
+      "id": "cf28c4da3e4f8fdc09ae7960",
+      "title": "Bundestag plant härtere Strafen für den Einsatz von K.o.-Tropfen",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/ko-tropfen-gesetz-bundestag-100.html",
+      "source_id": "ts-politics",
+      "source_name": "tagesschau · Innenpolitik",
+      "type": "media",
+      "country": "DE",
+      "region": "DE",
+      "published_at": "2026-11-06T05:17:40Z",
+      "stale": false
     },
     {
       "id": "7b3f2c435343e15e5bb39d8b",
@@ -1619,7 +1729,8 @@
       "type": "media",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-05T17:03:34Z"
+      "published_at": "2026-11-05T17:03:34Z",
+      "stale": false
     },
     {
       "id": "5dae3fdb727fba4d45a5edd9",
@@ -1630,7 +1741,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-05T12:03:00Z"
+      "published_at": "2026-11-05T12:03:00Z",
+      "stale": false
     },
     {
       "id": "6fa158d803680773db005403",
@@ -1641,7 +1753,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-05T12:03:00Z"
+      "published_at": "2026-11-05T12:03:00Z",
+      "stale": false
     },
     {
       "id": "6af8b887c0eeeae9b3c734ac",
@@ -1652,18 +1765,44 @@
       "type": "official",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-05T12:00:00Z"
+      "published_at": "2026-11-05T12:00:00Z",
+      "stale": false
     },
     {
-      "id": "e06346fd60c0a97a9df687a2",
-      "title": "Straße von Hormus: Zwei Öltanker offenbar in Brand geraten",
-      "url": "https://www.tagesschau.de/ausland/asien/iran-hormus-oeltanker-100.html",
-      "source_id": "ts-world",
-      "source_name": "tagesschau · Ausland",
-      "type": "media",
+      "id": "05a73febba9c224386c2535b",
+      "title": "Abyei: Deadly drone strikes mark ‘new and concerning’ threat, UN peacekeeping chief warns",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168749",
+      "source_id": "un-world",
+      "source_name": "UN News · Global",
+      "type": "official",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-11-05T11:47:58Z"
+      "published_at": "2026-11-05T12:00:00Z",
+      "stale": false
+    },
+    {
+      "id": "05801dfef83d1073c2013b81",
+      "title": "Children at risk as war zone attacks on water and sanitation more than triple",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168743",
+      "source_id": "un-world",
+      "source_name": "UN News · Global",
+      "type": "official",
+      "country": "GLOBAL",
+      "region": "GLOBAL",
+      "published_at": "2026-11-05T12:00:00Z",
+      "stale": false
+    },
+    {
+      "id": "6c13159755ee6c826dc34606",
+      "title": "Two new Ebola vaccines to join DR Congo clinical trial",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168742",
+      "source_id": "un-world",
+      "source_name": "UN News · Global",
+      "type": "official",
+      "country": "GLOBAL",
+      "region": "GLOBAL",
+      "published_at": "2026-11-05T12:00:00Z",
+      "stale": false
     },
     {
       "id": "a79360952b313d1e88ccf8a3",
@@ -1674,7 +1813,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-05T11:45:00Z"
+      "published_at": "2026-11-05T11:45:00Z",
+      "stale": false
     },
     {
       "id": "0dc705b137cde642a72a8741",
@@ -1685,7 +1825,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-05T11:11:20Z"
+      "published_at": "2026-11-05T11:11:20Z",
+      "stale": false
     },
     {
       "id": "66a7bdae90433a41cc36d2da",
@@ -1696,7 +1837,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-05T10:54:05Z"
+      "published_at": "2026-11-05T10:54:05Z",
+      "stale": false
     },
     {
       "id": "52092ab9b25b094109ef39ea",
@@ -1707,7 +1849,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-05T10:36:49Z"
+      "published_at": "2026-11-05T10:36:49Z",
+      "stale": false
     },
     {
       "id": "f7995157c55fadf17b5c95b5",
@@ -1718,7 +1861,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-05T09:48:12Z"
+      "published_at": "2026-11-05T09:48:12Z",
+      "stale": false
     },
     {
       "id": "a1b5d614741d2a28b5e0bda7",
@@ -1729,7 +1873,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-04T16:26:00Z"
+      "published_at": "2026-11-04T16:26:00Z",
+      "stale": false
     },
     {
       "id": "c9c60b9543bd5978db1e22f5",
@@ -1740,7 +1885,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-04T14:00:00Z"
+      "published_at": "2026-11-04T14:00:00Z",
+      "stale": false
     },
     {
       "id": "de0c521a34365dfca1d9c96b",
@@ -1751,7 +1897,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-04T13:33:57Z"
+      "published_at": "2026-11-04T13:33:57Z",
+      "stale": false
     },
     {
       "id": "bbdb167beddefd2addb52473",
@@ -1762,7 +1909,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-04T13:10:00Z"
+      "published_at": "2026-11-04T13:10:00Z",
+      "stale": false
     },
     {
       "id": "9e18fc6c997f32145b3e2f0c",
@@ -1773,7 +1921,92 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-04T12:56:22Z"
+      "published_at": "2026-11-04T12:56:22Z",
+      "stale": false
+    },
+    {
+      "id": "ee0438964bed62287c2bd636",
+      "title": "COP31 explained: What’s at stake at this year’s UN climate summit?",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168735",
+      "source_id": "un-world",
+      "source_name": "UN News · Global",
+      "type": "official",
+      "country": "GLOBAL",
+      "region": "GLOBAL",
+      "published_at": "2026-11-04T12:00:00Z",
+      "stale": false
+    },
+    {
+      "id": "911c5f3ce42449c7507cd2f0",
+      "title": "UN peacekeeping chief warns of ‘security vacuum’ as Blue Helmets leave Lebanon and Western Sahara",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168741",
+      "source_id": "un-world",
+      "source_name": "UN News · Global",
+      "type": "official",
+      "country": "GLOBAL",
+      "region": "GLOBAL",
+      "published_at": "2026-11-04T12:00:00Z",
+      "stale": false
+    },
+    {
+      "id": "db7dbda9adf3f15c23dd3166",
+      "title": "Gunfire damages tents at Rafah displacement site in Gaza, as aid teams prepare for winter storms",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168740",
+      "source_id": "un-world",
+      "source_name": "UN News · Global",
+      "type": "official",
+      "country": "GLOBAL",
+      "region": "GLOBAL",
+      "published_at": "2026-11-04T12:00:00Z",
+      "stale": false
+    },
+    {
+      "id": "1e99467fc8a5e6477635c4ec",
+      "title": "Fuel price shock: Why developing economies are paying the most at the pump",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168738",
+      "source_id": "un-world",
+      "source_name": "UN News · Global",
+      "type": "official",
+      "country": "GLOBAL",
+      "region": "GLOBAL",
+      "published_at": "2026-11-04T12:00:00Z",
+      "stale": false
+    },
+    {
+      "id": "d0e9fa9d3810ce37394740d3",
+      "title": "Syria’s undocumented children ‘pay the price’ of war and a law that shuts out mothers",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168737",
+      "source_id": "un-world",
+      "source_name": "UN News · Global",
+      "type": "official",
+      "country": "GLOBAL",
+      "region": "GLOBAL",
+      "published_at": "2026-11-04T12:00:00Z",
+      "stale": false
+    },
+    {
+      "id": "bcc09b5f0dfe991b10d2433f",
+      "title": "15 years of ‘almost no progress’ in getting young people moving: WHO",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168736",
+      "source_id": "un-world",
+      "source_name": "UN News · Global",
+      "type": "official",
+      "country": "GLOBAL",
+      "region": "GLOBAL",
+      "published_at": "2026-11-04T12:00:00Z",
+      "stale": false
+    },
+    {
+      "id": "058e70e47725fd939574a012",
+      "title": "Afghan children face narrowing path to education, UN agencies report",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168732",
+      "source_id": "un-world",
+      "source_name": "UN News · Global",
+      "type": "official",
+      "country": "GLOBAL",
+      "region": "GLOBAL",
+      "published_at": "2026-11-04T12:00:00Z",
+      "stale": false
     },
     {
       "id": "1dec16a7b5b3506d1fd18237",
@@ -1784,7 +2017,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-04T11:59:12Z"
+      "published_at": "2026-11-04T11:59:12Z",
+      "stale": false
     },
     {
       "id": "60ed2c96283320a414c6fe43",
@@ -1795,7 +2029,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-03T08:45:42Z"
+      "published_at": "2026-11-03T08:45:42Z",
+      "stale": false
     },
     {
       "id": "26ab63e4ed52cb1b89e212ac",
@@ -1806,7 +2041,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-03T07:00:49Z"
+      "published_at": "2026-11-03T07:00:49Z",
+      "stale": false
     },
     {
       "id": "6e3eae482effd99eebcd23c4",
@@ -1817,7 +2053,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-02T10:48:08Z"
+      "published_at": "2026-11-02T10:48:08Z",
+      "stale": false
     },
     {
       "id": "26c0052ed20ec212458c4216",
@@ -1828,7 +2065,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-11-02T07:19:51Z"
+      "published_at": "2026-11-02T07:19:51Z",
+      "stale": false
     },
     {
       "id": "6e6e83e6c4ae334bb1a8d1af",
@@ -1839,7 +2077,8 @@
       "type": "media",
       "country": "DE",
       "region": "SH",
-      "published_at": "2026-11-02T06:26:27Z"
+      "published_at": "2026-11-02T06:26:27Z",
+      "stale": false
     },
     {
       "id": "23939648629400132921a7b8",
@@ -1850,7 +2089,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-10-30T10:36:00Z"
+      "published_at": "2026-10-30T10:36:00Z",
+      "stale": false
     },
     {
       "id": "d808e4e8f915096f41d54589",
@@ -1861,7 +2101,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-10-28T10:23:45Z"
+      "published_at": "2026-10-28T10:23:45Z",
+      "stale": false
     },
     {
       "id": "683586bd6acbf187a823a64a",
@@ -1872,7 +2113,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-10-27T10:06:55Z"
+      "published_at": "2026-10-27T10:06:55Z",
+      "stale": false
     },
     {
       "id": "c3ea1b3d6a67c4aa6d3a3dbb",
@@ -1883,7 +2125,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-10-23T08:54:30Z"
+      "published_at": "2026-10-23T08:54:30Z",
+      "stale": false
     },
     {
       "id": "8953851002ef9436dd224576",
@@ -1894,7 +2137,8 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-10-23T07:00:00Z"
+      "published_at": "2026-10-23T07:00:00Z",
+      "stale": false
     },
     {
       "id": "405912d6a110a6cc29722ff7",
@@ -1905,7 +2149,8 @@
       "type": "media",
       "country": "DE",
       "region": "SH",
-      "published_at": "2026-10-23T06:42:40Z"
+      "published_at": "2026-10-23T06:42:40Z",
+      "stale": false
     },
     {
       "id": "28d454efb47039a569a07cac",
@@ -1916,7 +2161,8 @@
       "type": "media",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-10-20T10:14:16Z"
+      "published_at": "2026-10-20T10:14:16Z",
+      "stale": false
     },
     {
       "id": "3fa0b921e419fd6d3ff94bc1",
@@ -1927,7 +2173,8 @@
       "type": "media",
       "country": "DE",
       "region": "SH",
-      "published_at": "2026-10-18T13:33:10Z"
+      "published_at": "2026-10-18T13:33:10Z",
+      "stale": false
     },
     {
       "id": "b07c342cbf6b8efd132cc537",
@@ -1938,7 +2185,8 @@
       "type": "media",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-10-09T15:49:54Z"
+      "published_at": "2026-10-09T15:49:54Z",
+      "stale": false
     },
     {
       "id": "df888a82a808368be41d1db9",
@@ -1949,7 +2197,8 @@
       "type": "media",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-09-21T12:40:45Z"
+      "published_at": "2026-09-21T12:40:45Z",
+      "stale": false
     },
     {
       "id": "c06b8045836b903a52697d44",
@@ -1960,7 +2209,8 @@
       "type": "media",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-09-17T14:37:31Z"
+      "published_at": "2026-09-17T14:37:31Z",
+      "stale": false
     },
     {
       "id": "a95e8bd98d2de93708f17d9d",
@@ -1971,7 +2221,8 @@
       "type": "media",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-09-07T12:40:16Z"
+      "published_at": "2026-09-07T12:40:16Z",
+      "stale": false
     },
     {
       "id": "3ce375cc085708ab1bd0208f",
@@ -1982,7 +2233,8 @@
       "type": "media",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-08-30T20:12:13Z"
+      "published_at": "2026-08-30T20:12:13Z",
+      "stale": false
     },
     {
       "id": "9fc82327926993e5a3651187",
@@ -1993,7 +2245,8 @@
       "type": "media",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-08-27T10:22:55Z"
+      "published_at": "2026-08-27T10:22:55Z",
+      "stale": false
     },
     {
       "id": "3cf5915a221b402b6edcae16",
@@ -2004,7 +2257,8 @@
       "type": "media",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-08-14T16:23:56Z"
+      "published_at": "2026-08-14T16:23:56Z",
+      "stale": false
     },
     {
       "id": "6181d855f9cc5990b96104cd",
@@ -2015,7 +2269,8 @@
       "type": "media",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-08-03T08:00:38Z"
+      "published_at": "2026-08-03T08:00:38Z",
+      "stale": false
     },
     {
       "id": "fae1dc999a14a175e716ed6f",
@@ -2026,7 +2281,8 @@
       "type": "media",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-08-02T16:00:00Z"
+      "published_at": "2026-08-02T16:00:00Z",
+      "stale": false
     },
     {
       "id": "d1074160b987f3d23a3dca4e",
@@ -2037,7 +2293,8 @@
       "type": "media",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-07-29T14:43:21Z"
+      "published_at": "2026-07-29T14:43:21Z",
+      "stale": false
     },
     {
       "id": "e2181ee3c700fe64f84b81e3",
@@ -2048,7 +2305,8 @@
       "type": "media",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-07-27T14:10:04Z"
+      "published_at": "2026-07-27T14:10:04Z",
+      "stale": false
     },
     {
       "id": "54e4711a7ae812491654ab21",
@@ -2059,7 +2317,8 @@
       "type": "media",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-07-21T14:59:42Z"
+      "published_at": "2026-07-21T14:59:42Z",
+      "stale": false
     },
     {
       "id": "03f84b3547186551c5d65e20",
@@ -2070,7 +2329,8 @@
       "type": "media",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-07-19T17:21:17Z"
+      "published_at": "2026-07-19T17:21:17Z",
+      "stale": false
     },
     {
       "id": "1651fc93c85582042db95674",
@@ -2081,7 +2341,8 @@
       "type": "media",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-07-15T07:03:59Z"
+      "published_at": "2026-07-15T07:03:59Z",
+      "stale": false
     },
     {
       "id": "6f17180a695fe6dd4f3f3709",
@@ -2092,7 +2353,8 @@
       "type": "media",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-07-12T17:46:09Z"
+      "published_at": "2026-07-12T17:46:09Z",
+      "stale": false
     },
     {
       "id": "6e92feba586bc7458878ccd8",
@@ -2103,7 +2365,8 @@
       "type": "media",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-07-09T04:00:21Z"
+      "published_at": "2026-07-09T04:00:21Z",
+      "stale": false
     },
     {
       "id": "c56703bc26d8be4637e27511",
@@ -2114,7 +2377,8 @@
       "type": "media",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-07-05T17:17:00Z"
+      "published_at": "2026-07-05T17:17:00Z",
+      "stale": false
     },
     {
       "id": "9e5b0b2896ff551c24e477d3",
@@ -2125,7 +2389,128 @@
       "type": "media",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-06-26T09:10:58Z"
+      "published_at": "2026-06-26T09:10:58Z",
+      "stale": false
+    },
+    {
+      "id": "019b274af84b8a2f2f71fdc2",
+      "title": "Klimadesinformation - Fakes relativieren Hitzewelle",
+      "url": "https://www.tagesschau.de/faktenfinder/hitze-fakes-100.html",
+      "source_id": "ts-fact",
+      "source_name": "tagesschau · Faktenfinder",
+      "type": "media",
+      "country": "DE",
+      "region": "DE",
+      "published_at": "2026-06-25T08:09:34Z",
+      "stale": false
+    },
+    {
+      "id": "c6ba351e595c814eabdbcd3f",
+      "title": "Fakes zur WM 2026 - KI-generierte Bilder und falsche Ticketshops",
+      "url": "https://www.tagesschau.de/faktenfinder/wm-2026-fakes-100.html",
+      "source_id": "ts-fact",
+      "source_name": "tagesschau · Faktenfinder",
+      "type": "media",
+      "country": "DE",
+      "region": "DE",
+      "published_at": "2026-06-16T15:01:56Z",
+      "stale": false
+    },
+    {
+      "id": "0ddfc14d06569fc0a3c2ea89",
+      "title": "UNICEF-Studie - 15-Jährige in Deutschland besser als berichtet",
+      "url": "https://www.tagesschau.de/faktenfinder/unicef-schueler-lesekompetenz-100.html",
+      "source_id": "ts-fact",
+      "source_name": "tagesschau · Faktenfinder",
+      "type": "media",
+      "country": "DE",
+      "region": "DE",
+      "published_at": "2026-06-12T14:11:12Z",
+      "stale": false
+    },
+    {
+      "id": "de2f3c3c9b8bf395c7f44ddd",
+      "title": "Fragwürdige Studie zu Infraschall und Herzkrankheiten durch Windenergie",
+      "url": "https://www.tagesschau.de/faktenfinder/windenergie-infraschall-100.html",
+      "source_id": "ts-fact",
+      "source_name": "tagesschau · Faktenfinder",
+      "type": "media",
+      "country": "DE",
+      "region": "DE",
+      "published_at": "2026-06-10T08:31:43Z",
+      "stale": false
+    },
+    {
+      "id": "e9afb717ade6a96c40db1e17",
+      "title": "Warum das Worst-Case-Szenario vom Weltklimarat angepasst wurde",
+      "url": "https://www.tagesschau.de/faktenfinder/ipcc-klimaszenario-100.html",
+      "source_id": "ts-fact",
+      "source_name": "tagesschau · Faktenfinder",
+      "type": "media",
+      "country": "DE",
+      "region": "DE",
+      "published_at": "2026-05-26T07:58:52Z",
+      "stale": false
+    },
+    {
+      "id": "18a4af05880031bbda815e71",
+      "title": "Codierter Antisemitismus in den Sozialen Netzwerken",
+      "url": "https://www.tagesschau.de/faktenfinder/antisemitismus-tiktok-100.html",
+      "source_id": "ts-fact",
+      "source_name": "tagesschau · Faktenfinder",
+      "type": "media",
+      "country": "DE",
+      "region": "DE",
+      "published_at": "2026-05-19T07:08:10Z",
+      "stale": false
+    },
+    {
+      "id": "aa431bb2cae2884a771e7115",
+      "title": "Faktenfinder: Verschwörungsmythen zum Hantavirus im Umlauf",
+      "url": "https://www.tagesschau.de/faktenfinder/hantavirus-falschinformation-100.html",
+      "source_id": "ts-fact",
+      "source_name": "tagesschau · Faktenfinder",
+      "type": "media",
+      "country": "DE",
+      "region": "DE",
+      "published_at": "2026-05-13T11:23:27Z",
+      "stale": false
+    },
+    {
+      "id": "5f8281332070475eca4f208d",
+      "title": "Warum die Ukraine ein Kraftwerk aus Lubmin bekommt",
+      "url": "https://www.tagesschau.de/faktenfinder/lubmin-kraftwerk-100.html",
+      "source_id": "ts-fact",
+      "source_name": "tagesschau · Faktenfinder",
+      "type": "media",
+      "country": "DE",
+      "region": "DE",
+      "published_at": "2026-05-12T13:09:21Z",
+      "stale": false
+    },
+    {
+      "id": "8cbd8256ae4ee72239410c52",
+      "title": "Soziale Plattformen untätig bei KI-Fälschungen zum Holocaust",
+      "url": "https://www.tagesschau.de/faktenfinder/ki-fakes-holocaust-100.html",
+      "source_id": "ts-fact",
+      "source_name": "tagesschau · Faktenfinder",
+      "type": "media",
+      "country": "DE",
+      "region": "DE",
+      "published_at": "2026-05-08T16:16:15Z",
+      "stale": false
+    },
+    {
+      "id": "8467f3b3067b2c7c7eea621f",
+      "title": "Fake-Selfie mit Merz verbreitet sich online",
+      "url": "https://www.tagesschau.de/faktenfinder/merz-selfie-ki-100.html",
+      "source_id": "ts-fact",
+      "source_name": "tagesschau · Faktenfinder",
+      "type": "media",
+      "country": "DE",
+      "region": "DE",
+      "published_at": "2026-05-04T12:55:00Z",
+      "stale": false
     },
     {
       "id": "930775ea8e43a5d420c4cf44",
@@ -2136,85 +2521,157 @@
       "type": "media",
       "country": "DE",
       "region": "DE",
-      "published_at": "2026-04-24T11:16:05Z"
+      "published_at": "2026-04-24T11:16:05Z",
+      "stale": false
+    },
+    {
+      "id": "6119148a33d17d707e071825",
+      "title": "Pläne für Gesundheitsreform: Diese Kosten könnten auf Kassenpatienten zukommen",
+      "url": "https://www.tagesschau.de/faktenfinder/kontext/krankenkassen-reform-warken-100.html",
+      "source_id": "ts-fact",
+      "source_name": "tagesschau · Faktenfinder",
+      "type": "media",
+      "country": "DE",
+      "region": "DE",
+      "published_at": "2026-04-23T10:07:29Z",
+      "stale": false
+    },
+    {
+      "id": "1ef3372217a18fed2f7512b2",
+      "title": "Faktenfinder: Falschbehauptungen rund ums Tanken verbreitet",
+      "url": "https://www.tagesschau.de/faktenfinder/gestreckter-kraftstoff-100.html",
+      "source_id": "ts-fact",
+      "source_name": "tagesschau · Faktenfinder",
+      "type": "media",
+      "country": "DE",
+      "region": "DE",
+      "published_at": "2026-04-13T08:31:13Z",
+      "stale": false
+    },
+    {
+      "id": "a4674eaaff13f81300f8107f",
+      "title": "Folgen des Iran-Kriegs: Bereichern sich Mineralölkonzerne am Spritpreis?",
+      "url": "https://www.tagesschau.de/faktenfinder/kontext/steigende-benzinpreise-100.html",
+      "source_id": "ts-fact",
+      "source_name": "tagesschau · Faktenfinder",
+      "type": "media",
+      "country": "DE",
+      "region": "DE",
+      "published_at": "2026-03-21T13:12:16Z",
+      "stale": false
     }
   ],
   "sources": [
     {
       "id": "bt-topics",
       "state": "ok",
-      "count": 15
+      "count": 15,
+      "attempts": 1,
+      "last_success_at": "2026-11-10T20:28:10.589567Z"
     },
     {
       "id": "bt-hib",
       "state": "ok",
-      "count": 15
+      "count": 15,
+      "attempts": 1,
+      "last_success_at": "2026-11-10T20:28:10.282409Z"
     },
     {
       "id": "bt-press",
       "state": "ok",
-      "count": 15
+      "count": 15,
+      "attempts": 1,
+      "last_success_at": "2026-11-10T20:28:10.444930Z"
     },
     {
       "id": "breg",
       "state": "ok",
-      "count": 20
+      "count": 20,
+      "attempts": 1,
+      "last_success_at": "2026-11-10T20:28:10.443044Z"
     },
     {
       "id": "sh-press",
       "state": "failed",
-      "count": 0
+      "count": 0,
+      "attempts": 2,
+      "error": "URLError"
     },
     {
       "id": "sh-news",
       "state": "failed",
-      "count": 0
+      "count": 0,
+      "attempts": 2,
+      "error": "URLError"
     },
     {
       "id": "ts-politics",
       "state": "ok",
-      "count": 22
+      "count": 26,
+      "attempts": 1,
+      "last_success_at": "2026-11-10T20:28:10.485321Z"
     },
     {
       "id": "ts-europe",
       "state": "ok",
-      "count": 21
+      "count": 21,
+      "attempts": 1,
+      "last_success_at": "2026-11-10T20:28:10.499523Z"
     },
     {
       "id": "ts-world",
       "state": "ok",
-      "count": 22
+      "count": 35,
+      "attempts": 1,
+      "last_success_at": "2026-11-10T20:28:11.055929Z"
     },
     {
       "id": "ts-sh",
       "state": "ok",
-      "count": 20
+      "count": 20,
+      "attempts": 1,
+      "last_success_at": "2026-11-10T20:28:11.071130Z"
     },
     {
       "id": "ts-fact",
       "state": "ok",
-      "count": 22
+      "count": 35,
+      "attempts": 1,
+      "last_success_at": "2026-11-10T20:28:11.475555Z"
     },
     {
       "id": "un-world",
       "state": "ok",
-      "count": 22
+      "count": 30,
+      "attempts": 1,
+      "last_success_at": "2026-11-10T20:28:10.988250Z"
     },
     {
       "id": "un-geneva",
       "state": "disabled",
-      "count": 0
+      "count": 0,
+      "attempts": 0
     }
   ],
   "errors": [
     {
       "id": "sh-press",
-      "error": "URLError"
+      "error": "URLError",
+      "attempts": 2
     },
     {
       "id": "sh-news",
-      "error": "URLError"
+      "error": "URLError",
+      "attempts": 2
     }
   ],
-  "notice": "Source-provided titles only; original article at linked publisher. Not verified election data. Terms review required before public launch."
+  "summary": {
+    "active": 12,
+    "ok": 10,
+    "retried": 2,
+    "failed": 2,
+    "fresh_articles": 213,
+    "stale_articles": 0
+  },
+  "notice": "RSS titles and outbound publisher links only. Fresh vs stale marked. No verified election results. Source usage rights pending review."
 }
