@@ -3,9 +3,39 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **67**
+Anzahl dokumentierter Commits: **70**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T21:36:15+01:00 · `dd361cec1b25`
+
+**Commit:** ci(browser): real Chromium visual screenshot artifact for desktop and phone
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/dd361cec1b256d725d915c0a6343d350cbd58ddf)
+
+| Änderung | Pfad |
+|:--|:--|
+| A | `.github/workflows/visual.yml` |
+
+## 2026-11-10T21:36:13+01:00 · `8f1479460adc`
+
+**Commit:** test(browser): capture actual responsive UI screens and check map/news/election functionality
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/8f1479460adc1aac4e70dcf7f963f7c55941f512)
+
+| Änderung | Pfad |
+|:--|:--|
+| A | `tests/smoke_ui.py` |
+
+## 2026-11-10T20:34:59Z · `46756cbbaca9`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/46756cbbaca9f0c2c3bd6a7ae235251b8d0e9cd7)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T21:34:52+01:00 · `6c5ff61ad983`
 
