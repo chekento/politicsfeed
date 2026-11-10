@@ -3,9 +3,29 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **393**
+Anzahl dokumentierter Commits: **395**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T23:35:14+01:00 · `dd41baafb707`
+
+**Commit:** feat(priority): derive top visible headline-topic cards from selected ranking without inventing events
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/dd41baafb7071b275ff83a97b2b10832b8f61e54)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `ranking.js` |
+
+## 2026-11-10T22:34:17Z · `7e2bd8ae6b80`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/7e2bd8ae6b8060ba1d19f0561cf3439e78fdbbd4)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T22:34:07Z · `655108ae192b`
 
