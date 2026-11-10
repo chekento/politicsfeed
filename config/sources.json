@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "policy": "Title/link metadata only. Official RSS, rights review per source before public launch. Disabled sources are discovery candidates, not activated subscriptions; no paid news APIs. New Zealand Crown-ministerial official RSS items are attributed. RNZ candidate is not auto-enabled until reuse rights assessed.",
+  "policy": "Title/link metadata only. Official RSS, rights review per source before public launch. Disabled sources are discovery candidates, not activated subscriptions; no paid news APIs. New Zealand Crown-ministerial official RSS items are attributed. RNZ candidate is not auto-enabled until reuse rights assessed. UN Geneva publishes explicit public RSS headlines in its own RSS directory; only metadata/links ingested.",
   "sources": [
     {
       "id": "bt-topics",
@@ -665,6 +665,19 @@
       "rights_status": "rights_review_before_public_release",
       "evidence": "https://www.rnz.co.nz/rss/political.xml",
       "usage_note": "Feed exists, title/link syndication and public reproduction rights still to be reviewed; disabled until approved."
+    },
+    {
+      "id": "un-geneva-official-press",
+      "name": "United Nations Geneva · Press Releases",
+      "type": "official",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://www.ungeneva.org/news-media/press-releases-list/rss.xml",
+      "site": "ungeneva.org",
+      "enabled": true,
+      "rights_status": "publisher_offers_public_rss_title_syndication",
+      "evidence": "https://www.ungeneva.org/en/news-media/rss",
+      "usage_note": "UN Geneva explicitly offers this public RSS for headlines; store title and outbound article link only, attribution required; no article body or images. Independent of un-world endpoint."
     }
   ]
 }
