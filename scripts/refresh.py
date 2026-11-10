@@ -16,6 +16,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
+from signals import enrich_articles, group_headlines
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 CONFIG = ROOT / "config" / "sources.json"
@@ -250,19 +251,23 @@ def main():
             present_ids.add(old["id"])
     combined.sort(key=lambda a: a.get("published_at") or "", reverse=True)
     combined = combined[:MAX_TOTAL]
+    combined = enrich_articles(combined)
+    groups = group_headlines(combined)
     active = [s for s in statuses if s["state"] != "disabled"]
     successful = sum(s["state"] == "ok" for s in statuses)
     result = {
-        "schema": 2, "status": "partial" if successful and errors else "ok" if successful else "stale",
+        "schema": 3, "status": "partial" if successful and errors else "ok" if successful else "stale",
         "last_success_at": checked if successful else previous.get("last_success_at"),
-        "checked_at": checked, "articles": combined, "sources": statuses,
+        "checked_at": checked, "articles": combined, "headline_groups": groups, "sources": statuses,
         "errors": errors,
         "summary": {"active": len(active), "ok": successful,
                     "retried": sum(s["attempts"] == 2 for s in statuses),
                     "failed": len(errors),
                     "fresh_articles": len(fresh),
-                    "stale_articles": sum(a.get("stale") for a in combined)},
-        "notice": "RSS titles and outbound publisher links only. Fresh vs stale marked. No verified election results. Source usage rights pending review.",
+                    "stale_articles": sum(a.get("stale") for a in combined),
+                    "headline_similarity_groups": len(groups),
+                    "literal_geo_mentions": sum(len(a["geo_mentions"]) for a in combined)},
+        "notice": "RSS titles and outbound publisher links only. Fresh vs stale marked. Title-based place mentions and similarity groups are unverified leads, NOT event locations or confirmed event identities. No verified election results. Source usage rights pending review.",
     }
     OUTPUT.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print("PoliticsFeed:", result["summary"], "status=", result["status"])
