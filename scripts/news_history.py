@@ -7,6 +7,8 @@ A publisher may syndicate the same URL in multiple feeds: count its ID once.
 """
 import datetime as dt
 import json
+import re
+import unicodedata
 from pathlib import Path
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -14,6 +16,19 @@ OUTPUT=ROOT/"data/news-history.json"
 KEEP_DAYS=365
 DEDUP_DAYS=180
 MAX_IDS_PER_DAY=2500
+TOPIC_PHRASES={
+    "election":("wahl","wahlen","election","elections","voting","ballot","élection"),
+    "parliament":("bundestag","landtag","parliament","parlament","legislation","gesetzentwurf","congress"),
+    "economy":("haushalt","inflation","wirtschaft","economy","economic","budget","steuer"),
+    "climate":("klima","climate","energie","energy","emission","umwelt"),
+    "local":("kreistag","stadtrat","gemeinderat","kommunal","municipal","city council"),
+    "employment_ai":("arbeitsmarkt","jobmarkt","beschäftigung","employment","labour market","labor market","künstliche intelligenz","artificial intelligence"),
+}
+def classify_topics(article):
+    """Literal Unicode-safe title-phrase matches, NOT event or sentiment classification."""
+    title=unicodedata.normalize("NFKC",str(article.get("title") or "")).casefold()
+    return [topic for topic,terms in TOPIC_PHRASES.items()
+            if any(re.search(r"(?<![\w-])"+re.escape(t.casefold())+r"(?![\w-])",title) for t in terms)]
 
 
 def day_utc(value):
