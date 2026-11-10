@@ -3,9 +3,29 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **479**
+Anzahl dokumentierter Commits: **481**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-11T00:52:11+01:00 · `29170f1c4450`
+
+**Commit:** docs(home): surface 0.1.10 KI labour market search and honest first-observed RSS timeline
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/29170f1c44504dbd56ca77837d9fab3a869bc706)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `README.md` |
+
+## 2026-11-10T23:52:01Z · `4f91c428b542`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/4f91c428b54263525fe54d5008242a9e477f3c6d)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-11T00:51:52+01:00 · `edccbe95350e`
 
