@@ -3,9 +3,29 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **288**
+Anzahl dokumentierter Commits: **290**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T23:02:08+01:00 · `46c8333dc985`
+
+**Commit:** data(parties): register Elections New Zealand as seventh official party authority with 2026 election list provenance
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/46c8333dc985879481c7afd89c5abc55e203beed)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `config/party-registers.json` |
+
+## 2026-11-10T22:01:38Z · `c776e5ced28c`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/c776e5ced28c99bf83789d270cf927d847b5e6db)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T23:01:30+01:00 · `ea4d3b57fe8b`
 
