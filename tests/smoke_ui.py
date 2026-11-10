@@ -26,6 +26,21 @@ try:
             assert page.locator(".signals-panel").count() == 1,"Missing evidence-labeled signals panel"
             assert page.locator("link[rel='icon']").count()==1
             page.screenshot(path=str(OUT/(device+"-newsroom.png")),full_page=True)
+            sorter=page.locator('select[aria-label="Priorität und Sortierung der Nachrichten"]')
+            sorter.select_option("general")
+            assert page.locator(".priority-why").count()>0,"General prioritization has no reason breakdown"
+            page.locator(".priority-why summary").first.click()
+            assert "Aktualität" in page.locator(".priority-why").first.inner_text()
+            page.get_by_role("button",name="Prioritäten einstellen").click()
+            assert page.locator(".priority-settings").is_visible(),"Priority settings should be open"
+            page.locator('.priority-topic').filter(has_text="Wahlen").locator('input').check()
+            page.locator('textarea[aria-label="Eigene Nachrichten-Prioritätsschlagwörter"]').fill("Kreistag, Klimaschutz")
+            page.locator('select[aria-label="Priorisiertes Land"]').select_option("DE")
+            page.get_by_role("button",name="Auswahl anwenden").click()
+            assert page.locator('select[aria-label="Priorität und Sortierung der Nachrichten"]').input_value()=="personal"
+            assert "Kreistag" in page.locator('textarea[aria-label="Eigene Nachrichten-Prioritätsschlagwörter"]').input_value()
+            assert page.locator(".priority-why").count()>0
+            page.screenshot(path=str(OUT/(device+"-priority.png")),full_page=True)
             def go(name):
                 if device=="phone":
                     page.locator("#menu").click()
@@ -75,7 +90,7 @@ try:
             assert page.locator(".party-entry").count()==0,"Countries without reviewed party inventory must not fabricate entries"
             assert "noch keine Parteieinträge" in page.locator("#view").inner_text()
             go("sources")
-            assert page.locator(".source-row").count() >= 51,"New Zealand official RSS and disabled RNZ candidate must be visible"
+            assert page.locator(".source-row").count() >= 52,"New Zealand official RSS and disabled RNZ candidate must be visible"
             assert page.locator(".reliability-panel").count()==1,"Missing RSS reliability dashboard"
             assert "Verlässlichkeit" in page.locator(".reliability-panel").inner_text()
             page.screenshot(path=str(OUT/(device+"-sources.png")),full_page=True)
@@ -84,7 +99,7 @@ try:
             page.close()
         assert not errors,"Uncaught JavaScript errors: "+str(errors)
         browser.close()
-        print("Visual smoke passed: desktop + phone, evidence signals, headline mention map, charts, source health. Saved 12 actual app screenshots.")
+        print("Visual smoke passed: desktop + phone, evidence signals, headline mention map, charts, source health. Saved 14 actual app screenshots.")
 finally:
     process.terminate()
     process.wait(timeout=5)
