@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "version": "0.1.5-alpha",
+  "description": "Modular user-initiated YouTube searches per party; no YouTube API, embedded player, background search, or invented video availability.",
+  "default_language": "de",
+  "terms": [
+    {
+      "id": "overview",
+      "label": "Parteivideos allgemein",
+      "terms_de": "",
+      "terms_en": ""
+    },
+    {
+      "id": "news",
+      "label": "Aktuelle Nachrichten",
+      "terms_de": "Politik aktuell Nachrichten",
+      "terms_en": "political news latest"
+    },
+    {
+      "id": "election",
+      "label": "Wahlkampf und Wahlen",
+      "terms_de": "Wahlkampf Wahl election",
+      "terms_en": "election campaign"
+    },
+    {
+      "id": "interview",
+      "label": "Interviews",
+      "terms_de": "Interview Gespräch",
+      "terms_en": "interview"
+    },
+    {
+      "id": "parliament",
+      "label": "Parlamentsreden",
+      "terms_de": "Bundestag Landtag Rede",
+      "terms_en": "parliament speech debate"
+    },
+    {
+      "id": "debate",
+      "label": "Debatten und Diskussionen",
+      "terms_de": "Debatte Diskussion Talkrunde",
+      "terms_en": "debate discussion"
+    },
+    {
+      "id": "press",
+      "label": "Pressekonferenzen",
+      "terms_de": "Pressekonferenz Statement",
+      "terms_en": "press conference statement"
+    },
+    {
+      "id": "program",
+      "label": "Wahlprogramm und Positionen",
+      "terms_de": "Wahlprogramm Politik Positionen",
+      "terms_en": "party manifesto policy program"
+    },
+    {
+      "id": "regional",
+      "label": "Regional- und Kommunalpolitik",
+      "terms_de": "Kommunalpolitik Kreistag Stadtrat regional",
+      "terms_en": "local regional politics council"
+    }
+  ],
+  "time_scopes": [
+    {
+      "id": "any",
+      "label": "Alle Zeiträume",
+      "suffix_de": "",
+      "suffix_en": ""
+    },
+    {
+      "id": "year",
+      "label": "Aktuelles Jahr",
+      "suffix_de": "2026",
+      "suffix_en": "2026"
+    },
+    {
+      "id": "historical",
+      "label": "Historische Aufnahmen",
+      "suffix_de": "historisch Archiv",
+      "suffix_en": "historical archive"
+    }
+  ],
+  "privacy": "These are hyperlinks only. Party name, chosen topic and country are transmitted to YouTube only after an explicit click; YouTube may process visitor metadata and cookies.",
+  "link_mode": "youtube_results_search_only",
+  "result_claim": "Search destination is not a confirmation that any result exists or is authentic.",
+  "site": "https://www.youtube.com/results"
+}
