@@ -3,9 +3,29 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **131**
+Anzahl dokumentierter Commits: **133**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T21:58:47+01:00 · `26de3d7f9256`
+
+**Commit:** chore(app): mark research-signals build v0.1.3-alpha
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/26de3d7f92564c65ba63ff8f5f4dd5027e81ff96)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `app.js` |
+
+## 2026-11-10T20:58:44Z · `53d69cfc66e5`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/53d69cfc66e5c9d437a7e8de2f868d5c7617b436)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T21:58:36+01:00 · `ecadc28a284b`
 
