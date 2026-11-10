@@ -44,6 +44,14 @@ try:
             assert "KEINE AMTLICHEN" in page.locator("#view").inner_text()
             assert page.locator(".chart-card").count()>=2
             page.screenshot(path=str(OUT/(device+"-elections.png")),full_page=True)
+            go("parties")
+            assert page.locator(".party-entry").count() >= 30,"Global party seed catalog not visible"
+            assert page.locator(".party-term").count() >= 30,"Missing party source aliases/tags"
+            assert "Dokumentierte Namen" in page.locator("#view").inner_text()
+            page.screenshot(path=str(OUT/(device+"-parties.png")),full_page=True)
+            page.locator('select[aria-label="Land des Parteienkatalogs"]').select_option("FR")
+            assert page.locator(".party-entry").count()==0,"Countries without reviewed party inventory must not fabricate entries"
+            assert "noch keine Parteieinträge" in page.locator("#view").inner_text()
             go("sources")
             assert page.locator(".source-row").count() >= 35
             page.screenshot(path=str(OUT/(device+"-sources.png")),full_page=True)
@@ -52,7 +60,7 @@ try:
             page.close()
         assert not errors,"Uncaught JavaScript errors: "+str(errors)
         browser.close()
-        print("Visual smoke passed: desktop + phone, evidence signals, headline mention map, charts, source health. Saved 10 actual app screenshots.")
+        print("Visual smoke passed: desktop + phone, evidence signals, headline mention map, charts, source health. Saved 12 actual app screenshots.")
 finally:
     process.terminate()
     process.wait(timeout=5)
