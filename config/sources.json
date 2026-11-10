@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "policy": "Publisher-provided RSS/Atom headlines and outgoing links only. Rights review required before public deployment.",
+  "sources": [
+    {
+      "id": "bt-topics",
+      "name": "Deutscher Bundestag · Aktuelle Themen",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/aktuellethemen.rss",
+      "site": "bundestag.de",
+      "enabled": true
+    },
+    {
+      "id": "bt-hib",
+      "name": "Bundestag · Kurzmeldungen (hib)",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/hib.rss",
+      "site": "bundestag.de",
+      "enabled": true
+    },
+    {
+      "id": "bt-press",
+      "name": "Bundestag · Pressemitteilungen",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/pressemitteilungen.rss",
+      "site": "bundestag.de",
+      "enabled": true
+    },
+    {
+      "id": "breg",
+      "name": "Bundesregierung · Aktuelles",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundesregierung.de/service/rss/breg-de/1151242/feed.xml",
+      "site": "bundesregierung.de",
+      "enabled": true
+    },
+    {
+      "id": "sh-press",
+      "name": "Schleswig-Holstein · Landesregierung",
+      "type": "official",
+      "region": "SH",
+      "country": "DE",
+      "url": "https://www.schleswig-holstein.de/DE/landesportal/service/RSS/RSS_PI_alle/RSSNewsfeed_PI_alle.xml",
+      "site": "schleswig-holstein.de",
+      "enabled": true
+    },
+    {
+      "id": "sh-news",
+      "name": "Schleswig-Holstein · Meldungen",
+      "type": "official",
+      "region": "SH",
+      "country": "DE",
+      "url": "https://www.schleswig-holstein.de/DE/landesportal/service/RSS/RSS_Startseitenmeldungen/RSSNewsfeed_Startseitenmeldungen.xml",
+      "site": "schleswig-holstein.de",
+      "enabled": true
+    },
+    {
+      "id": "ts-politics",
+      "name": "tagesschau · Innenpolitik",
+      "type": "media",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/index~rss2.xml",
+      "site": "tagesschau.de",
+      "enabled": true
+    },
+    {
+      "id": "ts-europe",
+      "name": "tagesschau · Europa",
+      "type": "media",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://www.tagesschau.de/ausland/europa/index~rss2.xml",
+      "site": "tagesschau.de",
+      "enabled": true
+    },
+    {
+      "id": "ts-world",
+      "name": "tagesschau · Ausland",
+      "type": "media",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://www.tagesschau.de/ausland/index~rss2.xml",
+      "site": "tagesschau.de",
+      "enabled": true
+    },
+    {
+      "id": "ts-sh",
+      "name": "tagesschau · Schleswig-Holstein",
+      "type": "media",
+      "region": "SH",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/inland/regional/schleswigholstein/index~rss2.xml",
+      "site": "tagesschau.de",
+      "enabled": true
+    },
+    {
+      "id": "ts-fact",
+      "name": "tagesschau · Faktenfinder",
+      "type": "media",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/faktenfinder/index~rss2.xml",
+      "site": "tagesschau.de",
+      "enabled": true
+    },
+    {
+      "id": "un-world",
+      "name": "UN News · Global",
+      "type": "official",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+      "site": "news.un.org",
+      "enabled": true
+    },
+    {
+      "id": "un-geneva",
+      "name": "UN News · Geneva",
+      "type": "official",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+      "site": "news.un.org",
+      "enabled": false
+    }
+  ]
+}

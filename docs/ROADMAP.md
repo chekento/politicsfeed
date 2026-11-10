@@ -1,0 +1,22 @@
+# PoliticsFeed roadmap
+
+## 0.1.0-alpha — foundation
+Source-first RSS/Atom snapshot collector; source controls; status and freshness; 195-state selector; selectable country research queries; Germany -> SH -> Stormarn -> Ahrensburg pilot; party research watchlist; election authority links; accessible responsive dashboard; no API-provider dependency for news; privacy-first.
+
+## 0.2 — genuine geographic depth
+Versioned Germany geographic IDs (AGS/ARS, NUTS, municipalities, boroughs, precincts with exact time-varying topology). Open-source boundary import and official dataset attribution; local council and meeting metadata per municipality with explicit rights checks. Regional name matching must not depend on keyword-only guesswork.
+
+## 0.3 — verified party registry
+Country-specific official registries plus verified Party Facts linking; distinguish registered/active/national/regional/elected/historical party status. No invented world party count. Source and as-of date required for each entity.
+
+## 0.4 — official election center
+Election calendar, documented election-system rules, status-aware official result import, geographic reporting percentages, corrections and histories. Separate polling, projection, preliminary and final results. Never label election results live without data contract, timestamp and data delivery.
+
+## 0.5 — newsroom intelligence
+Cross-language story clustering, editorial fact provenance, document access, attribution and human review; evaluate EU AI Act obligations before enabling AI. Avoid political targeting and sensitive inference.
+
+## 1.0 — publication gate
+Legal clearance, accessibility, reproducible build, monitoring without unnecessary personal data, secure hosting, transparent source governance, corrections process, and verified rights.
+
+### Non-goals for 0.1
+No real-time election results or vote estimates, no full article scraping, no political profile inference, no automated campaigning, no generative AI text output, no asserted legal certification.

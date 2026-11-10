@@ -1,0 +1,40 @@
+name: PoliticsFeed · Validate and refresh RSS
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "7,37 * * * *"
+  push:
+    paths:
+      - "scripts/**"
+      - "tests/**"
+      - "config/**"
+      - ".github/workflows/refresh.yml"
+permissions:
+  contents: write
+concurrency:
+  group: politicsfeed-news-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate parser
+        run: python -m unittest discover -s tests -v
+      - name: Fetch source RSS metadata
+        run: python scripts/refresh.py
+      - name: Commit source snapshot (if changed)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/news.json
+          if ! git diff --cached --quiet; then
+            git commit -m "data: refresh attributed RSS headlines [skip ci]"
+            git push
+          fi

@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "status": "not_yet_fetched",
+  "last_success_at": null,
+  "checked_at": null,
+  "articles": [],
+  "sources": [],
+  "errors": [],
+  "notice": "No scheduled update has run. Run python3 scripts/refresh.py. No live headlines or election results are implied."
+}
