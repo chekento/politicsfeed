@@ -1,8 +1,8 @@
 {
   "schema": 3,
   "status": "partial",
-  "last_success_at": "2026-11-10T21:35:56.263785Z",
-  "checked_at": "2026-11-10T21:35:56.263785Z",
+  "last_success_at": "2026-11-10T21:37:05.611480Z",
+  "checked_at": "2026-11-10T21:37:05.611480Z",
   "articles": [
     {
       "id": "8a12d15829e2763b316a51bd",
@@ -12648,28 +12648,28 @@
       "state": "ok",
       "count": 15,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:35:38.875873Z"
+      "last_success_at": "2026-11-10T21:36:47.813429Z"
     },
     {
       "id": "bt-hib",
       "state": "ok",
       "count": 15,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:35:38.587402Z"
+      "last_success_at": "2026-11-10T21:36:47.558601Z"
     },
     {
       "id": "bt-press",
       "state": "ok",
       "count": 15,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:35:38.731159Z"
+      "last_success_at": "2026-11-10T21:36:47.680688Z"
     },
     {
       "id": "breg",
       "state": "ok",
       "count": 20,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:35:38.573113Z"
+      "last_success_at": "2026-11-10T21:36:47.731588Z"
     },
     {
       "id": "sh-press",
@@ -12690,35 +12690,35 @@
       "state": "ok",
       "count": 26,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:35:38.504152Z"
+      "last_success_at": "2026-11-10T21:36:47.724705Z"
     },
     {
       "id": "ts-europe",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:35:38.430449Z"
+      "last_success_at": "2026-11-10T21:36:47.743411Z"
     },
     {
       "id": "ts-world",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:35:39.091074Z"
+      "last_success_at": "2026-11-10T21:36:48.187040Z"
     },
     {
       "id": "ts-sh",
       "state": "ok",
       "count": 20,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:35:39.065375Z"
+      "last_success_at": "2026-11-10T21:36:48.122508Z"
     },
     {
       "id": "ts-fact",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:35:39.408718Z"
+      "last_success_at": "2026-11-10T21:36:48.489430Z"
     },
     {
       "id": "un-world",
@@ -12738,161 +12738,161 @@
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:35:39.408737Z"
+      "last_success_at": "2026-11-10T21:36:48.320995Z"
     },
     {
       "id": "ts-state-by",
       "state": "ok",
       "count": 34,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:35:39.357826Z"
+      "last_success_at": "2026-11-10T21:36:48.414899Z"
     },
     {
       "id": "ts-state-be",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:35:39.588239Z"
+      "last_success_at": "2026-11-10T21:36:48.421583Z"
     },
     {
       "id": "ts-state-bb",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:35:39.726003Z"
+      "last_success_at": "2026-11-10T21:36:48.668432Z"
     },
     {
       "id": "ts-state-hb",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:35:39.786942Z"
+      "last_success_at": "2026-11-10T21:36:48.682588Z"
     },
     {
       "id": "ts-state-hh",
       "state": "ok",
       "count": 11,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:35:39.850505Z"
+      "last_success_at": "2026-11-10T21:36:48.673264Z"
     },
     {
       "id": "ts-state-he",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:35:40.198751Z"
+      "last_success_at": "2026-11-10T21:36:48.959246Z"
     },
     {
       "id": "ts-state-mv",
       "state": "ok",
       "count": 16,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:35:40.002997Z"
+      "last_success_at": "2026-11-10T21:36:48.873058Z"
     },
     {
       "id": "ts-state-ni",
       "state": "ok",
       "count": 25,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:35:40.215496Z"
+      "last_success_at": "2026-11-10T21:36:48.955145Z"
     },
     {
       "id": "ts-state-nw",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:35:40.423709Z"
+      "last_success_at": "2026-11-10T21:36:49.229609Z"
     },
     {
       "id": "ts-state-rp",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:35:40.423694Z"
+      "last_success_at": "2026-11-10T21:36:49.220986Z"
     },
     {
       "id": "ts-state-sl",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:35:40.534217Z"
+      "last_success_at": "2026-11-10T21:36:49.254617Z"
     },
     {
       "id": "ts-state-sn",
       "state": "ok",
       "count": 13,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:35:40.518683Z"
+      "last_success_at": "2026-11-10T21:36:49.300077Z"
     },
     {
       "id": "ts-state-st",
       "state": "ok",
       "count": 31,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:35:40.796983Z"
+      "last_success_at": "2026-11-10T21:36:49.437386Z"
     },
     {
       "id": "ts-state-th",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:35:40.830484Z"
+      "last_success_at": "2026-11-10T21:36:49.467492Z"
     },
     {
       "id": "ts-inland",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:35:41.052825Z"
+      "last_success_at": "2026-11-10T21:36:49.787145Z"
     },
     {
       "id": "ts-investigativ",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:35:41.121221Z"
+      "last_success_at": "2026-11-10T21:36:49.857594Z"
     },
     {
       "id": "ts-africa",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:35:41.033710Z"
+      "last_success_at": "2026-11-10T21:36:49.743653Z"
     },
     {
       "id": "ts-asia",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:35:41.033695Z"
+      "last_success_at": "2026-11-10T21:36:49.773273Z"
     },
     {
       "id": "ts-americas",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:35:41.311145Z"
+      "last_success_at": "2026-11-10T21:36:49.910075Z"
     },
     {
       "id": "ts-oceania",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:35:41.354460Z"
+      "last_success_at": "2026-11-10T21:36:49.949352Z"
     },
     {
       "id": "eu-commission-en",
       "state": "ok",
       "count": 10,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:35:42.017952Z"
+      "last_success_at": "2026-11-10T21:36:50.932845Z"
     },
     {
       "id": "eu-council-en",
       "state": "ok",
       "count": 20,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:35:41.525785Z"
+      "last_success_at": "2026-11-10T21:36:50.021193Z"
     },
     {
       "id": "ndr-sh",
