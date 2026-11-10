@@ -1,0 +1,240 @@
+"use strict";
+/* PoliticsFeed v0.1.0-alpha: no telemetry, remote scripts, AI output or direct publisher fetches. */
+const ISO = "AD AE AF AG AL AM AO AR AT AU AZ BA BB BD BE BF BG BH BI BJ BN BO BR BS BT BW BY BZ CA CD CF CG CH CI CL CM CN CO CR CU CV CY CZ DE DJ DK DM DO DZ EC EE EG ER ES ET FI FJ FM FR GA GB GD GE GH GM GN GQ GR GT GW GY HN HR HT HU ID IE IL IN IQ IR IS IT JM JO JP KE KG KH KI KM KN KP KR KW KZ LA LB LC LI LK LR LS LT LU LV LY MA MC MD ME MG MH MK ML MM MN MR MT MU MV MW MX MY MZ NA NE NG NI NL NO NP NR NZ OM PA PE PG PH PK PL PS PT PW PY QA RO RS RU RW SA SB SC SD SE SG SI SK SL SM SN SO SR SS ST SV SY SZ TD TG TH TJ TL TM TN TO TR TT TV TZ UA UG US UY UZ VA VC VE VN VU WS YE ZA ZM ZW".split(" ");
+const REGIONS = [
+  ["DE","Bundespolitik","Deutschland"],
+  ["SH","Schleswig-Holstein","Landespolitik"],
+  ["STORMARN","Kreis Stormarn","Kreisverwaltung und Kreistag"],
+  ["AHRENSBURG","Stadt Ahrensburg","Stadtvertretung und Ausschüsse"]
+];
+const STATES = ["Baden-Württemberg","Bayern","Berlin","Brandenburg","Bremen","Hamburg","Hessen","Mecklenburg-Vorpommern","Niedersachsen","Nordrhein-Westfalen","Rheinland-Pfalz","Saarland","Sachsen","Sachsen-Anhalt","Schleswig-Holstein","Thüringen"];
+const OFFICIAL = [
+  {title:"Bundeswahlleiterin – Wahlergebnisse und Open Data",url:"https://www.bundeswahlleiterin.de/bundestagswahlen/2025/ergebnisse/opendata.html",desc:"Amtliche Bundestagswahldaten, CSV/XML, Status und Datenstände"},
+  {title:"Deutscher Bundestag – parlamentarische Nachrichten",url:"https://www.bundestag.de/services/rss/",desc:"Direkte RSS-Quellen aus dem Parlament"},
+  {title:"Kreis Stormarn – Politik",url:"https://www.kreis-stormarn.de/",desc:"Offizielle Kreisverwaltung und Informationen zur Kommunalpolitik"},
+  {title:"Stadt Ahrensburg – Stadtvertretung",url:"https://www.ahrensburg.de/B%C3%BCrger-Stadt/Politik-Ortsrecht/Stadtvertretung/",desc:"Stadtvertretung, Ausschüsse und Zugang zum Bürgerinformationssystem"},
+  {title:"Land Schleswig-Holstein – RSS-Quellen",url:"https://www.schleswig-holstein.de/DE/landesportal/service/RSS/rss_node",desc:"Öffentliche Quellen und Medieninformationen"}
+];
+const COUNTRY_NAMES = new Intl.DisplayNames(["de"],{type:"region"});
+function countryName(code){try{return COUNTRY_NAMES.of(code) || code}catch{return code}}
+let news={schema:1,status:"not_yet_fetched",articles:[],sources:[],errors:[],last_success_at:null,checked_at:null};
+let catalog={sources:[]};
+const state={view:"news",country:"ALL",region:"DE",land:"Schleswig-Holstein",search:"",sourceType:"all",disabledSources:new Set(),watch:[],persist:false,worldSearch:""};
+const view=document.getElementById("view");
+const nav=document.getElementById("nav");
+const sync=document.getElementById("sync");
+const storageKey="politicsfeed-v0.1-local-settings";
+try{
+  const prior=JSON.parse(localStorage.getItem(storageKey)||"null");
+  if(prior && prior.consent===true){
+    state.persist=true;
+    if(ISO.includes(prior.country)||prior.country==="ALL")state.country=prior.country;
+    if(REGIONS.some(r=>r[0]===prior.region))state.region=prior.region;
+    if(STATES.includes(prior.land))state.land=prior.land;
+    if(["all","official","media"].includes(prior.sourceType))state.sourceType=prior.sourceType;
+    if(Array.isArray(prior.disabledSources))state.disabledSources=new Set(prior.disabledSources.filter(x=>typeof x==="string"));
+    if(Array.isArray(prior.watch))state.watch=prior.watch.filter(x=>typeof x==="string").slice(0,30);
+  }
+}catch{ /* corrupt preferences are ignored */ }
+function persist(){
+  if(!state.persist)return;
+  try{localStorage.setItem(storageKey,JSON.stringify({consent:true,country:state.country,region:state.region,land:state.land,sourceType:state.sourceType,disabledSources:[...state.disabledSources],watch:state.watch}))}catch{}
+}
+function E(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=String(text);return e}
+function append(p,...kids){for(const k of kids){if(k)p.append(k)}return p}
+function A(text,url,cls="external"){
+  const a=E("a",cls,text);
+  try{const parsed=new URL(url);if(parsed.protocol==="https:"||parsed.protocol==="http:"&&parsed.hostname==="localhost")a.href=parsed.href;else a.removeAttribute("href")}catch{}
+  a.target="_blank";a.rel="noopener noreferrer";return a;
+}
+function B(label,action,cls="btn"){const b=E("button",cls,label);b.type="button";b.addEventListener("click",action);return b}
+function info(text){return E("p","note",text)}
+function hero(kicker,title,description){const out=E("section","hero");append(out,E("div","eyebrow",kicker),E("h1","title",title),E("p","lead",description));return out}
+function headline(title,small){const h=E("div","heading");append(h,E("h2","",title),E("span","note",small||""));return h}
+function stat(label,value,sub){const c=E("div","stat");append(c,E("div","label",label),E("div","num",value),E("div","micro",sub));return c}
+function card(title,description,tag){const c=E("article","card");if(tag)c.append(E("span","badge",tag));append(c,E("h3","",title),E("p","",description));return c}
+function time(value){if(!value)return "Zeit unbekannt";const d=new Date(value);return Number.isNaN(d.getTime())?"Zeit unbekannt":d.toLocaleString("de-DE",{dateStyle:"short",timeStyle:"short"})}
+function badge(text,type="muted"){return E("span","badge "+type,text)}
+function searchUrl(terms){return "https://www.google.com/search?q="+encodeURIComponent(terms)}
+function createResearch(terms){
+  const c=E("div","panel");append(c,E("h3","","Live-Recherche via Suchbegriffe"),info("Recherche öffnet eine externe Suchmaschine erst nach Klick. Es werden keine Suchergebnisse im Hintergrund abgerufen oder als geprüfte Nachrichten dargestellt."));
+  const form=E("form","inline-form");const input=E("input","field");input.type="search";input.value=terms||"";input.placeholder="z. B. Wahlrecht, Landtag, Haushalt";input.setAttribute("aria-label","Recherchebegriff");
+  const b=E("button","btn primary","Externe Suche öffnen");b.type="submit";
+  form.addEventListener("submit",event=>{event.preventDefault();const q=input.value.trim();if(q)window.open(searchUrl(q),"_blank","noopener,noreferrer")});
+  append(form,input,b);c.append(form);
+  return c;
+}
+function sectionCards(data){
+  const grid=E("div","cards");for(const x of data){const c=card(x.title,x.desc,x.tag);if(x.url)c.append(A("Offizielle Seite öffnen ↗",x.url));grid.append(c)}return grid;
+}
+function changeView(name){
+  state.view=name;for(const b of nav.querySelectorAll("button[data-view]"))b.classList.toggle("active",b.dataset.view===name);
+  document.getElementById("crumb").textContent=name.toUpperCase();
+  document.querySelector(".sidebar").classList.remove("open");
+  document.getElementById("menu").setAttribute("aria-expanded","false");
+  render();
+}
+nav.addEventListener("click",event=>{const b=event.target.closest("button[data-view]");if(b)changeView(b.dataset.view)});
+document.getElementById("menu").addEventListener("click",()=>{
+  const side=document.querySelector(".sidebar");const open=side.classList.toggle("open");document.getElementById("menu").setAttribute("aria-expanded",String(open))
+});
+document.querySelector(".brand").addEventListener("click",event=>{event.preventDefault();changeView("news")});
+function allowedSource(sourceId){const s=catalog.sources.find(s=>s.id===sourceId);return Boolean(s&&s.enabled&&!state.disabledSources.has(sourceId)&&(state.sourceType==="all"||s.type===state.sourceType))}
+function visibleNews(){
+  const q=state.search.toLocaleLowerCase("de");
+  return news.articles.filter(a=>{
+    if(!allowedSource(a.source_id))return false;
+    if(state.country!=="ALL" && a.country!==state.country)return false;
+    if(state.country==="DE" && state.region!=="DE" && a.region!==state.region)return false;
+    return !q||(a.title||"").toLocaleLowerCase("de").includes(q)||(a.source_name||"").toLocaleLowerCase("de").includes(q)
+  });
+}
+function topStats(){
+  const wrap=E("div","stats");
+  const success=new Set(news.sources.filter(s=>s.state==="ok").map(s=>s.id)).size;
+  append(wrap,stat("Länder im Katalog",ISO.length,"193 UN + 2 Beobachter"),stat("Erfasste Feed-Titel",news.articles.length,"Nicht Wahlresultate"),stat("Erreichbare Feeds",success+"/"+catalog.sources.filter(s=>s.enabled).length,"Letzter Aktualisierungslauf"),stat("Letzter Abruf",news.checked_at?time(news.checked_at):"–",news.status==="partial"?"Teilweise fehlgeschlagen":news.status));
+  return wrap;
+}
+function filters(){
+  const bar=E("div","toolbar");
+  const c=E("select","field");c.setAttribute("aria-label","Land auswählen");c.append(new Option("Alle Länder","ALL"));
+  for(const code of [...ISO].sort((a,b)=>countryName(a).localeCompare(countryName(b),"de")))c.append(new Option(countryName(code),code));
+  c.value=state.country;c.addEventListener("change",()=>{state.country=c.value;persist();render()});
+  const t=E("select","field");t.setAttribute("aria-label","Quellentyp");t.append(new Option("Alle Quellentypen","all"),new Option("Offizielle Stellen","official"),new Option("Journalistische Medien","media"));t.value=state.sourceType;t.addEventListener("change",()=>{state.sourceType=t.value;persist();render()});
+  const form=E("form","inline-form");const search=E("input","search-field");search.placeholder="Schlagwort, Thema oder Quelle …";search.value=state.search;search.type="search";search.setAttribute("aria-label","Feed durchsuchen");
+  form.addEventListener("submit",ev=>{ev.preventDefault();state.search=search.value.trim();render()});
+  const searchButton=E("button","btn","Suchen");searchButton.type="submit";
+  append(form,search,searchButton);append(bar,c,t,form);
+  if(state.country==="DE"){const r=E("select","field");r.setAttribute("aria-label","Deutsche Gebietsebene");for(const [value,name] of REGIONS)r.append(new Option(name,value));r.value=state.region;r.addEventListener("change",()=>{state.region=r.value;persist();render()});bar.append(r)}
+  return bar;
+}
+function articleItem(a){
+  const box=E("article","item");const body=E("div");const topline=E("div","pill-row");
+  append(topline,badge(a.type==="official"?"Amtliche Quelle":"Medienquelle",a.type==="official"?"":"muted"),badge(a.region==="GLOBAL"?"International":a.region==="SH"?"Schleswig-Holstein":countryName(a.country)));
+  const title=E("h3");title.append(A(a.title,a.url,""));const meta=E("div","meta");append(meta,E("span","",a.source_name),E("span","","·"),E("span","",time(a.published_at)));
+  append(body,topline,title,meta);append(box,body,A("↗",a.url,"arrow-link"));return box;
+}
+function newsroom(){
+  const h=hero("GLOBAL NEWS INTELLIGENCE","PoliticsFeed · Newsroom","Politische Schlagzeilen aus kuratierten, öffentlich angebotenen RSS-Feeds. Quellen und Abrufzeiten bleiben sichtbar. Keine Artikelvolltexte, keine synthetischen Nachrichten und keine vermeintlichen Live-Wahlergebnisse.");
+  const actions=E("div","hero-actions");append(actions,B("Quellen verwalten",()=>changeView("sources"),"btn primary"),B("Deutsche Lokalpolitik",()=>changeView("germany"),"btn outline"));h.append(actions);view.append(h,topStats(),filters());
+  view.append(headline("Quellenmeldungen","Snapshot · "+(news.last_success_at?time(news.last_success_at):"noch kein Abruf")));
+  if(news.status!=="ok")view.append(E("div","warning",news.status==="not_yet_fetched"?"Noch keine Daten geladen: Der Feed-Workflow muss zunächst ausgeführt werden.":"Quellenwarnung: "+news.errors.length+" Feed(s) fehlgeschlagen. Aktuelle Ergebnisse dürfen nicht aus fehlenden Daten abgeleitet werden."));
+  const items=visibleNews();
+  const list=E("div","articles");
+  if(!items.length){list.append(E("div","empty","Keine passenden Einträge im derzeitigen Quellensnapshot. Für viele Länder und auf kommunaler Ebene ist noch kein eigener automatischer Feed angeschlossen. Verwende die externe Recherche oder passe die Filter an."))}
+  else for(const article of items.slice(0,100))list.append(articleItem(article));
+  view.append(list);
+  if(items.length>100)view.append(info("100 von "+items.length+" passenden Meldungen angezeigt. Suche oder Filter enger fassen."));
+  view.append(headline("Recherche & Quellennachweis","ohne kostenpflichtige Nachrichten-API"));
+  view.append(createResearch((state.country==="ALL"?"Politik aktuell":countryName(state.country)+" Politik aktuell")+(state.search?" "+state.search:"")));
+}
+function world(){
+  view.append(hero("GLOBAL RESEARCH","World Political Atlas","195 Staaten nach der UN-bezogenen Zählung. Auswahl und Stichwortrecherche sind funktionsfähig; umfassende nationale Parteienregister, Parlamente und Wahlstatistiken sind Ausbauziele und werden nicht vorgetäuscht."),topStats());
+  const p=E("div","panel");append(p,E("h3","","Land auswählen"),info("Wähle ein Land für Nachrichtenfilter und externe Quellenrecherche. Nachrichten werden einem Land nur zugeordnet, wenn die registrierte Quelle dies ausdrücklich definiert."));
+  const form=E("form","toolbar");const inp=E("input","search-field");inp.type="search";inp.placeholder="Staat suchen …";inp.value=state.worldSearch;
+  inp.setAttribute("aria-label","Land im Katalog suchen");
+  form.addEventListener("submit",e=>{e.preventDefault();state.worldSearch=inp.value.trim();render()});
+  append(form,inp,E("button","btn","Filtern"));form.lastChild.type="submit";p.append(form);
+  const list=E("div","country-list");
+  const countryCodes=ISO.filter(c=>countryName(c).toLocaleLowerCase("de").includes(state.worldSearch.toLocaleLowerCase("de"))).sort((a,b)=>countryName(a).localeCompare(countryName(b),"de"));
+  for(const code of countryCodes){const b=B(countryName(code),()=>{state.country=code;state.region="DE";persist();changeView("news")},"");if(state.country===code)b.classList.add("chosen");list.append(b)}
+  p.append(list);view.append(p);
+  view.append(headline("Unabhängig recherchieren","Externe Suchanfragen nur nach Klick"));
+  view.append(createResearch(state.country==="ALL"?"internationale Wahlen Parteien Politik":countryName(state.country)+" Wahl Parteien Parlament"));
+}
+function germany(){
+  view.append(hero("GERMANY · HYPERLOCAL PILOT","Von Berlin bis vor die Haustür","Das Datenmodell trennt Bundesländer, Kreise, Gemeinden und Wahlbezirke. Der erste Gebietspfad führt nach Schleswig-Holstein, Stormarn und Ahrensburg. Nicht verfügbare kommunale Live-Daten werden ausdrücklich als solche ausgewiesen."));
+  const stats=E("div","stats");append(stats,stat("Bundesländer","16","Alle auswählbar"),stat("Pilotregion","Schleswig-Holstein","Offizielle Quellen + RSS"),stat("Kreis","Stormarn","Behördenverknüpfung"),stat("Gemeinde","Ahrensburg","Lokale Gremien-Recherche"));view.append(stats);
+  const split=E("div","split");const left=E("div","panel");append(left,E("h3","","Gebietstiefe"),info("Bundesland auswählen (v0.1 unterstützt den Datenpfad Schleswig-Holstein, alle weiteren Bundesländer folgen)."));
+  const select=E("select","field");select.setAttribute("aria-label","Bundesland");for(const name of STATES)select.append(new Option(name,name));select.value=state.land;select.addEventListener("change",()=>{state.land=select.value;persist();render()});left.append(select);
+  if(state.land==="Schleswig-Holstein"){
+    for(let i=0;i<REGIONS.length;i++){const [value,label,detail]=REGIONS[i];const line=E("div","step");append(line,E("span","index",String(i+1)),append(E("div"),E("strong","",label),E("small","",detail)));left.append(line)}
+    const actions=E("div","links");for(const [code,label] of REGIONS)actions.append(B(label,()=>{state.country="DE";state.region=code;persist();changeView("news")},"btn small"));left.append(actions)
+  }else left.append(E("div","warning","Für "+state.land+" ist das kommunale Quellen- und Gebietsdatenmodell noch nicht implementiert. Keine lokalen Echtzeit-Daten vorhanden."));
+  const right=E("div","panel");append(right,E("h3","","Amtliche lokale Informationspunkte"),info("Offizielle externe Anlaufstellen; diese Seiten werden nicht automatisiert geparst."));
+  for(const s of OFFICIAL.slice(2)){const row=E("div","list-row");append(row,A(s.title,s.url),badge("Amtlich"));right.append(row)}
+  append(split,left,right);view.append(split);
+  view.append(headline("Kommunalpolitik recherchieren"));
+  view.append(createResearch("site:ahrensburg.de Stadtverordnetenversammlung Sitzungen Beschlüsse"));
+}
+function elections(){
+  view.append(hero("ELECTION COMMAND","Elections · Results · Archives","Das Wahlmodul bereitet die künftige Integration amtlicher Daten vor. v0.1.0 enthält ausdrücklich keine Echtzeitstimmen, Hochrechnungen, Umfragewerte oder automatisch geschätzten Mandate."));
+  view.append(E("div","warning","KEINE LIVE-WAHLERGEBNISSE IN v0.1.0. Prognose, Hochrechnung, amtliches Zwischenergebnis und amtliches Endergebnis dürfen nicht vermischt werden."));
+  view.append(sectionCards([
+    {title:"Offizielle Ergebnisdaten",desc:"Zukünftig CSV/XML mit Gebietsstand, Auszählungsstatus, Zeitpunkt und Korrekturhistorie.",tag:"DATENPIPELINE GEPLANT",url:OFFICIAL[0].url},
+    {title:"Wahlkalender",desc:"Wahltermine, Wahlarten und Verweise auf nationale Wahlbehörden. Noch kein automatisierter Kalender.",tag:"AUSBAU"},
+    {title:"Wahlkampf & Debatten",desc:"Parteiprogramme, Wahlkampfveranstaltungen und Finanzierungsberichte aus belegbaren Primärquellen.",tag:"AUSBAU"}
+  ]));
+  view.append(headline("Direkt zu Wahl- und Parlamentsquellen"));
+  const links=E("div","panel");
+  for(const s of [OFFICIAL[0],OFFICIAL[1]]){const line=E("div","list-row");append(line,A(s.title,s.url),info(s.desc));links.append(line)}
+  view.append(links);
+  view.append(createResearch("Bundeswahlleiterin Landtagswahl Schleswig-Holstein Wahltermin Ergebnis"));
+}
+function parties(){
+  view.append(hero("PARTY RESEARCH","Partei-Universum · Arbeitsliste","Beobachte Parteien als manuelle Recherchebegriffe. Ein vollständiges, staatenübergreifend verifiziertes Parteienregister ist noch nicht integriert. Diese Ansicht trifft keine politische Bewertung."));
+  const h=E("div","split"),left=E("div","panel"),right=E("div","panel");
+  append(left,E("h3","","Persönliche Parteiliste"),info("Parteibezeichnungen werden in dieser Sitzung nur im Browser gespeichert. Dauerhafte lokale Speicherung ist standardmäßig deaktiviert; es findet keine politische Profilbildung statt."));
+  const form=E("form","inline-form");const input=E("input","field");input.type="text";input.maxLength=90;input.placeholder="Parteiname für Recherche …";input.setAttribute("aria-label","Parteiname");
+  const button=E("button","btn primary","Hinzufügen");button.type="submit";
+  form.addEventListener("submit",ev=>{ev.preventDefault();const name=input.value.trim();if(name && !state.watch.some(v=>v.toLocaleLowerCase("de")===name.toLocaleLowerCase("de"))&&state.watch.length<30){state.watch.push(name);persist();render()}});
+  append(form,input,button);left.append(form);
+  if(!state.watch.length)left.append(E("div","empty","Noch keine Parteien zur Recherche vorgemerkt."));
+  else for(const name of state.watch){const row=E("div","list-row");append(row,E("span","",name),A("Recherchieren ↗",searchUrl(name+" Partei Wahlprogramm Parlament"),"external"),B("Entfernen",()=>{state.watch=state.watch.filter(v=>v!==name);persist();render()},"btn small"));left.append(row)}
+  append(right,E("h3","","Datenqualität zuerst"),info("Nationale, regionale und kommunale Wählervereinigungen müssen in der späteren Datenbank jeweils separat erfasst werden. Das Verzeichnis braucht amtliche Quelle, Registrierungsstatus, Zeitbezug und geografische Zuständigkeit."));
+  right.append(sectionCards([{title:"Offizielle Verzeichnisse",desc:"Primärregister der zuständigen Wahlbehörde.",tag:"GEPLANT"}]));
+  append(h,left,right);view.append(h);
+  view.append(headline("Parteien überprüfen"));view.append(createResearch((state.country==="ALL"?"Deutschland":countryName(state.country))+" Wahlbehörde registrierte politische Parteien"));
+}
+function sources(){
+  view.append(hero("SOURCE CONTROL","Transparenz statt Blackbox","Eine kuratierte Liste ohne kommerzielle Nachrichten-APIs. Die automatisierte Pipeline ruft ausschließlich explizit konfigurierte öffentliche RSS-/Atom-Feeds ab. Individuelle Ausschlüsse bleiben im Browser."));
+  const stats=E("div","stats");append(stats,stat("Registriert",catalog.sources.length,"Quellenkatalog"),stat("Aktiv konfiguriert",catalog.sources.filter(s=>s.enabled).length,"Server-Pipeline"),stat("Aktuell erreichbar",news.sources.filter(s=>s.state==="ok").length,"Letzter Abruf"),stat("Fehlgeschlagen",news.sources.filter(s=>s.state==="failed").length,"Detailliert ausgewiesen"));view.append(stats);
+  const p=E("div","panel");append(p,E("h3","","Quellen und Abrufstatus"),info("Deaktivieren wirkt nur auf deine persönliche Ansicht, nicht auf die serverseitige Aggregation. Die Quellenrechte müssen vor öffentlicher Nutzung im Einzelfall geprüft werden."));
+  for(const source of catalog.sources){
+    const status=news.sources.find(s=>s.id===source.id);
+    const row=E("div","source-row");const label=E("div");append(label,E("strong","",source.name),E("small","",source.url));const tags=E("div","pill-row");append(tags,badge(source.type==="official"?"Amtlich":"Medienquelle",source.type==="official"?"":"muted"),badge(status?status.state:"unbekannt",status&&status.state==="ok"?"":"warn"));label.append(tags);
+    const wrap=E("label","switch");const check=E("input");check.type="checkbox";check.checked=source.enabled&&!state.disabledSources.has(source.id);check.disabled=!source.enabled;check.addEventListener("change",()=>{if(check.checked)state.disabledSources.delete(source.id);else state.disabledSources.add(source.id);persist();render()});append(wrap,check,E("span","",check.disabled?"Serverseitig aus":"Im Feed anzeigen"));append(row,label,wrap);p.append(row)
+  }view.append(p);
+  view.append(createResearch("site:bundestag.de Politik Parlament Pressemitteilung"));
+}
+function settings(){
+  view.append(hero("PRIVACY BY DESIGN","Settings & Compliance","Kein Konto, keine Werbetracker, keine Remote-Schriftarten, keine KI-Stimmenanalyse und keine politische Nutzerbewertung. Es werden nur lokale Einstellungen für den freiwilligen Fokus angeboten."));
+  const layout=E("div","split"),left=E("div","panel"),right=E("div","panel");
+  append(left,E("h3","","Lokale Speicherung"),info("Ohne Einwilligung sind Änderungen nur während dieser Browsersitzung im Arbeitsspeicher. Wenn du aktiv zustimmst, werden Filter und freiwillig hinzugefügte Parteinamen ausschließlich im Local Storage dieses Browsers gespeichert. Der Betreiber erhält diese Einstellungen durch diese App nicht."));
+  const wrap=E("label","switch");const checkbox=E("input");checkbox.type="checkbox";checkbox.checked=state.persist;checkbox.addEventListener("change",()=>{state.persist=checkbox.checked;if(state.persist)persist();else try{localStorage.removeItem(storageKey)}catch{};render()});append(wrap,checkbox,E("span","","Ich stimme ausdrücklich dem lokalen Speichern meiner Auswahl zu."));left.append(wrap);
+  left.append(E("div","divider"));left.append(B("Alle lokalen Einstellungen löschen",()=>{try{localStorage.removeItem(storageKey)}catch{}state.persist=false;state.disabledSources.clear();state.watch=[];state.country="ALL";state.search="";state.region="DE";state.sourceType="all";render()},"btn warn"));
+  append(right,E("h3","","Rechts- und Transparenzstatus"),info("v0.1.0-alpha ist ein Entwicklungsstand, keine rechtsverbindliche Zertifizierung. Vor öffentlichem Betrieb sind vollständiges Impressum, konkrete Datenschutzhinweise und die Rechteprüfung aller Quellen erforderlich."));
+  const tags=E("div","pill-row");append(tags,badge("Keine KI-generierten News"),badge("Kein Tracking"),badge("Launch-Gate offen","warn"));right.append(tags);
+  append(layout,left,right);view.append(layout);
+  view.append(headline("Dokumentation und Verantwortlichkeit"));
+  view.append(sectionCards([
+    {title:"Compliance-Freigabe",desc:"EU AI Act, DSGVO, DDG, Medienstaatsvertrag, Urheberrecht und GitHub-Richtlinien.",tag:"AUSSTEHENDE PRÜFUNGEN",url:"https://github.com/chekento/politicsfeed/blob/main/docs/COMPLIANCE.md"},
+    {title:"Quellennachweise",desc:"Registrierte Quellen und dokumentierte Abrufprobleme.",tag:"TRANSPARENZ",url:"https://github.com/chekento/politicsfeed/blob/main/config/sources.json"},
+    {title:"Entwicklungs-Roadmap",desc:"Offizielle Wahl- und Parteien-Daten als nachfolgende Meilensteine.",tag:"PRODUKTPLAN",url:"https://github.com/chekento/politicsfeed/blob/main/docs/ROADMAP.md"}
+  ]));
+}
+function render(){
+  view.replaceChildren();
+  switch(state.view){case "world":world();break;case "germany":germany();break;case "elections":elections();break;case "parties":parties();break;case "sources":sources();break;case "settings":settings();break;default:newsroom()}
+}
+async function boot(){
+  try{
+    const responses=await Promise.all([fetch("config/sources.json",{cache:"no-store"}),fetch("data/news.json",{cache:"no-store"})]);
+    if(responses.some(r=>!r.ok))throw new Error("Snapshot oder Quellenliste konnte nicht geladen werden");
+    catalog=await responses[0].json();
+    news=await responses[1].json();
+    if(!Array.isArray(catalog.sources)||!Array.isArray(news.articles)||!Array.isArray(news.sources))throw new Error("Ungültiges Datenformat");
+    const date=new Date(news.last_success_at||0),age=Date.now()-date.getTime();
+    if(news.last_success_at && age>=0 && age<1000*60*90)sync.textContent="Feed-Snapshot · "+time(news.last_success_at);
+    else if(news.last_success_at)sync.textContent="Datenstand veraltet · "+time(news.last_success_at);
+    else sync.textContent="Noch kein Feed-Abruf";
+  }catch(err){
+    console.warn("PoliticsFeed data load:",err);
+    sync.textContent="Daten nicht geladen";
+    news.status="not_yet_fetched";
+  }
+  const hash=location.hash.replace("#","");
+  if(["world","germany","elections","parties","sources","settings"].includes(hash))state.view=hash;
+  changeView(state.view);
+}
+boot();
