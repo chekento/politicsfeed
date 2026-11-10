@@ -3,9 +3,39 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **327**
+Anzahl dokumentierter Commits: **330**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T23:11:16+01:00 · `d610ed22eacc`
+
+**Commit:** docs(release): chronicle v0.1.7 New Zealand election-party list, 51 feeds, 180-day health and honest failures
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/d610ed22eaccb3681f9ef05aaf77b337bef9d843)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `CHANGELOG.md` |
+
+## 2026-11-10T23:10:39+01:00 · `1878dd9ef9b8`
+
+**Commit:** docs(reliability): describe 180-day real RSS observation history, NZ sources and long-term operational limits
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/1878dd9ef9b82dbe45817520874188b2caf78b2b)
+
+| Änderung | Pfad |
+|:--|:--|
+| A | `docs/RELIABILITY.md` |
+
+## 2026-11-10T22:09:35Z · `7bee7e4bcd9d`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/7bee7e4bcd9db24c9c371077a703c5339774c6df)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T23:09:28+01:00 · `849d374eff7b`
 
