@@ -3,9 +3,49 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **249**
+Anzahl dokumentierter Commits: **253**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T22:50:20+01:00 · `89029248da7b`
+
+**Commit:** test(browser): verify Canadian/Australian party filters and multilingual Wikipedia controls
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/89029248da7b72a73847c33f9c0652a2a411c753)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `tests/smoke_ui.py` |
+
+## 2026-11-10T22:50:18+01:00 · `767eaa7e5390`
+
+**Commit:** test(media): support verified multilingual Wikipedia associations for 62 party records
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/767eaa7e53900676d68c7384b66aae541b688a94)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `tests/test_media.cjs` |
+
+## 2026-11-10T22:50:15+01:00 · `d57e34491625`
+
+**Commit:** test(catalog): verify 62 sourced party names across Germany, Canada and Australia
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/d57e34491625b4f29468dfae4b11eb75cf0c52ec)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `tests/test_party_catalog.py` |
+
+## 2026-11-10T21:49:57Z · `d104158a89e1`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/d104158a89e1bef5fb5c2f12b933751db421896c)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T21:49:47Z · `2106ec7a27e8`
 
