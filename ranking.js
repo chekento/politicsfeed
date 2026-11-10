@@ -113,5 +113,22 @@
     });
     return scored;
   }
-  window.PoliticsRanking=Object.freeze({MODES,TOPICS,BASE,GENERAL,preferences,rank,contains,freshness,terms});
+  function topicDigest(rows,topicFn){
+    // Ranked headline order drives the first/top match for each topic.
+    // Counts are visible headline mentions, NOT confirmed separate events.
+    const buckets=new Map();
+    for(const row of rows){
+      if(row.article.stale)continue;
+      for(const id of topicFn(row.article)){
+        if(!TOPICS.some(t=>t.id===id))continue;
+        if(!buckets.has(id))buckets.set(id,{
+          id,name:TOPICS.find(t=>t.id===id).name,
+          title_count:0,leading_article:row.article,leading_score:row.score
+        });
+        buckets.get(id).title_count++;
+      }
+    }
+    return [...buckets.values()];
+  }
+  window.PoliticsRanking=Object.freeze({MODES,TOPICS,BASE,GENERAL,preferences,rank,topicDigest,contains,freshness,terms});
 })();
