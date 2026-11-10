@@ -45,6 +45,12 @@ Unbekannte ISO-3-Werte dürfen nicht als gültige ISO-2-Werte interpretiert werd
 - ParlGov bietet CSV-Downloads historischer Parteidaten an, https://www.parlgov.org/data-info/; Redistribution und Aktualität müssen separat geprüft werden.
 - Amtliche nationale Wahl-/Parteibehörden haben Vorrang für gegenwärtige Rechts- und Zulassungsstatus. Kommunale und regionale Partei-/Wählerlisten benötigen besondere Erfassung.
 
+## Verknüpfungen zu YouTube und Wikipedia (v0.1.5-alpha)
+
+Die Parteienkarten bieten jetzt neun modulare, vom Nutzer auszulösende YouTube-Suchthemen mit Zeitraum und freien Zusatzstichwörtern. Diese Links sind **keine bestätigten Videos oder offiziellen Parteikanäle**, sondern reine externe Suchanfragen. Wikipedia wird durch ein **separates Linkregister** zugeordnet: 18 direkte, öffentlich überprüfte deutschsprachige Artikel; bei anderen Einträgen nur eine deutlich gekennzeichnete Suche. Ein Wikipedia-Artikel bestätigt nicht automatisch einen aktuellen rechtlichen Parteistatus.
+
+Vollständige Quellen-, Datenschutz- und Medien-Methodik: [MEDIA.md](MEDIA.md).
+
 ## Nachhaltige Aktualisierung
 Die geplante GitHub-Actions-Aufgabe unter .github/workflows/party-audit.yml läuft montags um 04:29 UTC und bei Datenänderungen. Sie validiert 195-Länder-Abdeckung, eindeutige IDs, Quellenbelege und lokale Tags und aktualisiert den Abdeckungsreport und die Rechercheaufgaben pro Partei.
 
