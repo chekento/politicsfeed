@@ -12,6 +12,10 @@ Im Newsroom **direkt neben dem Such- und Länderfilter** sowie im Wahl-Nachricht
 
 Ein aufklappbares Menü **„Prioritäten einstellen“** bietet diese Einstellungen; es ist auch über **Einstellungen → News-Prioritäten einstellen** erreichbar. Die Sortierung ändert die Reihenfolge der **sichtbaren** Artikel nach den bereits eingestellten Länder-, Quellen- und Suchfiltern. Sie ändert **nicht** die Daten, Quellen, Diagrammwerte oder amtlichen Statistikzahlen. Kein Artikel wird auf Grund seiner politischen Haltung ausgeblendet.
 
+## „Themen auf einen Blick“ im Newsroom
+
+Zusätzlich zur sortierten Nachrichtenliste zeigt das neue **Topic Pulse** bis zu sechs regelbasiert erkannte Themenbereiche. Die Karten folgen der aktuell gewählten Sortierung: In „Neueste zuerst“ bestimmt die zuletzt veröffentlichte passende Meldung das erste Vorkommen; bei allgemeiner oder persönlicher Priorität der jeweils am höchsten sortierte passende Titel. Pro Themenkarte werden Titelhäufigkeit, Veröffentlichung und verlinkte Originalmeldung gezeigt. Dieselbe Überschrift darf in mehreren Themen auftreten. **Dies sind keine bestätigten Nachrichtenereignisse, keine Medienqualitätsbewertungen und keine politischen Beliebtheitsrankings.**
+
 ## Verständliche, überprüfbare Formel
 
 Die Berechnungen stehen im vollständig lokalen, unabhängigen `ranking.js` und sind in `tests/test_ranking.cjs` getestet. Es gibt **keine** Remote-KI, keine externen Rankingdienste und kein verstecktes Leserprofil.
