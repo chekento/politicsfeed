@@ -3,9 +3,41 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **356**
+Anzahl dokumentierter Commits: **359**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T23:25:24+01:00 · `07eee333b720`
+
+**Commit:** ci(priority): check ranking module syntax and deterministic neutral/personally weighted sorting tests
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/07eee333b7205ad4dee24c92bf35cc81c7625b9d)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `.github/workflows/ci.yml` |
+
+## 2026-11-10T22:25:21Z · `d06825487b3c`
+
+**Commit:** data(parties): refresh transparent source-coverage and review queue
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/d06825487b3c4366f4f5ddad3b9a5d3db5da8c61)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/party-coverage.json` |
+| M | `data/party-source-plan.json` |
+| M | `docs/PARTY-COVERAGE.md` |
+
+## 2026-11-10T22:25:17Z · `400a95a196fa`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/400a95a196fadbe2c20df1366fbe2d9333349f7b)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T23:25:12+01:00 · `29939294545a`
 
