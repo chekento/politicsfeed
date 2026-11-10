@@ -3,9 +3,29 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **76**
+Anzahl dokumentierter Commits: **78**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T21:39:57+01:00 · `7eddfb775a0d`
+
+**Commit:** fix(local): link verified official Stormarn council and Ahrensburg city council source pages
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/7eddfb775a0d11bd7c81be1a6ecef9c49522d572)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `app.js` |
+
+## 2026-11-10T20:39:27Z · `47b6ca5ca04c`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/47b6ca5ca04c5909602589143babe3fa043f5eb7)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T21:39:19+01:00 · `d7b9de7005de`
 
