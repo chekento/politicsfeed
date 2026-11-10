@@ -1,5 +1,32 @@
 # Changelog
 
+## v0.1.3-alpha — 2026-11-10
+
+**Private development preview · Source-linked Research Signals, not verified event intelligence or election data.**
+
+### Added
+- New conservative metadata enrichment in `scripts/signals.py`: explicit literal place-name mentions in titles for Germany's 16 Bundesländer, Kreis Stormarn and Ahrensburg; tagged with provenance `title_only` and never asserted as a verified event location.
+- Geographic mention reference identifiers are ISO-3166-2 for German states and clearly internal identifiers for the Stormarn/Ahrensburg pilot; no unofficial AGS/ARS numbers are claimed.
+- New high-threshold, 48-hour headline-similarity *candidate grouping* across distinct source feeds. An item must match all existing group members; groups are explicitly **not a confirmed single event**. No qualifying group is fabricated when none is found.
+- Source snapshot schema upgraded from v2 to **v3**, with `geo_mentions`, `headline_groups` and transparent summary counters.
+- Newsroom and Deutschland pages now include a visible Research Signals view: top literal place references and linkable similar-title groups, with caveats and original publisher links.
+- Germany's existing self-hosted Natural Earth SVG map can now shade federal states by the number of **literal Bundesland mentions in freshly fetched headline titles**. Four-step legend: 0, 1–3, 4–9, ≥10. This is categorically NOT a vote, event-location or political-importance heatmap.
+- Regression tests for title literal matching, missing/old dates, same-source exclusion, data immutability and compound state names.
+- Actual Chromium visual QA extended to assert that the signal panel and four-step Germany legend appear in desktop and 390px mobile renderings.
+- Evidence-interpretation contract and roadmap for official geographic identifiers in `docs/SIGNALS.md`.
+
+### Corrected
+- Fixed a false positive whereby "Sachsen" was initially also recognized inside "Sachsen-Anhalt"; hyphenated names now respect exact compound boundaries.
+- Verified feed output after correction: **805 fresh title records, 83 literal German place-name mentions, 33 successful of 35 active feeds, 2 failed after deferred retry, 0 qualifying headline groups** (2026-11-10 20:55 UTC). The count is not the number of genuine political events.
+- UI source territory labels now distinguish publisher geographical scope from location of an actual reported event.
+
+### Still outstanding
+- Real event identity confirmation by editorial sources and official authority documents; official AGS/ARS/BKG map layers down to municipality and electoral precinct; geodata for other countries.
+- Certified election result/time-series ingestion, regional election heatmaps and complete 195-state publisher coverage.
+- Two failed Schleswig-Holstein government feeds, provider licence review, operator-specific launch/legal clearance and physical Android QA.
+
+---
+
 ## v0.1.2-alpha — 2026-11-10
 
 **Private source-first development build; news graphics are NOT election forecasts.**
