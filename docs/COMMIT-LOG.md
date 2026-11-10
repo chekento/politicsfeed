@@ -3,9 +3,39 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **71**
+Anzahl dokumentierter Commits: **74**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T21:38:15+01:00 · `e3d3e437cfba`
+
+**Commit:** docs: define explainable international headline analytics and evidence requirements for genuine election charts
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/e3d3e437cfbaea1efcfe4c1737cb9b83c4535ee5)
+
+| Änderung | Pfad |
+|:--|:--|
+| A | `docs/ANALYTICS.md` |
+
+## 2026-11-10T20:36:47Z · `888ff4bb3070`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/888ff4bb3070e5293fd75c502523f5f093751818)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news.json` |
+
+## 2026-11-10T20:36:32Z · `232c3b39ac1c`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/232c3b39ac1cbf69433ce7868b2b1b1c67135b8e)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T20:36:23Z · `6052ac3642bd`
 
