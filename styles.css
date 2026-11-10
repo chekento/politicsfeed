@@ -308,3 +308,17 @@
 @media(max-width:950px){.shortcut-grid{grid-template-columns:1fr}}
 @media(max-width:680px){.shortcut-composer-fields{grid-template-columns:1fr}.shortcut-composer{padding:14px}.shortcut-card{padding:13px}.shortcut-explainer{padding:13px}}
 @media(max-width:470px){.party-subtabs{display:grid;grid-template-columns:1fr 1fr}.party-subtab{padding:10px 5px;font-size:11px}.shortcut-toolbar{align-items:flex-start;flex-direction:column}}
+
+
+/* v0.1.10 · first-seen RSS title history, not political event statistics */
+.news-history-panel{margin:17px 0 24px;border:1px solid #36596c;border-radius:16px;padding:20px;background:radial-gradient(ellipse at 92% 0,#236c7252,transparent 56%),linear-gradient(150deg,#122c3e,#0b2132)}
+.news-history-panel h2{margin:8px 0 7px;font-size:19px;color:#edfff9;letter-spacing:-.02em}
+.news-history-panel>.note{color:#aecbd3;font-size:11px;line-height:1.65;margin:4px 0 14px;max-width:850px}
+.news-history-graph{display:flex;align-items:flex-end;gap:8px;overflow-x:auto;padding:7px 0 10px;scrollbar-width:thin;min-width:0}
+.news-history-day{display:flex;flex:1 0 43px;max-width:90px;flex-direction:column;align-items:center;gap:5px;min-width:0;color:#9ecbd1;font-size:10px;line-height:1.2}
+.news-history-day strong{font-size:12px;color:#bdfff0;font-variant-numeric:tabular-nums}
+.news-history-track{height:132px;width:100%;border-radius:8px 8px 3px 3px;display:flex;align-items:flex-end;overflow:hidden;background:#233e50}
+.news-history-fill{width:100%;min-height:0;background:linear-gradient(180deg,#7cfbe1,#1a9d93);border-radius:8px 8px 0 0}
+.news-history-disclaimer{margin:12px 0 0;font-size:10px;line-height:1.6;color:#8faebc}
+.news-history-panel .chart-data-list{margin-top:12px}
+@media(max-width:540px){.news-history-panel{padding:13px}.news-history-day{flex-basis:36px}.news-history-track{height:115px}.news-history-panel h2{font-size:17px}}
