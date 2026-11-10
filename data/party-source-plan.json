@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "0.1.4-alpha",
+  "version": "0.1.6-alpha",
   "generated_on": "2026-11-10",
   "party_plan_count": 62,
   "discovery_policy": "As new party records are added, generate source-discovery recipes. Sources become active only after URL, rights, public RSS availability, authenticity, and maintenance audit. Searches do not automatically scrape social networks or news sites.",
