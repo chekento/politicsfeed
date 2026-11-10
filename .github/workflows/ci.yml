@@ -26,12 +26,15 @@ jobs:
           node --check charts.js
           node --check maps.js
           node --check parties.js
+          node --check media.js
       - name: JSON and country registry
         run: |
           python -m json.tool config/sources.json > /dev/null
           python -m json.tool data/news.json > /dev/null
           python -m json.tool manifest.webmanifest > /dev/null
           python -m json.tool data/parties.json > /dev/null
+          python -m json.tool data/wikipedia-links.json > /dev/null
+          python -m json.tool config/media-search.json > /dev/null
           python -m json.tool data/party-coverage.json > /dev/null
           python -m json.tool data/party-source-plan.json > /dev/null
           node -e "const fs=require('fs'); const c=fs.readFileSync('app.js','utf8').match(/const ISO = \"([A-Z ]+)\"\\.split/); if(!c) process.exit(2);const a=c[1].split(' ');if(a.length!==195 || new Set(a).size!==195 || !a.includes('DE')|| !a.includes('VA')|| !a.includes('PS'))process.exit(3);console.log('Country registry: 195 unique codes')"
@@ -75,6 +78,8 @@ jobs:
           assert 0 <= coverage['reviewed_party_entries'] <= coverage['candidate_party_entries']
           assert len({p['party_id'] for p in plan['plans']}) == len(reg['parties'])
           PY
+      - name: Wikipedia article links and YouTube modular search integrity
+        run: node tests/test_media.cjs
       - name: Python tests
         run: python -m unittest discover -s tests -v
       - name: Check static critical files
@@ -85,6 +90,10 @@ jobs:
           test -s maps.js
           test -s charts.js
           test -s parties.js
+          test -s media.js
+          test -s data/wikipedia-links.json
+          test -s config/media-search.json
+          test -s docs/MEDIA.md
           test -s data/parties.json
           test -s docs/PARTY-COVERAGE.md
           test -s docs/PARTIES.md
