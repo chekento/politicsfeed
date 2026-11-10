@@ -3,9 +3,49 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **199**
+Anzahl dokumentierter Commits: **203**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T22:33:57+01:00 · `2bb57101a462`
+
+**Commit:** feat(media): safe privacy-preserving YouTube query builder and verified-only Wikipedia article linking
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/2bb57101a462493a57e8db3568098c0a5ef44af4)
+
+| Änderung | Pfad |
+|:--|:--|
+| A | `media.js` |
+
+## 2026-11-10T21:33:54Z · `ae59c99a7da4`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/ae59c99a7da4b42feb08422af9c71a331049d67c)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news.json` |
+
+## 2026-11-10T22:33:42+01:00 · `82e490f2988e`
+
+**Commit:** fix(media): calculate current-year YouTube search term dynamically rather than hardcode 2026
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/82e490f2988e09dcb97989e403353576a03603cd)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `config/media-search.json` |
+
+## 2026-11-10T21:33:32Z · `60b67426bec2`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/60b67426bec2f151bc7630aefa995db7f090dad8)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T22:33:25+01:00 · `85feba44842e`
 
