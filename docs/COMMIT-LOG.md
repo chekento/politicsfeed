@@ -3,9 +3,29 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **296**
+Anzahl dokumentierter Commits: **298**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T23:03:11+01:00 · `4b1a7d2d9c4f`
+
+**Commit:** ci(refresh): commit daily source reliability history with observed news metadata snapshots
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/4b1a7d2d9c4f4b7cfa17a85b7bda41ac810f197e)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `.github/workflows/refresh.yml` |
+
+## 2026-11-10T22:03:08Z · `3c2e075cdbc8`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/3c2e075cdbc8136a975951ad74b1c25e7a555cd5)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T23:02:59+01:00 · `2029df6253bc`
 
