@@ -1,6 +1,6 @@
 # PoliticsFeed · YouTube-Suchshortcuts
 
-**Version:** v0.1.9-alpha · **Status:** lokaler Untertab unter **Party Research → YouTube-Shortcuts**.
+**Version:** v0.1.10-alpha · **Status:** lokaler Untertab unter **Party Research → YouTube-Shortcuts**.
 
 ## Funktion
 
@@ -12,7 +12,7 @@ Politikinteressierte können häufig genutzte Suchbegriffe als frei benennbare, 
 |---|---|---|---:|
 | Allgemein | Politik-News aktuell | Politik Nachrichten aktuell weltweit | 60 % |
 | Speziell | Bundestag-Debatten | Bundestag aktuelle Debatte Gesetze Deutschland | 30 % |
-| Sehr speziell | Stormarn: Kreispolitik | Kreistag Stormarn Haushalt Sitzung Beschlüsse | 10 % |
+| Sehr speziell | KI & Arbeitsmarkt Deutschland | Künstliche Intelligenz KI Arbeitsmarkt Deutschland Jobs Beschäftigung Auswirkungen | 10 % |
 
 **Wichtig:** Die 60/30/10-Werte sind **nur eine vom Produktteam gewählte Beispielverteilung**, um breite, spezifische und sehr lokale Anfragen zu unterscheiden. Sie basieren auf **keinen gemessenen YouTube-Suchvolumina** und erlauben keine Aussage darüber, welche Suchanfragen politisch beliebter oder objektiv wichtiger sind. Wenn eine Vorlage verändert wird, entfällt ihre Prozentangabe automatisch.
 
@@ -24,6 +24,12 @@ Politikinteressierte können häufig genutzte Suchbegriffe als frei benennbare, 
 - Die Reihenfolge wird **manuell** festgelegt; es wird bewusst kein politisches Interessenprofil anhand des Klickverhaltens oder vermeintlicher Suchhäufigkeit erstellt.
 - Doppelte identische Suchanfragen (unter Ignorieren der Groß-/Kleinschreibung) werden abgefangen. Leerfelder, ungültige IDs und zu lange Eingaben werden abgewiesen.
 - **Zurücksetzen auf drei Beispiele** ersetzt die gesamte persönliche Liste. Eigene Einträge werden dabei entfernt.
+
+## Aktualisierung v0.1.10-alpha – Migration vorhandener Favoriten
+
+Die frühere dritte Vorlage `Stormarn: Kreispolitik` wurde durch `KI & Arbeitsmarkt Deutschland` ersetzt. Bei bereits erteiltem lokalem Speicher-Opt-in werden **ausschließlich unveränderte** Exemplare der alten Vorlage erkannt und auf die neue vordefinierte Anfrage migriert. Wer den ursprünglichen Eintrag **selbst bearbeitet** hat, behält seine eigene Anfrage; ebenso bleiben zusätzliche Shortcuts, Reihenfolge und Einwilligung unverändert. Beim Zurücksetzen erscheinen nun die drei aktuellen Vorlagen.
+
+Die neue dritte Suche fragt nach **Künstlicher Intelligenz, Arbeitsmarkt, Jobs, Beschäftigung und Auswirkungen in Deutschland**. Sie ist ein Suchbegriff, keine Tatsachenbehauptung über Beschäftigungseffekte und keine bestätigte YouTube-Trendstatistik. Ihre 10 % bleiben ausschließlich eine illustrative Vorlagengewichtung.
 
 ## Externe Suche und Privatsphäre
 
