@@ -1,5 +1,5 @@
 "use strict";
-/* PoliticsFeed v0.1.8-alpha: no telemetry, remote scripts, AI output or direct publisher fetches. */
+/* PoliticsFeed v0.1.9-alpha: no telemetry, remote scripts, AI output or direct publisher fetches. */
 const ISO = "AD AE AF AG AL AM AO AR AT AU AZ BA BB BD BE BF BG BH BI BJ BN BO BR BS BT BW BY BZ CA CD CF CG CH CI CL CM CN CO CR CU CV CY CZ DE DJ DK DM DO DZ EC EE EG ER ES ET FI FJ FM FR GA GB GD GE GH GM GN GQ GR GT GW GY HN HR HT HU ID IE IL IN IQ IR IS IT JM JO JP KE KG KH KI KM KN KP KR KW KZ LA LB LC LI LK LR LS LT LU LV LY MA MC MD ME MG MH MK ML MM MN MR MT MU MV MW MX MY MZ NA NE NG NI NL NO NP NR NZ OM PA PE PG PH PK PL PS PT PW PY QA RO RS RU RW SA SB SC SD SE SG SI SK SL SM SN SO SR SS ST SV SY SZ TD TG TH TJ TL TM TN TO TR TT TV TZ UA UG US UY UZ VA VC VE VN VU WS YE ZA ZM ZW".split(" ");
 const REGIONS = [
   ["DE","Bundespolitik","Deutschland"],
@@ -29,7 +29,7 @@ let partyRegisters={registries:[]};
 const state={view:"news",country:"ALL",region:"DE",land:"Schleswig-Holstein",search:"",sourceType:"all",disabledSources:new Set(),watch:[],countryWatch:[],persist:false,worldSearch:"",partySearch:"",partyCountry:"DE",partyFocus:null,priorityMode:"latest",
  priorityTopics:[],priorityKeywords:[],priorityCountry:"ALL",
  priorityWeights:{freshness:4,breadth:2,official:1,topics:4,locality:2},
- priorityOpen:false};
+ priorityOpen:false,partySubtab:"catalog",youtubeShortcuts:window.PoliticsShortcuts?.defaults()||[],shortcutEditing:null};
 const view=document.getElementById("view");
 const nav=document.getElementById("nav");
 const sync=document.getElementById("sync");
@@ -57,11 +57,13 @@ try{
       state.priorityWeights=prefs.weights;
     }
     if(prior.priorityCountry==="ALL"||ISO.includes(prior.priorityCountry))state.priorityCountry=prior.priorityCountry;
+    if(Array.isArray(prior.youtubeShortcuts)&&window.PoliticsShortcuts)
+      state.youtubeShortcuts=window.PoliticsShortcuts.normalize(prior.youtubeShortcuts);
   }
 }catch{ /* corrupt preferences are ignored */ }
 function persist(){
   if(!state.persist)return;
-  try{localStorage.setItem(storageKey,JSON.stringify({consent:true,country:state.country,region:state.region,land:state.land,sourceType:state.sourceType,disabledSources:[...state.disabledSources],watch:state.watch,countryWatch:state.countryWatch,priorityMode:state.priorityMode,priorityTopics:state.priorityTopics,priorityKeywords:state.priorityKeywords,priorityWeights:state.priorityWeights,priorityCountry:state.priorityCountry}))}catch{}
+  try{localStorage.setItem(storageKey,JSON.stringify({consent:true,country:state.country,region:state.region,land:state.land,sourceType:state.sourceType,disabledSources:[...state.disabledSources],watch:state.watch,countryWatch:state.countryWatch,priorityMode:state.priorityMode,priorityTopics:state.priorityTopics,priorityKeywords:state.priorityKeywords,priorityWeights:state.priorityWeights,priorityCountry:state.priorityCountry,youtubeShortcuts:state.youtubeShortcuts}))}catch{}
 }
 function E(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=String(text);return e}
 function append(p,...kids){for(const k of kids){if(k)p.append(k)}return p}
@@ -500,7 +502,115 @@ function partyMediaResearch(party){
   return panel;
 }
 
+function youtubeShortcutsView(){
+  const S=window.PoliticsShortcuts;
+  view.append(hero("MEDIA SHORTCUTS · PRIVAT & DIREKT","Meine YouTube-Suchshortcuts",
+    "Häufig genutzte politische Suchanfragen mit einem Klick öffnen. Drei Beispiele sind vorbereitet, weitere Shortcuts kannst du frei belegen, ändern und sortieren."));
+  const explanation=E("div","shortcut-explainer");
+  append(explanation,E("strong","","Drei Startvorlagen: 60 % allgemein · 30 % speziell · 10 % sehr speziell"),
+    E("p","","Die Prozentwerte sind eine frei gewählte illustrative Verteilung der drei Beispiele – KEINE gemessenen YouTube-Suchhäufigkeiten oder veröffentlichten Reichweitenzahlen. Persönliche Suchvorlieben werden nicht ausgewertet."));
+  view.append(explanation);
+  const toolrow=E("div","shortcut-toolbar");
+  const counter=E("span","shortcut-counter",state.youtubeShortcuts.length+" von "+S.MAX_ITEMS+" Plätzen belegt");
+  const consent=E("label","shortcut-consent");
+  const checkbox=E("input");checkbox.type="checkbox";checkbox.checked=state.persist;
+  checkbox.setAttribute("aria-label","YouTube-Shortcuts dauerhaft nur in diesem Browser speichern");
+  checkbox.addEventListener("change",()=>{
+    state.persist=checkbox.checked;
+    if(state.persist)persist();
+    else try{localStorage.removeItem(storageKey)}catch{}
+    render();
+  });
+  append(consent,checkbox,E("span","","Shortcuts dauerhaft nur in diesem Browser speichern"));
+  append(toolrow,counter,consent);view.append(toolrow);
+  view.append(E("p","shortcut-privacy",state.persist?
+    "Lokale Speicherung ist ausdrücklich aktiviert. Du kannst sie unter Einstellungen jederzeit löschen.":
+    "Ohne diese Zustimmung gelten eigene Shortcuts nur für die laufende Sitzung; nach einem neuen App-Start stehen wieder die drei Beispiele bereit."));
+  const list=E("div","shortcut-grid");
+  if(!state.youtubeShortcuts.length)list.append(E("p","empty","Du hast alle Shortcuts entfernt. Du kannst eigene hinzufügen oder die drei Beispiele wiederherstellen."));
+  const showError=(node,text)=>{node.textContent=text;node.hidden=!text};
+  for(let index=0;index<state.youtubeShortcuts.length;index++){
+    const item=state.youtubeShortcuts[index];
+    const card=E("article","shortcut-card");
+    const head=E("div","shortcut-card-heading");
+    const text=E("div","shortcut-card-title");
+    append(text,E("span","shortcut-position","SHORTCUT "+String(index+1).padStart(2,"0")),
+      E("h3","",item.label));
+    head.append(text);
+    if(item.exampleShare!==null)head.append(E("span","shortcut-share",item.exampleShare+" % · "+item.scope));
+    else head.append(E("span","shortcut-own","Eigene Auswahl"));
+    card.append(head);
+    card.append(E("p","shortcut-query",item.query));
+    const actions=E("div","shortcut-actions");
+    actions.append(A("YouTube-Suche öffnen ↗",S.youtubeUrl(item.query),"btn primary small"));
+    actions.append(B("Bearbeiten",()=>{state.shortcutEditing=state.shortcutEditing===item.id?null:item.id;render()},"btn small"));
+    const up=B("Nach oben",()=>{state.youtubeShortcuts=S.move(state.youtubeShortcuts,item.id,-1);persist();render()},"btn small");
+    up.disabled=index===0;actions.append(up);
+    const down=B("Nach unten",()=>{state.youtubeShortcuts=S.move(state.youtubeShortcuts,item.id,1);persist();render()},"btn small");
+    down.disabled=index===state.youtubeShortcuts.length-1;actions.append(down);
+    actions.append(B("Entfernen",()=>{state.youtubeShortcuts=S.remove(state.youtubeShortcuts,item.id);state.shortcutEditing=null;persist();render()},"btn small shortcut-remove"));
+    card.append(actions);
+    if(state.shortcutEditing===item.id){
+      const form=E("form","shortcut-edit-form");form.setAttribute("aria-label","YouTube-Shortcut bearbeiten");
+      const nameLabel=E("label","shortcut-field");nameLabel.append(E("span","","Bezeichnung"));
+      const name=E("input","field");name.type="text";name.maxLength=S.MAX_LABEL;name.required=true;name.value=item.label;
+      name.setAttribute("aria-label","Shortcut-Bezeichnung bearbeiten");
+      nameLabel.append(name);
+      const queryLabel=E("label","shortcut-field");queryLabel.append(E("span","","YouTube-Suchbegriffe"));
+      const query=E("input","field");query.type="text";query.maxLength=S.MAX_QUERY;query.required=true;query.value=item.query;
+      query.setAttribute("aria-label","Shortcut-Suchbegriffe bearbeiten");
+      queryLabel.append(query);
+      const error=E("p","shortcut-error");error.hidden=true;
+      const save=E("button","btn primary small","Änderungen übernehmen");save.type="submit";
+      form.addEventListener("submit",ev=>{
+        ev.preventDefault();const result=S.update(state.youtubeShortcuts,item.id,name.value,query.value);
+        if(!result.ok){showError(error,result.error);return}
+        state.youtubeShortcuts=result.items;state.shortcutEditing=null;persist();render();
+      });
+      append(form,nameLabel,queryLabel,error,save);card.append(form);
+    }
+    list.append(card);
+  }
+  view.append(list);
+  const composer=E("form","shortcut-composer");
+  append(composer,E("div","eyebrow","MEIN NÄCHSTER SHORTCUT"),
+    E("h2","","Weitere YouTube-Suche anlegen"),
+    E("p","note","Lege eine freie Bezeichnung und beliebige politische oder andere Suchwörter fest. Du entscheidest, welcher Shortcut oben steht."));
+  const fields=E("div","shortcut-composer-fields");
+  const nameLabel=E("label","shortcut-field");nameLabel.append(E("span","","Kurzname"));
+  const name=E("input","field");name.type="text";name.maxLength=S.MAX_LABEL;name.required=true;
+  name.placeholder="z. B. Landespolitik Hamburg";name.setAttribute("aria-label","Neuer Shortcut-Name");nameLabel.append(name);
+  const queryLabel=E("label","shortcut-field");queryLabel.append(E("span","","YouTube-Suchbegriffe"));
+  const query=E("input","field");query.type="text";query.maxLength=S.MAX_QUERY;query.required=true;
+  query.placeholder="z. B. Hamburger Bürgerschaft aktuelle Debatte";query.setAttribute("aria-label","Neue YouTube-Suchbegriffe");queryLabel.append(query);
+  append(fields,nameLabel,queryLabel);composer.append(fields);
+  const error=E("p","shortcut-error");error.hidden=true;
+  const add=E("button","btn primary","Shortcut hinzufügen");add.type="submit";
+  add.disabled=state.youtubeShortcuts.length>=S.MAX_ITEMS;
+  composer.addEventListener("submit",ev=>{
+    ev.preventDefault();
+    const id="custom-"+Date.now().toString(36)+"-"+Math.floor(Math.random()*1e8).toString(36);
+    const result=S.add(state.youtubeShortcuts,name.value,query.value,id);
+    if(!result.ok){showError(error,result.error);return}
+    state.youtubeShortcuts=result.items;persist();render();
+  });
+  append(composer,error,add);
+  const reset=B("Drei Beispiele wiederherstellen",()=>{
+    state.youtubeShortcuts=S.defaults();state.shortcutEditing=null;persist();render();
+  },"btn outline");
+  const resetHint=E("p","shortcut-reset-hint","Setzt die gesamte Shortcut-Liste zurück. Eigene Einträge werden dabei entfernt.");
+  append(composer,reset,resetHint);view.append(composer);
+  view.append(info("Jeder Shortcut öffnet nur eine YouTube-Suchergebnisseite nach deinem Klick. Es werden keine Suchergebnisse, Trends, Views oder politischen Profile erfasst oder vorab abgerufen."));
+}
+
 function parties(){
+  const tabs=E("nav","party-subtabs");tabs.setAttribute("aria-label","Untertabs im Parteienbereich");
+  for(const [id,label] of [["catalog","Parteienverzeichnis"],["shortcuts","YouTube-Shortcuts"]]){
+    const b=B(label,()=>{state.partySubtab=id;state.shortcutEditing=null;render()},"party-subtab"+(state.partySubtab===id?" active":""));
+    b.setAttribute("aria-current",state.partySubtab===id?"page":"false");tabs.append(b);
+  }
+  view.append(tabs);
+  if(state.partySubtab==="shortcuts"){youtubeShortcutsView();return}
   view.append(hero("PARTY INTELLIGENCE · OPEN WORLD REGISTRY","Partei-Universum & Quellenkompass","Historisch erweiterbarer Parteienkatalog für 195 Länder. Einträge werden nur mit belegbarer Quelle angezeigt; Namen in Schlagzeilen sind keine Aussage über rechtlichen Parteistatus oder politische Unterstützung."));
   const stats=E("div","stats");
   append(stats,
@@ -650,10 +760,11 @@ function sources(){
 function settings(){
   view.append(hero("PRIVACY BY DESIGN","Settings & Compliance","Kein Konto, keine Werbetracker, keine Remote-Schriftarten, keine KI-Stimmenanalyse und keine politische Nutzerbewertung. Es werden nur lokale Einstellungen für den freiwilligen Fokus angeboten."));
   const layout=E("div","split"),left=E("div","panel"),right=E("div","panel");
-  append(left,E("h3","","Lokale Speicherung"),info("Ohne Einwilligung bleiben Filter, bevorzugte Themen, Prioritätsgewichte und selbst eingetragene Schlagwörter nur im Arbeitsspeicher dieser Browsersitzung. Erst nach ausdrücklicher Zustimmung speichert der Browser sie lokal. Die App übermittelt daraus kein politisches Nutzerprofil an einen Server."));
+  append(left,E("h3","","Lokale Speicherung"),info("Ohne Einwilligung bleiben Filter, YouTube-Suchshortcuts, bevorzugte Themen, Prioritätsgewichte und selbst eingetragene Schlagwörter nur im Arbeitsspeicher dieser Browsersitzung. Erst nach ausdrücklicher Zustimmung speichert der Browser sie lokal. Die App übermittelt daraus kein politisches Nutzerprofil an einen Server."));
   const wrap=E("label","switch");const checkbox=E("input");checkbox.type="checkbox";checkbox.checked=state.persist;checkbox.addEventListener("change",()=>{state.persist=checkbox.checked;if(state.persist)persist();else try{localStorage.removeItem(storageKey)}catch{};render()});append(wrap,checkbox,E("span","","Ich stimme ausdrücklich dem lokalen Speichern meiner Auswahl zu."));left.append(wrap);
   left.append(B("News-Prioritäten einstellen",()=>{state.priorityOpen=true;changeView("news")},"btn outline"));
-  left.append(E("div","divider"));left.append(B("Alle lokalen Einstellungen löschen",()=>{try{localStorage.removeItem(storageKey)}catch{}state.persist=false;state.disabledSources.clear();state.watch=[];state.countryWatch=[];state.country="ALL";state.search="";state.region="DE";state.sourceType="all";state.priorityMode="latest";state.priorityTopics=[];state.priorityKeywords=[];state.priorityCountry="ALL";state.priorityWeights={...window.PoliticsRanking.BASE};state.priorityOpen=false;render()},"btn warn"));
+  left.append(B("Meine YouTube-Shortcuts",()=>{state.partySubtab="shortcuts";changeView("parties")},"btn outline"));
+  left.append(E("div","divider"));left.append(B("Alle lokalen Einstellungen löschen",()=>{try{localStorage.removeItem(storageKey)}catch{}state.persist=false;state.disabledSources.clear();state.watch=[];state.countryWatch=[];state.country="ALL";state.search="";state.region="DE";state.sourceType="all";state.priorityMode="latest";state.priorityTopics=[];state.priorityKeywords=[];state.priorityCountry="ALL";state.priorityWeights={...window.PoliticsRanking.BASE};state.priorityOpen=false;state.youtubeShortcuts=window.PoliticsShortcuts.defaults();state.partySubtab="catalog";state.shortcutEditing=null;render()},"btn warn"));
   append(right,E("h3","","Rechts- und Transparenzstatus"),info("v0.1.0-alpha ist ein Entwicklungsstand, keine rechtsverbindliche Zertifizierung. Vor öffentlichem Betrieb sind vollständiges Impressum, konkrete Datenschutzhinweise und die Rechteprüfung aller Quellen erforderlich."));
   const tags=E("div","pill-row");append(tags,badge("Keine KI-generierten News"),badge("Kein Tracking"),badge("Launch-Gate offen","warn"));right.append(tags);
   append(layout,left,right);view.append(layout);
