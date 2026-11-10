@@ -1,12 +1,20 @@
 # PoliticsFeed — Global Political Intelligence
 
-**Current private release: v0.1.4-alpha (2026-11-10)**
+**Current private release: v0.1.5-alpha (2026-11-10)**
 
-[Globaler Parteienkatalog](docs/PARTIES.md) · [195-Länder-Erfassungsstand](docs/PARTY-COVERAGE.md) · [Nachrichten-Geografie & Quellengruppen](docs/SIGNALS.md) · [Erklärbare News-/Wahlanalytik](docs/ANALYTICS.md) · [Fortschritt & TODO mit Prozenten](docs/STATUS.md) · [Versions-Changelog](CHANGELOG.md) · [Vollständiges Commit-Protokoll](docs/COMMIT-LOG.md) · [Offene Karten-/Geodatenlizenzen](docs/MAPS.md) · [Rechtliche Freigabeliste](docs/COMPLIANCE.md) · [Roadmap](docs/ROADMAP.md)
+[YouTube-/Wikipedia-Quellen](docs/MEDIA.md) · [Globaler Parteienkatalog](docs/PARTIES.md) · [195-Länder-Erfassungsstand](docs/PARTY-COVERAGE.md) · [Nachrichten-Geografie & Quellengruppen](docs/SIGNALS.md) · [Erklärbare News-/Wahlanalytik](docs/ANALYTICS.md) · [Fortschritt & TODO mit Prozenten](docs/STATUS.md) · [Versions-Changelog](CHANGELOG.md) · [Vollständiges Commit-Protokoll](docs/COMMIT-LOG.md) · [Offene Karten-/Geodatenlizenzen](docs/MAPS.md) · [Rechtliche Freigabeliste](docs/COMPLIANCE.md) · [Roadmap](docs/ROADMAP.md)
 
 ![PoliticsFeed App-Icon](assets/icon.svg)
 
 **Die GitHub-Startseite enthält dauerhaft die Links zu allen Versionen und jedem dokumentierten Änderungs-Commit.** Der genaue technische Änderungsverlauf wird nach Code-Pushes automatisch erzeugt. Die Versionshinweise werden für jedes Release zusätzlich im CHANGELOG.md geführt.
+
+### v0.1.5 modular YouTube searches + Wikipedia articles
+
+- **Neun frei kombinierbare YouTube-Suchthemen** pro Partei (News, Wahlen, Interviews, Debatten, Parlamentsreden, Pressekonferenzen, Programme, Regionalpolitik, Allgemeines), plus Zeitraum und optionales Orts-/Themenstichwort.
+- **18 geprüfte Wikipedia-Artikellinks**, jeweils eindeutig einer Parteikatalog-ID zugeordnet; für die übrigen 14 Datensätze nur eine klar markierte Wikipedia-Suchseite.
+- **Quellenhygiene:** Wikipedia-Seiten sind keine amtlichen Parteistatusnachweise. YouTube-Suchen bestätigen keine Treffer, Videos oder offiziellen Kanäle.
+- **Datenschutz:** kein YouTube-API-Schlüssel, keine YouTube-Einbettung, keine externe Wikipedia-Anfrage beim Öffnen der App. Externe Plattform wird nur bei bewusstem Nutzerklick besucht.
+- **Mobile Panels, automatisierte Linktests und Browser-QA**; Details unter [MEDIA.md](docs/MEDIA.md).
 
 ### v0.1.4 worldwide parties and source intelligence
 
