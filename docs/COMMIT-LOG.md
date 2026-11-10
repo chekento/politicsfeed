@@ -3,15 +3,25 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **219**
+Anzahl dokumentierter Commits: **220**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
 
-## 2026-11-10T21:35:59Z · `ed41d5dd9332`
+## 2026-11-10T22:36:29+01:00 · `1622afc264c7`
+
+**Commit:** docs(media): explain modular YouTube searches, 18 verified Wikipedia article mappings and click-only privacy
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/1622afc264c7f55f5f7a34538f22626cf2d2fa69)
+
+| Änderung | Pfad |
+|:--|:--|
+| A | `docs/MEDIA.md` |
+
+## 2026-11-10T21:35:59Z · `d8c9444d278c`
 
 **Commit:** docs(history): regenerate complete commit log [skip ci]
 
-[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/ed41d5dd9332f168428a31b2a8aa47f69012c2de)
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/d8c9444d278c032428f34fc86be3b962a54b0d78)
 
 | Änderung | Pfad |
 |:--|:--|
