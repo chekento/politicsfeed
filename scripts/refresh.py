@@ -60,6 +60,8 @@ def date_iso(value):
 def parse_feed(xml_bytes):
     """RSS 2.0, Atom, RDF RSS 1.0; title, article URL and publication date only."""
     root = ET.fromstring(xml_bytes)
+    if root.tag not in ("rss", "{http://www.w3.org/2005/Atom}feed", "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}RDF"):
+        raise ValueError("Not a supported RSS/Atom/RDF feed; possibly an HTML block page")
     atom = "{http://www.w3.org/2005/Atom}"
     rdf_rss = "{http://purl.org/rss/1.0/}"
     dc = "{http://purl.org/dc/elements/1.1/}date"
