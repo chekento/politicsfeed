@@ -1,25 +1,44 @@
 # PoliticsFeed — Entwicklungsstand / TODO
 
-**Stand:** 2026-11-10 · **Version:** 0.1.7-alpha · **Status:** private engineering preview, not production release.
+**Stand:** 2026-11-10 · **Version:** 0.1.8-alpha · **Status:** private engineering preview, not production release.
 
 This is a feature-delivery estimate (not factual coverage, test coverage, legal approval, or official political-data completeness). Each estimate refers to the *long-term complete product vision*, including 195 countries plus subnational Germany, not just the small alpha milestone. The final global score is a weighted engineering planning estimate.
 
 | Bereich | Gewicht | Geschätzter Fortschritt | Was funktioniert | Was fehlt für 100 % |
 |---|---:|---:|---|---|
-| Weltweite Nachrichtenquellen | 20 % | 29 % | 51 Quellen im Katalog, 37 aktiviert; 2 amtliche NZ-Regierungsfeeds + kontrollierter SH-Reparaturversuch; 180-Tage-Abrufmonitor | 195-Länder-Primärquelleninventar, Nutzungsrechte und viele internationale Redaktionen |
+| Weltweite Nachrichtenquellen | 20 % | 30 % | 52 katalogisierte Feeds, 36 aktiviert; UN-Genf neu, zwei zuvor erfolgreiche NZ-Feeds nach HTTP 403 respektvoll pausiert; 180-Tage-Abrufmonitor | 195-Länder-Primärquelleninventar, Nutzungsrechte und viele internationale Redaktionen |
 | Interaktive Geokarten | 15 % | 32 % | Natural Earth Weltkarte, 16 Bundesländer, sichere Titel-Ortsnennungsfärbung mit Legende und Herkunftshinweis | Präzise Kreis-/Gemeinde-/Stimmbezirks-Layer, überprüfte amtliche Geometrie, Karten-Overlays |
 | Deutschland hyperlokal | 12 % | 10 % | SH / Stormarn / Ahrensburg-Pilotpfad und offizielle Verweise, Landeskarte | Sämtliche Kommunen, Ratsinfosysteme, Wahlbezirke, amtliche Layer |
 | Wahlzentrum und Ergebnisse | 12 % | 10 % | Länderfilter, echte Wahl-NEWS-Titel und Wahlradar, offizielle Links; keine Stimmzahlen | Amtliche Wahlimporte, Wahlkalender, Live-Ergebnisse, Auszählungsstand, Wahlhistorie, lizenzierte Prognosen |
-| Parteien & politische Entitäten | 10 % | 26 % | 79 quellenbelegte Parteinamen in DE/CA/AU/NZ; 7 amtliche Register-Einstiegsquellen, Alias- und Quellenplan | Verifiziertes internationales Parteienregister, Parteienstatus, regionale Organisationen, historische Daten |
-| Responsive App, Branding & UX | 8 % | 93 % | Web-PWA, Premium-SVG-Icon, orbitaler Ladebildschirm, mobile Diagrammalternative; Chromium-Screenshots | Android-native Assets/Launchscreen, Endgerätetest, Feinschliff und Zugänglichkeit-Audit |
-| Diagramme & Statistikvisualisierung | 6 % | 72 % | Tatsächliche RSS-Titel, regional erwähnte Ortsnamen, vorsichtige Ähnlichkeitsgruppen, Wahl-Stichwort-Radar und zugängliche Tabellen | Echte Wahl-, Parlaments-, Gesellschafts- und Haushaltsdaten samt Diagrammtypen |
+| Parteien & politische Entitäten | 10 % | 30 % | 106 historische/quellenbelegte Namen aus DE/CA/AU/NZ/IE, 8 amtliche Register-Einstiegsquellen, Status-/Alias-/Quellenplanung | Verifiziertes internationales Parteienregister, Parteienstatus, regionale Organisationen, historische Daten |
+| Responsive App, Branding & UX | 8 % | 94 % | Web-PWA, Premium-SVG-Icon, orbitaler Ladebildschirm, mobile Diagrammalternative; Chromium-Screenshots | Android-native Assets/Launchscreen, Endgerätetest, Feinschliff und Zugänglichkeit-Audit |
+| Diagramme & Statistikvisualisierung | 6 % | 76 % | Tatsächliche RSS-Titel, regional erwähnte Ortsnamen, vorsichtige Ähnlichkeitsgruppen, Wahl-Stichwort-Radar und zugängliche Tabellen | Echte Wahl-, Parlaments-, Gesellschafts- und Haushaltsdaten samt Diagrammtypen |
 | Rechtskonformität / Datenschutzaudit | 8 % | 25 % | No-tracking Architektur, Quellenkennzeichnung, EU-AI-Act/DSGVO-Checkliste | Konkretes Betreiberimpressum, Datenschutzprüfung Hosting/Logs, Quellenrechte, juristische Freigabe |
-| Qualitätssicherung | 4 % | 82 % | Python-Retry-/Signaltests, Keywordtests, GeoJSON-CI und reale Desktop-/Mobil-Chromium-Screenshots | Browser-E2E, Accessibility/Screenreader, mobile Performance, Security Audit |
-| Versionierung & Change-Dokumentation | 2 % | 94 % | Versioniertes CHANGELOG, alle Änderungen über Git-Commits, automatisierte Commit-Liste, Release-Branch | Regelmäßiges Release-Gate, Änderungsprüfung und weitere Release-Historie |
-| Einstellungen & Nutzerfokus | 3 % | 45 % | Länder- und Parteien-Merklisten, Source-Toggles, ausdrückliche lokale Speicherzustimmung | Personalisierbares Dashboard, Geo-Fokus, Import/Export, granularer Datenschutz |
-| **Gewichteter Projektfortschritt (Schätzung)** | **100 %** | **ca. 36 %** | **Funktionsfähige Alpha-Grundlage** | **Großer Daten- und Compliance-Ausbau offen** |
+| Qualitätssicherung | 4 % | 86 % | Python-Retry-/Signaltests, Keywordtests, GeoJSON-CI und reale Desktop-/Mobil-Chromium-Screenshots | Browser-E2E, Accessibility/Screenreader, mobile Performance, Security Audit |
+| Versionierung & Change-Dokumentation | 2 % | 95 % | Versioniertes CHANGELOG, alle Änderungen über Git-Commits, automatisierte Commit-Liste, Release-Branch | Regelmäßiges Release-Gate, Änderungsprüfung und weitere Release-Historie |
+| Einstellungen & Nutzerfokus | 3 % | 70 % | News-Prioritätsmenü: Neueste/Allgemein/Meine, 5 Regler, 6 Themen, 8 Wörter, Länderfokus, lokale Einwilligung und vollständiger Reset | Personalisierbares Dashboard, Geo-Fokus, Import/Export, granularer Datenschutz |
+| **Gewichteter Projektfortschritt (Schätzung)** | **100 %** | **ca. 38 %** | **Funktionsfähige Alpha-Grundlage** | **Großer Daten- und Compliance-Ausbau offen** |
 
 Weighted estimate = sum(weight × delivery estimate) / 100, rounded; scores are planning judgements and will be re-evaluated as acceptance tests are implemented.
+
+## v0.1.8-alpha — Prioritätsmenü und internationale Quellenpflege
+- [x] **News-Prioritätssortierung direkt neben den vorhandenen Nachrichtenfiltern:** „Neueste zuerst“, „Allgemeine Priorität“, „Meine Priorität“
+- [x] **Fünf Einstellungsregler (0–5):** Aktualität, unterschiedliche Publisher mit ähnlichen Themenstichwörtern, amtliche Quelle, eigene Themen und eigener Länderfokus
+- [x] **Sechs Themenbereiche**, bis zu acht ausdrücklich selbst eingetragene Begriffe und ein freiwillig priorisiertes Land
+- [x] Transparente „Warum hier?“-Details an jeder priorisierten Nachricht mit Punktanteilen und Quellenbegründung; kein Ranking politischer Überzeugungen, Wahlabsichten oder journalistischer Wahrheit
+- [x] Gemeinsame Sortierreihenfolge für Newsroom und Wahl-Nachrichten; veraltete RSS-Titel stehen immer zuletzt
+- [x] Keine veränderten Statistik-/Wahlergebniswerte durch individuelle Priorität. Die Gewichtung wird clientseitig berechnet, ohne Online-Dienst, Klickprofil oder Tracking
+- [x] Persönliche Gewichte, Themen und Begriffe werden ausschließlich nach ausdrücklicher Zustimmung im Browser gespeichert; „Zurücksetzen“ und vollständiges Löschen ergänzt
+- [x] Neue, erklärbare JS-Rankingtests und tatsächliche Desktop-/Smartphone-Browsertests inklusive Prioritätenmenü
+- [x] 27 weitere irische Parteinamen als **datierter SIPO-2026-Quellensnapshot**, nicht als aktueller rechtsverbindlicher Registerstatus; damit 106 Kandidateneinträge aus fünf Ländern, 190 Länder ohne erfasste Parteiennamen
+- [x] Offizielle irische Wahlbehörden-Einstiegsquelle ergänzt; insgesamt acht Länderverzeichnis-Quellen
+- [x] UN-Genf als amtliche unabhängige RSS-Quelle aktiviert und bei RSS-Abruf erfolgreich; alter UN-News-Globalfeed bleibt fehlerhaft
+- [x] Zwei neuseeländische Crown-Feeds nach tatsächlich beobachtetem HTTP 403 **pausiert**, um den Betreiberzugriff zu respektieren; insgesamt 52 Quellen, aktuell 36 aktiviert
+- [ ] Quellenneutralität und Prioritätsregeln weiter anhand vielfältiger realer Länder-/Sprach-Snapshots testen; besonders Publisher-Gruppen und lokale Ortsnennungen
+- [ ] Echte Ereignisbestätigungen aus mehreren Primär-/Sekundärquellen, statt nur Themenstichwort-Ähnlichkeit
+- [ ] Amtliche Kommunal-/Wahldaten und vollständige Parteien-/Sozialkanal-/Newsquellen-Erfassung weltweit
+- [ ] Technische Reparatur oder zulässige Alternativen für SH-Feeds und UN-Globalfeed; nicht versuchen, HTTP-403-Sperren zu umgehen
+- [ ] Nutzerstudien mit Android-Endgeräten, Screenreader/Accessibility, vollständiges Betriebs-, Lizenz- und Datenschutz-Audit
 
 ## v0.1.7-alpha — Internationale Quellen und messbare RSS-Verlässlichkeit
 - [x] 17 Parteien aus amtlicher Neuseeland-Wahlparteienliste vom 9.10.2026, mit eindeutigem Quellen- und Gültigkeitszeitpunkt; keine Behauptung eines dauerhaften aktiven Registrierungsstatus
@@ -143,4 +162,4 @@ Weighted estimate = sum(weight × delivery estimate) / 100, rounded; scores are 
 - [ ] Optional source-cited AI research, only after separate EU AI Act design evaluation.
 - [ ] Android distribution, polished adaptive icons, notifications and production monitoring.
 
-See [MEDIA.md](MEDIA.md), [PARTIES.md](PARTIES.md), [PARTY-COVERAGE.md](PARTY-COVERAGE.md), [SIGNALS.md](SIGNALS.md), [CHANGELOG.md](../CHANGELOG.md), [commit-by-commit history](COMMIT-LOG.md), [MAPS.md](MAPS.md), [COMPLIANCE.md](COMPLIANCE.md).
+See [PRIORITY.md](PRIORITY.md), [MEDIA.md](MEDIA.md), [PARTIES.md](PARTIES.md), [PARTY-COVERAGE.md](PARTY-COVERAGE.md), [SIGNALS.md](SIGNALS.md), [CHANGELOG.md](../CHANGELOG.md), [commit-by-commit history](COMMIT-LOG.md), [MAPS.md](MAPS.md), [COMPLIANCE.md](COMPLIANCE.md).
