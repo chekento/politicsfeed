@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "updated_at": null,
+  "retention_days": 180,
+  "history_start_day": null,
+  "history_end_day": null,
+  "days": {},
+  "source_state": {},
+  "notice": "Not yet a live observation. Scheduled RSS pipeline will add independently observed daily source status; past source uptime cannot be reconstructed."
+}
