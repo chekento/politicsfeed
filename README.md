@@ -1,12 +1,22 @@
 # PoliticsFeed — Global Political Intelligence
 
-**Current private release: v0.1.5-alpha (2026-11-10)**
+**Current private release: v0.1.6-alpha (2026-11-10)**
 
 [YouTube-/Wikipedia-Quellen](docs/MEDIA.md) · [Globaler Parteienkatalog](docs/PARTIES.md) · [195-Länder-Erfassungsstand](docs/PARTY-COVERAGE.md) · [Nachrichten-Geografie & Quellengruppen](docs/SIGNALS.md) · [Erklärbare News-/Wahlanalytik](docs/ANALYTICS.md) · [Fortschritt & TODO mit Prozenten](docs/STATUS.md) · [Versions-Changelog](CHANGELOG.md) · [Vollständiges Commit-Protokoll](docs/COMMIT-LOG.md) · [Offene Karten-/Geodatenlizenzen](docs/MAPS.md) · [Rechtliche Freigabeliste](docs/COMPLIANCE.md) · [Roadmap](docs/ROADMAP.md)
 
 ![PoliticsFeed App-Icon](assets/icon.svg)
 
 **Die GitHub-Startseite enthält dauerhaft die Links zu allen Versionen und jedem dokumentierten Änderungs-Commit.** Der genaue technische Änderungsverlauf wird nach Code-Pushes automatisch erzeugt. Die Versionshinweise werden für jedes Release zusätzlich im CHANGELOG.md geführt.
+
+### v0.1.6 international country registry & multilingual evidence
+
+- **62 primary-source party names (DE 32, CA 14, AU 16)**: Canada federal registrants, Australian federal and selected regional branch registrants; legal/administrative status remains time-dependent and the global data set is incomplete.
+- **Primary party-register links for six countries**: DE/CA/AU/GB/SE/IN, with jurisdiction and legal distinction noted; UK, Sweden and India currently remain research leads without complete imported party data.
+- **Wikipedia**: 27 checked article URLs for 23 separate parties in German, English and French; a direct source link is only shown when there is a reviewed association. Every party also has an explicit Wikipedia search in DE/EN/FR/ES/IT.
+- **Weekly Wikimedia link monitor**: robots-aware and 403/429-respecting script, preserves original evidence, no Wikipedia API or copied content. First automatic technical availability result remains pending.
+- **Verified browser layout**: CI and Chromium desktop/phone screenshots check regional/national party filters and multilingual Wikipedia interaction.
+
+Details: [Media methodology](docs/MEDIA.md) · [Party model](docs/PARTIES.md) · [195-country coverage](docs/PARTY-COVERAGE.md).
 
 ### v0.1.5 modular YouTube searches + Wikipedia articles
 
