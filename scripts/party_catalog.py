@@ -153,7 +153,7 @@ def make_source_plan(database):
             "note":"Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access.",
         })
     return {
-        "schema":1,"version":"0.1.4-alpha","generated_on":database["generated_on"],
+        "schema":1,"version":"0.1.6-alpha","generated_on":database["generated_on"],
         "party_plan_count":len(plans),
         "discovery_policy":"As new party records are added, generate source-discovery recipes. Sources become active only after URL, rights, public RSS availability, authenticity, and maintenance audit. Searches do not automatically scrape social networks or news sites.",
         "plans":plans,
@@ -167,7 +167,7 @@ def report(countries,database,today=None,write=False):
     reviewed=sum(x["reviewed_records"] for x in rows)
     covered_sources=sum(x["source_count"] for x in rows)
     content={
-      "schema":1,"version":"0.1.4-alpha",
+      "schema":1,"version":"0.1.6-alpha",
       "catalog_checked_on":database.get("generated_on"),
       "countries_in_scope":195,
       "countries_with_candidate_entries":assessed,
@@ -182,7 +182,7 @@ def report(countries,database,today=None,write=False):
     report_lines=[
       "# PoliticsFeed – World Party Coverage",
       "",
-      "**Version:** v0.1.4-alpha · **State:** Incomplete global parties registry",
+      "**Version:** v0.1.6-alpha · **State:** Incomplete global parties registry",
       "",
       "Countries in scope: **195** · countries with candidate records: **"+str(assessed)+"** · remaining countries: **"+str(195-assessed)+"**.",
       "",
