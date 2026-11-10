@@ -3,9 +3,29 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **26**
+Anzahl dokumentierter Commits: **28**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T21:20:12+01:00 · `6c79a583869a`
+
+**Commit:** test: verify SVG map assets, natural-earth geometry, charts and app scripts in CI
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/6c79a583869a09f8c0e1e549ca7d473634107c8b)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `.github/workflows/ci.yml` |
+
+## 2026-11-10T20:19:44Z · `e6140a43cf3a`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/e6140a43cf3a76d3de3d49830d2c945737851876)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T21:19:36+01:00 · `fec796d4ce89`
 
