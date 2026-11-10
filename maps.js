@@ -24,7 +24,15 @@
    const scroller=div("geo-scroller");scroller.setAttribute("role","region");scroller.setAttribute("aria-label",de?"Deutschlandkarte":"Weltkarte");host.append(scroller);
    const footer=div("geo-footer");
    footer.append(link("Natural Earth · Public Domain ↗","https://www.naturalearthdata.com/about/terms-of-use/"));
-   footer.append(div("geo-note",de?"16 Bundesländer, generalisierte Darstellung; kein amtlicher Grenznachweis.":"177 generalisierte Länder-/Gebietspolygone; Grenzdarstellungen können umstritten sein. Keine Wahldaten."));
+   footer.append(div("geo-note",de?"Titel-Ortsnennungen in regionalen Schlagzeilen; keine tatsächlichen Ereignisorte, keine Wahlwerte.":"177 generalisierte Länder-/Gebietspolygone; Grenzdarstellungen können umstritten sein. Keine Wahldaten."));
+   if(de){
+     const legend=div("geo-mention-legend");
+     for(const [key,label] of [["none","0"],["low","1–3"],["mid","4–9"],["high","10+"]]){
+       const element=div("legend-item"),swatch=div("legend-swatch "+key);
+       element.append(swatch,div("",label));legend.append(element);
+     }
+     header.append(legend);
+   }
    host.append(footer);
    try{
      const geo=await getData(de);if(!host.isConnected)return;
@@ -35,12 +43,15 @@
      for(const feature of geo.features){const props=feature.properties||{},code=de?props.iso_3166_2:props.iso_a2,name=props.name||code||"Gebiet";const d=path(feature.geometry,de);if(!d)continue;
        const valid=de?Boolean(code):opts.codes.includes(code);
        const selected=opts.selected===(de?name:code);
-       const p=el("path",{d,class:"geo-region"+(selected?" selected":"")+(valid?" interactive":""),"data-id":code||"", "aria-label":name,"fill-rule":"evenodd"});p.append(el("title",{},name));
+       const n=de?Math.max(0,Math.floor(Number(opts.mentionCounts?.[code]||0))):0;
+       const intensity=de?(n>=10?" high":n>=4?" mid":n>0?" low":" none"):"";
+       const mapLabel=de?name+" · "+n+" Titel nennen diesen Ortsnamen (kein Ereignisort)":name;
+       const p=el("path",{d,class:"geo-region"+intensity+(selected?" selected":"")+(valid?" interactive":""),"data-id":code||"", "aria-label":mapLabel,"fill-rule":"evenodd"});p.append(el("title",{},mapLabel));
        if(valid){p.setAttribute("tabindex","0");p.setAttribute("role","button");
          p.addEventListener("click",()=>opts.onSelect?.(de?name:code));
          p.addEventListener("keydown",ev=>{if(ev.key==="Enter"||ev.key===" "){ev.preventDefault();opts.onSelect?.(de?name:code)}});
-         p.addEventListener("focus",()=>{status.textContent=name+" · Enter drücken"});
-         p.addEventListener("mouseenter",()=>{status.textContent=name});count++}
+         p.addEventListener("focus",()=>{status.textContent=mapLabel+" · Enter drücken"});
+         p.addEventListener("mouseenter",()=>{status.textContent=mapLabel});count++}
        svg.append(p);
      }
      if(de){const [x,y]=proj(10.24,53.68,true);const pin=el("g",{class:"geo-marker"});
