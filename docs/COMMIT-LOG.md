@@ -3,9 +3,40 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **410**
+Anzahl dokumentierter Commits: **413**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-11T00:28:40+01:00 · `56a797dd77c3`
+
+**Commit:** feat(youtube): editable privacy-first query shortcut model with three explicitly illustrative 60/30/10 examples
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/56a797dd77c3bbb6699f0c53b9db53d2483e2d23)
+
+| Änderung | Pfad |
+|:--|:--|
+| A | `youtube-shortcuts.js` |
+
+## 2026-11-10T22:37:51Z · `96c30892f24b`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/96c30892f24b5dc55b291649ecb4d243865bf3ee)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-10T22:37:25Z · `6964a337b5d7`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/6964a337b5d7bacf6152f3e690855c72fbfe517f)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T22:37:16Z · `f6e30362757c`
 
