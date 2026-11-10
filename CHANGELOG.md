@@ -10,6 +10,7 @@
 - Personal sort configuration provides **five bounded weights (0–5)**: freshness, thematic publisher breadth, official-source type, manually selected topics/keywords and one explicitly prioritized country.
 - Six transparent topical categories; up to 8 user-specified literal priority phrases; country selector. Personal topics/countries count ONLY if explicitly selected; no implicit click history or derived party preferences.
 - Responsive priority controls integrated immediately next to existing Newsroom/election-news filters, accessible also via Settings. One-click reset and explicit application of custom settings.
+- New **„Themen auf einen Blick“ / Topic Pulse** overview displays up to six headline-topic cards ordered by the chosen priority mode, including RSS title counts and original publisher links. No synthetic event statistics.
 - Each scored story now has an expandable **„Warum hier?“** breakdown with factor names and relative point contributions. Priority modifies **order only** after existing country/search/source filters; no story is automatically removed, and headline statistics/charts are not rewritten.
 - For any sort mode, old cached/stale articles are shown **after** fresh items. Missing or future-dated publication time does not get fake recency points.
 - Privacy: personal preferences remain in memory unless user explicitly opted into local browser storage; no remote personalization and no political-profile inference.
