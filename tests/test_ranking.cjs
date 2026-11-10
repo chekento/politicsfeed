@@ -49,4 +49,11 @@ assert.equal(p.freshness(-2),0);
 assert.equal(p.freshness(0),10);
 assert(p.rank(articles,{mode:"latest",checkedAt:at,sources:src,topicFn})
  .every(row=>!Object.hasOwn(row.article,"rankScore")),"Original RSS records remain untouched");
-console.log("User-controlled ranking passed: neutral latest, source diversity, privacy, themes, staleness, aliases");
+const digestLatest=p.topicDigest(latest,topicFn);
+assert.equal(digestLatest[0].id,"election","Most recent classified topic should lead in Latest mode");
+assert.equal(digestLatest.find(t=>t.id==="election").title_count,2);
+const digestPersonal=p.topicDigest(personal,topicFn);
+assert.equal(digestPersonal[0].id,"election","Selected topics drive topic overview order");
+assert.equal(digestPersonal.find(t=>t.id==="election").leading_article.id,"match");
+assert(digestPersonal.every(t=>!t.leading_article.stale),"Stale cached titles do not count as fresh topics");
+console.log("User-controlled ranking passed: chronological, general, personal, publisher independence, topic digest and privacy");
