@@ -40,6 +40,7 @@ try:
             assert page.locator('select[aria-label="Priorität und Sortierung der Nachrichten"]').input_value()=="personal"
             assert "kreistag" in page.locator('textarea[aria-label="Eigene Nachrichten-Prioritätsschlagwörter"]').input_value().lower()
             assert page.locator(".priority-why").count()>0
+            assert page.evaluate("localStorage.getItem('politicsfeed-v0.1-local-settings')") is None,"Ranking settings must not persist without opt-in"
             page.screenshot(path=str(OUT/(device+"-priority.png")),full_page=True)
             def go(name):
                 if device=="phone":
@@ -94,6 +95,11 @@ try:
             assert page.locator(".reliability-panel").count()==1,"Missing RSS reliability dashboard"
             assert "Verlässlichkeit" in page.locator(".reliability-panel").inner_text()
             page.screenshot(path=str(OUT/(device+"-sources.png")),full_page=True)
+            go("settings")
+            page.locator(".switch input[type=checkbox]").check()
+            assert page.evaluate("JSON.parse(localStorage.getItem('politicsfeed-v0.1-local-settings')).priorityMode")=="personal"
+            page.get_by_role("button",name="Alle lokalen Einstellungen löschen").click()
+            assert page.evaluate("localStorage.getItem('politicsfeed-v0.1-local-settings')") is None,"Full deletion must erase personal ranking preferences"
             w=page.evaluate("({scroll:document.documentElement.scrollWidth,view:innerWidth})")
             assert w["scroll"] <= w["view"] + 2, "Horizontal viewport overflow: "+str(w)
             page.close()
