@@ -2,7 +2,7 @@
   "schema": 1,
   "version": "0.1.4-alpha",
   "generated_on": "2026-11-10",
-  "party_plan_count": 32,
+  "party_plan_count": 62,
   "discovery_policy": "As new party records are added, generate source-discovery recipes. Sources become active only after URL, rights, public RSS availability, authenticity, and maintenance audit. Searches do not automatically scrape social networks or news sites.",
   "plans": [
     {
@@ -829,6 +829,780 @@
         "official_social_only_after_verification"
       ],
       "provenance_url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ca:animal-protection-party-of-canada",
+      "country": "CA",
+      "name": "Animal Protection Party of Canada",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Animal Protection Party of Canada\" Partei Nachrichten",
+        "\"Animal Protection Party of Canada\" Pressemitteilungen offizielle Webseite",
+        "\"Animal Protection Party of Canada\" social media offiziell"
+      ],
+      "search_tags": [
+        "Animal Protection Party of Canada",
+        "Animal Protection Party"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://elections.ca/content.aspx?dir=par&document=index&lang=e&section=pol",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ca:bloc-quebecois",
+      "country": "CA",
+      "name": "Bloc Québécois",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Bloc Québécois\" Partei Nachrichten",
+        "\"Bloc Québécois\" Pressemitteilungen offizielle Webseite",
+        "\"Bloc Québécois\" social media offiziell"
+      ],
+      "search_tags": [
+        "Bloc Québécois"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://elections.ca/content.aspx?dir=par&document=index&lang=e&section=pol",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ca:canadian-future-party",
+      "country": "CA",
+      "name": "Canadian Future Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Canadian Future Party\" Partei Nachrichten",
+        "\"Canadian Future Party\" Pressemitteilungen offizielle Webseite",
+        "\"Canadian Future Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "Canadian Future Party"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://elections.ca/content.aspx?dir=par&document=index&lang=e&section=pol",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ca:centrist-party-of-canada",
+      "country": "CA",
+      "name": "Centrist Party of Canada",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Centrist Party of Canada\" Partei Nachrichten",
+        "\"Centrist Party of Canada\" Pressemitteilungen offizielle Webseite",
+        "\"Centrist Party of Canada\" social media offiziell"
+      ],
+      "search_tags": [
+        "Centrist Party of Canada",
+        "Centrist"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://elections.ca/content.aspx?dir=par&document=index&lang=e&section=pol",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ca:christian-heritage-party-of-canada",
+      "country": "CA",
+      "name": "Christian Heritage Party of Canada",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Christian Heritage Party of Canada\" Partei Nachrichten",
+        "\"Christian Heritage Party of Canada\" Pressemitteilungen offizielle Webseite",
+        "\"Christian Heritage Party of Canada\" social media offiziell"
+      ],
+      "search_tags": [
+        "Christian Heritage Party of Canada",
+        "Christian Heritage Party"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://elections.ca/content.aspx?dir=par&document=index&lang=e&section=pol",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ca:communist-party-of-canada",
+      "country": "CA",
+      "name": "Communist Party of Canada",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Communist Party of Canada\" Partei Nachrichten",
+        "\"Communist Party of Canada\" Pressemitteilungen offizielle Webseite",
+        "\"Communist Party of Canada\" social media offiziell"
+      ],
+      "search_tags": [
+        "Communist Party of Canada",
+        "Communist"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://elections.ca/content.aspx?dir=par&document=index&lang=e&section=pol",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ca:conservative-party-of-canada",
+      "country": "CA",
+      "name": "Conservative Party of Canada",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Conservative Party of Canada\" Partei Nachrichten",
+        "\"Conservative Party of Canada\" Pressemitteilungen offizielle Webseite",
+        "\"Conservative Party of Canada\" social media offiziell"
+      ],
+      "search_tags": [
+        "Conservative Party of Canada",
+        "Conservative"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://elections.ca/content.aspx?dir=par&document=index&lang=e&section=pol",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ca:green-party-of-canada",
+      "country": "CA",
+      "name": "Green Party of Canada",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Green Party of Canada\" Partei Nachrichten",
+        "\"Green Party of Canada\" Pressemitteilungen offizielle Webseite",
+        "\"Green Party of Canada\" social media offiziell"
+      ],
+      "search_tags": [
+        "Green Party of Canada",
+        "Green Party"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://elections.ca/content.aspx?dir=par&document=index&lang=e&section=pol",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ca:liberal-party-of-canada",
+      "country": "CA",
+      "name": "Liberal Party of Canada",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Liberal Party of Canada\" Partei Nachrichten",
+        "\"Liberal Party of Canada\" Pressemitteilungen offizielle Webseite",
+        "\"Liberal Party of Canada\" social media offiziell"
+      ],
+      "search_tags": [
+        "Liberal Party of Canada",
+        "Liberal"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://elections.ca/content.aspx?dir=par&document=index&lang=e&section=pol",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ca:marxist-leninist-party-of-canada",
+      "country": "CA",
+      "name": "Marxist-Leninist Party of Canada",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Marxist-Leninist Party of Canada\" Partei Nachrichten",
+        "\"Marxist-Leninist Party of Canada\" Pressemitteilungen offizielle Webseite",
+        "\"Marxist-Leninist Party of Canada\" social media offiziell"
+      ],
+      "search_tags": [
+        "Marxist-Leninist Party of Canada",
+        "Marxist-Leninist"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://elections.ca/content.aspx?dir=par&document=index&lang=e&section=pol",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ca:new-democratic-party",
+      "country": "CA",
+      "name": "New Democratic Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"New Democratic Party\" Partei Nachrichten",
+        "\"New Democratic Party\" Pressemitteilungen offizielle Webseite",
+        "\"New Democratic Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "New Democratic Party",
+        "NDP-New Democratic Party"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://elections.ca/content.aspx?dir=par&document=index&lang=e&section=pol",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ca:parti-rhinoceros-party",
+      "country": "CA",
+      "name": "Parti Rhinocéros Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Parti Rhinocéros Party\" Partei Nachrichten",
+        "\"Parti Rhinocéros Party\" Pressemitteilungen offizielle Webseite",
+        "\"Parti Rhinocéros Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "Parti Rhinocéros Party"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://elections.ca/content.aspx?dir=par&document=index&lang=e&section=pol",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ca:people-s-party-of-canada",
+      "country": "CA",
+      "name": "People's Party of Canada",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"People's Party of Canada\" Partei Nachrichten",
+        "\"People's Party of Canada\" Pressemitteilungen offizielle Webseite",
+        "\"People's Party of Canada\" social media offiziell"
+      ],
+      "search_tags": [
+        "People's Party of Canada",
+        "People's Party - PPC"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://elections.ca/content.aspx?dir=par&document=index&lang=e&section=pol",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ca:reforge-party",
+      "country": "CA",
+      "name": "Reforge Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Reforge Party\" Partei Nachrichten",
+        "\"Reforge Party\" Pressemitteilungen offizielle Webseite",
+        "\"Reforge Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "Reforge Party"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://elections.ca/content.aspx?dir=par&document=index&lang=e&section=pol",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:au:affordable-housing-now-sustainable-australia-party",
+      "country": "AU",
+      "name": "Affordable Housing Now - Sustainable Australia Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Affordable Housing Now - Sustainable Australia Party\" Partei Nachrichten",
+        "\"Affordable Housing Now - Sustainable Australia Party\" Pressemitteilungen offizielle Webseite",
+        "\"Affordable Housing Now - Sustainable Australia Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "Affordable Housing Now - Sustainable Australia Party",
+        "Sustainable Australia Party"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.aec.gov.au/Parties_and_Representatives/party_registration/Registered_parties/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:au:animal-justice-party",
+      "country": "AU",
+      "name": "Animal Justice Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Animal Justice Party\" Partei Nachrichten",
+        "\"Animal Justice Party\" Pressemitteilungen offizielle Webseite",
+        "\"Animal Justice Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "Animal Justice Party",
+        "AJP"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.aec.gov.au/Parties_and_Representatives/party_registration/Registered_parties/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:au:australian-democrats",
+      "country": "AU",
+      "name": "Australian Democrats",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Australian Democrats\" Partei Nachrichten",
+        "\"Australian Democrats\" Pressemitteilungen offizielle Webseite",
+        "\"Australian Democrats\" social media offiziell"
+      ],
+      "search_tags": [
+        "Australian Democrats"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.aec.gov.au/Parties_and_Representatives/party_registration/Registered_parties/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:au:australian-greens",
+      "country": "AU",
+      "name": "Australian Greens",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Australian Greens\" Partei Nachrichten",
+        "\"Australian Greens\" Pressemitteilungen offizielle Webseite",
+        "\"Australian Greens\" social media offiziell"
+      ],
+      "search_tags": [
+        "Australian Greens",
+        "The Greens"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.aec.gov.au/Parties_and_Representatives/party_registration/Registered_parties/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:au:australian-greens-victoria",
+      "country": "AU",
+      "name": "Australian Greens Victoria",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Australian Greens Victoria\" Partei Nachrichten",
+        "\"Australian Greens Victoria\" Pressemitteilungen offizielle Webseite",
+        "\"Australian Greens Victoria\" social media offiziell"
+      ],
+      "search_tags": [
+        "Australian Greens Victoria",
+        "The Greens"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.aec.gov.au/Parties_and_Representatives/party_registration/Registered_parties/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:au:queensland-greens",
+      "country": "AU",
+      "name": "Queensland Greens",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Queensland Greens\" Partei Nachrichten",
+        "\"Queensland Greens\" Pressemitteilungen offizielle Webseite",
+        "\"Queensland Greens\" social media offiziell"
+      ],
+      "search_tags": [
+        "Queensland Greens",
+        "The Greens"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.aec.gov.au/Parties_and_Representatives/party_registration/Registered_parties/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:au:the-greens-wa-inc",
+      "country": "AU",
+      "name": "The Greens (WA) Inc",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"The Greens (WA) Inc\" Partei Nachrichten",
+        "\"The Greens (WA) Inc\" Pressemitteilungen offizielle Webseite",
+        "\"The Greens (WA) Inc\" social media offiziell"
+      ],
+      "search_tags": [
+        "The Greens (WA) Inc",
+        "The Greens (WA)"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.aec.gov.au/Parties_and_Representatives/party_registration/Registered_parties/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:au:the-greens-nsw",
+      "country": "AU",
+      "name": "The Greens NSW",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"The Greens NSW\" Partei Nachrichten",
+        "\"The Greens NSW\" Pressemitteilungen offizielle Webseite",
+        "\"The Greens NSW\" social media offiziell"
+      ],
+      "search_tags": [
+        "The Greens NSW",
+        "The Greens"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.aec.gov.au/Parties_and_Representatives/party_registration/Registered_parties/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:au:australian-labor-party-alp",
+      "country": "AU",
+      "name": "Australian Labor Party (ALP)",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Australian Labor Party (ALP)\" Partei Nachrichten",
+        "\"Australian Labor Party (ALP)\" Pressemitteilungen offizielle Webseite",
+        "\"Australian Labor Party (ALP)\" social media offiziell"
+      ],
+      "search_tags": [
+        "Australian Labor Party (ALP)",
+        "ALP"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.aec.gov.au/Parties_and_Representatives/party_registration/Registered_parties/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:au:australian-labor-party-act-branch",
+      "country": "AU",
+      "name": "Australian Labor Party (ACT Branch)",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Australian Labor Party (ACT Branch)\" Partei Nachrichten",
+        "\"Australian Labor Party (ACT Branch)\" Pressemitteilungen offizielle Webseite",
+        "\"Australian Labor Party (ACT Branch)\" social media offiziell"
+      ],
+      "search_tags": [
+        "Australian Labor Party (ACT Branch)",
+        "Australian Labor Party"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.aec.gov.au/Parties_and_Representatives/party_registration/Registered_parties/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:au:australia-s-voice",
+      "country": "AU",
+      "name": "Australia's Voice",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Australia's Voice\" Partei Nachrichten",
+        "\"Australia's Voice\" Pressemitteilungen offizielle Webseite",
+        "\"Australia's Voice\" social media offiziell"
+      ],
+      "search_tags": [
+        "Australia's Voice"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.aec.gov.au/Parties_and_Representatives/party_registration/Registered_parties/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:au:clive-palmer-s-united-australia-party",
+      "country": "AU",
+      "name": "Clive Palmer's United Australia Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Clive Palmer's United Australia Party\" Partei Nachrichten",
+        "\"Clive Palmer's United Australia Party\" Pressemitteilungen offizielle Webseite",
+        "\"Clive Palmer's United Australia Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "Clive Palmer's United Australia Party",
+        "UAP"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.aec.gov.au/Parties_and_Representatives/party_registration/Registered_parties/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:au:community-strong-australia",
+      "country": "AU",
+      "name": "Community Strong Australia",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Community Strong Australia\" Partei Nachrichten",
+        "\"Community Strong Australia\" Pressemitteilungen offizielle Webseite",
+        "\"Community Strong Australia\" social media offiziell"
+      ],
+      "search_tags": [
+        "Community Strong Australia",
+        "Community Strong"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.aec.gov.au/Parties_and_Representatives/party_registration/Registered_parties/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:au:liberal-party-of-australia",
+      "country": "AU",
+      "name": "Liberal Party of Australia",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Liberal Party of Australia\" Partei Nachrichten",
+        "\"Liberal Party of Australia\" Pressemitteilungen offizielle Webseite",
+        "\"Liberal Party of Australia\" social media offiziell"
+      ],
+      "search_tags": [
+        "Liberal Party of Australia",
+        "Liberal"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.aec.gov.au/Parties_and_Representatives/party_registration/Registered_parties/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:au:liberal-national-party-of-queensland",
+      "country": "AU",
+      "name": "Liberal National Party of Queensland",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Liberal National Party of Queensland\" Partei Nachrichten",
+        "\"Liberal National Party of Queensland\" Pressemitteilungen offizielle Webseite",
+        "\"Liberal National Party of Queensland\" social media offiziell"
+      ],
+      "search_tags": [
+        "Liberal National Party of Queensland",
+        "LNP"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.aec.gov.au/Parties_and_Representatives/party_registration/Registered_parties/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:au:national-party-of-australia",
+      "country": "AU",
+      "name": "National Party of Australia",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"National Party of Australia\" Partei Nachrichten",
+        "\"National Party of Australia\" Pressemitteilungen offizielle Webseite",
+        "\"National Party of Australia\" social media offiziell"
+      ],
+      "search_tags": [
+        "National Party of Australia",
+        "The Nationals"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.aec.gov.au/Parties_and_Representatives/party_registration/Registered_parties/",
       "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
     }
   ]
