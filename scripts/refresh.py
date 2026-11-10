@@ -1,10 +1,18 @@
 #!/usr/bin/env python3
-"""Source-first RSS/Atom collector. No news API, article-body scraping, or AI generation."""
+"""Resilient, rights-conscious RSS/Atom metadata collector.
+
+No paid news APIs, article scraping, bypass/proxies, or generative AI.
+Every feed receives one first-pass attempt; transient failures are retried only
+after ALL other sources have had their first chance. Rate-limit/forbidden
+responses are not bypassed. A failed source cannot abort the rest.
+"""
+from concurrent.futures import ThreadPoolExecutor, as_completed
 import datetime as dt
 import email.utils
 import hashlib
 import json
 import pathlib
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -13,8 +21,15 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 CONFIG = ROOT / "config" / "sources.json"
 OUTPUT = ROOT / "data" / "news.json"
 LIMIT_BYTES = 1_500_000
-MAX_PER_SOURCE = 22
+MAX_PER_SOURCE = 35
+MAX_TOTAL = 1500
+WORKERS = 8
+TIMEOUT = 9
 USER_AGENT = "PoliticsFeed/0.1 (+https://github.com/chekento/politicsfeed; RSS metadata only)"
+
+
+def now():
+    return dt.datetime.now(dt.timezone.utc).isoformat().replace("+00:00", "Z")
 
 
 def text(node, name):
@@ -28,23 +43,36 @@ def date_iso(value):
     try:
         d = email.utils.parsedate_to_datetime(value)
         if d:
+            if d.tzinfo is None:
+                d = d.replace(tzinfo=dt.timezone.utc)
             return d.astimezone(dt.timezone.utc).isoformat().replace("+00:00", "Z")
     except (TypeError, ValueError, IndexError):
         pass
     try:
-        return dt.datetime.fromisoformat(value.replace("Z", "+00:00")).astimezone(dt.timezone.utc).isoformat().replace("+00:00", "Z")
+        d = dt.datetime.fromisoformat(value.replace("Z", "+00:00"))
+        if d.tzinfo is None:
+            d = d.replace(tzinfo=dt.timezone.utc)
+        return d.astimezone(dt.timezone.utc).isoformat().replace("+00:00", "Z")
     except ValueError:
         return None
 
 
 def parse_feed(xml_bytes):
-    """RSS and Atom; metadata-only. No HTML from descriptions or article bodies."""
+    """RSS 2.0, Atom, RDF RSS 1.0; title, article URL and publication date only."""
     root = ET.fromstring(xml_bytes)
     atom = "{http://www.w3.org/2005/Atom}"
+    rdf_rss = "{http://purl.org/rss/1.0/}"
+    dc = "{http://purl.org/dc/elements/1.1/}date"
     items = root.findall(".//item")
+    if not items:
+        items = root.findall(".//" + rdf_rss + "item")
     if items:
         for item in items:
-            yield {"title": text(item, "title"), "link": text(item, "link"), "published_at": date_iso(text(item, "pubDate") or text(item, "{http://purl.org/dc/elements/1.1/}date"))}
+            yield {
+                "title": text(item, "title") or text(item, rdf_rss + "title"),
+                "link": text(item, "link") or text(item, rdf_rss + "link"),
+                "published_at": date_iso(text(item, "pubDate") or text(item, dc)),
+            }
     else:
         for item in root.findall(".//" + atom + "entry"):
             link = ""
@@ -52,65 +80,190 @@ def parse_feed(xml_bytes):
                 if a.attrib.get("rel", "alternate") == "alternate" and a.attrib.get("href"):
                     link = a.attrib["href"]
                     break
-            yield {"title": text(item, atom + "title"), "link": link, "published_at": date_iso(text(item, atom + "published") or text(item, atom + "updated"))}
+            yield {
+                "title": text(item, atom + "title"),
+                "link": link,
+                "published_at": date_iso(text(item, atom + "published") or text(item, atom + "updated")),
+            }
 
 
-def allowed_link(link, site):
+def allowed_link(url, hosts):
     try:
-        p = urllib.parse.urlsplit(link)
-        return p.scheme == "https" and not p.username and not p.password and bool(p.hostname) and (p.hostname == site or p.hostname.endswith("." + site))
+        p = urllib.parse.urlsplit(url)
+        name = p.hostname or ""
+        return (
+            p.scheme == "https"
+            and not p.username and not p.password and p.port in (None, 443)
+            and bool(name)
+            and any(name == host or name.endswith("." + host) for host in hosts)
+        )
     except ValueError:
         return False
 
 
-def collect(sources, opener=urllib.request.urlopen):
-    articles, statuses, errors, seen = [], [], [], set()
+def hostnames(source, key, default):
+    value = source.get(key)
+    return value if isinstance(value, list) and all(isinstance(x, str) for x in value) else [default]
+
+
+class RestrictedRedirect(urllib.request.HTTPRedirectHandler):
+    """Only source-approved HTTPS redirects; no SSRF via arbitrary redirects."""
+    def __init__(self, allowed_hosts):
+        self.allowed_hosts = allowed_hosts
+
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        if not allowed_link(newurl, self.allowed_hosts):
+            raise ValueError("Redirect target not allowlisted")
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
+def fetch_source(source, opener=None):
+    """Return article metadata. Raises on failed network/XML/parsing access."""
+    feed_hosts = hostnames(source, "feed_hosts", source["site"])
+    link_hosts = hostnames(source, "link_hosts", source["site"])
+    if not allowed_link(source["url"], feed_hosts):
+        raise ValueError("Source URL not allowlisted")
+    if opener is None:
+        safe_opener = urllib.request.build_opener(RestrictedRedirect(feed_hosts))
+        opener = safe_opener.open
+    req = urllib.request.Request(
+        source["url"],
+        headers={"User-Agent": USER_AGENT, "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml"},
+    )
+    with opener(req, timeout=TIMEOUT) as res:
+        payload = res.read(LIMIT_BYTES + 1)
+    if len(payload) > LIMIT_BYTES:
+        raise ValueError("Source exceeds maximum RSS size")
+    records = []
+    for item in parse_feed(payload):
+        title = " ".join(item["title"].split())[:240]
+        url = item["link"]
+        if not title or not allowed_link(url, link_hosts):
+            continue
+        records.append({
+            "id": hashlib.sha256(url.encode("utf-8")).hexdigest()[:24],
+            "title": title,
+            "url": url,
+            "source_id": source["id"],
+            "source_name": source["name"],
+            "type": source["type"],
+            "country": source["country"],
+            "region": source["region"],
+            "published_at": item["published_at"],
+            "stale": False,
+        })
+        if len(records) >= MAX_PER_SOURCE:
+            break
+    return records
+
+
+def failure(exc):
+    if isinstance(exc, urllib.error.HTTPError):
+        code = int(exc.code)
+        if code == 429:
+            return ("rate_limited", "HTTP 429", False)
+        if code in (401, 403, 404, 410, 451):
+            return ("blocked", "HTTP " + str(code), False)
+        return ("failed", "HTTP " + str(code), code >= 500 or code in (408, 425))
+    if isinstance(exc, (urllib.error.URLError, TimeoutError, ConnectionError)):
+        return ("failed", type(exc).__name__, True)
+    return ("failed", type(exc).__name__, False)
+
+
+def collect(sources, opener=None, workers=WORKERS):
+    """Two rounds, retry queue after full first round. Return (articles,status,errors)."""
+    statuses = {}
+    results = {}
+    retry = []
+    active = []
     for source in sources:
+        sid = source["id"]
         if not source.get("enabled", False):
-            statuses.append({"id": source["id"], "state": "disabled", "count": 0})
+            statuses[sid] = {"id": sid, "state": "disabled", "count": 0, "attempts": 0}
             continue
-        url = urllib.parse.urlsplit(source["url"])
-        if url.scheme != "https" or not url.hostname or not (url.hostname == source["site"] or url.hostname.endswith("." + source["site"])):
-            statuses.append({"id": source["id"], "state": "invalid", "count": 0})
-            errors.append({"id": source["id"], "error": "Source URL fails hostname restriction"})
+        if not allowed_link(source["url"], hostnames(source, "feed_hosts", source["site"])):
+            statuses[sid] = {"id": sid, "state": "invalid", "count": 0, "attempts": 0, "error": "Invalid feed host"}
             continue
-        try:
-            req = urllib.request.Request(source["url"], headers={"User-Agent": USER_AGENT, "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml"})
-            with opener(req, timeout=12) as res:
-                payload = res.read(LIMIT_BYTES + 1)
-            if len(payload) > LIMIT_BYTES:
-                raise ValueError("Feed exceeds maximum bytes")
-            count = 0
-            for item in parse_feed(payload):
-                title = " ".join(item["title"].split())[:240]
-                link = item["link"]
-                if not title or not allowed_link(link, source["site"]):
-                    continue
-                key = hashlib.sha256(link.encode("utf-8")).hexdigest()[:24]
-                if key in seen:
-                    continue
-                seen.add(key)
-                articles.append({"id": key, "title": title, "url": link, "source_id": source["id"], "source_name": source["name"], "type": source["type"], "country": source["country"], "region": source["region"], "published_at": item["published_at"]})
-                count += 1
-                if count >= MAX_PER_SOURCE:
-                    break
-            statuses.append({"id": source["id"], "state": "ok", "count": count})
-        except (OSError, ValueError, ET.ParseError, TimeoutError) as exc:
-            errors.append({"id": source["id"], "error": type(exc).__name__})
-            statuses.append({"id": source["id"], "state": "failed", "count": 0})
+        active.append(source)
+
+    def attempt(group, round_number):
+        if not group:
+            return
+        with ThreadPoolExecutor(max_workers=min(workers, len(group))) as pool:
+            futures = {pool.submit(fetch_source, source, opener): source for source in group}
+            for future in as_completed(futures):
+                source = futures[future]
+                sid = source["id"]
+                try:
+                    items = future.result()
+                    results[sid] = items
+                    statuses[sid] = {
+                        "id": sid, "state": "ok", "count": len(items),
+                        "attempts": round_number, "last_success_at": now(),
+                    }
+                except Exception as exc:  # one untrusted feed must NEVER stop others
+                    state, error, can_retry = failure(exc)
+                    statuses[sid] = {"id": sid, "state": state, "count": 0,
+                                     "attempts": round_number, "error": error}
+                    if round_number == 1 and can_retry:
+                        retry.append(source)
+
+    attempt(active, 1)
+    # All first-pass feeds have completed before these transient failures get retried.
+    # No bypasses or ignored 429 Retry-After headers; rate-limited sources wait for
+    # the next scheduled run, rather than overwhelming the publisher.
+    attempt(retry, 2)
+
+    articles = []
+    seen = set()
+    for source in sources:
+        for record in results.get(source["id"], []):
+            if record["id"] not in seen:
+                seen.add(record["id"])
+                articles.append(record)
     articles.sort(key=lambda a: a["published_at"] or "", reverse=True)
-    return articles[:250], statuses, errors
+    status_list = [statuses[s["id"]] for s in sources]
+    errors = [{"id": s["id"], "error": s["error"], "attempts": s["attempts"]}
+              for s in status_list if s["state"] in ("blocked", "failed", "invalid", "rate_limited")]
+    return articles[:MAX_TOTAL], status_list, errors
 
 
 def main():
-    cfg = json.loads(CONFIG.read_text(encoding="utf-8"))
+    config = json.loads(CONFIG.read_text(encoding="utf-8"))
     previous = json.loads(OUTPUT.read_text(encoding="utf-8")) if OUTPUT.exists() else {}
-    articles, statuses, errors = collect(cfg["sources"])
-    checked = dt.datetime.now(dt.timezone.utc).isoformat().replace("+00:00", "Z")
-    successful = any(s["state"] == "ok" for s in statuses)
-    result = {"schema": 1, "status": "partial" if successful and errors else "ok" if successful else "stale", "last_success_at": checked if successful else previous.get("last_success_at"), "checked_at": checked, "articles": articles if successful else previous.get("articles", []), "sources": statuses, "errors": errors, "notice": "Source-provided titles only; original article at linked publisher. Not verified election data. Terms review required before public launch."}
+    fresh, statuses, errors = collect(config["sources"])
+    checked = now()
+    source_status = {s["id"]: s for s in statuses}
+    cached = previous.get("articles", [])
+    combined = list(fresh)
+    present_ids = {a["id"] for a in fresh}
+    # Retain a bounded previous snapshot only for sources that failed in this run.
+    # It is explicitly flagged stale, never misrepresented as newly fetched.
+    for a in cached:
+        source = source_status.get(a.get("source_id"))
+        if source and source["state"] in ("blocked", "failed", "rate_limited") and a.get("id") not in present_ids:
+            old = dict(a)
+            old["stale"] = True
+            combined.append(old)
+            present_ids.add(old["id"])
+    combined.sort(key=lambda a: a.get("published_at") or "", reverse=True)
+    combined = combined[:MAX_TOTAL]
+    active = [s for s in statuses if s["state"] != "disabled"]
+    successful = sum(s["state"] == "ok" for s in statuses)
+    result = {
+        "schema": 2, "status": "partial" if successful and errors else "ok" if successful else "stale",
+        "last_success_at": checked if successful else previous.get("last_success_at"),
+        "checked_at": checked, "articles": combined, "sources": statuses,
+        "errors": errors,
+        "summary": {"active": len(active), "ok": successful,
+                    "retried": sum(s["attempts"] == 2 for s in statuses),
+                    "failed": len(errors),
+                    "fresh_articles": len(fresh),
+                    "stale_articles": sum(a.get("stale") for a in combined)},
+        "notice": "RSS titles and outbound publisher links only. Fresh vs stale marked. No verified election results. Source usage rights pending review.",
+    }
     OUTPUT.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"PoliticsFeed: status={result['status']}, articles={len(result['articles'])}, source failures={len(errors)}")
+    print("PoliticsFeed:", result["summary"], "status=", result["status"])
 
 
 if __name__ == "__main__":
