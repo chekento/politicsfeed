@@ -24,6 +24,7 @@ let mediaSearch={terms:[],time_scopes:[]};
 let wikipediaLinks={direct_article_links:[]};
 let wikiLinkHealth={checks:[],checked_at:null};
 let partyCoverage={countries_in_scope:195,countries_with_candidate_entries:0,candidate_party_entries:0,reviewed_party_entries:0,country_rows:[]};
+let partyRegisters={registries:[]};
 const state={view:"news",country:"ALL",region:"DE",land:"Schleswig-Holstein",search:"",sourceType:"all",disabledSources:new Set(),watch:[],countryWatch:[],persist:false,worldSearch:"",partySearch:"",partyCountry:"DE",partyFocus:null};
 const view=document.getElementById("view");
 const nav=document.getElementById("nav");
@@ -367,6 +368,19 @@ function parties(){
   coverage.append(facts);
   coverage.append(info(state.partyCountry!=="ALL"&&row?.coverage_status==="not_started"?"Für dieses Land wurde noch kein Parteienverzeichnis importiert. Das bedeutet NICHT, dass dort keine Parteien existieren.":"Der Quellenstand ist unvollständig. Die Anzahl ist kein amtlich bestätigter nationaler Gesamtbestand."));
   view.append(coverage);
+  const primary=E("section","registry-panel");
+  const relevantRegisters=partyRegisters.registries.filter(x=>state.partyCountry==="ALL"||x.country===state.partyCountry);
+  append(primary,E("div","eyebrow","PRIMÄRQUELLEN · OFFIZIELLE INSTITUTIONEN"),
+    E("h3","","Wahlbehörden und Parteienverzeichnisse ("+relevantRegisters.length+")"));
+  if(!relevantRegisters.length)primary.append(info("Noch keine verifizierte nationale Registerquelle in unserer Quellenliste. Das bedeutet nicht, dass keine Behörde oder kein Register existiert."));
+  else for(const entry of relevantRegisters){
+    const row=E("div","registry-row");
+    append(row,A(entry.authority+" · "+entry.title+" ↗",entry.url,"external"),
+      E("p","note",entry.national_scope));
+    primary.append(row);
+  }
+  primary.append(E("p","media-note","Ein Behördenlink ist noch kein Import aller dort verzeichneten Parteien. Nationale und kommunale Register müssen getrennt bewertet werden."));
+  view.append(primary);
   const query=state.partySearch.toLocaleLowerCase("de");
   const relevant=partyRegistry.parties.filter(p=>(state.partyCountry==="ALL"||p.country===state.partyCountry)
       &&(!query||[p.official_name,p.short_name,...p.aliases].some(v=>String(v||"").toLocaleLowerCase("de").includes(query))));
@@ -486,6 +500,10 @@ async function boot(){
     if(!Array.isArray(mediaSearch.terms)||!Array.isArray(mediaSearch.time_scopes)||
        !Array.isArray(wikipediaLinks.direct_article_links))throw Error("Ungültige Medienverknüpfungsdaten");
   }catch(err){console.warn("PoliticsFeed media research config not loaded:",err);}
+  try{
+    const response=await fetch("config/party-registers.json",{cache:"no-store"});
+    if(response.ok){const data=await response.json();if(Array.isArray(data.registries))partyRegisters=data}
+  }catch(err){console.warn("Party registry navigation not loaded:",err)}
   const hash=location.hash.replace("#","");
   if(["world","germany","elections","parties","sources","settings"].includes(hash))state.view=hash;
   changeView(state.view);
