@@ -3,9 +3,80 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **403**
+Anzahl dokumentierter Commits: **410**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T22:37:16Z · `c67fcb643687`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/c67fcb6436877a26519c78bc021ce034591ba43b)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
+
+## 2026-11-10T23:37:16+01:00 · `b2d0ade8f0e6`
+
+**Commit:** docs(priority): document interactive topic overview and source-grounded ordering alongside user controls
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/b2d0ade8f0e6a4c18dcf5bc56d9d07fc867b7174)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/STATUS.md` |
+
+## 2026-11-10T23:37:13+01:00 · `2a01f4099413`
+
+**Commit:** docs(priority): document interactive topic overview and source-grounded ordering alongside user controls
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/2a01f4099413d9d1510e57f310fde57239ca1ce5)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `README.md` |
+
+## 2026-11-10T23:37:10+01:00 · `edb6d9542b3c`
+
+**Commit:** docs(priority): document interactive topic overview and source-grounded ordering alongside user controls
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/edb6d9542b3cc0ba46d6642fec74e10bb9fdabe6)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `CHANGELOG.md` |
+
+## 2026-11-10T23:37:08+01:00 · `20ff49e9fabd`
+
+**Commit:** docs(priority): document interactive topic overview and source-grounded ordering alongside user controls
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/20ff49e9fabd3804ef1abf4666c1096ca8c82641)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/PRIORITY.md` |
+
+## 2026-11-10T22:36:56Z · `16ffd5071f16`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/16ffd5071f1670d8198b9d35c34633283862bb97)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-10T22:36:49Z · `67fe1b4603aa`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/67fe1b4603aaea693d4123d15eaa46820a702b89)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T23:36:41+01:00 · `4049e9bd430f`
 
