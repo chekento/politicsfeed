@@ -86,6 +86,10 @@ class IngestionTests(unittest.TestCase):
         self.assertFalse(allowed_link("http://example.org/post",["example.org"]))
         self.assertFalse(allowed_link("https://127.0.0.1/private",["example.org"]))
 
+    def test_html_block_page_not_successfully_parsed_as_empty_rss(self):
+        with self.assertRaises(ValueError):
+            list(parse_feed(b"<html><title>Access denied</title></html>"))
+
     def test_rdf_feed(self):
         rdf=b'<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://purl.org/rss/1.0/"><item><title>Parliament</title><link>https://example.org/a</link></item></rdf:RDF>'
         self.assertEqual(list(parse_feed(rdf))[0]["title"],"Parliament")
