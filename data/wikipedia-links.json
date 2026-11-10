@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-11-10",
+  "political_neutrality": "Wikipedia content is independently edited; links are supplementary and never evidence of legal party status.",
+  "direct_article_links": [
+    {
+      "party_id": "pf:de:christlich-demokratische-union-deutschlands",
+      "language": "de",
+      "article_title": "Christlich Demokratische Union Deutschlands",
+      "url": "https://de.wikipedia.org/wiki/Christlich_Demokratische_Union_Deutschlands",
+      "verified_on": "2026-11-10",
+      "verification": "public_wikipedia_article_page_checked",
+      "source_role": "encyclopedic_secondary_reference",
+      "status": "verified_article_link",
+      "note": "Encyclopaedia page identity/link only; does not validate legal party status or content accuracy."
+    },
+    {
+      "party_id": "pf:de:christlich-soziale-union-in-bayern-e-v",
+      "language": "de",
+      "article_title": "Christlich-Soziale Union in Bayern",
+      "url": "https://de.wikipedia.org/wiki/Christlich-Soziale_Union_in_Bayern",
+      "verified_on": "2026-11-10",
+      "verification": "public_wikipedia_article_page_checked",
+      "source_role": "encyclopedic_secondary_reference",
+      "status": "verified_article_link",
+      "note": "Encyclopaedia page identity/link only; does not validate legal party status or content accuracy."
+    },
+    {
+      "party_id": "pf:de:sozialdemokratische-partei-deutschlands",
+      "language": "de",
+      "article_title": "Sozialdemokratische Partei Deutschlands",
+      "url": "https://de.wikipedia.org/wiki/Sozialdemokratische_Partei_Deutschlands",
+      "verified_on": "2026-11-10",
+      "verification": "public_wikipedia_article_page_checked",
+      "source_role": "encyclopedic_secondary_reference",
+      "status": "verified_article_link",
+      "note": "Encyclopaedia page identity/link only; does not validate legal party status or content accuracy."
+    },
+    {
+      "party_id": "pf:de:bu-ndnis-90-die-gru-nen",
+      "language": "de",
+      "article_title": "Bündnis 90/Die Grünen",
+      "url": "https://de.wikipedia.org/wiki/B%C3%BCndnis_90/Die_Gr%C3%BCnen",
+      "verified_on": "2026-11-10",
+      "verification": "public_wikipedia_article_page_checked",
+      "source_role": "encyclopedic_secondary_reference",
+      "status": "verified_article_link",
+      "note": "Encyclopaedia page identity/link only; does not validate legal party status or content accuracy."
+    },
+    {
+      "party_id": "pf:de:alternative-fu-r-deutschland",
+      "language": "de",
+      "article_title": "Alternative für Deutschland",
+      "url": "https://de.wikipedia.org/wiki/Alternative_f%C3%BCr_Deutschland",
+      "verified_on": "2026-11-10",
+      "verification": "public_wikipedia_article_page_checked",
+      "source_role": "encyclopedic_secondary_reference",
+      "status": "verified_article_link",
+      "note": "Encyclopaedia page identity/link only; does not validate legal party status or content accuracy."
+    },
+    {
+      "party_id": "pf:de:freie-demokratische-partei",
+      "language": "de",
+      "article_title": "Freie Demokratische Partei",
+      "url": "https://de.wikipedia.org/wiki/Freie_Demokratische_Partei",
+      "verified_on": "2026-11-10",
+      "verification": "public_wikipedia_article_page_checked",
+      "source_role": "encyclopedic_secondary_reference",
+      "status": "verified_article_link",
+      "note": "Encyclopaedia page identity/link only; does not validate legal party status or content accuracy."
+    },
+    {
+      "party_id": "pf:de:die-linke",
+      "language": "de",
+      "article_title": "Die Linke",
+      "url": "https://de.wikipedia.org/wiki/Die_Linke",
+      "verified_on": "2026-11-10",
+      "verification": "public_wikipedia_article_page_checked",
+      "source_role": "encyclopedic_secondary_reference",
+      "status": "verified_article_link",
+      "note": "Encyclopaedia page identity/link only; does not validate legal party status or content accuracy."
+    },
+    {
+      "party_id": "pf:de:bu-ndnis-soziale-gerechtigkeit-und-wirtschaftliche-vernunft",
+      "language": "de",
+      "article_title": "Bündnis Soziale Gerechtigkeit und Wirtschaftliche Vernunft",
+      "url": "https://de.wikipedia.org/wiki/B%C3%BCndnis_Soziale_Gerechtigkeit_und_Wirtschaftliche_Vernunft",
+      "verified_on": "2026-11-10",
+      "verification": "public_wikipedia_article_page_checked",
+      "source_role": "encyclopedic_secondary_reference",
+      "status": "verified_article_link",
+      "note": "Encyclopaedia page identity/link only; does not validate legal party status or content accuracy."
+    },
+    {
+      "party_id": "pf:de:freie-wa-hler",
+      "language": "de",
+      "article_title": "Freie Wähler (Partei)",
+      "url": "https://de.wikipedia.org/wiki/Freie_W%C3%A4hler_%28Partei%29",
+      "verified_on": "2026-11-10",
+      "verification": "public_wikipedia_article_page_checked",
+      "source_role": "encyclopedic_secondary_reference",
+      "status": "verified_article_link",
+      "note": "Encyclopaedia page identity/link only; does not validate legal party status or content accuracy."
+    },
+    {
+      "party_id": "pf:de:su-dschleswigscher-wa-hlerverband",
+      "language": "de",
+      "article_title": "Südschleswigscher Wählerverband",
+      "url": "https://de.wikipedia.org/wiki/S%C3%BCdschleswigscher_W%C3%A4hlerverband",
+      "verified_on": "2026-11-10",
+      "verification": "public_wikipedia_article_page_checked",
+      "source_role": "encyclopedic_secondary_reference",
+      "status": "verified_article_link",
+      "note": "Encyclopaedia page identity/link only; does not validate legal party status or content accuracy."
+    },
+    {
+      "party_id": "pf:de:volt-deutschland",
+      "language": "de",
+      "article_title": "Volt Deutschland",
+      "url": "https://de.wikipedia.org/wiki/Volt_Deutschland",
+      "verified_on": "2026-11-10",
+      "verification": "public_wikipedia_article_page_checked",
+      "source_role": "encyclopedic_secondary_reference",
+      "status": "verified_article_link",
+      "note": "Encyclopaedia page identity/link only; does not validate legal party status or content accuracy."
+    },
+    {
+      "party_id": "pf:de:partei-fu-r-arbeit-rechtsstaat-tierschutz-elitenfo-rderung-und-basis",
+      "language": "de",
+      "article_title": "Die PARTEI",
+      "url": "https://de.wikipedia.org/wiki/Die_PARTEI",
+      "verified_on": "2026-11-10",
+      "verification": "public_wikipedia_article_page_checked",
+      "source_role": "encyclopedic_secondary_reference",
+      "status": "verified_article_link",
+      "note": "Encyclopaedia page identity/link only; does not validate legal party status or content accuracy."
+    },
+    {
+      "party_id": "pf:de:piratenpartei-deutschland",
+      "language": "de",
+      "article_title": "Piratenpartei Deutschland",
+      "url": "https://de.wikipedia.org/wiki/Piratenpartei_Deutschland",
+      "verified_on": "2026-11-10",
+      "verification": "public_wikipedia_article_page_checked",
+      "source_role": "encyclopedic_secondary_reference",
+      "status": "verified_article_link",
+      "note": "Encyclopaedia page identity/link only; does not validate legal party status or content accuracy."
+    },
+    {
+      "party_id": "pf:de:o-kologisch-demokratische-partei",
+      "language": "de",
+      "article_title": "Ökologisch-Demokratische Partei",
+      "url": "https://de.wikipedia.org/wiki/%C3%96kologisch-Demokratische_Partei",
+      "verified_on": "2026-11-10",
+      "verification": "public_wikipedia_article_page_checked",
+      "source_role": "encyclopedic_secondary_reference",
+      "status": "verified_article_link",
+      "note": "Encyclopaedia page identity/link only; does not validate legal party status or content accuracy."
+    },
+    {
+      "party_id": "pf:de:partei-der-humanisten",
+      "language": "de",
+      "article_title": "Partei der Humanisten",
+      "url": "https://de.wikipedia.org/wiki/Partei_der_Humanisten",
+      "verified_on": "2026-11-10",
+      "verification": "public_wikipedia_article_page_checked",
+      "source_role": "encyclopedic_secondary_reference",
+      "status": "verified_article_link",
+      "note": "Encyclopaedia page identity/link only; does not validate legal party status or content accuracy."
+    },
+    {
+      "party_id": "pf:de:partei-mensch-klima-tierschutz",
+      "language": "de",
+      "article_title": "Partei Mensch Klima Tierschutz",
+      "url": "https://de.wikipedia.org/wiki/Partei_Mensch_Klima_Tierschutz",
+      "verified_on": "2026-11-10",
+      "verification": "public_wikipedia_article_page_checked",
+      "source_role": "encyclopedic_secondary_reference",
+      "status": "verified_article_link",
+      "note": "Encyclopaedia page identity/link only; does not validate legal party status or content accuracy."
+    },
+    {
+      "party_id": "pf:de:bayernpartei",
+      "language": "de",
+      "article_title": "Bayernpartei",
+      "url": "https://de.wikipedia.org/wiki/Bayernpartei",
+      "verified_on": "2026-11-10",
+      "verification": "public_wikipedia_article_page_checked",
+      "source_role": "encyclopedic_secondary_reference",
+      "status": "verified_article_link",
+      "note": "Encyclopaedia page identity/link only; does not validate legal party status or content accuracy."
+    },
+    {
+      "party_id": "pf:de:werteunion",
+      "language": "de",
+      "article_title": "Werteunion",
+      "url": "https://de.wikipedia.org/wiki/Werteunion",
+      "verified_on": "2026-11-10",
+      "verification": "public_wikipedia_article_page_checked",
+      "source_role": "encyclopedic_secondary_reference",
+      "status": "verified_article_link",
+      "note": "Encyclopaedia page identity/link only; does not validate legal party status or content accuracy."
+    }
+  ],
+  "not_found_policy": "If no verified direct article is present, show an explicitly labelled Wikipedia search, never fabricate /wiki/... URL.",
+  "external_privacy": "No outbound request occurs until user clicks. Wikipedia website handles any subsequent access."
+}
