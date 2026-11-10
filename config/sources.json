@@ -52,10 +52,12 @@
       "type": "official",
       "region": "SH",
       "country": "DE",
-      "url": "https://www.schleswig-holstein.de/DE/landesportal/service/RSS/RSS_PI_alle/RSSNewsfeed_PI_alle.xml",
+      "url": "https://www.schleswig-holstein.de/DE/landesportal/service/RSS/RSS_PI_alle/RSSNewsfeed_PI_alle.xml?nn=a538b314-dfbb-490b-8875-8150c3745a98",
       "site": "schleswig-holstein.de",
       "enabled": true,
-      "rights_status": "review_before_publication"
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.schleswig-holstein.de/DE/landesportal/service/RSS/rss_node",
+      "usage_note": "Exact feed URL discovered on the official Landesportal page (including nn query parameter). If unreachable, do not block any other feed; respect access controls."
     },
     {
       "id": "sh-news",
@@ -63,10 +65,12 @@
       "type": "official",
       "region": "SH",
       "country": "DE",
-      "url": "https://www.schleswig-holstein.de/DE/landesportal/service/RSS/RSS_Startseitenmeldungen/RSSNewsfeed_Startseitenmeldungen.xml",
+      "url": "https://www.schleswig-holstein.de/DE/landesportal/service/RSS/RSS_Startseitenmeldungen/RSSNewsfeed_Startseitenmeldungen.xml?nn=a538b314-dfbb-490b-8875-8150c3745a98",
       "site": "schleswig-holstein.de",
       "enabled": true,
-      "rights_status": "review_before_publication"
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.schleswig-holstein.de/DE/landesportal/service/RSS/rss_node",
+      "usage_note": "Exact feed URL discovered on the official Landesportal page (including nn query parameter). If unreachable, do not block any other feed; respect access controls."
     },
     {
       "id": "ts-politics",
