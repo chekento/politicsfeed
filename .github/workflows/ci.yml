@@ -2,6 +2,9 @@ name: PoliticsFeed · Application checks
 on:
   push:
     branches: [main, "release/**"]
+    paths-ignore:
+      - "data/news.json"
+      - "docs/COMMIT-LOG.md"
   pull_request:
 permissions:
   contents: read
