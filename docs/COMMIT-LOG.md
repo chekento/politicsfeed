@@ -3,9 +3,40 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **445**
+Anzahl dokumentierter Commits: **448**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-11T00:44:43+01:00 · `214ea6a840aa`
+
+**Commit:** feat(history): add exact-ID 180-day dedup and bounded 365-day first-observed RSS headline time series
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/214ea6a840aa7b3e74296e8ec513abdcd98af816)
+
+| Änderung | Pfad |
+|:--|:--|
+| A | `scripts/news_history.py` |
+
+## 2026-11-10T23:44:27Z · `37d4df862ec3`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/37d4df862ec3fdbc950889de12b8d8d7a494db08)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-10T23:44:08Z · `97610d29cc68`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/97610d29cc68022f2dd232e131e3d6a92f6d4207)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-11T00:43:59+01:00 · `d29a8926137b`
 
