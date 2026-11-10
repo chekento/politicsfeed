@@ -1,8 +1,8 @@
 {
   "schema": 3,
   "status": "partial",
-  "last_success_at": "2026-11-10T22:05:34.092692Z",
-  "checked_at": "2026-11-10T22:05:34.092692Z",
+  "last_success_at": "2026-11-10T22:06:43.531827Z",
+  "checked_at": "2026-11-10T22:06:43.531827Z",
   "articles": [
     {
       "id": "8a12d15829e2763b316a51bd",
@@ -916,9 +916,9 @@
       "source_scope_is_event_location": false
     },
     {
-      "id": "867c13793416b1f6c5a06e67",
-      "title": "Keine Miele-Waschmaschinen mehr aus Gütersloh?",
-      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-ein-schwerer-fehler-keine-miele-waschmaschinen-mehr-in-guetersloh-100.html",
+      "id": "fddc3f883f6ac848ae80c8ac",
+      "title": "Video offenbart abgrundtiefe Grausamkeit",
+      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-misshandelte-frau-in-soest-video-offenbart-abgrundtiefe-grausamkeit-100.html",
       "source_id": "ts-state-nw",
       "source_name": "tagesschau · Nordrhein-Westfalen",
       "type": "media",
@@ -931,9 +931,9 @@
       "source_scope_is_event_location": false
     },
     {
-      "id": "fddc3f883f6ac848ae80c8ac",
-      "title": "Video offenbart abgrundtiefe Grausamkeit",
-      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-misshandelte-frau-in-soest-video-offenbart-abgrundtiefe-grausamkeit-100.html",
+      "id": "867c13793416b1f6c5a06e67",
+      "title": "Keine Miele-Waschmaschinen mehr aus Gütersloh?",
+      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-ein-schwerer-fehler-keine-miele-waschmaschinen-mehr-in-guetersloh-100.html",
       "source_id": "ts-state-nw",
       "source_name": "tagesschau · Nordrhein-Westfalen",
       "type": "media",
@@ -2689,7 +2689,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-10T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -2704,7 +2704,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-10T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -2719,7 +2719,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-10T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -2734,7 +2734,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-10T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -2749,7 +2749,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-10T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -2764,7 +2764,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-10T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -2779,7 +2779,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-10T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -2794,7 +2794,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-10T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -5252,7 +5252,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-09T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -5267,7 +5267,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-09T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -5282,7 +5282,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-09T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -5297,7 +5297,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-09T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -5312,7 +5312,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-09T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -5327,7 +5327,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-09T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -5342,7 +5342,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-09T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -6686,7 +6686,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-08T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -7180,7 +7180,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-07T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -8247,7 +8247,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-06T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -8262,7 +8262,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-06T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -8277,7 +8277,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-06T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -8292,7 +8292,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-06T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -8307,7 +8307,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-06T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -8820,6 +8820,21 @@
       "source_scope_is_event_location": false
     },
     {
+      "id": "e12baa52f83662fa3c4ccd9f",
+      "title": "Making best use of railway land",
+      "url": "https://www.beehive.govt.nz/release/making-best-use-railway-land",
+      "source_id": "nz-beehive-releases",
+      "source_name": "New Zealand Government · Beehive releases",
+      "type": "official",
+      "country": "NZ",
+      "region": "NZ",
+      "published_at": "2026-11-05T21:10:27Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
       "id": "7a50ed556f2fb4d9827ab93d",
       "title": "Bierpinsel in Berlin-Steglitz wohl noch wochenlang gesperrt",
       "url": "https://www.tagesschau.de/inland/regional/berlin/rbb-bierpinsel-in-berlin-steglitz-wohl-noch-wochenlang-gesperrt-100.html",
@@ -9111,7 +9126,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-05T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -9126,7 +9141,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-05T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -9141,7 +9156,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-05T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -9156,7 +9171,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-05T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -9349,6 +9364,21 @@
       "source_scope_is_event_location": false
     },
     {
+      "id": "ec7f616228704da8f8769adc",
+      "title": "Funding for research into hydrogen resources",
+      "url": "https://www.beehive.govt.nz/release/funding-research-hydrogen-resources",
+      "source_id": "nz-beehive-releases",
+      "source_name": "New Zealand Government · Beehive releases",
+      "type": "official",
+      "country": "NZ",
+      "region": "NZ",
+      "published_at": "2026-11-04T22:00:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
       "id": "a1b5d614741d2a28b5e0bda7",
       "title": "Wirtschaft wächst, trotz Herausforderungen",
       "url": "https://www.bundesregierung.de/breg-de/aktuelles/bundeskanzler-wirtschaftsforum-spd-2460016",
@@ -9440,7 +9470,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-04T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -9455,7 +9485,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-04T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -9470,7 +9500,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-04T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -9485,7 +9515,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-04T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -9560,6 +9590,81 @@
       "country": "DE",
       "region": "BY",
       "published_at": "2026-11-04T04:10:56Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "5439251b0c03af7245d65fd1",
+      "title": "Funding for better connections in Kaikōura",
+      "url": "https://www.beehive.govt.nz/release/funding-better-connections-kaikoura",
+      "source_id": "nz-beehive-releases",
+      "source_name": "New Zealand Government · Beehive releases",
+      "type": "official",
+      "country": "NZ",
+      "region": "NZ",
+      "published_at": "2026-11-04T01:53:43Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "43e3f261efc97471b6b92235",
+      "title": "Milford Tourism concession in place for summer",
+      "url": "https://www.beehive.govt.nz/release/milford-tourism-concession-place-summer",
+      "source_id": "nz-beehive-releases",
+      "source_name": "New Zealand Government · Beehive releases",
+      "type": "official",
+      "country": "NZ",
+      "region": "NZ",
+      "published_at": "2026-11-04T01:15:11Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "cd399b02a2800a9d8e4aaffa",
+      "title": "Geothermal exploration for Taranaki and Waikato",
+      "url": "https://www.beehive.govt.nz/release/geothermal-exploration-taranaki-and-waikato",
+      "source_id": "nz-beehive-releases",
+      "source_name": "New Zealand Government · Beehive releases",
+      "type": "official",
+      "country": "NZ",
+      "region": "NZ",
+      "published_at": "2026-11-03T22:00:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "532c2dd5d57e4a584f979d7a",
+      "title": "Wairarapa grain storage set to benefit farmers",
+      "url": "https://www.beehive.govt.nz/release/wairarapa-grain-storage-set-benefit-farmers",
+      "source_id": "nz-beehive-releases",
+      "source_name": "New Zealand Government · Beehive releases",
+      "type": "official",
+      "country": "NZ",
+      "region": "NZ",
+      "published_at": "2026-11-03T20:50:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "77f672a043bd83674335db9b",
+      "title": "Foxton wetland restoration backed by RIF",
+      "url": "https://www.beehive.govt.nz/release/foxton-wetland-restoration-backed-rif",
+      "source_id": "nz-beehive-releases",
+      "source_name": "New Zealand Government · Beehive releases",
+      "type": "official",
+      "country": "NZ",
+      "region": "NZ",
+      "published_at": "2026-11-03T20:00:00Z",
       "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
@@ -9711,6 +9816,51 @@
           "basis": "literal_headline_mention"
         }
       ],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "c1793a12fa6ad431f72ab4d9",
+      "title": "Regional radio strengthened for emergencies",
+      "url": "https://www.beehive.govt.nz/release/regional-radio-strengthened-emergencies",
+      "source_id": "nz-beehive-releases",
+      "source_name": "New Zealand Government · Beehive releases",
+      "type": "official",
+      "country": "NZ",
+      "region": "NZ",
+      "published_at": "2026-11-03T02:30:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "c9b81a97f5f717f1a79c81f4",
+      "title": "Government backs regional airline Air Napier",
+      "url": "https://www.beehive.govt.nz/release/government-backs-regional-airline-air-napier",
+      "source_id": "nz-beehive-releases",
+      "source_name": "New Zealand Government · Beehive releases",
+      "type": "official",
+      "country": "NZ",
+      "region": "NZ",
+      "published_at": "2026-11-02T21:30:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "6be5dc953096c24081ca7a82",
+      "title": "Govt nurturing New Zealand’s seed supply chain",
+      "url": "https://www.beehive.govt.nz/release/govt-nurturing-new-zealands-seed-supply-chain",
+      "source_id": "nz-beehive-releases",
+      "source_name": "New Zealand Government · Beehive releases",
+      "type": "official",
+      "country": "NZ",
+      "region": "NZ",
+      "published_at": "2026-11-02T21:00:00Z",
+      "stale": false,
+      "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
     },
@@ -11277,6 +11427,21 @@
       "source_scope_is_event_location": false
     },
     {
+      "id": "50f327a099b59c3e0ff43088",
+      "title": "Otago Central Lakes Deal signed to back growth",
+      "url": "https://www.beehive.govt.nz/release/otago-central-lakes-deal-signed-back-growth",
+      "source_id": "nz-beehive-localgov",
+      "source_name": "New Zealand Government · Local Government portfolio",
+      "type": "official",
+      "country": "NZ",
+      "region": "NZ",
+      "published_at": "2026-10-06T01:34:48Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
       "id": "bb001d8c804c862d2ede14b1",
       "title": "Walfang-Konferenz in Australien: Schutzgebiet scheitert erneut",
       "url": "https://www.tagesschau.de/ausland/ozeanien/australien-walschutz-konferenz-100.html",
@@ -11457,6 +11622,21 @@
       "source_scope_is_event_location": false
     },
     {
+      "id": "12f182f97a00c0f1bd164bd5",
+      "title": "Council performance data puts ratepayers in the driver's seat",
+      "url": "https://www.beehive.govt.nz/release/council-performance-data-puts-ratepayers-drivers-seat",
+      "source_id": "nz-beehive-localgov",
+      "source_name": "New Zealand Government · Local Government portfolio",
+      "type": "official",
+      "country": "NZ",
+      "region": "NZ",
+      "published_at": "2026-09-24T23:28:13Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
       "id": "42f17f6b92ff9798d9c70ebf",
       "title": "KI-Agent hackt australisches Regierungsportal",
       "url": "https://www.tagesschau.de/ausland/ozeanien/openai-australien-regierungsportal-100.html",
@@ -11466,6 +11646,21 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-09-24T07:12:43Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "df9a3afb0d2eda70ade448eb",
+      "title": "More time for Head Start decisions",
+      "url": "https://www.beehive.govt.nz/release/more-time-head-start-decisions",
+      "source_id": "nz-beehive-localgov",
+      "source_name": "New Zealand Government · Local Government portfolio",
+      "type": "official",
+      "country": "NZ",
+      "region": "NZ",
+      "published_at": "2026-09-23T23:00:00Z",
       "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
@@ -11532,6 +11727,51 @@
       "source_scope_is_event_location": false
     },
     {
+      "id": "c999aa29817482ce1c1f436d",
+      "title": "Bill passed to get councils back to basics",
+      "url": "https://www.beehive.govt.nz/release/bill-passed-get-councils-back-basics",
+      "source_id": "nz-beehive-localgov",
+      "source_name": "New Zealand Government · Local Government portfolio",
+      "type": "official",
+      "country": "NZ",
+      "region": "NZ",
+      "published_at": "2026-09-16T10:10:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "fc4a114f312ed41b2643d2db",
+      "title": "Next steps confirmed for development levy reform",
+      "url": "https://www.beehive.govt.nz/release/next-steps-confirmed-development-levy-reform",
+      "source_id": "nz-beehive-localgov",
+      "source_name": "New Zealand Government · Local Government portfolio",
+      "type": "official",
+      "country": "NZ",
+      "region": "NZ",
+      "published_at": "2026-09-16T02:00:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "a335cba6404363fc471d8b09",
+      "title": "More improvements to strengthen Local Govt Act",
+      "url": "https://www.beehive.govt.nz/release/more-improvements-strengthen-local-govt-act",
+      "source_id": "nz-beehive-localgov",
+      "source_name": "New Zealand Government · Local Government portfolio",
+      "type": "official",
+      "country": "NZ",
+      "region": "NZ",
+      "published_at": "2026-09-14T21:30:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
       "id": "a95e8bd98d2de93708f17d9d",
       "title": "Faktenfinder: Fakes zu angeblichem Wahlbetrug in Sachsen-Anhalt",
       "url": "https://www.tagesschau.de/faktenfinder/wahl-sachsen-anhalt-174.html",
@@ -11569,6 +11809,36 @@
       "source_scope_is_event_location": false
     },
     {
+      "id": "e86193b6c7a4db11de42a8bc",
+      "title": "Independent review released into Moa Point plant failure",
+      "url": "https://www.beehive.govt.nz/release/independent-review-released-moa-point-plant-failure",
+      "source_id": "nz-beehive-localgov",
+      "source_name": "New Zealand Government · Local Government portfolio",
+      "type": "official",
+      "country": "NZ",
+      "region": "NZ",
+      "published_at": "2026-09-01T23:00:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "426402c5a0f223e7e0d1599d",
+      "title": "Rates Capping Bill passes first reading",
+      "url": "https://www.beehive.govt.nz/release/rates-capping-bill-passes-first-reading",
+      "source_id": "nz-beehive-localgov",
+      "source_name": "New Zealand Government · Local Government portfolio",
+      "type": "official",
+      "country": "NZ",
+      "region": "NZ",
+      "published_at": "2026-09-01T05:28:24Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
       "id": "3ce375cc085708ab1bd0208f",
       "title": "Das ARD-Sommerinterview mit Bundeskanzler und CDU-Chef Merz im Faktencheck",
       "url": "https://www.tagesschau.de/faktenfinder/sommerinterview-faktencheck-merz-100.html",
@@ -11578,6 +11848,21 @@
       "country": "DE",
       "region": "DE",
       "published_at": "2026-08-30T20:12:13Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "dcaf4c36b56be51811cccb1e",
+      "title": "Tiaki Wai spending to be independently scrutinised",
+      "url": "https://www.beehive.govt.nz/release/tiaki-wai-spending-be-independently-scrutinised",
+      "source_id": "nz-beehive-localgov",
+      "source_name": "New Zealand Government · Local Government portfolio",
+      "type": "official",
+      "country": "NZ",
+      "region": "NZ",
+      "published_at": "2026-08-28T19:01:16Z",
       "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
@@ -11599,6 +11884,21 @@
       "source_scope_is_event_location": false
     },
     {
+      "id": "716cad874c2cb638b5813b49",
+      "title": "Government to cap rates",
+      "url": "https://www.beehive.govt.nz/release/government-cap-rates",
+      "source_id": "nz-beehive-localgov",
+      "source_name": "New Zealand Government · Local Government portfolio",
+      "type": "official",
+      "country": "NZ",
+      "region": "NZ",
+      "published_at": "2026-08-25T01:11:56Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
       "id": "3cf5915a221b402b6edcae16",
       "title": "Ceuta: Irreführende Videos und KI-generierte Bilder im Umlauf",
       "url": "https://www.tagesschau.de/faktenfinder/fakes-ceuta-100.html",
@@ -11608,6 +11908,36 @@
       "country": "DE",
       "region": "DE",
       "published_at": "2026-08-14T16:23:56Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "8afcf3fdf440cd4d2ce42c76",
+      "title": "Improving infrastructure tools for Fast-track",
+      "url": "https://www.beehive.govt.nz/release/improving-infrastructure-tools-fast-track",
+      "source_id": "nz-beehive-localgov",
+      "source_name": "New Zealand Government · Local Government portfolio",
+      "type": "official",
+      "country": "NZ",
+      "region": "NZ",
+      "published_at": "2026-08-13T19:23:17Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "911dded0f22750cd92229cb8",
+      "title": "Government to consider Headstart proposals",
+      "url": "https://www.beehive.govt.nz/release/government-consider-headstart-proposals",
+      "source_id": "nz-beehive-localgov",
+      "source_name": "New Zealand Government · Local Government portfolio",
+      "type": "official",
+      "country": "NZ",
+      "region": "NZ",
+      "published_at": "2026-08-10T18:00:00Z",
       "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
@@ -11668,6 +11998,21 @@
       "country": "DE",
       "region": "DE",
       "published_at": "2026-07-29T14:43:21Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "b0f2c192850575ff6deae7d1",
+      "title": "Dog control guidelines updated for safety",
+      "url": "https://www.beehive.govt.nz/release/dog-control-guidelines-updated-safety",
+      "source_id": "nz-beehive-localgov",
+      "source_name": "New Zealand Government · Local Government portfolio",
+      "type": "official",
+      "country": "NZ",
+      "region": "NZ",
+      "published_at": "2026-07-29T04:00:00Z",
       "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
@@ -11809,6 +12154,21 @@
       "source_scope_is_event_location": false
     },
     {
+      "id": "2338890628b26efb6da75c7b",
+      "title": "Major milestone reached for Local Water Done Well",
+      "url": "https://www.beehive.govt.nz/release/major-milestone-reached-local-water-done-well",
+      "source_id": "nz-beehive-localgov",
+      "source_name": "New Zealand Government · Local Government portfolio",
+      "type": "official",
+      "country": "NZ",
+      "region": "NZ",
+      "published_at": "2026-06-30T22:13:55Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
       "id": "233e1183544ba56e85af9fd0",
       "title": "Australien besorgt über Vogelgrippe-Ausbruch",
       "url": "https://www.tagesschau.de/ausland/ozeanien/australien-vogelgrippe-102.html",
@@ -11906,6 +12266,21 @@
       "source_scope_is_event_location": false
     },
     {
+      "id": "f9c9158984b075d53d551b2b",
+      "title": "Speeding up council reports to get building faster",
+      "url": "https://www.beehive.govt.nz/release/speeding-council-reports-get-building-faster",
+      "source_id": "nz-beehive-localgov",
+      "source_name": "New Zealand Government · Local Government portfolio",
+      "type": "official",
+      "country": "NZ",
+      "region": "NZ",
+      "published_at": "2026-06-17T02:01:11Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
       "id": "c6ba351e595c814eabdbcd3f",
       "title": "Fakes zur WM 2026 - KI-generierte Bilder und falsche Ticketshops",
       "url": "https://www.tagesschau.de/faktenfinder/wm-2026-fakes-100.html",
@@ -11951,6 +12326,36 @@
       "source_scope_is_event_location": false
     },
     {
+      "id": "288e2c3545a6eb98b621b7ec",
+      "title": "Council voting to be restricted to elected members",
+      "url": "https://www.beehive.govt.nz/release/council-voting-be-restricted-elected-members",
+      "source_id": "nz-beehive-localgov",
+      "source_name": "New Zealand Government · Local Government portfolio",
+      "type": "official",
+      "country": "NZ",
+      "region": "NZ",
+      "published_at": "2026-06-02T01:39:34Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "1bedf2c72e110fba54453b77",
+      "title": "Incentivising councils to go for housing growth",
+      "url": "https://www.beehive.govt.nz/release/incentivising-councils-go-housing-growth",
+      "source_id": "nz-beehive-localgov",
+      "source_name": "New Zealand Government · Local Government portfolio",
+      "type": "official",
+      "country": "NZ",
+      "region": "NZ",
+      "published_at": "2026-05-28T02:17:19Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
       "id": "e9afb717ade6a96c40db1e17",
       "title": "Warum das Worst-Case-Szenario vom Weltklimarat angepasst wurde",
       "url": "https://www.tagesschau.de/faktenfinder/ipcc-klimaszenario-100.html",
@@ -11975,6 +12380,21 @@
       "country": "DE",
       "region": "DE",
       "published_at": "2026-05-19T07:08:10Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "6254c41ff80099d3c40e087f",
+      "title": "Western Bay of Plenty Deal signed to unlock long term growth",
+      "url": "https://www.beehive.govt.nz/release/western-bay-plenty-deal-signed-unlock-long-term-growth",
+      "source_id": "nz-beehive-localgov",
+      "source_name": "New Zealand Government · Local Government portfolio",
+      "type": "official",
+      "country": "NZ",
+      "region": "NZ",
+      "published_at": "2026-05-14T00:28:49Z",
       "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
@@ -12020,6 +12440,36 @@
       "country": "DE",
       "region": "DE",
       "published_at": "2026-05-08T16:16:15Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "1997506f698f7f639eeede5a",
+      "title": "Rate Rebate Scheme to assist ratepayers",
+      "url": "https://www.beehive.govt.nz/release/rate-rebate-scheme-assist-ratepayers",
+      "source_id": "nz-beehive-localgov",
+      "source_name": "New Zealand Government · Local Government portfolio",
+      "type": "official",
+      "country": "NZ",
+      "region": "NZ",
+      "published_at": "2026-05-07T03:13:08Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "dc51f64f23ef5c50ce39f2d2",
+      "title": "Councils invited to fast-track local reform",
+      "url": "https://www.beehive.govt.nz/release/councils-invited-fast-track-local-reform",
+      "source_id": "nz-beehive-localgov",
+      "source_name": "New Zealand Government · Local Government portfolio",
+      "type": "official",
+      "country": "NZ",
+      "region": "NZ",
+      "published_at": "2026-05-05T00:15:17Z",
       "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
@@ -12116,6 +12566,21 @@
       "source_scope_is_event_location": false
     },
     {
+      "id": "479ceb230c6c98144ae6df78",
+      "title": "Landmark Auckland deal to unlock city’s potential",
+      "url": "https://www.beehive.govt.nz/release/landmark-auckland-deal-unlock-city%E2%80%99s-potential",
+      "source_id": "nz-beehive-localgov",
+      "source_name": "New Zealand Government · Local Government portfolio",
+      "type": "official",
+      "country": "NZ",
+      "region": "NZ",
+      "published_at": "2026-04-09T21:01:54Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
       "id": "0830d7c430be9ff33d7b37ab",
       "title": "Australische Behörde prüft mögliche Verstöße gegen Social-Media-Verbot",
       "url": "https://www.tagesschau.de/ausland/ozeanien/australien-socialmedia-verstoss-jugendschutz-100.html",
@@ -12140,6 +12605,51 @@
       "country": "DE",
       "region": "DE",
       "published_at": "2026-03-21T13:12:16Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "93f2d8d47f2db1b95af946d0",
+      "title": "Government orders review of Dog Control Act",
+      "url": "https://www.beehive.govt.nz/release/government-orders-review-dog-control-act",
+      "source_id": "nz-beehive-localgov",
+      "source_name": "New Zealand Government · Local Government portfolio",
+      "type": "official",
+      "country": "NZ",
+      "region": "NZ",
+      "published_at": "2026-03-20T20:00:43Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "e7846112c924682490a9e463",
+      "title": "Moa Point Crown Review Team appointed",
+      "url": "https://www.beehive.govt.nz/release/moa-point-crown-review-team-appointed",
+      "source_id": "nz-beehive-localgov",
+      "source_name": "New Zealand Government · Local Government portfolio",
+      "type": "official",
+      "country": "NZ",
+      "region": "NZ",
+      "published_at": "2026-03-11T21:22:02Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "50045bc81915aa7df01c60fd",
+      "title": "Independent review into Moa Point failures",
+      "url": "https://www.beehive.govt.nz/release/independent-review-moa-point-failures",
+      "source_id": "nz-beehive-localgov",
+      "source_name": "New Zealand Government · Local Government portfolio",
+      "type": "official",
+      "country": "NZ",
+      "region": "NZ",
+      "published_at": "2026-02-16T00:17:29Z",
       "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
@@ -12245,6 +12755,96 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2025-12-31T16:50:59Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "4e6690811429afb10af64461",
+      "title": "New ministry to deliver better housing, transport, and environmental outcomes",
+      "url": "https://www.beehive.govt.nz/release/new-ministry-deliver-better-housing-transport-and-environmental-outcomes",
+      "source_id": "nz-beehive-localgov",
+      "source_name": "New Zealand Government · Local Government portfolio",
+      "type": "official",
+      "country": "NZ",
+      "region": "NZ",
+      "published_at": "2025-12-15T22:08:41Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "d7b2ed71543205d8fd43a9b1",
+      "title": "Local Water Done Well victory for ratepayers",
+      "url": "https://www.beehive.govt.nz/release/local-water-done-well-victory-ratepayers",
+      "source_id": "nz-beehive-localgov",
+      "source_name": "New Zealand Government · Local Government portfolio",
+      "type": "official",
+      "country": "NZ",
+      "region": "NZ",
+      "published_at": "2025-12-10T22:24:45Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "96562a5776c33b9fdc0353bf",
+      "title": "New system to make planning easier for everyone",
+      "url": "https://www.beehive.govt.nz/release/new-system-make-planning-easier-everyone",
+      "source_id": "nz-beehive-localgov",
+      "source_name": "New Zealand Government · Local Government portfolio",
+      "type": "official",
+      "country": "NZ",
+      "region": "NZ",
+      "published_at": "2025-12-09T00:04:26Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "6885be67a59d0b0e35c72d78",
+      "title": "Getting rates under control for ratepayers",
+      "url": "https://www.beehive.govt.nz/release/getting-rates-under-control-ratepayers",
+      "source_id": "nz-beehive-localgov",
+      "source_name": "New Zealand Government · Local Government portfolio",
+      "type": "official",
+      "country": "NZ",
+      "region": "NZ",
+      "published_at": "2025-12-01T02:49:11Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "f5bfb71d0a56387638c98a2e",
+      "title": "New wastewater standards a win for ratepayers",
+      "url": "https://www.beehive.govt.nz/release/new-wastewater-standards-win-ratepayers",
+      "source_id": "nz-beehive-localgov",
+      "source_name": "New Zealand Government · Local Government portfolio",
+      "type": "official",
+      "country": "NZ",
+      "region": "NZ",
+      "published_at": "2025-11-28T01:21:02Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "c5ec2b6dfa17b07f7ce4ed49",
+      "title": "Going for Housing Growth: Reforming infrastructure funding",
+      "url": "https://www.beehive.govt.nz/release/going-housing-growth-reforming-infrastructure-funding",
+      "source_id": "nz-beehive-localgov",
+      "source_name": "New Zealand Government · Local Government portfolio",
+      "type": "official",
+      "country": "NZ",
+      "region": "NZ",
+      "published_at": "2025-11-25T23:15:12Z",
       "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
@@ -12648,40 +13248,40 @@
       "state": "ok",
       "count": 15,
       "attempts": 1,
-      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "last_success_at": "2026-11-10T22:06:43.531827Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 1
+      "observed_checks": 2
     },
     {
       "id": "bt-hib",
       "state": "ok",
       "count": 15,
       "attempts": 1,
-      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "last_success_at": "2026-11-10T22:06:43.531827Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 1
+      "observed_checks": 2
     },
     {
       "id": "bt-press",
       "state": "ok",
       "count": 15,
       "attempts": 1,
-      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "last_success_at": "2026-11-10T22:06:43.531827Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 1
+      "observed_checks": 2
     },
     {
       "id": "breg",
       "state": "ok",
       "count": 20,
       "attempts": 1,
-      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "last_success_at": "2026-11-10T22:06:43.531827Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 1
+      "observed_checks": 2
     },
     {
       "id": "sh-press",
@@ -12689,9 +13289,9 @@
       "count": 0,
       "attempts": 2,
       "error": "URLError",
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "observed_success_pct": 0.0,
-      "observed_checks": 1
+      "observed_checks": 2
     },
     {
       "id": "sh-news",
@@ -12699,69 +13299,70 @@
       "count": 0,
       "attempts": 2,
       "error": "URLError",
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "observed_success_pct": 0.0,
-      "observed_checks": 1
+      "observed_checks": 2
     },
     {
       "id": "ts-politics",
       "state": "ok",
       "count": 26,
       "attempts": 1,
-      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "last_success_at": "2026-11-10T22:06:43.531827Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 1
+      "observed_checks": 2
     },
     {
       "id": "ts-europe",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "last_success_at": "2026-11-10T22:06:43.531827Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 1
+      "observed_checks": 2
     },
     {
       "id": "ts-world",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "last_success_at": "2026-11-10T22:06:43.531827Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 1
+      "observed_checks": 2
     },
     {
       "id": "ts-sh",
       "state": "ok",
       "count": 20,
       "attempts": 1,
-      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "last_success_at": "2026-11-10T22:06:43.531827Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 1
+      "observed_checks": 2
     },
     {
       "id": "ts-fact",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "last_success_at": "2026-11-10T22:06:43.531827Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 1
+      "observed_checks": 2
     },
     {
       "id": "un-world",
-      "state": "ok",
-      "count": 30,
+      "state": "failed",
+      "count": 0,
       "attempts": 1,
-      "last_success_at": "2026-11-10T22:05:34.092692Z",
-      "consecutive_failures": 0,
-      "observed_success_pct": 100.0,
-      "observed_checks": 1
+      "error": "ParseError",
+      "consecutive_failures": 1,
+      "observed_success_pct": 50.0,
+      "observed_checks": 2,
+      "last_success_at": "2026-11-10T22:05:34.092692Z"
     },
     {
       "id": "un-geneva",
@@ -12777,230 +13378,230 @@
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "last_success_at": "2026-11-10T22:06:43.531827Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 1
+      "observed_checks": 2
     },
     {
       "id": "ts-state-by",
       "state": "ok",
       "count": 34,
       "attempts": 1,
-      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "last_success_at": "2026-11-10T22:06:43.531827Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 1
+      "observed_checks": 2
     },
     {
       "id": "ts-state-be",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "last_success_at": "2026-11-10T22:06:43.531827Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 1
+      "observed_checks": 2
     },
     {
       "id": "ts-state-bb",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "last_success_at": "2026-11-10T22:06:43.531827Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 1
+      "observed_checks": 2
     },
     {
       "id": "ts-state-hb",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "last_success_at": "2026-11-10T22:06:43.531827Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 1
+      "observed_checks": 2
     },
     {
       "id": "ts-state-hh",
       "state": "ok",
       "count": 11,
       "attempts": 1,
-      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "last_success_at": "2026-11-10T22:06:43.531827Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 1
+      "observed_checks": 2
     },
     {
       "id": "ts-state-he",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "last_success_at": "2026-11-10T22:06:43.531827Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 1
+      "observed_checks": 2
     },
     {
       "id": "ts-state-mv",
       "state": "ok",
       "count": 16,
       "attempts": 1,
-      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "last_success_at": "2026-11-10T22:06:43.531827Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 1
+      "observed_checks": 2
     },
     {
       "id": "ts-state-ni",
       "state": "ok",
       "count": 25,
       "attempts": 1,
-      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "last_success_at": "2026-11-10T22:06:43.531827Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 1
+      "observed_checks": 2
     },
     {
       "id": "ts-state-nw",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "last_success_at": "2026-11-10T22:06:43.531827Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 1
+      "observed_checks": 2
     },
     {
       "id": "ts-state-rp",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "last_success_at": "2026-11-10T22:06:43.531827Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 1
+      "observed_checks": 2
     },
     {
       "id": "ts-state-sl",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "last_success_at": "2026-11-10T22:06:43.531827Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 1
+      "observed_checks": 2
     },
     {
       "id": "ts-state-sn",
       "state": "ok",
       "count": 13,
       "attempts": 1,
-      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "last_success_at": "2026-11-10T22:06:43.531827Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 1
+      "observed_checks": 2
     },
     {
       "id": "ts-state-st",
       "state": "ok",
       "count": 31,
       "attempts": 1,
-      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "last_success_at": "2026-11-10T22:06:43.531827Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 1
+      "observed_checks": 2
     },
     {
       "id": "ts-state-th",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "last_success_at": "2026-11-10T22:06:43.531827Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 1
+      "observed_checks": 2
     },
     {
       "id": "ts-inland",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "last_success_at": "2026-11-10T22:06:43.531827Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 1
+      "observed_checks": 2
     },
     {
       "id": "ts-investigativ",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "last_success_at": "2026-11-10T22:06:43.531827Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 1
+      "observed_checks": 2
     },
     {
       "id": "ts-africa",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "last_success_at": "2026-11-10T22:06:43.531827Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 1
+      "observed_checks": 2
     },
     {
       "id": "ts-asia",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "last_success_at": "2026-11-10T22:06:43.531827Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 1
+      "observed_checks": 2
     },
     {
       "id": "ts-americas",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "last_success_at": "2026-11-10T22:06:43.531827Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 1
+      "observed_checks": 2
     },
     {
       "id": "ts-oceania",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "last_success_at": "2026-11-10T22:06:43.531827Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 1
+      "observed_checks": 2
     },
     {
       "id": "eu-commission-en",
       "state": "ok",
       "count": 10,
       "attempts": 1,
-      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "last_success_at": "2026-11-10T22:06:43.531827Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 1
+      "observed_checks": 2
     },
     {
       "id": "eu-council-en",
       "state": "ok",
       "count": 20,
       "attempts": 1,
-      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "last_success_at": "2026-11-10T22:06:43.531827Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 1
+      "observed_checks": 2
     },
     {
       "id": "ndr-sh",
@@ -13109,6 +13710,35 @@
       "consecutive_failures": 0,
       "observed_success_pct": null,
       "observed_checks": 0
+    },
+    {
+      "id": "nz-beehive-releases",
+      "state": "ok",
+      "count": 10,
+      "attempts": 1,
+      "last_success_at": "2026-11-10T22:06:43.531827Z",
+      "consecutive_failures": 0,
+      "observed_success_pct": 100.0,
+      "observed_checks": 1
+    },
+    {
+      "id": "nz-beehive-localgov",
+      "state": "ok",
+      "count": 30,
+      "attempts": 1,
+      "last_success_at": "2026-11-10T22:06:43.531827Z",
+      "consecutive_failures": 0,
+      "observed_success_pct": 100.0,
+      "observed_checks": 1
+    },
+    {
+      "id": "nz-rnz-political",
+      "state": "disabled",
+      "count": 0,
+      "attempts": 0,
+      "consecutive_failures": 0,
+      "observed_success_pct": null,
+      "observed_checks": 0
     }
   ],
   "errors": [
@@ -13121,15 +13751,20 @@
       "id": "sh-news",
       "error": "URLError",
       "attempts": 2
+    },
+    {
+      "id": "un-world",
+      "error": "ParseError",
+      "attempts": 1
     }
   ],
   "summary": {
-    "active": 35,
-    "ok": 33,
+    "active": 37,
+    "ok": 34,
     "retried": 2,
-    "failed": 2,
-    "fresh_articles": 804,
-    "stale_articles": 0,
+    "failed": 3,
+    "fresh_articles": 814,
+    "stale_articles": 30,
     "headline_similarity_groups": 0,
     "literal_geo_mentions": 83
   },
