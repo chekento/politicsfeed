@@ -93,6 +93,32 @@ try:
             page.locator('select[aria-label="Land des Parteienkatalogs"]').select_option("FR")
             assert page.locator(".party-entry").count()==0,"Countries without reviewed party inventory must not fabricate entries"
             assert "noch keine Parteieinträge" in page.locator("#view").inner_text()
+            page.get_by_role("button",name="YouTube-Shortcuts").click()
+            assert page.locator(".shortcut-card").count()==3,"YouTube subtab must provide exactly three example queries"
+            assert [x.strip() for x in page.locator(".shortcut-share").all_inner_texts()]==[
+                "60 % · Allgemein","30 % · Speziell","10 % · Sehr speziell"
+            ],"Illustrative 60/30/10 template split must be explicit"
+            link=page.locator(".shortcut-card").first.locator('a:has-text("YouTube-Suche öffnen")').get_attribute("href")
+            assert link.startswith("https://www.youtube.com/results?search_query=")
+            assert "keine gemessenen" in page.locator(".shortcut-explainer").inner_text().lower()
+            page.locator('input[aria-label="Neuer Shortcut-Name"]').fill("Meine Hamburg-Politik")
+            page.locator('input[aria-label="Neue YouTube-Suchbegriffe"]').fill("Hamburg Bürgerschaft Live Debatte")
+            page.get_by_role("button",name="Shortcut hinzufügen").click()
+            assert page.locator(".shortcut-card").count()==4,"New custom shortcut must be usable"
+            custom=page.locator(".shortcut-card").last
+            assert "Hamburg Bürgerschaft" in custom.inner_text()
+            custom.get_by_role("button",name="Nach oben").click()
+            assert "Meine Hamburg-Politik" in page.locator(".shortcut-card").nth(2).inner_text()
+            page.locator(".shortcut-card").first.get_by_role("button",name="Bearbeiten").click()
+            page.locator('input[aria-label="Shortcut-Bezeichnung bearbeiten"]').fill("Meine Politik-News")
+            page.locator('input[aria-label="Shortcut-Suchbegriffe bearbeiten"]').fill("Politik heute Deutschland Nachrichten")
+            page.get_by_role("button",name="Änderungen übernehmen").click()
+            assert "Meine Politik-News" in page.locator(".shortcut-card").first.inner_text()
+            assert "60 %" not in page.locator(".shortcut-card").first.inner_text(),"Edited examples must not retain unearned popularity estimates"
+            assert page.evaluate("localStorage.getItem('politicsfeed-v0.1-local-settings')") is None,"Personal YouTube searches should not persist without consent"
+            page.screenshot(path=str(OUT/(device+"-youtube-shortcuts.png")),full_page=True)
+            page.get_by_role("button",name="Parteienverzeichnis").click()
+            assert page.locator(".party-entry").count()==0,"Party subtab must return to selected country without losing filters"
             go("sources")
             assert page.locator(".source-row").count() >= 52,"New Zealand official RSS and disabled RNZ candidate must be visible"
             assert page.locator(".reliability-panel").count()==1,"Missing RSS reliability dashboard"
@@ -101,6 +127,13 @@ try:
             go("settings")
             page.locator(".switch input[type=checkbox]").check()
             assert page.evaluate("JSON.parse(localStorage.getItem('politicsfeed-v0.1-local-settings')).priorityMode")=="personal"
+            assert len(page.evaluate("JSON.parse(localStorage.getItem('politicsfeed-v0.1-local-settings')).youtubeShortcuts"))==4,"Explicit consent must save user-owned shortcuts"
+            page.reload(wait_until="networkidle")
+            page.locator(".articles").wait_for(timeout=12000)
+            go("parties")
+            page.get_by_role("button",name="YouTube-Shortcuts").click()
+            assert page.locator(".shortcut-card").count()==4,"Custom shortcuts must restore after a reload with consent"
+            go("settings")
             page.get_by_role("button",name="Alle lokalen Einstellungen löschen").click()
             assert page.evaluate("localStorage.getItem('politicsfeed-v0.1-local-settings')") is None,"Full deletion must erase personal ranking preferences"
             w=page.evaluate("({scroll:document.documentElement.scrollWidth,view:innerWidth})")
@@ -108,7 +141,7 @@ try:
             page.close()
         assert not errors,"Uncaught JavaScript errors: "+str(errors)
         browser.close()
-        print("Visual smoke passed: desktop + phone, evidence signals, headline mention map, charts, source health. Saved 14 actual app screenshots.")
+        print("Visual smoke passed: desktop + phone, evidence signals, headline mention map, charts, source health. Saved 16 actual app screenshots.")
 finally:
     process.terminate()
     process.wait(timeout=5)
