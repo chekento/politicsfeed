@@ -3,9 +3,29 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **106**
+Anzahl dokumentierter Commits: **108**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T21:52:29+01:00 · `d133ea235a08`
+
+**Commit:** fix(geo): prevent false Sachsen match inside the compound state name Sachsen-Anhalt
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/d133ea235a08f3ab902226343d0cac43f3d2ec1c)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `scripts/signals.py` |
+
+## 2026-11-10T20:52:05Z · `19a6c22aaac1`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/19a6c22aaac116768dd43454263b2384a8a0156e)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T21:51:53+01:00 · `80aa4e05e775`
 
