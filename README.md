@@ -1,12 +1,21 @@
 # PoliticsFeed — Global Political Intelligence
 
-**Current private release: v0.1.8-alpha (2026-11-10)**
+**Current private release: v0.1.9-alpha (2026-11-11)**
 
-[News-Prioritäten](docs/PRIORITY.md) · [Quellenzuverlässigkeit](docs/RELIABILITY.md) · [YouTube-/Wikipedia-Quellen](docs/MEDIA.md) · [Globaler Parteienkatalog](docs/PARTIES.md) · [195-Länder-Erfassungsstand](docs/PARTY-COVERAGE.md) · [Nachrichten-Geografie & Quellengruppen](docs/SIGNALS.md) · [Erklärbare News-/Wahlanalytik](docs/ANALYTICS.md) · [Fortschritt & TODO mit Prozenten](docs/STATUS.md) · [Versions-Changelog](CHANGELOG.md) · [Vollständiges Commit-Protokoll](docs/COMMIT-LOG.md) · [Offene Karten-/Geodatenlizenzen](docs/MAPS.md) · [Rechtliche Freigabeliste](docs/COMPLIANCE.md) · [Roadmap](docs/ROADMAP.md)
+[Meine YouTube-Shortcuts](docs/YOUTUBE-SHORTCUTS.md) · [News-Prioritäten](docs/PRIORITY.md) · [Quellenzuverlässigkeit](docs/RELIABILITY.md) · [YouTube-/Wikipedia-Quellen](docs/MEDIA.md) · [Globaler Parteienkatalog](docs/PARTIES.md) · [195-Länder-Erfassungsstand](docs/PARTY-COVERAGE.md) · [Nachrichten-Geografie & Quellengruppen](docs/SIGNALS.md) · [Erklärbare News-/Wahlanalytik](docs/ANALYTICS.md) · [Fortschritt & TODO mit Prozenten](docs/STATUS.md) · [Versions-Changelog](CHANGELOG.md) · [Vollständiges Commit-Protokoll](docs/COMMIT-LOG.md) · [Offene Karten-/Geodatenlizenzen](docs/MAPS.md) · [Rechtliche Freigabeliste](docs/COMPLIANCE.md) · [Roadmap](docs/ROADMAP.md)
 
 ![PoliticsFeed App-Icon](assets/icon.svg)
 
 **Die GitHub-Startseite enthält dauerhaft die Links zu allen Versionen und jedem dokumentierten Änderungs-Commit.** Der genaue technische Änderungsverlauf wird nach Code-Pushes automatisch erzeugt. Die Versionshinweise werden für jedes Release zusätzlich im CHANGELOG.md geführt.
+
+### v0.1.9 – Eigene YouTube-Suchshortcuts im Untertab
+
+- **Neuer Untertab** im Bereich Party Research: „Parteienverzeichnis“ und „YouTube-Shortcuts“. Auch über die Datenschutzeinstellungen erreichbar.
+- **Drei bearbeitbare Beispielabfragen** für Politik-News – allgemein (60 %), Bundestag-Debatten (30 %) und Kreispolitik Stormarn (10 %). Die Prozente sind ausschließlich **illustrative Beispielgewichtungen**, **keine gemessenen YouTube-Suchvolumina**.
+- **24 frei belegbare Plätze** (drei Vorlagen und 21 zusätzliche), mit Kurzname, Suchbegriffen, direkter YouTube-Suchergebnisseite, Bearbeiten, Hinzufügen, Löschen, Reihenfolge ändern und Rücksetzen.
+- **Datenschutz:** ohne ausdrückliche Einwilligung nur in der laufenden Sitzung; nach Opt-in Speicherung im eigenen Browser und vollständiges Entfernen über die bisherigen Datenschutzeinstellungen. Keine automatische YouTube-Abfrage, keine Videos, kein Nutzungsprofil.
+- **Browser- und CI-Tests:** 3 Beispiele, neue Slots, Editieren, Umordnung, Einwilligung, Neustart und Löschen auf Desktop und Smartphone.
+- Details: [YOUTUBE-SHORTCUTS.md](docs/YOUTUBE-SHORTCUTS.md).
 
 ### v0.1.8 explainable three-mode news prioritization
 
