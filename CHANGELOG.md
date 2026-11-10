@@ -1,5 +1,32 @@
 # Changelog
 
+## v0.1.5-alpha — 2026-11-10
+
+**Private development release: modular voluntary YouTube searches and checked Wikipedia article links for the party registry.**
+
+### Added · party research and external knowledge references
+- Per-party **YouTube search builder** with nine topic modules (overview, current news, elections, interviews, parliament speeches, debates, press conferences, manifestos, regional/municipal politics).
+- Search terms combine an explicitly quoted original party name, the selected topic, country, optional user-entered words and an optional time module (all, dynamic current year, historical archive). The destination is a normal `youtube.com/results?search_query=...` page, never a claimed video result.
+- **18 publicly checked direct German Wikipedia article links**, stored separately from authoritative political-party data with exact party IDs, URL, article title, language and check date.
+- For **14 party candidates without independently checked direct links**, only a clearly labelled Wikipedia *search* appears; no guessed article URL or assertion that Wikipedia lacks an article.
+- Collapsible, responsive per-party external-media panel with clear status and privacy information. No YouTube embeds, video preview calls, Wikipedia API calls, remote scripts, platform-side political profiling or media scraping.
+- A dedicated `docs/MEDIA.md` explains external-site privacy boundaries, source status and link discovery limitations.
+
+### Engineering
+- New versioned `config/media-search.json`, local `data/wikipedia-links.json` and independent `media.js` safe-link/query generator.
+- Node regression tests verify link ownership, host allowlists, unknown Wikipedia fallback, dynamic year and nine topic templates.
+- Real Chromium visual checks extended to expand party media panels, check Wikipedia URLs and exercise topic/year selectors in desktop and phone views.
+- CI now includes the new metadata, module syntax, article-link tests and screenshot workflow triggers.
+- Version history and weighted project module-status report updated.
+
+### Explicit limitations
+- Search links are not guarantees of YouTube videos, official channels or Wikipedia articles beyond the 18 independently checked direct references.
+- Wikipedia is supplementary encyclopaedic content, not proof of legal party status, election data or news accuracy; articles may change or move.
+- No media content or article excerpts are copied into PoliticsFeed, and no third-party requests occur until the user follows an external link.
+- Public release and external-platform/compliance audits are still outstanding.
+
+---
+
 ## v0.1.4-alpha — 2026-11-10
 
 **Private engineering preview; worldwide party catalog is designed but not complete.**
