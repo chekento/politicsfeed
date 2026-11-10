@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "status": "partial",
-  "last_success_at": "2026-11-10T20:21:33.684151Z",
-  "checked_at": "2026-11-10T20:21:33.684151Z",
+  "last_success_at": "2026-11-10T20:22:39.651289Z",
+  "checked_at": "2026-11-10T20:22:39.651289Z",
   "articles": [
     {
       "id": "4923cafe7214cf1ca57aa53d",
@@ -379,6 +379,28 @@
       "published_at": "2026-11-10T12:13:48Z"
     },
     {
+      "id": "d0c10be203c2cc888dd193cc",
+      "title": "Nearly 64,000 flee Nigeria for Niger where a humanitarian crisis is deepening",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168779",
+      "source_id": "un-world",
+      "source_name": "UN News · Global",
+      "type": "official",
+      "country": "GLOBAL",
+      "region": "GLOBAL",
+      "published_at": "2026-11-10T12:00:00Z"
+    },
+    {
+      "id": "d736d806028c1262b305cf51",
+      "title": "Egypt: Fact-checking site’s entire newsroom jailed as assault on press freedom widens",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168778",
+      "source_id": "un-world",
+      "source_name": "UN News · Global",
+      "type": "official",
+      "country": "GLOBAL",
+      "region": "GLOBAL",
+      "published_at": "2026-11-10T12:00:00Z"
+    },
+    {
       "id": "132c4c5204081e0d58ab74bf",
       "title": "COP31: Energy transition takes centre stage as countries map path beyond fossil fuels",
       "url": "https://news.un.org/feed/view/en/story/2026/11/1168775",
@@ -413,7 +435,7 @@
     },
     {
       "id": "e46d78df8f21c244ed95f896",
-      "title": "Sudan war: First suicide bombers, now long-range drone strikes are the norm",
+      "title": "Sudan war: First ‘suicide’ drone attacks, now long-range strikes are the norm",
       "url": "https://news.un.org/feed/view/en/story/2026/11/1168771",
       "source_id": "un-world",
       "source_name": "UN News · Global",
@@ -1625,28 +1647,6 @@
       "id": "6af8b887c0eeeae9b3c734ac",
       "title": "World News in Brief: Korea tensions mount, UN demands answers over staff death in Yemen, Guterres in Spain, Nepal alert ahead of COP31",
       "url": "https://news.un.org/feed/view/en/story/2026/11/1168750",
-      "source_id": "un-world",
-      "source_name": "UN News · Global",
-      "type": "official",
-      "country": "GLOBAL",
-      "region": "GLOBAL",
-      "published_at": "2026-11-05T12:00:00Z"
-    },
-    {
-      "id": "05a73febba9c224386c2535b",
-      "title": "Abyei: Deadly drone strikes mark ‘new and concerning’ threat, UN peacekeeping chief warns",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168749",
-      "source_id": "un-world",
-      "source_name": "UN News · Global",
-      "type": "official",
-      "country": "GLOBAL",
-      "region": "GLOBAL",
-      "published_at": "2026-11-05T12:00:00Z"
-    },
-    {
-      "id": "05801dfef83d1073c2013b81",
-      "title": "Children at risk as war zone attacks on water and sanitation more than triple",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168743",
       "source_id": "un-world",
       "source_name": "UN News · Global",
       "type": "official",
