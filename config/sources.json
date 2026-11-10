@@ -1,6 +1,6 @@
 {
-  "schema": 1,
-  "policy": "Publisher-provided RSS/Atom headlines and outgoing links only. Rights review required before public deployment.",
+  "schema": 2,
+  "policy": "Title/link metadata only. Official RSS, rights review per source before public launch. Disabled sources are discovery candidates, not activated subscriptions; no paid news APIs.",
   "sources": [
     {
       "id": "bt-topics",
@@ -10,7 +10,8 @@
       "country": "DE",
       "url": "https://www.bundestag.de/static/appdata/includes/rss/aktuellethemen.rss",
       "site": "bundestag.de",
-      "enabled": true
+      "enabled": true,
+      "rights_status": "review_before_publication"
     },
     {
       "id": "bt-hib",
@@ -20,7 +21,8 @@
       "country": "DE",
       "url": "https://www.bundestag.de/static/appdata/includes/rss/hib.rss",
       "site": "bundestag.de",
-      "enabled": true
+      "enabled": true,
+      "rights_status": "review_before_publication"
     },
     {
       "id": "bt-press",
@@ -30,7 +32,8 @@
       "country": "DE",
       "url": "https://www.bundestag.de/static/appdata/includes/rss/pressemitteilungen.rss",
       "site": "bundestag.de",
-      "enabled": true
+      "enabled": true,
+      "rights_status": "review_before_publication"
     },
     {
       "id": "breg",
@@ -40,7 +43,8 @@
       "country": "DE",
       "url": "https://www.bundesregierung.de/service/rss/breg-de/1151242/feed.xml",
       "site": "bundesregierung.de",
-      "enabled": true
+      "enabled": true,
+      "rights_status": "review_before_publication"
     },
     {
       "id": "sh-press",
@@ -50,7 +54,8 @@
       "country": "DE",
       "url": "https://www.schleswig-holstein.de/DE/landesportal/service/RSS/RSS_PI_alle/RSSNewsfeed_PI_alle.xml",
       "site": "schleswig-holstein.de",
-      "enabled": true
+      "enabled": true,
+      "rights_status": "review_before_publication"
     },
     {
       "id": "sh-news",
@@ -60,7 +65,8 @@
       "country": "DE",
       "url": "https://www.schleswig-holstein.de/DE/landesportal/service/RSS/RSS_Startseitenmeldungen/RSSNewsfeed_Startseitenmeldungen.xml",
       "site": "schleswig-holstein.de",
-      "enabled": true
+      "enabled": true,
+      "rights_status": "review_before_publication"
     },
     {
       "id": "ts-politics",
@@ -70,7 +76,8 @@
       "country": "DE",
       "url": "https://www.tagesschau.de/inland/innenpolitik/index~rss2.xml",
       "site": "tagesschau.de",
-      "enabled": true
+      "enabled": true,
+      "rights_status": "review_before_publication"
     },
     {
       "id": "ts-europe",
@@ -80,7 +87,8 @@
       "country": "GLOBAL",
       "url": "https://www.tagesschau.de/ausland/europa/index~rss2.xml",
       "site": "tagesschau.de",
-      "enabled": true
+      "enabled": true,
+      "rights_status": "review_before_publication"
     },
     {
       "id": "ts-world",
@@ -90,7 +98,8 @@
       "country": "GLOBAL",
       "url": "https://www.tagesschau.de/ausland/index~rss2.xml",
       "site": "tagesschau.de",
-      "enabled": true
+      "enabled": true,
+      "rights_status": "review_before_publication"
     },
     {
       "id": "ts-sh",
@@ -100,7 +109,8 @@
       "country": "DE",
       "url": "https://www.tagesschau.de/inland/regional/schleswigholstein/index~rss2.xml",
       "site": "tagesschau.de",
-      "enabled": true
+      "enabled": true,
+      "rights_status": "review_before_publication"
     },
     {
       "id": "ts-fact",
@@ -110,7 +120,8 @@
       "country": "DE",
       "url": "https://www.tagesschau.de/faktenfinder/index~rss2.xml",
       "site": "tagesschau.de",
-      "enabled": true
+      "enabled": true,
+      "rights_status": "review_before_publication"
     },
     {
       "id": "un-world",
@@ -120,7 +131,8 @@
       "country": "GLOBAL",
       "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
       "site": "news.un.org",
-      "enabled": true
+      "enabled": true,
+      "rights_status": "review_before_publication"
     },
     {
       "id": "un-geneva",
@@ -130,7 +142,484 @@
       "country": "GLOBAL",
       "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
       "site": "news.un.org",
-      "enabled": false
+      "enabled": false,
+      "rights_status": "review_before_publication"
+    },
+    {
+      "id": "ts-state-bw",
+      "name": "tagesschau · Baden-Württemberg",
+      "type": "media",
+      "region": "BW",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/index~rss2.xml",
+      "site": "tagesschau.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
+    },
+    {
+      "id": "ts-state-by",
+      "name": "tagesschau · Bayern",
+      "type": "media",
+      "region": "BY",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/inland/regional/bayern/index~rss2.xml",
+      "site": "tagesschau.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
+    },
+    {
+      "id": "ts-state-be",
+      "name": "tagesschau · Berlin",
+      "type": "media",
+      "region": "BE",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/inland/regional/berlin/index~rss2.xml",
+      "site": "tagesschau.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
+    },
+    {
+      "id": "ts-state-bb",
+      "name": "tagesschau · Brandenburg",
+      "type": "media",
+      "region": "BB",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/inland/regional/brandenburg/index~rss2.xml",
+      "site": "tagesschau.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
+    },
+    {
+      "id": "ts-state-hb",
+      "name": "tagesschau · Bremen",
+      "type": "media",
+      "region": "HB",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/inland/regional/bremen/index~rss2.xml",
+      "site": "tagesschau.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
+    },
+    {
+      "id": "ts-state-hh",
+      "name": "tagesschau · Hamburg",
+      "type": "media",
+      "region": "HH",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/inland/regional/hamburg/index~rss2.xml",
+      "site": "tagesschau.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
+    },
+    {
+      "id": "ts-state-he",
+      "name": "tagesschau · Hessen",
+      "type": "media",
+      "region": "HE",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/inland/regional/hessen/index~rss2.xml",
+      "site": "tagesschau.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
+    },
+    {
+      "id": "ts-state-mv",
+      "name": "tagesschau · Mecklenburg-Vorpommern",
+      "type": "media",
+      "region": "MV",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/index~rss2.xml",
+      "site": "tagesschau.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
+    },
+    {
+      "id": "ts-state-ni",
+      "name": "tagesschau · Niedersachsen",
+      "type": "media",
+      "region": "NI",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/inland/regional/niedersachsen/index~rss2.xml",
+      "site": "tagesschau.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
+    },
+    {
+      "id": "ts-state-nw",
+      "name": "tagesschau · Nordrhein-Westfalen",
+      "type": "media",
+      "region": "NW",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/index~rss2.xml",
+      "site": "tagesschau.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
+    },
+    {
+      "id": "ts-state-rp",
+      "name": "tagesschau · Rheinland-Pfalz",
+      "type": "media",
+      "region": "RP",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/inland/regional/rheinlandpfalz/index~rss2.xml",
+      "site": "tagesschau.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
+    },
+    {
+      "id": "ts-state-sl",
+      "name": "tagesschau · Saarland",
+      "type": "media",
+      "region": "SL",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/inland/regional/saarland/index~rss2.xml",
+      "site": "tagesschau.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
+    },
+    {
+      "id": "ts-state-sn",
+      "name": "tagesschau · Sachsen",
+      "type": "media",
+      "region": "SN",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/inland/regional/sachsen/index~rss2.xml",
+      "site": "tagesschau.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
+    },
+    {
+      "id": "ts-state-st",
+      "name": "tagesschau · Sachsen-Anhalt",
+      "type": "media",
+      "region": "ST",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/inland/regional/sachsenanhalt/index~rss2.xml",
+      "site": "tagesschau.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
+    },
+    {
+      "id": "ts-state-th",
+      "name": "tagesschau · Thüringen",
+      "type": "media",
+      "region": "TH",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/inland/regional/thueringen/index~rss2.xml",
+      "site": "tagesschau.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
+    },
+    {
+      "id": "ts-inland",
+      "name": "tagesschau · Inland",
+      "type": "media",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/inland/index~rss2.xml",
+      "site": "tagesschau.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
+    },
+    {
+      "id": "ts-investigativ",
+      "name": "tagesschau · Investigativ",
+      "type": "media",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/investigativ/index~rss2.xml",
+      "site": "tagesschau.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
+    },
+    {
+      "id": "ts-africa",
+      "name": "tagesschau · Afrika",
+      "type": "media",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://www.tagesschau.de/ausland/afrika/index~rss2.xml",
+      "site": "tagesschau.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
+    },
+    {
+      "id": "ts-asia",
+      "name": "tagesschau · Asien",
+      "type": "media",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://www.tagesschau.de/ausland/asien/index~rss2.xml",
+      "site": "tagesschau.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
+    },
+    {
+      "id": "ts-americas",
+      "name": "tagesschau · Amerika",
+      "type": "media",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://www.tagesschau.de/ausland/amerika/index~rss2.xml",
+      "site": "tagesschau.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
+    },
+    {
+      "id": "ts-oceania",
+      "name": "tagesschau · Ozeanien",
+      "type": "media",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://www.tagesschau.de/ausland/ozeanien/index~rss2.xml",
+      "site": "tagesschau.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
+    },
+    {
+      "id": "eu-commission-en",
+      "name": "Europäische Kommission · Press Corner EN",
+      "type": "official",
+      "region": "EU",
+      "country": "GLOBAL",
+      "url": "https://ec.europa.eu/commission/presscorner/api/rss?language=en",
+      "site": "ec.europa.eu",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://ec.europa.eu/commission/presscorner"
+    },
+    {
+      "id": "eu-council-en",
+      "name": "Rat der EU · Pressemitteilungen EN",
+      "type": "official",
+      "region": "EU",
+      "country": "GLOBAL",
+      "url": "https://www.consilium.europa.eu/en/rss/pressreleases.ashx",
+      "site": "consilium.europa.eu",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.consilium.europa.eu/about-site/rss/"
+    },
+    {
+      "id": "ndr-sh",
+      "name": "NDR · Schleswig-Holstein",
+      "type": "media",
+      "region": "SH",
+      "country": "DE",
+      "url": "https://www.ndr.de/nachrichten/schleswig-holstein/index~rss2.xml",
+      "site": "ndr.de",
+      "enabled": false,
+      "rights_status": "permission_required_for_commercial_use",
+      "evidence": "https://www.ndr.de/service/technische_hilfe/RSS-NDR-Schlagzeilen-per-Feed-abonnieren%2Crssndr101.html"
+    },
+    {
+      "id": "ndr-hh",
+      "name": "NDR · Hamburg",
+      "type": "media",
+      "region": "HH",
+      "country": "DE",
+      "url": "https://www.ndr.de/nachrichten/hamburg/index~rss2.xml",
+      "site": "ndr.de",
+      "enabled": false,
+      "rights_status": "permission_required_for_commercial_use",
+      "evidence": "https://www.ndr.de/service/technische_hilfe/RSS-NDR-Schlagzeilen-per-Feed-abonnieren%2Crssndr101.html"
+    },
+    {
+      "id": "ndr-mv",
+      "name": "NDR · Mecklenburg-Vorpommern",
+      "type": "media",
+      "region": "MV",
+      "country": "DE",
+      "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/index~rss2.xml",
+      "site": "ndr.de",
+      "enabled": false,
+      "rights_status": "permission_required_for_commercial_use",
+      "evidence": "https://www.ndr.de/service/technische_hilfe/RSS-NDR-Schlagzeilen-per-Feed-abonnieren%2Crssndr101.html"
+    },
+    {
+      "id": "ndr-ni",
+      "name": "NDR · Niedersachsen",
+      "type": "media",
+      "region": "NI",
+      "country": "DE",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/index~rss2.xml",
+      "site": "ndr.de",
+      "enabled": false,
+      "rights_status": "permission_required_for_commercial_use",
+      "evidence": "https://www.ndr.de/service/technische_hilfe/RSS-NDR-Schlagzeilen-per-Feed-abonnieren%2Crssndr101.html"
+    },
+    {
+      "id": "bbc-world",
+      "name": "BBC · World",
+      "type": "media",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "site": "bbci.co.uk",
+      "enabled": false,
+      "feed_hosts": [
+        "bbci.co.uk"
+      ],
+      "link_hosts": [
+        "bbc.com",
+        "bbc.co.uk"
+      ],
+      "rights_status": "permission_required_for_commercial_use",
+      "evidence": "https://www.bbc.co.uk/news/10628494"
+    },
+    {
+      "id": "bbc-europe",
+      "name": "BBC · Europe",
+      "type": "media",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
+      "site": "bbci.co.uk",
+      "enabled": false,
+      "feed_hosts": [
+        "bbci.co.uk"
+      ],
+      "link_hosts": [
+        "bbc.com",
+        "bbc.co.uk"
+      ],
+      "rights_status": "permission_required_for_commercial_use",
+      "evidence": "https://www.bbc.co.uk/news/10628494"
+    },
+    {
+      "id": "bbc-africa",
+      "name": "BBC · Africa",
+      "type": "media",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
+      "site": "bbci.co.uk",
+      "enabled": false,
+      "feed_hosts": [
+        "bbci.co.uk"
+      ],
+      "link_hosts": [
+        "bbc.com",
+        "bbc.co.uk"
+      ],
+      "rights_status": "permission_required_for_commercial_use",
+      "evidence": "https://www.bbc.co.uk/news/10628494"
+    },
+    {
+      "id": "bbc-asia",
+      "name": "BBC · Asia",
+      "type": "media",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
+      "site": "bbci.co.uk",
+      "enabled": false,
+      "feed_hosts": [
+        "bbci.co.uk"
+      ],
+      "link_hosts": [
+        "bbc.com",
+        "bbc.co.uk"
+      ],
+      "rights_status": "permission_required_for_commercial_use",
+      "evidence": "https://www.bbc.co.uk/news/10628494"
+    },
+    {
+      "id": "bbc-namerica",
+      "name": "BBC · USA/Canada",
+      "type": "media",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
+      "site": "bbci.co.uk",
+      "enabled": false,
+      "feed_hosts": [
+        "bbci.co.uk"
+      ],
+      "link_hosts": [
+        "bbc.com",
+        "bbc.co.uk"
+      ],
+      "rights_status": "permission_required_for_commercial_use",
+      "evidence": "https://www.bbc.co.uk/news/10628494"
+    },
+    {
+      "id": "bbc-samerica",
+      "name": "BBC · Latin America",
+      "type": "media",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml",
+      "site": "bbci.co.uk",
+      "enabled": false,
+      "feed_hosts": [
+        "bbci.co.uk"
+      ],
+      "link_hosts": [
+        "bbc.com",
+        "bbc.co.uk"
+      ],
+      "rights_status": "permission_required_for_commercial_use",
+      "evidence": "https://www.bbc.co.uk/news/10628494"
+    },
+    {
+      "id": "bbc-mideast",
+      "name": "BBC · Middle East",
+      "type": "media",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
+      "site": "bbci.co.uk",
+      "enabled": false,
+      "feed_hosts": [
+        "bbci.co.uk"
+      ],
+      "link_hosts": [
+        "bbc.com",
+        "bbc.co.uk"
+      ],
+      "rights_status": "permission_required_for_commercial_use",
+      "evidence": "https://www.bbc.co.uk/news/10628494"
+    },
+    {
+      "id": "bbc-uk",
+      "name": "BBC · UK Politics",
+      "type": "media",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://feeds.bbci.co.uk/news/politics/rss.xml",
+      "site": "bbci.co.uk",
+      "enabled": false,
+      "feed_hosts": [
+        "bbci.co.uk"
+      ],
+      "link_hosts": [
+        "bbc.com",
+        "bbc.co.uk"
+      ],
+      "rights_status": "permission_required_for_commercial_use",
+      "evidence": "https://www.bbc.co.uk/news/10628494"
     }
   ]
 }
