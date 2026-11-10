@@ -1,5 +1,33 @@
 # Changelog
 
+## v0.1.9-alpha — 2026-11-11
+
+**Private development preview — configurable YouTube search shortcuts, source-first political media research, consent-based local storage.**
+
+### Added — dedicated YouTube shortcuts subtab
+- New **„YouTube-Shortcuts“** subtab under **Party Research**, alongside the existing **„Parteienverzeichnis“** subtab. No third-party video embed, API, profile collection, or historical news modification.
+- **Three editable default political queries**, deliberately representing different levels of specificity:
+  - **60% · Allgemein:** „Politik Nachrichten aktuell weltweit“
+  - **30% · Speziell:** „Bundestag aktuelle Debatte Gesetze Deutschland“
+  - **10% · Sehr speziell:** „Kreistag Stormarn Haushalt Sitzung Beschlüsse“
+- **These percentages are merely an illustrative three-example split, NOT actual YouTube search frequency, reach or view data.** Editing a preset removes the illustrative percentage to avoid misleading claims.
+- **24 total slots** (3 presets + 21 initially available): users can name, add, modify, manually reorder up/down, remove and reset all queries. Query/name length limits, Unicode normalization and duplicate-query validation implemented.
+- Buttons open YouTube's standard search results for a URL-encoded **user-owned search phrase** only after explicit click. Neither YouTube search results nor Shorts videos are fetched automatically.
+- Separate explanatory privacy/consent control on the subtab, reusing the app's existing explicit local-storage opt-in. Without consent, customized terms stay in memory for the current session; opt-in restores them after reload. Full settings deletion removes them.
+- Fully self-hosted `youtube-shortcuts.js`, responsive card design in `styles.css`, and direct navigation from Privacy & Settings to the subtab.
+
+### Verification and transparency
+- Added `tests/test_youtube_shortcuts.cjs` for defaults, sample weights, edit/add/delete/reorder/reset, malformed IDs, duplicate search terms, 24-item cap, valid outbound URLs and local validation.
+- Expanded real Chromium desktop and 390-pixel phone smoke tests to cover the tab, example percentages, editable slots, explicit persistence after reload, and complete data deletion.
+- Created `docs/YOUTUBE-SHORTCUTS.md` with feature behavior, privacy implications and explicit limitations; documented in STATUS and README.
+- Existing RSS news ranking, elections, country/party data, charts, and historical Git revisions remain unchanged by these user-only shortcuts.
+
+### Next work
+- Continue the foundational source-first plan: world-party coverage, authoritative election data, German municipality/council data and defensible political-event histories.
+- Conduct physical Android accessibility/performance verification before public deployment, and operator-specific legal/hosting clearance.
+
+---
+
 ## v0.1.8-alpha — 2026-11-10
 
 **Private development preview: explainable, opt-in personal news sorting; country-source expansion remains evidence-based. Not a public release or live election-data product.**
