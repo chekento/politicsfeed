@@ -3,9 +3,40 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **370**
+Anzahl dokumentierter Commits: **373**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T23:29:34+01:00 · `113ccb392b44`
+
+**Commit:** fix(sources): pause two NZ Crown RSS endpoints after observed HTTP 403 instead of repeatedly requesting blocked content
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/113ccb392b4416f736c6489e803d1e74bb68ae41)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `config/sources.json` |
+
+## 2026-11-10T22:28:36Z · `39f3dfd9fbdd`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/39f3dfd9fbdd5c347138efd28ebcef68deff7144)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-10T22:28:15Z · `c6fa0e6fb1ce`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/c6fa0e6fb1ce57dac0cacd49f7a43d04e6f2aaf1)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T23:28:07+01:00 · `9c3c2edf952e`
 
