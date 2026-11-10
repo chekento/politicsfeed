@@ -3,9 +3,39 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **245**
+Anzahl dokumentierter Commits: **248**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T22:49:44+01:00 · `e83d1fa1e0c0`
+
+**Commit:** ci(wikipedia): schedule noninvasive weekly robots-aware article link checks with provenance preservation
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/e83d1fa1e0c00c88e3514b46cbd956fcf7a2179c)
+
+| Änderung | Pfad |
+|:--|:--|
+| A | `.github/workflows/wiki-audit.yml` |
+
+## 2026-11-10T22:49:33+01:00 · `9203a740dbd5`
+
+**Commit:** data(wikipedia): publish honest not-yet-probed live article availability status
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/9203a740dbd5dfb97e58b1decaaf5f7e9230d237)
+
+| Änderung | Pfad |
+|:--|:--|
+| A | `data/wiki-link-health.json` |
+
+## 2026-11-10T21:49:25Z · `fe399863f8b0`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/fe399863f8b0390220761cdf1e15fe48b048d553)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T22:49:17+01:00 · `5629113f5d36`
 
