@@ -10,8 +10,17 @@
   const SAMPLES=Object.freeze([
     {id:"sample-general",label:"Politik-News aktuell",query:"Politik Nachrichten aktuell weltweit",scope:"Allgemein",exampleShare:60},
     {id:"sample-focused",label:"Bundestag-Debatten",query:"Bundestag aktuelle Debatte Gesetze Deutschland",scope:"Speziell",exampleShare:30},
-    {id:"sample-local",label:"Stormarn: Kreispolitik",query:"Kreistag Stormarn Haushalt Sitzung Beschlüsse",scope:"Sehr speziell",exampleShare:10}
+    {id:"sample-local",label:"KI & Arbeitsmarkt Deutschland",query:"Künstliche Intelligenz KI Arbeitsmarkt Deutschland Jobs Beschäftigung Auswirkungen",scope:"Sehr speziell",exampleShare:10}
   ]);
+  const LEGACY_SAMPLE=Object.freeze({id:"sample-local",label:"Stormarn: Kreispolitik",query:"Kreistag Stormarn Haushalt Sitzung Beschlüsse"});
+  function migrateLegacy(input){
+    if(!Array.isArray(input))return input;
+    return input.map(item=>{
+      if(item?.id===LEGACY_SAMPLE.id&&item.label===LEGACY_SAMPLE.label&&item.query===LEGACY_SAMPLE.query)
+        return {...item,...SAMPLES[2]};
+      return item;
+    });
+  }
   const clean=v=>String(v??"").normalize("NFKC").replace(/[\x00-\x1f\x7f]/g," ").replace(/\s+/g," ").trim();
   const canonical=q=>clean(q).toLocaleLowerCase("de");
   const validId=id=>typeof id==="string"&&/^[a-z0-9-]{4,70}$/.test(id);
@@ -19,6 +28,7 @@
   function defaults(){return SAMPLES.map(clone)}
   function normalize(input){
     if(!Array.isArray(input))return defaults();
+    input=migrateLegacy(input);
     const seenIds=new Set(),seenQueries=new Set(),out=[];
     for(const row of input.slice(0,MAX_ITEMS)){
       if(!row||typeof row!=="object")continue;
@@ -76,6 +86,6 @@
     return "https://www.youtube.com/results?search_query="+encodeURIComponent(term);
   }
   window.PoliticsShortcuts=Object.freeze({
-    SAMPLES,MAX_ITEMS,MAX_LABEL,MAX_QUERY,defaults,normalize,valid,add,update,remove,move,youtubeUrl
+    SAMPLES,MAX_ITEMS,MAX_LABEL,MAX_QUERY,defaults,normalize,migrateLegacy,valid,add,update,remove,move,youtubeUrl
   });
 })();
