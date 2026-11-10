@@ -26,6 +26,7 @@ COUNTRIES=ROOT/"config/countries.json"
 PARTIES=ROOT/"data/parties.json"
 COVERAGE=ROOT/"data/party-coverage.json"
 REPORT=ROOT/"docs/PARTY-COVERAGE.md"
+PLANS=ROOT/"data/party-source-plan.json"
 STAGING=ROOT/"data/staging"
 MAX_IMPORT_BYTES=20_000_000
 MAX_IMPORT_ROWS=80_000
@@ -125,6 +126,40 @@ def country_rows(countries,database,today=None):
     return rows
 
 
+def make_source_plan(database):
+    """One visible, rights-gated source-discovery queue entry per cataloged party.
+
+    This does not create or enable unverified RSS feeds. It scales the work
+    queue with the catalog and separates keywords from authenticated accounts.
+    """
+    plans=[]
+    for p in database["parties"]:
+        name=p["official_name"]
+        plans.append({
+            "party_id":p["id"],"country":p["country"],"name":name,
+            "source_discovery_status":"needs_review",
+            "verified_party_feeds":0,"verified_social_accounts":0,
+            "search_queries":[
+                '"'+name+'" Partei Nachrichten',
+                '"'+name+'" Pressemitteilungen offizielle Webseite',
+                '"'+name+'" social media offiziell',
+            ],
+            "search_tags":[t["term"] for t in p["search_tags"]],
+            "source_categories_required":[
+                "official_party_website","electoral_authority","parliamentary_documents",
+                "independent_reporting","official_social_only_after_verification"
+            ],
+            "provenance_url":p["source"]["url"],
+            "note":"Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access.",
+        })
+    return {
+        "schema":1,"version":"0.1.4-alpha","generated_on":database["generated_on"],
+        "party_plan_count":len(plans),
+        "discovery_policy":"As new party records are added, generate source-discovery recipes. Sources become active only after URL, rights, public RSS availability, authenticity, and maintenance audit. Searches do not automatically scrape social networks or news sites.",
+        "plans":plans,
+    }
+
+
 def report(countries,database,today=None,write=False):
     rows=country_rows(countries,database,today=today)
     seeded=sum(x["candidate_records"] for x in rows)
@@ -183,10 +218,11 @@ def report(countries,database,today=None,write=False):
     if write:
         COVERAGE.write_text(json.dumps(content,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
         REPORT.write_text(markdown,encoding="utf-8")
+        PLANS.write_text(json.dumps(make_source_plan(database),ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     return content,markdown
 
 
-def stage_csv(path,dataset,source_url,licence,countries,maxrows=MAX_IMPORT_ROWS):
+def stage_csv(path,dataset,source_url,licence,countries,maxrows=MAX_IMPORT_ROWS,country_map=None):
     """For user-provided/local bulk files only, with affirmative rights metadata.
 
     A staged candidate is NEVER published as verified, automatically merged or
@@ -203,6 +239,7 @@ def stage_csv(path,dataset,source_url,licence,countries,maxrows=MAX_IMPORT_ROWS)
         raise ValueError("Bulk source exceeds 20 MB size ceiling")
     out=[]
     seen=set()
+    country_map=country_map or {}
     with src.open(newline="",encoding="utf-8-sig") as stream:
         reader=csv.DictReader(stream)
         required={"country","name"}
@@ -211,6 +248,10 @@ def stage_csv(path,dataset,source_url,licence,countries,maxrows=MAX_IMPORT_ROWS)
         for number,row in enumerate(reader,1):
             if number>maxrows:raise ValueError("Import exceeds row limit")
             code=(row.get("country") or "").upper().strip()
+            if len(code)==3 and code not in countries["codes"]:
+                if code not in country_map:
+                    raise ValueError("ISO3 code "+code+" requires an explicit validated ISO3-to-ISO2 crosswalk. Rows are not silently discarded.")
+                code=country_map[code]
             name=(row.get("name") or "").strip()[:240]
             if code not in countries["codes"] or len(name)<2:continue
             external=(row.get("partyfacts_id") or row.get("id") or "").strip()
@@ -241,6 +282,7 @@ def main():
     parser.add_argument("--dataset")
     parser.add_argument("--source-url")
     parser.add_argument("--licence")
+    parser.add_argument("--country-crosswalk",help="Optional JSON object mapping known ISO3 codes to valid ISO2 codes")
     args=parser.parse_args()
     countries,database=load()
     problems=validate(countries,database)
@@ -254,7 +296,12 @@ def main():
     else:
         if not all((args.input,args.dataset,args.source_url,args.licence)):
             parser.error("import-csv requires --input --dataset --source-url --licence")
-        candidates=stage_csv(args.input,args.dataset,args.source_url,args.licence,countries)
+        crosswalk={}
+        if args.country_crosswalk:
+            crosswalk=json.loads(Path(args.country_crosswalk).read_text(encoding="utf-8"))
+            if not isinstance(crosswalk,dict) or any(not re.fullmatch("[A-Z]{3}",k) or v not in countries["codes"] for k,v in crosswalk.items()):
+                raise SystemExit("Invalid ISO3-to-ISO2 crosswalk")
+        candidates=stage_csv(args.input,args.dataset,args.source_url,args.licence,countries,country_map=crosswalk)
         STAGING.mkdir(parents=True,exist_ok=True)
         out=STAGING/(args.dataset+".json")
         if out.exists():
