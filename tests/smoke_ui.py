@@ -1,0 +1,54 @@
+#!/usr/bin/env python3
+"""Visual smoke and screenshot evidence from the ACTUAL PoliticsFeed HTML/CSS/JS.
+Screenshots are CI artifacts; these are not concept art. Does not visit external links.
+"""
+from pathlib import Path
+import subprocess
+import time
+from playwright.sync_api import sync_playwright
+
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT / "artifacts" / "visual"
+OUT.mkdir(parents=True, exist_ok=True)
+process = subprocess.Popen(["python3","-m","http.server","8765","--bind","127.0.0.1"],
+                           cwd=ROOT,stdout=subprocess.DEVNULL,stderr=subprocess.STDOUT)
+try:
+    time.sleep(1.5)
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True)
+        errors=[]
+        for device, size in [("desktop",{"width":1440,"height":900}),("phone",{"width":390,"height":844})]:
+            page=browser.new_page(viewport=size,device_scale_factor=1)
+            page.on("pageerror",lambda exc: errors.append(str(exc)))
+            page.goto("http://127.0.0.1:8765",wait_until="networkidle",timeout=30000)
+            page.locator(".articles").wait_for(timeout=15000)
+            assert page.locator(".chart-card").count() >= 2,"No actual data charts"
+            assert page.locator("link[rel='icon']").count()==1
+            page.screenshot(path=str(OUT/(device+"-newsroom.png")),full_page=True)
+            def go(name):
+                if device=="phone":
+                    page.locator("#menu").click()
+                page.locator('button[data-view="'+name+'"]').click()
+                page.wait_for_timeout(350)
+            go("world")
+            page.locator(".geo-map").wait_for(timeout=12000)
+            page.screenshot(path=str(OUT/(device+"-worldmap.png")),full_page=True)
+            go("germany")
+            page.locator(".geo-map").wait_for(timeout=12000)
+            page.screenshot(path=str(OUT/(device+"-germany.png")),full_page=True)
+            go("elections")
+            assert "KEINE AMTLICHEN" in page.locator("#view").inner_text()
+            assert page.locator(".chart-card").count()>=2
+            page.screenshot(path=str(OUT/(device+"-elections.png")),full_page=True)
+            go("sources")
+            assert page.locator(".source-row").count() >= 35
+            page.screenshot(path=str(OUT/(device+"-sources.png")),full_page=True)
+            w=page.evaluate("({scroll:document.documentElement.scrollWidth,view:innerWidth})")
+            assert w["scroll"] <= w["view"] + 2, "Horizontal viewport overflow: "+str(w)
+            page.close()
+        assert not errors,"Uncaught JavaScript errors: "+str(errors)
+        browser.close()
+        print("Visual smoke passed: desktop + phone, charts, maps, election disclaimers and source status. Saved 10 actual app screenshots.")
+finally:
+    process.terminate()
+    process.wait(timeout=5)
