@@ -74,7 +74,10 @@
      const y=10+i*37,short=String(name).length>27?String(name).slice(0,26)+"…":String(name);
      graph.append(svg("text",{x:0,y:y+14,class:"chart-label"},short),svg("rect",{x:220,y:y+2,width:388,height:16,rx:6,class:"chart-track"}),svg("rect",{x:220,y:y+2,width:388*count/max,height:16,rx:6,class:"chart-bar"}),svg("text",{x:624,y:y+15,class:"chart-value"},count));
    });
-   card.append(graph);table(card,["Bereich","Titel"],data.map(row=>[row[0],row[1]]));return card;
+   graph.classList.add("chart-desktop");card.append(graph);
+   const mobile=element("div","chart-mobile-list");
+   for(const [name,count] of data){const row=element("div","chart-mobile-row"),line=element("div","chart-mobile-line");line.append(element("span","",name),element("strong","",count));const track=element("div","chart-mobile-track"),fill=element("div","chart-mobile-fill");fill.style.width=(count/max*100)+"%";track.append(fill);row.append(line,track);mobile.append(row)}
+   card.append(mobile);table(card,["Bereich","Titel"],data.map(row=>[row[0],row[1]]));return card;
  }
  function timeline(title,subtitle,data){
    const card=panel(title,subtitle);
@@ -88,7 +91,10 @@
      graph.append(svg("text",{x:x+w/2,y:204-height,class:"chart-value centered"},count));
      graph.append(svg("text",{x:x+w/2,y:235,class:"chart-tick"},date.slice(5)));
    });
-   card.append(graph);table(card,["Veröffentlichungstag (UTC)","RSS-Titel"],data);return card;
+   graph.classList.add("chart-desktop");card.append(graph);
+   const mobile=element("div","chart-mobile-list");
+   for(const [date,count] of data){const row=element("div","chart-mobile-row"),line=element("div","chart-mobile-line");line.append(element("span","",date),element("strong","",count));const track=element("div","chart-mobile-track"),fill=element("div","chart-mobile-fill alternate");fill.style.width=(count/max*100)+"%";track.append(fill);row.append(line,track);mobile.append(row)}
+   card.append(mobile);table(card,["Veröffentlichungstag (UTC)","RSS-Titel"],data);return card;
  }
  function metricStrip(data){
    const m=metrics(data),grid=element("div","insights-grid");
