@@ -36,6 +36,7 @@ jobs:
           python -m json.tool config/sources.json > /dev/null
           python -m json.tool data/news.json > /dev/null
           python -m json.tool data/source-health-history.json > /dev/null
+          python -m json.tool data/news-history.json > /dev/null
           python -m json.tool manifest.webmanifest > /dev/null
           python -m json.tool data/parties.json > /dev/null
           python -m json.tool data/wikipedia-links.json > /dev/null
@@ -125,6 +126,9 @@ jobs:
           test -s config/media-search.json
           test -s docs/MEDIA.md
           test -s data/source-health-history.json
+          test -s data/news-history.json
+          test -s scripts/news_history.py
+          test -s tests/test_news_history.py
           test -s scripts/source_health.py
           test -s data/parties.json
           test -s docs/PARTY-COVERAGE.md
