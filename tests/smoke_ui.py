@@ -24,6 +24,8 @@ try:
             page.locator(".articles").wait_for(timeout=15000)
             assert page.locator(".chart-card").count() >= 2,"No actual data charts"
             assert page.locator(".signals-panel").count() == 1,"Missing evidence-labeled signals panel"
+            assert page.locator(".topic-overview").count()==1,"Missing priority-ordered topics overview"
+            assert page.locator(".topic-overview-item").count()>0,"No source-backed topics despite news records"
             assert page.locator("link[rel='icon']").count()==1
             page.screenshot(path=str(OUT/(device+"-newsroom.png")),full_page=True)
             sorter=page.locator('select[aria-label="Priorität und Sortierung der Nachrichten"]')
@@ -40,6 +42,7 @@ try:
             assert page.locator('select[aria-label="Priorität und Sortierung der Nachrichten"]').input_value()=="personal"
             assert "kreistag" in page.locator('textarea[aria-label="Eigene Nachrichten-Prioritätsschlagwörter"]').input_value().lower()
             assert page.locator(".priority-why").count()>0
+            assert "Meine priorisierten Themen" in page.locator(".topic-overview").inner_text()
             assert page.evaluate("localStorage.getItem('politicsfeed-v0.1-local-settings')") is None,"Ranking settings must not persist without opt-in"
             page.screenshot(path=str(OUT/(device+"-priority.png")),full_page=True)
             def go(name):
