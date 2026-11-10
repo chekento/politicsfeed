@@ -3,9 +3,59 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **32**
+Anzahl dokumentierter Commits: **37**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T21:21:59+01:00 · `8ec7066ce026`
+
+**Commit:** ci: skip non-code-only snapshot and generated ledger commits
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/8ec7066ce026f507219d728f88481d986d212cca)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `.github/workflows/ci.yml` |
+
+## 2026-11-10T21:21:56+01:00 · `6e79f42392c9`
+
+**Commit:** fix(history): keep scheduled RSS commits visible to complete change log
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/6e79f42392c9eb5baa213e028093a223dc9036d4)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `.github/workflows/refresh.yml` |
+
+## 2026-11-10T21:21:54+01:00 · `ef4a465a3a80`
+
+**Commit:** fix(history): document every snapshot update as well as code changes
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/ef4a465a3a8072aae2560d49b77d7df1c163803c)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `.github/workflows/changelog.yml` |
+
+## 2026-11-10T20:21:33Z · `fe3a5a2db458`
+
+**Commit:** data: refresh attributed RSS headlines [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/fe3a5a2db4589321f88abcc2ba696ccc2227afae)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news.json` |
+
+## 2026-11-10T20:21:22Z · `9a281f8728be`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/9a281f8728bec5ddf6611e2c3a949c00bc242ef1)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T21:21:16+01:00 · `56224a48a442`
 
