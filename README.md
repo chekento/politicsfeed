@@ -12,6 +12,7 @@
 
 - **Neue Reihenfolge für Nachrichten & Wahl-Nachrichten:** „Neueste zuerst“, „Allgemeine Priorität“ und „Meine Priorität“ direkt am Such-/Quellen-/Länderfilter.
 - **Fünf transparente Faktoren:** Aktualität, Publisher-Vielfalt bei Themenstichwörtern, amtlicher Quellentyp, sechs eigene Themenbereiche / acht eigene Begriffe und ein frei priorisiertes Land. Regler 0–5, Anwenden und Reset.
+- **„Themen auf einen Blick“** zeigt bis zu sechs nach demselben Modus sortierte Themenkarten mit überprüfbaren Titelzahlen und Originallinks; keine erfundenen Ereignisse.
 - **Jede sortierte Meldung erklärt „Warum hier?“** mit relativen Punktbeiträgen. Kein politisches Wahrheitsurteil, Parteiranking oder verborgenes Nutzerprofil; Diagramme und Nachrichtenmenge bleiben unverändert.
 - **Datenschutz:** persönliche Prioritäten bleiben im Browser im Arbeitsspeicher, außer bei ausdrücklicher Einwilligung zur lokalen Speicherung. Keine Tracking-Cookies, keine API zum Nutzerprofil.
 - **Quellen-/Parteiausbau:** 106 quellenbelegte Parteikandidaten aus DE/CA/AU/NZ/IE. Amtlicher UN-Genf-Feed ergänzt; Neuseeland-Crown-Feeds wegen HTTP 403 respektvoll pausiert. Quellekatalog 52 Einträge, 36 aktiviert.
