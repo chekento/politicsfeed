@@ -1,8 +1,8 @@
 {
   "schema": 3,
   "status": "partial",
-  "last_success_at": "2026-11-10T20:51:31.443357Z",
-  "checked_at": "2026-11-10T20:51:31.443357Z",
+  "last_success_at": "2026-11-10T20:52:55.789287Z",
+  "checked_at": "2026-11-10T20:52:55.789287Z",
   "articles": [
     {
       "id": "b7ae138eb9aa64b710f7b064",
@@ -488,12 +488,6 @@
       "stale": false,
       "geo_mentions": [
         {
-          "id": "DE-SN",
-          "name": "Sachsen",
-          "level": "federal_state",
-          "basis": "literal_headline_mention"
-        },
-        {
           "id": "DE-ST",
           "name": "Sachsen-Anhalt",
           "level": "federal_state",
@@ -530,12 +524,6 @@
       "published_at": "2026-11-10T19:04:12Z",
       "stale": false,
       "geo_mentions": [
-        {
-          "id": "DE-SN",
-          "name": "Sachsen",
-          "level": "federal_state",
-          "basis": "literal_headline_mention"
-        },
         {
           "id": "DE-ST",
           "name": "Sachsen-Anhalt",
@@ -2671,7 +2659,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-10T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -2686,7 +2674,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-10T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -2701,7 +2689,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-10T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -2716,7 +2704,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-10T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -2731,7 +2719,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-10T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -2746,7 +2734,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-10T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -2761,7 +2749,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-10T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -3528,12 +3516,6 @@
       "stale": false,
       "geo_mentions": [
         {
-          "id": "DE-SN",
-          "name": "Sachsen",
-          "level": "federal_state",
-          "basis": "literal_headline_mention"
-        },
-        {
           "id": "DE-ST",
           "name": "Sachsen-Anhalt",
           "level": "federal_state",
@@ -3817,12 +3799,6 @@
       "published_at": "2026-11-09T19:36:49Z",
       "stale": false,
       "geo_mentions": [
-        {
-          "id": "DE-SN",
-          "name": "Sachsen",
-          "level": "federal_state",
-          "basis": "literal_headline_mention"
-        },
         {
           "id": "DE-ST",
           "name": "Sachsen-Anhalt",
@@ -5231,7 +5207,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-09T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -5246,7 +5222,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-09T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -5261,7 +5237,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-09T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -5276,7 +5252,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-09T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -5291,7 +5267,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-09T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -5306,7 +5282,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-09T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -5321,7 +5297,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-09T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -5479,14 +5455,7 @@
       "region": "BE",
       "published_at": "2026-11-09T10:48:18Z",
       "stale": false,
-      "geo_mentions": [
-        {
-          "id": "DE-BE",
-          "name": "Berlin",
-          "level": "federal_state",
-          "basis": "literal_headline_mention"
-        }
-      ],
+      "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
     },
@@ -6623,12 +6592,6 @@
       "stale": false,
       "geo_mentions": [
         {
-          "id": "DE-SN",
-          "name": "Sachsen",
-          "level": "federal_state",
-          "basis": "literal_headline_mention"
-        },
-        {
           "id": "DE-ST",
           "name": "Sachsen-Anhalt",
           "level": "federal_state",
@@ -6678,7 +6641,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-08T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -7187,7 +7150,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-07T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -7294,12 +7257,6 @@
       "published_at": "2026-11-07T09:24:49Z",
       "stale": false,
       "geo_mentions": [
-        {
-          "id": "DE-SN",
-          "name": "Sachsen",
-          "level": "federal_state",
-          "basis": "literal_headline_mention"
-        },
         {
           "id": "DE-ST",
           "name": "Sachsen-Anhalt",
@@ -8048,12 +8005,6 @@
       "stale": false,
       "geo_mentions": [
         {
-          "id": "DE-SN",
-          "name": "Sachsen",
-          "level": "federal_state",
-          "basis": "literal_headline_mention"
-        },
-        {
           "id": "DE-ST",
           "name": "Sachsen-Anhalt",
           "level": "federal_state",
@@ -8090,12 +8041,6 @@
       "published_at": "2026-11-06T14:34:04Z",
       "stale": false,
       "geo_mentions": [
-        {
-          "id": "DE-SN",
-          "name": "Sachsen",
-          "level": "federal_state",
-          "basis": "literal_headline_mention"
-        },
         {
           "id": "DE-ST",
           "name": "Sachsen-Anhalt",
@@ -8272,7 +8217,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-06T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -8287,7 +8232,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-06T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -8302,7 +8247,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-06T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -8317,7 +8262,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-06T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -8332,7 +8277,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-06T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -8855,14 +8800,7 @@
       "region": "BE",
       "published_at": "2026-11-05T19:05:53Z",
       "stale": false,
-      "geo_mentions": [
-        {
-          "id": "DE-BE",
-          "name": "Berlin",
-          "level": "federal_state",
-          "basis": "literal_headline_mention"
-        }
-      ],
+      "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
     },
@@ -9158,7 +9096,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-05T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -9173,7 +9111,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-05T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -9188,7 +9126,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-05T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -9203,7 +9141,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-05T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -9487,7 +9425,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-04T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -9502,7 +9440,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-04T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -9517,7 +9455,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-04T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -9532,7 +9470,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-04T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -9547,7 +9485,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-04T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -10572,14 +10510,7 @@
       "region": "HB",
       "published_at": "2026-10-20T09:31:00Z",
       "stale": false,
-      "geo_mentions": [
-        {
-          "id": "DE-HB",
-          "name": "Bremen",
-          "level": "federal_state",
-          "basis": "literal_headline_mention"
-        }
-      ],
+      "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
     },
@@ -11627,12 +11558,6 @@
       "published_at": "2026-09-07T12:40:16Z",
       "stale": false,
       "geo_mentions": [
-        {
-          "id": "DE-SN",
-          "name": "Sachsen",
-          "level": "federal_state",
-          "basis": "literal_headline_mention"
-        },
         {
           "id": "DE-ST",
           "name": "Sachsen-Anhalt",
@@ -12738,28 +12663,28 @@
       "state": "ok",
       "count": 15,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:51:13.716973Z"
+      "last_success_at": "2026-11-10T20:52:37.836969Z"
     },
     {
       "id": "bt-hib",
       "state": "ok",
       "count": 15,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:51:13.468765Z"
+      "last_success_at": "2026-11-10T20:52:37.651841Z"
     },
     {
       "id": "bt-press",
       "state": "ok",
       "count": 15,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:51:13.596121Z"
+      "last_success_at": "2026-11-10T20:52:37.754001Z"
     },
     {
       "id": "breg",
       "state": "ok",
       "count": 20,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:51:13.616282Z"
+      "last_success_at": "2026-11-10T20:52:37.753985Z"
     },
     {
       "id": "sh-press",
@@ -12780,42 +12705,42 @@
       "state": "ok",
       "count": 26,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:51:13.666558Z"
+      "last_success_at": "2026-11-10T20:52:37.755647Z"
     },
     {
       "id": "ts-europe",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:51:13.635124Z"
+      "last_success_at": "2026-11-10T20:52:37.816815Z"
     },
     {
       "id": "ts-world",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:51:14.037602Z"
+      "last_success_at": "2026-11-10T20:52:38.102736Z"
     },
     {
       "id": "ts-sh",
       "state": "ok",
       "count": 20,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:51:14.047978Z"
+      "last_success_at": "2026-11-10T20:52:38.174563Z"
     },
     {
       "id": "ts-fact",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:51:14.294034Z"
+      "last_success_at": "2026-11-10T20:52:38.298981Z"
     },
     {
       "id": "un-world",
-      "state": "ok",
-      "count": 30,
+      "state": "failed",
+      "count": 0,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:51:13.743595Z"
+      "error": "ParseError"
     },
     {
       "id": "un-geneva",
@@ -12828,161 +12753,161 @@
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:51:14.252749Z"
+      "last_success_at": "2026-11-10T20:52:38.298994Z"
     },
     {
       "id": "ts-state-by",
       "state": "ok",
       "count": 34,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:51:14.243005Z"
+      "last_success_at": "2026-11-10T20:52:38.259644Z"
     },
     {
       "id": "ts-state-be",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:51:14.294046Z"
+      "last_success_at": "2026-11-10T20:52:38.345329Z"
     },
     {
       "id": "ts-state-bb",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:51:14.646040Z"
+      "last_success_at": "2026-11-10T20:52:38.620970Z"
     },
     {
       "id": "ts-state-hb",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:51:14.564601Z"
+      "last_success_at": "2026-11-10T20:52:38.611488Z"
     },
     {
       "id": "ts-state-hh",
       "state": "ok",
       "count": 11,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:51:14.592726Z"
+      "last_success_at": "2026-11-10T20:52:38.593969Z"
     },
     {
       "id": "ts-state-he",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:51:14.841666Z"
+      "last_success_at": "2026-11-10T20:52:38.765446Z"
     },
     {
       "id": "ts-state-mv",
       "state": "ok",
       "count": 16,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:51:14.747442Z"
+      "last_success_at": "2026-11-10T20:52:38.780307Z"
     },
     {
       "id": "ts-state-ni",
       "state": "ok",
       "count": 25,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:51:14.762572Z"
+      "last_success_at": "2026-11-10T20:52:38.748866Z"
     },
     {
       "id": "ts-state-nw",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:51:15.112609Z"
+      "last_success_at": "2026-11-10T20:52:39.039972Z"
     },
     {
       "id": "ts-state-rp",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:51:15.116168Z"
+      "last_success_at": "2026-11-10T20:52:39.091983Z"
     },
     {
       "id": "ts-state-sl",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:51:15.234027Z"
+      "last_success_at": "2026-11-10T20:52:39.116865Z"
     },
     {
       "id": "ts-state-sn",
       "state": "ok",
       "count": 13,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:51:15.091099Z"
+      "last_success_at": "2026-11-10T20:52:39.091998Z"
     },
     {
       "id": "ts-state-st",
       "state": "ok",
       "count": 31,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:51:15.225778Z"
+      "last_success_at": "2026-11-10T20:52:39.317793Z"
     },
     {
       "id": "ts-state-th",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:51:15.332040Z"
+      "last_success_at": "2026-11-10T20:52:39.222067Z"
     },
     {
       "id": "ts-inland",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:51:15.634799Z"
+      "last_success_at": "2026-11-10T20:52:39.440676Z"
     },
     {
       "id": "ts-investigativ",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:51:15.797160Z"
+      "last_success_at": "2026-11-10T20:52:39.559273Z"
     },
     {
       "id": "ts-africa",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:51:15.557225Z"
+      "last_success_at": "2026-11-10T20:52:39.592809Z"
     },
     {
       "id": "ts-asia",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:51:15.665303Z"
+      "last_success_at": "2026-11-10T20:52:39.521961Z"
     },
     {
       "id": "ts-americas",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:51:15.678669Z"
+      "last_success_at": "2026-11-10T20:52:39.627906Z"
     },
     {
       "id": "ts-oceania",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:51:15.765561Z"
+      "last_success_at": "2026-11-10T20:52:39.757505Z"
     },
     {
       "id": "eu-commission-en",
       "state": "ok",
       "count": 10,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:51:16.394773Z"
+      "last_success_at": "2026-11-10T20:52:40.717702Z"
     },
     {
       "id": "eu-council-en",
       "state": "ok",
       "count": 20,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:51:15.723176Z"
+      "last_success_at": "2026-11-10T20:52:39.943987Z"
     },
     {
       "id": "ndr-sh",
@@ -13067,17 +12992,22 @@
       "id": "sh-news",
       "error": "URLError",
       "attempts": 2
+    },
+    {
+      "id": "un-world",
+      "error": "ParseError",
+      "attempts": 1
     }
   ],
   "summary": {
     "active": 35,
-    "ok": 33,
+    "ok": 32,
     "retried": 2,
-    "failed": 2,
-    "fresh_articles": 805,
-    "stale_articles": 0,
+    "failed": 3,
+    "fresh_articles": 775,
+    "stale_articles": 30,
     "headline_similarity_groups": 0,
-    "literal_geo_mentions": 95
+    "literal_geo_mentions": 83
   },
   "notice": "RSS titles and outbound publisher links only. Fresh vs stale marked. Title-based place mentions and similarity groups are unverified leads, NOT event locations or confirmed event identities. No verified election results. Source usage rights pending review."
 }
