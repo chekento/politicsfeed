@@ -57,7 +57,17 @@ try:
             video=media.locator('a:has-text("YouTube-Suche öffnen")')
             assert video.get_attribute("href").startswith("https://www.youtube.com/results?search_query=")
             assert "Interview" in media.locator(".media-query").inner_text()
+            language=media.locator('select[aria-label^="Wikipedia-Sprache"]')
+            language.select_option("fr")
+            assert media.locator('a:has-text("Wikipedia-Suche")').get_attribute("href").startswith("https://fr.wikipedia.org/w/index.php?search=")
             page.screenshot(path=str(OUT/(device+"-parties.png")),full_page=True)
+            page.locator('select[aria-label="Land des Parteienkatalogs"]').select_option("CA")
+            assert page.locator(".party-entry").count()==14,"Missing official Canadian party registry candidates"
+            canada=page.locator(".party-entry").filter(has_text="Conservative Party of Canada").first
+            canada.locator(".party-media summary").click()
+            assert canada.locator(".party-media-links a").count()>=2,"Missing multilingual English/German Wikipedia articles"
+            page.locator('select[aria-label="Land des Parteienkatalogs"]').select_option("AU")
+            assert page.locator(".party-entry").count()==16,"Missing Australian electoral-party candidates"
             page.locator('select[aria-label="Land des Parteienkatalogs"]').select_option("FR")
             assert page.locator(".party-entry").count()==0,"Countries without reviewed party inventory must not fabricate entries"
             assert "noch keine Parteieinträge" in page.locator("#view").inner_text()
