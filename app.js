@@ -223,6 +223,35 @@ function priorityControls(){
   return wrap;
 }
 
+function prioritizedTopicOverview(){
+  const card=E("section","topic-overview");
+  const mode=state.priorityMode==="latest"?"Neueste Themen zuerst":state.priorityMode==="general"?
+    "Allgemein priorisierte Themen":"Meine priorisierten Themen";
+  append(card,E("div","eyebrow","TOPIC PULSE · NACHRICHTEN, KEINE EREIGNISSE"),
+    E("h2","","Themen auf einen Blick"),
+    E("p","topic-overview-description",mode+" – basierend auf den im aktuellen Filter sichtbaren, frischen RSS-Überschriften. Mehrfachzuordnung von Titeln zu Themen ist möglich."));
+  const ranked=rankedNews(visibleNews().filter(a=>!a.stale));
+  const digest=window.PoliticsRanking?.topicDigest(ranked,a=>window.PoliticsCharts?.matchedTopics(a)||[])||[];
+  if(!digest.length){
+    card.append(E("p","note","Keine regelbasierten Themen-Stichworttreffer in den aktuell sichtbaren Nachrichten. Das bedeutet nicht, dass zu diesen Themen keine Politik stattfindet."));
+    return card;
+  }
+  const grid=E("div","topic-overview-grid");
+  for(const topic of digest.slice(0,6)){
+    const item=E("article","topic-overview-item");
+    append(item,E("div","topic-overview-name",topic.name),
+      E("strong","topic-overview-count",topic.title_count+" Titel"));
+    if(topic.leading_score!==null)item.append(E("span","topic-overview-score","Erster Treffer: "+topic.leading_score+" relative Punkte"));
+    else item.append(E("span","topic-overview-score","Nach Veröffentlichungsdatum"));
+    item.append(A(topic.leading_article.title,topic.leading_article.url,"topic-overview-link"));
+    item.append(E("span","topic-overview-date",time(topic.leading_article.published_at)));
+    grid.append(item);
+  }
+  card.append(grid);
+  card.append(E("p","topic-overview-note","Die Reihenfolge folgt dem gewählten Sortiermodus; die Anzahl zählt RSS-Titel, keine bestätigten unabhängigen Ereignisse und keine politische Popularität."));
+  return card;
+}
+
 function topStats(){
   const wrap=E("div","stats");
   const success=new Set(news.sources.filter(s=>s.state==="ok").map(s=>s.id)).size;
@@ -326,7 +355,7 @@ function politicalSignalBoard(){
 
 function newsroom(){
   const h=hero("GLOBAL NEWS INTELLIGENCE","PoliticsFeed · Newsroom","Politische Schlagzeilen aus kuratierten, öffentlich angebotenen RSS-Feeds. Quellen und Abrufzeiten bleiben sichtbar. Keine Artikelvolltexte, keine synthetischen Nachrichten und keine vermeintlichen Live-Wahlergebnisse.");
-  const actions=E("div","hero-actions");append(actions,B("Wahl-Nachrichtenradar",()=>changeView("elections"),"btn primary"),B("Länderkarte",()=>changeView("world"),"btn outline"),B("Quellenstatus",()=>changeView("sources"),"btn outline"));h.append(actions);view.append(h,topStats(),filters());view.append(countryBrief(),politicalSignalBoard());
+  const actions=E("div","hero-actions");append(actions,B("Wahl-Nachrichtenradar",()=>changeView("elections"),"btn primary"),B("Länderkarte",()=>changeView("world"),"btn outline"),B("Quellenstatus",()=>changeView("sources"),"btn outline"));h.append(actions);view.append(h,topStats(),filters());view.append(countryBrief(),prioritizedTopicOverview(),politicalSignalBoard());
   view.append(headline("Nachrichtenstatistik","Unabhängig von der Prioritätensortierung · nur belegte RSS-Metadaten"));
   if(window.PoliticsCharts)view.append(window.PoliticsCharts.render(visibleNews().filter(a=>!a.stale),{mode:"news"}));
   view.append(headline("Quellenmeldungen","Snapshot · "+(news.last_success_at?time(news.last_success_at):"noch kein Abruf")));
