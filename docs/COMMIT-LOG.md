@@ -3,9 +3,39 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **337**
+Anzahl dokumentierter Commits: **340**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T23:17:42+01:00 · `3f69b79a7eb6`
+
+**Commit:** data(parties): add Ireland electoral authority's dated political-party register index distinct from SIPO party list
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/3f69b79a7eb62ce05a80e9c3f273ba25ebe9a17b)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `config/party-registers.json` |
+
+## 2026-11-10T23:17:31+01:00 · `723b9f71ae72`
+
+**Commit:** feat(parties): add 27 Ireland party names from dated official SIPO 2026 officer list, without claiming current registration
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/723b9f71ae72ea345297c6b81836c3f5b711fbd8)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/parties.json` |
+
+## 2026-11-10T22:12:32Z · `bea74f9f4b4c`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/bea74f9f4b4cc0d0bf409d40726bdb956265702d)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T23:12:24+01:00 · `f6f4589d05a4`
 
