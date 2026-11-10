@@ -3,9 +3,29 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **155**
+Anzahl dokumentierter Commits: **157**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T22:13:27+01:00 · `ee6bfd15a7a8`
+
+**Commit:** feat(ui): load local political party catalog matching engine and update alpha build identity
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/ee6bfd15a7a884a8bb7a5f35fad029f18be87714)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `index.html` |
+
+## 2026-11-10T21:13:01Z · `24342fd1783f`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/24342fd1783f9401aac4ecd08f43ddf6c2529294)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T22:12:52+01:00 · `e67ecf719bc5`
 
