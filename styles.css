@@ -96,3 +96,14 @@
   .chart-svg{min-width:0}
 }
 @media(prefers-reduced-motion:reduce){.item{transition:none}}
+
+
+/* Mobile chart fidelity: never shrink axis labels into illegibility. */
+.chart-mobile-list{display:none;gap:11px}
+.chart-mobile-row{display:grid;gap:5px;padding:5px 0}
+.chart-mobile-line{display:flex;justify-content:space-between;gap:10px;font-size:12px;color:#dcecf4;align-items:baseline}
+.chart-mobile-line span{max-width:84%;overflow-wrap:anywhere}.chart-mobile-line strong{color:#a6ffec;font-variant-numeric:tabular-nums}
+.chart-mobile-track{width:100%;height:9px;background:#28475b;border-radius:99px;overflow:hidden}
+.chart-mobile-fill{height:100%;background:linear-gradient(90deg,#28b9a7,#9effe9);border-radius:99px}
+.chart-mobile-fill.alternate{background:linear-gradient(90deg,#6a7fcf,#adb8ff)}
+@media(max-width:700px){.chart-desktop{display:none!important}.chart-mobile-list{display:grid!important}}
