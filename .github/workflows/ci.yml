@@ -18,13 +18,38 @@ jobs:
         with:
           python-version: "3.12"
       - name: JavaScript syntax
-        run: node --check app.js
+        run: |
+          node --check app.js
+          node --check charts.js
+          node --check maps.js
       - name: JSON and country registry
         run: |
           python -m json.tool config/sources.json > /dev/null
           python -m json.tool data/news.json > /dev/null
           python -m json.tool manifest.webmanifest > /dev/null
           node -e "const fs=require('fs'); const c=fs.readFileSync('app.js','utf8').match(/const ISO = \"([A-Z ]+)\"\\.split/); if(!c) process.exit(2);const a=c[1].split(' ');if(a.length!==195 || new Set(a).size!==195 || !a.includes('DE')|| !a.includes('VA')|| !a.includes('PS'))process.exit(3);console.log('Country registry: 195 unique codes')"
+      - name: GeoJSON source geometry checks
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          world=json.loads(Path("data/geo/world-110m.geojson").read_text())
+          germany=json.loads(Path("data/geo/germany-states.geojson").read_text())
+          assert world["type"] == "FeatureCollection" and len(world["features"]) == 177
+          assert germany["type"] == "FeatureCollection" and len(germany["features"]) == 16
+          names=[f["properties"]["name"] for f in germany["features"]]
+          assert len(set(names))==16 and "Schleswig-Holstein" in names
+          assert all(f["geometry"]["type"] in ("Polygon","MultiPolygon") for f in world["features"]+germany["features"])
+          print("Natural Earth geometry: 177 world / 16 German states")
+          PY
+      - name: Chart source-count unit test
+        run: |
+          node - <<'NODE'
+          global.window={};require("./charts.js");const c=window.PoliticsCharts;
+          const rows=[{source_name:"Amtlich",published_at:"2026-11-10T15:00:00Z"},{source_name:"Amtlich",published_at:"2026-11-10T17:00:00Z"},{source_name:"Medien",published_at:"2026-11-09T15:00:00Z"}];
+          if(c.sourceCounts(rows)[0][1]!==2||c.days(rows).length!==2)process.exit(1);
+          console.log("RSS-chart computations verified");
+          NODE
       - name: Python tests
         run: python -m unittest discover -s tests -v
       - name: Check static critical files
@@ -32,5 +57,12 @@ jobs:
           test -s index.html
           test -s styles.css
           test -s app.js
+          test -s maps.js
+          test -s charts.js
+          test -s docs/MAPS.md
+          test -s docs/STATUS.md
+          test -s CHANGELOG.md
+          grep -q 'assets/splash-orbit.svg' styles.css
+          grep -q 'assets/icon.svg' index.html
           test -s docs/COMPLIANCE.md
           grep -q "Content-Security-Policy" index.html
