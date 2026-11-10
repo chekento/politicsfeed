@@ -3,9 +3,40 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **309**
+Anzahl dokumentierter Commits: **312**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T23:06:16+01:00 · `11aba6c3656a`
+
+**Commit:** feat(sources): add two official New Zealand Crown RSS feeds with attribution rights; stage RNZ politics for licensing review
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/11aba6c3656aaf6123997ec670b1df8e6c7c7239)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `config/sources.json` |
+
+## 2026-11-10T22:05:35Z · `6eae15a99a32`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/6eae15a99a3246fda02e90a62b872d9f5a2a8f21)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-10T22:05:17Z · `c39557a53d6c`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/c39557a53d6c3df9c857c65cac181866b45a3aa6)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T22:05:10Z · `2253e8b93387`
 
