@@ -1,12 +1,25 @@
 # PoliticsFeed — Global Political Intelligence
 
-**Current private release: v0.1.6-alpha (2026-11-10)**
+**Current private release: v0.1.7-alpha (2026-11-10)**
 
-[YouTube-/Wikipedia-Quellen](docs/MEDIA.md) · [Globaler Parteienkatalog](docs/PARTIES.md) · [195-Länder-Erfassungsstand](docs/PARTY-COVERAGE.md) · [Nachrichten-Geografie & Quellengruppen](docs/SIGNALS.md) · [Erklärbare News-/Wahlanalytik](docs/ANALYTICS.md) · [Fortschritt & TODO mit Prozenten](docs/STATUS.md) · [Versions-Changelog](CHANGELOG.md) · [Vollständiges Commit-Protokoll](docs/COMMIT-LOG.md) · [Offene Karten-/Geodatenlizenzen](docs/MAPS.md) · [Rechtliche Freigabeliste](docs/COMPLIANCE.md) · [Roadmap](docs/ROADMAP.md)
+[Quellenzuverlässigkeit](docs/RELIABILITY.md) · [YouTube-/Wikipedia-Quellen](docs/MEDIA.md) · [Globaler Parteienkatalog](docs/PARTIES.md) · [195-Länder-Erfassungsstand](docs/PARTY-COVERAGE.md) · [Nachrichten-Geografie & Quellengruppen](docs/SIGNALS.md) · [Erklärbare News-/Wahlanalytik](docs/ANALYTICS.md) · [Fortschritt & TODO mit Prozenten](docs/STATUS.md) · [Versions-Changelog](CHANGELOG.md) · [Vollständiges Commit-Protokoll](docs/COMMIT-LOG.md) · [Offene Karten-/Geodatenlizenzen](docs/MAPS.md) · [Rechtliche Freigabeliste](docs/COMPLIANCE.md) · [Roadmap](docs/ROADMAP.md)
 
 ![PoliticsFeed App-Icon](assets/icon.svg)
 
 **Die GitHub-Startseite enthält dauerhaft die Links zu allen Versionen und jedem dokumentierten Änderungs-Commit.** Der genaue technische Änderungsverlauf wird nach Code-Pushes automatisch erzeugt. Die Versionshinweise werden für jedes Release zusätzlich im CHANGELOG.md geführt.
+
+### v0.1.7 New Zealand party coverage, political feeds and operational reliability
+
+- **79 Party-Kandidaten aus 4 Ländern**: DE 32, CA 14, AU 16 und NZ 17 aus der amtlichen neuseeländischen 2026-Wahlparteienliste vom 9. Oktober. Der datierte Wahlstand ist kein Beleg dauerhaft aktueller Parteiregistrierung; 191 Länder ohne importierten Parteibestand.
+- **7 amtliche Parteienregister-Einstiege**: jetzt einschließlich Elections New Zealand.
+- **51 RSS-Quellen, 37 eingeschaltet**: zwei offizielle NZ-Beihive-Regierungsfeeds neu, RNZ-Politikfeeds als Rechteprüfungskandidat deaktiviert; zuletzt 34/37 erfolgreich, SH-Feeds und UN News fehlerhaft.
+- **Neue langfristige technische Quellenhistorie**: maximale Aufbewahrung 180 Tage tatsächlicher Beobachtungen, tägliche Erfolgs- und Fehlermessungen je Feed, technische Fehlerserien, Wiederholungsversuche und ein mobiles Balkendiagramm. Es werden keine vergangenen 180 Tage erfunden.
+- **Amtliche SH-RSS-Linkpräzisierung**, die bislang aber noch nicht zur Erreichbarkeit geführt hat.
+- **Qualitätssicherung**: Python-Tests für Quellenausfälle und Historie; Browser-/Mobile-Checks des neuen Source-Health-Dashboards.
+
+**Nicht vorhanden:** globale aktuelle Parteienvollständigkeit, amtliche nationale/kommunale Wahldaten, dauerhafte Produktionsgarantie oder rechtliche Freigabe.
+
+[Technische Zuverlässigkeit](docs/RELIABILITY.md) · [195-Länder-Erfassung](docs/PARTY-COVERAGE.md) · [Versionsverlauf](CHANGELOG.md)
 
 ### v0.1.6 international country registry & multilingual evidence
 
