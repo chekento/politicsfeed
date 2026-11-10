@@ -158,3 +158,21 @@
 .party-watch .inline-form{margin:10px 0 14px}
 @media(max-width:1100px){.party-catalog{grid-template-columns:1fr}}
 @media(max-width:520px){.party-entry{padding:14px}.party-entry-head h3{font-size:15px}.party-entry-head .badge{font-size:9px}}
+
+
+/* v0.1.5-alpha: source-safe external party media and encyclopaedia research */
+.party-media{margin:14px 0 4px;border:1px solid #365a69;border-radius:12px;background:linear-gradient(135deg,#0b2939,#0d2233);padding:12px}
+.party-media summary{font-weight:700;color:#a6ffec;cursor:pointer;font-size:12px;list-style-position:inside;padding:2px 0}
+.party-media summary:hover,.party-media summary:focus-visible{color:#e1fff7}
+.party-media[open]{padding:14px}
+.party-media-links{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:13px 0 15px}
+.party-media h4{margin:10px 0;color:#e9fdf9;font-weight:700;font-size:12px}
+.party-media-controls{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}
+.party-media-controls input{grid-column:1/-1}
+.party-media-controls .field{width:100%;min-width:0}
+.party-media-links .btn{max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.party-media .btn.primary{display:inline-flex}
+.party-media .media-note{font-size:10px;color:#9ebdcb;line-height:1.5}
+.party-media .media-query{margin:6px 0 12px;font-size:11px;line-height:1.6;color:#a5cddd;overflow-wrap:anywhere}
+.party-media .media-privacy{color:#8caebb;font-size:10px;margin:14px 0 0;line-height:1.55}
+@media(max-width:520px){.party-media-controls{grid-template-columns:1fr}.party-media-controls input{grid-column:1}.party-media{padding:10px}.party-media[open]{padding:12px}}
