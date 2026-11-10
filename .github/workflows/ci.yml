@@ -27,6 +27,7 @@ jobs:
           node --check maps.js
           node --check parties.js
           node --check media.js
+          node --check youtube-shortcuts.js
           node --check ranking.js
       - name: Regenerate derived party-coverage data for deterministic validation
         run: python scripts/party_catalog.py report
@@ -86,6 +87,8 @@ jobs:
           assert 0 <= coverage['reviewed_party_entries'] <= coverage['candidate_party_entries']
           assert len({p['party_id'] for p in plan['plans']}) == len(reg['parties'])
           PY
+      - name: Editable user YouTube shortcut regression tests
+        run: node tests/test_youtube_shortcuts.cjs
       - name: Wikipedia article links and YouTube modular search integrity
         run: node tests/test_media.cjs
       - name: Verify international Wikipedia links and registry directory
@@ -111,6 +114,8 @@ jobs:
           test -s charts.js
           test -s parties.js
           test -s media.js
+          test -s youtube-shortcuts.js
+          test -s tests/test_youtube_shortcuts.cjs
           test -s ranking.js
           test -s tests/test_ranking.cjs
           test -s data/wikipedia-links.json
