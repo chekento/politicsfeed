@@ -112,7 +112,7 @@ function filters(){
 }
 function articleItem(a){
   const box=E("article","item");const body=E("div");const topline=E("div","pill-row");
-  append(topline,badge(a.type==="official"?"Institution":"Journalismus",a.type==="official"?"":"muted"),badge(a.region==="GLOBAL"?"International":a.region==="SH"?"Schleswig-Holstein":a.country==="DE"&&a.region!=="DE"?a.region:countryName(a.country)));if(a.stale)topline.append(badge("ALT · Quelle nicht erreichbar","warn"));
+  append(topline,badge(a.type==="official"?"Institution":"Journalismus",a.type==="official"?"":"muted"),badge("Quellengebiet: "+(a.region==="GLOBAL"?"International":a.region==="SH"?"Schleswig-Holstein":a.country==="DE"&&a.region!=="DE"?a.region:countryName(a.country))));if(a.stale)topline.append(badge("ALT · Quelle nicht erreichbar","warn"));
   const title=E("h3");title.append(A(a.title,a.url,""));const meta=E("div","meta");append(meta,E("span","",a.source_name),E("span","","·"),E("span","",time(a.published_at)));
   append(body,topline,title,meta);append(box,body,A("↗",a.url,"arrow-link"));return box;
 }
@@ -132,9 +132,52 @@ function countryBrief(){
   panel.append(info(state.country==="ALL"?"Globale Feeds sind nicht einzelnen Ländern zugeordnet; Quellenmix ist keine vollständige Länderverteilung.":"Nur direkt diesem Land/Region registrierte Quellen. Grenzüberschreitende Global-Feeds werden NICHT fälschlich als nationale Berichterstattung gezählt. Fehlen Daten, ist die Abdeckung unvollständig."));
   return panel;
 }
+
+function politicalSignalBoard(){
+  const visible=visibleNews().filter(a=>!a.stale);
+  const eligible=new Map(visible.map(a=>[a.id,a]));
+  const locations=new Map();
+  for(const item of visible){
+    for(const mention of Array.isArray(item.geo_mentions)?item.geo_mentions:[]){
+      const prior=locations.get(mention.id)||{id:mention.id,name:mention.name,level:mention.level,count:0};
+      prior.count++;locations.set(mention.id,prior);
+    }
+  }
+  const groups=(Array.isArray(news.headline_groups)?news.headline_groups:[])
+    .map(group=>({...group,articles:group.article_ids.map(id=>eligible.get(id)).filter(Boolean)}))
+    .filter(group=>group.articles.length>=2&&new Set(group.articles.map(x=>x.source_id)).size>=2)
+    .sort((a,b)=>b.articles.length-a.articles.length).slice(0,4);
+  const panel=E("section","signals-panel");
+  append(panel,E("div","eyebrow","RESEARCH SIGNALS · KEINE EREIGNISBESTÄTIGUNG"),E("h2","","Schlagzeilen verknüpfen – transparent"));
+  panel.append(info("Die App sucht exakte Ortsnamen in Überschriften und sehr ähnliche Titel unterschiedlicher Quellen. Das beweist weder den Ort des Geschehens noch, dass beide Meldungen dasselbe Ereignis beschreiben."));
+  const layout=E("div","signals-layout");
+  const places=E("div","signals-column");
+  places.append(E("h3","","Ortsnamen in Überschriften"));
+  const ranked=[...locations.values()].sort((a,b)=>b.count-a.count||a.name.localeCompare(b.name,"de")).slice(0,6);
+  if(!ranked.length)places.append(E("p","note","Keine direkten Ortsnamen aus dem vorläufigen Pilot-Wörterbuch gefunden. Andere Regionen und Sprachen folgen."));
+  else for(const location of ranked){
+    const row=E("div","signal-row");
+    append(row,E("span","",location.name),E("strong","",location.count+" Titel"));
+    places.append(row);
+  }
+  places.append(E("p","signal-caution","Ortsnamen sind nur wörtliche Erwähnungen im Titel. Keine automatisch ermittelte Ereignisgeografie."));
+  const matches=E("div","signals-column");
+  matches.append(E("h3","","Ähnliche Berichte verschiedener Quellen"));
+  if(!groups.length)matches.append(E("p","note","Keine ausreichend ähnlichen, datierten Schlagzeilen von mindestens zwei verschiedenen Feeds. Keine Gruppen zu erfinden ist beabsichtigt."));
+  else for(const group of groups){
+    const card=E("article","signal-cluster");
+    append(card,E("div","signal-count",group.articles.length+" sehr ähnliche Titel · Heuristik"));
+    for(const article of group.articles.slice(0,3))card.append(A(article.source_name+" · "+article.title,article.url,"signal-story"));
+    if(group.articles.length>3)card.append(E("p","note","+"+(group.articles.length-3)+" weitere Titel in dieser Gruppe"));
+    matches.append(card);
+  }
+  layout.append(places,matches);panel.append(layout);
+  return panel;
+}
+
 function newsroom(){
   const h=hero("GLOBAL NEWS INTELLIGENCE","PoliticsFeed · Newsroom","Politische Schlagzeilen aus kuratierten, öffentlich angebotenen RSS-Feeds. Quellen und Abrufzeiten bleiben sichtbar. Keine Artikelvolltexte, keine synthetischen Nachrichten und keine vermeintlichen Live-Wahlergebnisse.");
-  const actions=E("div","hero-actions");append(actions,B("Wahl-Nachrichtenradar",()=>changeView("elections"),"btn primary"),B("Länderkarte",()=>changeView("world"),"btn outline"),B("Quellenstatus",()=>changeView("sources"),"btn outline"));h.append(actions);view.append(h,topStats(),filters());view.append(countryBrief());
+  const actions=E("div","hero-actions");append(actions,B("Wahl-Nachrichtenradar",()=>changeView("elections"),"btn primary"),B("Länderkarte",()=>changeView("world"),"btn outline"),B("Quellenstatus",()=>changeView("sources"),"btn outline"));h.append(actions);view.append(h,topStats(),filters());view.append(countryBrief(),politicalSignalBoard());
   view.append(headline("Nachrichtenstatistik","Nur belegte RSS-Metadaten · keine Wahlwerte"));
   if(window.PoliticsCharts)view.append(window.PoliticsCharts.render(visibleNews().filter(a=>!a.stale),{mode:"news"}));
   view.append(headline("Quellenmeldungen","Snapshot · "+(news.last_success_at?time(news.last_success_at):"noch kein Abruf")));
@@ -181,6 +224,8 @@ function germany(){
   const right=E("div","panel");append(right,E("h3","","Amtliche lokale Informationspunkte"),info("Offizielle externe Anlaufstellen; diese Seiten werden nicht automatisiert geparst."));
   for(const s of OFFICIAL.slice(2)){const row=E("div","list-row");append(row,A(s.title,s.url),badge("Amtlich"));right.append(row)}
   append(split,left,right);view.append(split);
+  view.append(headline("Ortsnamen und mögliche Zusammenhänge","Nur belegte Titel, keine gesicherten Ereignisorte"));
+  view.append(politicalSignalBoard());
   view.append(headline("Kommunalpolitik recherchieren"));
   view.append(createResearch("site:ahrensburg.de Stadtverordnetenversammlung Sitzungen Beschlüsse"));
 }
