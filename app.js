@@ -1,5 +1,5 @@
 "use strict";
-/* PoliticsFeed v0.1.4-alpha: no telemetry, remote scripts, AI output or direct publisher fetches. */
+/* PoliticsFeed v0.1.5-alpha: no telemetry, remote scripts, AI output or direct publisher fetches. */
 const ISO = "AD AE AF AG AL AM AO AR AT AU AZ BA BB BD BE BF BG BH BI BJ BN BO BR BS BT BW BY BZ CA CD CF CG CH CI CL CM CN CO CR CU CV CY CZ DE DJ DK DM DO DZ EC EE EG ER ES ET FI FJ FM FR GA GB GD GE GH GM GN GQ GR GT GW GY HN HR HT HU ID IE IL IN IQ IR IS IT JM JO JP KE KG KH KI KM KN KP KR KW KZ LA LB LC LI LK LR LS LT LU LV LY MA MC MD ME MG MH MK ML MM MN MR MT MU MV MW MX MY MZ NA NE NG NI NL NO NP NR NZ OM PA PE PG PH PK PL PS PT PW PY QA RO RS RU RW SA SB SC SD SE SG SI SK SL SM SN SO SR SS ST SV SY SZ TD TG TH TJ TL TM TN TO TR TT TV TZ UA UG US UY UZ VA VC VE VN VU WS YE ZA ZM ZW".split(" ");
 const REGIONS = [
   ["DE","Bundespolitik","Deutschland"],
@@ -20,6 +20,8 @@ function countryName(code){try{return COUNTRY_NAMES.of(code) || code}catch{retur
 let news={schema:1,status:"not_yet_fetched",articles:[],sources:[],errors:[],last_success_at:null,checked_at:null};
 let catalog={sources:[]};
 let partyRegistry={parties:[]};
+let mediaSearch={terms:[],time_scopes:[]};
+let wikipediaLinks={direct_article_links:[]};
 let partyCoverage={countries_in_scope:195,countries_with_candidate_entries:0,candidate_party_entries:0,reviewed_party_entries:0,country_rows:[]};
 const state={view:"news",country:"ALL",region:"DE",land:"Schleswig-Holstein",search:"",sourceType:"all",disabledSources:new Set(),watch:[],countryWatch:[],persist:false,worldSearch:"",partySearch:"",partyCountry:"DE",partyFocus:null};
 const view=document.getElementById("view");
@@ -265,6 +267,53 @@ function elections(){
   view.append(links);
   view.append(createResearch("Bundeswahlleiterin Landtagswahl Schleswig-Holstein Wahltermin Ergebnis"));
 }
+
+function partyMediaResearch(party){
+  const panel=E("details","party-media");
+  panel.append(E("summary","","YouTube-Suche & Wikipedia"));
+  const wiki=window.PoliticsMedia?.wikiArticle(party,wikipediaLinks);
+  const links=E("div","party-media-links");
+  if(wiki){
+    links.append(A("Wikipedia-Artikel: "+wiki.article_title+" ↗",wiki.url,"btn small"));
+    links.append(E("span","media-note","Artikellink zuletzt geprüft: "+wiki.verified_on+" · kein amtlicher Statusnachweis"));
+  }else{
+    links.append(A("Wikipedia-Suche (kein Artikel bestätigt) ↗",
+      window.PoliticsMedia?.wikiSearch(party,party.country==="DE"?"de":"en")||
+      "https://de.wikipedia.org/w/index.php?search="+encodeURIComponent(party.official_name),
+      "btn small"));
+    links.append(E("span","media-note","Noch kein direkt verifizierter Artikel im eigenen Linkregister. Das bedeutet nicht, dass keiner existiert."));
+  }
+  panel.append(links);
+  const title=E("h4","","Modulare YouTube-Recherche");
+  panel.append(title);
+  const controls=E("div","party-media-controls");
+  const topic=E("select","field"),period=E("select","field");
+  topic.setAttribute("aria-label","YouTube-Suchthema für "+party.short_name);
+  period.setAttribute("aria-label","Zeitraum der YouTube-Suche für "+party.short_name);
+  for(const option of mediaSearch.terms||[])topic.append(new Option(option.label,option.id));
+  for(const option of mediaSearch.time_scopes||[])period.append(new Option(option.label,option.id));
+  const extra=E("input","field");extra.type="search";extra.maxLength=70;
+  extra.placeholder="Optional: Stichwort, Ort oder Person …";
+  extra.setAttribute("aria-label","Zusätzliches YouTube-Suchwort für "+party.short_name);
+  const preview=E("p","media-query");
+  const youtube=A("YouTube-Suche öffnen ↗","https://www.youtube.com/results","btn primary small");
+  const update=()=>{
+    const t=mediaSearch.terms.find(x=>x.id===topic.value)||mediaSearch.terms[0];
+    const d=mediaSearch.time_scopes.find(x=>x.id===period.value)||mediaSearch.time_scopes[0];
+    if(!window.PoliticsMedia||!t||!d){youtube.removeAttribute("href");preview.textContent="Suchvorlagen konnten nicht geladen werden.";return}
+    const url=window.PoliticsMedia.youtubeSearch(party,t,d,extra.value);
+    const q=window.PoliticsMedia.youtubeQuery(party,t,d,extra.value);
+    youtube.href=url;preview.textContent="Suchbegriffe: "+q;
+  };
+  topic.addEventListener("change",update);
+  period.addEventListener("change",update);
+  extra.addEventListener("input",update);
+  append(controls,topic,period,extra);panel.append(controls,preview,youtube);
+  panel.append(E("p","media-privacy","Es werden nur Suchlinks erzeugt – keine YouTube-Videos, Kanäle oder Treffer vorab bestätigt. Erst beim Öffnen gelten die Datenschutzbedingungen der externen Plattform."));
+  update();
+  return panel;
+}
+
 function parties(){
   view.append(hero("PARTY INTELLIGENCE · OPEN WORLD REGISTRY","Partei-Universum & Quellenkompass","Historisch erweiterbarer Parteienkatalog für 195 Länder. Einträge werden nur mit belegbarer Quelle angezeigt; Namen in Schlagzeilen sind keine Aussage über rechtlichen Parteistatus oder politische Unterstützung."));
   const stats=E("div","stats");
@@ -305,7 +354,7 @@ function parties(){
   const query=state.partySearch.toLocaleLowerCase("de");
   const relevant=partyRegistry.parties.filter(p=>(state.partyCountry==="ALL"||p.country===state.partyCountry)
       &&(!query||[p.official_name,p.short_name,...p.aliases].some(v=>String(v||"").toLocaleLowerCase("de").includes(query))));
-  view.append(headline("Belegte Parteinamen",relevant.length+" Datensatz/Datensätze · keine Parteipräferenzwertung"));
+  view.append(headline("Belegte Parteinamen",relevant.length+" Datensatz/Datensätze · "+wikipediaLinks.direct_article_links.length+" verifizierte Wikipedia-Artikellinks"));
   const records=E("div","party-catalog");
   if(!relevant.length)records.append(E("div","empty","Für diese Kombination liegen noch keine Parteieinträge vor. Bitte den Quellenaufbau später ergänzen; dies ist kein Beleg für Parteilosigkeit."));
   for(const party of relevant.slice(0,70)){
@@ -325,6 +374,7 @@ function parties(){
     actions.append(A("Offizielle Social-Kanäle suchen ↗",searchUrl(window.PoliticsParties?window.PoliticsParties.query(party,"social"):party.official_name+" offizielle Social-Kanäle"),"btn small"));
     actions.append(B("RSS-Titel prüfen",()=>{state.partyFocus=state.partyFocus===party.id?null:party.id;render()},"btn small"));
     box.append(actions);
+    box.append(partyMediaResearch(party));
     box.append(E("p","party-meta","Social-Kanäle: nicht verifiziert · Quelle geprüft am "+party.source.accessed_on+" · Nächste Katalogprüfung: "+(party.review?.next_check_on||"offen")));
     if(state.partyFocus===party.id){
       const matched=(window.PoliticsParties?news.articles.filter(a=>!a.stale&&allowedSource(a.source_id)&&window.PoliticsParties.find(a.title,partyRegistry.parties).some(hit=>hit.id===party.id)):[]);
@@ -406,6 +456,16 @@ async function boot(){
     partyRegistry=await responses[0].json();partyCoverage=await responses[1].json();
     if(!Array.isArray(partyRegistry.parties)||!Array.isArray(partyCoverage.country_rows))throw Error("Ungültige Katalogdaten");
   }catch(err){console.warn("PoliticsFeed party coverage not loaded:",err);}
+  try{
+    const responses=await Promise.all([
+      fetch("config/media-search.json",{cache:"no-store"}),
+      fetch("data/wikipedia-links.json",{cache:"no-store"})
+    ]);
+    if(responses.some(r=>!r.ok))throw Error("Externe Rechercheinträge nicht erreichbar");
+    mediaSearch=await responses[0].json();wikipediaLinks=await responses[1].json();
+    if(!Array.isArray(mediaSearch.terms)||!Array.isArray(mediaSearch.time_scopes)||
+       !Array.isArray(wikipediaLinks.direct_article_links))throw Error("Ungültige Medienverknüpfungsdaten");
+  }catch(err){console.warn("PoliticsFeed media research config not loaded:",err);}
   const hash=location.hash.replace("#","");
   if(["world","germany","elections","parties","sources","settings"].includes(hash))state.view=hash;
   changeView(state.view);
