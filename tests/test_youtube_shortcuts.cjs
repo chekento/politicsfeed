@@ -14,6 +14,17 @@ assert(!S.youtubeUrl(" "));
 assert.equal(S.normalize(null).length,3);
 assert.equal(S.normalize([]).length,0,"Deliberate empty list must remain empty");
 assert.equal(S.defaults()[0].label, "Politik-News aktuell","Defaults must not mutate");
+assert.equal(sample[2].label,"KI & Arbeitsmarkt Deutschland");
+assert.equal(sample[2].query,"Künstliche Intelligenz KI Arbeitsmarkt Deutschland Jobs Beschäftigung Auswirkungen");
+assert.equal(new URL(S.youtubeUrl(sample[2].query)).searchParams.get("search_query"),sample[2].query);
+const legacy={id:"sample-local",label:"Stormarn: Kreispolitik",query:"Kreistag Stormarn Haushalt Sitzung Beschlüsse",scope:"Sehr speziell",exampleShare:10};
+const migration=S.normalize([legacy]);
+assert.equal(migration[0].query,sample[2].query,"Only untouched old preset should migrate");
+const customized=S.normalize([{...legacy,label:"Meine Stormarn-Nachrichten"}]);
+assert.equal(customized[0].query,legacy.query,"User-customized query must survive");
+assert.equal(customized[0].exampleShare,null,"User-customized preset must not pretend default ratio");
+assert.equal(S.normalize([{...legacy,query:"Eigene Suche zur Kommunalpolitik"}])[0].query,"Eigene Suche zur Kommunalpolitik");
+
 const added=S.add(sample,"Meine Wahlrecherche","Landtagswahl Schleswig-Holstein Ergebnisse","custom-test-1");
 assert(added.ok);
 assert.equal(added.items.length,4);
