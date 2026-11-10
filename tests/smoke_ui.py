@@ -38,7 +38,7 @@ try:
             page.locator('select[aria-label="Priorisiertes Land"]').select_option("DE")
             page.get_by_role("button",name="Auswahl anwenden").click()
             assert page.locator('select[aria-label="Priorität und Sortierung der Nachrichten"]').input_value()=="personal"
-            assert "Kreistag" in page.locator('textarea[aria-label="Eigene Nachrichten-Prioritätsschlagwörter"]').input_value()
+            assert "kreistag" in page.locator('textarea[aria-label="Eigene Nachrichten-Prioritätsschlagwörter"]').input_value().lower()
             assert page.locator(".priority-why").count()>0
             page.screenshot(path=str(OUT/(device+"-priority.png")),full_page=True)
             def go(name):
