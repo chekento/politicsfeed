@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "version": "0.1.7-alpha",
+  "version": "0.1.8-alpha",
   "generated_on": "2026-11-10",
-  "scope": "Country-specific evidence-labeled candidate catalog: DE party documents, CA federal registrations, AU federal and select branches, NZ 2026 election-party list. No global completeness or current-status guarantee.",
+  "scope": "Historical evidence-labeled party-name candidates in DE, CA, AU, NZ and IE. Ireland 27 name snapshot from the 2026 SIPO officer list, not a current legal party register. Global and subnational coverage incomplete.",
   "source_policy": "Party entries remain unverified until checked against country-specific legal authority; public title-only facts with primary source. Social handles MUST be sourced before addition.",
   "parties": [
     {
@@ -3150,6 +3150,978 @@
         "last_checked_on": "2026-11-10",
         "next_check_on": "2026-12-10",
         "method": "official_2026_general_election_candidate_and_party_list",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:ie:100-redress-party",
+      "country": "IE",
+      "jurisdiction": "national_or_local_unknown",
+      "official_name": "100% Redress Party",
+      "short_name": "100% Redress Party",
+      "aliases": [
+        "100% Redress Party"
+      ],
+      "search_tags": [
+        {
+          "term": "100% Redress Party",
+          "match_mode": "exact_phrase",
+          "origin": "sipo_appropriate_officers_2026_official_list"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_sipo_political_party_appropriate_officer_list",
+        "url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+        "accessed_on": "2026-11-10",
+        "source_published_on": "2026-06-11",
+        "scope_note": "Political parties named in Standards in Public Office Commission 2026 appropriate officers list; updated 6 July 2026. NOT the electoral authority's current registration/candidacy register. Potential later name/status changes unverified."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-01-10",
+        "method": "sipo_official_appropriate_officer_named_parties_2026",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:ie:aontu",
+      "country": "IE",
+      "jurisdiction": "national_or_local_unknown",
+      "official_name": "Aontú",
+      "short_name": "Aontú",
+      "aliases": [
+        "Aontú"
+      ],
+      "search_tags": [
+        {
+          "term": "Aontú",
+          "match_mode": "exact_phrase",
+          "origin": "sipo_appropriate_officers_2026_official_list"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_sipo_political_party_appropriate_officer_list",
+        "url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+        "accessed_on": "2026-11-10",
+        "source_published_on": "2026-06-11",
+        "scope_note": "Political parties named in Standards in Public Office Commission 2026 appropriate officers list; updated 6 July 2026. NOT the electoral authority's current registration/candidacy register. Potential later name/status changes unverified."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-01-10",
+        "method": "sipo_official_appropriate_officer_named_parties_2026",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:ie:communist-party-of-ireland",
+      "country": "IE",
+      "jurisdiction": "national_or_local_unknown",
+      "official_name": "Communist Party of Ireland",
+      "short_name": "Communist Party of Ireland",
+      "aliases": [
+        "Communist Party of Ireland"
+      ],
+      "search_tags": [
+        {
+          "term": "Communist Party of Ireland",
+          "match_mode": "exact_phrase",
+          "origin": "sipo_appropriate_officers_2026_official_list"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_sipo_political_party_appropriate_officer_list",
+        "url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+        "accessed_on": "2026-11-10",
+        "source_published_on": "2026-06-11",
+        "scope_note": "Political parties named in Standards in Public Office Commission 2026 appropriate officers list; updated 6 July 2026. NOT the electoral authority's current registration/candidacy register. Potential later name/status changes unverified."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-01-10",
+        "method": "sipo_official_appropriate_officer_named_parties_2026",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:ie:liberty-republic",
+      "country": "IE",
+      "jurisdiction": "national_or_local_unknown",
+      "official_name": "Liberty Republic",
+      "short_name": "Liberty Republic",
+      "aliases": [
+        "Liberty Republic"
+      ],
+      "search_tags": [
+        {
+          "term": "Liberty Republic",
+          "match_mode": "exact_phrase",
+          "origin": "sipo_appropriate_officers_2026_official_list"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_sipo_political_party_appropriate_officer_list",
+        "url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+        "accessed_on": "2026-11-10",
+        "source_published_on": "2026-06-11",
+        "scope_note": "Political parties named in Standards in Public Office Commission 2026 appropriate officers list; updated 6 July 2026. NOT the electoral authority's current registration/candidacy register. Potential later name/status changes unverified."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-01-10",
+        "method": "sipo_official_appropriate_officer_named_parties_2026",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:ie:farmers-alliance",
+      "country": "IE",
+      "jurisdiction": "national_or_local_unknown",
+      "official_name": "Farmers Alliance",
+      "short_name": "Farmers Alliance",
+      "aliases": [
+        "Farmers Alliance"
+      ],
+      "search_tags": [
+        {
+          "term": "Farmers Alliance",
+          "match_mode": "exact_phrase",
+          "origin": "sipo_appropriate_officers_2026_official_list"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_sipo_political_party_appropriate_officer_list",
+        "url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+        "accessed_on": "2026-11-10",
+        "source_published_on": "2026-06-11",
+        "scope_note": "Political parties named in Standards in Public Office Commission 2026 appropriate officers list; updated 6 July 2026. NOT the electoral authority's current registration/candidacy register. Potential later name/status changes unverified."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-01-10",
+        "method": "sipo_official_appropriate_officer_named_parties_2026",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:ie:fianna-fail",
+      "country": "IE",
+      "jurisdiction": "national_or_local_unknown",
+      "official_name": "Fianna Fáil",
+      "short_name": "Fianna Fáil",
+      "aliases": [
+        "Fianna Fáil"
+      ],
+      "search_tags": [
+        {
+          "term": "Fianna Fáil",
+          "match_mode": "exact_phrase",
+          "origin": "sipo_appropriate_officers_2026_official_list"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_sipo_political_party_appropriate_officer_list",
+        "url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+        "accessed_on": "2026-11-10",
+        "source_published_on": "2026-06-11",
+        "scope_note": "Political parties named in Standards in Public Office Commission 2026 appropriate officers list; updated 6 July 2026. NOT the electoral authority's current registration/candidacy register. Potential later name/status changes unverified."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-01-10",
+        "method": "sipo_official_appropriate_officer_named_parties_2026",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:ie:fine-gael",
+      "country": "IE",
+      "jurisdiction": "national_or_local_unknown",
+      "official_name": "Fine Gael",
+      "short_name": "Fine Gael",
+      "aliases": [
+        "Fine Gael"
+      ],
+      "search_tags": [
+        {
+          "term": "Fine Gael",
+          "match_mode": "exact_phrase",
+          "origin": "sipo_appropriate_officers_2026_official_list"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_sipo_political_party_appropriate_officer_list",
+        "url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+        "accessed_on": "2026-11-10",
+        "source_published_on": "2026-06-11",
+        "scope_note": "Political parties named in Standards in Public Office Commission 2026 appropriate officers list; updated 6 July 2026. NOT the electoral authority's current registration/candidacy register. Potential later name/status changes unverified."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-01-10",
+        "method": "sipo_official_appropriate_officer_named_parties_2026",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:ie:fis-nua",
+      "country": "IE",
+      "jurisdiction": "national_or_local_unknown",
+      "official_name": "Fís Nua",
+      "short_name": "Fís Nua",
+      "aliases": [
+        "Fís Nua"
+      ],
+      "search_tags": [
+        {
+          "term": "Fís Nua",
+          "match_mode": "exact_phrase",
+          "origin": "sipo_appropriate_officers_2026_official_list"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_sipo_political_party_appropriate_officer_list",
+        "url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+        "accessed_on": "2026-11-10",
+        "source_published_on": "2026-06-11",
+        "scope_note": "Political parties named in Standards in Public Office Commission 2026 appropriate officers list; updated 6 July 2026. NOT the electoral authority's current registration/candidacy register. Potential later name/status changes unverified."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-01-10",
+        "method": "sipo_official_appropriate_officer_named_parties_2026",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:ie:green-party-comhaontas-glas",
+      "country": "IE",
+      "jurisdiction": "national_or_local_unknown",
+      "official_name": "Green Party/Comhaontas Glas",
+      "short_name": "Green Party/Comhaontas Glas",
+      "aliases": [
+        "Green Party/Comhaontas Glas"
+      ],
+      "search_tags": [
+        {
+          "term": "Green Party/Comhaontas Glas",
+          "match_mode": "exact_phrase",
+          "origin": "sipo_appropriate_officers_2026_official_list"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_sipo_political_party_appropriate_officer_list",
+        "url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+        "accessed_on": "2026-11-10",
+        "source_published_on": "2026-06-11",
+        "scope_note": "Political parties named in Standards in Public Office Commission 2026 appropriate officers list; updated 6 July 2026. NOT the electoral authority's current registration/candidacy register. Potential later name/status changes unverified."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-01-10",
+        "method": "sipo_official_appropriate_officer_named_parties_2026",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:ie:human-dignity-alliance",
+      "country": "IE",
+      "jurisdiction": "national_or_local_unknown",
+      "official_name": "Human Dignity Alliance",
+      "short_name": "Human Dignity Alliance",
+      "aliases": [
+        "Human Dignity Alliance"
+      ],
+      "search_tags": [
+        {
+          "term": "Human Dignity Alliance",
+          "match_mode": "exact_phrase",
+          "origin": "sipo_appropriate_officers_2026_official_list"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_sipo_political_party_appropriate_officer_list",
+        "url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+        "accessed_on": "2026-11-10",
+        "source_published_on": "2026-06-11",
+        "scope_note": "Political parties named in Standards in Public Office Commission 2026 appropriate officers list; updated 6 July 2026. NOT the electoral authority's current registration/candidacy register. Potential later name/status changes unverified."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-01-10",
+        "method": "sipo_official_appropriate_officer_named_parties_2026",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:ie:independent-ireland",
+      "country": "IE",
+      "jurisdiction": "national_or_local_unknown",
+      "official_name": "Independent Ireland",
+      "short_name": "Independent Ireland",
+      "aliases": [
+        "Independent Ireland"
+      ],
+      "search_tags": [
+        {
+          "term": "Independent Ireland",
+          "match_mode": "exact_phrase",
+          "origin": "sipo_appropriate_officers_2026_official_list"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_sipo_political_party_appropriate_officer_list",
+        "url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+        "accessed_on": "2026-11-10",
+        "source_published_on": "2026-06-11",
+        "scope_note": "Political parties named in Standards in Public Office Commission 2026 appropriate officers list; updated 6 July 2026. NOT the electoral authority's current registration/candidacy register. Potential later name/status changes unverified."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-01-10",
+        "method": "sipo_official_appropriate_officer_named_parties_2026",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:ie:ireland-first",
+      "country": "IE",
+      "jurisdiction": "national_or_local_unknown",
+      "official_name": "Ireland First",
+      "short_name": "Ireland First",
+      "aliases": [
+        "Ireland First"
+      ],
+      "search_tags": [
+        {
+          "term": "Ireland First",
+          "match_mode": "exact_phrase",
+          "origin": "sipo_appropriate_officers_2026_official_list"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_sipo_political_party_appropriate_officer_list",
+        "url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+        "accessed_on": "2026-11-10",
+        "source_published_on": "2026-06-11",
+        "scope_note": "Political parties named in Standards in Public Office Commission 2026 appropriate officers list; updated 6 July 2026. NOT the electoral authority's current registration/candidacy register. Potential later name/status changes unverified."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-01-10",
+        "method": "sipo_official_appropriate_officer_named_parties_2026",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:ie:irish-freedom-party",
+      "country": "IE",
+      "jurisdiction": "national_or_local_unknown",
+      "official_name": "Irish Freedom Party",
+      "short_name": "Irish Freedom Party",
+      "aliases": [
+        "Irish Freedom Party"
+      ],
+      "search_tags": [
+        {
+          "term": "Irish Freedom Party",
+          "match_mode": "exact_phrase",
+          "origin": "sipo_appropriate_officers_2026_official_list"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_sipo_political_party_appropriate_officer_list",
+        "url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+        "accessed_on": "2026-11-10",
+        "source_published_on": "2026-06-11",
+        "scope_note": "Political parties named in Standards in Public Office Commission 2026 appropriate officers list; updated 6 July 2026. NOT the electoral authority's current registration/candidacy register. Potential later name/status changes unverified."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-01-10",
+        "method": "sipo_official_appropriate_officer_named_parties_2026",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:ie:kerry-independent-alliance",
+      "country": "IE",
+      "jurisdiction": "national_or_local_unknown",
+      "official_name": "Kerry Independent Alliance",
+      "short_name": "Kerry Independent Alliance",
+      "aliases": [
+        "Kerry Independent Alliance"
+      ],
+      "search_tags": [
+        {
+          "term": "Kerry Independent Alliance",
+          "match_mode": "exact_phrase",
+          "origin": "sipo_appropriate_officers_2026_official_list"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_sipo_political_party_appropriate_officer_list",
+        "url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+        "accessed_on": "2026-11-10",
+        "source_published_on": "2026-06-11",
+        "scope_note": "Political parties named in Standards in Public Office Commission 2026 appropriate officers list; updated 6 July 2026. NOT the electoral authority's current registration/candidacy register. Potential later name/status changes unverified."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-01-10",
+        "method": "sipo_official_appropriate_officer_named_parties_2026",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:ie:labour-party",
+      "country": "IE",
+      "jurisdiction": "national_or_local_unknown",
+      "official_name": "Labour Party",
+      "short_name": "Labour Party",
+      "aliases": [
+        "Labour Party"
+      ],
+      "search_tags": [
+        {
+          "term": "Labour Party",
+          "match_mode": "exact_phrase",
+          "origin": "sipo_appropriate_officers_2026_official_list"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_sipo_political_party_appropriate_officer_list",
+        "url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+        "accessed_on": "2026-11-10",
+        "source_published_on": "2026-06-11",
+        "scope_note": "Political parties named in Standards in Public Office Commission 2026 appropriate officers list; updated 6 July 2026. NOT the electoral authority's current registration/candidacy register. Potential later name/status changes unverified."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-01-10",
+        "method": "sipo_official_appropriate_officer_named_parties_2026",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:ie:national-party",
+      "country": "IE",
+      "jurisdiction": "national_or_local_unknown",
+      "official_name": "National Party",
+      "short_name": "National Party",
+      "aliases": [
+        "National Party"
+      ],
+      "search_tags": [
+        {
+          "term": "National Party",
+          "match_mode": "exact_phrase",
+          "origin": "sipo_appropriate_officers_2026_official_list"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_sipo_political_party_appropriate_officer_list",
+        "url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+        "accessed_on": "2026-11-10",
+        "source_published_on": "2026-06-11",
+        "scope_note": "Political parties named in Standards in Public Office Commission 2026 appropriate officers list; updated 6 July 2026. NOT the electoral authority's current registration/candidacy register. Potential later name/status changes unverified."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-01-10",
+        "method": "sipo_official_appropriate_officer_named_parties_2026",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:ie:party-for-animal-welfare",
+      "country": "IE",
+      "jurisdiction": "national_or_local_unknown",
+      "official_name": "Party for Animal Welfare",
+      "short_name": "Party for Animal Welfare",
+      "aliases": [
+        "Party for Animal Welfare"
+      ],
+      "search_tags": [
+        {
+          "term": "Party for Animal Welfare",
+          "match_mode": "exact_phrase",
+          "origin": "sipo_appropriate_officers_2026_official_list"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_sipo_political_party_appropriate_officer_list",
+        "url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+        "accessed_on": "2026-11-10",
+        "source_published_on": "2026-06-11",
+        "scope_note": "Political parties named in Standards in Public Office Commission 2026 appropriate officers list; updated 6 July 2026. NOT the electoral authority's current registration/candidacy register. Potential later name/status changes unverified."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-01-10",
+        "method": "sipo_official_appropriate_officer_named_parties_2026",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:ie:centre-party-of-ireland",
+      "country": "IE",
+      "jurisdiction": "national_or_local_unknown",
+      "official_name": "Centre Party of Ireland",
+      "short_name": "Centre Party of Ireland",
+      "aliases": [
+        "Centre Party of Ireland"
+      ],
+      "search_tags": [
+        {
+          "term": "Centre Party of Ireland",
+          "match_mode": "exact_phrase",
+          "origin": "sipo_appropriate_officers_2026_official_list"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_sipo_political_party_appropriate_officer_list",
+        "url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+        "accessed_on": "2026-11-10",
+        "source_published_on": "2026-06-11",
+        "scope_note": "Political parties named in Standards in Public Office Commission 2026 appropriate officers list; updated 6 July 2026. NOT the electoral authority's current registration/candidacy register. Potential later name/status changes unverified."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-01-10",
+        "method": "sipo_official_appropriate_officer_named_parties_2026",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:ie:right-to-change-party",
+      "country": "IE",
+      "jurisdiction": "national_or_local_unknown",
+      "official_name": "Right to Change Party",
+      "short_name": "Right to Change Party",
+      "aliases": [
+        "Right to Change Party"
+      ],
+      "search_tags": [
+        {
+          "term": "Right to Change Party",
+          "match_mode": "exact_phrase",
+          "origin": "sipo_appropriate_officers_2026_official_list"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_sipo_political_party_appropriate_officer_list",
+        "url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+        "accessed_on": "2026-11-10",
+        "source_published_on": "2026-06-11",
+        "scope_note": "Political parties named in Standards in Public Office Commission 2026 appropriate officers list; updated 6 July 2026. NOT the electoral authority's current registration/candidacy register. Potential later name/status changes unverified."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-01-10",
+        "method": "sipo_official_appropriate_officer_named_parties_2026",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:ie:sinn-fein",
+      "country": "IE",
+      "jurisdiction": "national_or_local_unknown",
+      "official_name": "Sinn Féin",
+      "short_name": "Sinn Féin",
+      "aliases": [
+        "Sinn Féin"
+      ],
+      "search_tags": [
+        {
+          "term": "Sinn Féin",
+          "match_mode": "exact_phrase",
+          "origin": "sipo_appropriate_officers_2026_official_list"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_sipo_political_party_appropriate_officer_list",
+        "url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+        "accessed_on": "2026-11-10",
+        "source_published_on": "2026-06-11",
+        "scope_note": "Political parties named in Standards in Public Office Commission 2026 appropriate officers list; updated 6 July 2026. NOT the electoral authority's current registration/candidacy register. Potential later name/status changes unverified."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-01-10",
+        "method": "sipo_official_appropriate_officer_named_parties_2026",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:ie:social-democrats",
+      "country": "IE",
+      "jurisdiction": "national_or_local_unknown",
+      "official_name": "Social Democrats",
+      "short_name": "Social Democrats",
+      "aliases": [
+        "Social Democrats"
+      ],
+      "search_tags": [
+        {
+          "term": "Social Democrats",
+          "match_mode": "exact_phrase",
+          "origin": "sipo_appropriate_officers_2026_official_list"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_sipo_political_party_appropriate_officer_list",
+        "url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+        "accessed_on": "2026-11-10",
+        "source_published_on": "2026-06-11",
+        "scope_note": "Political parties named in Standards in Public Office Commission 2026 appropriate officers list; updated 6 July 2026. NOT the electoral authority's current registration/candidacy register. Potential later name/status changes unverified."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-01-10",
+        "method": "sipo_official_appropriate_officer_named_parties_2026",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:ie:solidarity-people-before-profit",
+      "country": "IE",
+      "jurisdiction": "national_or_local_unknown",
+      "official_name": "Solidarity - People Before Profit",
+      "short_name": "Solidarity - People Before Profit",
+      "aliases": [
+        "Solidarity - People Before Profit"
+      ],
+      "search_tags": [
+        {
+          "term": "Solidarity - People Before Profit",
+          "match_mode": "exact_phrase",
+          "origin": "sipo_appropriate_officers_2026_official_list"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_sipo_political_party_appropriate_officer_list",
+        "url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+        "accessed_on": "2026-11-10",
+        "source_published_on": "2026-06-11",
+        "scope_note": "Political parties named in Standards in Public Office Commission 2026 appropriate officers list; updated 6 July 2026. NOT the electoral authority's current registration/candidacy register. Potential later name/status changes unverified."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-01-10",
+        "method": "sipo_official_appropriate_officer_named_parties_2026",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:ie:united-people",
+      "country": "IE",
+      "jurisdiction": "national_or_local_unknown",
+      "official_name": "United People",
+      "short_name": "United People",
+      "aliases": [
+        "United People"
+      ],
+      "search_tags": [
+        {
+          "term": "United People",
+          "match_mode": "exact_phrase",
+          "origin": "sipo_appropriate_officers_2026_official_list"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_sipo_political_party_appropriate_officer_list",
+        "url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+        "accessed_on": "2026-11-10",
+        "source_published_on": "2026-06-11",
+        "scope_note": "Political parties named in Standards in Public Office Commission 2026 appropriate officers list; updated 6 July 2026. NOT the electoral authority's current registration/candidacy register. Potential later name/status changes unverified."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-01-10",
+        "method": "sipo_official_appropriate_officer_named_parties_2026",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:ie:workers-and-unemployed-action",
+      "country": "IE",
+      "jurisdiction": "national_or_local_unknown",
+      "official_name": "Workers and Unemployed Action",
+      "short_name": "Workers and Unemployed Action",
+      "aliases": [
+        "Workers and Unemployed Action"
+      ],
+      "search_tags": [
+        {
+          "term": "Workers and Unemployed Action",
+          "match_mode": "exact_phrase",
+          "origin": "sipo_appropriate_officers_2026_official_list"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_sipo_political_party_appropriate_officer_list",
+        "url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+        "accessed_on": "2026-11-10",
+        "source_published_on": "2026-06-11",
+        "scope_note": "Political parties named in Standards in Public Office Commission 2026 appropriate officers list; updated 6 July 2026. NOT the electoral authority's current registration/candidacy register. Potential later name/status changes unverified."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-01-10",
+        "method": "sipo_official_appropriate_officer_named_parties_2026",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:ie:workers-party",
+      "country": "IE",
+      "jurisdiction": "national_or_local_unknown",
+      "official_name": "Workers Party",
+      "short_name": "Workers Party",
+      "aliases": [
+        "Workers Party"
+      ],
+      "search_tags": [
+        {
+          "term": "Workers Party",
+          "match_mode": "exact_phrase",
+          "origin": "sipo_appropriate_officers_2026_official_list"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_sipo_political_party_appropriate_officer_list",
+        "url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+        "accessed_on": "2026-11-10",
+        "source_published_on": "2026-06-11",
+        "scope_note": "Political parties named in Standards in Public Office Commission 2026 appropriate officers list; updated 6 July 2026. NOT the electoral authority's current registration/candidacy register. Potential later name/status changes unverified."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-01-10",
+        "method": "sipo_official_appropriate_officer_named_parties_2026",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:ie:the-irish-people",
+      "country": "IE",
+      "jurisdiction": "national_or_local_unknown",
+      "official_name": "The Irish People",
+      "short_name": "The Irish People",
+      "aliases": [
+        "The Irish People"
+      ],
+      "search_tags": [
+        {
+          "term": "The Irish People",
+          "match_mode": "exact_phrase",
+          "origin": "sipo_appropriate_officers_2026_official_list"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_sipo_political_party_appropriate_officer_list",
+        "url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+        "accessed_on": "2026-11-10",
+        "source_published_on": "2026-06-11",
+        "scope_note": "Political parties named in Standards in Public Office Commission 2026 appropriate officers list; updated 6 July 2026. NOT the electoral authority's current registration/candidacy register. Potential later name/status changes unverified."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-01-10",
+        "method": "sipo_official_appropriate_officer_named_parties_2026",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:ie:rabharta",
+      "country": "IE",
+      "jurisdiction": "national_or_local_unknown",
+      "official_name": "Rabharta",
+      "short_name": "Rabharta",
+      "aliases": [
+        "Rabharta"
+      ],
+      "search_tags": [
+        {
+          "term": "Rabharta",
+          "match_mode": "exact_phrase",
+          "origin": "sipo_appropriate_officers_2026_official_list"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_sipo_political_party_appropriate_officer_list",
+        "url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+        "accessed_on": "2026-11-10",
+        "source_published_on": "2026-06-11",
+        "scope_note": "Political parties named in Standards in Public Office Commission 2026 appropriate officers list; updated 6 July 2026. NOT the electoral authority's current registration/candidacy register. Potential later name/status changes unverified."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-01-10",
+        "method": "sipo_official_appropriate_officer_named_parties_2026",
         "manual_review_required": true
       }
     }
