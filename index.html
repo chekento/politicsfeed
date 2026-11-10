@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#071321">
+  <meta name="description" content="PoliticsFeed: Quellenbasierte politische Recherche. Globale Länderübersicht und Deutschland-Pilot bis Ahrensburg.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <title>PoliticsFeed · Global Political Intelligence</title>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#content">Zum Inhalt springen</a>
+  <div class="app">
+    <aside class="sidebar" aria-label="Hauptnavigation">
+      <a href="#news" class="brand" aria-label="PoliticsFeed Startseite"><span class="brand-symbol">◈</span><span><strong>PoliticsFeed</strong><small>GLOBAL POLITICAL INTELLIGENCE</small></span></a>
+      <div class="nav-caption">WORKSPACE</div>
+      <nav id="nav">
+        <button type="button" data-view="news" class="nav-link active"><span>◉</span> Newsroom</button>
+        <button type="button" data-view="world" class="nav-link"><span>◎</span> World Atlas</button>
+        <button type="button" data-view="germany" class="nav-link"><span>⌖</span> Deutschland Deep</button>
+        <button type="button" data-view="elections" class="nav-link"><span>▥</span> Election Center</button>
+        <button type="button" data-view="parties" class="nav-link"><span>◇</span> Party Research</button>
+        <button type="button" data-view="sources" class="nav-link"><span>☷</span> Source Registry</button>
+        <button type="button" data-view="settings" class="nav-link"><span>⚙</span> Privacy & Settings</button>
+      </nav>
+      <div class="sidebar-bottom"><span class="state-dot"></span> <span>v0.1.0-alpha · SOURCE-FIRST</span><p>Private Entwicklervorschau. Kein amtlicher Wahl-Ergebnisdienst.</p></div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <div class="topbar-left"><button id="menu" class="mobile-menu" aria-label="Menü öffnen" aria-controls="nav" aria-expanded="false">☰</button><span class="breadcrumb">POLITICSFEED <span>/</span> <span id="crumb">NEWSROOM</span></span></div>
+        <div class="topbar-right"><span id="sync" class="sync-pill" role="status">Keine Live-Verbindung</span><span class="build">BUILD 0.1.0</span></div>
+      </header>
+      <main id="content" tabindex="-1">
+        <noscript><p>PoliticsFeed benötigt JavaScript, um lokale JSON-Daten und Einstellungen darzustellen. Nachrichtenquellen können direkt über die Websites von Bundestag, Bundesregierung, Tagesschau und UN News abgerufen werden.</p></noscript>
+        <div id="view" aria-live="polite"><div class="empty">PoliticsFeed wird initialisiert …</div></div>
+      </main>
+      <footer class="footer"><span>PoliticsFeed · Quellen zuerst · Keine Werbung · Kein Tracking</span><span><a href="docs/COMPLIANCE.md" target="_blank" rel="noopener noreferrer">Compliance-Dokument</a> · <a href="https://github.com/chekento/politicsfeed" target="_blank" rel="noopener noreferrer">GitHub</a></span></footer>
+    </div>
+  </div>
+</body>
+</html>
