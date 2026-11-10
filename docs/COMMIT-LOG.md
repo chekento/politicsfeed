@@ -3,9 +3,39 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **41**
+Anzahl dokumentierter Commits: **44**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T21:28:46+01:00 · `cf90d7080e51`
+
+**Commit:** feat(sources): expand federal-state and world RSS catalogue, add EU primary sources and rights-gated NDR/BBC candidates
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/cf90d7080e51986a471f892f82e82d97fe3f0b5b)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `config/sources.json` |
+
+## 2026-11-10T20:28:27Z · `437c1fe84af8`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/437c1fe84af8caa2fa6fe00877d82026c70fb59d)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news.json` |
+
+## 2026-11-10T20:28:00Z · `6ece08b3cee3`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/6ece08b3cee3ed20432e7e318c7d90775989848f)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T21:27:51+01:00 · `0ee34d520f8a`
 
