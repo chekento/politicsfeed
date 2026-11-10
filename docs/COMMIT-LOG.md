@@ -3,9 +3,29 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **176**
+Anzahl dokumentierter Commits: **178**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T22:21:00+01:00 · `b49b788487bb`
+
+**Commit:** docs: formalize long-term global party catalog, source expansion and verified social rights policy
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/b49b788487bbaea57a719f821201443ffa36583f)
+
+| Änderung | Pfad |
+|:--|:--|
+| A | `docs/PARTIES.md` |
+
+## 2026-11-10T21:19:44Z · `0c135fc6f7d4`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/0c135fc6f7d4d998c92c63078a8fc4c91c283796)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T22:19:35+01:00 · `e7a9b009e77d`
 
