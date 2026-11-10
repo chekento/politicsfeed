@@ -1,5 +1,5 @@
 "use strict";
-/* PoliticsFeed v0.1.3-alpha: no telemetry, remote scripts, AI output or direct publisher fetches. */
+/* PoliticsFeed v0.1.4-alpha: no telemetry, remote scripts, AI output or direct publisher fetches. */
 const ISO = "AD AE AF AG AL AM AO AR AT AU AZ BA BB BD BE BF BG BH BI BJ BN BO BR BS BT BW BY BZ CA CD CF CG CH CI CL CM CN CO CR CU CV CY CZ DE DJ DK DM DO DZ EC EE EG ER ES ET FI FJ FM FR GA GB GD GE GH GM GN GQ GR GT GW GY HN HR HT HU ID IE IL IN IQ IR IS IT JM JO JP KE KG KH KI KM KN KP KR KW KZ LA LB LC LI LK LR LS LT LU LV LY MA MC MD ME MG MH MK ML MM MN MR MT MU MV MW MX MY MZ NA NE NG NI NL NO NP NR NZ OM PA PE PG PH PK PL PS PT PW PY QA RO RS RU RW SA SB SC SD SE SG SI SK SL SM SN SO SR SS ST SV SY SZ TD TG TH TJ TL TM TN TO TR TT TV TZ UA UG US UY UZ VA VC VE VN VU WS YE ZA ZM ZW".split(" ");
 const REGIONS = [
   ["DE","Bundespolitik","Deutschland"],
@@ -19,7 +19,9 @@ const COUNTRY_NAMES = new Intl.DisplayNames(["de"],{type:"region"});
 function countryName(code){try{return COUNTRY_NAMES.of(code) || code}catch{return code}}
 let news={schema:1,status:"not_yet_fetched",articles:[],sources:[],errors:[],last_success_at:null,checked_at:null};
 let catalog={sources:[]};
-const state={view:"news",country:"ALL",region:"DE",land:"Schleswig-Holstein",search:"",sourceType:"all",disabledSources:new Set(),watch:[],countryWatch:[],persist:false,worldSearch:""};
+let partyRegistry={parties:[]};
+let partyCoverage={countries_in_scope:195,countries_with_candidate_entries:0,candidate_party_entries:0,reviewed_party_entries:0,country_rows:[]};
+const state={view:"news",country:"ALL",region:"DE",land:"Schleswig-Holstein",search:"",sourceType:"all",disabledSources:new Set(),watch:[],countryWatch:[],persist:false,worldSearch:"",partySearch:"",partyCountry:"DE",partyFocus:null};
 const view=document.getElementById("view");
 const nav=document.getElementById("nav");
 const sync=document.getElementById("sync");
@@ -113,6 +115,10 @@ function filters(){
 function articleItem(a){
   const box=E("article","item");const body=E("div");const topline=E("div","pill-row");
   append(topline,badge(a.type==="official"?"Institution":"Journalismus",a.type==="official"?"":"muted"),badge("Quellengebiet: "+(a.region==="GLOBAL"?"International":a.region==="SH"?"Schleswig-Holstein":a.country==="DE"&&a.region!=="DE"?a.region:countryName(a.country))));if(a.stale)topline.append(badge("ALT · Quelle nicht erreichbar","warn"));
+  if(window.PoliticsParties&&partyRegistry.parties.length){
+    const mentions=window.PoliticsParties.find(a.title,partyRegistry.parties,{limit:2});
+    for(const m of mentions)topline.append(badge("Parteienname: "+m.name.slice(0,36),"muted"));
+  }
   const title=E("h3");title.append(A(a.title,a.url,""));const meta=E("div","meta");append(meta,E("span","",a.source_name),E("span","","·"),E("span","",time(a.published_at)));
   append(body,topline,title,meta);append(box,body,A("↗",a.url,"arrow-link"));return box;
 }
@@ -260,19 +266,89 @@ function elections(){
   view.append(createResearch("Bundeswahlleiterin Landtagswahl Schleswig-Holstein Wahltermin Ergebnis"));
 }
 function parties(){
-  view.append(hero("PARTY RESEARCH","Partei-Universum · Arbeitsliste","Beobachte Parteien als manuelle Recherchebegriffe. Ein vollständiges, staatenübergreifend verifiziertes Parteienregister ist noch nicht integriert. Diese Ansicht trifft keine politische Bewertung."));
-  const h=E("div","split"),left=E("div","panel"),right=E("div","panel");
-  append(left,E("h3","","Persönliche Parteiliste"),info("Parteibezeichnungen werden in dieser Sitzung nur im Browser gespeichert. Dauerhafte lokale Speicherung ist standardmäßig deaktiviert; es findet keine politische Profilbildung statt."));
-  const form=E("form","inline-form");const input=E("input","field");input.type="text";input.maxLength=90;input.placeholder="Parteiname für Recherche …";input.setAttribute("aria-label","Parteiname");
-  const button=E("button","btn primary","Hinzufügen");button.type="submit";
-  form.addEventListener("submit",ev=>{ev.preventDefault();const name=input.value.trim();if(name && !state.watch.some(v=>v.toLocaleLowerCase("de")===name.toLocaleLowerCase("de"))&&state.watch.length<30){state.watch.push(name);persist();render()}});
-  append(form,input,button);left.append(form);
-  if(!state.watch.length)left.append(E("div","empty","Noch keine Parteien zur Recherche vorgemerkt."));
-  else for(const name of state.watch){const row=E("div","list-row");append(row,E("span","",name),A("Recherchieren ↗",searchUrl(name+" Partei Wahlprogramm Parlament"),"external"),B("Entfernen",()=>{state.watch=state.watch.filter(v=>v!==name);persist();render()},"btn small"));left.append(row)}
-  append(right,E("h3","","Datenqualität zuerst"),info("Nationale, regionale und kommunale Wählervereinigungen müssen in der späteren Datenbank jeweils separat erfasst werden. Das Verzeichnis braucht amtliche Quelle, Registrierungsstatus, Zeitbezug und geografische Zuständigkeit."));
-  right.append(sectionCards([{title:"Offizielle Verzeichnisse",desc:"Primärregister der zuständigen Wahlbehörde.",tag:"GEPLANT"}]));
-  append(h,left,right);view.append(h);
-  view.append(headline("Parteien überprüfen"));view.append(createResearch((state.country==="ALL"?"Deutschland":countryName(state.country))+" Wahlbehörde registrierte politische Parteien"));
+  view.append(hero("PARTY INTELLIGENCE · OPEN WORLD REGISTRY","Partei-Universum & Quellenkompass","Historisch erweiterbarer Parteienkatalog für 195 Länder. Einträge werden nur mit belegbarer Quelle angezeigt; Namen in Schlagzeilen sind keine Aussage über rechtlichen Parteistatus oder politische Unterstützung."));
+  const stats=E("div","stats");
+  append(stats,
+    stat("Erfassungsraum",partyCoverage.countries_in_scope||195,"Staaten im Arbeitsplan"),
+    stat("Länder mit Kandidaten",partyCoverage.countries_with_candidate_entries||0,"Nicht gleich vollständige Erfassung"),
+    stat("Dokumentierte Namen",partyRegistry.parties.length,"Status jeweils einzeln prüfen"),
+    stat("Manuell geprüft",partyCoverage.reviewed_party_entries||0,"Kein automatisch bestätigter Parteistatus"));
+  view.append(stats);
+  view.append(E("div","warning","Datenqualität: Die Unterlagensammlung der Bundeswahlleiterin ist kein rechtsverbindliches Parteienregister. Die derzeitigen Einträge sind Quellennachweise, keine Bestätigung von Aktivität, Wahlzulassung oder vollständiger Länderabdeckung. 194 Länder stehen in der Ausgangsfassung noch aus."));
+  const controls=E("form","toolbar party-controls");
+  const country=E("select","field");
+  country.setAttribute("aria-label","Land des Parteienkatalogs");
+  country.append(new Option("Alle 195 Staaten","ALL"));
+  for(const code of [...ISO].sort((a,b)=>countryName(a).localeCompare(countryName(b),"de")))
+    country.append(new Option(countryName(code),code));
+  country.value=state.partyCountry;
+  country.addEventListener("change",()=>{state.partyCountry=country.value;state.partyFocus=null;render()});
+  const input=E("input","search-field");input.type="search";
+  input.placeholder="Parteiname, Alias oder Kürzel …";input.value=state.partySearch;
+  input.setAttribute("aria-label","Parteienverzeichnis durchsuchen");
+  controls.addEventListener("submit",ev=>{ev.preventDefault();state.partySearch=input.value.trim();state.partyFocus=null;render()});
+  const button=E("button","btn primary","Parteien suchen");button.type="submit";
+  append(controls,country,input,button);view.append(controls);
+  const row=partyCoverage.country_rows?.find(x=>x.country===state.partyCountry);
+  const coverage=E("div","country-brief");
+  append(coverage,E("div","eyebrow","COUNTRY PARTY COVERAGE"));
+  append(coverage,E("h2","",state.partyCountry==="ALL"?"Alle 195 Länder":countryName(state.partyCountry)));
+  const facts=E("div","country-brief-stats");
+  for(const [label,num] of [["Vorgefundene Namen",state.partyCountry==="ALL"?partyRegistry.parties.length:row?.candidate_records??0],
+    ["Geprüfte Datensätze",state.partyCountry==="ALL"?partyCoverage.reviewed_party_entries||0:row?.reviewed_records??0],
+    ["Länder mit begonnenem Katalog",partyCoverage.countries_with_candidate_entries||0]]){
+      const cell=E("div","country-brief-stat");append(cell,E("span","",label),E("strong","",num));facts.append(cell);
+  }
+  coverage.append(facts);
+  coverage.append(info(state.partyCountry!=="ALL"&&row?.coverage_status==="not_started"?"Für dieses Land wurde noch kein Parteienverzeichnis importiert. Das bedeutet NICHT, dass dort keine Parteien existieren.":"Der Quellenstand ist unvollständig. Die Anzahl ist kein amtlich bestätigter nationaler Gesamtbestand."));
+  view.append(coverage);
+  const query=state.partySearch.toLocaleLowerCase("de");
+  const relevant=partyRegistry.parties.filter(p=>(state.partyCountry==="ALL"||p.country===state.partyCountry)
+      &&(!query||[p.official_name,p.short_name,...p.aliases].some(v=>String(v||"").toLocaleLowerCase("de").includes(query))));
+  view.append(headline("Belegte Parteinamen",relevant.length+" Datensatz/Datensätze · keine Parteipräferenzwertung"));
+  const records=E("div","party-catalog");
+  if(!relevant.length)records.append(E("div","empty","Für diese Kombination liegen noch keine Parteieinträge vor. Bitte den Quellenaufbau später ergänzen; dies ist kein Beleg für Parteilosigkeit."));
+  for(const party of relevant.slice(0,70)){
+    const box=E("article","party-entry");
+    const top=E("div","party-entry-head");
+    const body=E("div");
+    append(body,E("h3","",party.official_name),info((party.short_name||"–")+" · "+countryName(party.country)+" · "+(party.jurisdiction==="regional"?"Regionaler Katalogeintrag":"Nationaler Katalogeintrag")));
+    append(top,body,badge("Status nicht verifiziert","warn"));box.append(top);
+    const tags=E("div","party-tags");
+    for(const term of party.search_tags.slice(0,7)){
+      const chip=E("span","party-term",term.term);chip.title="Wörtlicher Suchbegriff, aus Quellennamen; kein Hashtag- oder Social-Nachweis";
+      tags.append(chip);
+    }box.append(tags);
+    const actions=E("div","party-actions");
+    actions.append(A("Quellennachweis ↗",party.source.url,"btn small"));
+    actions.append(A("Nachrichten recherchieren ↗",searchUrl(window.PoliticsParties?window.PoliticsParties.query(party):party.official_name+" Partei"),"btn small"));
+    actions.append(A("Offizielle Social-Kanäle suchen ↗",searchUrl(window.PoliticsParties?window.PoliticsParties.query(party,"social"):party.official_name+" offizielle Social-Kanäle"),"btn small"));
+    actions.append(B("RSS-Titel prüfen",()=>{state.partyFocus=state.partyFocus===party.id?null:party.id;render()},"btn small"));
+    box.append(actions);
+    box.append(E("p","party-meta","Social-Kanäle: nicht verifiziert · Quelle geprüft am "+party.source.accessed_on+" · Nächste Katalogprüfung: "+(party.review?.next_check_on||"offen")));
+    if(state.partyFocus===party.id){
+      const matched=(window.PoliticsParties?news.articles.filter(a=>!a.stale&&allowedSource(a.source_id)&&window.PoliticsParties.find(a.title,partyRegistry.parties).some(hit=>hit.id===party.id)):[]);
+      box.append(E("h4","",matched.length+" RSS-Titel mit eindeutiger Namensnennung"));
+      box.append(info("Reine Erwähnung der Partei/Abkürzung im Titel. Kein Popularitätswert, keine Parteiaussage, kein Fakt über Handlung oder Verantwortung."));
+      if(!matched.length)box.append(E("div","empty","Kein eindeutiger Treffer im geladenen RSS-Snapshot. Andere Medienquellen und offizielle Parteikanäle sind noch nicht katalogisiert."));
+      else for(const a of matched.slice(0,12))box.append(articleItem(a));
+    }
+    records.append(box);
+  }
+  view.append(records);
+  view.append(headline("Persönliche Merkliste","Nur im Browser; dauerhaft ausschließlich nach lokaler Einwilligung"));
+  const personal=E("details","panel party-watch");personal.append(E("summary","","Manuelle Recherchebegriffe verwalten ("+state.watch.length+")"));
+  const form=E("form","inline-form");const field=E("input","field");field.maxLength=90;field.placeholder="Eigener Parteiname …";field.setAttribute("aria-label","Eigener Recherchebegriff");
+  form.addEventListener("submit",ev=>{ev.preventDefault();const name=field.value.trim();if(name&&!state.watch.includes(name)&&state.watch.length<30){state.watch.push(name);persist();render()}});
+  const add=E("button","btn","Hinzufügen");add.type="submit";append(form,field,add);personal.append(form);
+  for(const name of state.watch){const p=E("div","list-row");append(p,E("span","",name),B("Entfernen",()=>{state.watch=state.watch.filter(v=>v!==name);persist();render()},"btn small"));personal.append(p)}
+  view.append(personal);
+  view.append(headline("Datenquellen und Abdeckung"));
+  const docs=E("div","links");
+  docs.append(A("195-Länder-Erfassungsstand ↗","https://github.com/chekento/politicsfeed/blob/main/docs/PARTY-COVERAGE.md"));
+  docs.append(A("Parteien-Datenmodell ↗","https://github.com/chekento/politicsfeed/blob/main/docs/PARTIES.md"));
+  view.append(docs);
+  view.append(createResearch("offizielle Parteienlisten Wahlbehörde "+(state.partyCountry==="ALL"?"weltweit":countryName(state.partyCountry))));
 }
 function sources(){
   view.append(hero("SOURCE CONTROL","Transparenz statt Blackbox","Eine kuratierte Liste ohne kommerzielle Nachrichten-APIs. Die automatisierte Pipeline ruft ausschließlich explizit konfigurierte öffentliche RSS-/Atom-Feeds ab. Individuelle Ausschlüsse bleiben im Browser."));
@@ -321,6 +397,15 @@ async function boot(){
     sync.textContent="Daten nicht geladen";
     news.status="not_yet_fetched";
   }
+  try{
+    const responses=await Promise.all([
+      fetch("data/parties.json",{cache:"no-store"}),
+      fetch("data/party-coverage.json",{cache:"no-store"})
+    ]);
+    if(responses.some(r=>!r.ok))throw Error("Partei-Katalogdaten nicht erreichbar");
+    partyRegistry=await responses[0].json();partyCoverage=await responses[1].json();
+    if(!Array.isArray(partyRegistry.parties)||!Array.isArray(partyCoverage.country_rows))throw Error("Ungültige Katalogdaten");
+  }catch(err){console.warn("PoliticsFeed party coverage not loaded:",err);}
   const hash=location.hash.replace("#","");
   if(["world","germany","elections","parties","sources","settings"].includes(hash))state.view=hash;
   changeView(state.view);
