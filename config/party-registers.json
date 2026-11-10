@@ -2,7 +2,7 @@
   "schema": 1,
   "updated_on": "2026-11-10",
   "scope": "Official candidate national party-register source directory; entries do not constitute a party data import, a licensing approval or complete global coverage.",
-  "countries_with_primary_source_lead": 6,
+  "countries_with_primary_source_lead": 7,
   "registries": [
     {
       "country": "DE",
@@ -69,6 +69,17 @@
       "accessed_on": "2026-11-10",
       "status": "reference_verified",
       "intake": "discovery_not_yet_imported"
+    },
+    {
+      "country": "NZ",
+      "authority": "Electoral Commission of New Zealand",
+      "title": "Register of political parties",
+      "url": "https://elections.nz/democracy-in-nz/political-parties-in-new-zealand/register-of-political-parties",
+      "record_type": "current_political_party_register_and_2026_election_party_list",
+      "national_scope": "Current registered parties and logos; 17 names from the dated 9 October 2026 election-party-list announcement, not every historical or unregistered party",
+      "accessed_on": "2026-11-10",
+      "status": "reference_verified",
+      "intake": "manual_primary_source_review"
     }
   ],
   "license_note": "Do not bulk scrape or redistribute document text without rights and terms review. Use metadata and official links with attribution."
