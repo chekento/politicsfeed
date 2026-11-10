@@ -1,13 +1,22 @@
 # PoliticsFeed — Global Political Intelligence
 
-**Current private release: v0.1.7-alpha (2026-11-10)**
+**Current private release: v0.1.8-alpha (2026-11-10)**
 
-[Quellenzuverlässigkeit](docs/RELIABILITY.md) · [YouTube-/Wikipedia-Quellen](docs/MEDIA.md) · [Globaler Parteienkatalog](docs/PARTIES.md) · [195-Länder-Erfassungsstand](docs/PARTY-COVERAGE.md) · [Nachrichten-Geografie & Quellengruppen](docs/SIGNALS.md) · [Erklärbare News-/Wahlanalytik](docs/ANALYTICS.md) · [Fortschritt & TODO mit Prozenten](docs/STATUS.md) · [Versions-Changelog](CHANGELOG.md) · [Vollständiges Commit-Protokoll](docs/COMMIT-LOG.md) · [Offene Karten-/Geodatenlizenzen](docs/MAPS.md) · [Rechtliche Freigabeliste](docs/COMPLIANCE.md) · [Roadmap](docs/ROADMAP.md)
+[News-Prioritäten](docs/PRIORITY.md) · [Quellenzuverlässigkeit](docs/RELIABILITY.md) · [YouTube-/Wikipedia-Quellen](docs/MEDIA.md) · [Globaler Parteienkatalog](docs/PARTIES.md) · [195-Länder-Erfassungsstand](docs/PARTY-COVERAGE.md) · [Nachrichten-Geografie & Quellengruppen](docs/SIGNALS.md) · [Erklärbare News-/Wahlanalytik](docs/ANALYTICS.md) · [Fortschritt & TODO mit Prozenten](docs/STATUS.md) · [Versions-Changelog](CHANGELOG.md) · [Vollständiges Commit-Protokoll](docs/COMMIT-LOG.md) · [Offene Karten-/Geodatenlizenzen](docs/MAPS.md) · [Rechtliche Freigabeliste](docs/COMPLIANCE.md) · [Roadmap](docs/ROADMAP.md)
 
 ![PoliticsFeed App-Icon](assets/icon.svg)
 
 **Die GitHub-Startseite enthält dauerhaft die Links zu allen Versionen und jedem dokumentierten Änderungs-Commit.** Der genaue technische Änderungsverlauf wird nach Code-Pushes automatisch erzeugt. Die Versionshinweise werden für jedes Release zusätzlich im CHANGELOG.md geführt.
 
+### v0.1.8 explainable three-mode news prioritization
+
+- **Neue Reihenfolge für Nachrichten & Wahl-Nachrichten:** „Neueste zuerst“, „Allgemeine Priorität“ und „Meine Priorität“ direkt am Such-/Quellen-/Länderfilter.
+- **Fünf transparente Faktoren:** Aktualität, Publisher-Vielfalt bei Themenstichwörtern, amtlicher Quellentyp, sechs eigene Themenbereiche / acht eigene Begriffe und ein frei priorisiertes Land. Regler 0–5, Anwenden und Reset.
+- **Jede sortierte Meldung erklärt „Warum hier?“** mit relativen Punktbeiträgen. Kein politisches Wahrheitsurteil, Parteiranking oder verborgenes Nutzerprofil; Diagramme und Nachrichtenmenge bleiben unverändert.
+- **Datenschutz:** persönliche Prioritäten bleiben im Browser im Arbeitsspeicher, außer bei ausdrücklicher Einwilligung zur lokalen Speicherung. Keine Tracking-Cookies, keine API zum Nutzerprofil.
+- **Quellen-/Parteiausbau:** 106 quellenbelegte Parteikandidaten aus DE/CA/AU/NZ/IE. Amtlicher UN-Genf-Feed ergänzt; Neuseeland-Crown-Feeds wegen HTTP 403 respektvoll pausiert. Quellekatalog 52 Einträge, 36 aktiviert.
+- **Neue Methodik:** [PRIORITY.md](docs/PRIORITY.md), JS-Testfälle und tatsächliche Smartphone-/Desktop-Browsertests mit Qualitätsnachweis.
+  
 ### v0.1.7 New Zealand party coverage, political feeds and operational reliability
 
 - **79 Party-Kandidaten aus 4 Ländern**: DE 32, CA 14, AU 16 und NZ 17 aus der amtlichen neuseeländischen 2026-Wahlparteienliste vom 9. Oktober. Der datierte Wahlstand ist kein Beleg dauerhaft aktueller Parteiregistrierung; 191 Länder ohne importierten Parteibestand.
