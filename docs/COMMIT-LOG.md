@@ -3,9 +3,62 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **312**
+Anzahl dokumentierter Commits: **317**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T22:07:18Z · `6433ba874273`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/6433ba8742737ae4afa2dec4dd3871f7d239ff63)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
+
+## 2026-11-10T22:07:18Z · `687abab91aae`
+
+**Commit:** data(parties): refresh transparent source-coverage and review queue
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/687abab91aae957fc9350ffd871de45308a6645c)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/party-coverage.json` |
+| M | `data/party-source-plan.json` |
+| M | `docs/PARTY-COVERAGE.md` |
+
+## 2026-11-10T23:07:10+01:00 · `7177efece5c5`
+
+**Commit:** chore(catalog): publish v0.1.7 country coverage and per-party source plans for four countries
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/7177efece5c5b0add490fa041e1622e08f441a7e)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `scripts/party_catalog.py` |
+
+## 2026-11-10T22:06:45Z · `30d8e15961bf`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/30d8e15961bfc86c46d2a6409a0dc1e78e8736bd)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-10T22:06:35Z · `e599427e92ad`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/e599427e92ad082411a0f2a546de503c71532b9d)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T23:06:16+01:00 · `11aba6c3656a`
 
