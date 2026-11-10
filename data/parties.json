@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "version": "0.1.4-alpha",
+  "version": "0.1.6-alpha",
   "generated_on": "2026-11-10",
-  "scope": "Initial Germany evidence-backed seed; NOT complete Germany/world register, NOT a party legal status confirmation",
+  "scope": "Germany: incomplete party-document collection; Canada: 14 listed federal registered parties at 2026-11-10. Neither country complete for all historical/subnational parties.",
   "source_policy": "Party entries remain unverified until checked against country-specific legal authority; public title-only facts with primary source. Social handles MUST be sourced before addition.",
   "parties": [
     {
@@ -1278,6 +1278,556 @@
         "last_checked_on": "2026-11-10",
         "next_check_on": "2027-02-10",
         "method": "named_party_collection",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:ca:animal-protection-party-of-canada",
+      "country": "CA",
+      "jurisdiction": "national",
+      "official_name": "Animal Protection Party of Canada",
+      "short_name": "Animal Protection Party",
+      "aliases": [
+        "Animal Protection Party of Canada",
+        "Animal Protection Party"
+      ],
+      "search_tags": [
+        {
+          "term": "Animal Protection Party of Canada",
+          "match_mode": "exact_phrase",
+          "origin": "federal_electoral_commission_registered_party_listing"
+        },
+        {
+          "term": "Animal Protection Party",
+          "match_mode": "exact_phrase",
+          "origin": "federal_electoral_commission_registered_party_listing"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_commission_federal_registered_party_list",
+        "url": "https://elections.ca/content.aspx?dir=par&document=index&lang=e&section=pol",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Explicitly listed as Registered Political Parties on Elections Canada federal register at check time. Provincial party registrations and legal status after this date are not audited."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2026-12-10",
+        "method": "read_federal_commission_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:ca:bloc-quebecois",
+      "country": "CA",
+      "jurisdiction": "national",
+      "official_name": "Bloc Québécois",
+      "short_name": "Bloc Québécois",
+      "aliases": [
+        "Bloc Québécois"
+      ],
+      "search_tags": [
+        {
+          "term": "Bloc Québécois",
+          "match_mode": "exact_phrase",
+          "origin": "federal_electoral_commission_registered_party_listing"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_commission_federal_registered_party_list",
+        "url": "https://elections.ca/content.aspx?dir=par&document=index&lang=e&section=pol",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Explicitly listed as Registered Political Parties on Elections Canada federal register at check time. Provincial party registrations and legal status after this date are not audited."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2026-12-10",
+        "method": "read_federal_commission_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:ca:canadian-future-party",
+      "country": "CA",
+      "jurisdiction": "national",
+      "official_name": "Canadian Future Party",
+      "short_name": "Canadian Future Party",
+      "aliases": [
+        "Canadian Future Party"
+      ],
+      "search_tags": [
+        {
+          "term": "Canadian Future Party",
+          "match_mode": "exact_phrase",
+          "origin": "federal_electoral_commission_registered_party_listing"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_commission_federal_registered_party_list",
+        "url": "https://elections.ca/content.aspx?dir=par&document=index&lang=e&section=pol",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Explicitly listed as Registered Political Parties on Elections Canada federal register at check time. Provincial party registrations and legal status after this date are not audited."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2026-12-10",
+        "method": "read_federal_commission_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:ca:centrist-party-of-canada",
+      "country": "CA",
+      "jurisdiction": "national",
+      "official_name": "Centrist Party of Canada",
+      "short_name": "Centrist",
+      "aliases": [
+        "Centrist Party of Canada",
+        "Centrist"
+      ],
+      "search_tags": [
+        {
+          "term": "Centrist Party of Canada",
+          "match_mode": "exact_phrase",
+          "origin": "federal_electoral_commission_registered_party_listing"
+        },
+        {
+          "term": "Centrist",
+          "match_mode": "exact_phrase",
+          "origin": "federal_electoral_commission_registered_party_listing"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_commission_federal_registered_party_list",
+        "url": "https://elections.ca/content.aspx?dir=par&document=index&lang=e&section=pol",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Explicitly listed as Registered Political Parties on Elections Canada federal register at check time. Provincial party registrations and legal status after this date are not audited."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2026-12-10",
+        "method": "read_federal_commission_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:ca:christian-heritage-party-of-canada",
+      "country": "CA",
+      "jurisdiction": "national",
+      "official_name": "Christian Heritage Party of Canada",
+      "short_name": "Christian Heritage Party",
+      "aliases": [
+        "Christian Heritage Party of Canada",
+        "Christian Heritage Party"
+      ],
+      "search_tags": [
+        {
+          "term": "Christian Heritage Party of Canada",
+          "match_mode": "exact_phrase",
+          "origin": "federal_electoral_commission_registered_party_listing"
+        },
+        {
+          "term": "Christian Heritage Party",
+          "match_mode": "exact_phrase",
+          "origin": "federal_electoral_commission_registered_party_listing"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_commission_federal_registered_party_list",
+        "url": "https://elections.ca/content.aspx?dir=par&document=index&lang=e&section=pol",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Explicitly listed as Registered Political Parties on Elections Canada federal register at check time. Provincial party registrations and legal status after this date are not audited."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2026-12-10",
+        "method": "read_federal_commission_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:ca:communist-party-of-canada",
+      "country": "CA",
+      "jurisdiction": "national",
+      "official_name": "Communist Party of Canada",
+      "short_name": "Communist",
+      "aliases": [
+        "Communist Party of Canada",
+        "Communist"
+      ],
+      "search_tags": [
+        {
+          "term": "Communist Party of Canada",
+          "match_mode": "exact_phrase",
+          "origin": "federal_electoral_commission_registered_party_listing"
+        },
+        {
+          "term": "Communist",
+          "match_mode": "exact_phrase",
+          "origin": "federal_electoral_commission_registered_party_listing"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_commission_federal_registered_party_list",
+        "url": "https://elections.ca/content.aspx?dir=par&document=index&lang=e&section=pol",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Explicitly listed as Registered Political Parties on Elections Canada federal register at check time. Provincial party registrations and legal status after this date are not audited."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2026-12-10",
+        "method": "read_federal_commission_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:ca:conservative-party-of-canada",
+      "country": "CA",
+      "jurisdiction": "national",
+      "official_name": "Conservative Party of Canada",
+      "short_name": "Conservative",
+      "aliases": [
+        "Conservative Party of Canada",
+        "Conservative"
+      ],
+      "search_tags": [
+        {
+          "term": "Conservative Party of Canada",
+          "match_mode": "exact_phrase",
+          "origin": "federal_electoral_commission_registered_party_listing"
+        },
+        {
+          "term": "Conservative",
+          "match_mode": "exact_phrase",
+          "origin": "federal_electoral_commission_registered_party_listing"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_commission_federal_registered_party_list",
+        "url": "https://elections.ca/content.aspx?dir=par&document=index&lang=e&section=pol",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Explicitly listed as Registered Political Parties on Elections Canada federal register at check time. Provincial party registrations and legal status after this date are not audited."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2026-12-10",
+        "method": "read_federal_commission_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:ca:green-party-of-canada",
+      "country": "CA",
+      "jurisdiction": "national",
+      "official_name": "Green Party of Canada",
+      "short_name": "Green Party",
+      "aliases": [
+        "Green Party of Canada",
+        "Green Party"
+      ],
+      "search_tags": [
+        {
+          "term": "Green Party of Canada",
+          "match_mode": "exact_phrase",
+          "origin": "federal_electoral_commission_registered_party_listing"
+        },
+        {
+          "term": "Green Party",
+          "match_mode": "exact_phrase",
+          "origin": "federal_electoral_commission_registered_party_listing"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_commission_federal_registered_party_list",
+        "url": "https://elections.ca/content.aspx?dir=par&document=index&lang=e&section=pol",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Explicitly listed as Registered Political Parties on Elections Canada federal register at check time. Provincial party registrations and legal status after this date are not audited."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2026-12-10",
+        "method": "read_federal_commission_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:ca:liberal-party-of-canada",
+      "country": "CA",
+      "jurisdiction": "national",
+      "official_name": "Liberal Party of Canada",
+      "short_name": "Liberal",
+      "aliases": [
+        "Liberal Party of Canada",
+        "Liberal"
+      ],
+      "search_tags": [
+        {
+          "term": "Liberal Party of Canada",
+          "match_mode": "exact_phrase",
+          "origin": "federal_electoral_commission_registered_party_listing"
+        },
+        {
+          "term": "Liberal",
+          "match_mode": "exact_phrase",
+          "origin": "federal_electoral_commission_registered_party_listing"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_commission_federal_registered_party_list",
+        "url": "https://elections.ca/content.aspx?dir=par&document=index&lang=e&section=pol",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Explicitly listed as Registered Political Parties on Elections Canada federal register at check time. Provincial party registrations and legal status after this date are not audited."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2026-12-10",
+        "method": "read_federal_commission_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:ca:marxist-leninist-party-of-canada",
+      "country": "CA",
+      "jurisdiction": "national",
+      "official_name": "Marxist-Leninist Party of Canada",
+      "short_name": "Marxist-Leninist",
+      "aliases": [
+        "Marxist-Leninist Party of Canada",
+        "Marxist-Leninist"
+      ],
+      "search_tags": [
+        {
+          "term": "Marxist-Leninist Party of Canada",
+          "match_mode": "exact_phrase",
+          "origin": "federal_electoral_commission_registered_party_listing"
+        },
+        {
+          "term": "Marxist-Leninist",
+          "match_mode": "exact_phrase",
+          "origin": "federal_electoral_commission_registered_party_listing"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_commission_federal_registered_party_list",
+        "url": "https://elections.ca/content.aspx?dir=par&document=index&lang=e&section=pol",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Explicitly listed as Registered Political Parties on Elections Canada federal register at check time. Provincial party registrations and legal status after this date are not audited."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2026-12-10",
+        "method": "read_federal_commission_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:ca:new-democratic-party",
+      "country": "CA",
+      "jurisdiction": "national",
+      "official_name": "New Democratic Party",
+      "short_name": "NDP-New Democratic Party",
+      "aliases": [
+        "New Democratic Party",
+        "NDP-New Democratic Party"
+      ],
+      "search_tags": [
+        {
+          "term": "New Democratic Party",
+          "match_mode": "exact_phrase",
+          "origin": "federal_electoral_commission_registered_party_listing"
+        },
+        {
+          "term": "NDP-New Democratic Party",
+          "match_mode": "exact_phrase",
+          "origin": "federal_electoral_commission_registered_party_listing"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_commission_federal_registered_party_list",
+        "url": "https://elections.ca/content.aspx?dir=par&document=index&lang=e&section=pol",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Explicitly listed as Registered Political Parties on Elections Canada federal register at check time. Provincial party registrations and legal status after this date are not audited."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2026-12-10",
+        "method": "read_federal_commission_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:ca:parti-rhinoceros-party",
+      "country": "CA",
+      "jurisdiction": "national",
+      "official_name": "Parti Rhinocéros Party",
+      "short_name": "Parti Rhinocéros Party",
+      "aliases": [
+        "Parti Rhinocéros Party"
+      ],
+      "search_tags": [
+        {
+          "term": "Parti Rhinocéros Party",
+          "match_mode": "exact_phrase",
+          "origin": "federal_electoral_commission_registered_party_listing"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_commission_federal_registered_party_list",
+        "url": "https://elections.ca/content.aspx?dir=par&document=index&lang=e&section=pol",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Explicitly listed as Registered Political Parties on Elections Canada federal register at check time. Provincial party registrations and legal status after this date are not audited."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2026-12-10",
+        "method": "read_federal_commission_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:ca:people-s-party-of-canada",
+      "country": "CA",
+      "jurisdiction": "national",
+      "official_name": "People's Party of Canada",
+      "short_name": "People's Party - PPC",
+      "aliases": [
+        "People's Party of Canada",
+        "People's Party - PPC"
+      ],
+      "search_tags": [
+        {
+          "term": "People's Party of Canada",
+          "match_mode": "exact_phrase",
+          "origin": "federal_electoral_commission_registered_party_listing"
+        },
+        {
+          "term": "People's Party - PPC",
+          "match_mode": "exact_phrase",
+          "origin": "federal_electoral_commission_registered_party_listing"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_commission_federal_registered_party_list",
+        "url": "https://elections.ca/content.aspx?dir=par&document=index&lang=e&section=pol",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Explicitly listed as Registered Political Parties on Elections Canada federal register at check time. Provincial party registrations and legal status after this date are not audited."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2026-12-10",
+        "method": "read_federal_commission_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:ca:reforge-party",
+      "country": "CA",
+      "jurisdiction": "national",
+      "official_name": "Reforge Party",
+      "short_name": "Reforge Party",
+      "aliases": [
+        "Reforge Party"
+      ],
+      "search_tags": [
+        {
+          "term": "Reforge Party",
+          "match_mode": "exact_phrase",
+          "origin": "federal_electoral_commission_registered_party_listing"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_commission_federal_registered_party_list",
+        "url": "https://elections.ca/content.aspx?dir=par&document=index&lang=e&section=pol",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Explicitly listed as Registered Political Parties on Elections Canada federal register at check time. Provincial party registrations and legal status after this date are not audited."
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2026-12-10",
+        "method": "read_federal_commission_party_listing",
         "manual_review_required": true
       }
     }
