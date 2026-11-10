@@ -3,9 +3,29 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **174**
+Anzahl dokumentierter Commits: **176**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T22:19:35+01:00 · `e7a9b009e77d`
+
+**Commit:** ci: validate 195-state political party schema, alias matcher, source-plan consistency and staging safety
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/e7a9b009e77d6a7f09380429f8d9d914fbd947ed)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `.github/workflows/ci.yml` |
+
+## 2026-11-10T21:19:30Z · `9108d09fffb1`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/9108d09fffb1d42c4eda1cebc266b63505af21c3)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T22:19:22+01:00 · `af299ccbed94`
 
