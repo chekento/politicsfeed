@@ -214,7 +214,17 @@ function germany(){
   view.append(hero("GERMANY · HYPERLOCAL PILOT","Von Berlin bis vor die Haustür","Das Datenmodell trennt Bundesländer, Kreise, Gemeinden und Wahlbezirke. Der erste Gebietspfad führt nach Schleswig-Holstein, Stormarn und Ahrensburg. Nicht verfügbare kommunale Live-Daten werden ausdrücklich als solche ausgewiesen."));
   const stats=E("div","stats");append(stats,stat("Bundesländer","16","Alle auswählbar"),stat("Pilotregion","Schleswig-Holstein","Offizielle Quellen + RSS"),stat("Kreis","Stormarn","Behördenverknüpfung"),stat("Gemeinde","Ahrensburg","Lokale Gremien-Recherche"));view.append(stats);
   const gm=E("section","geo-host");view.append(gm);
-  if(window.PoliticsMaps)window.PoliticsMaps.mount(gm,{mode:"germany",selected:state.land,onSelect:land=>{if(STATES.includes(land)){state.land=land;persist();render()}}});
+  if(window.PoliticsMaps){
+    const mentionCounts={};
+    for(const a of news.articles.filter(a=>!a.stale&&allowedSource(a.source_id))){
+      for(const m of Array.isArray(a.geo_mentions)?a.geo_mentions:[]){
+        if(m.level==="federal_state"&&m.id.startsWith("DE-")){
+          mentionCounts[m.id]=(mentionCounts[m.id]||0)+1;
+        }
+      }
+    }
+    window.PoliticsMaps.mount(gm,{mode:"germany",selected:state.land,mentionCounts,onSelect:land=>{if(STATES.includes(land)){state.land=land;persist();render()}}});
+  }
   const split=E("div","split");const left=E("div","panel");append(left,E("h3","","Gebietstiefe"),info("Bundesland auswählen (v0.1 unterstützt den Datenpfad Schleswig-Holstein, alle weiteren Bundesländer folgen)."));
   const select=E("select","field");select.setAttribute("aria-label","Bundesland");for(const name of STATES)select.append(new Option(name,name));select.value=state.land;select.addEventListener("change",()=>{state.land=select.value;persist();render()});left.append(select);
   if(state.land==="Schleswig-Holstein"){
