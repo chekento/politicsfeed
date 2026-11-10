@@ -1,0 +1,1965 @@
+{
+  "schema": 1,
+  "version": "0.1.4-alpha",
+  "catalog_checked_on": "2026-11-10",
+  "countries_in_scope": 195,
+  "countries_with_candidate_entries": 1,
+  "countries_without_entries": 194,
+  "candidate_party_entries": 32,
+  "reviewed_party_entries": 0,
+  "fully_covered_countries": 0,
+  "sources_referenced": 1,
+  "country_rows": [
+    {
+      "country": "AD",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "AE",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "AF",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "AG",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "AL",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "AM",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "AO",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "AR",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "AT",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "AU",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "AZ",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "BA",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "BB",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "BD",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "BE",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "BF",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "BG",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "BH",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "BI",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "BJ",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "BN",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "BO",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "BR",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "BS",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "BT",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "BW",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "BY",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "BZ",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "CA",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "CD",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "CF",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "CG",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "CH",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "CI",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "CL",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "CM",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "CN",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "CO",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "CR",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "CU",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "CV",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "CY",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "CZ",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "DE",
+      "candidate_records": 32,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "seeded_incomplete",
+      "source_count": 1,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "DJ",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "DK",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "DM",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "DO",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "DZ",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "EC",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "EE",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "EG",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "ER",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "ES",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "ET",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "FI",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "FJ",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "FM",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "FR",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "GA",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "GB",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "GD",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "GE",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "GH",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "GM",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "GN",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "GQ",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "GR",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "GT",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "GW",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "GY",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "HN",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "HR",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "HT",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "HU",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "ID",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "IE",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "IL",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "IN",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "IQ",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "IR",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "IS",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "IT",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "JM",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "JO",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "JP",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "KE",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "KG",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "KH",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "KI",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "KM",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "KN",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "KP",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "KR",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "KW",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "KZ",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "LA",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "LB",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "LC",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "LI",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "LK",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "LR",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "LS",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "LT",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "LU",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "LV",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "LY",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "MA",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "MC",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "MD",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "ME",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "MG",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "MH",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "MK",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "ML",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "MM",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "MN",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "MR",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "MT",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "MU",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "MV",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "MW",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "MX",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "MY",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "MZ",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "NA",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "NE",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "NG",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "NI",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "NL",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "NO",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "NP",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "NR",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "NZ",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "OM",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "PA",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "PE",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "PG",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "PH",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "PK",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "PL",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "PS",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "PT",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "PW",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "PY",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "QA",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "RO",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "RS",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "RU",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "RW",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "SA",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "SB",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "SC",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "SD",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "SE",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "SG",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "SI",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "SK",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "SL",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "SM",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "SN",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "SO",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "SR",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "SS",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "ST",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "SV",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "SY",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "SZ",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "TD",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "TG",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "TH",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "TJ",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "TL",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "TM",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "TN",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "TO",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "TR",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "TT",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "TV",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "TZ",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "UA",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "UG",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "US",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "UY",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "UZ",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "VA",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "VC",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "VE",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "VN",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "VU",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "WS",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "YE",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "ZA",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "ZM",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    },
+    {
+      "country": "ZW",
+      "candidate_records": 0,
+      "reviewed_records": 0,
+      "party_total": null,
+      "coverage_status": "not_started",
+      "source_count": 0,
+      "review_due": 0,
+      "note": "Country total unknown; political parties cannot be inferred from news headline counts"
+    }
+  ],
+  "disclaimer": "Unknown and unreviewed are not zero. Party names are not legal-status verification. The 195-country scope is a coverage plan, not global complete party coverage."
+}
