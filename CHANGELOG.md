@@ -1,5 +1,41 @@
 # Changelog
 
+## v0.1.8-alpha — 2026-11-10
+
+**Private development preview: explainable, opt-in personal news sorting; country-source expansion remains evidence-based. Not a public release or live election-data product.**
+
+### Added — news priority and settings
+- New independent, client-only `ranking.js` module for 3 explicit sort orders: **Neueste zuerst** (default), **Allgemeine Priorität**, **Meine Priorität**.
+- Fixed general priority weights using date freshness (max 96 hours), distinct **publisher hosts** within matching headline topic categories, and original institutional source type. No hidden sentiment score, politics ideology scores, party persuasion, engagement tracking or political support estimates.
+- Personal sort configuration provides **five bounded weights (0–5)**: freshness, thematic publisher breadth, official-source type, manually selected topics/keywords and one explicitly prioritized country.
+- Six transparent topical categories; up to 8 user-specified literal priority phrases; country selector. Personal topics/countries count ONLY if explicitly selected; no implicit click history or derived party preferences.
+- Responsive priority controls integrated immediately next to existing Newsroom/election-news filters, accessible also via Settings. One-click reset and explicit application of custom settings.
+- Each scored story now has an expandable **„Warum hier?“** breakdown with factor names and relative point contributions. Priority modifies **order only** after existing country/search/source filters; no story is automatically removed, and headline statistics/charts are not rewritten.
+- For any sort mode, old cached/stale articles are shown **after** fresh items. Missing or future-dated publication time does not get fake recency points.
+- Privacy: personal preferences remain in memory unless user explicitly opted into local browser storage; no remote personalization and no political-profile inference.
+- Documented formulas, limitations, publisher-host caveats and EU/privacy handling in `docs/PRIORITY.md`.
+
+### Added — official international political sources and parties
+- Initial **27 Ireland political-organization names** from the Irish SIPO *2026 appropriate-officer list* (a dated source list, **not** a proof of current electoral registration); official Electoral Commission party-register index added as separate primary reference.
+- Party candidate register now **106 source-attributed names in 5 countries** (DE 32, CA 14, AU 16, NZ 17, IE 27), with **190 countries** still without candidate entries.
+- Added independent official **UN Geneva press releases RSS**, which was observed to work. This does NOT repair the older failing global UN News endpoint.
+- After new HTTP-403 blocks were observed against the 2 previously added NZ Beehive feeds, both were **disabled for host-access review**. Do not circumvent restrictions. Feed catalogue now **52 entries / 36 enabled**, including disabled rights-review candidates.
+- Historical/news snapshot source health remains in the dedicated record rather than implying any blocked publisher is successful.
+
+### Verification and corrections
+- Deterministic ranking regression tests cover recency, fresh-vs-stale ordering, missing dates, broad topic publisher grouping, same-site deduplication, user-selected keywords, no false word-fragment matches and source neutrality.
+- True desktop and narrow-phone Chromium tests exercise the 3 modes, custom weights/topic/keyword/region controls, per-article explanations and explicit preference state.
+- Adjusted UI smoke test to accept intentional case normalization of personal search phrases; repaired stale 79-party test assertions to reflect the 106-party register.
+- Source-catalog and party-coverage auto-generated documentation updated; README, STATUS and CHANGELOG retain previous versions and granular linked Git commit history.
+
+### Important remaining limitations
+- General priority is a **transparent ordering heuristic**, not an objective public-interest, truth or event-importance ranking; media availability and multilingual keyword coverage are unequal.
+- Publisher-domain diversity is only a proxy for editorial independence; no publisher ownership groups or independently verified event identities are established.
+- No complete worldwide party data, electoral results, guaranteed uptime or production-level privacy/legal signoff. Screenreader and physical Android checks remain pending.
+- Schleswig-Holstein government feeds and original UN News global feed still require lawful repair or verified alternatives; paused NZ sources require publisher access review before re-enabling.
+
+---
+
 ## v0.1.7-alpha — 2026-11-10
 
 **Private development release: four-country party catalogue, official New Zealand feeds, auditable RSS uptime. Not public or legally cleared.**
