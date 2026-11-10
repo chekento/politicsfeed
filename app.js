@@ -11,8 +11,8 @@ const STATES = ["Baden-Württemberg","Bayern","Berlin","Brandenburg","Bremen","H
 const OFFICIAL = [
   {title:"Bundeswahlleiterin – Wahlergebnisse und Open Data",url:"https://www.bundeswahlleiterin.de/bundestagswahlen/2025/ergebnisse/opendata.html",desc:"Amtliche Bundestagswahldaten, CSV/XML, Status und Datenstände"},
   {title:"Deutscher Bundestag – parlamentarische Nachrichten",url:"https://www.bundestag.de/services/rss/",desc:"Direkte RSS-Quellen aus dem Parlament"},
-  {title:"Kreis Stormarn – Politik",url:"https://www.kreis-stormarn.de/",desc:"Offizielle Kreisverwaltung und Informationen zur Kommunalpolitik"},
-  {title:"Stadt Ahrensburg – Stadtvertretung",url:"https://www.ahrensburg.de/B%C3%BCrger-Stadt/Politik-Ortsrecht/Stadtvertretung/",desc:"Stadtvertretung, Ausschüsse und Zugang zum Bürgerinformationssystem"},
+  {title:"Kreis Stormarn – Politik",url:"https://www.kreis-stormarn.de/kreis/ausschuesse/index.html",desc:"Offizieller Kreistag, Ausschüsse und Bürgerinformation mit Sitzungskalender"},
+  {title:"Stadt Ahrensburg – Stadtvertretung",url:"https://www.ahrensburg.de/Politik/Stadtvertretung/",desc:"Amtliche Stadtvertretung, Ausschüsse und Bürgerinfoportal"},
   {title:"Land Schleswig-Holstein – RSS-Quellen",url:"https://www.schleswig-holstein.de/DE/landesportal/service/RSS/rss_node",desc:"Öffentliche Quellen und Medieninformationen"}
 ];
 const COUNTRY_NAMES = new Intl.DisplayNames(["de"],{type:"region"});
