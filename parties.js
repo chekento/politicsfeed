@@ -5,7 +5,7 @@
  */
 (function(){
   const fold=(v)=>String(v??"").normalize("NFKC").toLocaleLowerCase("de").trim();
-  const escaped=(text)=>text.replace(/[.*+?^$()|[\]{}\\]/g,"\\  const escaped=(text)=>text.replace(/[-/\\^$*+?.()|[\]{}]/g,"\\$&");");
+  const escaped=(text)=>text.replace(/[.*+?^$()|[\]{}\\]/g,(char)=>"\\"+char);
   function exact(title,term){
     const query=fold(term);
     if(query.length<3)return false;
