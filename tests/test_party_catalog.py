@@ -1,0 +1,77 @@
+"""Offline catalog tests. Do not claim national completeness or legal status."""
+import csv
+import json
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"scripts"))
+from party_catalog import load, validate, report, country_rows, stage_csv
+
+class PartyCatalogTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.countries,cls.data=load()
+
+    def test_195_countries_and_party_provenance(self):
+        self.assertEqual(len(self.countries["codes"]),195)
+        self.assertEqual(validate(self.countries,self.data),[])
+        self.assertGreaterEqual(len(self.data["parties"]),30)
+        self.assertTrue(all(p["party_status"]=="not_verified" for p in self.data["parties"]))
+        self.assertTrue(all(not p["social_accounts"] for p in self.data["parties"]))
+
+    def test_unknown_not_zero(self):
+        rows={x["country"]:x for x in country_rows(self.countries,self.data)}
+        self.assertEqual(rows["DE"]["candidate_records"],32)
+        self.assertEqual(rows["DE"]["coverage_status"],"seeded_incomplete")
+        self.assertEqual(rows["FR"]["coverage_status"],"not_started")
+        self.assertIsNone(rows["FR"]["party_total"])
+        self.assertIsNone(rows["DE"]["party_total"])
+
+    def test_duplicate_identifiers_are_invalid(self):
+        candidate=dict(self.data)
+        candidate["parties"]=list(self.data["parties"])+[dict(self.data["parties"][0])]
+        self.assertTrue(any("duplicate" in e for e in validate(self.countries,candidate)))
+
+    def test_social_links_require_verification(self):
+        candidate=dict(self.data)
+        first=dict(self.data["parties"][0])
+        first["social_accounts"]=[{"url":"https://example.org/party","platform":"example"}]
+        candidate["parties"]=[first]
+        self.assertTrue(any("Social links" in e for e in validate(self.countries,candidate)))
+
+    def test_coverage_summary_is_honest(self):
+        data,_=report(self.countries,self.data)
+        self.assertEqual(data["countries_in_scope"],195)
+        self.assertEqual(data["countries_with_candidate_entries"],1)
+        self.assertEqual(data["reviewed_party_entries"],0)
+        self.assertEqual(data["fully_covered_countries"],0)
+        self.assertEqual(data["candidate_party_entries"],32)
+
+    def test_bulk_import_stages_without_assuming_active_party(self):
+        with tempfile.TemporaryDirectory() as td:
+            f=Path(td)/"parties.csv"
+            with f.open("w",encoding="utf-8",newline="") as out:
+                writer=csv.DictWriter(out,fieldnames=["country","name","name_short","partyfacts_id"])
+                writer.writeheader()
+                writer.writerow({"country":"FR","name":"Test Political Movement","name_short":"TPM","partyfacts_id":"434"})
+                writer.writerow({"country":"FR","name":"Test Political Movement","name_short":"TPM","partyfacts_id":"434"})
+                writer.writerow({"country":"XX","name":"Invalid Party","name_short":"IP","partyfacts_id":"435"})
+            staged=stage_csv(f,"sample","https://example.org/source.csv","CC0",self.countries)
+            self.assertEqual(len(staged),1)
+            self.assertEqual(staged[0]["country"],"FR")
+            self.assertEqual(staged[0]["party_status"],"not_verified")
+            self.assertEqual(staged[0]["social_accounts"],[])
+            self.assertEqual(staged[0]["source"]["licence_basis"],"CC0")
+
+    def test_no_import_without_licence_or_https_provenance(self):
+        with tempfile.TemporaryDirectory() as td:
+            f=Path(td)/"test.csv"
+            f.write_text("country,name\nDE,Example Party\n",encoding="utf-8")
+            with self.assertRaises(ValueError):
+                stage_csv(f,"test","http://example.org/file.csv","CC0",self.countries)
+            with self.assertRaises(ValueError):
+                stage_csv(f,"test","https://example.org/file.csv","",self.countries)
+
+if __name__=="__main__":
+    unittest.main()
