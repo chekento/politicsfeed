@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "as_of": "2026-11-10",
   "political_neutrality": "Wikipedia content is independently edited; links are supplementary and never evidence of legal party status.",
   "direct_article_links": [
@@ -200,8 +200,108 @@
       "source_role": "encyclopedic_secondary_reference",
       "status": "verified_article_link",
       "note": "Encyclopaedia page identity/link only; does not validate legal party status or content accuracy."
+    },
+    {
+      "party_id": "pf:ca:conservative-party-of-canada",
+      "language": "en",
+      "article_title": "Conservative Party of Canada",
+      "url": "https://en.wikipedia.org/wiki/Conservative_Party_of_Canada",
+      "verified_on": "2026-11-10",
+      "verification": "public_wikipedia_article_page_checked",
+      "source_role": "encyclopedic_secondary_reference",
+      "status": "verified_article_link",
+      "note": "Link/article identity only; official party status/election data must be independently sourced."
+    },
+    {
+      "party_id": "pf:ca:conservative-party-of-canada",
+      "language": "de",
+      "article_title": "Konservative Partei Kanadas",
+      "url": "https://de.wikipedia.org/wiki/Konservative_Partei_Kanadas",
+      "verified_on": "2026-11-10",
+      "verification": "public_wikipedia_article_page_checked",
+      "source_role": "encyclopedic_secondary_reference",
+      "status": "verified_article_link",
+      "note": "Link/article identity only; official party status/election data must be independently sourced."
+    },
+    {
+      "party_id": "pf:ca:liberal-party-of-canada",
+      "language": "en",
+      "article_title": "Liberal Party of Canada",
+      "url": "https://en.wikipedia.org/wiki/Liberal_Party_of_Canada",
+      "verified_on": "2026-11-10",
+      "verification": "public_wikipedia_article_page_checked",
+      "source_role": "encyclopedic_secondary_reference",
+      "status": "verified_article_link",
+      "note": "Link/article identity only; official party status/election data must be independently sourced."
+    },
+    {
+      "party_id": "pf:ca:liberal-party-of-canada",
+      "language": "de",
+      "article_title": "Liberale Partei Kanadas",
+      "url": "https://de.wikipedia.org/wiki/Liberale_Partei_Kanadas",
+      "verified_on": "2026-11-10",
+      "verification": "public_wikipedia_article_page_checked",
+      "source_role": "encyclopedic_secondary_reference",
+      "status": "verified_article_link",
+      "note": "Link/article identity only; official party status/election data must be independently sourced."
+    },
+    {
+      "party_id": "pf:ca:liberal-party-of-canada",
+      "language": "fr",
+      "article_title": "Parti libéral du Canada",
+      "url": "https://fr.wikipedia.org/wiki/Parti_lib%C3%A9ral_du_Canada",
+      "verified_on": "2026-11-10",
+      "verification": "public_wikipedia_article_page_checked",
+      "source_role": "encyclopedic_secondary_reference",
+      "status": "verified_article_link",
+      "note": "Link/article identity only; official party status/election data must be independently sourced."
+    },
+    {
+      "party_id": "pf:ca:new-democratic-party",
+      "language": "fr",
+      "article_title": "Nouveau Parti démocratique",
+      "url": "https://fr.wikipedia.org/wiki/Nouveau_Parti_d%C3%A9mocratique",
+      "verified_on": "2026-11-10",
+      "verification": "public_wikipedia_article_page_checked",
+      "source_role": "encyclopedic_secondary_reference",
+      "status": "verified_article_link",
+      "note": "Link/article identity only; official party status/election data must be independently sourced."
+    },
+    {
+      "party_id": "pf:au:australian-labor-party-alp",
+      "language": "en",
+      "article_title": "Australian Labor Party",
+      "url": "https://en.wikipedia.org/wiki/Australian_Labor_Party",
+      "verified_on": "2026-11-10",
+      "verification": "public_wikipedia_article_page_checked",
+      "source_role": "encyclopedic_secondary_reference",
+      "status": "verified_article_link",
+      "note": "Link/article identity only; official party status/election data must be independently sourced."
+    },
+    {
+      "party_id": "pf:au:australian-labor-party-alp",
+      "language": "de",
+      "article_title": "Australian Labor Party",
+      "url": "https://de.wikipedia.org/wiki/Australian_Labor_Party",
+      "verified_on": "2026-11-10",
+      "verification": "public_wikipedia_article_page_checked",
+      "source_role": "encyclopedic_secondary_reference",
+      "status": "verified_article_link",
+      "note": "Link/article identity only; official party status/election data must be independently sourced."
+    },
+    {
+      "party_id": "pf:au:australian-greens",
+      "language": "en",
+      "article_title": "Australian Greens",
+      "url": "https://en.wikipedia.org/wiki/Australian_Greens",
+      "verified_on": "2026-11-10",
+      "verification": "public_wikipedia_article_page_checked",
+      "source_role": "encyclopedic_secondary_reference",
+      "status": "verified_article_link",
+      "note": "Link/article identity only; official party status/election data must be independently sourced."
     }
   ],
   "not_found_policy": "If no verified direct article is present, show an explicitly labelled Wikipedia search, never fabricate /wiki/... URL.",
-  "external_privacy": "No outbound request occurs until user clicks. Wikipedia website handles any subsequent access."
+  "external_privacy": "No outbound request occurs until user clicks. Wikipedia website handles any subsequent access.",
+  "multilingual_policy": "Multiple linked Wikipedia languages are per-party exact entity matches; no guessed title, disambiguation redirect or automatic translation."
 }
