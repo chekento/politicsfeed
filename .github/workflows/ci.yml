@@ -36,6 +36,8 @@ jobs:
           python -m json.tool manifest.webmanifest > /dev/null
           python -m json.tool data/parties.json > /dev/null
           python -m json.tool data/wikipedia-links.json > /dev/null
+          python -m json.tool data/wiki-link-health.json > /dev/null
+          python -m json.tool config/party-registers.json > /dev/null
           python -m json.tool config/media-search.json > /dev/null
           python -m json.tool data/party-coverage.json > /dev/null
           python -m json.tool data/party-source-plan.json > /dev/null
@@ -82,6 +84,18 @@ jobs:
           PY
       - name: Wikipedia article links and YouTube modular search integrity
         run: node tests/test_media.cjs
+      - name: Verify international Wikipedia links and registry directory
+        run: |
+          python scripts/wiki_link_audit.py --validate
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          d=json.loads(Path("config/party-registers.json").read_text())
+          p=json.loads(Path("data/parties.json").read_text())
+          assert len(d["registries"]) >= 6
+          assert len(p["parties"]) >= 62
+          assert len({party["country"] for party in p["parties"]}) >= 3
+          PY
       - name: Python tests
         run: python -m unittest discover -s tests -v
       - name: Check static critical files
@@ -94,6 +108,9 @@ jobs:
           test -s parties.js
           test -s media.js
           test -s data/wikipedia-links.json
+          test -s data/wiki-link-health.json
+          test -s config/party-registers.json
+          test -s scripts/wiki_link_audit.py
           test -s config/media-search.json
           test -s docs/MEDIA.md
           test -s data/parties.json
