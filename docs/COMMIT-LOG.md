@@ -3,9 +3,49 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **413**
+Anzahl dokumentierter Commits: **417**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T23:29:11Z · `0604a58303e3`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/0604a58303e352ce25667812668eb991a50b8c94)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
+
+## 2026-11-11T00:29:12+01:00 · `fcf6d08e1106`
+
+**Commit:** feat(ui): load local YouTube shortcuts model before application and identify 0.1.9 alpha
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/fcf6d08e110603532d90ceb53d5a4c37a57d09cf)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `index.html` |
+
+## 2026-11-11T00:29:04+01:00 · `01c4532f75b6`
+
+**Commit:** test(youtube): verify three illustrative defaults, editable slots, ordering, safe URLs, no duplicate queries and reset
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/01c4532f75b686c64c72ab80a496e9d795263658)
+
+| Änderung | Pfad |
+|:--|:--|
+| A | `tests/test_youtube_shortcuts.cjs` |
+
+## 2026-11-10T23:28:48Z · `def9a9fc1e8c`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/def9a9fc1e8c1eb7a70981de73a0086b9eadfe6e)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-11T00:28:40+01:00 · `56a797dd77c3`
 
