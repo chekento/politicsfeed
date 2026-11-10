@@ -514,14 +514,14 @@ function youtubeShortcutsView(){
   const counter=E("span","shortcut-counter",state.youtubeShortcuts.length+" von "+S.MAX_ITEMS+" Plätzen belegt");
   const consent=E("label","shortcut-consent");
   const checkbox=E("input");checkbox.type="checkbox";checkbox.checked=state.persist;
-  checkbox.setAttribute("aria-label","YouTube-Shortcuts dauerhaft nur in diesem Browser speichern");
+  checkbox.setAttribute("aria-label","Shortcuts und persönliche Einstellungen dauerhaft nur in diesem Browser speichern");
   checkbox.addEventListener("change",()=>{
     state.persist=checkbox.checked;
     if(state.persist)persist();
     else try{localStorage.removeItem(storageKey)}catch{}
     render();
   });
-  append(consent,checkbox,E("span","","Shortcuts dauerhaft nur in diesem Browser speichern"));
+  append(consent,checkbox,E("span","","Shortcuts und weitere Einstellungen lokal speichern"));
   append(toolrow,counter,consent);view.append(toolrow);
   view.append(E("p","shortcut-privacy",state.persist?
     "Lokale Speicherung ist ausdrücklich aktiviert. Du kannst sie unter Einstellungen jederzeit löschen.":
