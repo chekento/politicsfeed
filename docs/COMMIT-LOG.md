@@ -3,9 +3,29 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **233**
+Anzahl dokumentierter Commits: **235**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T22:46:14+01:00 · `fc2acff7ca53`
+
+**Commit:** feat(parties): expand to Australia with 16 source-attributed AEC federal and regional-branch registrations
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/fc2acff7ca5344ff92d50d728a3242d680db74ca)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/parties.json` |
+
+## 2026-11-10T21:45:55Z · `69fc3926ec98`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/69fc3926ec982cfb3d492ea8f428d3e6900bbcc7)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T22:45:48+01:00 · `cc46546ab777`
 
