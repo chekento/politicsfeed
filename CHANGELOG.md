@@ -1,5 +1,38 @@
 # Changelog
 
+## v0.1.2-alpha — 2026-11-10
+
+**Private source-first development build; news graphics are NOT election forecasts.**
+
+### Added — international news monitoring
+- Source catalogue expanded from 13 to **48 entries, 35 enabled**. All 16 German federal states now have region-specific tagesschau feeds, plus national/international sections and official EU Commission/Council sources.
+- NDR/BBC feeds remain **disabled** pending publisher-rights review, especially for public/commercial use.
+- The collector uses up to eight parallel first-pass RSS/Atom requests. Transient failures enter a **deferred second round after ALL sources received an initial chance**.
+- HTTP 401/403/404/410/451 and 429 are respected; no proxies, bypass, circumvention or aggressive repeats. One blocked publisher never stops the rest.
+- Snapshot schema v2 with per-source attempts, errors, fresh/stale flags, and health summary. Failed-source cached records may stay visible only with an ALT warning; statistics exclude stale records.
+- First v0.1.2 snapshot verified: **805 fresh unique headlines, 33/35 active feeds succeeded, 2 Schleswig-Holstein government feeds failed on both attempts**. Not 805 events or 33 independent publishers.
+
+### Added — reliable visible analytics
+- Responsive title-keyword topic counts, publication-date timeline and source composition from real feed metadata.
+- **Election news radar** with country selection, multilingual keyword matching, date and publisher charts; not votes, forecasts or political preference estimates.
+- A Country Brief reports explicit source coverage, institution/media records and national data gaps.
+- Responsive HTML chart bars avoid illegible shrinkage on phones.
+- News cards mark cached titles as ALT; source controls show blocked/rate-limited/failed status and second attempts.
+
+### Added — evidence and quality assurance
+- Regression tests for deferred retries, rate limits, all-source continuation, RDF feed parsing and URL allowlists.
+- Regression test for German compound Landtagswahl detection without false positives such as Wahllos.
+- Real Chromium-based browser visual QA and actual screenshot artifacts for desktop and 390px mobile width. Initial browser QA completed successfully; screenshots are the real application, not design illustrations.
+- A new documented Election Data Contract and source analytics methodology in docs/ANALYTICS.md.
+- Verified official local links to Stormarn Kreistag and Ahrensburg Stadtvertretung.
+
+### Remaining
+- No directly imported official votes, forecasts, turnout, government statistics, local precinct choropleths or multilingual cross-source story clustering.
+- County council documents are not yet automatically ingested. Two Schleswig-Holstein-government RSS feeds still fail.
+- Public hosting, publication rights and legal audit, and physical Android device QA remain outstanding.
+
+---
+
 ## v0.1.1-alpha — 2026-11-10
 
 **Private engineering build; no public app hosting, official election results or legal launch clearance.**
