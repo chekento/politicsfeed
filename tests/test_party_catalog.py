@@ -6,7 +6,7 @@ import tempfile
 import unittest
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"scripts"))
-from party_catalog import load, validate, report, country_rows, stage_csv
+from party_catalog import load, validate, report, country_rows, stage_csv, make_source_plan
 
 class PartyCatalogTests(unittest.TestCase):
     @classmethod
@@ -63,6 +63,24 @@ class PartyCatalogTests(unittest.TestCase):
             self.assertEqual(staged[0]["party_status"],"not_verified")
             self.assertEqual(staged[0]["social_accounts"],[])
             self.assertEqual(staged[0]["source"]["licence_basis"],"CC0")
+
+    def test_source_plan_scales_with_each_new_party(self):
+        plan=make_source_plan(self.data)
+        self.assertEqual(plan["party_plan_count"],len(self.data["parties"]))
+        self.assertTrue(all(p["verified_party_feeds"]==0 for p in plan["plans"]))
+        self.assertTrue(all(p["verified_social_accounts"]==0 for p in plan["plans"]))
+        self.assertTrue(all("source_categories_required" in p for p in plan["plans"]))
+
+    def test_iso3_source_import_requires_crosswalk(self):
+        with tempfile.TemporaryDirectory() as td:
+            f=Path(td)/"partyfacts.csv"
+            f.write_text("country,name,name_short,partyfacts_id\nDEU,Test Parteibewegung,TPB,1375\n",encoding="utf-8")
+            with self.assertRaises(ValueError):
+                stage_csv(f,"partyfacts","https://partyfacts.herokuapp.com/download/","CC0",self.countries)
+            result=stage_csv(f,"partyfacts","https://partyfacts.herokuapp.com/download/","CC0",
+                             self.countries,country_map={"DEU":"DE"})
+            self.assertEqual(result[0]["country"],"DE")
+            self.assertEqual(result[0]["id"],"candidate:partyfacts:DE:1375")
 
     def test_no_import_without_licence_or_https_provenance(self):
         with tempfile.TemporaryDirectory() as td:
