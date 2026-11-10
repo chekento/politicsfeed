@@ -1,9 +1,24 @@
 {
   "schema": 3,
   "status": "partial",
-  "last_success_at": "2026-11-10T20:55:31.131745Z",
-  "checked_at": "2026-11-10T20:55:31.131745Z",
+  "last_success_at": "2026-11-10T21:08:47.137073Z",
+  "checked_at": "2026-11-10T21:08:47.137073Z",
   "articles": [
+    {
+      "id": "ae990ab47bd18440718c379d",
+      "title": "Trauerfeier nach Zugunglück mit 69 Toten in Spanien",
+      "url": "https://www.tagesschau.de/ausland/europa/trauerfeier-spanien-102.html",
+      "source_id": "ts-europe",
+      "source_name": "tagesschau · Europa",
+      "type": "media",
+      "country": "GLOBAL",
+      "region": "GLOBAL",
+      "published_at": "2026-11-10T21:04:36Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
     {
       "id": "39476777d29561fa38eab3ab",
       "title": "Bremen: Polizei sucht nach Straftäter Kaan Hayrat - jetzt bei Syke",
@@ -2659,7 +2674,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-10T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -2674,7 +2689,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-10T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -2689,7 +2704,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-10T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -2704,7 +2719,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-10T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -2719,7 +2734,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-10T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -2734,7 +2749,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-10T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -2749,7 +2764,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-10T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -4876,21 +4891,6 @@
       "source_scope_is_event_location": false
     },
     {
-      "id": "288a07fb2b6f4e9225ac602e",
-      "title": "Bisher deutlich mehr Wildschweine in diesem Jahr geschossen",
-      "url": "https://www.tagesschau.de/inland/regional/saarland/sr-bisher-deutlich-mehr-wildschweine-in-diesem-jahr-geschossen-102.html",
-      "source_id": "ts-state-sl",
-      "source_name": "tagesschau · Saarland",
-      "type": "media",
-      "country": "DE",
-      "region": "SL",
-      "published_at": "2026-11-09T13:47:00Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
       "id": "1ca8dc9b3558bb33f2072f5d",
       "title": "Im Saarland sind in diesem Jahr schon mehr Wildschweine geschossen worden",
       "url": "https://www.tagesschau.de/inland/regional/saarland/sr-im-saarland-sind-in-diesem-jahr-schon-mehr-wildschweine-geschossen-worden-100.html",
@@ -4909,6 +4909,21 @@
           "basis": "literal_headline_mention"
         }
       ],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "288a07fb2b6f4e9225ac602e",
+      "title": "Bisher deutlich mehr Wildschweine in diesem Jahr geschossen",
+      "url": "https://www.tagesschau.de/inland/regional/saarland/sr-bisher-deutlich-mehr-wildschweine-in-diesem-jahr-geschossen-102.html",
+      "source_id": "ts-state-sl",
+      "source_name": "tagesschau · Saarland",
+      "type": "media",
+      "country": "DE",
+      "region": "SL",
+      "published_at": "2026-11-09T13:47:00Z",
+      "stale": false,
+      "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
     },
@@ -5207,7 +5222,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-09T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -5222,7 +5237,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-09T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -5237,7 +5252,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-09T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -5252,7 +5267,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-09T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -5267,7 +5282,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-09T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -5282,7 +5297,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-09T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -5297,7 +5312,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-09T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -6641,7 +6656,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-08T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -6680,8 +6695,8 @@
       "id": "3669941c8f8cab1e5376711a",
       "title": "Schüsse in Krakau: Staatsanwaltschaft geht Terrorismusverdacht nach",
       "url": "https://www.tagesschau.de/ausland/europa/krakau-schuesse-trauer-102.html",
-      "source_id": "ts-europe",
-      "source_name": "tagesschau · Europa",
+      "source_id": "ts-world",
+      "source_name": "tagesschau · Ausland",
       "type": "media",
       "country": "GLOBAL",
       "region": "GLOBAL",
@@ -6716,21 +6731,6 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-08T11:04:42Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "9c84b08bc9285f0dd139c563",
-      "title": "Familienmitglieder des Schützen ebenfalls getötet",
-      "url": "https://www.tagesschau.de/ausland/europa/krakau-schuesse-trauer-100.html",
-      "source_id": "ts-world",
-      "source_name": "tagesschau · Ausland",
-      "type": "media",
-      "country": "GLOBAL",
-      "region": "GLOBAL",
-      "published_at": "2026-11-08T09:58:10Z",
       "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
@@ -7150,7 +7150,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-07T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -8217,7 +8217,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-06T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -8232,7 +8232,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-06T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -8247,7 +8247,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-06T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -8262,7 +8262,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-06T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -8277,7 +8277,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-06T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -9096,7 +9096,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-05T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -9111,7 +9111,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-05T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -9126,7 +9126,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-05T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -9141,7 +9141,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-05T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -9425,7 +9425,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-04T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -9440,7 +9440,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-04T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -9455,7 +9455,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-04T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -9470,7 +9470,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-04T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -9485,7 +9485,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-04T12:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -12663,28 +12663,28 @@
       "state": "ok",
       "count": 15,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:55:13.424876Z"
+      "last_success_at": "2026-11-10T21:08:29.312594Z"
     },
     {
       "id": "bt-hib",
       "state": "ok",
       "count": 15,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:55:13.138614Z"
+      "last_success_at": "2026-11-10T21:08:29.111780Z"
     },
     {
       "id": "bt-press",
       "state": "ok",
       "count": 15,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:55:13.276088Z"
+      "last_success_at": "2026-11-10T21:08:29.204761Z"
     },
     {
       "id": "breg",
       "state": "ok",
       "count": 20,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:55:13.125627Z"
+      "last_success_at": "2026-11-10T21:08:29.266645Z"
     },
     {
       "id": "sh-press",
@@ -12705,42 +12705,42 @@
       "state": "ok",
       "count": 26,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:55:13.354040Z"
+      "last_success_at": "2026-11-10T21:08:29.252626Z"
     },
     {
       "id": "ts-europe",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:55:13.238272Z"
+      "last_success_at": "2026-11-10T21:08:29.216349Z"
     },
     {
       "id": "ts-world",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:55:13.852888Z"
+      "last_success_at": "2026-11-10T21:08:29.584400Z"
     },
     {
       "id": "ts-sh",
       "state": "ok",
       "count": 20,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:55:13.737074Z"
+      "last_success_at": "2026-11-10T21:08:29.584415Z"
     },
     {
       "id": "ts-fact",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:55:14.119358Z"
+      "last_success_at": "2026-11-10T21:08:29.814767Z"
     },
     {
       "id": "un-world",
-      "state": "ok",
-      "count": 30,
+      "state": "failed",
+      "count": 0,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:55:13.411940Z"
+      "error": "ParseError"
     },
     {
       "id": "un-geneva",
@@ -12753,161 +12753,161 @@
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:55:14.059462Z"
+      "last_success_at": "2026-11-10T21:08:29.733437Z"
     },
     {
       "id": "ts-state-by",
       "state": "ok",
       "count": 34,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:55:14.062748Z"
+      "last_success_at": "2026-11-10T21:08:29.699381Z"
     },
     {
       "id": "ts-state-be",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:55:14.131480Z"
+      "last_success_at": "2026-11-10T21:08:29.798445Z"
     },
     {
       "id": "ts-state-bb",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:55:14.399445Z"
+      "last_success_at": "2026-11-10T21:08:30.132579Z"
     },
     {
       "id": "ts-state-hb",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:55:14.749192Z"
+      "last_success_at": "2026-11-10T21:08:30.007881Z"
     },
     {
       "id": "ts-state-hh",
       "state": "ok",
       "count": 11,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:55:14.547617Z"
+      "last_success_at": "2026-11-10T21:08:29.996255Z"
     },
     {
       "id": "ts-state-he",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:55:15.579495Z"
+      "last_success_at": "2026-11-10T21:08:30.203939Z"
     },
     {
       "id": "ts-state-mv",
       "state": "ok",
       "count": 16,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:55:14.709524Z"
+      "last_success_at": "2026-11-10T21:08:30.179774Z"
     },
     {
       "id": "ts-state-ni",
       "state": "ok",
       "count": 25,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:55:14.774081Z"
+      "last_success_at": "2026-11-10T21:08:30.148899Z"
     },
     {
       "id": "ts-state-nw",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:55:15.084827Z"
+      "last_success_at": "2026-11-10T21:08:30.406876Z"
     },
     {
       "id": "ts-state-rp",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:55:15.221141Z"
+      "last_success_at": "2026-11-10T21:08:30.429359Z"
     },
     {
       "id": "ts-state-sl",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:55:15.448060Z"
+      "last_success_at": "2026-11-10T21:08:30.589930Z"
     },
     {
       "id": "ts-state-sn",
       "state": "ok",
       "count": 13,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:55:15.260438Z"
+      "last_success_at": "2026-11-10T21:08:30.472691Z"
     },
     {
       "id": "ts-state-st",
       "state": "ok",
       "count": 31,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:55:15.392896Z"
+      "last_success_at": "2026-11-10T21:08:30.574329Z"
     },
     {
       "id": "ts-state-th",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:55:15.705184Z"
+      "last_success_at": "2026-11-10T21:08:30.592058Z"
     },
     {
       "id": "ts-inland",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:55:15.878547Z"
+      "last_success_at": "2026-11-10T21:08:30.814326Z"
     },
     {
       "id": "ts-investigativ",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:55:16.157484Z"
+      "last_success_at": "2026-11-10T21:08:31.686355Z"
     },
     {
       "id": "ts-africa",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:55:16.059644Z"
+      "last_success_at": "2026-11-10T21:08:31.097608Z"
     },
     {
       "id": "ts-asia",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:55:15.989335Z"
+      "last_success_at": "2026-11-10T21:08:31.050516Z"
     },
     {
       "id": "ts-americas",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:55:16.171035Z"
+      "last_success_at": "2026-11-10T21:08:31.096882Z"
     },
     {
       "id": "ts-oceania",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:55:16.399490Z"
+      "last_success_at": "2026-11-10T21:08:31.127161Z"
     },
     {
       "id": "eu-commission-en",
       "state": "ok",
       "count": 10,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:55:16.969193Z"
+      "last_success_at": "2026-11-10T21:08:31.647998Z"
     },
     {
       "id": "eu-council-en",
       "state": "ok",
       "count": 20,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:55:16.290130Z"
+      "last_success_at": "2026-11-10T21:08:31.584635Z"
     },
     {
       "id": "ndr-sh",
@@ -12992,15 +12992,20 @@
       "id": "sh-news",
       "error": "URLError",
       "attempts": 2
+    },
+    {
+      "id": "un-world",
+      "error": "ParseError",
+      "attempts": 1
     }
   ],
   "summary": {
     "active": 35,
-    "ok": 33,
+    "ok": 32,
     "retried": 2,
-    "failed": 2,
-    "fresh_articles": 805,
-    "stale_articles": 0,
+    "failed": 3,
+    "fresh_articles": 775,
+    "stale_articles": 30,
     "headline_similarity_groups": 0,
     "literal_geo_mentions": 83
   },
