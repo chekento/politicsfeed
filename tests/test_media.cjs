@@ -8,7 +8,7 @@ const partyData=JSON.parse(fs.readFileSync("data/parties.json","utf8"));
 const wikipedia=JSON.parse(fs.readFileSync("data/wikipedia-links.json","utf8"));
 const templates=JSON.parse(fs.readFileSync("config/media-search.json","utf8"));
 const parties=partyData.parties,byId=new Map(parties.map(x=>[x.id,x]));
-assert.equal(parties.length,79);
+assert.equal(parties.length,106);
 assert.equal(templates.terms.length,9);
 assert.equal(wikipedia.direct_article_links.length,27);
 assert.equal(new Set(wikipedia.direct_article_links.map(x=>x.party_id)).size,23);
