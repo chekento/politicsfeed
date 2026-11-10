@@ -32,12 +32,12 @@ Weighted estimate = sum(weight × delivery estimate) / 100, rounded; scores are 
 - [x] Neue, erklärbare JS-Rankingtests und tatsächliche Desktop-/Smartphone-Browsertests inklusive Prioritätenmenü
 - [x] 27 weitere irische Parteinamen als **datierter SIPO-2026-Quellensnapshot**, nicht als aktueller rechtsverbindlicher Registerstatus; damit 106 Kandidateneinträge aus fünf Ländern, 190 Länder ohne erfasste Parteiennamen
 - [x] Offizielle irische Wahlbehörden-Einstiegsquelle ergänzt; insgesamt acht Länderverzeichnis-Quellen
-- [x] UN-Genf als amtliche unabhängige RSS-Quelle aktiviert und bei RSS-Abruf erfolgreich; alter UN-News-Globalfeed bleibt fehlerhaft
+- [x] UN-Genf als amtliche unabhängige RSS-Quelle aktiviert und bei RSS-Abruf erfolgreich; globaler UN-News-Feed nach zeitweisen Parsefehlern im letzten geprüften Lauf ebenfalls wieder erfolgreich
 - [x] Zwei neuseeländische Crown-Feeds nach tatsächlich beobachtetem HTTP 403 **pausiert**, um den Betreiberzugriff zu respektieren; insgesamt 52 Quellen, aktuell 36 aktiviert
 - [ ] Quellenneutralität und Prioritätsregeln weiter anhand vielfältiger realer Länder-/Sprach-Snapshots testen; besonders Publisher-Gruppen und lokale Ortsnennungen
 - [ ] Echte Ereignisbestätigungen aus mehreren Primär-/Sekundärquellen, statt nur Themenstichwort-Ähnlichkeit
 - [ ] Amtliche Kommunal-/Wahldaten und vollständige Parteien-/Sozialkanal-/Newsquellen-Erfassung weltweit
-- [ ] Technische Reparatur oder zulässige Alternativen für SH-Feeds und UN-Globalfeed; nicht versuchen, HTTP-403-Sperren zu umgehen
+- [ ] Technische Reparatur oder zulässige Alternativen für zwei SH-Feeds; globalen UN-News-Feed weiter auf gelegentliche Parsefehler beobachten, HTTP-403-Sperren niemals umgehen
 - [ ] Nutzerstudien mit Android-Endgeräten, Screenreader/Accessibility, vollständiges Betriebs-, Lizenz- und Datenschutz-Audit
 
 ## v0.1.7-alpha — Internationale Quellen und messbare RSS-Verlässlichkeit
