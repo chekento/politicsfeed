@@ -1,0 +1,835 @@
+{
+  "schema": 1,
+  "version": "0.1.4-alpha",
+  "generated_on": "2026-11-10",
+  "party_plan_count": 32,
+  "discovery_policy": "As new party records are added, generate source-discovery recipes. Sources become active only after URL, rights, public RSS availability, authenticity, and maintenance audit. Searches do not automatically scrape social networks or news sites.",
+  "plans": [
+    {
+      "party_id": "pf:de:christlich-demokratische-union-deutschlands",
+      "country": "DE",
+      "name": "Christlich Demokratische Union Deutschlands",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Christlich Demokratische Union Deutschlands\" Partei Nachrichten",
+        "\"Christlich Demokratische Union Deutschlands\" Pressemitteilungen offizielle Webseite",
+        "\"Christlich Demokratische Union Deutschlands\" social media offiziell"
+      ],
+      "search_tags": [
+        "Christlich Demokratische Union Deutschlands",
+        "CDU"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:de:christlich-soziale-union-in-bayern-e-v",
+      "country": "DE",
+      "name": "Christlich-Soziale Union in Bayern e.V.",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Christlich-Soziale Union in Bayern e.V.\" Partei Nachrichten",
+        "\"Christlich-Soziale Union in Bayern e.V.\" Pressemitteilungen offizielle Webseite",
+        "\"Christlich-Soziale Union in Bayern e.V.\" social media offiziell"
+      ],
+      "search_tags": [
+        "Christlich-Soziale Union in Bayern e.V.",
+        "CSU"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:de:sozialdemokratische-partei-deutschlands",
+      "country": "DE",
+      "name": "Sozialdemokratische Partei Deutschlands",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Sozialdemokratische Partei Deutschlands\" Partei Nachrichten",
+        "\"Sozialdemokratische Partei Deutschlands\" Pressemitteilungen offizielle Webseite",
+        "\"Sozialdemokratische Partei Deutschlands\" social media offiziell"
+      ],
+      "search_tags": [
+        "Sozialdemokratische Partei Deutschlands",
+        "SPD"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:de:bu-ndnis-90-die-gru-nen",
+      "country": "DE",
+      "name": "BÜNDNIS 90/DIE GRÜNEN",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"BÜNDNIS 90/DIE GRÜNEN\" Partei Nachrichten",
+        "\"BÜNDNIS 90/DIE GRÜNEN\" Pressemitteilungen offizielle Webseite",
+        "\"BÜNDNIS 90/DIE GRÜNEN\" social media offiziell"
+      ],
+      "search_tags": [
+        "BÜNDNIS 90/DIE GRÜNEN",
+        "GRÜNE"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:de:alternative-fu-r-deutschland",
+      "country": "DE",
+      "name": "Alternative für Deutschland",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Alternative für Deutschland\" Partei Nachrichten",
+        "\"Alternative für Deutschland\" Pressemitteilungen offizielle Webseite",
+        "\"Alternative für Deutschland\" social media offiziell"
+      ],
+      "search_tags": [
+        "Alternative für Deutschland",
+        "AfD"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:de:freie-demokratische-partei",
+      "country": "DE",
+      "name": "Freie Demokratische Partei",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Freie Demokratische Partei\" Partei Nachrichten",
+        "\"Freie Demokratische Partei\" Pressemitteilungen offizielle Webseite",
+        "\"Freie Demokratische Partei\" social media offiziell"
+      ],
+      "search_tags": [
+        "Freie Demokratische Partei",
+        "FDP"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:de:die-linke",
+      "country": "DE",
+      "name": "Die Linke",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Die Linke\" Partei Nachrichten",
+        "\"Die Linke\" Pressemitteilungen offizielle Webseite",
+        "\"Die Linke\" social media offiziell"
+      ],
+      "search_tags": [
+        "Die Linke"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:de:bu-ndnis-soziale-gerechtigkeit-und-wirtschaftliche-vernunft",
+      "country": "DE",
+      "name": "Bündnis Soziale Gerechtigkeit und Wirtschaftliche Vernunft",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Bündnis Soziale Gerechtigkeit und Wirtschaftliche Vernunft\" Partei Nachrichten",
+        "\"Bündnis Soziale Gerechtigkeit und Wirtschaftliche Vernunft\" Pressemitteilungen offizielle Webseite",
+        "\"Bündnis Soziale Gerechtigkeit und Wirtschaftliche Vernunft\" social media offiziell"
+      ],
+      "search_tags": [
+        "Bündnis Soziale Gerechtigkeit und Wirtschaftliche Vernunft",
+        "BSW"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:de:freie-wa-hler",
+      "country": "DE",
+      "name": "FREIE WÄHLER",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"FREIE WÄHLER\" Partei Nachrichten",
+        "\"FREIE WÄHLER\" Pressemitteilungen offizielle Webseite",
+        "\"FREIE WÄHLER\" social media offiziell"
+      ],
+      "search_tags": [
+        "FREIE WÄHLER"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:de:su-dschleswigscher-wa-hlerverband",
+      "country": "DE",
+      "name": "Südschleswigscher Wählerverband",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Südschleswigscher Wählerverband\" Partei Nachrichten",
+        "\"Südschleswigscher Wählerverband\" Pressemitteilungen offizielle Webseite",
+        "\"Südschleswigscher Wählerverband\" social media offiziell"
+      ],
+      "search_tags": [
+        "Südschleswigscher Wählerverband",
+        "SSW"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:de:volt-deutschland",
+      "country": "DE",
+      "name": "Volt Deutschland",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Volt Deutschland\" Partei Nachrichten",
+        "\"Volt Deutschland\" Pressemitteilungen offizielle Webseite",
+        "\"Volt Deutschland\" social media offiziell"
+      ],
+      "search_tags": [
+        "Volt Deutschland",
+        "Volt"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:de:partei-fu-r-arbeit-rechtsstaat-tierschutz-elitenfo-rderung-und-basis",
+      "country": "DE",
+      "name": "Partei für Arbeit, Rechtsstaat, Tierschutz, Elitenförderung und basisdemokratische Initiative",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Partei für Arbeit, Rechtsstaat, Tierschutz, Elitenförderung und basisdemokratische Initiative\" Partei Nachrichten",
+        "\"Partei für Arbeit, Rechtsstaat, Tierschutz, Elitenförderung und basisdemokratische Initiative\" Pressemitteilungen offizielle Webseite",
+        "\"Partei für Arbeit, Rechtsstaat, Tierschutz, Elitenförderung und basisdemokratische Initiative\" social media offiziell"
+      ],
+      "search_tags": [
+        "Partei für Arbeit, Rechtsstaat, Tierschutz, Elitenförderung und basisdemokratische Initiative",
+        "Die PARTEI"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:de:piratenpartei-deutschland",
+      "country": "DE",
+      "name": "Piratenpartei Deutschland",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Piratenpartei Deutschland\" Partei Nachrichten",
+        "\"Piratenpartei Deutschland\" Pressemitteilungen offizielle Webseite",
+        "\"Piratenpartei Deutschland\" social media offiziell"
+      ],
+      "search_tags": [
+        "Piratenpartei Deutschland",
+        "PIRATEN"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:de:o-kologisch-demokratische-partei",
+      "country": "DE",
+      "name": "Ökologisch-Demokratische Partei",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Ökologisch-Demokratische Partei\" Partei Nachrichten",
+        "\"Ökologisch-Demokratische Partei\" Pressemitteilungen offizielle Webseite",
+        "\"Ökologisch-Demokratische Partei\" social media offiziell"
+      ],
+      "search_tags": [
+        "Ökologisch-Demokratische Partei",
+        "ÖDP"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:de:partei-der-humanisten",
+      "country": "DE",
+      "name": "Partei der Humanisten",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Partei der Humanisten\" Partei Nachrichten",
+        "\"Partei der Humanisten\" Pressemitteilungen offizielle Webseite",
+        "\"Partei der Humanisten\" social media offiziell"
+      ],
+      "search_tags": [
+        "Partei der Humanisten",
+        "PdH"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:de:partei-mensch-klima-tierschutz",
+      "country": "DE",
+      "name": "PARTEI MENSCH KLIMA TIERSCHUTZ",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"PARTEI MENSCH KLIMA TIERSCHUTZ\" Partei Nachrichten",
+        "\"PARTEI MENSCH KLIMA TIERSCHUTZ\" Pressemitteilungen offizielle Webseite",
+        "\"PARTEI MENSCH KLIMA TIERSCHUTZ\" social media offiziell"
+      ],
+      "search_tags": [
+        "PARTEI MENSCH KLIMA TIERSCHUTZ",
+        "Tierschutzpartei"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:de:bayernpartei",
+      "country": "DE",
+      "name": "Bayernpartei",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Bayernpartei\" Partei Nachrichten",
+        "\"Bayernpartei\" Pressemitteilungen offizielle Webseite",
+        "\"Bayernpartei\" social media offiziell"
+      ],
+      "search_tags": [
+        "Bayernpartei",
+        "BP"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:de:brandenburger-vereinigte-bu-rgerbewegungen-freie-wa-hler",
+      "country": "DE",
+      "name": "Brandenburger Vereinigte Bürgerbewegungen / Freie Wähler",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Brandenburger Vereinigte Bürgerbewegungen / Freie Wähler\" Partei Nachrichten",
+        "\"Brandenburger Vereinigte Bürgerbewegungen / Freie Wähler\" Pressemitteilungen offizielle Webseite",
+        "\"Brandenburger Vereinigte Bürgerbewegungen / Freie Wähler\" social media offiziell"
+      ],
+      "search_tags": [
+        "Brandenburger Vereinigte Bürgerbewegungen / Freie Wähler",
+        "BVB / FREIE WÄHLER"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:de:freie-sachsen",
+      "country": "DE",
+      "name": "FREIE SACHSEN",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"FREIE SACHSEN\" Partei Nachrichten",
+        "\"FREIE SACHSEN\" Pressemitteilungen offizielle Webseite",
+        "\"FREIE SACHSEN\" social media offiziell"
+      ],
+      "search_tags": [
+        "FREIE SACHSEN"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:de:bu-ndnis-deutschland",
+      "country": "DE",
+      "name": "BÜNDNIS DEUTSCHLAND",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"BÜNDNIS DEUTSCHLAND\" Partei Nachrichten",
+        "\"BÜNDNIS DEUTSCHLAND\" Pressemitteilungen offizielle Webseite",
+        "\"BÜNDNIS DEUTSCHLAND\" social media offiziell"
+      ],
+      "search_tags": [
+        "BÜNDNIS DEUTSCHLAND"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:de:bu-rger-in-wut",
+      "country": "DE",
+      "name": "BÜRGER IN WUT",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"BÜRGER IN WUT\" Partei Nachrichten",
+        "\"BÜRGER IN WUT\" Pressemitteilungen offizielle Webseite",
+        "\"BÜRGER IN WUT\" social media offiziell"
+      ],
+      "search_tags": [
+        "BÜRGER IN WUT",
+        "BIW"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:de:demokratische-allianz-fu-r-vielfalt-und-aufbruch",
+      "country": "DE",
+      "name": "Demokratische Allianz für Vielfalt und Aufbruch",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Demokratische Allianz für Vielfalt und Aufbruch\" Partei Nachrichten",
+        "\"Demokratische Allianz für Vielfalt und Aufbruch\" Pressemitteilungen offizielle Webseite",
+        "\"Demokratische Allianz für Vielfalt und Aufbruch\" social media offiziell"
+      ],
+      "search_tags": [
+        "Demokratische Allianz für Vielfalt und Aufbruch",
+        "DAVA"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:de:deutsche-kommunistische-partei",
+      "country": "DE",
+      "name": "Deutsche Kommunistische Partei",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Deutsche Kommunistische Partei\" Partei Nachrichten",
+        "\"Deutsche Kommunistische Partei\" Pressemitteilungen offizielle Webseite",
+        "\"Deutsche Kommunistische Partei\" social media offiziell"
+      ],
+      "search_tags": [
+        "Deutsche Kommunistische Partei",
+        "DKP"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:de:partei-des-fortschritts",
+      "country": "DE",
+      "name": "Partei des Fortschritts",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Partei des Fortschritts\" Partei Nachrichten",
+        "\"Partei des Fortschritts\" Pressemitteilungen offizielle Webseite",
+        "\"Partei des Fortschritts\" social media offiziell"
+      ],
+      "search_tags": [
+        "Partei des Fortschritts",
+        "PdF"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:de:familien-partei-deutschlands",
+      "country": "DE",
+      "name": "Familien-Partei Deutschlands",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Familien-Partei Deutschlands\" Partei Nachrichten",
+        "\"Familien-Partei Deutschlands\" Pressemitteilungen offizielle Webseite",
+        "\"Familien-Partei Deutschlands\" social media offiziell"
+      ],
+      "search_tags": [
+        "Familien-Partei Deutschlands",
+        "FAMILIE"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:de:werteunion",
+      "country": "DE",
+      "name": "WerteUnion",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"WerteUnion\" Partei Nachrichten",
+        "\"WerteUnion\" Pressemitteilungen offizielle Webseite",
+        "\"WerteUnion\" social media offiziell"
+      ],
+      "search_tags": [
+        "WerteUnion"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:de:mera25-gemeinsam-fu-r-frieden-solidarita-t-und-freiheit",
+      "country": "DE",
+      "name": "MERA25 - Gemeinsam für Frieden, Solidarität und Freiheit",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"MERA25 - Gemeinsam für Frieden, Solidarität und Freiheit\" Partei Nachrichten",
+        "\"MERA25 - Gemeinsam für Frieden, Solidarität und Freiheit\" Pressemitteilungen offizielle Webseite",
+        "\"MERA25 - Gemeinsam für Frieden, Solidarität und Freiheit\" social media offiziell"
+      ],
+      "search_tags": [
+        "MERA25 - Gemeinsam für Frieden, Solidarität und Freiheit",
+        "MERA25"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:de:klimaliste-deutschland",
+      "country": "DE",
+      "name": "Klimaliste Deutschland",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Klimaliste Deutschland\" Partei Nachrichten",
+        "\"Klimaliste Deutschland\" Pressemitteilungen offizielle Webseite",
+        "\"Klimaliste Deutschland\" social media offiziell"
+      ],
+      "search_tags": [
+        "Klimaliste Deutschland",
+        "KLIMALISTE"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:de:sa-chsische-volkspartei",
+      "country": "DE",
+      "name": "Sächsische Volkspartei",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Sächsische Volkspartei\" Partei Nachrichten",
+        "\"Sächsische Volkspartei\" Pressemitteilungen offizielle Webseite",
+        "\"Sächsische Volkspartei\" social media offiziell"
+      ],
+      "search_tags": [
+        "Sächsische Volkspartei",
+        "SVP"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:de:team-zastrow",
+      "country": "DE",
+      "name": "Team Zastrow",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Team Zastrow\" Partei Nachrichten",
+        "\"Team Zastrow\" Pressemitteilungen offizielle Webseite",
+        "\"Team Zastrow\" social media offiziell"
+      ],
+      "search_tags": [
+        "Team Zastrow"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:de:partei-fu-r-gerechtigkeit-und-menschlichkeit",
+      "country": "DE",
+      "name": "Partei für Gerechtigkeit und Menschlichkeit",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Partei für Gerechtigkeit und Menschlichkeit\" Partei Nachrichten",
+        "\"Partei für Gerechtigkeit und Menschlichkeit\" Pressemitteilungen offizielle Webseite",
+        "\"Partei für Gerechtigkeit und Menschlichkeit\" social media offiziell"
+      ],
+      "search_tags": [
+        "Partei für Gerechtigkeit und Menschlichkeit",
+        "PGM"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:de:feministische-partei-die-frauen",
+      "country": "DE",
+      "name": "Feministische Partei DIE FRAUEN",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Feministische Partei DIE FRAUEN\" Partei Nachrichten",
+        "\"Feministische Partei DIE FRAUEN\" Pressemitteilungen offizielle Webseite",
+        "\"Feministische Partei DIE FRAUEN\" social media offiziell"
+      ],
+      "search_tags": [
+        "Feministische Partei DIE FRAUEN",
+        "DIE FRAUEN"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    }
+  ]
+}
