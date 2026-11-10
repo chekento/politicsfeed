@@ -3,9 +3,29 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **477**
+Anzahl dokumentierter Commits: **479**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-11T00:51:52+01:00 · `edccbe95350e`
+
+**Commit:** docs(release): v0.1.10 details AI/German jobs shortcut and first-evidence 365-day RSS observation history
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/edccbe95350e7aa76ae89666dfa6e887d7867731)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `CHANGELOG.md` |
+
+## 2026-11-10T23:51:35Z · `79379b8be6ad`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/79379b8be6ada731cfb0eec2966abc0361b1a4ff)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-11T00:51:28+01:00 · `444816aa6fb9`
 
