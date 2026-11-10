@@ -18,7 +18,7 @@
 ### Added — official international political sources and parties
 - Initial **27 Ireland political-organization names** from the Irish SIPO *2026 appropriate-officer list* (a dated source list, **not** a proof of current electoral registration); official Electoral Commission party-register index added as separate primary reference.
 - Party candidate register now **106 source-attributed names in 5 countries** (DE 32, CA 14, AU 16, NZ 17, IE 27), with **190 countries** still without candidate entries.
-- Added independent official **UN Geneva press releases RSS**, which was observed to work. This does NOT repair the older failing global UN News endpoint.
+- Added independent official **UN Geneva press releases RSS**, which was observed to work. The older global UN News endpoint previously showed ParseError but recovered in the latest verified snapshot; both endpoints must be monitored independently.
 - After new HTTP-403 blocks were observed against the 2 previously added NZ Beehive feeds, both were **disabled for host-access review**. Do not circumvent restrictions. Feed catalogue now **52 entries / 36 enabled**, including disabled rights-review candidates.
 - Historical/news snapshot source health remains in the dedicated record rather than implying any blocked publisher is successful.
 
@@ -32,7 +32,7 @@
 - General priority is a **transparent ordering heuristic**, not an objective public-interest, truth or event-importance ranking; media availability and multilingual keyword coverage are unequal.
 - Publisher-domain diversity is only a proxy for editorial independence; no publisher ownership groups or independently verified event identities are established.
 - No complete worldwide party data, electoral results, guaranteed uptime or production-level privacy/legal signoff. Screenreader and physical Android checks remain pending.
-- Schleswig-Holstein government feeds and original UN News global feed still require lawful repair or verified alternatives; paused NZ sources require publisher access review before re-enabling.
+- Two Schleswig-Holstein government feeds still require lawful repair or verified alternatives; the older UN News global feed intermittently failed earlier but later recovered; paused NZ sources require publisher access review before re-enabling.
 
 ---
 
