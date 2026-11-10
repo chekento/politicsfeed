@@ -125,3 +125,17 @@
 .signal-story:hover{color:#7affdd;text-decoration:underline}
 @media(max-width:890px){.signals-layout{grid-template-columns:1fr}}
 @media(max-width:520px){.signals-panel{padding:13px}.signals-column{padding:13px}.signals-panel>h2{font-size:17px}}
+
+
+/* Title-mention intensity overlay: never interpret as election results or actual event locations. */
+.geo-region.none{fill:#183b4e}
+.geo-region.low{fill:#227d84}
+.geo-region.mid{fill:#2ba99d}
+.geo-region.high{fill:#69dec0}
+.geo-region.interactive.selected,.geo-region.interactive:hover,.geo-region.interactive:focus-visible{fill:#b8ffe9;stroke:#fff;stroke-width:2.1}
+.geo-mention-legend{display:flex;gap:9px;align-items:center;flex-wrap:wrap;font-size:10px;color:#b2d0d8}
+.legend-item{display:flex;align-items:center;gap:5px}
+.legend-swatch{width:13px;height:13px;border:1px solid #63899f;border-radius:3px}
+.legend-swatch.none{background:#183b4e}.legend-swatch.low{background:#227d84}
+.legend-swatch.mid{background:#2ba99d}.legend-swatch.high{background:#69dec0}
+@media(max-width:680px){.geo-card-header{align-items:flex-start;flex-direction:column}.geo-mention-legend{gap:7px}}
