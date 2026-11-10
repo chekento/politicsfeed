@@ -12,11 +12,18 @@
         url.pathname.startsWith("/wiki/")&&!url.username&&!url.password;
     }catch{return false;}
   };
-  function wikiArticle(party,registry){
+  function wikiArticles(party,registry){
     const links=Array.isArray(registry?.direct_article_links)?registry.direct_article_links:[];
-    const found=links.find(link=>link.party_id===party.id&&link.status==="verified_article_link"&&
-      typeof link.verified_on==="string"&&link.verification==="public_wikipedia_article_page_checked"&&allowedWiki(link.url));
-    return found?{url:found.url,article_title:found.article_title,language:found.language,verified_on:found.verified_on}:null;
+    const preferred=party.country==="DE"?"de":"en";
+    return links.filter(link=>link.party_id===party.id&&link.status==="verified_article_link"&&
+      typeof link.verified_on==="string"&&link.verification==="public_wikipedia_article_page_checked"&&
+      allowedWiki(link.url)&&new URL(link.url).hostname.startsWith(link.language+"."))
+      .sort((a,b)=>(a.language===preferred?-1:0)-(b.language===preferred?-1:0)||a.language.localeCompare(b.language))
+      .map(link=>({url:link.url,article_title:link.article_title,language:link.language,verified_on:link.verified_on}));
+  }
+  function wikiArticle(party,registry,language){
+    const all=wikiArticles(party,registry);
+    return (language?all.find(x=>x.language===language):all[0])||null;
   }
   function wikiSearch(party,language="de"){
     const lang=/^[a-z]{2,3}$/.test(language)?language:"de";
@@ -41,5 +48,5 @@
   function directWikiCounts(parties,registry){
     return parties.filter(p=>Boolean(wikiArticle(p,registry))).length;
   }
-  window.PoliticsMedia=Object.freeze({wikiArticle,wikiSearch,youtubeSearch,youtubeQuery,directWikiCounts,allowedWiki});
+  window.PoliticsMedia=Object.freeze({wikiArticle,wikiArticles,wikiSearch,youtubeSearch,youtubeQuery,directWikiCounts,allowedWiki});
 })();
