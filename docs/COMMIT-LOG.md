@@ -3,9 +3,29 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **443**
+Anzahl dokumentierter Commits: **445**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-11T00:43:59+01:00 · `d29a8926137b`
+
+**Commit:** test(youtube): check German AI labour-market search and safe non-destructive migration from old preset
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/d29a8926137b9328eafdb475d5010d7879985553)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `tests/test_youtube_shortcuts.cjs` |
+
+## 2026-11-10T23:43:53Z · `324d8cd26fcf`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/324d8cd26fcf39c46bc806c0e27eab867b7ee01b)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-11T00:43:46+01:00 · `b6241c12866c`
 
