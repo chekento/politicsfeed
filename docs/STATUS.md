@@ -1,6 +1,6 @@
 # PoliticsFeed — Entwicklungsstand / TODO
 
-**Stand:** 2026-11-10 · **Version:** 0.1.8-alpha · **Status:** private engineering preview, not production release.
+**Stand:** 2026-11-11 · **Version:** 0.1.9-alpha · **Status:** private engineering preview, not production release.
 
 This is a feature-delivery estimate (not factual coverage, test coverage, legal approval, or official political-data completeness). Each estimate refers to the *long-term complete product vision*, including 195 countries plus subnational Germany, not just the small alpha milestone. The final global score is a weighted engineering planning estimate.
 
@@ -11,15 +11,26 @@ This is a feature-delivery estimate (not factual coverage, test coverage, legal 
 | Deutschland hyperlokal | 12 % | 10 % | SH / Stormarn / Ahrensburg-Pilotpfad und offizielle Verweise, Landeskarte | Sämtliche Kommunen, Ratsinfosysteme, Wahlbezirke, amtliche Layer |
 | Wahlzentrum und Ergebnisse | 12 % | 10 % | Länderfilter, echte Wahl-NEWS-Titel und Wahlradar, offizielle Links; keine Stimmzahlen | Amtliche Wahlimporte, Wahlkalender, Live-Ergebnisse, Auszählungsstand, Wahlhistorie, lizenzierte Prognosen |
 | Parteien & politische Entitäten | 10 % | 30 % | 106 historische/quellenbelegte Namen aus DE/CA/AU/NZ/IE, 8 amtliche Register-Einstiegsquellen, Status-/Alias-/Quellenplanung | Verifiziertes internationales Parteienregister, Parteienstatus, regionale Organisationen, historische Daten |
-| Responsive App, Branding & UX | 8 % | 94 % | Web-PWA, Premium-SVG-Icon, orbitaler Ladebildschirm, mobile Diagrammalternative; Chromium-Screenshots | Android-native Assets/Launchscreen, Endgerätetest, Feinschliff und Zugänglichkeit-Audit |
+| Responsive App, Branding & UX | 8 % | 95 % | Web-PWA, Premium-SVG-Icon, orbitaler Ladebildschirm, mobile Diagrammalternative; Chromium-Screenshots | Android-native Assets/Launchscreen, Endgerätetest, Feinschliff und Zugänglichkeit-Audit |
 | Diagramme & Statistikvisualisierung | 6 % | 76 % | Tatsächliche RSS-Titel, regional erwähnte Ortsnamen, vorsichtige Ähnlichkeitsgruppen, Wahl-Stichwort-Radar und zugängliche Tabellen | Echte Wahl-, Parlaments-, Gesellschafts- und Haushaltsdaten samt Diagrammtypen |
 | Rechtskonformität / Datenschutzaudit | 8 % | 25 % | No-tracking Architektur, Quellenkennzeichnung, EU-AI-Act/DSGVO-Checkliste | Konkretes Betreiberimpressum, Datenschutzprüfung Hosting/Logs, Quellenrechte, juristische Freigabe |
-| Qualitätssicherung | 4 % | 86 % | Python-Retry-/Signaltests, Keywordtests, GeoJSON-CI und reale Desktop-/Mobil-Chromium-Screenshots | Browser-E2E, Accessibility/Screenreader, mobile Performance, Security Audit |
+| Qualitätssicherung | 4 % | 88 % | Python-Retry-/Signaltests, Keywordtests, GeoJSON-CI und reale Desktop-/Mobil-Chromium-Screenshots | Browser-E2E, Accessibility/Screenreader, mobile Performance, Security Audit |
 | Versionierung & Change-Dokumentation | 2 % | 95 % | Versioniertes CHANGELOG, alle Änderungen über Git-Commits, automatisierte Commit-Liste, Release-Branch | Regelmäßiges Release-Gate, Änderungsprüfung und weitere Release-Historie |
-| Einstellungen & Nutzerfokus | 3 % | 70 % | News-Prioritätsmenü: Neueste/Allgemein/Meine, 5 Regler, 6 Themen, 8 Wörter, Länderfokus, lokale Einwilligung und vollständiger Reset | Personalisierbares Dashboard, Geo-Fokus, Import/Export, granularer Datenschutz |
+| Einstellungen & Nutzerfokus | 3 % | 80 % | News-Prioritäten plus Untertab mit 3 YouTube-Vorlagen, 24 frei belegbaren Plätzen, Reihenfolge, Bearbeitung und einwilligungsbasierter lokaler Speicherung | Personalisierbares Dashboard, Geo-Fokus, Import/Export, granularer Datenschutz |
 | **Gewichteter Projektfortschritt (Schätzung)** | **100 %** | **ca. 38 %** | **Funktionsfähige Alpha-Grundlage** | **Großer Daten- und Compliance-Ausbau offen** |
 
 Weighted estimate = sum(weight × delivery estimate) / 100, rounded; scores are planning judgements and will be re-evaluated as acceptance tests are implemented.
+
+## v0.1.9-alpha — Persönliche YouTube-Suchshortcuts
+- [x] Untertab „YouTube-Shortcuts“ im Party-Research-Bereich mit eigener responsiver Oberfläche; Parteikatalog und bestehende Medienlinks bleiben unverändert
+- [x] Drei voreingestellte politische Suchvorlagen: allgemein („Politik Nachrichten aktuell weltweit“), speziell („Bundestag aktuelle Debatte Gesetze Deutschland“) und sehr speziell („Kreistag Stormarn Haushalt Sitzung Beschlüsse“)
+- [x] **60/30/10 % ausschließlich als illustrative Gewichtung der drei Beispieltypen**, ausdrücklich keine empirisch erfasste YouTube-Suchhäufigkeit oder politische Popularitätsaussage
+- [x] Bis zu 24 selbst belegbare YouTube-Suchshortcuts, davon zu Beginn 3 Beispiele und 21 freie Plätze; Hinzufügen, Bearbeiten, Löschen, Hoch-/Herunterschieben und Beispiele wiederherstellen
+- [x] Externe YouTube-Suchergebnisse per sicher kodierter URL erst nach Nutzerklick, ohne YouTube-API, automatische Videodaten oder Suchverlaufstracking
+- [x] Wiederverwendung der bestehenden freiwilligen lokalen Speichereinwilligung: ohne Opt-in nur für laufende Sitzung; Löschung erfasst auch persönliche YouTube-Suchbegriffe
+- [x] Separate Node-Regressionstests und echte Chromium-Desktop-/390px-Smartphone-Screenshots für Vorlagen, Editieren, Benutzer-Slots, Reihenfolge, Speicherung nach Opt-in und Entfernen
+- [ ] Gerätespezifischer Android-/Screenreader-Audit, Cloud-Synchronisation ausschließlich bei späterer gesonderter Datenschutzentscheidung
+- [ ] Nächstes Kernziel: amtliche Wahlstatistiken, dokumentierte politische Ereignisse und weltweit mehr Parteien/Newsquellen – kein unnötiger Vorrang für kosmetische Ergänzungen
 
 ## v0.1.8-alpha — Prioritätsmenü und internationale Quellenpflege
 - [x] **News-Prioritätssortierung direkt neben den vorhandenen Nachrichtenfiltern:** „Neueste zuerst“, „Allgemeine Priorität“, „Meine Priorität“
@@ -163,4 +174,4 @@ Weighted estimate = sum(weight × delivery estimate) / 100, rounded; scores are 
 - [ ] Optional source-cited AI research, only after separate EU AI Act design evaluation.
 - [ ] Android distribution, polished adaptive icons, notifications and production monitoring.
 
-See [PRIORITY.md](PRIORITY.md), [MEDIA.md](MEDIA.md), [PARTIES.md](PARTIES.md), [PARTY-COVERAGE.md](PARTY-COVERAGE.md), [SIGNALS.md](SIGNALS.md), [CHANGELOG.md](../CHANGELOG.md), [commit-by-commit history](COMMIT-LOG.md), [MAPS.md](MAPS.md), [COMPLIANCE.md](COMPLIANCE.md).
+See [YOUTUBE-SHORTCUTS.md](YOUTUBE-SHORTCUTS.md), [PRIORITY.md](PRIORITY.md), [MEDIA.md](MEDIA.md), [PARTIES.md](PARTIES.md), [PARTY-COVERAGE.md](PARTY-COVERAGE.md), [SIGNALS.md](SIGNALS.md), [CHANGELOG.md](../CHANGELOG.md), [commit-by-commit history](COMMIT-LOG.md), [MAPS.md](MAPS.md), [COMPLIANCE.md](COMPLIANCE.md).
