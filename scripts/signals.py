@@ -31,8 +31,8 @@ PLACES = (
     ("DE-SN", "Sachsen", "federal_state"),
     ("DE-ST", "Sachsen-Anhalt", "federal_state"),
     ("DE-TH", "Thüringen", "federal_state"),
-    ("DE-SH-062", "Kreis Stormarn", "district"),
-    ("DE-SH-062-AHRENSBURG", "Ahrensburg", "municipality"),
+    ("pf:de:stormarn", "Kreis Stormarn", "district"),
+    ("pf:de:ahrensburg", "Ahrensburg", "municipality"),
 )
 
 # Terms used only for comparing HEADLINE strings, not classifying politics.
