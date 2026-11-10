@@ -3,9 +3,29 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **335**
+Anzahl dokumentierter Commits: **337**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T23:12:24+01:00 · `f6f4589d05a4`
+
+**Commit:** docs(parties): add dated New Zealand election-party evidence and per-party news source growth policy
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/f6f4589d05a4c3e9f8c7477cce6d829fe323f07d)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/PARTIES.md` |
+
+## 2026-11-10T22:12:06Z · `6f9f00ad5909`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/6f9f00ad5909874e332ce79d4029aed499c0d3b4)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T22:11:52Z · `72fc7b4084c0`
 
