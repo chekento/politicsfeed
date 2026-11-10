@@ -1,0 +1,239 @@
+# PoliticsFeed — vollständige Git-Änderungshistorie
+
+> Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
+> Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
+
+Anzahl dokumentierter Commits: **22**
+
+Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T21:18:03+01:00 · `263f8a788c63`
+
+**Commit:** ci(history): regenerate complete Git change log after code pushes
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/263f8a788c63ae2b64f86f49d2c77ef4d1926f67)
+
+| Änderung | Pfad |
+|:--|:--|
+| A | `.github/workflows/changelog.yml` |
+
+## 2026-11-10T21:17:51+01:00 · `5efb8318a1a5`
+
+**Commit:** feat(history): automatic immutable commit-and-file audit trail generator
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/5efb8318a1a5465bf42ad447482e5ad918dffdd4)
+
+| Änderung | Pfad |
+|:--|:--|
+| A | `scripts/update_commit_log.py` |
+
+## 2026-11-10T21:17:32+01:00 · `77b4c0b89f12`
+
+**Commit:** docs(map): record open data sources, geometry simplification and tile-policy limits
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/77b4c0b89f12ae2c4ed4a95e307205c6fe62c434)
+
+| Änderung | Pfad |
+|:--|:--|
+| A | `docs/MAPS.md` |
+
+## 2026-11-10T21:15:44+01:00 · `0e994d192faf`
+
+**Commit:** style: refine responsive maps, honest charts and animated premium splash screen
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/0e994d192fafb7a2fba20ca9e03952a821c3cd26)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `styles.css` |
+
+## 2026-11-10T21:15:07+01:00 · `f85f407c2b3b`
+
+**Commit:** design: integrate custom splash loader, map/chart bundles and history navigation
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/f85f407c2b3b17b29d9b23ecff3c66252a925bc4)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `index.html` |
+
+## 2026-11-10T21:14:47+01:00 · `f2f601e17dc8`
+
+**Commit:** design: add self-hosted orbital loading-screen artwork
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/f2f601e17dc8b1b43e71f79808e4c6a5274628b2)
+
+| Änderung | Pfad |
+|:--|:--|
+| A | `assets/splash-orbit.svg` |
+
+## 2026-11-10T21:14:44+01:00 · `9c3a9181b423`
+
+**Commit:** design: replace app icon with original PoliticsFeed vector identity
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/9c3a9181b42313b68bdcab1dcf521e6653cf65bd)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `assets/icon.svg` |
+
+## 2026-11-10T21:13:46+01:00 · `47c4449e3cee`
+
+**Commit:** feat: embed real source-based charts and interactive country/state maps in dashboard
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/47c4449e3cee2ce986d7dcf4333822d6f4ceb08f)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `app.js` |
+
+## 2026-11-10T21:13:24+01:00 · `701f99c0dcee`
+
+**Commit:** feat(charts): add honest RSS snapshot charts and accessible tables
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/701f99c0dcee72895492763e4b86b39ef3c4d5c2)
+
+| Änderung | Pfad |
+|:--|:--|
+| A | `charts.js` |
+
+## 2026-11-10T21:13:22+01:00 · `ad44ed32327d`
+
+**Commit:** feat(map): add self-hosted Natural Earth SVG geovisualization
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/ad44ed32327d2e8f19a5a885e3b83d34a20b6cfb)
+
+| Änderung | Pfad |
+|:--|:--|
+| A | `maps.js` |
+
+## 2026-11-10T21:09:53+01:00 · `d19d73d0c43d`
+
+**Commit:** data: vendor simplified states Natural Earth public-domain geometry
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/d19d73d0c43d3dab3a765388ede39d23203fa72a)
+
+| Änderung | Pfad |
+|:--|:--|
+| A | `data/geo/germany-states.geojson` |
+
+## 2026-11-10T21:09:50+01:00 · `be696476402c`
+
+**Commit:** data: vendor simplified world Natural Earth public-domain geometry
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/be696476402c6b9b0c9e29806ef318642907c9a0)
+
+| Änderung | Pfad |
+|:--|:--|
+| A | `data/geo/world-110m.geojson` |
+
+## 2026-11-10T21:03:45+01:00 · `6c9f375c2fda`
+
+**Commit:** docs: record PoliticsFeed v0.1.0-alpha source release and verified limitations
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/6c9f375c2fda3637d7c79c246d01a443f85a7f2b)
+
+| Änderung | Pfad |
+|:--|:--|
+| A | `CHANGELOG.md` |
+
+## 2026-11-10T21:03:02+01:00 · `6c4c6ff13425`
+
+**Commit:** docs: strengthen EU AI Act democratic-process and political advertising safeguards
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/6c4c6ff1342599cf22a3ede99931fb97ead7bde1)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMPLIANCE.md` |
+
+## 2026-11-10T21:02:02+01:00 · `da563478a5b1`
+
+**Commit:** style: make country focus controls responsive and keyboard accessible
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/da563478a5b1a58fd51617b931c55283d41ce408)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `styles.css` |
+
+## 2026-11-10T21:01:52+01:00 · `a15fb08c4e5f`
+
+**Commit:** ci: validate JavaScript syntax, 195 country registry, JSON and RSS tests
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/a15fb08c4e5f54160548cff160b127cd72db527c)
+
+| Änderung | Pfad |
+|:--|:--|
+| A | `.github/workflows/ci.yml` |
+
+## 2026-11-10T21:01:29+01:00 · `a399d9c53817`
+
+**Commit:** feat: add multi-country focus watchlist and privacy-oriented external research
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/a399d9c53817f6ea86bee53d07ab666ea02d4e49)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `app.js` |
+
+## 2026-11-10T20:59:58+01:00 · `0fe50da0c182`
+
+**Commit:** feat: add interactive global/news/elections/parties/Germany/deep-source UI v0.1.0-alpha
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/0fe50da0c182e59a8ace6653c65ccaabc5491042)
+
+| Änderung | Pfad |
+|:--|:--|
+| A | `app.js` |
+
+## 2026-11-10T20:56:45+01:00 · `2ca2b7703233`
+
+**Commit:** feat: integrate PoliticsFeed responsive PWA shell with refreshed RSS snapshot
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/2ca2b77032334b95db726de2e4ac65db859e5253)
+
+| Änderung | Pfad |
+|:--|:--|
+| A | `.nojekyll` |
+| A | `assets/icon.svg` |
+| A | `index.html` |
+| A | `manifest.webmanifest` |
+| A | `styles.css` |
+
+## 2026-11-10T19:53:43Z · `33b9906de2e7`
+
+**Commit:** data: refresh attributed RSS headlines [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/33b9906de2e7d67f94d56a20df9fe1f6316cfa7e)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news.json` |
+
+## 2026-11-10T20:52:59+01:00 · `5bf7c4623153`
+
+**Commit:** feat: add rights-conscious RSS ingestion, tests, scheduling and compliance groundwork
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/5bf7c46231536bb96a18e145d282d77a3a32ed8a)
+
+| Änderung | Pfad |
+|:--|:--|
+| A | `.github/workflows/refresh.yml` |
+| M | `README.md` |
+| A | `config/sources.json` |
+| A | `data/news.json` |
+| A | `docs/COMPLIANCE.md` |
+| A | `docs/ROADMAP.md` |
+| A | `scripts/refresh.py` |
+| A | `tests/test_refresh.py` |
+
+## 2026-11-10T20:48:37+01:00 · `c975c2aa1d8d`
+
+**Commit:** chore: initialize PoliticsFeed privacy-first v0.1.0-alpha repository
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/c975c2aa1d8d1fadbd4109aaf9ebcb89f83a76a8)
+
+| Änderung | Pfad |
+|:--|:--|
+| A | `README.md` |
