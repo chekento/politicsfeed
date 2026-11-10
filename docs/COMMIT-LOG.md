@@ -3,9 +3,40 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **324**
+Anzahl dokumentierter Commits: **327**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T23:09:28+01:00 · `849d374eff7b`
+
+**Commit:** docs(status): track v0.1.7 four-country party coverage, RSS source health timeline and 36% weighted estimate
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/849d374eff7b52b5e0bcbd7b063d6fe1141c4c74)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/STATUS.md` |
+
+## 2026-11-10T22:09:12Z · `51d08133d9ea`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/51d08133d9ea1f0b76b8634d0ca5322b45c55500)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-10T22:08:50Z · `946170c29b2d`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/946170c29b2d6eb66de69edba7a82d4505831719)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T23:08:43+01:00 · `2f7eef2028a6`
 
