@@ -1,0 +1,1285 @@
+{
+  "schema_version": 1,
+  "version": "0.1.4-alpha",
+  "generated_on": "2026-11-10",
+  "scope": "Initial Germany evidence-backed seed; NOT complete Germany/world register, NOT a party legal status confirmation",
+  "source_policy": "Party entries remain unverified until checked against country-specific legal authority; public title-only facts with primary source. Social handles MUST be sourced before addition.",
+  "parties": [
+    {
+      "id": "pf:de:christlich-demokratische-union-deutschlands",
+      "country": "DE",
+      "jurisdiction": "national",
+      "official_name": "Christlich Demokratische Union Deutschlands",
+      "short_name": "CDU",
+      "aliases": [
+        "Christlich Demokratische Union Deutschlands",
+        "CDU"
+      ],
+      "search_tags": [
+        {
+          "term": "Christlich Demokratische Union Deutschlands",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "CDU",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_party_documents_collection",
+        "url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Listed in documentation collection; does not establish legal party status or current activity"
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-02-10",
+        "method": "named_party_collection",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:de:christlich-soziale-union-in-bayern-e-v",
+      "country": "DE",
+      "jurisdiction": "regional",
+      "official_name": "Christlich-Soziale Union in Bayern e.V.",
+      "short_name": "CSU",
+      "aliases": [
+        "Christlich-Soziale Union in Bayern e.V.",
+        "CSU"
+      ],
+      "search_tags": [
+        {
+          "term": "Christlich-Soziale Union in Bayern e.V.",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "CSU",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_party_documents_collection",
+        "url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Listed in documentation collection; does not establish legal party status or current activity"
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-02-10",
+        "method": "named_party_collection",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:de:sozialdemokratische-partei-deutschlands",
+      "country": "DE",
+      "jurisdiction": "national",
+      "official_name": "Sozialdemokratische Partei Deutschlands",
+      "short_name": "SPD",
+      "aliases": [
+        "Sozialdemokratische Partei Deutschlands",
+        "SPD"
+      ],
+      "search_tags": [
+        {
+          "term": "Sozialdemokratische Partei Deutschlands",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "SPD",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_party_documents_collection",
+        "url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Listed in documentation collection; does not establish legal party status or current activity"
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-02-10",
+        "method": "named_party_collection",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:de:bu-ndnis-90-die-gru-nen",
+      "country": "DE",
+      "jurisdiction": "national",
+      "official_name": "BÜNDNIS 90/DIE GRÜNEN",
+      "short_name": "GRÜNE",
+      "aliases": [
+        "BÜNDNIS 90/DIE GRÜNEN",
+        "GRÜNE"
+      ],
+      "search_tags": [
+        {
+          "term": "BÜNDNIS 90/DIE GRÜNEN",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "GRÜNE",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_party_documents_collection",
+        "url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Listed in documentation collection; does not establish legal party status or current activity"
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-02-10",
+        "method": "named_party_collection",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:de:alternative-fu-r-deutschland",
+      "country": "DE",
+      "jurisdiction": "national",
+      "official_name": "Alternative für Deutschland",
+      "short_name": "AfD",
+      "aliases": [
+        "Alternative für Deutschland",
+        "AfD"
+      ],
+      "search_tags": [
+        {
+          "term": "Alternative für Deutschland",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "AfD",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_party_documents_collection",
+        "url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Listed in documentation collection; does not establish legal party status or current activity"
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-02-10",
+        "method": "named_party_collection",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:de:freie-demokratische-partei",
+      "country": "DE",
+      "jurisdiction": "national",
+      "official_name": "Freie Demokratische Partei",
+      "short_name": "FDP",
+      "aliases": [
+        "Freie Demokratische Partei",
+        "FDP"
+      ],
+      "search_tags": [
+        {
+          "term": "Freie Demokratische Partei",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "FDP",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_party_documents_collection",
+        "url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Listed in documentation collection; does not establish legal party status or current activity"
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-02-10",
+        "method": "named_party_collection",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:de:die-linke",
+      "country": "DE",
+      "jurisdiction": "national",
+      "official_name": "Die Linke",
+      "short_name": "Die Linke",
+      "aliases": [
+        "Die Linke"
+      ],
+      "search_tags": [
+        {
+          "term": "Die Linke",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_party_documents_collection",
+        "url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Listed in documentation collection; does not establish legal party status or current activity"
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-02-10",
+        "method": "named_party_collection",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:de:bu-ndnis-soziale-gerechtigkeit-und-wirtschaftliche-vernunft",
+      "country": "DE",
+      "jurisdiction": "national",
+      "official_name": "Bündnis Soziale Gerechtigkeit und Wirtschaftliche Vernunft",
+      "short_name": "BSW",
+      "aliases": [
+        "Bündnis Soziale Gerechtigkeit und Wirtschaftliche Vernunft",
+        "BSW"
+      ],
+      "search_tags": [
+        {
+          "term": "Bündnis Soziale Gerechtigkeit und Wirtschaftliche Vernunft",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "BSW",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_party_documents_collection",
+        "url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Listed in documentation collection; does not establish legal party status or current activity"
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-02-10",
+        "method": "named_party_collection",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:de:freie-wa-hler",
+      "country": "DE",
+      "jurisdiction": "national",
+      "official_name": "FREIE WÄHLER",
+      "short_name": "FREIE WÄHLER",
+      "aliases": [
+        "FREIE WÄHLER"
+      ],
+      "search_tags": [
+        {
+          "term": "FREIE WÄHLER",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_party_documents_collection",
+        "url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Listed in documentation collection; does not establish legal party status or current activity"
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-02-10",
+        "method": "named_party_collection",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:de:su-dschleswigscher-wa-hlerverband",
+      "country": "DE",
+      "jurisdiction": "regional",
+      "official_name": "Südschleswigscher Wählerverband",
+      "short_name": "SSW",
+      "aliases": [
+        "Südschleswigscher Wählerverband",
+        "SSW"
+      ],
+      "search_tags": [
+        {
+          "term": "Südschleswigscher Wählerverband",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "SSW",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_party_documents_collection",
+        "url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Listed in documentation collection; does not establish legal party status or current activity"
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-02-10",
+        "method": "named_party_collection",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:de:volt-deutschland",
+      "country": "DE",
+      "jurisdiction": "national",
+      "official_name": "Volt Deutschland",
+      "short_name": "Volt",
+      "aliases": [
+        "Volt Deutschland",
+        "Volt"
+      ],
+      "search_tags": [
+        {
+          "term": "Volt Deutschland",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "Volt",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_party_documents_collection",
+        "url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Listed in documentation collection; does not establish legal party status or current activity"
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-02-10",
+        "method": "named_party_collection",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:de:partei-fu-r-arbeit-rechtsstaat-tierschutz-elitenfo-rderung-und-basis",
+      "country": "DE",
+      "jurisdiction": "national",
+      "official_name": "Partei für Arbeit, Rechtsstaat, Tierschutz, Elitenförderung und basisdemokratische Initiative",
+      "short_name": "Die PARTEI",
+      "aliases": [
+        "Partei für Arbeit, Rechtsstaat, Tierschutz, Elitenförderung und basisdemokratische Initiative",
+        "Die PARTEI"
+      ],
+      "search_tags": [
+        {
+          "term": "Partei für Arbeit, Rechtsstaat, Tierschutz, Elitenförderung und basisdemokratische Initiative",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "Die PARTEI",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_party_documents_collection",
+        "url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Listed in documentation collection; does not establish legal party status or current activity"
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-02-10",
+        "method": "named_party_collection",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:de:piratenpartei-deutschland",
+      "country": "DE",
+      "jurisdiction": "national",
+      "official_name": "Piratenpartei Deutschland",
+      "short_name": "PIRATEN",
+      "aliases": [
+        "Piratenpartei Deutschland",
+        "PIRATEN"
+      ],
+      "search_tags": [
+        {
+          "term": "Piratenpartei Deutschland",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "PIRATEN",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_party_documents_collection",
+        "url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Listed in documentation collection; does not establish legal party status or current activity"
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-02-10",
+        "method": "named_party_collection",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:de:o-kologisch-demokratische-partei",
+      "country": "DE",
+      "jurisdiction": "national",
+      "official_name": "Ökologisch-Demokratische Partei",
+      "short_name": "ÖDP",
+      "aliases": [
+        "Ökologisch-Demokratische Partei",
+        "ÖDP"
+      ],
+      "search_tags": [
+        {
+          "term": "Ökologisch-Demokratische Partei",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "ÖDP",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_party_documents_collection",
+        "url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Listed in documentation collection; does not establish legal party status or current activity"
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-02-10",
+        "method": "named_party_collection",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:de:partei-der-humanisten",
+      "country": "DE",
+      "jurisdiction": "national",
+      "official_name": "Partei der Humanisten",
+      "short_name": "PdH",
+      "aliases": [
+        "Partei der Humanisten",
+        "PdH"
+      ],
+      "search_tags": [
+        {
+          "term": "Partei der Humanisten",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "PdH",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_party_documents_collection",
+        "url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Listed in documentation collection; does not establish legal party status or current activity"
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-02-10",
+        "method": "named_party_collection",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:de:partei-mensch-klima-tierschutz",
+      "country": "DE",
+      "jurisdiction": "national",
+      "official_name": "PARTEI MENSCH KLIMA TIERSCHUTZ",
+      "short_name": "Tierschutzpartei",
+      "aliases": [
+        "PARTEI MENSCH KLIMA TIERSCHUTZ",
+        "Tierschutzpartei"
+      ],
+      "search_tags": [
+        {
+          "term": "PARTEI MENSCH KLIMA TIERSCHUTZ",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "Tierschutzpartei",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_party_documents_collection",
+        "url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Listed in documentation collection; does not establish legal party status or current activity"
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-02-10",
+        "method": "named_party_collection",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:de:bayernpartei",
+      "country": "DE",
+      "jurisdiction": "regional",
+      "official_name": "Bayernpartei",
+      "short_name": "BP",
+      "aliases": [
+        "Bayernpartei",
+        "BP"
+      ],
+      "search_tags": [
+        {
+          "term": "Bayernpartei",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "BP",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_party_documents_collection",
+        "url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Listed in documentation collection; does not establish legal party status or current activity"
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-02-10",
+        "method": "named_party_collection",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:de:brandenburger-vereinigte-bu-rgerbewegungen-freie-wa-hler",
+      "country": "DE",
+      "jurisdiction": "regional",
+      "official_name": "Brandenburger Vereinigte Bürgerbewegungen / Freie Wähler",
+      "short_name": "BVB / FREIE WÄHLER",
+      "aliases": [
+        "Brandenburger Vereinigte Bürgerbewegungen / Freie Wähler",
+        "BVB / FREIE WÄHLER"
+      ],
+      "search_tags": [
+        {
+          "term": "Brandenburger Vereinigte Bürgerbewegungen / Freie Wähler",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "BVB / FREIE WÄHLER",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_party_documents_collection",
+        "url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Listed in documentation collection; does not establish legal party status or current activity"
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-02-10",
+        "method": "named_party_collection",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:de:freie-sachsen",
+      "country": "DE",
+      "jurisdiction": "regional",
+      "official_name": "FREIE SACHSEN",
+      "short_name": "FREIE SACHSEN",
+      "aliases": [
+        "FREIE SACHSEN"
+      ],
+      "search_tags": [
+        {
+          "term": "FREIE SACHSEN",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_party_documents_collection",
+        "url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Listed in documentation collection; does not establish legal party status or current activity"
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-02-10",
+        "method": "named_party_collection",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:de:bu-ndnis-deutschland",
+      "country": "DE",
+      "jurisdiction": "national",
+      "official_name": "BÜNDNIS DEUTSCHLAND",
+      "short_name": "BÜNDNIS DEUTSCHLAND",
+      "aliases": [
+        "BÜNDNIS DEUTSCHLAND"
+      ],
+      "search_tags": [
+        {
+          "term": "BÜNDNIS DEUTSCHLAND",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_party_documents_collection",
+        "url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Listed in documentation collection; does not establish legal party status or current activity"
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-02-10",
+        "method": "named_party_collection",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:de:bu-rger-in-wut",
+      "country": "DE",
+      "jurisdiction": "regional",
+      "official_name": "BÜRGER IN WUT",
+      "short_name": "BIW",
+      "aliases": [
+        "BÜRGER IN WUT",
+        "BIW"
+      ],
+      "search_tags": [
+        {
+          "term": "BÜRGER IN WUT",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "BIW",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_party_documents_collection",
+        "url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Listed in documentation collection; does not establish legal party status or current activity"
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-02-10",
+        "method": "named_party_collection",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:de:demokratische-allianz-fu-r-vielfalt-und-aufbruch",
+      "country": "DE",
+      "jurisdiction": "national",
+      "official_name": "Demokratische Allianz für Vielfalt und Aufbruch",
+      "short_name": "DAVA",
+      "aliases": [
+        "Demokratische Allianz für Vielfalt und Aufbruch",
+        "DAVA"
+      ],
+      "search_tags": [
+        {
+          "term": "Demokratische Allianz für Vielfalt und Aufbruch",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "DAVA",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_party_documents_collection",
+        "url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Listed in documentation collection; does not establish legal party status or current activity"
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-02-10",
+        "method": "named_party_collection",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:de:deutsche-kommunistische-partei",
+      "country": "DE",
+      "jurisdiction": "national",
+      "official_name": "Deutsche Kommunistische Partei",
+      "short_name": "DKP",
+      "aliases": [
+        "Deutsche Kommunistische Partei",
+        "DKP"
+      ],
+      "search_tags": [
+        {
+          "term": "Deutsche Kommunistische Partei",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "DKP",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_party_documents_collection",
+        "url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Listed in documentation collection; does not establish legal party status or current activity"
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-02-10",
+        "method": "named_party_collection",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:de:partei-des-fortschritts",
+      "country": "DE",
+      "jurisdiction": "national",
+      "official_name": "Partei des Fortschritts",
+      "short_name": "PdF",
+      "aliases": [
+        "Partei des Fortschritts",
+        "PdF"
+      ],
+      "search_tags": [
+        {
+          "term": "Partei des Fortschritts",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "PdF",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_party_documents_collection",
+        "url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Listed in documentation collection; does not establish legal party status or current activity"
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-02-10",
+        "method": "named_party_collection",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:de:familien-partei-deutschlands",
+      "country": "DE",
+      "jurisdiction": "national",
+      "official_name": "Familien-Partei Deutschlands",
+      "short_name": "FAMILIE",
+      "aliases": [
+        "Familien-Partei Deutschlands",
+        "FAMILIE"
+      ],
+      "search_tags": [
+        {
+          "term": "Familien-Partei Deutschlands",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "FAMILIE",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_party_documents_collection",
+        "url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Listed in documentation collection; does not establish legal party status or current activity"
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-02-10",
+        "method": "named_party_collection",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:de:werteunion",
+      "country": "DE",
+      "jurisdiction": "national",
+      "official_name": "WerteUnion",
+      "short_name": "WerteUnion",
+      "aliases": [
+        "WerteUnion"
+      ],
+      "search_tags": [
+        {
+          "term": "WerteUnion",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_party_documents_collection",
+        "url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Listed in documentation collection; does not establish legal party status or current activity"
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-02-10",
+        "method": "named_party_collection",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:de:mera25-gemeinsam-fu-r-frieden-solidarita-t-und-freiheit",
+      "country": "DE",
+      "jurisdiction": "national",
+      "official_name": "MERA25 - Gemeinsam für Frieden, Solidarität und Freiheit",
+      "short_name": "MERA25",
+      "aliases": [
+        "MERA25 - Gemeinsam für Frieden, Solidarität und Freiheit",
+        "MERA25"
+      ],
+      "search_tags": [
+        {
+          "term": "MERA25 - Gemeinsam für Frieden, Solidarität und Freiheit",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "MERA25",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_party_documents_collection",
+        "url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Listed in documentation collection; does not establish legal party status or current activity"
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-02-10",
+        "method": "named_party_collection",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:de:klimaliste-deutschland",
+      "country": "DE",
+      "jurisdiction": "national",
+      "official_name": "Klimaliste Deutschland",
+      "short_name": "KLIMALISTE",
+      "aliases": [
+        "Klimaliste Deutschland",
+        "KLIMALISTE"
+      ],
+      "search_tags": [
+        {
+          "term": "Klimaliste Deutschland",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "KLIMALISTE",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_party_documents_collection",
+        "url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Listed in documentation collection; does not establish legal party status or current activity"
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-02-10",
+        "method": "named_party_collection",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:de:sa-chsische-volkspartei",
+      "country": "DE",
+      "jurisdiction": "regional",
+      "official_name": "Sächsische Volkspartei",
+      "short_name": "SVP",
+      "aliases": [
+        "Sächsische Volkspartei",
+        "SVP"
+      ],
+      "search_tags": [
+        {
+          "term": "Sächsische Volkspartei",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "SVP",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_party_documents_collection",
+        "url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Listed in documentation collection; does not establish legal party status or current activity"
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-02-10",
+        "method": "named_party_collection",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:de:team-zastrow",
+      "country": "DE",
+      "jurisdiction": "regional",
+      "official_name": "Team Zastrow",
+      "short_name": "Team Zastrow",
+      "aliases": [
+        "Team Zastrow"
+      ],
+      "search_tags": [
+        {
+          "term": "Team Zastrow",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_party_documents_collection",
+        "url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Listed in documentation collection; does not establish legal party status or current activity"
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-02-10",
+        "method": "named_party_collection",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:de:partei-fu-r-gerechtigkeit-und-menschlichkeit",
+      "country": "DE",
+      "jurisdiction": "national",
+      "official_name": "Partei für Gerechtigkeit und Menschlichkeit",
+      "short_name": "PGM",
+      "aliases": [
+        "Partei für Gerechtigkeit und Menschlichkeit",
+        "PGM"
+      ],
+      "search_tags": [
+        {
+          "term": "Partei für Gerechtigkeit und Menschlichkeit",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "PGM",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_party_documents_collection",
+        "url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Listed in documentation collection; does not establish legal party status or current activity"
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-02-10",
+        "method": "named_party_collection",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:de:feministische-partei-die-frauen",
+      "country": "DE",
+      "jurisdiction": "national",
+      "official_name": "Feministische Partei DIE FRAUEN",
+      "short_name": "DIE FRAUEN",
+      "aliases": [
+        "Feministische Partei DIE FRAUEN",
+        "DIE FRAUEN"
+      ],
+      "search_tags": [
+        {
+          "term": "Feministische Partei DIE FRAUEN",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "DIE FRAUEN",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_party_documents_collection",
+        "url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung/downloads.html",
+        "accessed_on": "2026-11-10",
+        "scope_note": "Listed in documentation collection; does not establish legal party status or current activity"
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2027-02-10",
+        "method": "named_party_collection",
+        "manual_review_required": true
+      }
+    }
+  ]
+}
