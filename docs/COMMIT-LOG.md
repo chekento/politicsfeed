@@ -3,9 +3,29 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **123**
+Anzahl dokumentierter Commits: **125**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T21:56:59+01:00 · `4f5c7ae6c2d0`
+
+**Commit:** docs(release): record full v0.1.3 title-geography, confidence rules, map overlays and correction tests
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/4f5c7ae6c2d0a1c45230262ccbe45a61064f1849)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `CHANGELOG.md` |
+
+## 2026-11-10T20:56:04Z · `3bd9674bc42a`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/3bd9674bc42a901bdeba59244641b3a96d7552d7)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T21:55:57+01:00 · `41011aaf06ae`
 
