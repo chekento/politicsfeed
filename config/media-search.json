@@ -69,8 +69,8 @@
     {
       "id": "year",
       "label": "Aktuelles Jahr",
-      "suffix_de": "2026",
-      "suffix_en": "2026"
+      "suffix_de": "{year}",
+      "suffix_en": "{year}"
     },
     {
       "id": "historical",
