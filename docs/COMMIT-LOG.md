@@ -3,9 +3,29 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **376**
+Anzahl dokumentierter Commits: **378**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T23:30:47+01:00 · `d7188774c1b5`
+
+**Commit:** data(parties): generate v0.1.8 international coverage and source-discovery plans for 106 candidates
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/d7188774c1b5ba1b4ff6d3851f7a5994666e0d77)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `scripts/party_catalog.py` |
+
+## 2026-11-10T22:30:41Z · `79e34a38e09d`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/79e34a38e09d66f3b60e878c07fec8188d9c5330)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T23:30:34+01:00 · `f4237df68033`
 
