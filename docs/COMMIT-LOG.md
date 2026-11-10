@@ -3,9 +3,29 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **50**
+Anzahl dokumentierter Commits: **52**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T21:31:42+01:00 · `23254452c956`
+
+**Commit:** feat(ui): consistent country brief, election keyword news radar, source retry diagnostics and stale-label cards
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/23254452c95658f7ecbf1a9d715b695cb6004a3d)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `app.js` |
+
+## 2026-11-10T20:30:46Z · `2fa325bef203`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/2fa325bef203e21a5dba9f18211d623547daa2c8)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T21:30:39+01:00 · `da9f3b74fd92`
 
