@@ -3,9 +3,49 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **84**
+Anzahl dokumentierter Commits: **88**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T20:42:02Z · `f8ae35da2118`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/f8ae35da2118437ea4b59717d6ac6109c5e134dd)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
+
+## 2026-11-10T21:42:02+01:00 · `072de5b7613a`
+
+**Commit:** test: never classify HTML access challenge as a successful empty news feed
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/072de5b7613a6e3ba658c8019106e5191776a145)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `tests/test_retry_queue.py` |
+
+## 2026-11-10T21:41:55+01:00 · `890534a5530d`
+
+**Commit:** fix(ingestion): flag HTML/challenge responses as source errors instead of empty healthy feeds
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/890534a5530d54726c9cc0d529fe771b679dfbb8)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `scripts/refresh.py` |
+
+## 2026-11-10T20:41:28Z · `94e74be56dc5`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/94e74be56dc51b8f5496e3d443d00cee6610c05f)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T20:41:18Z · `fc20e35c3826`
 
