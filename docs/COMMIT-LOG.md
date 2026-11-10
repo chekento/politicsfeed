@@ -3,9 +3,29 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **189**
+Anzahl dokumentierter Commits: **191**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T22:24:04+01:00 · `92578a916297`
+
+**Commit:** docs(status): advance v0.1.4 party catalog progress and enumerate 195-country gap plan
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/92578a916297ec8f0238d6b732de87efd7986297)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/STATUS.md` |
+
+## 2026-11-10T21:23:36Z · `461b5c05fde2`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/461b5c05fde2b2a379aa07f8f9e409fadf23ee6a)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T22:23:28+01:00 · `e49a0c5bdfe2`
 
