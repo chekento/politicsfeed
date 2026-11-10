@@ -1,0 +1,223 @@
+# PoliticsFeed – World Party Coverage
+
+**Version:** v0.1.4-alpha · **State:** Incomplete global parties registry
+
+Countries in scope: **195** · countries with candidate records: **1** · remaining countries: **194**.
+
+Candidate party entries: **32** · manually reviewed: **0** · fully audited countries: **0**.
+
+**Do not confuse a listed party with an active party.** A German entry from the Bundeswahlleiterin documents collection is not a legally definitive party recognition, and local electoral lists may be absent.
+
+Every blank country means **NOT YET RESEARCHED**, not 'there are no parties'.
+
+For each country the registry will later add current official register/party sources, regional parties, historical records, names and aliases, social URLs, source timestamps and periodic validity review.
+
+## Coverage by country (ISO 3166-1 alpha-2)
+
+| ISO | Candidate entries | Reviewed entries | Collection status |
+|:---|---:|---:|:---|
+| AD | 0 | 0 | not_started |
+| AE | 0 | 0 | not_started |
+| AF | 0 | 0 | not_started |
+| AG | 0 | 0 | not_started |
+| AL | 0 | 0 | not_started |
+| AM | 0 | 0 | not_started |
+| AO | 0 | 0 | not_started |
+| AR | 0 | 0 | not_started |
+| AT | 0 | 0 | not_started |
+| AU | 0 | 0 | not_started |
+| AZ | 0 | 0 | not_started |
+| BA | 0 | 0 | not_started |
+| BB | 0 | 0 | not_started |
+| BD | 0 | 0 | not_started |
+| BE | 0 | 0 | not_started |
+| BF | 0 | 0 | not_started |
+| BG | 0 | 0 | not_started |
+| BH | 0 | 0 | not_started |
+| BI | 0 | 0 | not_started |
+| BJ | 0 | 0 | not_started |
+| BN | 0 | 0 | not_started |
+| BO | 0 | 0 | not_started |
+| BR | 0 | 0 | not_started |
+| BS | 0 | 0 | not_started |
+| BT | 0 | 0 | not_started |
+| BW | 0 | 0 | not_started |
+| BY | 0 | 0 | not_started |
+| BZ | 0 | 0 | not_started |
+| CA | 0 | 0 | not_started |
+| CD | 0 | 0 | not_started |
+| CF | 0 | 0 | not_started |
+| CG | 0 | 0 | not_started |
+| CH | 0 | 0 | not_started |
+| CI | 0 | 0 | not_started |
+| CL | 0 | 0 | not_started |
+| CM | 0 | 0 | not_started |
+| CN | 0 | 0 | not_started |
+| CO | 0 | 0 | not_started |
+| CR | 0 | 0 | not_started |
+| CU | 0 | 0 | not_started |
+| CV | 0 | 0 | not_started |
+| CY | 0 | 0 | not_started |
+| CZ | 0 | 0 | not_started |
+| DE | 32 | 0 | seeded_incomplete |
+| DJ | 0 | 0 | not_started |
+| DK | 0 | 0 | not_started |
+| DM | 0 | 0 | not_started |
+| DO | 0 | 0 | not_started |
+| DZ | 0 | 0 | not_started |
+| EC | 0 | 0 | not_started |
+| EE | 0 | 0 | not_started |
+| EG | 0 | 0 | not_started |
+| ER | 0 | 0 | not_started |
+| ES | 0 | 0 | not_started |
+| ET | 0 | 0 | not_started |
+| FI | 0 | 0 | not_started |
+| FJ | 0 | 0 | not_started |
+| FM | 0 | 0 | not_started |
+| FR | 0 | 0 | not_started |
+| GA | 0 | 0 | not_started |
+| GB | 0 | 0 | not_started |
+| GD | 0 | 0 | not_started |
+| GE | 0 | 0 | not_started |
+| GH | 0 | 0 | not_started |
+| GM | 0 | 0 | not_started |
+| GN | 0 | 0 | not_started |
+| GQ | 0 | 0 | not_started |
+| GR | 0 | 0 | not_started |
+| GT | 0 | 0 | not_started |
+| GW | 0 | 0 | not_started |
+| GY | 0 | 0 | not_started |
+| HN | 0 | 0 | not_started |
+| HR | 0 | 0 | not_started |
+| HT | 0 | 0 | not_started |
+| HU | 0 | 0 | not_started |
+| ID | 0 | 0 | not_started |
+| IE | 0 | 0 | not_started |
+| IL | 0 | 0 | not_started |
+| IN | 0 | 0 | not_started |
+| IQ | 0 | 0 | not_started |
+| IR | 0 | 0 | not_started |
+| IS | 0 | 0 | not_started |
+| IT | 0 | 0 | not_started |
+| JM | 0 | 0 | not_started |
+| JO | 0 | 0 | not_started |
+| JP | 0 | 0 | not_started |
+| KE | 0 | 0 | not_started |
+| KG | 0 | 0 | not_started |
+| KH | 0 | 0 | not_started |
+| KI | 0 | 0 | not_started |
+| KM | 0 | 0 | not_started |
+| KN | 0 | 0 | not_started |
+| KP | 0 | 0 | not_started |
+| KR | 0 | 0 | not_started |
+| KW | 0 | 0 | not_started |
+| KZ | 0 | 0 | not_started |
+| LA | 0 | 0 | not_started |
+| LB | 0 | 0 | not_started |
+| LC | 0 | 0 | not_started |
+| LI | 0 | 0 | not_started |
+| LK | 0 | 0 | not_started |
+| LR | 0 | 0 | not_started |
+| LS | 0 | 0 | not_started |
+| LT | 0 | 0 | not_started |
+| LU | 0 | 0 | not_started |
+| LV | 0 | 0 | not_started |
+| LY | 0 | 0 | not_started |
+| MA | 0 | 0 | not_started |
+| MC | 0 | 0 | not_started |
+| MD | 0 | 0 | not_started |
+| ME | 0 | 0 | not_started |
+| MG | 0 | 0 | not_started |
+| MH | 0 | 0 | not_started |
+| MK | 0 | 0 | not_started |
+| ML | 0 | 0 | not_started |
+| MM | 0 | 0 | not_started |
+| MN | 0 | 0 | not_started |
+| MR | 0 | 0 | not_started |
+| MT | 0 | 0 | not_started |
+| MU | 0 | 0 | not_started |
+| MV | 0 | 0 | not_started |
+| MW | 0 | 0 | not_started |
+| MX | 0 | 0 | not_started |
+| MY | 0 | 0 | not_started |
+| MZ | 0 | 0 | not_started |
+| NA | 0 | 0 | not_started |
+| NE | 0 | 0 | not_started |
+| NG | 0 | 0 | not_started |
+| NI | 0 | 0 | not_started |
+| NL | 0 | 0 | not_started |
+| NO | 0 | 0 | not_started |
+| NP | 0 | 0 | not_started |
+| NR | 0 | 0 | not_started |
+| NZ | 0 | 0 | not_started |
+| OM | 0 | 0 | not_started |
+| PA | 0 | 0 | not_started |
+| PE | 0 | 0 | not_started |
+| PG | 0 | 0 | not_started |
+| PH | 0 | 0 | not_started |
+| PK | 0 | 0 | not_started |
+| PL | 0 | 0 | not_started |
+| PS | 0 | 0 | not_started |
+| PT | 0 | 0 | not_started |
+| PW | 0 | 0 | not_started |
+| PY | 0 | 0 | not_started |
+| QA | 0 | 0 | not_started |
+| RO | 0 | 0 | not_started |
+| RS | 0 | 0 | not_started |
+| RU | 0 | 0 | not_started |
+| RW | 0 | 0 | not_started |
+| SA | 0 | 0 | not_started |
+| SB | 0 | 0 | not_started |
+| SC | 0 | 0 | not_started |
+| SD | 0 | 0 | not_started |
+| SE | 0 | 0 | not_started |
+| SG | 0 | 0 | not_started |
+| SI | 0 | 0 | not_started |
+| SK | 0 | 0 | not_started |
+| SL | 0 | 0 | not_started |
+| SM | 0 | 0 | not_started |
+| SN | 0 | 0 | not_started |
+| SO | 0 | 0 | not_started |
+| SR | 0 | 0 | not_started |
+| SS | 0 | 0 | not_started |
+| ST | 0 | 0 | not_started |
+| SV | 0 | 0 | not_started |
+| SY | 0 | 0 | not_started |
+| SZ | 0 | 0 | not_started |
+| TD | 0 | 0 | not_started |
+| TG | 0 | 0 | not_started |
+| TH | 0 | 0 | not_started |
+| TJ | 0 | 0 | not_started |
+| TL | 0 | 0 | not_started |
+| TM | 0 | 0 | not_started |
+| TN | 0 | 0 | not_started |
+| TO | 0 | 0 | not_started |
+| TR | 0 | 0 | not_started |
+| TT | 0 | 0 | not_started |
+| TV | 0 | 0 | not_started |
+| TZ | 0 | 0 | not_started |
+| UA | 0 | 0 | not_started |
+| UG | 0 | 0 | not_started |
+| US | 0 | 0 | not_started |
+| UY | 0 | 0 | not_started |
+| UZ | 0 | 0 | not_started |
+| VA | 0 | 0 | not_started |
+| VC | 0 | 0 | not_started |
+| VE | 0 | 0 | not_started |
+| VN | 0 | 0 | not_started |
+| VU | 0 | 0 | not_started |
+| WS | 0 | 0 | not_started |
+| YE | 0 | 0 | not_started |
+| ZA | 0 | 0 | not_started |
+| ZM | 0 | 0 | not_started |
+| ZW | 0 | 0 | not_started |
+
+## Integration and rights
+
+This seed is sourced from the German Federal Returning Officer's party document collection, cited per record. The collection does NOT establish universal party status.
+The Party Facts bulk CSV and ParlGov data are reference candidates only until per-dataset redistribution/licence terms are verified. Wikidata CC0 structured dumps can provide additional candidate metadata but are not official status sources.
+International import is offline and staged, never automatically merged, never inferred from a single acronym.
+
+- [Party model and audits](PARTIES.md)
+- [News/official data separation](ANALYTICS.md)
+- [Full version history](../CHANGELOG.md)
