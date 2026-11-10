@@ -3,9 +3,52 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **378**
+Anzahl dokumentierter Commits: **382**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T23:31:25+01:00 · `016a33924352`
+
+**Commit:** docs(release): record full 0.1.8 user-controlled priority scoring, 106 parties, UN Geneva and NZ 403 pause
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/016a33924352e31cc81f63acc7386cb5139b6e20)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `CHANGELOG.md` |
+
+## 2026-11-10T22:31:17Z · `596988cf07c5`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/596988cf07c5a6607f48da4d0b8359e6f3d222d4)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-10T22:30:56Z · `fe0238ce1390`
+
+**Commit:** data(parties): refresh transparent source-coverage and review queue
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/fe0238ce1390415bc20b9abb72bdad62feaa67ef)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/party-coverage.json` |
+| M | `data/party-source-plan.json` |
+| M | `docs/PARTY-COVERAGE.md` |
+
+## 2026-11-10T22:30:56Z · `ffc48402a096`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/ffc48402a096e505a8efb3900eb466fb54605d19)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T23:30:47+01:00 · `d7188774c1b5`
 
