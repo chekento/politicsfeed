@@ -194,7 +194,7 @@ def stage_csv(path,dataset,source_url,licence,countries,maxrows=MAX_IMPORT_ROWS)
     """
     if not https(source_url):
         raise ValueError("Source URL must be HTTPS")
-    if not licence or len(licence.strip())<4:
+    if not licence or len(licence.strip())<3:
         raise ValueError("Explicit licence name / redistribution basis is required")
     if not re.fullmatch("[a-zA-Z0-9_-]{2,48}",dataset):
         raise ValueError("Dataset key must be safe and stable")
