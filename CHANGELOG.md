@@ -1,5 +1,35 @@
 # Changelog
 
+## v0.1.7-alpha — 2026-11-10
+
+**Private development release: four-country party catalogue, official New Zealand feeds, auditable RSS uptime. Not public or legally cleared.**
+
+### Added — genuine country-by-country political entity coverage
+- Added **17 party names** from the New Zealand Electoral Commission's official **9 October 2026** announcement of registered political parties submitting party lists for the 2026 general election. Explicitly treated as a **dated election-participation snapshot**, not a lifetime guarantee of current registration.
+- Party candidate registry grew from **62 to 79 names across four countries**: Germany 32, Canada 14, Australia 16, New Zealand 17. **191 of 195 states have no catalogued party records**. No worldwide completeness or legal-party-status assertion.
+- Added seventh primary-source party-register directory: Elections New Zealand's official current register and election-specific evidence.
+
+### Added — new rights-attributed news sources
+- Added two **enabled** New Zealand Crown/government RSS feeds: Beehive all ministry releases and Local Government portfolio updates. Only dated titles + outbound official links are stored; the official Beehive.govt.nz Crown-copyright exception and attribution instructions are recorded.
+- Added Radio New Zealand Politics RSS as a **disabled rights-review candidate**, not an activated provider.
+- Source directory now has **51 feed entries, 37 enabled**. First verified after-addition fetch: **34 of 37 enabled feeds successful**, including both newly added NZ government feeds, 3 still failed (two Schleswig-Holstein government endpoints and one UN News parse error).
+- Updated two SH state-government URLs using the exact publicly listed official feed URLs and query parameters. Both still showed network errors in a subsequent verified run; repair remains an open task, and all other feeds continue.
+
+### Added — persistent, honest technical source-reliability indicators
+- New `scripts/source_health.py` creates a bounded **180-calendar-day observation ledger** in `data/source-health-history.json`, with daily per-feed ok/blocked/rate-limited/invalid/failed totals, successful checks, second attempts, failure streaks and last success.
+- The ledger begins with real observations only, never backfills fake historic checks; disabled feeds are not treated as failures. Data for one day is aggregated across scheduled runs.
+- RSS collector persists source-status metadata, fresh vs stale counts and health history after each run; automated GitHub refresh commits the news snapshot and observation ledger in the same batch.
+- New responsive Sources dashboard gives a 14-observed-day technical uptime bar series and explicit failure streak warnings. **Not** political quality ratings, news volume, popularity or a real historical uptime SLA.
+- Added targeted no-network regression tests for history retention, failure recovery, disabled feeds, date safety and atomic JSON writes. CI checks source-health file integrity; Chromium QA checks the source panel and NZ catalog.
+
+### Maintenance and limitations
+- Documentation includes `docs/RELIABILITY.md`, updated `docs/STATUS.md` and country-coverage auto-generated report.
+- Weekly party catalog check and Wikimedia link integrity monitor remain scheduled; the latter's first live probe is still pending.
+- Before production, independent monitoring, backup/restore, publisher rights audits and official election-data imports are required.
+- Despite four countries having some candidate records, the national/municipal party directories are not complete. GitHub Actions scheduled refresh is best effort, not guaranteed real-time operation.
+
+---
+
 ## v0.1.6-alpha — 2026-11-10
 
 **Private engineering preview — expanding source-attributed international party data and multilingual encyclopaedia research. Not publicly deployed or legally cleared.**
