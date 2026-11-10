@@ -3,9 +3,29 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **161**
+Anzahl dokumentierter Commits: **163**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T22:15:47+01:00 · `67a4f08b27a6`
+
+**Commit:** fix(import): accept recognised short licence identifiers such as CC0 in offline candidate staging
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/67a4f08b27a6ac19cebe1549a103ad5276b9eece)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `scripts/party_catalog.py` |
+
+## 2026-11-10T21:15:33Z · `c00276ae93b5`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/c00276ae93b5eeaf7c0a6014c521ac9f44d440c2)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T22:15:26+01:00 · `5de87cc88bf2`
 
