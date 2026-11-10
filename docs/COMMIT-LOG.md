@@ -3,9 +3,29 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **147**
+Anzahl dokumentierter Commits: **149**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T22:11:06+01:00 · `af1d4ca68939`
+
+**Commit:** docs: add 195-state gap matrix that distinguishes unresearched countries from zero parties
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/af1d4ca68939623c2c4482d0112af22e5c009041)
+
+| Änderung | Pfad |
+|:--|:--|
+| A | `docs/PARTY-COVERAGE.md` |
+
+## 2026-11-10T21:10:57Z · `e69f452eea04`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/e69f452eea04fabf0b7ae72454a42d90fefd6dfd)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T22:10:50+01:00 · `46477b26b228`
 
