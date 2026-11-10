@@ -204,3 +204,49 @@
 .health-fill{height:100%;background:linear-gradient(90deg,#179b8f,#7affd8);border-radius:99px}
 .reliability-panel .media-note{font-size:10px;line-height:1.5;color:#94b5c1}
 @media(max-width:650px){.reliability-panel{padding:12px}.health-timeline{grid-template-columns:repeat(4,minmax(0,1fr))}.health-stats{grid-template-columns:1fr 1fr}.health-stat:last-child{grid-column:1/-1}}
+
+
+/* v0.1.8 · transparent news prioritization. Never a political popularity score. */
+.filter-suite{display:grid;gap:11px;margin:0 0 16px}
+.filter-suite .toolbar{margin:0}
+.priority-container{border:1px solid #355b6d;border-radius:14px;background:linear-gradient(125deg,#112f42,#0b2132);box-shadow:0 10px 24px #0410192e;overflow:hidden}
+.priority-header{padding:12px 15px;display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+.priority-header-label{font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:#a3c6d2;font-weight:800}
+.priority-header .priority-mode{max-width:240px;min-width:185px;flex:1;background:#092535;border-color:#407182;color:#bff5ea}
+.priority-header .priority-edit{font-size:11px;margin-left:auto;border-color:#448779;color:#a2fbe2}
+.priority-settings{padding:19px;border-top:1px solid #365c6d;background:radial-gradient(ellipse at 90% 0,#286d7055,transparent 60%),#0d2435}
+.priority-settings[hidden]{display:none}
+.priority-settings h3{color:#eafffa;font-size:17px;margin:0 0 9px;letter-spacing:-.022em}
+.priority-explanation{font-size:11px;line-height:1.65;color:#afc8d4;margin:0 0 17px;max-width:840px}
+.priority-settings-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+.priority-weights,.priority-picks{display:grid;align-content:start;gap:11px;padding:15px;background:#0e2a3a;border:1px solid #315466;border-radius:12px;min-width:0}
+.priority-settings h4{color:#d4f8ee;font-size:13px;margin:0 0 4px}
+.priority-weight{display:grid;gap:5px;padding:5px 0}
+.priority-weight-row{display:flex;justify-content:space-between;gap:8px;font-size:11px;align-items:baseline}
+.priority-weight-row strong{color:#d4ebe8;font-weight:650}
+.priority-weight-value{color:#8bffe2;font-variant-numeric:tabular-nums;font-size:13px;font-weight:800}
+.priority-weight input[type="range"]{width:100%;accent-color:#64e4c8;min-height:25px;cursor:pointer}
+.priority-weight small{color:#96b5c3;font-size:10px;line-height:1.45}
+.priority-topics{display:flex;flex-wrap:wrap;gap:8px}
+.priority-topic{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:8px 10px;border:1px solid #3b6772;background:#102f41;color:#c4e3e7;font-size:11px;cursor:pointer}
+.priority-topic:has(input:checked){background:#1e635e;border-color:#72dec6;color:#effff8}
+.priority-topic input{accent-color:#50d8b8}
+.priority-keywords{display:grid;gap:7px;margin:6px 0}
+.priority-label{font-size:11px;color:#d0e9ec;font-weight:650}
+.priority-keywords .field{width:100%;min-width:0;background:#0a2535}
+.priority-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:17px}
+.priority-actions .btn{white-space:normal}
+.priority-privacy{font-size:10px;line-height:1.6;color:#90b3c0;margin:14px 0 0}
+.priority-why{margin:9px 0 0;border-top:1px solid #2d5061;padding-top:7px}
+.priority-why summary{color:#8adcca;font-size:10px;font-weight:650;cursor:pointer;display:list-item;list-style:disclosure-closed inside}
+.priority-why[open] summary{list-style:disclosure-open inside}
+.priority-reason-list{margin:7px 0 0 16px;padding:0;color:#b0cbd1;font-size:10px;line-height:1.6}
+@media(max-width:900px){.priority-settings-grid{grid-template-columns:1fr}}
+@media(max-width:590px){
+  .priority-header{padding:11px;gap:8px}
+  .priority-header-label{width:100%}
+  .priority-header .priority-mode{max-width:none;min-width:0}
+  .priority-header .priority-edit{margin-left:0}
+  .priority-settings{padding:12px}
+  .priority-weights,.priority-picks{padding:12px}
+}
