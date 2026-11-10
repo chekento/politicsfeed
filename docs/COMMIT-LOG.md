@@ -3,9 +3,39 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **304**
+Anzahl dokumentierter Commits: **307**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T23:05:02+01:00 · `0431be56a854`
+
+**Commit:** test: validate dated 17 New Zealand party election-list entries and 4-country coverage
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/0431be56a854a798d14b72713d6e5d48b393742a)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `tests/test_party_catalog.py` |
+
+## 2026-11-10T23:04:59+01:00 · `76b41859c50a`
+
+**Commit:** test: accept 79 documented party-name candidates in international media matching
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/76b41859c50a48d9992c2eac55287bb7c0fcfba5)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `tests/test_media.cjs` |
+
+## 2026-11-10T22:04:35Z · `af1a7a421a66`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/af1a7a421a6601d63b8408def1be06e00dc0b836)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T23:04:27+01:00 · `2e8e22fa3082`
 
