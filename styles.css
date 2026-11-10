@@ -267,3 +267,44 @@
 .topic-overview-note{font-size:10px;line-height:1.5;color:#97b8c5;margin:13px 0 0}
 @media(max-width:950px){.topic-overview-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:550px){.topic-overview{padding:13px}.topic-overview-grid{grid-template-columns:1fr}}
+
+
+/* v0.1.9-alpha · personal, editable, privacy-first YouTube search shortcuts. */
+.party-subtabs{display:flex;flex-wrap:wrap;gap:8px;padding:5px;margin:1px 0 17px;background:#0d2334;border:1px solid #33586c;border-radius:13px}
+.party-subtab{appearance:none;border:1px solid transparent;border-radius:9px;padding:11px 16px;min-height:41px;color:#b5ccd5;background:transparent;font:inherit;font-weight:700;font-size:12px;cursor:pointer}
+.party-subtab.active{border-color:#53ae9e;background:linear-gradient(145deg,#18534f,#173a4b);color:#e7fff7;box-shadow:0 5px 16px #00000030}
+.party-subtab:focus-visible{outline:2px solid #95ffdf;outline-offset:2px}
+.shortcut-explainer{margin:17px 0 12px;padding:16px 18px;border:1px solid #336773;background:linear-gradient(135deg,#133d46,#0b273a);border-radius:13px}
+.shortcut-explainer strong{display:block;font-size:13px;color:#aaffdf}
+.shortcut-explainer p{font-size:11px;line-height:1.6;margin:7px 0 0;color:#b6d3dc}
+.shortcut-toolbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:11px;margin:12px 0 6px}
+.shortcut-counter{font-size:12px;font-weight:760;color:#c1e9ef}
+.shortcut-consent{display:flex;align-items:center;gap:9px;cursor:pointer;color:#d2e9ec;font-size:11px;line-height:1.45}
+.shortcut-consent input{accent-color:#40cba9;width:16px;height:16px;flex-shrink:0}
+.shortcut-privacy{color:#9fbfcb;font-size:10px;line-height:1.55;margin:6px 0 17px}
+.shortcut-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin:12px 0 22px}
+.shortcut-card{min-width:0;padding:17px;background:radial-gradient(ellipse at 100% 0%,#245a654d,transparent 56%),linear-gradient(140deg,#112d40,#0d2434);border:1px solid #335c6a;border-radius:15px;box-shadow:0 10px 26px #00000024;display:flex;flex-direction:column;gap:13px}
+.shortcut-card-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.shortcut-card-title{min-width:0;flex:1}
+.shortcut-position{display:block;color:#77c3b8;font-size:9px;font-weight:800;letter-spacing:.10em;margin-bottom:6px}
+.shortcut-card h3{margin:0;color:#e6fff6;font-size:16px;line-height:1.3;overflow-wrap:anywhere}
+.shortcut-share,.shortcut-own{border-radius:99px;padding:6px 9px;font-size:10px;font-weight:750;line-height:1.15;white-space:nowrap;color:#b9ffed;border:1px solid #3c998a;background:#164b4a}
+.shortcut-own{color:#b9d9e5;border-color:#526a7a;background:#213b4d}
+.shortcut-query{font-size:12px;line-height:1.55;color:#b8d4e0;overflow-wrap:anywhere;margin:0;min-height:34px}
+.shortcut-actions{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto}
+.shortcut-actions .btn{white-space:normal;font-size:11px}
+.shortcut-actions .btn:disabled{opacity:.35;cursor:not-allowed}
+.shortcut-remove{color:#ffced4;border-color:#684754}
+.shortcut-edit-form{border-top:1px solid #315669;padding-top:14px;display:grid;gap:11px}
+.shortcut-field{display:grid;gap:6px;min-width:0;color:#cfe8ed;font-size:11px;font-weight:650}
+.shortcut-field .field{width:100%;min-width:0;background:#0b2536}
+.shortcut-error{color:#ffd2d2;background:#522e3b;border:1px solid #8d5361;border-radius:9px;padding:9px 11px;font-size:11px}
+.shortcut-error[hidden]{display:none}
+.shortcut-composer{padding:21px;background:linear-gradient(145deg,#102e3d,#0b1e2e);border:1px solid #36616b;border-radius:16px;margin:12px 0 20px;display:flex;align-items:flex-start;flex-direction:column;gap:12px}
+.shortcut-composer h2{font-size:20px;color:#e8fff9;margin:0}
+.shortcut-composer .note{font-size:11px;margin:0;line-height:1.6}
+.shortcut-composer-fields{width:100%;display:grid;grid-template-columns:1fr 1.4fr;gap:12px}
+.shortcut-reset-hint{font-size:10px;color:#96b4c1;margin:-7px 0 0}
+@media(max-width:950px){.shortcut-grid{grid-template-columns:1fr}}
+@media(max-width:680px){.shortcut-composer-fields{grid-template-columns:1fr}.shortcut-composer{padding:14px}.shortcut-card{padding:13px}.shortcut-explainer{padding:13px}}
+@media(max-width:470px){.party-subtabs{display:grid;grid-template-columns:1fr 1fr}.party-subtab{padding:10px 5px;font-size:11px}.shortcut-toolbar{align-items:flex-start;flex-direction:column}}
