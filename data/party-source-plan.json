@@ -2,7 +2,7 @@
   "schema": 1,
   "version": "0.1.7-alpha",
   "generated_on": "2026-11-10",
-  "party_plan_count": 79,
+  "party_plan_count": 106,
   "discovery_policy": "As new party records are added, generate source-discovery recipes. Sources become active only after URL, rights, public RSS availability, authenticity, and maintenance audit. Searches do not automatically scrape social networks or news sites.",
   "plans": [
     {
@@ -2039,6 +2039,681 @@
         "official_social_only_after_verification"
       ],
       "provenance_url": "https://elections.nz/media-and-news/2026/candidate-and-party-lists-released",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ie:100-redress-party",
+      "country": "IE",
+      "name": "100% Redress Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"100% Redress Party\" Partei Nachrichten",
+        "\"100% Redress Party\" Pressemitteilungen offizielle Webseite",
+        "\"100% Redress Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "100% Redress Party"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ie:aontu",
+      "country": "IE",
+      "name": "Aontú",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Aontú\" Partei Nachrichten",
+        "\"Aontú\" Pressemitteilungen offizielle Webseite",
+        "\"Aontú\" social media offiziell"
+      ],
+      "search_tags": [
+        "Aontú"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ie:communist-party-of-ireland",
+      "country": "IE",
+      "name": "Communist Party of Ireland",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Communist Party of Ireland\" Partei Nachrichten",
+        "\"Communist Party of Ireland\" Pressemitteilungen offizielle Webseite",
+        "\"Communist Party of Ireland\" social media offiziell"
+      ],
+      "search_tags": [
+        "Communist Party of Ireland"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ie:liberty-republic",
+      "country": "IE",
+      "name": "Liberty Republic",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Liberty Republic\" Partei Nachrichten",
+        "\"Liberty Republic\" Pressemitteilungen offizielle Webseite",
+        "\"Liberty Republic\" social media offiziell"
+      ],
+      "search_tags": [
+        "Liberty Republic"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ie:farmers-alliance",
+      "country": "IE",
+      "name": "Farmers Alliance",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Farmers Alliance\" Partei Nachrichten",
+        "\"Farmers Alliance\" Pressemitteilungen offizielle Webseite",
+        "\"Farmers Alliance\" social media offiziell"
+      ],
+      "search_tags": [
+        "Farmers Alliance"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ie:fianna-fail",
+      "country": "IE",
+      "name": "Fianna Fáil",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Fianna Fáil\" Partei Nachrichten",
+        "\"Fianna Fáil\" Pressemitteilungen offizielle Webseite",
+        "\"Fianna Fáil\" social media offiziell"
+      ],
+      "search_tags": [
+        "Fianna Fáil"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ie:fine-gael",
+      "country": "IE",
+      "name": "Fine Gael",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Fine Gael\" Partei Nachrichten",
+        "\"Fine Gael\" Pressemitteilungen offizielle Webseite",
+        "\"Fine Gael\" social media offiziell"
+      ],
+      "search_tags": [
+        "Fine Gael"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ie:fis-nua",
+      "country": "IE",
+      "name": "Fís Nua",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Fís Nua\" Partei Nachrichten",
+        "\"Fís Nua\" Pressemitteilungen offizielle Webseite",
+        "\"Fís Nua\" social media offiziell"
+      ],
+      "search_tags": [
+        "Fís Nua"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ie:green-party-comhaontas-glas",
+      "country": "IE",
+      "name": "Green Party/Comhaontas Glas",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Green Party/Comhaontas Glas\" Partei Nachrichten",
+        "\"Green Party/Comhaontas Glas\" Pressemitteilungen offizielle Webseite",
+        "\"Green Party/Comhaontas Glas\" social media offiziell"
+      ],
+      "search_tags": [
+        "Green Party/Comhaontas Glas"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ie:human-dignity-alliance",
+      "country": "IE",
+      "name": "Human Dignity Alliance",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Human Dignity Alliance\" Partei Nachrichten",
+        "\"Human Dignity Alliance\" Pressemitteilungen offizielle Webseite",
+        "\"Human Dignity Alliance\" social media offiziell"
+      ],
+      "search_tags": [
+        "Human Dignity Alliance"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ie:independent-ireland",
+      "country": "IE",
+      "name": "Independent Ireland",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Independent Ireland\" Partei Nachrichten",
+        "\"Independent Ireland\" Pressemitteilungen offizielle Webseite",
+        "\"Independent Ireland\" social media offiziell"
+      ],
+      "search_tags": [
+        "Independent Ireland"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ie:ireland-first",
+      "country": "IE",
+      "name": "Ireland First",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Ireland First\" Partei Nachrichten",
+        "\"Ireland First\" Pressemitteilungen offizielle Webseite",
+        "\"Ireland First\" social media offiziell"
+      ],
+      "search_tags": [
+        "Ireland First"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ie:irish-freedom-party",
+      "country": "IE",
+      "name": "Irish Freedom Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Irish Freedom Party\" Partei Nachrichten",
+        "\"Irish Freedom Party\" Pressemitteilungen offizielle Webseite",
+        "\"Irish Freedom Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "Irish Freedom Party"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ie:kerry-independent-alliance",
+      "country": "IE",
+      "name": "Kerry Independent Alliance",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Kerry Independent Alliance\" Partei Nachrichten",
+        "\"Kerry Independent Alliance\" Pressemitteilungen offizielle Webseite",
+        "\"Kerry Independent Alliance\" social media offiziell"
+      ],
+      "search_tags": [
+        "Kerry Independent Alliance"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ie:labour-party",
+      "country": "IE",
+      "name": "Labour Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Labour Party\" Partei Nachrichten",
+        "\"Labour Party\" Pressemitteilungen offizielle Webseite",
+        "\"Labour Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "Labour Party"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ie:national-party",
+      "country": "IE",
+      "name": "National Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"National Party\" Partei Nachrichten",
+        "\"National Party\" Pressemitteilungen offizielle Webseite",
+        "\"National Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "National Party"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ie:party-for-animal-welfare",
+      "country": "IE",
+      "name": "Party for Animal Welfare",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Party for Animal Welfare\" Partei Nachrichten",
+        "\"Party for Animal Welfare\" Pressemitteilungen offizielle Webseite",
+        "\"Party for Animal Welfare\" social media offiziell"
+      ],
+      "search_tags": [
+        "Party for Animal Welfare"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ie:centre-party-of-ireland",
+      "country": "IE",
+      "name": "Centre Party of Ireland",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Centre Party of Ireland\" Partei Nachrichten",
+        "\"Centre Party of Ireland\" Pressemitteilungen offizielle Webseite",
+        "\"Centre Party of Ireland\" social media offiziell"
+      ],
+      "search_tags": [
+        "Centre Party of Ireland"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ie:right-to-change-party",
+      "country": "IE",
+      "name": "Right to Change Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Right to Change Party\" Partei Nachrichten",
+        "\"Right to Change Party\" Pressemitteilungen offizielle Webseite",
+        "\"Right to Change Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "Right to Change Party"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ie:sinn-fein",
+      "country": "IE",
+      "name": "Sinn Féin",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Sinn Féin\" Partei Nachrichten",
+        "\"Sinn Féin\" Pressemitteilungen offizielle Webseite",
+        "\"Sinn Féin\" social media offiziell"
+      ],
+      "search_tags": [
+        "Sinn Féin"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ie:social-democrats",
+      "country": "IE",
+      "name": "Social Democrats",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Social Democrats\" Partei Nachrichten",
+        "\"Social Democrats\" Pressemitteilungen offizielle Webseite",
+        "\"Social Democrats\" social media offiziell"
+      ],
+      "search_tags": [
+        "Social Democrats"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ie:solidarity-people-before-profit",
+      "country": "IE",
+      "name": "Solidarity - People Before Profit",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Solidarity - People Before Profit\" Partei Nachrichten",
+        "\"Solidarity - People Before Profit\" Pressemitteilungen offizielle Webseite",
+        "\"Solidarity - People Before Profit\" social media offiziell"
+      ],
+      "search_tags": [
+        "Solidarity - People Before Profit"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ie:united-people",
+      "country": "IE",
+      "name": "United People",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"United People\" Partei Nachrichten",
+        "\"United People\" Pressemitteilungen offizielle Webseite",
+        "\"United People\" social media offiziell"
+      ],
+      "search_tags": [
+        "United People"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ie:workers-and-unemployed-action",
+      "country": "IE",
+      "name": "Workers and Unemployed Action",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Workers and Unemployed Action\" Partei Nachrichten",
+        "\"Workers and Unemployed Action\" Pressemitteilungen offizielle Webseite",
+        "\"Workers and Unemployed Action\" social media offiziell"
+      ],
+      "search_tags": [
+        "Workers and Unemployed Action"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ie:workers-party",
+      "country": "IE",
+      "name": "Workers Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Workers Party\" Partei Nachrichten",
+        "\"Workers Party\" Pressemitteilungen offizielle Webseite",
+        "\"Workers Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "Workers Party"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ie:the-irish-people",
+      "country": "IE",
+      "name": "The Irish People",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"The Irish People\" Partei Nachrichten",
+        "\"The Irish People\" Pressemitteilungen offizielle Webseite",
+        "\"The Irish People\" social media offiziell"
+      ],
+      "search_tags": [
+        "The Irish People"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ie:rabharta",
+      "country": "IE",
+      "name": "Rabharta",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Rabharta\" Partei Nachrichten",
+        "\"Rabharta\" Pressemitteilungen offizielle Webseite",
+        "\"Rabharta\" social media offiziell"
+      ],
+      "search_tags": [
+        "Rabharta"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
       "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
     }
   ]

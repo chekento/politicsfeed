@@ -2,9 +2,9 @@
 
 **Version:** v0.1.7-alpha · **State:** Incomplete global parties registry
 
-Countries in scope: **195** · countries with candidate records: **4** · remaining countries: **191**.
+Countries in scope: **195** · countries with candidate records: **5** · remaining countries: **190**.
 
-Candidate party entries: **79** · manually reviewed: **0** · fully audited countries: **0**.
+Candidate party entries: **106** · manually reviewed: **0** · fully audited countries: **0**.
 
 **Do not confuse a listed party with an active party.** A German entry from the Bundeswahlleiterin documents collection is not a legally definitive party recognition, and local electoral lists may be absent.
 
@@ -92,7 +92,7 @@ For each country the registry will later add current official register/party sou
 | HT | 0 | 0 | not_started |
 | HU | 0 | 0 | not_started |
 | ID | 0 | 0 | not_started |
-| IE | 0 | 0 | not_started |
+| IE | 27 | 0 | seeded_incomplete |
 | IL | 0 | 0 | not_started |
 | IN | 0 | 0 | not_started |
 | IQ | 0 | 0 | not_started |
