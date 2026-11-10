@@ -48,6 +48,15 @@ try:
             assert page.locator(".party-entry").count() >= 30,"Global party seed catalog not visible"
             assert page.locator(".party-term").count() >= 30,"Missing party source aliases/tags"
             assert "Dokumentierte Namen" in page.locator("#view").inner_text()
+            media=page.locator(".party-entry").first.locator(".party-media")
+            media.locator("summary").click()
+            assert media.locator(".party-media-links a").count()==1
+            assert media.locator(".party-media-links a").first.get_attribute("href").startswith("https://de.wikipedia.org/wiki/")
+            media.locator('select[aria-label^="YouTube-Suchthema"]').select_option("interview")
+            media.locator('select[aria-label^="Zeitraum der YouTube-Suche"]').select_option("year")
+            video=media.locator('a:has-text("YouTube-Suche öffnen")')
+            assert video.get_attribute("href").startswith("https://www.youtube.com/results?search_query=")
+            assert "Interview" in media.locator(".media-query").inner_text()
             page.screenshot(path=str(OUT/(device+"-parties.png")),full_page=True)
             page.locator('select[aria-label="Land des Parteienkatalogs"]').select_option("FR")
             assert page.locator(".party-entry").count()==0,"Countries without reviewed party inventory must not fabricate entries"
