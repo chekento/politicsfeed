@@ -3,9 +3,29 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **133**
+Anzahl dokumentierter Commits: **135**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T21:59:18+01:00 · `28c09642cb73`
+
+**Commit:** docs(map): clearly distinguish title-mentioned German geography from actual election and event data
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/28c09642cb735cf5435680bc74bcfaeb49342a8f)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/MAPS.md` |
+
+## 2026-11-10T20:59:02Z · `b6482e1a6143`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/b6482e1a6143b67c629de53327025bc48d72280a)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T21:58:47+01:00 · `26de3d7f9256`
 
