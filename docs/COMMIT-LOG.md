@@ -3,9 +3,39 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **422**
+Anzahl dokumentierter Commits: **425**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-11T00:30:53+01:00 · `b565932f7fd9`
+
+**Commit:** ci(visual): trigger mobile and desktop browser QA when personal YouTube shortcuts change
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/b565932f7fd9497e461b4f6af3fc6892741b1501)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `.github/workflows/visual.yml` |
+
+## 2026-11-11T00:30:50+01:00 · `11e2473b7f7e`
+
+**Commit:** ci(youtube): run standalone shortcut validation, reset and privacy-safe search URL tests
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/11e2473b7f7edf361a304078de86d287165e0124)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `.github/workflows/ci.yml` |
+
+## 2026-11-10T23:30:47Z · `0927303ef7f4`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/0927303ef7f448a12a63429105457345ffa0aa5a)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-11T00:30:40+01:00 · `8d34fb774cae`
 
