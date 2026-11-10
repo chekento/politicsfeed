@@ -1,9 +1,33 @@
 {
   "schema": 2,
   "status": "partial",
-  "last_success_at": "2026-11-10T20:33:12.003355Z",
-  "checked_at": "2026-11-10T20:33:12.003355Z",
+  "last_success_at": "2026-11-10T20:36:47.719415Z",
+  "checked_at": "2026-11-10T20:36:47.719415Z",
   "articles": [
+    {
+      "id": "130c63ddb07920e65e81533f",
+      "title": "Nach Brandmauer-Debatte: Boris Rhein beschwört die Kraft der politischen Mitte",
+      "url": "https://www.tagesschau.de/inland/regional/hessen/hr-nach-brandmauer-debatte-boris-rhein-beschwoert-die-kraft-der-politischen-mitte-100.html",
+      "source_id": "ts-state-he",
+      "source_name": "tagesschau · Hessen",
+      "type": "media",
+      "country": "DE",
+      "region": "HE",
+      "published_at": "2026-11-10T20:35:24Z",
+      "stale": false
+    },
+    {
+      "id": "c07520fd14d4c16c43ded7c5",
+      "title": "Bremen: Polizei fahndet weiter nach Straftäter Kaan Hayrat",
+      "url": "https://www.tagesschau.de/inland/regional/niedersachsen/aus-psychiatrie-in-bremen-entkommen-straftaeter-weiter-auf-flucht,bremen-556.html",
+      "source_id": "ts-state-ni",
+      "source_name": "tagesschau · Niedersachsen",
+      "type": "media",
+      "country": "DE",
+      "region": "NI",
+      "published_at": "2026-11-10T20:33:11Z",
+      "stale": false
+    },
     {
       "id": "8a2ad7d1aecb028e42d1cc70",
       "title": "Lebensgefahr nach Unfall in Halle: Frau gerät zwischen Straßenbahn-Waggons",
@@ -494,18 +518,6 @@
       "country": "DE",
       "region": "HE",
       "published_at": "2026-11-10T18:11:10Z",
-      "stale": false
-    },
-    {
-      "id": "130c63ddb07920e65e81533f",
-      "title": "Nach Brandmauer-Debatte: Boris Rhein beschwört die Kraft der politischen Mitte",
-      "url": "https://www.tagesschau.de/inland/regional/hessen/hr-nach-brandmauer-debatte-boris-rhein-beschwoert-die-kraft-der-politischen-mitte-100.html",
-      "source_id": "ts-state-he",
-      "source_name": "tagesschau · Hessen",
-      "type": "media",
-      "country": "DE",
-      "region": "HE",
-      "published_at": "2026-11-10T18:08:21Z",
       "stale": false
     },
     {
@@ -1985,6 +1997,30 @@
       "stale": false
     },
     {
+      "id": "d0c10be203c2cc888dd193cc",
+      "title": "Nearly 64,000 flee Nigeria for Niger where a humanitarian crisis is deepening",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168779",
+      "source_id": "un-world",
+      "source_name": "UN News · Global",
+      "type": "official",
+      "country": "GLOBAL",
+      "region": "GLOBAL",
+      "published_at": "2026-11-10T12:00:00Z",
+      "stale": false
+    },
+    {
+      "id": "d736d806028c1262b305cf51",
+      "title": "Egypt: Fact-checking site’s entire newsroom jailed as assault on press freedom widens",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168778",
+      "source_id": "un-world",
+      "source_name": "UN News · Global",
+      "type": "official",
+      "country": "GLOBAL",
+      "region": "GLOBAL",
+      "published_at": "2026-11-10T12:00:00Z",
+      "stale": false
+    },
+    {
       "id": "132c4c5204081e0d58ab74bf",
       "title": "COP31: Energy transition takes centre stage as countries map path beyond fossil fuels",
       "url": "https://news.un.org/feed/view/en/story/2026/11/1168775",
@@ -2022,7 +2058,7 @@
     },
     {
       "id": "e46d78df8f21c244ed95f896",
-      "title": "Sudan war: First suicide bombers, now long-range drone strikes are the norm",
+      "title": "Sudan war: First ‘suicide’ drone attacks, now long-range strikes are the norm",
       "url": "https://news.un.org/feed/view/en/story/2026/11/1168771",
       "source_id": "un-world",
       "source_name": "UN News · Global",
@@ -2534,18 +2570,6 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-11-10T08:13:27Z",
-      "stale": false
-    },
-    {
-      "id": "5f9cdfecf6bc41073e14a154",
-      "title": "Bremen: Polizei fahndet weiter nach Straftäter Kaan Hayrat",
-      "url": "https://www.tagesschau.de/inland/regional/niedersachsen/aus-psychiatrie-in-bremen-entkommen-straftaeter-ist-weiter-fluechtig-fahndung,bremen-556.html",
-      "source_id": "ts-state-ni",
-      "source_name": "tagesschau · Niedersachsen",
-      "type": "media",
-      "country": "DE",
-      "region": "NI",
-      "published_at": "2026-11-10T07:57:44Z",
       "stale": false
     },
     {
@@ -3677,9 +3701,9 @@
       "stale": false
     },
     {
-      "id": "288a07fb2b6f4e9225ac602e",
-      "title": "Bisher deutlich mehr Wildschweine in diesem Jahr geschossen",
-      "url": "https://www.tagesschau.de/inland/regional/saarland/sr-bisher-deutlich-mehr-wildschweine-in-diesem-jahr-geschossen-102.html",
+      "id": "1ca8dc9b3558bb33f2072f5d",
+      "title": "Im Saarland sind in diesem Jahr schon mehr Wildschweine geschossen worden",
+      "url": "https://www.tagesschau.de/inland/regional/saarland/sr-im-saarland-sind-in-diesem-jahr-schon-mehr-wildschweine-geschossen-worden-100.html",
       "source_id": "ts-state-sl",
       "source_name": "tagesschau · Saarland",
       "type": "media",
@@ -3689,9 +3713,9 @@
       "stale": false
     },
     {
-      "id": "1ca8dc9b3558bb33f2072f5d",
-      "title": "Im Saarland sind in diesem Jahr schon mehr Wildschweine geschossen worden",
-      "url": "https://www.tagesschau.de/inland/regional/saarland/sr-im-saarland-sind-in-diesem-jahr-schon-mehr-wildschweine-geschossen-worden-100.html",
+      "id": "288a07fb2b6f4e9225ac602e",
+      "title": "Bisher deutlich mehr Wildschweine in diesem Jahr geschossen",
+      "url": "https://www.tagesschau.de/inland/regional/saarland/sr-bisher-deutlich-mehr-wildschweine-in-diesem-jahr-geschossen-102.html",
       "source_id": "ts-state-sl",
       "source_name": "tagesschau · Saarland",
       "type": "media",
@@ -7193,30 +7217,6 @@
       "stale": false
     },
     {
-      "id": "bcc09b5f0dfe991b10d2433f",
-      "title": "15 years of ‘almost no progress’ in getting young people moving: WHO",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168736",
-      "source_id": "un-world",
-      "source_name": "UN News · Global",
-      "type": "official",
-      "country": "GLOBAL",
-      "region": "GLOBAL",
-      "published_at": "2026-11-04T12:00:00Z",
-      "stale": false
-    },
-    {
-      "id": "058e70e47725fd939574a012",
-      "title": "Afghan children face narrowing path to education, UN agencies report",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168732",
-      "source_id": "un-world",
-      "source_name": "UN News · Global",
-      "type": "official",
-      "country": "GLOBAL",
-      "region": "GLOBAL",
-      "published_at": "2026-11-04T12:00:00Z",
-      "stale": false
-    },
-    {
       "id": "1dec16a7b5b3506d1fd18237",
       "title": "Mendelssohn-Haus in Leipzig erhält 225.000 Euro für neue Dauerausstellung – Staatsminister Weimer: „Ein wertvolles Stück unseres musikalischen Erbes lebendig halten“",
       "url": "https://www.bundesregierung.de/breg-de/aktuelles/mendelssohn-haus-in-leipzig-erhaelt-225-000-euro-fuer-neue-dauerausstellung-staatsminister-weimer-ein-wertvolles-stueck-unseres-musikalischen-erbes-lebendig-halten--2459772",
@@ -9671,28 +9671,28 @@
       "state": "ok",
       "count": 15,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:32:54.732202Z"
+      "last_success_at": "2026-11-10T20:36:30.018694Z"
     },
     {
       "id": "bt-hib",
       "state": "ok",
       "count": 15,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:32:54.396769Z"
+      "last_success_at": "2026-11-10T20:36:29.837463Z"
     },
     {
       "id": "bt-press",
       "state": "ok",
       "count": 15,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:32:54.607810Z"
+      "last_success_at": "2026-11-10T20:36:29.929835Z"
     },
     {
       "id": "breg",
       "state": "ok",
       "count": 20,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:32:54.380224Z"
+      "last_success_at": "2026-11-10T20:36:29.942983Z"
     },
     {
       "id": "sh-press",
@@ -9713,42 +9713,42 @@
       "state": "ok",
       "count": 26,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:32:54.222603Z"
+      "last_success_at": "2026-11-10T20:36:29.969168Z"
     },
     {
       "id": "ts-europe",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:32:54.202633Z"
+      "last_success_at": "2026-11-10T20:36:29.985202Z"
     },
     {
       "id": "ts-world",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:32:54.963384Z"
+      "last_success_at": "2026-11-10T20:36:30.350417Z"
     },
     {
       "id": "ts-sh",
       "state": "ok",
       "count": 20,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:32:56.616448Z"
+      "last_success_at": "2026-11-10T20:36:32.678841Z"
     },
     {
       "id": "ts-fact",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:32:55.379607Z"
+      "last_success_at": "2026-11-10T20:36:30.545995Z"
     },
     {
       "id": "un-world",
       "state": "ok",
       "count": 30,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:32:54.563384Z"
+      "last_success_at": "2026-11-10T20:36:30.004403Z"
     },
     {
       "id": "un-geneva",
@@ -9761,161 +9761,161 @@
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:32:55.325672Z"
+      "last_success_at": "2026-11-10T20:36:30.478858Z"
     },
     {
       "id": "ts-state-by",
       "state": "ok",
       "count": 34,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:32:55.283401Z"
+      "last_success_at": "2026-11-10T20:36:30.628574Z"
     },
     {
       "id": "ts-state-be",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:32:55.514613Z"
+      "last_success_at": "2026-11-10T20:36:30.461390Z"
     },
     {
       "id": "ts-state-bb",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:32:55.908976Z"
+      "last_success_at": "2026-11-10T20:36:31.220754Z"
     },
     {
       "id": "ts-state-hb",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:32:55.997390Z"
+      "last_success_at": "2026-11-10T20:36:31.202345Z"
     },
     {
       "id": "ts-state-hh",
       "state": "ok",
       "count": 11,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:32:57.014823Z"
+      "last_success_at": "2026-11-10T20:36:31.993227Z"
     },
     {
       "id": "ts-state-he",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:32:56.890195Z"
+      "last_success_at": "2026-11-10T20:36:31.914208Z"
     },
     {
       "id": "ts-state-mv",
       "state": "ok",
       "count": 16,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:32:58.846005Z"
+      "last_success_at": "2026-11-10T20:36:31.040132Z"
     },
     {
       "id": "ts-state-ni",
       "state": "ok",
       "count": 25,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:32:57.946344Z"
+      "last_success_at": "2026-11-10T20:36:33.047708Z"
     },
     {
       "id": "ts-state-nw",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:32:56.715929Z"
+      "last_success_at": "2026-11-10T20:36:31.631232Z"
     },
     {
       "id": "ts-state-rp",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:32:57.687939Z"
+      "last_success_at": "2026-11-10T20:36:32.044755Z"
     },
     {
       "id": "ts-state-sl",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:32:58.023934Z"
+      "last_success_at": "2026-11-10T20:36:32.476938Z"
     },
     {
       "id": "ts-state-sn",
       "state": "ok",
       "count": 13,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:32:57.366978Z"
+      "last_success_at": "2026-11-10T20:36:33.895249Z"
     },
     {
       "id": "ts-state-st",
       "state": "ok",
       "count": 31,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:32:57.655133Z"
+      "last_success_at": "2026-11-10T20:36:34.455218Z"
     },
     {
       "id": "ts-state-th",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:32:58.026188Z"
+      "last_success_at": "2026-11-10T20:36:33.766395Z"
     },
     {
       "id": "ts-inland",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:32:58.324609Z"
+      "last_success_at": "2026-11-10T20:36:32.930064Z"
     },
     {
       "id": "ts-investigativ",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:32:58.449299Z"
+      "last_success_at": "2026-11-10T20:36:33.165557Z"
     },
     {
       "id": "ts-africa",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:32:58.542000Z"
+      "last_success_at": "2026-11-10T20:36:33.374753Z"
     },
     {
       "id": "ts-asia",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:32:58.615907Z"
+      "last_success_at": "2026-11-10T20:36:33.435461Z"
     },
     {
       "id": "ts-americas",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:32:58.625805Z"
+      "last_success_at": "2026-11-10T20:36:33.635978Z"
     },
     {
       "id": "ts-oceania",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:32:59.230758Z"
+      "last_success_at": "2026-11-10T20:36:33.766403Z"
     },
     {
       "id": "eu-commission-en",
       "state": "ok",
       "count": 10,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:32:59.452168Z"
+      "last_success_at": "2026-11-10T20:36:34.311934Z"
     },
     {
       "id": "eu-council-en",
       "state": "ok",
       "count": 20,
       "attempts": 1,
-      "last_success_at": "2026-11-10T20:32:58.678824Z"
+      "last_success_at": "2026-11-10T20:36:33.700395Z"
     },
     {
       "id": "ndr-sh",
