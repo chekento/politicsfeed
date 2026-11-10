@@ -1,6 +1,6 @@
 # PoliticsFeed – World Party Coverage
 
-**Version:** v0.1.7-alpha · **State:** Incomplete global parties registry
+**Version:** v0.1.8-alpha · **State:** Incomplete global parties registry
 
 Countries in scope: **195** · countries with candidate records: **5** · remaining countries: **190**.
 
