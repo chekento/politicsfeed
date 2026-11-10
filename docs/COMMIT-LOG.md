@@ -3,9 +3,29 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **431**
+Anzahl dokumentierter Commits: **433**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-11T00:32:55+01:00 · `f60e8df4b243`
+
+**Commit:** docs(status): record 0.1.9 YouTube shortcuts and honest weighted progress unchanged near 38%
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/f60e8df4b243f96b0f6e9e1049713d94e1ff3c33)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/STATUS.md` |
+
+## 2026-11-10T23:32:24Z · `17df9e028ae7`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/17df9e028ae73c5756046f2da568a9c22b1bef8e)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-11T00:32:16+01:00 · `256552ce1f7b`
 
