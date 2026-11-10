@@ -9,6 +9,7 @@ on:
       - "charts.js"
       - "parties.js"
       - "media.js"
+      - "youtube-shortcuts.js"
       - "data/wikipedia-links.json"
       - "data/wiki-link-health.json"
       - "config/party-registers.json"
