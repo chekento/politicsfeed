@@ -57,7 +57,7 @@ def literal_mentions(title):
     name = normalized(title)
     out = []
     for geo_id, label, level in PLACES:
-        if re.search(r"(?<!\w)" + re.escape(normalized(label)) + r"(?!\w)", name):
+        if re.search(r"(?<![\w-])" + re.escape(normalized(label)) + r"(?![\w-])", name):
             out.append({
                 "id": geo_id, "name": label, "level": level,
                 "basis": "literal_headline_mention",
