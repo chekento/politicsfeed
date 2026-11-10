@@ -3,9 +3,29 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **435**
+Anzahl dokumentierter Commits: **437**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-11T00:33:32+01:00 · `588254ed83d3`
+
+**Commit:** docs(home): promote v0.1.9 user-configurable YouTube shortcut subtab and local consent rules
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/588254ed83d327e2f135c4e3dd292fdef3f6f129)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `README.md` |
+
+## 2026-11-10T23:33:24Z · `214bb61350de`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/214bb61350de7dc0006a51c291eb5f217b7ad48b)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-11T00:33:16+01:00 · `24bc792c72d2`
 
