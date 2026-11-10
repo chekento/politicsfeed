@@ -25,6 +25,7 @@ Weighted estimate = sum(weight × delivery estimate) / 100, rounded; scores are 
 - [x] **News-Prioritätssortierung direkt neben den vorhandenen Nachrichtenfiltern:** „Neueste zuerst“, „Allgemeine Priorität“, „Meine Priorität“
 - [x] **Fünf Einstellungsregler (0–5):** Aktualität, unterschiedliche Publisher mit ähnlichen Themenstichwörtern, amtliche Quelle, eigene Themen und eigener Länderfokus
 - [x] **Sechs Themenbereiche**, bis zu acht ausdrücklich selbst eingetragene Begriffe und ein freiwillig priorisiertes Land
+- [x] „Themen auf einen Blick“ als prioritätsabhängig sortierte Zusammenfassung von bis zu sechs Themen mit RSS-Titelanzahl und Originalquellenlink, ohne erfundene Ereigniszahlen
 - [x] Transparente „Warum hier?“-Details an jeder priorisierten Nachricht mit Punktanteilen und Quellenbegründung; kein Ranking politischer Überzeugungen, Wahlabsichten oder journalistischer Wahrheit
 - [x] Gemeinsame Sortierreihenfolge für Newsroom und Wahl-Nachrichten; veraltete RSS-Titel stehen immer zuletzt
 - [x] Keine veränderten Statistik-/Wahlergebniswerte durch individuelle Priorität. Die Gewichtung wird clientseitig berechnet, ohne Online-Dienst, Klickprofil oder Tracking
