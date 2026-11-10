@@ -1,0 +1,63 @@
+name: PoliticsFeed · Weekly worldwide party audit
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "29 4 * * 1"
+  push:
+    branches: [main]
+    paths:
+      - "data/parties.json"
+      - "config/countries.json"
+      - "scripts/party_catalog.py"
+      - "tests/test_party_catalog.py"
+      - ".github/workflows/party-audit.yml"
+permissions:
+  contents: write
+concurrency:
+  group: politicsfeed-world-party-coverage
+  cancel-in-progress: false
+jobs:
+  coverage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate party entities and source identifiers
+        run: |
+          python scripts/party_catalog.py validate
+          python -m unittest discover -s tests -p "test_party_catalog.py" -v
+      - name: Regenerate global coverage and search-source queues
+        run: |
+          python scripts/party_catalog.py report
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          c=json.loads(Path("data/party-coverage.json").read_text())
+          due=sum(x["review_due"] for x in c["country_rows"])
+          print("Coverage",c["countries_with_candidate_entries"],"/",c["countries_in_scope"])
+          print("Seeded party names:",c["candidate_party_entries"],"Reviewed:",c["reviewed_party_entries"])
+          if due:
+              print("::warning title=Party source review overdue::"+str(due)+" party records need primary-source validity review")
+          if c["fully_covered_countries"] != 0:
+              print("::warning title=Coverage methodology::Manually audit fully_covered_countries before claiming completeness")
+          PY
+      - name: Publish deterministic coverage changes only
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/party-coverage.json data/party-source-plan.json docs/PARTY-COVERAGE.md
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "data(parties): refresh transparent source-coverage and review queue"
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then exit 0; fi
+            git pull --rebase origin main
+            python scripts/party_catalog.py report
+            git add data/party-coverage.json data/party-source-plan.json docs/PARTY-COVERAGE.md
+            git commit --amend --no-edit
+          done
+          exit 1
