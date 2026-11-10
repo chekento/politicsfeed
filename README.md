@@ -1,12 +1,23 @@
 # PoliticsFeed — Global Political Intelligence
 
-**Current private release: v0.1.3-alpha (2026-11-10)**
+**Current private release: v0.1.4-alpha (2026-11-10)**
 
-[Nachrichten-Geografie & Quellengruppen](docs/SIGNALS.md) · [Erklärbare News-/Wahlanalytik](docs/ANALYTICS.md) · [Fortschritt & TODO mit Prozenten](docs/STATUS.md) · [Versions-Changelog](CHANGELOG.md) · [Vollständiges Commit-Protokoll](docs/COMMIT-LOG.md) · [Offene Karten-/Geodatenlizenzen](docs/MAPS.md) · [Rechtliche Freigabeliste](docs/COMPLIANCE.md) · [Roadmap](docs/ROADMAP.md)
+[Globaler Parteienkatalog](docs/PARTIES.md) · [195-Länder-Erfassungsstand](docs/PARTY-COVERAGE.md) · [Nachrichten-Geografie & Quellengruppen](docs/SIGNALS.md) · [Erklärbare News-/Wahlanalytik](docs/ANALYTICS.md) · [Fortschritt & TODO mit Prozenten](docs/STATUS.md) · [Versions-Changelog](CHANGELOG.md) · [Vollständiges Commit-Protokoll](docs/COMMIT-LOG.md) · [Offene Karten-/Geodatenlizenzen](docs/MAPS.md) · [Rechtliche Freigabeliste](docs/COMPLIANCE.md) · [Roadmap](docs/ROADMAP.md)
 
 ![PoliticsFeed App-Icon](assets/icon.svg)
 
 **Die GitHub-Startseite enthält dauerhaft die Links zu allen Versionen und jedem dokumentierten Änderungs-Commit.** Der genaue technische Änderungsverlauf wird nach Code-Pushes automatisch erzeugt. Die Versionshinweise werden für jedes Release zusätzlich im CHANGELOG.md geführt.
+
+### v0.1.4 worldwide parties and source intelligence
+
+- **Partei-Entitäten:** 32 belegbare deutsche Parteibezeichnungen als Quellennamen-Kandidaten; 195-Länder-Raster mit 194 ausdrücklich noch nicht erfassten Ländern. Kein Eintrag wird automatisch als rechtlich aktive Partei oder vollständig verifiziert behauptet.
+- **Recherche- und Such-Tags:** Originalname, Kurzbezeichnung, exakte und mehrdeutigkeitsbewusste Titelerkennung; Verbindung zum Newsroom ohne automatisch politische Bewertungen oder Präferenzprofile zu erzeugen.
+- **Proportionale Quellenplanung:** eine Quellen-Rechercheaufgabe pro Partei (32 zunächst), amtliche und journalistische Quellen sowie Social Media nur nach URL-/Account-/Lizenzprüfung. Noch nicht 32 zusätzliche RSS-Feeds.
+- **Nachhaltigkeit:** wöchentlicher GitHub-Workflow prüft lokale Quellenbelege, veraltete Reviewtermine, Katalogschema und 195-Staaten-Abdeckung. Er erzeugt keine ungeprüften Neugründungen.
+- **Offline-Bulkimport:** lokale, lizenzgeprüfte CSV-Quellen können als separate Kandidaten-Staging-Dateien verarbeitet werden; ISO3-zu-ISO2 explizit mit geprüftem Crosswalk.
+- **Keine API-Abhängigkeit für Nachrichten** und keine Social-Media-Scraper. Historische Party-Facts-/Wikidata-Dumps sind mögliche spätere Ergänzungsquellen mit entsprechender Prüfung.
+
+**Wichtig:** Für langjährige Aktualität reicht GitHub-CRON allein nicht; neue Parteien und Rechtsstatus müssen aus aktuellen nationalen Quellen bestätigt werden. Eine vollständige globale Parteiliste ist noch nicht vorhanden.
 
 ### v0.1.3 source-linked political research signals
 
