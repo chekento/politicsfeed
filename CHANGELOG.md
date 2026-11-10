@@ -1,5 +1,44 @@
 # Changelog
 
+## v0.1.4-alpha — 2026-11-10
+
+**Private engineering preview; worldwide party catalog is designed but not complete.**
+
+### Added · extensible global party knowledge model
+- New 195-country coverage scope (config/countries.json) with explicit unknown-state accounting; no claim of 195 national party directories already imported.
+- Initial **32 German source-attributed party names** (data/parties.json), each with country, national/regional scope, short name, aliases, individual exact-phrase search tags, provenance URL, last review and next review interval.
+- German source: Federal Returning Officer party documents collection. Inclusion there is **not legal verification of a party's present status**; even Germany does not yet have a fully complete municipal/regional register in the app.
+- Schema keeps legal status separate from record collection; no inferred dissolution, current election eligibility, official party website or social account.
+- World Party Coverage report and machine-readable 195-country matrix; **1 country has candidate data; 194 remain unresearched; 0 countries are declared fully audited**.
+- One source-research plan per party (currently 32) for primary/official channels, independent coverage, election authority, parliament and authentic social profiles. These are **not already connected feeds**.
+
+### Added · research UI and source signals
+- Fully responsive party directory browser with 195-country selection, full-name/acronym search, source evidence, date, search-tag chips, research actions and per-party counts of exact headline mentions.
+- A separate local-only personal watchlist remains opt-in for persistent storage.
+- Optional external search for official social channels opens only on explicit user click; **no made-up or auto-verified social accounts**.
+- Conservative exact-phrase party matching on real fetched RSS titles; excludes ambiguous shared aliases, generic words and two-letter shortcuts; no sentiment inference or party ranking.
+
+### Added · long-term maintainability
+- Offline CSV candidate-staging tool with explicit redistributable source licence, original URL, date, safe stable IDs and optional verified ISO3→ISO2 crosswalk; never silently merges or overwrites verified records.
+- Public, research-grade reference candidates: CC0 Wikidata structured dumps; Party Facts' *archived 2023 dataset* is CC0 but historical, newer dataset rights require review; ParlGov is a secondary reference requiring reuse review.
+- Weekly GitHub Actions catalog check and deterministic country coverage/source-discovery regeneration, including warnings for sources whose review time has expired.
+- Separate Python and JavaScript regression tests, CI consistency checks and desktop/smartphone visual screenshot workflow for the new directory.
+
+### Fixed during verification
+- Corrected JavaScript Unicode regular-expression escaping of punctuation in party names (including German hyphenated names).
+- Repaired CI schema check to compare party source plans by party_id rather than non-existing id.
+- Adjusted offline import licence handling to accept the valid short name CC0.
+- Added missing ISO3 explicit-crosswalk tests to avoid misattributing historic bulk datasets.
+
+### Known limitations and next priorities
+- Not a verified global party register: 194 countries still lack records; 32 German records are candidates, not a comprehensive inventory.
+- No automatic daily discovery of new parties, no verified social URLs or party-owned RSS feeds yet.
+- Historic Party Facts bulk data has not been merged into the current catalog; country-specific official sources and entity crosswalk must precede reliable linking.
+- Public release remains subject to GDPR/AI Act, editorial, copyright and hosting checks.
+- Screenshot QA via Chromium is not an on-device Android accessibility/performance audit.
+
+---
+
 ## v0.1.3-alpha — 2026-11-10
 
 **Private development preview · Source-linked Research Signals, not verified event intelligence or election data.**
