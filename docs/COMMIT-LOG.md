@@ -3,9 +3,39 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **80**
+Anzahl dokumentierter Commits: **83**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T21:41:13+01:00 · `90c5772922a7`
+
+**Commit:** docs(home): promote 0.1.2 analytics, reliability and real-browser screenshot evidence
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/90c5772922a7335922a655df0a827ac269d33490)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `README.md` |
+
+## 2026-11-10T21:41:11+01:00 · `bb6bb4df6424`
+
+**Commit:** chore(app): identify PoliticsFeed 0.1.2-alpha and link data-methodology docs
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/bb6bb4df6424cba87806677ac9bc444d479ec95b)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `index.html` |
+
+## 2026-11-10T20:40:53Z · `e4a0fb7053a8`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/e4a0fb7053a8f43cc23f552336869199d7612909)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T21:40:45+01:00 · `0bfd27f5315a`
 
