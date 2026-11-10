@@ -1,5 +1,10 @@
 # Maps and open geodata — PoliticsFeed v0.1.1-alpha
 
+## v0.1.3-alpha — Einfache quellengestützte Ortsnennungs-Ebene
+Die Deutschlandkarte besitzt nun eine **rein auf Titeltext basierende** Vier-Stufen-Färbung (0, 1–3, 4–9, 10+). Gezählt wird nur, wenn der vollständige Bundeslandname ausdrücklich in einem frischen RSS-Titel steht; der Publisher und Link bleiben erhalten. Die Zahl ist **weder Ereignisort noch Wahlresultat, Betroffenheit, Ereignisdichte oder politische Wichtigkeit**. `Sachsen-Anhalt` wird nicht zugleich als `Sachsen` gewertet. Kein automatisches Geocoding, kein Kartenanbieter-Tracking, kein personenbezogener Standortabruf.
+
+Die genaue Signalmethode und Einschränkungen stehen in [SIGNALS.md](SIGNALS.md). Für amtliche Wahlkarten braucht es weiterhin separate offizielle Stimmen-/Gebiets- und Versionsdaten.
+
 ## Current implementation
 - Local SVG engine (maps.js), no proprietary map services, SDKs, tile URLs, user geolocation or third-party scripts.
 - World: 177 simplified Natural Earth Admin-0 geometries in data/geo/world-110m.geojson. Source: https://github.com/datasets/geo-boundaries-world-110m/blob/main/countries.geojson; original dataset Natural Earth, public domain / ODC-PDDL distribution.
