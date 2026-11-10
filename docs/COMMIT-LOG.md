@@ -3,9 +3,29 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **137**
+Anzahl dokumentierter Commits: **139**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T22:07:37+01:00 · `81fadb37ba91`
+
+**Commit:** feat(parties): seed 32 source-attributed German party names and exact research tags without assuming active legal status
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/81fadb37ba916abd5d76b69ce26aa1afe5848f3e)
+
+| Änderung | Pfad |
+|:--|:--|
+| A | `data/parties.json` |
+
+## 2026-11-10T20:59:56Z · `770aea0a9db2`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/770aea0a9db2b00b5e8988cd1b5398baec52169d)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T21:59:49+01:00 · `0973bed9fb04`
 
