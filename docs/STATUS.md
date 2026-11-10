@@ -1,25 +1,38 @@
 # PoliticsFeed — Entwicklungsstand / TODO
 
-**Stand:** 2026-11-10 · **Version:** 0.1.2-alpha · **Status:** private engineering preview, not production release.
+**Stand:** 2026-11-10 · **Version:** 0.1.3-alpha · **Status:** private engineering preview, not production release.
 
 This is a feature-delivery estimate (not factual coverage, test coverage, legal approval, or official political-data completeness). Each estimate refers to the *long-term complete product vision*, including 195 countries plus subnational Germany, not just the small alpha milestone. The final global score is a weighted engineering planning estimate.
 
 | Bereich | Gewicht | Geschätzter Fortschritt | Was funktioniert | Was fehlt für 100 % |
 |---|---:|---:|---|---|
 | Weltweite Nachrichtenquellen | 20 % | 25 % | 48 registrierte Quellen, 35 aktiviert; zuletzt 33 erfolgreich, 2 deferred Retrys; Länder- und Bundeslandfeeds | 195-Länder-Primärquelleninventar, Nutzungsrechte und viele internationale Redaktionen |
-| Interaktive Geokarten | 15 % | 25 % | Natural Earth Weltkarte mit 177 Flächen, 16 Bundesländer, klickbare SVGs, tastaturbedienbar | Präzise Kreis-/Gemeinde-/Stimmbezirks-Layer, überprüfte amtliche Geometrie, Karten-Overlays |
+| Interaktive Geokarten | 15 % | 32 % | Natural Earth Weltkarte, 16 Bundesländer, sichere Titel-Ortsnennungsfärbung mit Legende und Herkunftshinweis | Präzise Kreis-/Gemeinde-/Stimmbezirks-Layer, überprüfte amtliche Geometrie, Karten-Overlays |
 | Deutschland hyperlokal | 12 % | 10 % | SH / Stormarn / Ahrensburg-Pilotpfad und offizielle Verweise, Landeskarte | Sämtliche Kommunen, Ratsinfosysteme, Wahlbezirke, amtliche Layer |
 | Wahlzentrum und Ergebnisse | 12 % | 10 % | Länderfilter, echte Wahl-NEWS-Titel und Wahlradar, offizielle Links; keine Stimmzahlen | Amtliche Wahlimporte, Wahlkalender, Live-Ergebnisse, Auszählungsstand, Wahlhistorie, lizenzierte Prognosen |
 | Parteien & politische Entitäten | 10 % | 5 % | Manuelle Parteienmerkliste und Recherchelücken transparent | Verifiziertes internationales Parteienregister, Parteienstatus, regionale Organisationen, historische Daten |
 | Responsive App, Branding & UX | 8 % | 85 % | Web-PWA, Premium-SVG-Icon, orbitaler Ladebildschirm, mobile Diagrammalternative; Chromium-Screenshots | Android-native Assets/Launchscreen, Endgerätetest, Feinschliff und Zugänglichkeit-Audit |
-| Diagramme & Statistikvisualisierung | 6 % | 65 % | Responsiver Themen-Mix, Länder-KPIs, Wahl-Stichwort-Radar, Quellentabellen und Zeitreihen aus echten RSS-Titeln | Echte Wahl-, Parlaments-, Gesellschafts- und Haushaltsdaten samt Diagrammtypen |
+| Diagramme & Statistikvisualisierung | 6 % | 68 % | Tatsächliche RSS-Titel, regional erwähnte Ortsnamen, vorsichtige Ähnlichkeitsgruppen, Wahl-Stichwort-Radar und zugängliche Tabellen | Echte Wahl-, Parlaments-, Gesellschafts- und Haushaltsdaten samt Diagrammtypen |
 | Rechtskonformität / Datenschutzaudit | 8 % | 25 % | No-tracking Architektur, Quellenkennzeichnung, EU-AI-Act/DSGVO-Checkliste | Konkretes Betreiberimpressum, Datenschutzprüfung Hosting/Logs, Quellenrechte, juristische Freigabe |
-| Qualitätssicherung | 4 % | 60 % | Python-Retry-Tests, Charts-Regressionen, JS-/GeoJSON-CI, Chromium-Desktop-/Mobile-Screenshots | Browser-E2E, Accessibility/Screenreader, mobile Performance, Security Audit |
+| Qualitätssicherung | 4 % | 65 % | Python-Retry-/Signaltests, Keywordtests, GeoJSON-CI und reale Desktop-/Mobil-Chromium-Screenshots | Browser-E2E, Accessibility/Screenreader, mobile Performance, Security Audit |
 | Versionierung & Change-Dokumentation | 2 % | 92 % | Versioniertes CHANGELOG, alle Änderungen über Git-Commits, automatisierte Commit-Liste, Release-Branch | Regelmäßiges Release-Gate, Änderungsprüfung und weitere Release-Historie |
 | Einstellungen & Nutzerfokus | 3 % | 45 % | Länder- und Parteien-Merklisten, Source-Toggles, ausdrückliche lokale Speicherzustimmung | Personalisierbares Dashboard, Geo-Fokus, Import/Export, granularer Datenschutz |
-| **Gewichteter Projektfortschritt (Schätzung)** | **100 %** | **ca. 30 %** | **Funktionsfähige Alpha-Grundlage** | **Großer Daten- und Compliance-Ausbau offen** |
+| **Gewichteter Projektfortschritt (Schätzung)** | **100 %** | **ca. 31 %** | **Funktionsfähige Alpha-Grundlage** | **Großer Daten- und Compliance-Ausbau offen** |
 
 Weighted estimate = sum(weight × delivery estimate) / 100, rounded; scores are planning judgements and will be re-evaluated as acceptance tests are implemented.
+
+## v0.1.3-alpha — Signal- und Geografieausbau
+- [x] Geografische Worterkennung (16 Bundesländer, Kreis Stormarn, Ahrensburg) nur bei ausdrücklicher Titel-Nennung
+- [x] Quellen-Zuständigkeitsbereich und erwähnter Ort werden fachlich getrennt; kein behaupteter Ereignisort
+- [x] Quellenübergreifende, konservative Ähnlichkeitsgruppen mit Originalartikellinks und Unsicherheitskennzeichnung; keine fiktiven Ereignisse
+- [x] Deutsches SVG-Länderkartenoverlay für die Anzahl von ausdrücklich erwähnten Ländernamen in frischen RSS-Titeln, nicht für Wahlwerte
+- [x] Snapshot v3 mit Ortsnennung, Provenienz, Gruppenvorschlägen und Feldern für Datenqualität
+- [x] Aus 805 RSS-Titeln wurden nach Korrektur der Wortgrenzen 83 ausdrückliche deutsche Ortsnennungen dokumentiert
+- [x] Bugfix: "Sachsen-Anhalt" darf nicht zusätzlich als "Sachsen" gezählt werden
+- [x] Python-Regressionstests und reale Chromium-QA der Kartenlegende/Signalansicht erfolgreich
+- [ ] Internationale Ortsregister, mehrdeutige Ortsnamen, tatsächliche Ereignisidentität und amtliche AGS/ARS-Boundaries
+- [ ] Deutsche Kreise und Gemeinden in der Karte mit offiziellen gültigen Geobasisdaten sowie Datenimport aus Ratsinfosystemen
+- [ ] Offizielle Wahldaten, Partei-/Mandatsstatistiken und zugelassene Prognosequellen bleiben getrennte Arbeitsblöcke
 
 ## v0.1.2-alpha — Ergebnis der aktuellen Entwicklungsstufe
 - [x] 48 RSS-Quelleneinträge recherchiert; 35 aktiviert (zusätzlich geprüfte NDR/BBC-Feeds wegen Publikationsrechten noch deaktiviert)
@@ -63,6 +76,7 @@ Weighted estimate = sum(weight × delivery estimate) / 100, rounded; scores are 
 - [ ] Build national/region-level political-party database with official registries and as-of timestamp.
 - [ ] Load official election calendar and official vote results, keeping results/projections/polls distinct.
 - [ ] Create legally sourced election / parliament charts and boundary-based heatmaps with clear legends.
+- [ ] Validate region-to-title matches against current official AGS/ARS identifiers and add more languages and national gazetteers.
 - [ ] Expand news event deduplication across sources, multilingual keyword stemming and *verifiable* country/entity classification.
 
 ### P2
@@ -72,4 +86,4 @@ Weighted estimate = sum(weight × delivery estimate) / 100, rounded; scores are 
 - [ ] Optional source-cited AI research, only after separate EU AI Act design evaluation.
 - [ ] Android distribution, polished adaptive icons, notifications and production monitoring.
 
-See [CHANGELOG.md](../CHANGELOG.md), [commit-by-commit history](COMMIT-LOG.md), [MAPS.md](MAPS.md), [COMPLIANCE.md](COMPLIANCE.md).
+See [SIGNALS.md](SIGNALS.md), [CHANGELOG.md](../CHANGELOG.md), [commit-by-commit history](COMMIT-LOG.md), [MAPS.md](MAPS.md), [COMPLIANCE.md](COMPLIANCE.md).
