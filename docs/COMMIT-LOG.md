@@ -3,9 +3,39 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **222**
+Anzahl dokumentierter Commits: **225**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T21:37:06Z · `65f8ae29b856`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/65f8ae29b856fc54a466182ca6dc0a505846488b)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news.json` |
+
+## 2026-11-10T22:37:02+01:00 · `954cb1198528`
+
+**Commit:** docs(status): record v0.1.5 YouTube/Wikipedia integration, 18 verified links and prioritized gaps
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/954cb1198528a2f4af5bc74bde15b4cb5f3871b8)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/STATUS.md` |
+
+## 2026-11-10T21:36:48Z · `a9892a349011`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/a9892a34901123612eca0fbae3c555e8b4a63845)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T22:36:39+01:00 · `8c5e525ee919`
 
