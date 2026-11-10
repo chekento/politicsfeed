@@ -3,9 +3,29 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **264**
+Anzahl dokumentierter Commits: **266**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T22:52:01+01:00 · `d7233444104b`
+
+**Commit:** data(parties): source official party-register starting points for DE, CA, AU, UK, Sweden and India with legal scope notes
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/d7233444104be6f27ddc09a5bcb1695b0f8ac9d1)
+
+| Änderung | Pfad |
+|:--|:--|
+| A | `config/party-registers.json` |
+
+## 2026-11-10T21:51:49Z · `6ab775191914`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/6ab775191914a3d0bb5d29dbe29763c4c6373418)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T22:51:41+01:00 · `16ef6e572eee`
 
