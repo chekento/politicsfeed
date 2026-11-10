@@ -1,5 +1,26 @@
 # PoliticsFeed — Global Political Intelligence
 
+**Current private release: v0.1.1-alpha (2026-11-10)**
+
+[Fortschritt & TODO mit Prozenten](docs/STATUS.md) · [Versions-Changelog](CHANGELOG.md) · [Vollständiges Commit-Protokoll](docs/COMMIT-LOG.md) · [Offene Karten-/Geodatenlizenzen](docs/MAPS.md) · [Rechtliche Freigabeliste](docs/COMPLIANCE.md) · [Roadmap](docs/ROADMAP.md)
+
+![PoliticsFeed App-Icon](assets/icon.svg)
+
+**Die GitHub-Startseite enthält dauerhaft die Links zu allen Versionen und jedem dokumentierten Änderungs-Commit.** Der genaue technische Änderungsverlauf wird nach Code-Pushes automatisch erzeugt. Die Versionshinweise werden für jedes Release zusätzlich im CHANGELOG.md geführt.
+
+### v0.1.1 visual modules
+- **Newsroom-Diagramme:** echte Publisher-Feed-Titel und Datumsverteilung aus lokalen RSS-Daten; keine fiktiven Wahlwerte.
+- **Interaktive Weltkarte:** 177 vereinfachte Natural-Earth-Polygone, verlinkt mit dem 195-Länder-Auswahlkatalog.
+- **Deutschlandkarte:** alle 16 Bundesländer als klickbare Vektorflächen; Ahrensburg als ungefährer Ortsmarker.
+- **Branding:** neuer SVG-App-Icon und animierter Ladebildschirm mit Offline-Grafik.
+- **Open Data / Privacy:** lokale Karten-/Grafikdaten, keine externe Karten-API und keine öffentlichen OSM-Kachelserver.
+- **Change Control:** vollständige Git-Historie mit jeder kleinen Änderung, CI und Statusdashboard im Repo.
+
+**Wichtige Grenzen:** Die App ist privat, nicht öffentlich gehostet, besitzt keine amtliche Echtzeit-Wahlergebnisdatenbank und keine vollständige bundesdeutsche Gemeindekarte. Die v0.1.1-GeoJSON-Geometrien sind generalisiert und dürfen nicht für rechtlich genaue Grenzen verwendet werden. Eine betreiberspezifische Rechtsfreigabe steht aus.
+
+---
+
+
 **v0.1.0-alpha | 10 November 2026 | PRIVATE engineering preview**
 
 A source-first, no-news-API political news PWA with a 195-state country selector and a Germany-deep regional navigator. It distinguishes fetched headlines from search shortcuts and from official election data. This release includes **no election result ingestion, no AI text generation, no analytics, and no political profiling**.
