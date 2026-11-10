@@ -19,7 +19,7 @@ const COUNTRY_NAMES = new Intl.DisplayNames(["de"],{type:"region"});
 function countryName(code){try{return COUNTRY_NAMES.of(code) || code}catch{return code}}
 let news={schema:1,status:"not_yet_fetched",articles:[],sources:[],errors:[],last_success_at:null,checked_at:null};
 let catalog={sources:[]};
-const state={view:"news",country:"ALL",region:"DE",land:"Schleswig-Holstein",search:"",sourceType:"all",disabledSources:new Set(),watch:[],persist:false,worldSearch:""};
+const state={view:"news",country:"ALL",region:"DE",land:"Schleswig-Holstein",search:"",sourceType:"all",disabledSources:new Set(),watch:[],countryWatch:[],persist:false,worldSearch:""};
 const view=document.getElementById("view");
 const nav=document.getElementById("nav");
 const sync=document.getElementById("sync");
@@ -34,11 +34,12 @@ try{
     if(["all","official","media"].includes(prior.sourceType))state.sourceType=prior.sourceType;
     if(Array.isArray(prior.disabledSources))state.disabledSources=new Set(prior.disabledSources.filter(x=>typeof x==="string"));
     if(Array.isArray(prior.watch))state.watch=prior.watch.filter(x=>typeof x==="string").slice(0,30);
+    if(Array.isArray(prior.countryWatch))state.countryWatch=prior.countryWatch.filter(x=>ISO.includes(x)).slice(0,195);
   }
 }catch{ /* corrupt preferences are ignored */ }
 function persist(){
   if(!state.persist)return;
-  try{localStorage.setItem(storageKey,JSON.stringify({consent:true,country:state.country,region:state.region,land:state.land,sourceType:state.sourceType,disabledSources:[...state.disabledSources],watch:state.watch}))}catch{}
+  try{localStorage.setItem(storageKey,JSON.stringify({consent:true,country:state.country,region:state.region,land:state.land,sourceType:state.sourceType,disabledSources:[...state.disabledSources],watch:state.watch,countryWatch:state.countryWatch}))}catch{}
 }
 function E(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=String(text);return e}
 function append(p,...kids){for(const k of kids){if(k)p.append(k)}return p}
@@ -55,7 +56,7 @@ function stat(label,value,sub){const c=E("div","stat");append(c,E("div","label",
 function card(title,description,tag){const c=E("article","card");if(tag)c.append(E("span","badge",tag));append(c,E("h3","",title),E("p","",description));return c}
 function time(value){if(!value)return "Zeit unbekannt";const d=new Date(value);return Number.isNaN(d.getTime())?"Zeit unbekannt":d.toLocaleString("de-DE",{dateStyle:"short",timeStyle:"short"})}
 function badge(text,type="muted"){return E("span","badge "+type,text)}
-function searchUrl(terms){return "https://www.google.com/search?q="+encodeURIComponent(terms)}
+function searchUrl(terms){return "https://duckduckgo.com/?q="+encodeURIComponent(terms)}
 function createResearch(terms){
   const c=E("div","panel");append(c,E("h3","","Live-Recherche via Suchbegriffe"),info("Recherche öffnet eine externe Suchmaschine erst nach Klick. Es werden keine Suchergebnisse im Hintergrund abgerufen oder als geprüfte Nachrichten dargestellt."));
   const form=E("form","inline-form");const input=E("input","field");input.type="search";input.value=terms||"";input.placeholder="z. B. Wahlrecht, Landtag, Haushalt";input.setAttribute("aria-label","Recherchebegriff");
@@ -135,9 +136,12 @@ function world(){
   inp.setAttribute("aria-label","Land im Katalog suchen");
   form.addEventListener("submit",e=>{e.preventDefault();state.worldSearch=inp.value.trim();render()});
   append(form,inp,E("button","btn","Filtern"));form.lastChild.type="submit";p.append(form);
+  const focused=E("div","panel");append(focused,E("h3","","Beobachtete Länder ("+state.countryWatch.length+")"),info("Freiwillige Merkliste. Zur Auswahl eines einzelnen Länder-Newsfeeds den Ländernamen im Katalog anklicken."));
+  const chips=E("div","pill-row");for(const code of state.countryWatch){chips.append(B(countryName(code)+" ×",()=>{state.countryWatch=state.countryWatch.filter(v=>v!==code);persist();render()},"pill selected"))}
+  if(!state.countryWatch.length)chips.append(info("Noch keine Länder vorgemerkt."));focused.append(chips);view.append(focused);
   const list=E("div","country-list");
   const countryCodes=ISO.filter(c=>countryName(c).toLocaleLowerCase("de").includes(state.worldSearch.toLocaleLowerCase("de"))).sort((a,b)=>countryName(a).localeCompare(countryName(b),"de"));
-  for(const code of countryCodes){const b=B(countryName(code),()=>{state.country=code;state.region="DE";persist();changeView("news")},"");if(state.country===code)b.classList.add("chosen");list.append(b)}
+  for(const code of countryCodes){const box=E("div","country-option");const b=B(countryName(code),()=>{state.country=code;state.region="DE";persist();changeView("news")},"country-button");if(state.country===code)b.classList.add("chosen");const star=B(state.countryWatch.includes(code)?"★":"☆",()=>{if(state.countryWatch.includes(code))state.countryWatch=state.countryWatch.filter(v=>v!==code);else state.countryWatch.push(code);persist();render()},"country-star");star.setAttribute("aria-label",(state.countryWatch.includes(code)?"Land aus Fokus entfernen: ":"Land zum Fokus hinzufügen: ")+countryName(code));append(box,b,star);list.append(box)}
   p.append(list);view.append(p);
   view.append(headline("Unabhängig recherchieren","Externe Suchanfragen nur nach Klick"));
   view.append(createResearch(state.country==="ALL"?"internationale Wahlen Parteien Politik":countryName(state.country)+" Wahl Parteien Parlament"));
@@ -202,7 +206,7 @@ function settings(){
   const layout=E("div","split"),left=E("div","panel"),right=E("div","panel");
   append(left,E("h3","","Lokale Speicherung"),info("Ohne Einwilligung sind Änderungen nur während dieser Browsersitzung im Arbeitsspeicher. Wenn du aktiv zustimmst, werden Filter und freiwillig hinzugefügte Parteinamen ausschließlich im Local Storage dieses Browsers gespeichert. Der Betreiber erhält diese Einstellungen durch diese App nicht."));
   const wrap=E("label","switch");const checkbox=E("input");checkbox.type="checkbox";checkbox.checked=state.persist;checkbox.addEventListener("change",()=>{state.persist=checkbox.checked;if(state.persist)persist();else try{localStorage.removeItem(storageKey)}catch{};render()});append(wrap,checkbox,E("span","","Ich stimme ausdrücklich dem lokalen Speichern meiner Auswahl zu."));left.append(wrap);
-  left.append(E("div","divider"));left.append(B("Alle lokalen Einstellungen löschen",()=>{try{localStorage.removeItem(storageKey)}catch{}state.persist=false;state.disabledSources.clear();state.watch=[];state.country="ALL";state.search="";state.region="DE";state.sourceType="all";render()},"btn warn"));
+  left.append(E("div","divider"));left.append(B("Alle lokalen Einstellungen löschen",()=>{try{localStorage.removeItem(storageKey)}catch{}state.persist=false;state.disabledSources.clear();state.watch=[];state.countryWatch=[];state.country="ALL";state.search="";state.region="DE";state.sourceType="all";render()},"btn warn"));
   append(right,E("h3","","Rechts- und Transparenzstatus"),info("v0.1.0-alpha ist ein Entwicklungsstand, keine rechtsverbindliche Zertifizierung. Vor öffentlichem Betrieb sind vollständiges Impressum, konkrete Datenschutzhinweise und die Rechteprüfung aller Quellen erforderlich."));
   const tags=E("div","pill-row");append(tags,badge("Keine KI-generierten News"),badge("Kein Tracking"),badge("Launch-Gate offen","warn"));right.append(tags);
   append(layout,left,right);view.append(layout);
