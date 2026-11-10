@@ -26,6 +26,8 @@ try:
             assert page.locator(".signals-panel").count() == 1,"Missing evidence-labeled signals panel"
             assert page.locator(".topic-overview").count()==1,"Missing priority-ordered topics overview"
             assert page.locator(".topic-overview-item").count()>0,"No source-backed topics despite news records"
+            assert page.locator(".news-history-panel").count()==1,"No long-term first-seen RSS history panel"
+            assert "keine belegten politischen ereignisse" in page.locator(".news-history-panel").inner_text().lower()
             assert page.locator("link[rel='icon']").count()==1
             page.screenshot(path=str(OUT/(device+"-newsroom.png")),full_page=True)
             sorter=page.locator('select[aria-label="Priorität und Sortierung der Nachrichten"]')
@@ -101,6 +103,9 @@ try:
             link=page.locator(".shortcut-card").first.locator('a:has-text("YouTube-Suche öffnen")').get_attribute("href")
             assert link.startswith("https://www.youtube.com/results?search_query=")
             assert "keine gemessenen" in page.locator(".shortcut-explainer").inner_text().lower()
+            assert "KI & Arbeitsmarkt Deutschland" in page.locator(".shortcut-card").nth(2).inner_text()
+            assert "Künstliche Intelligenz KI Arbeitsmarkt Deutschland Jobs Beschäftigung Auswirkungen" in page.locator(".shortcut-card").nth(2).inner_text()
+            assert "Stormarn" not in page.locator(".shortcut-card").nth(2).inner_text()
             page.locator('input[aria-label="Neuer Shortcut-Name"]').fill("Meine Hamburg-Politik")
             page.locator('input[aria-label="Neue YouTube-Suchbegriffe"]').fill("Hamburg Bürgerschaft Live Debatte")
             page.get_by_role("button",name="Shortcut hinzufügen").click()
