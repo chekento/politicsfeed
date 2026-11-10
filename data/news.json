@@ -1,8 +1,8 @@
 {
   "schema": 3,
   "status": "partial",
-  "last_success_at": "2026-11-10T21:53:21.931077Z",
-  "checked_at": "2026-11-10T21:53:21.931077Z",
+  "last_success_at": "2026-11-10T22:05:34.092692Z",
+  "checked_at": "2026-11-10T22:05:34.092692Z",
   "articles": [
     {
       "id": "8a12d15829e2763b316a51bd",
@@ -12648,323 +12648,467 @@
       "state": "ok",
       "count": 15,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:53:03.984271Z"
+      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "consecutive_failures": 0,
+      "observed_success_pct": 100.0,
+      "observed_checks": 1
     },
     {
       "id": "bt-hib",
       "state": "ok",
       "count": 15,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:53:03.799980Z"
+      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "consecutive_failures": 0,
+      "observed_success_pct": 100.0,
+      "observed_checks": 1
     },
     {
       "id": "bt-press",
       "state": "ok",
       "count": 15,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:53:03.887613Z"
+      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "consecutive_failures": 0,
+      "observed_success_pct": 100.0,
+      "observed_checks": 1
     },
     {
       "id": "breg",
       "state": "ok",
       "count": 20,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:53:03.726213Z"
+      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "consecutive_failures": 0,
+      "observed_success_pct": 100.0,
+      "observed_checks": 1
     },
     {
       "id": "sh-press",
       "state": "failed",
       "count": 0,
       "attempts": 2,
-      "error": "URLError"
+      "error": "URLError",
+      "consecutive_failures": 1,
+      "observed_success_pct": 0.0,
+      "observed_checks": 1
     },
     {
       "id": "sh-news",
       "state": "failed",
       "count": 0,
       "attempts": 2,
-      "error": "URLError"
+      "error": "URLError",
+      "consecutive_failures": 1,
+      "observed_success_pct": 0.0,
+      "observed_checks": 1
     },
     {
       "id": "ts-politics",
       "state": "ok",
       "count": 26,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:53:03.854577Z"
+      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "consecutive_failures": 0,
+      "observed_success_pct": 100.0,
+      "observed_checks": 1
     },
     {
       "id": "ts-europe",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:53:03.831837Z"
+      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "consecutive_failures": 0,
+      "observed_success_pct": 100.0,
+      "observed_checks": 1
     },
     {
       "id": "ts-world",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:53:04.170561Z"
+      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "consecutive_failures": 0,
+      "observed_success_pct": 100.0,
+      "observed_checks": 1
     },
     {
       "id": "ts-sh",
       "state": "ok",
       "count": 20,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:53:04.213482Z"
+      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "consecutive_failures": 0,
+      "observed_success_pct": 100.0,
+      "observed_checks": 1
     },
     {
       "id": "ts-fact",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:53:04.358830Z"
+      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "consecutive_failures": 0,
+      "observed_success_pct": 100.0,
+      "observed_checks": 1
     },
     {
       "id": "un-world",
       "state": "ok",
       "count": 30,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:53:03.941876Z"
+      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "consecutive_failures": 0,
+      "observed_success_pct": 100.0,
+      "observed_checks": 1
     },
     {
       "id": "un-geneva",
       "state": "disabled",
       "count": 0,
-      "attempts": 0
+      "attempts": 0,
+      "consecutive_failures": 0,
+      "observed_success_pct": null,
+      "observed_checks": 0
     },
     {
       "id": "ts-state-bw",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:53:04.378129Z"
+      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "consecutive_failures": 0,
+      "observed_success_pct": 100.0,
+      "observed_checks": 1
     },
     {
       "id": "ts-state-by",
       "state": "ok",
       "count": 34,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:53:04.390176Z"
+      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "consecutive_failures": 0,
+      "observed_success_pct": 100.0,
+      "observed_checks": 1
     },
     {
       "id": "ts-state-be",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:53:04.434143Z"
+      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "consecutive_failures": 0,
+      "observed_success_pct": 100.0,
+      "observed_checks": 1
     },
     {
       "id": "ts-state-bb",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:53:05.084716Z"
+      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "consecutive_failures": 0,
+      "observed_success_pct": 100.0,
+      "observed_checks": 1
     },
     {
       "id": "ts-state-hb",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:53:04.896669Z"
+      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "consecutive_failures": 0,
+      "observed_success_pct": 100.0,
+      "observed_checks": 1
     },
     {
       "id": "ts-state-hh",
       "state": "ok",
       "count": 11,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:53:04.682507Z"
+      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "consecutive_failures": 0,
+      "observed_success_pct": 100.0,
+      "observed_checks": 1
     },
     {
       "id": "ts-state-he",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:53:04.859328Z"
+      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "consecutive_failures": 0,
+      "observed_success_pct": 100.0,
+      "observed_checks": 1
     },
     {
       "id": "ts-state-mv",
       "state": "ok",
       "count": 16,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:53:04.775274Z"
+      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "consecutive_failures": 0,
+      "observed_success_pct": 100.0,
+      "observed_checks": 1
     },
     {
       "id": "ts-state-ni",
       "state": "ok",
       "count": 25,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:53:04.906042Z"
+      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "consecutive_failures": 0,
+      "observed_success_pct": 100.0,
+      "observed_checks": 1
     },
     {
       "id": "ts-state-nw",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:53:05.166349Z"
+      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "consecutive_failures": 0,
+      "observed_success_pct": 100.0,
+      "observed_checks": 1
     },
     {
       "id": "ts-state-rp",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:53:05.238349Z"
+      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "consecutive_failures": 0,
+      "observed_success_pct": 100.0,
+      "observed_checks": 1
     },
     {
       "id": "ts-state-sl",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:53:05.336150Z"
+      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "consecutive_failures": 0,
+      "observed_success_pct": 100.0,
+      "observed_checks": 1
     },
     {
       "id": "ts-state-sn",
       "state": "ok",
       "count": 13,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:53:05.277522Z"
+      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "consecutive_failures": 0,
+      "observed_success_pct": 100.0,
+      "observed_checks": 1
     },
     {
       "id": "ts-state-st",
       "state": "ok",
       "count": 31,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:53:05.375160Z"
+      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "consecutive_failures": 0,
+      "observed_success_pct": 100.0,
+      "observed_checks": 1
     },
     {
       "id": "ts-state-th",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:53:05.509821Z"
+      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "consecutive_failures": 0,
+      "observed_success_pct": 100.0,
+      "observed_checks": 1
     },
     {
       "id": "ts-inland",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:53:05.571351Z"
+      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "consecutive_failures": 0,
+      "observed_success_pct": 100.0,
+      "observed_checks": 1
     },
     {
       "id": "ts-investigativ",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:53:05.690814Z"
+      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "consecutive_failures": 0,
+      "observed_success_pct": 100.0,
+      "observed_checks": 1
     },
     {
       "id": "ts-africa",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:53:05.668722Z"
+      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "consecutive_failures": 0,
+      "observed_success_pct": 100.0,
+      "observed_checks": 1
     },
     {
       "id": "ts-asia",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:53:05.738264Z"
+      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "consecutive_failures": 0,
+      "observed_success_pct": 100.0,
+      "observed_checks": 1
     },
     {
       "id": "ts-americas",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:53:05.723886Z"
+      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "consecutive_failures": 0,
+      "observed_success_pct": 100.0,
+      "observed_checks": 1
     },
     {
       "id": "ts-oceania",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:53:05.850600Z"
+      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "consecutive_failures": 0,
+      "observed_success_pct": 100.0,
+      "observed_checks": 1
     },
     {
       "id": "eu-commission-en",
       "state": "ok",
       "count": 10,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:53:06.434374Z"
+      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "consecutive_failures": 0,
+      "observed_success_pct": 100.0,
+      "observed_checks": 1
     },
     {
       "id": "eu-council-en",
       "state": "ok",
       "count": 20,
       "attempts": 1,
-      "last_success_at": "2026-11-10T21:53:05.748607Z"
+      "last_success_at": "2026-11-10T22:05:34.092692Z",
+      "consecutive_failures": 0,
+      "observed_success_pct": 100.0,
+      "observed_checks": 1
     },
     {
       "id": "ndr-sh",
       "state": "disabled",
       "count": 0,
-      "attempts": 0
+      "attempts": 0,
+      "consecutive_failures": 0,
+      "observed_success_pct": null,
+      "observed_checks": 0
     },
     {
       "id": "ndr-hh",
       "state": "disabled",
       "count": 0,
-      "attempts": 0
+      "attempts": 0,
+      "consecutive_failures": 0,
+      "observed_success_pct": null,
+      "observed_checks": 0
     },
     {
       "id": "ndr-mv",
       "state": "disabled",
       "count": 0,
-      "attempts": 0
+      "attempts": 0,
+      "consecutive_failures": 0,
+      "observed_success_pct": null,
+      "observed_checks": 0
     },
     {
       "id": "ndr-ni",
       "state": "disabled",
       "count": 0,
-      "attempts": 0
+      "attempts": 0,
+      "consecutive_failures": 0,
+      "observed_success_pct": null,
+      "observed_checks": 0
     },
     {
       "id": "bbc-world",
       "state": "disabled",
       "count": 0,
-      "attempts": 0
+      "attempts": 0,
+      "consecutive_failures": 0,
+      "observed_success_pct": null,
+      "observed_checks": 0
     },
     {
       "id": "bbc-europe",
       "state": "disabled",
       "count": 0,
-      "attempts": 0
+      "attempts": 0,
+      "consecutive_failures": 0,
+      "observed_success_pct": null,
+      "observed_checks": 0
     },
     {
       "id": "bbc-africa",
       "state": "disabled",
       "count": 0,
-      "attempts": 0
+      "attempts": 0,
+      "consecutive_failures": 0,
+      "observed_success_pct": null,
+      "observed_checks": 0
     },
     {
       "id": "bbc-asia",
       "state": "disabled",
       "count": 0,
-      "attempts": 0
+      "attempts": 0,
+      "consecutive_failures": 0,
+      "observed_success_pct": null,
+      "observed_checks": 0
     },
     {
       "id": "bbc-namerica",
       "state": "disabled",
       "count": 0,
-      "attempts": 0
+      "attempts": 0,
+      "consecutive_failures": 0,
+      "observed_success_pct": null,
+      "observed_checks": 0
     },
     {
       "id": "bbc-samerica",
       "state": "disabled",
       "count": 0,
-      "attempts": 0
+      "attempts": 0,
+      "consecutive_failures": 0,
+      "observed_success_pct": null,
+      "observed_checks": 0
     },
     {
       "id": "bbc-mideast",
       "state": "disabled",
       "count": 0,
-      "attempts": 0
+      "attempts": 0,
+      "consecutive_failures": 0,
+      "observed_success_pct": null,
+      "observed_checks": 0
     },
     {
       "id": "bbc-uk",
       "state": "disabled",
       "count": 0,
-      "attempts": 0
+      "attempts": 0,
+      "consecutive_failures": 0,
+      "observed_success_pct": null,
+      "observed_checks": 0
     }
   ],
   "errors": [

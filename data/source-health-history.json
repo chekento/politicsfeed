@@ -1,10 +1,627 @@
 {
-  "schema": 1,
-  "updated_at": null,
+  "days": {
+    "2026-11-10": {
+      "run_count": 1,
+      "sources": {
+        "breg": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-11-10T22:05:34.092692Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "bt-hib": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-11-10T22:05:34.092692Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "bt-press": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-11-10T22:05:34.092692Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "bt-topics": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-11-10T22:05:34.092692Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "eu-commission-en": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-11-10T22:05:34.092692Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "eu-council-en": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-11-10T22:05:34.092692Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "sh-news": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 1,
+          "invalid": 0,
+          "last_checked_at": "2026-11-10T22:05:34.092692Z",
+          "ok": 0,
+          "rate_limited": 0,
+          "retry_attempts": 1
+        },
+        "sh-press": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 1,
+          "invalid": 0,
+          "last_checked_at": "2026-11-10T22:05:34.092692Z",
+          "ok": 0,
+          "rate_limited": 0,
+          "retry_attempts": 1
+        },
+        "ts-africa": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-11-10T22:05:34.092692Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ts-americas": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-11-10T22:05:34.092692Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ts-asia": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-11-10T22:05:34.092692Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ts-europe": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-11-10T22:05:34.092692Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ts-fact": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-11-10T22:05:34.092692Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ts-inland": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-11-10T22:05:34.092692Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ts-investigativ": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-11-10T22:05:34.092692Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ts-oceania": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-11-10T22:05:34.092692Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ts-politics": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-11-10T22:05:34.092692Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ts-sh": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-11-10T22:05:34.092692Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ts-state-bb": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-11-10T22:05:34.092692Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ts-state-be": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-11-10T22:05:34.092692Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ts-state-bw": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-11-10T22:05:34.092692Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ts-state-by": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-11-10T22:05:34.092692Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ts-state-hb": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-11-10T22:05:34.092692Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ts-state-he": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-11-10T22:05:34.092692Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ts-state-hh": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-11-10T22:05:34.092692Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ts-state-mv": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-11-10T22:05:34.092692Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ts-state-ni": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-11-10T22:05:34.092692Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ts-state-nw": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-11-10T22:05:34.092692Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ts-state-rp": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-11-10T22:05:34.092692Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ts-state-sl": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-11-10T22:05:34.092692Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ts-state-sn": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-11-10T22:05:34.092692Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ts-state-st": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-11-10T22:05:34.092692Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ts-state-th": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-11-10T22:05:34.092692Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ts-world": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-11-10T22:05:34.092692Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "un-world": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-11-10T22:05:34.092692Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        }
+      }
+    }
+  },
+  "history_end_day": "2026-11-10",
+  "history_start_day": "2026-11-10",
+  "notice": "Daily aggregates of actual observed RSS fetch attempts since this ledger was introduced; does not represent 180 days of historical checks until 180 days have elapsed. Disabled feeds do not count as failures. No article content stored.",
   "retention_days": 180,
-  "history_start_day": null,
-  "history_end_day": null,
-  "days": {},
-  "source_state": {},
-  "notice": "Not yet a live observation. Scheduled RSS pipeline will add independently observed daily source status; past source uptime cannot be reconstructed."
+  "schema": 1,
+  "source_state": {
+    "bbc-africa": {
+      "consecutive_failures": 0,
+      "last_state": "disabled"
+    },
+    "bbc-asia": {
+      "consecutive_failures": 0,
+      "last_state": "disabled"
+    },
+    "bbc-europe": {
+      "consecutive_failures": 0,
+      "last_state": "disabled"
+    },
+    "bbc-mideast": {
+      "consecutive_failures": 0,
+      "last_state": "disabled"
+    },
+    "bbc-namerica": {
+      "consecutive_failures": 0,
+      "last_state": "disabled"
+    },
+    "bbc-samerica": {
+      "consecutive_failures": 0,
+      "last_state": "disabled"
+    },
+    "bbc-uk": {
+      "consecutive_failures": 0,
+      "last_state": "disabled"
+    },
+    "bbc-world": {
+      "consecutive_failures": 0,
+      "last_state": "disabled"
+    },
+    "breg": {
+      "consecutive_failures": 0,
+      "last_checked_at": "2026-11-10T22:05:34.092692Z",
+      "last_state": "ok",
+      "last_success_at": "2026-11-10T22:05:34.092692Z"
+    },
+    "bt-hib": {
+      "consecutive_failures": 0,
+      "last_checked_at": "2026-11-10T22:05:34.092692Z",
+      "last_state": "ok",
+      "last_success_at": "2026-11-10T22:05:34.092692Z"
+    },
+    "bt-press": {
+      "consecutive_failures": 0,
+      "last_checked_at": "2026-11-10T22:05:34.092692Z",
+      "last_state": "ok",
+      "last_success_at": "2026-11-10T22:05:34.092692Z"
+    },
+    "bt-topics": {
+      "consecutive_failures": 0,
+      "last_checked_at": "2026-11-10T22:05:34.092692Z",
+      "last_state": "ok",
+      "last_success_at": "2026-11-10T22:05:34.092692Z"
+    },
+    "eu-commission-en": {
+      "consecutive_failures": 0,
+      "last_checked_at": "2026-11-10T22:05:34.092692Z",
+      "last_state": "ok",
+      "last_success_at": "2026-11-10T22:05:34.092692Z"
+    },
+    "eu-council-en": {
+      "consecutive_failures": 0,
+      "last_checked_at": "2026-11-10T22:05:34.092692Z",
+      "last_state": "ok",
+      "last_success_at": "2026-11-10T22:05:34.092692Z"
+    },
+    "ndr-hh": {
+      "consecutive_failures": 0,
+      "last_state": "disabled"
+    },
+    "ndr-mv": {
+      "consecutive_failures": 0,
+      "last_state": "disabled"
+    },
+    "ndr-ni": {
+      "consecutive_failures": 0,
+      "last_state": "disabled"
+    },
+    "ndr-sh": {
+      "consecutive_failures": 0,
+      "last_state": "disabled"
+    },
+    "sh-news": {
+      "consecutive_failures": 1,
+      "last_checked_at": "2026-11-10T22:05:34.092692Z",
+      "last_state": "failed"
+    },
+    "sh-press": {
+      "consecutive_failures": 1,
+      "last_checked_at": "2026-11-10T22:05:34.092692Z",
+      "last_state": "failed"
+    },
+    "ts-africa": {
+      "consecutive_failures": 0,
+      "last_checked_at": "2026-11-10T22:05:34.092692Z",
+      "last_state": "ok",
+      "last_success_at": "2026-11-10T22:05:34.092692Z"
+    },
+    "ts-americas": {
+      "consecutive_failures": 0,
+      "last_checked_at": "2026-11-10T22:05:34.092692Z",
+      "last_state": "ok",
+      "last_success_at": "2026-11-10T22:05:34.092692Z"
+    },
+    "ts-asia": {
+      "consecutive_failures": 0,
+      "last_checked_at": "2026-11-10T22:05:34.092692Z",
+      "last_state": "ok",
+      "last_success_at": "2026-11-10T22:05:34.092692Z"
+    },
+    "ts-europe": {
+      "consecutive_failures": 0,
+      "last_checked_at": "2026-11-10T22:05:34.092692Z",
+      "last_state": "ok",
+      "last_success_at": "2026-11-10T22:05:34.092692Z"
+    },
+    "ts-fact": {
+      "consecutive_failures": 0,
+      "last_checked_at": "2026-11-10T22:05:34.092692Z",
+      "last_state": "ok",
+      "last_success_at": "2026-11-10T22:05:34.092692Z"
+    },
+    "ts-inland": {
+      "consecutive_failures": 0,
+      "last_checked_at": "2026-11-10T22:05:34.092692Z",
+      "last_state": "ok",
+      "last_success_at": "2026-11-10T22:05:34.092692Z"
+    },
+    "ts-investigativ": {
+      "consecutive_failures": 0,
+      "last_checked_at": "2026-11-10T22:05:34.092692Z",
+      "last_state": "ok",
+      "last_success_at": "2026-11-10T22:05:34.092692Z"
+    },
+    "ts-oceania": {
+      "consecutive_failures": 0,
+      "last_checked_at": "2026-11-10T22:05:34.092692Z",
+      "last_state": "ok",
+      "last_success_at": "2026-11-10T22:05:34.092692Z"
+    },
+    "ts-politics": {
+      "consecutive_failures": 0,
+      "last_checked_at": "2026-11-10T22:05:34.092692Z",
+      "last_state": "ok",
+      "last_success_at": "2026-11-10T22:05:34.092692Z"
+    },
+    "ts-sh": {
+      "consecutive_failures": 0,
+      "last_checked_at": "2026-11-10T22:05:34.092692Z",
+      "last_state": "ok",
+      "last_success_at": "2026-11-10T22:05:34.092692Z"
+    },
+    "ts-state-bb": {
+      "consecutive_failures": 0,
+      "last_checked_at": "2026-11-10T22:05:34.092692Z",
+      "last_state": "ok",
+      "last_success_at": "2026-11-10T22:05:34.092692Z"
+    },
+    "ts-state-be": {
+      "consecutive_failures": 0,
+      "last_checked_at": "2026-11-10T22:05:34.092692Z",
+      "last_state": "ok",
+      "last_success_at": "2026-11-10T22:05:34.092692Z"
+    },
+    "ts-state-bw": {
+      "consecutive_failures": 0,
+      "last_checked_at": "2026-11-10T22:05:34.092692Z",
+      "last_state": "ok",
+      "last_success_at": "2026-11-10T22:05:34.092692Z"
+    },
+    "ts-state-by": {
+      "consecutive_failures": 0,
+      "last_checked_at": "2026-11-10T22:05:34.092692Z",
+      "last_state": "ok",
+      "last_success_at": "2026-11-10T22:05:34.092692Z"
+    },
+    "ts-state-hb": {
+      "consecutive_failures": 0,
+      "last_checked_at": "2026-11-10T22:05:34.092692Z",
+      "last_state": "ok",
+      "last_success_at": "2026-11-10T22:05:34.092692Z"
+    },
+    "ts-state-he": {
+      "consecutive_failures": 0,
+      "last_checked_at": "2026-11-10T22:05:34.092692Z",
+      "last_state": "ok",
+      "last_success_at": "2026-11-10T22:05:34.092692Z"
+    },
+    "ts-state-hh": {
+      "consecutive_failures": 0,
+      "last_checked_at": "2026-11-10T22:05:34.092692Z",
+      "last_state": "ok",
+      "last_success_at": "2026-11-10T22:05:34.092692Z"
+    },
+    "ts-state-mv": {
+      "consecutive_failures": 0,
+      "last_checked_at": "2026-11-10T22:05:34.092692Z",
+      "last_state": "ok",
+      "last_success_at": "2026-11-10T22:05:34.092692Z"
+    },
+    "ts-state-ni": {
+      "consecutive_failures": 0,
+      "last_checked_at": "2026-11-10T22:05:34.092692Z",
+      "last_state": "ok",
+      "last_success_at": "2026-11-10T22:05:34.092692Z"
+    },
+    "ts-state-nw": {
+      "consecutive_failures": 0,
+      "last_checked_at": "2026-11-10T22:05:34.092692Z",
+      "last_state": "ok",
+      "last_success_at": "2026-11-10T22:05:34.092692Z"
+    },
+    "ts-state-rp": {
+      "consecutive_failures": 0,
+      "last_checked_at": "2026-11-10T22:05:34.092692Z",
+      "last_state": "ok",
+      "last_success_at": "2026-11-10T22:05:34.092692Z"
+    },
+    "ts-state-sl": {
+      "consecutive_failures": 0,
+      "last_checked_at": "2026-11-10T22:05:34.092692Z",
+      "last_state": "ok",
+      "last_success_at": "2026-11-10T22:05:34.092692Z"
+    },
+    "ts-state-sn": {
+      "consecutive_failures": 0,
+      "last_checked_at": "2026-11-10T22:05:34.092692Z",
+      "last_state": "ok",
+      "last_success_at": "2026-11-10T22:05:34.092692Z"
+    },
+    "ts-state-st": {
+      "consecutive_failures": 0,
+      "last_checked_at": "2026-11-10T22:05:34.092692Z",
+      "last_state": "ok",
+      "last_success_at": "2026-11-10T22:05:34.092692Z"
+    },
+    "ts-state-th": {
+      "consecutive_failures": 0,
+      "last_checked_at": "2026-11-10T22:05:34.092692Z",
+      "last_state": "ok",
+      "last_success_at": "2026-11-10T22:05:34.092692Z"
+    },
+    "ts-world": {
+      "consecutive_failures": 0,
+      "last_checked_at": "2026-11-10T22:05:34.092692Z",
+      "last_state": "ok",
+      "last_success_at": "2026-11-10T22:05:34.092692Z"
+    },
+    "un-geneva": {
+      "consecutive_failures": 0,
+      "last_state": "disabled"
+    },
+    "un-world": {
+      "consecutive_failures": 0,
+      "last_checked_at": "2026-11-10T22:05:34.092692Z",
+      "last_state": "ok",
+      "last_success_at": "2026-11-10T22:05:34.092692Z"
+    }
+  },
+  "updated_at": "2026-11-10T22:05:34.092692Z"
 }
