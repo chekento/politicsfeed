@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "version": "0.1.6-alpha",
+  "version": "0.1.7-alpha",
   "generated_on": "2026-11-10",
-  "scope": "Source-attributed but not globally complete: initial Germany party documentation, 14 Canadian federal registrants, 16 Australian federal register entries including regional branch organizations. Party legal statuses remain subject to periodic review.",
+  "scope": "Country-specific evidence-labeled candidate catalog: DE party documents, CA federal registrations, AU federal and select branches, NZ 2026 election-party list. No global completeness or current-status guarantee.",
   "source_policy": "Party entries remain unverified until checked against country-specific legal authority; public title-only facts with primary source. Social handles MUST be sourced before addition.",
   "parties": [
     {
@@ -2472,6 +2472,684 @@
         "last_checked_on": "2026-11-10",
         "next_check_on": "2026-12-10",
         "method": "read_current_aec_registration_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nz:act-new-zealand",
+      "country": "NZ",
+      "jurisdiction": "national",
+      "official_name": "ACT New Zealand",
+      "short_name": "ACT",
+      "aliases": [
+        "ACT New Zealand",
+        "ACT"
+      ],
+      "search_tags": [
+        {
+          "term": "ACT New Zealand",
+          "match_mode": "exact_phrase",
+          "origin": "elections_nz_2026_registered_party_election_list"
+        },
+        {
+          "term": "ACT",
+          "match_mode": "exact_phrase",
+          "origin": "elections_nz_2026_registered_party_election_list"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_commission_general_election_party_list",
+        "url": "https://elections.nz/media-and-news/2026/candidate-and-party-lists-released",
+        "accessed_on": "2026-11-10",
+        "source_published_on": "2026-10-09",
+        "scope_note": "17 registered parties that submitted a party list for NZ's 2026 election, per Elections NZ release of 9 October 2026; this is an election-list snapshot, not independently verified current or complete historical registration. Official register: https://elections.nz/democracy-in-nz/political-parties-in-new-zealand/register-of-political-parties"
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2026-12-10",
+        "method": "official_2026_general_election_candidate_and_party_list",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nz:alliance-party",
+      "country": "NZ",
+      "jurisdiction": "national",
+      "official_name": "Alliance Party",
+      "short_name": "Alliance Party",
+      "aliases": [
+        "Alliance Party"
+      ],
+      "search_tags": [
+        {
+          "term": "Alliance Party",
+          "match_mode": "exact_phrase",
+          "origin": "elections_nz_2026_registered_party_election_list"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_commission_general_election_party_list",
+        "url": "https://elections.nz/media-and-news/2026/candidate-and-party-lists-released",
+        "accessed_on": "2026-11-10",
+        "source_published_on": "2026-10-09",
+        "scope_note": "17 registered parties that submitted a party list for NZ's 2026 election, per Elections NZ release of 9 October 2026; this is an election-list snapshot, not independently verified current or complete historical registration. Official register: https://elections.nz/democracy-in-nz/political-parties-in-new-zealand/register-of-political-parties"
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2026-12-10",
+        "method": "official_2026_general_election_candidate_and_party_list",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nz:animal-justice-party-aotearoa-new-zealand",
+      "country": "NZ",
+      "jurisdiction": "national",
+      "official_name": "Animal Justice Party Aotearoa New Zealand",
+      "short_name": "Animal Justice Party",
+      "aliases": [
+        "Animal Justice Party Aotearoa New Zealand",
+        "Animal Justice Party"
+      ],
+      "search_tags": [
+        {
+          "term": "Animal Justice Party Aotearoa New Zealand",
+          "match_mode": "exact_phrase",
+          "origin": "elections_nz_2026_registered_party_election_list"
+        },
+        {
+          "term": "Animal Justice Party",
+          "match_mode": "exact_phrase",
+          "origin": "elections_nz_2026_registered_party_election_list"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_commission_general_election_party_list",
+        "url": "https://elections.nz/media-and-news/2026/candidate-and-party-lists-released",
+        "accessed_on": "2026-11-10",
+        "source_published_on": "2026-10-09",
+        "scope_note": "17 registered parties that submitted a party list for NZ's 2026 election, per Elections NZ release of 9 October 2026; this is an election-list snapshot, not independently verified current or complete historical registration. Official register: https://elections.nz/democracy-in-nz/political-parties-in-new-zealand/register-of-political-parties"
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2026-12-10",
+        "method": "official_2026_general_election_candidate_and_party_list",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nz:aotearoa-legalise-cannabis-party",
+      "country": "NZ",
+      "jurisdiction": "national",
+      "official_name": "Aotearoa Legalise Cannabis Party",
+      "short_name": "Cannabis Party",
+      "aliases": [
+        "Aotearoa Legalise Cannabis Party",
+        "Cannabis Party"
+      ],
+      "search_tags": [
+        {
+          "term": "Aotearoa Legalise Cannabis Party",
+          "match_mode": "exact_phrase",
+          "origin": "elections_nz_2026_registered_party_election_list"
+        },
+        {
+          "term": "Cannabis Party",
+          "match_mode": "exact_phrase",
+          "origin": "elections_nz_2026_registered_party_election_list"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_commission_general_election_party_list",
+        "url": "https://elections.nz/media-and-news/2026/candidate-and-party-lists-released",
+        "accessed_on": "2026-11-10",
+        "source_published_on": "2026-10-09",
+        "scope_note": "17 registered parties that submitted a party list for NZ's 2026 election, per Elections NZ release of 9 October 2026; this is an election-list snapshot, not independently verified current or complete historical registration. Official register: https://elections.nz/democracy-in-nz/political-parties-in-new-zealand/register-of-political-parties"
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2026-12-10",
+        "method": "official_2026_general_election_candidate_and_party_list",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nz:conservative-party-nz",
+      "country": "NZ",
+      "jurisdiction": "national",
+      "official_name": "Conservative Party NZ",
+      "short_name": "Conservative",
+      "aliases": [
+        "Conservative Party NZ",
+        "Conservative"
+      ],
+      "search_tags": [
+        {
+          "term": "Conservative Party NZ",
+          "match_mode": "exact_phrase",
+          "origin": "elections_nz_2026_registered_party_election_list"
+        },
+        {
+          "term": "Conservative",
+          "match_mode": "exact_phrase",
+          "origin": "elections_nz_2026_registered_party_election_list"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_commission_general_election_party_list",
+        "url": "https://elections.nz/media-and-news/2026/candidate-and-party-lists-released",
+        "accessed_on": "2026-11-10",
+        "source_published_on": "2026-10-09",
+        "scope_note": "17 registered parties that submitted a party list for NZ's 2026 election, per Elections NZ release of 9 October 2026; this is an election-list snapshot, not independently verified current or complete historical registration. Official register: https://elections.nz/democracy-in-nz/political-parties-in-new-zealand/register-of-political-parties"
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2026-12-10",
+        "method": "official_2026_general_election_candidate_and_party_list",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nz:free-palestine",
+      "country": "NZ",
+      "jurisdiction": "national",
+      "official_name": "Free Palestine",
+      "short_name": "Free Palestine",
+      "aliases": [
+        "Free Palestine"
+      ],
+      "search_tags": [
+        {
+          "term": "Free Palestine",
+          "match_mode": "exact_phrase",
+          "origin": "elections_nz_2026_registered_party_election_list"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_commission_general_election_party_list",
+        "url": "https://elections.nz/media-and-news/2026/candidate-and-party-lists-released",
+        "accessed_on": "2026-11-10",
+        "source_published_on": "2026-10-09",
+        "scope_note": "17 registered parties that submitted a party list for NZ's 2026 election, per Elections NZ release of 9 October 2026; this is an election-list snapshot, not independently verified current or complete historical registration. Official register: https://elections.nz/democracy-in-nz/political-parties-in-new-zealand/register-of-political-parties"
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2026-12-10",
+        "method": "official_2026_general_election_candidate_and_party_list",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nz:green-party",
+      "country": "NZ",
+      "jurisdiction": "national",
+      "official_name": "Green Party",
+      "short_name": "Green Party",
+      "aliases": [
+        "Green Party"
+      ],
+      "search_tags": [
+        {
+          "term": "Green Party",
+          "match_mode": "exact_phrase",
+          "origin": "elections_nz_2026_registered_party_election_list"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_commission_general_election_party_list",
+        "url": "https://elections.nz/media-and-news/2026/candidate-and-party-lists-released",
+        "accessed_on": "2026-11-10",
+        "source_published_on": "2026-10-09",
+        "scope_note": "17 registered parties that submitted a party list for NZ's 2026 election, per Elections NZ release of 9 October 2026; this is an election-list snapshot, not independently verified current or complete historical registration. Official register: https://elections.nz/democracy-in-nz/political-parties-in-new-zealand/register-of-political-parties"
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2026-12-10",
+        "method": "official_2026_general_election_candidate_and_party_list",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nz:labour-party",
+      "country": "NZ",
+      "jurisdiction": "national",
+      "official_name": "Labour Party",
+      "short_name": "Labour",
+      "aliases": [
+        "Labour Party",
+        "Labour"
+      ],
+      "search_tags": [
+        {
+          "term": "Labour Party",
+          "match_mode": "exact_phrase",
+          "origin": "elections_nz_2026_registered_party_election_list"
+        },
+        {
+          "term": "Labour",
+          "match_mode": "exact_phrase",
+          "origin": "elections_nz_2026_registered_party_election_list"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_commission_general_election_party_list",
+        "url": "https://elections.nz/media-and-news/2026/candidate-and-party-lists-released",
+        "accessed_on": "2026-11-10",
+        "source_published_on": "2026-10-09",
+        "scope_note": "17 registered parties that submitted a party list for NZ's 2026 election, per Elections NZ release of 9 October 2026; this is an election-list snapshot, not independently verified current or complete historical registration. Official register: https://elections.nz/democracy-in-nz/political-parties-in-new-zealand/register-of-political-parties"
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2026-12-10",
+        "method": "official_2026_general_election_candidate_and_party_list",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nz:national-party",
+      "country": "NZ",
+      "jurisdiction": "national",
+      "official_name": "National Party",
+      "short_name": "National",
+      "aliases": [
+        "National Party",
+        "National"
+      ],
+      "search_tags": [
+        {
+          "term": "National Party",
+          "match_mode": "exact_phrase",
+          "origin": "elections_nz_2026_registered_party_election_list"
+        },
+        {
+          "term": "National",
+          "match_mode": "exact_phrase",
+          "origin": "elections_nz_2026_registered_party_election_list"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_commission_general_election_party_list",
+        "url": "https://elections.nz/media-and-news/2026/candidate-and-party-lists-released",
+        "accessed_on": "2026-11-10",
+        "source_published_on": "2026-10-09",
+        "scope_note": "17 registered parties that submitted a party list for NZ's 2026 election, per Elections NZ release of 9 October 2026; this is an election-list snapshot, not independently verified current or complete historical registration. Official register: https://elections.nz/democracy-in-nz/political-parties-in-new-zealand/register-of-political-parties"
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2026-12-10",
+        "method": "official_2026_general_election_candidate_and_party_list",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nz:new-zealand-first-party",
+      "country": "NZ",
+      "jurisdiction": "national",
+      "official_name": "New Zealand First Party",
+      "short_name": "NZ First",
+      "aliases": [
+        "New Zealand First Party",
+        "NZ First"
+      ],
+      "search_tags": [
+        {
+          "term": "New Zealand First Party",
+          "match_mode": "exact_phrase",
+          "origin": "elections_nz_2026_registered_party_election_list"
+        },
+        {
+          "term": "NZ First",
+          "match_mode": "exact_phrase",
+          "origin": "elections_nz_2026_registered_party_election_list"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_commission_general_election_party_list",
+        "url": "https://elections.nz/media-and-news/2026/candidate-and-party-lists-released",
+        "accessed_on": "2026-11-10",
+        "source_published_on": "2026-10-09",
+        "scope_note": "17 registered parties that submitted a party list for NZ's 2026 election, per Elections NZ release of 9 October 2026; this is an election-list snapshot, not independently verified current or complete historical registration. Official register: https://elections.nz/democracy-in-nz/political-parties-in-new-zealand/register-of-political-parties"
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2026-12-10",
+        "method": "official_2026_general_election_candidate_and_party_list",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nz:new-zealand-loyal",
+      "country": "NZ",
+      "jurisdiction": "national",
+      "official_name": "New Zealand Loyal",
+      "short_name": "NZ Loyal",
+      "aliases": [
+        "New Zealand Loyal",
+        "NZ Loyal"
+      ],
+      "search_tags": [
+        {
+          "term": "New Zealand Loyal",
+          "match_mode": "exact_phrase",
+          "origin": "elections_nz_2026_registered_party_election_list"
+        },
+        {
+          "term": "NZ Loyal",
+          "match_mode": "exact_phrase",
+          "origin": "elections_nz_2026_registered_party_election_list"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_commission_general_election_party_list",
+        "url": "https://elections.nz/media-and-news/2026/candidate-and-party-lists-released",
+        "accessed_on": "2026-11-10",
+        "source_published_on": "2026-10-09",
+        "scope_note": "17 registered parties that submitted a party list for NZ's 2026 election, per Elections NZ release of 9 October 2026; this is an election-list snapshot, not independently verified current or complete historical registration. Official register: https://elections.nz/democracy-in-nz/political-parties-in-new-zealand/register-of-political-parties"
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2026-12-10",
+        "method": "official_2026_general_election_candidate_and_party_list",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nz:nz-outdoors-freedom-party",
+      "country": "NZ",
+      "jurisdiction": "national",
+      "official_name": "NZ Outdoors & Freedom Party",
+      "short_name": "NZ Outdoors & Freedom Party",
+      "aliases": [
+        "NZ Outdoors & Freedom Party"
+      ],
+      "search_tags": [
+        {
+          "term": "NZ Outdoors & Freedom Party",
+          "match_mode": "exact_phrase",
+          "origin": "elections_nz_2026_registered_party_election_list"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_commission_general_election_party_list",
+        "url": "https://elections.nz/media-and-news/2026/candidate-and-party-lists-released",
+        "accessed_on": "2026-11-10",
+        "source_published_on": "2026-10-09",
+        "scope_note": "17 registered parties that submitted a party list for NZ's 2026 election, per Elections NZ release of 9 October 2026; this is an election-list snapshot, not independently verified current or complete historical registration. Official register: https://elections.nz/democracy-in-nz/political-parties-in-new-zealand/register-of-political-parties"
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2026-12-10",
+        "method": "official_2026_general_election_candidate_and_party_list",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nz:opportunity-party",
+      "country": "NZ",
+      "jurisdiction": "national",
+      "official_name": "Opportunity Party",
+      "short_name": "Opportunity",
+      "aliases": [
+        "Opportunity Party",
+        "Opportunity"
+      ],
+      "search_tags": [
+        {
+          "term": "Opportunity Party",
+          "match_mode": "exact_phrase",
+          "origin": "elections_nz_2026_registered_party_election_list"
+        },
+        {
+          "term": "Opportunity",
+          "match_mode": "exact_phrase",
+          "origin": "elections_nz_2026_registered_party_election_list"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_commission_general_election_party_list",
+        "url": "https://elections.nz/media-and-news/2026/candidate-and-party-lists-released",
+        "accessed_on": "2026-11-10",
+        "source_published_on": "2026-10-09",
+        "scope_note": "17 registered parties that submitted a party list for NZ's 2026 election, per Elections NZ release of 9 October 2026; this is an election-list snapshot, not independently verified current or complete historical registration. Official register: https://elections.nz/democracy-in-nz/political-parties-in-new-zealand/register-of-political-parties"
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2026-12-10",
+        "method": "official_2026_general_election_candidate_and_party_list",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nz:te-pati-maori",
+      "country": "NZ",
+      "jurisdiction": "national",
+      "official_name": "Te Pāti Māori",
+      "short_name": "Te Pāti Māori",
+      "aliases": [
+        "Te Pāti Māori"
+      ],
+      "search_tags": [
+        {
+          "term": "Te Pāti Māori",
+          "match_mode": "exact_phrase",
+          "origin": "elections_nz_2026_registered_party_election_list"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_commission_general_election_party_list",
+        "url": "https://elections.nz/media-and-news/2026/candidate-and-party-lists-released",
+        "accessed_on": "2026-11-10",
+        "source_published_on": "2026-10-09",
+        "scope_note": "17 registered parties that submitted a party list for NZ's 2026 election, per Elections NZ release of 9 October 2026; this is an election-list snapshot, not independently verified current or complete historical registration. Official register: https://elections.nz/democracy-in-nz/political-parties-in-new-zealand/register-of-political-parties"
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2026-12-10",
+        "method": "official_2026_general_election_candidate_and_party_list",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nz:te-tai-tokerau-party",
+      "country": "NZ",
+      "jurisdiction": "national",
+      "official_name": "Te Tai Tokerau Party",
+      "short_name": "TTTP",
+      "aliases": [
+        "Te Tai Tokerau Party",
+        "TTTP"
+      ],
+      "search_tags": [
+        {
+          "term": "Te Tai Tokerau Party",
+          "match_mode": "exact_phrase",
+          "origin": "elections_nz_2026_registered_party_election_list"
+        },
+        {
+          "term": "TTTP",
+          "match_mode": "exact_phrase",
+          "origin": "elections_nz_2026_registered_party_election_list"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_commission_general_election_party_list",
+        "url": "https://elections.nz/media-and-news/2026/candidate-and-party-lists-released",
+        "accessed_on": "2026-11-10",
+        "source_published_on": "2026-10-09",
+        "scope_note": "17 registered parties that submitted a party list for NZ's 2026 election, per Elections NZ release of 9 October 2026; this is an election-list snapshot, not independently verified current or complete historical registration. Official register: https://elections.nz/democracy-in-nz/political-parties-in-new-zealand/register-of-political-parties"
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2026-12-10",
+        "method": "official_2026_general_election_candidate_and_party_list",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nz:vision-new-zealand",
+      "country": "NZ",
+      "jurisdiction": "national",
+      "official_name": "Vision New Zealand",
+      "short_name": "Vision NZ",
+      "aliases": [
+        "Vision New Zealand",
+        "Vision NZ"
+      ],
+      "search_tags": [
+        {
+          "term": "Vision New Zealand",
+          "match_mode": "exact_phrase",
+          "origin": "elections_nz_2026_registered_party_election_list"
+        },
+        {
+          "term": "Vision NZ",
+          "match_mode": "exact_phrase",
+          "origin": "elections_nz_2026_registered_party_election_list"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_commission_general_election_party_list",
+        "url": "https://elections.nz/media-and-news/2026/candidate-and-party-lists-released",
+        "accessed_on": "2026-11-10",
+        "source_published_on": "2026-10-09",
+        "scope_note": "17 registered parties that submitted a party list for NZ's 2026 election, per Elections NZ release of 9 October 2026; this is an election-list snapshot, not independently verified current or complete historical registration. Official register: https://elections.nz/democracy-in-nz/political-parties-in-new-zealand/register-of-political-parties"
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2026-12-10",
+        "method": "official_2026_general_election_candidate_and_party_list",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nz:women-s-rights-party",
+      "country": "NZ",
+      "jurisdiction": "national",
+      "official_name": "Women's Rights Party",
+      "short_name": "Women's Rights Party",
+      "aliases": [
+        "Women's Rights Party"
+      ],
+      "search_tags": [
+        {
+          "term": "Women's Rights Party",
+          "match_mode": "exact_phrase",
+          "origin": "elections_nz_2026_registered_party_election_list"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_commission_general_election_party_list",
+        "url": "https://elections.nz/media-and-news/2026/candidate-and-party-lists-released",
+        "accessed_on": "2026-11-10",
+        "source_published_on": "2026-10-09",
+        "scope_note": "17 registered parties that submitted a party list for NZ's 2026 election, per Elections NZ release of 9 October 2026; this is an election-list snapshot, not independently verified current or complete historical registration. Official register: https://elections.nz/democracy-in-nz/political-parties-in-new-zealand/register-of-political-parties"
+      },
+      "review": {
+        "last_checked_on": "2026-11-10",
+        "next_check_on": "2026-12-10",
+        "method": "official_2026_general_election_candidate_and_party_list",
         "manual_review_required": true
       }
     }
