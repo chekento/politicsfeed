@@ -1,27 +1,42 @@
 # PoliticsFeed — Entwicklungsstand / TODO
 
-**Stand:** 2026-11-10 · **Version:** 0.1.1-alpha · **Status:** private engineering preview, not production release.
+**Stand:** 2026-11-10 · **Version:** 0.1.2-alpha · **Status:** private engineering preview, not production release.
 
 This is a feature-delivery estimate (not factual coverage, test coverage, legal approval, or official political-data completeness). Each estimate refers to the *long-term complete product vision*, including 195 countries plus subnational Germany, not just the small alpha milestone. The final global score is a weighted engineering planning estimate.
 
 | Bereich | Gewicht | Geschätzter Fortschritt | Was funktioniert | Was fehlt für 100 % |
 |---|---:|---:|---|---|
-| Weltweite Nachrichtenquellen | 20 % | 15 % | RSS/Atom-Pipeline, 10 erfolgreiche Abrufe beim Erstlauf, Suchfilter, Quellenausfälle sichtbar | 195-Länder-Primärquelleninventar, Nutzungsrechte und viele internationale Redaktionen |
+| Weltweite Nachrichtenquellen | 20 % | 25 % | 48 registrierte Quellen, 35 aktiviert; zuletzt 33 erfolgreich, 2 deferred Retrys; Länder- und Bundeslandfeeds | 195-Länder-Primärquelleninventar, Nutzungsrechte und viele internationale Redaktionen |
 | Interaktive Geokarten | 15 % | 25 % | Natural Earth Weltkarte mit 177 Flächen, 16 Bundesländer, klickbare SVGs, tastaturbedienbar | Präzise Kreis-/Gemeinde-/Stimmbezirks-Layer, überprüfte amtliche Geometrie, Karten-Overlays |
 | Deutschland hyperlokal | 12 % | 10 % | SH / Stormarn / Ahrensburg-Pilotpfad und offizielle Verweise, Landeskarte | Sämtliche Kommunen, Ratsinfosysteme, Wahlbezirke, amtliche Layer |
-| Wahlzentrum und Ergebnisse | 12 % | 5 % | Eigene UI und offizielle Quellenlinks | Amtliche Wahlimporte, Wahlkalender, Live-Ergebnisse, Auszählungsstand, Wahlhistorie, lizenzierte Prognosen |
+| Wahlzentrum und Ergebnisse | 12 % | 10 % | Länderfilter, echte Wahl-NEWS-Titel und Wahlradar, offizielle Links; keine Stimmzahlen | Amtliche Wahlimporte, Wahlkalender, Live-Ergebnisse, Auszählungsstand, Wahlhistorie, lizenzierte Prognosen |
 | Parteien & politische Entitäten | 10 % | 5 % | Manuelle Parteienmerkliste und Recherchelücken transparent | Verifiziertes internationales Parteienregister, Parteienstatus, regionale Organisationen, historische Daten |
-| Responsive App, Branding & UX | 8 % | 80 % | Web-PWA, Premium-SVG-Icon, orbitaler Ladebildschirm, Navigation, mobile Ansicht | Android-native Assets/Launchscreen, Endgerätetest, Feinschliff und Zugänglichkeit-Audit |
-| Diagramme & Statistikvisualisierung | 6 % | 45 % | RSS-Quellenbalken, Publikationszeitreihe, tabellarische Rohwerte | Echte Wahl-, Parlaments-, Gesellschafts- und Haushaltsdaten samt Diagrammtypen |
+| Responsive App, Branding & UX | 8 % | 85 % | Web-PWA, Premium-SVG-Icon, orbitaler Ladebildschirm, mobile Diagrammalternative; Chromium-Screenshots | Android-native Assets/Launchscreen, Endgerätetest, Feinschliff und Zugänglichkeit-Audit |
+| Diagramme & Statistikvisualisierung | 6 % | 65 % | Responsiver Themen-Mix, Länder-KPIs, Wahl-Stichwort-Radar, Quellentabellen und Zeitreihen aus echten RSS-Titeln | Echte Wahl-, Parlaments-, Gesellschafts- und Haushaltsdaten samt Diagrammtypen |
 | Rechtskonformität / Datenschutzaudit | 8 % | 25 % | No-tracking Architektur, Quellenkennzeichnung, EU-AI-Act/DSGVO-Checkliste | Konkretes Betreiberimpressum, Datenschutzprüfung Hosting/Logs, Quellenrechte, juristische Freigabe |
-| Qualitätssicherung | 4 % | 45 % | Python RSS-Tests, JavaScript-Syntax, JSON/GeoJSON- und Registry-Checks in CI | Browser-E2E, Accessibility/Screenreader, mobile Performance, Security Audit |
-| Versionierung & Change-Dokumentation | 2 % | 90 % | Versioniertes CHANGELOG, alle Änderungen über Git-Commits, automatisierte Commit-Liste, Release-Branch | Regelmäßiges Release-Gate, Änderungsprüfung und weitere Release-Historie |
+| Qualitätssicherung | 4 % | 60 % | Python-Retry-Tests, Charts-Regressionen, JS-/GeoJSON-CI, Chromium-Desktop-/Mobile-Screenshots | Browser-E2E, Accessibility/Screenreader, mobile Performance, Security Audit |
+| Versionierung & Change-Dokumentation | 2 % | 92 % | Versioniertes CHANGELOG, alle Änderungen über Git-Commits, automatisierte Commit-Liste, Release-Branch | Regelmäßiges Release-Gate, Änderungsprüfung und weitere Release-Historie |
 | Einstellungen & Nutzerfokus | 3 % | 45 % | Länder- und Parteien-Merklisten, Source-Toggles, ausdrückliche lokale Speicherzustimmung | Personalisierbares Dashboard, Geo-Fokus, Import/Export, granularer Datenschutz |
-| **Gewichteter Projektfortschritt (Schätzung)** | **100 %** | **ca. 25 %** | **Funktionsfähige Alpha-Grundlage** | **Großer Daten- und Compliance-Ausbau offen** |
+| **Gewichteter Projektfortschritt (Schätzung)** | **100 %** | **ca. 30 %** | **Funktionsfähige Alpha-Grundlage** | **Großer Daten- und Compliance-Ausbau offen** |
 
 Weighted estimate = sum(weight × delivery estimate) / 100, rounded; scores are planning judgements and will be re-evaluated as acceptance tests are implemented.
 
-## v0.1.1-alpha — Ergebnis der aktuellen Entwicklungsstufe
+## v0.1.2-alpha — Ergebnis der aktuellen Entwicklungsstufe
+- [x] 48 RSS-Quelleneinträge recherchiert; 35 aktiviert (zusätzlich geprüfte NDR/BBC-Feeds wegen Publikationsrechten noch deaktiviert)
+- [x] Paralleler Erstabruf von bis zu acht Feeds; vorübergehende Fehler erst nach allen Erstversuchen in Runde 2
+- [x] HTTP-Sperren/Rate-Limits werden respektiert und nicht technisch umgangen
+- [x] Nur betroffene Quellen werden als fehlgeschlagen markiert; gesunde Quellen werden weiter verarbeitet
+- [x] Bestehende Nachrichten nicht erreichbarer Feeds können nur klar als ALT gekennzeichnet angezeigt werden
+- [x] 805 frische Nachrichtentitel im ersten v0.1.2-Snapshot, 33 von 35 aktiven Feeds erfolgreich, zwei SH-Feeds nach Retry ausgefallen
+- [x] Wahl-Nachrichtenradar mit mehrsprachigen Titel-Stichwörtern, Zeitreihen, Quellengrafiken, Länder- und Datenerfassungsanzeige
+- [x] Mobil lesbare alternative Balkenlisten statt unlesbar geschrumpfter Diagrammachsen
+- [x] Reale Browser-Visual-QA mit Desktop- und Android-ähnlichem Smartphone-Viewport, echte Screenshots als GitHub-Actions-Artefakt
+- [x] Dokumentierte Messmethodik und geplantes amtliches Wahl-Statistikmodell in docs/ANALYTICS.md
+- [ ] Noch kein amtliches Live-Wahlregister, keine seriösen Partei-/Mandats-/Umfragedaten
+- [ ] Noch keine Langzeitquellenarchivierung, keine echten 195-Länder-Feedabdeckungen, keine globale mehrsprachige Vollständigkeit
+- [ ] Betriebsrechtliche Freigabe und visuelle Qualitätsabnahme auf echten Android-Geräten fehlen
+
+## v0.1.1-alpha — vorherige Entwicklungsstufe
 - [x] World GeoJSON data vendored and attributed; 177 overview polygons
 - [x] German federal states GeoJSON data vendored; 16 geometries
 - [x] Open-source/non-proprietary SVG geoviewer integrated
@@ -37,7 +52,7 @@ Weighted estimate = sum(weight × delivery estimate) / 100, rounded; scores are 
 ## Prioritized next tasks
 
 ### P0
-- [ ] Fix two failed Schleswig-Holstein publisher endpoints or replace with verified legal alternatives.
+- [ ] Fix two failed Schleswig-Holstein publisher endpoints (they have been retried twice) or replace with rights-cleared official alternatives.
 - [ ] Formalize official German map geography: AGS/ARS IDs, boundaries and authority/source version.
 - [ ] Complete operator-dependent DDG/MStV imprint, GDPR/hosting logs, source-rights and accessibility review before any public launch.
 - [ ] Perform real Chromium + Android screen-reader/phone layout and loading tests.
@@ -48,6 +63,7 @@ Weighted estimate = sum(weight × delivery estimate) / 100, rounded; scores are 
 - [ ] Build national/region-level political-party database with official registries and as-of timestamp.
 - [ ] Load official election calendar and official vote results, keeping results/projections/polls distinct.
 - [ ] Create legally sourced election / parliament charts and boundary-based heatmaps with clear legends.
+- [ ] Expand news event deduplication across sources, multilingual keyword stemming and *verifiable* country/entity classification.
 
 ### P2
 - [ ] Configurable dashboard layout, search operators and source recipe builder.
