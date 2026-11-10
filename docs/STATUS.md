@@ -1,6 +1,6 @@
 # PoliticsFeed — Entwicklungsstand / TODO
 
-**Stand:** 2026-11-10 · **Version:** 0.1.3-alpha · **Status:** private engineering preview, not production release.
+**Stand:** 2026-11-10 · **Version:** 0.1.4-alpha · **Status:** private engineering preview, not production release.
 
 This is a feature-delivery estimate (not factual coverage, test coverage, legal approval, or official political-data completeness). Each estimate refers to the *long-term complete product vision*, including 195 countries plus subnational Germany, not just the small alpha milestone. The final global score is a weighted engineering planning estimate.
 
@@ -10,16 +10,32 @@ This is a feature-delivery estimate (not factual coverage, test coverage, legal 
 | Interaktive Geokarten | 15 % | 32 % | Natural Earth Weltkarte, 16 Bundesländer, sichere Titel-Ortsnennungsfärbung mit Legende und Herkunftshinweis | Präzise Kreis-/Gemeinde-/Stimmbezirks-Layer, überprüfte amtliche Geometrie, Karten-Overlays |
 | Deutschland hyperlokal | 12 % | 10 % | SH / Stormarn / Ahrensburg-Pilotpfad und offizielle Verweise, Landeskarte | Sämtliche Kommunen, Ratsinfosysteme, Wahlbezirke, amtliche Layer |
 | Wahlzentrum und Ergebnisse | 12 % | 10 % | Länderfilter, echte Wahl-NEWS-Titel und Wahlradar, offizielle Links; keine Stimmzahlen | Amtliche Wahlimporte, Wahlkalender, Live-Ergebnisse, Auszählungsstand, Wahlhistorie, lizenzierte Prognosen |
-| Parteien & politische Entitäten | 10 % | 5 % | Manuelle Parteienmerkliste und Recherchelücken transparent | Verifiziertes internationales Parteienregister, Parteienstatus, regionale Organisationen, historische Daten |
-| Responsive App, Branding & UX | 8 % | 85 % | Web-PWA, Premium-SVG-Icon, orbitaler Ladebildschirm, mobile Diagrammalternative; Chromium-Screenshots | Android-native Assets/Launchscreen, Endgerätetest, Feinschliff und Zugänglichkeit-Audit |
+| Parteien & politische Entitäten | 10 % | 15 % | 32 nachgewiesene deutsche Parteinamen als nicht verifizierte Kandidaten; 195-Länder-Erfassung, Alias-Suche und Quellenplan | Verifiziertes internationales Parteienregister, Parteienstatus, regionale Organisationen, historische Daten |
+| Responsive App, Branding & UX | 8 % | 87 % | Web-PWA, Premium-SVG-Icon, orbitaler Ladebildschirm, mobile Diagrammalternative; Chromium-Screenshots | Android-native Assets/Launchscreen, Endgerätetest, Feinschliff und Zugänglichkeit-Audit |
 | Diagramme & Statistikvisualisierung | 6 % | 68 % | Tatsächliche RSS-Titel, regional erwähnte Ortsnamen, vorsichtige Ähnlichkeitsgruppen, Wahl-Stichwort-Radar und zugängliche Tabellen | Echte Wahl-, Parlaments-, Gesellschafts- und Haushaltsdaten samt Diagrammtypen |
 | Rechtskonformität / Datenschutzaudit | 8 % | 25 % | No-tracking Architektur, Quellenkennzeichnung, EU-AI-Act/DSGVO-Checkliste | Konkretes Betreiberimpressum, Datenschutzprüfung Hosting/Logs, Quellenrechte, juristische Freigabe |
-| Qualitätssicherung | 4 % | 65 % | Python-Retry-/Signaltests, Keywordtests, GeoJSON-CI und reale Desktop-/Mobil-Chromium-Screenshots | Browser-E2E, Accessibility/Screenreader, mobile Performance, Security Audit |
+| Qualitätssicherung | 4 % | 70 % | Python-Retry-/Signaltests, Keywordtests, GeoJSON-CI und reale Desktop-/Mobil-Chromium-Screenshots | Browser-E2E, Accessibility/Screenreader, mobile Performance, Security Audit |
 | Versionierung & Change-Dokumentation | 2 % | 92 % | Versioniertes CHANGELOG, alle Änderungen über Git-Commits, automatisierte Commit-Liste, Release-Branch | Regelmäßiges Release-Gate, Änderungsprüfung und weitere Release-Historie |
 | Einstellungen & Nutzerfokus | 3 % | 45 % | Länder- und Parteien-Merklisten, Source-Toggles, ausdrückliche lokale Speicherzustimmung | Personalisierbares Dashboard, Geo-Fokus, Import/Export, granularer Datenschutz |
-| **Gewichteter Projektfortschritt (Schätzung)** | **100 %** | **ca. 31 %** | **Funktionsfähige Alpha-Grundlage** | **Großer Daten- und Compliance-Ausbau offen** |
+| **Gewichteter Projektfortschritt (Schätzung)** | **100 %** | **ca. 32 %** | **Funktionsfähige Alpha-Grundlage** | **Großer Daten- und Compliance-Ausbau offen** |
 
 Weighted estimate = sum(weight × delivery estimate) / 100, rounded; scores are planning judgements and will be re-evaluated as acceptance tests are implemented.
+
+## v0.1.4-alpha — Nachhaltiger Weltparteienkatalog
+- [x] 195-Länder-Erfassungsraster und transparentes Abdeckungsdashboard; unbekannte Parteienzahlen werden nicht als Null behauptet
+- [x] 32 deutsche Parteiennamen mit Originalquelle und Prüfdatum aus der Unterlagensammlung der Bundeswahlleiterin als nicht rechtlich verifizierte Startdatensätze
+- [x] Pro Partei Kurzname/Akronym, exakte Such-Tags, Originalbeleg, regionaler/nationaler Geltungsbereich und Review-Termin
+- [x] Politische Namensnennungen aus vorhandenen Nachrichten erkennen, jedoch ausdrücklich nicht als Parteienwertung, Wahlergebnis oder Handlung interpretieren
+- [x] Responsive Parteien-Katalogseite mit Länder- und Namensfilter, RSS-Titeltreffer-Ansicht sowie expliziter externer Social-Kanal-Recherche
+- [x] 32 automatisch erzeugte Quellen-Rechercheaufgaben für Parteien; Aktivierung weiterer RSS/Social-Quellen nur nach Echtheits- und Lizenzprüfung
+- [x] Offline-CSV-Kandidatenimport ohne kostenpflichtige APIs, mit Lizenzangabe, Staging ohne automatische Freischaltung und ISO-3/ISO-2-Konvertierung mittels expliziter Crosswalk-Datei
+- [x] Wöchentlicher GitHub-Workflow prüft Grundstruktur, Quellenbelege, Reviewtermine und erzeugt aktualisierten Länder-Abdeckungsreport
+- [x] Tests für Suchalias-Mehrdeutigkeit, Kurzbezeichnungen, historische Status-Offenheit, Länder- und Quellenplankonsistenz
+- [ ] Für 194 Staaten wurden noch keine verifizierten Datensätze eingebunden; auch der deutsche Katalog ist noch nicht vollständig
+- [ ] Kein verifizierter offizieller Social-Media-Kanal aus dem aktuellen 32-Namen-Seed; soziale Quellen dürfen nicht erfunden werden
+- [ ] Nationalstaatliche Register und amtliche Kommunal-/Regionalwählerlisten, Namenshistorie, Fusionen und Status-Änderungsprotokolle ausbauen
+- [ ] Archivierte Party-Facts-CC0-Bulkdaten nur als historische Kandidatenquelle lizenzkonform importieren und danach gegen aktuelle nationale Behördenlisten prüfen
+- [ ] Produktions-Monitoring, Hosting-Unabhängigkeit, Restore-Tests und Datenrettungsplan für langjährige Aktualität
 
 ## v0.1.3-alpha — Signal- und Geografieausbau
 - [x] Geografische Worterkennung (16 Bundesländer, Kreis Stormarn, Ahrensburg) nur bei ausdrücklicher Titel-Nennung
@@ -86,4 +102,4 @@ Weighted estimate = sum(weight × delivery estimate) / 100, rounded; scores are 
 - [ ] Optional source-cited AI research, only after separate EU AI Act design evaluation.
 - [ ] Android distribution, polished adaptive icons, notifications and production monitoring.
 
-See [SIGNALS.md](SIGNALS.md), [CHANGELOG.md](../CHANGELOG.md), [commit-by-commit history](COMMIT-LOG.md), [MAPS.md](MAPS.md), [COMPLIANCE.md](COMPLIANCE.md).
+See [PARTIES.md](PARTIES.md), [PARTY-COVERAGE.md](PARTY-COVERAGE.md), [SIGNALS.md](SIGNALS.md), [CHANGELOG.md](../CHANGELOG.md), [commit-by-commit history](COMMIT-LOG.md), [MAPS.md](MAPS.md), [COMPLIANCE.md](COMPLIANCE.md).
