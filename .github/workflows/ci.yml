@@ -72,8 +72,8 @@ jobs:
           coverage=json.loads(Path('data/party-coverage.json').read_text())
           assert len(reg['parties']) == plan['party_plan_count'] == coverage['candidate_party_entries']
           assert coverage['countries_in_scope'] == 195
-          assert coverage['reviewed_party_entries'] == 0
-          assert len({p['id'] for p in plan['plans']}) == len(reg['parties'])
+          assert 0 <= coverage['reviewed_party_entries'] <= coverage['candidate_party_entries']
+          assert len({p['party_id'] for p in plan['plans']}) == len(reg['parties'])
           PY
       - name: Python tests
         run: python -m unittest discover -s tests -v
