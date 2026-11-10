@@ -3,9 +3,29 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **127**
+Anzahl dokumentierter Commits: **129**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T21:58:03+01:00 · `3611ec1bfbfd`
+
+**Commit:** docs(home): promote v0.1.3-alpha geography/research signals and strict evidence caveats
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/3611ec1bfbfd0587534adea18d0bd20d74a9d88e)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `README.md` |
+
+## 2026-11-10T20:57:44Z · `157b7fa99710`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/157b7fa9971016ba29e7f3f62937e44d7154303d)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T21:57:35+01:00 · `c85661243e0d`
 
