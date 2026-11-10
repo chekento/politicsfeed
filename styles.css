@@ -188,3 +188,19 @@
 .registry-row .note{font-size:10px;margin:0;line-height:1.5;color:#acc0ce}
 .registry-panel>.media-note{font-size:10px;display:block;margin:14px 0 0;color:#a0bdc9}
 @media(max-width:520px){.wiki-language{align-items:stretch}.wiki-language .field{max-width:100%;width:100%}.registry-panel{padding:13px}}
+
+/* v0.1.7 · evidence-based source health (not political importance). */
+.reliability-panel{border:1px solid #345e6c;border-radius:16px;padding:18px 21px;background:radial-gradient(ellipse at 92% 0,#1f61703d,transparent 50%),#102a3a;margin:17px 0 22px}
+.reliability-panel h3{margin:6px 0 10px;font-size:18px;color:#e5fff6}
+.reliability-panel>.note{margin-bottom:13px;color:#a0bdc7;font-size:11px;line-height:1.6}
+.health-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:14px 0}
+.health-stat{border:1px solid #315b68;border-radius:10px;background:#0d2636;padding:10px;display:flex;flex-direction:column;gap:8px}
+.health-stat span{font-size:10px;color:#adc4cf}.health-stat strong{font-size:24px;color:#8af4df;font-variant-numeric:tabular-nums}
+.health-timeline{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;margin:16px 0 11px}
+.health-day{display:grid;gap:5px;text-align:center;min-width:0;font-size:10px}
+.health-day strong{font-variant-numeric:tabular-nums;color:#bdfcea;font-weight:680}
+.health-day-label{font-size:9px;color:#acc9d0}
+.health-track{height:12px;background:#6c364d;border-radius:99px;overflow:hidden}
+.health-fill{height:100%;background:linear-gradient(90deg,#179b8f,#7affd8);border-radius:99px}
+.reliability-panel .media-note{font-size:10px;line-height:1.5;color:#94b5c1}
+@media(max-width:650px){.reliability-panel{padding:12px}.health-timeline{grid-template-columns:repeat(4,minmax(0,1fr))}.health-stats{grid-template-columns:1fr 1fr}.health-stat:last-child{grid-column:1/-1}}
