@@ -3,9 +3,29 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **65**
+Anzahl dokumentierter Commits: **67**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T21:34:52+01:00 · `6c5ff61ad983`
+
+**Commit:** fix(analytics): detect German compound election terms without matching Auswahl/Wahllos
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/6c5ff61ad983cfb02893e3f00fb453ecd6123338)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `charts.js` |
+
+## 2026-11-10T20:34:01Z · `1b816855f568`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/1b816855f5685837ed1eed0ee68e22c6b40c4518)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T21:33:54+01:00 · `66f5a211bf8e`
 
