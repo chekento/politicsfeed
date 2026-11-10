@@ -3,9 +3,40 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **321**
+Anzahl dokumentierter Commits: **324**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T23:08:43+01:00 · `2f7eef2028a6`
+
+**Commit:** fix(sources): use exact official Schleswig-Holstein RSS URLs including the published query parameter
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/2f7eef2028a64e18439e3eda2185240d6c3ac8df)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `config/sources.json` |
+
+## 2026-11-10T22:08:35Z · `7a7f717cfea1`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/7a7f717cfea1a9a186b4f357e68c86b6cbd89133)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-10T22:07:45Z · `f65ee77a2a45`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/f65ee77a2a452155f3d4580bfb1940460b5df70f)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T22:07:39Z · `9d4b17cd493d`
 
