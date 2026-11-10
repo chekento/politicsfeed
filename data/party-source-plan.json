@@ -2,7 +2,7 @@
   "schema": 1,
   "version": "0.1.6-alpha",
   "generated_on": "2026-11-10",
-  "party_plan_count": 62,
+  "party_plan_count": 79,
   "discovery_policy": "As new party records are added, generate source-discovery recipes. Sources become active only after URL, rights, public RSS availability, authenticity, and maintenance audit. Searches do not automatically scrape social networks or news sites.",
   "plans": [
     {
@@ -1603,6 +1603,442 @@
         "official_social_only_after_verification"
       ],
       "provenance_url": "https://www.aec.gov.au/Parties_and_Representatives/party_registration/Registered_parties/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nz:act-new-zealand",
+      "country": "NZ",
+      "name": "ACT New Zealand",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"ACT New Zealand\" Partei Nachrichten",
+        "\"ACT New Zealand\" Pressemitteilungen offizielle Webseite",
+        "\"ACT New Zealand\" social media offiziell"
+      ],
+      "search_tags": [
+        "ACT New Zealand",
+        "ACT"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://elections.nz/media-and-news/2026/candidate-and-party-lists-released",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nz:alliance-party",
+      "country": "NZ",
+      "name": "Alliance Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Alliance Party\" Partei Nachrichten",
+        "\"Alliance Party\" Pressemitteilungen offizielle Webseite",
+        "\"Alliance Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "Alliance Party"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://elections.nz/media-and-news/2026/candidate-and-party-lists-released",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nz:animal-justice-party-aotearoa-new-zealand",
+      "country": "NZ",
+      "name": "Animal Justice Party Aotearoa New Zealand",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Animal Justice Party Aotearoa New Zealand\" Partei Nachrichten",
+        "\"Animal Justice Party Aotearoa New Zealand\" Pressemitteilungen offizielle Webseite",
+        "\"Animal Justice Party Aotearoa New Zealand\" social media offiziell"
+      ],
+      "search_tags": [
+        "Animal Justice Party Aotearoa New Zealand",
+        "Animal Justice Party"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://elections.nz/media-and-news/2026/candidate-and-party-lists-released",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nz:aotearoa-legalise-cannabis-party",
+      "country": "NZ",
+      "name": "Aotearoa Legalise Cannabis Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Aotearoa Legalise Cannabis Party\" Partei Nachrichten",
+        "\"Aotearoa Legalise Cannabis Party\" Pressemitteilungen offizielle Webseite",
+        "\"Aotearoa Legalise Cannabis Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "Aotearoa Legalise Cannabis Party",
+        "Cannabis Party"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://elections.nz/media-and-news/2026/candidate-and-party-lists-released",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nz:conservative-party-nz",
+      "country": "NZ",
+      "name": "Conservative Party NZ",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Conservative Party NZ\" Partei Nachrichten",
+        "\"Conservative Party NZ\" Pressemitteilungen offizielle Webseite",
+        "\"Conservative Party NZ\" social media offiziell"
+      ],
+      "search_tags": [
+        "Conservative Party NZ",
+        "Conservative"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://elections.nz/media-and-news/2026/candidate-and-party-lists-released",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nz:free-palestine",
+      "country": "NZ",
+      "name": "Free Palestine",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Free Palestine\" Partei Nachrichten",
+        "\"Free Palestine\" Pressemitteilungen offizielle Webseite",
+        "\"Free Palestine\" social media offiziell"
+      ],
+      "search_tags": [
+        "Free Palestine"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://elections.nz/media-and-news/2026/candidate-and-party-lists-released",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nz:green-party",
+      "country": "NZ",
+      "name": "Green Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Green Party\" Partei Nachrichten",
+        "\"Green Party\" Pressemitteilungen offizielle Webseite",
+        "\"Green Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "Green Party"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://elections.nz/media-and-news/2026/candidate-and-party-lists-released",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nz:labour-party",
+      "country": "NZ",
+      "name": "Labour Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Labour Party\" Partei Nachrichten",
+        "\"Labour Party\" Pressemitteilungen offizielle Webseite",
+        "\"Labour Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "Labour Party",
+        "Labour"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://elections.nz/media-and-news/2026/candidate-and-party-lists-released",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nz:national-party",
+      "country": "NZ",
+      "name": "National Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"National Party\" Partei Nachrichten",
+        "\"National Party\" Pressemitteilungen offizielle Webseite",
+        "\"National Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "National Party",
+        "National"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://elections.nz/media-and-news/2026/candidate-and-party-lists-released",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nz:new-zealand-first-party",
+      "country": "NZ",
+      "name": "New Zealand First Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"New Zealand First Party\" Partei Nachrichten",
+        "\"New Zealand First Party\" Pressemitteilungen offizielle Webseite",
+        "\"New Zealand First Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "New Zealand First Party",
+        "NZ First"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://elections.nz/media-and-news/2026/candidate-and-party-lists-released",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nz:new-zealand-loyal",
+      "country": "NZ",
+      "name": "New Zealand Loyal",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"New Zealand Loyal\" Partei Nachrichten",
+        "\"New Zealand Loyal\" Pressemitteilungen offizielle Webseite",
+        "\"New Zealand Loyal\" social media offiziell"
+      ],
+      "search_tags": [
+        "New Zealand Loyal",
+        "NZ Loyal"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://elections.nz/media-and-news/2026/candidate-and-party-lists-released",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nz:nz-outdoors-freedom-party",
+      "country": "NZ",
+      "name": "NZ Outdoors & Freedom Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"NZ Outdoors & Freedom Party\" Partei Nachrichten",
+        "\"NZ Outdoors & Freedom Party\" Pressemitteilungen offizielle Webseite",
+        "\"NZ Outdoors & Freedom Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "NZ Outdoors & Freedom Party"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://elections.nz/media-and-news/2026/candidate-and-party-lists-released",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nz:opportunity-party",
+      "country": "NZ",
+      "name": "Opportunity Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Opportunity Party\" Partei Nachrichten",
+        "\"Opportunity Party\" Pressemitteilungen offizielle Webseite",
+        "\"Opportunity Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "Opportunity Party",
+        "Opportunity"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://elections.nz/media-and-news/2026/candidate-and-party-lists-released",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nz:te-pati-maori",
+      "country": "NZ",
+      "name": "Te Pāti Māori",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Te Pāti Māori\" Partei Nachrichten",
+        "\"Te Pāti Māori\" Pressemitteilungen offizielle Webseite",
+        "\"Te Pāti Māori\" social media offiziell"
+      ],
+      "search_tags": [
+        "Te Pāti Māori"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://elections.nz/media-and-news/2026/candidate-and-party-lists-released",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nz:te-tai-tokerau-party",
+      "country": "NZ",
+      "name": "Te Tai Tokerau Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Te Tai Tokerau Party\" Partei Nachrichten",
+        "\"Te Tai Tokerau Party\" Pressemitteilungen offizielle Webseite",
+        "\"Te Tai Tokerau Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "Te Tai Tokerau Party",
+        "TTTP"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://elections.nz/media-and-news/2026/candidate-and-party-lists-released",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nz:vision-new-zealand",
+      "country": "NZ",
+      "name": "Vision New Zealand",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Vision New Zealand\" Partei Nachrichten",
+        "\"Vision New Zealand\" Pressemitteilungen offizielle Webseite",
+        "\"Vision New Zealand\" social media offiziell"
+      ],
+      "search_tags": [
+        "Vision New Zealand",
+        "Vision NZ"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://elections.nz/media-and-news/2026/candidate-and-party-lists-released",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nz:women-s-rights-party",
+      "country": "NZ",
+      "name": "Women's Rights Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Women's Rights Party\" Partei Nachrichten",
+        "\"Women's Rights Party\" Pressemitteilungen offizielle Webseite",
+        "\"Women's Rights Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "Women's Rights Party"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://elections.nz/media-and-news/2026/candidate-and-party-lists-released",
       "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
     }
   ]
