@@ -1,4 +1,4 @@
-# PoliticsFeed · YouTube & Wikipedia Recherche (v0.1.5-alpha)
+# PoliticsFeed · YouTube & Wikipedia Recherche (v0.1.6-alpha)
 
 ## Ziel
 Direkt auf den Karten des **Parteienkatalogs** finden sich jetzt zusätzliche Recherchelinks. Die Nutzung ist freiwillig, modular und quellensensibel. Es ist keine Nachrichten-API- oder Social-Media-Scraping-Integration.
@@ -21,13 +21,25 @@ Dazu wird der vollständige Partei-Originalname in Anführungszeichen genutzt; d
 Ergebnis: ein Link nach `https://www.youtube.com/results?search_query=...`, **kein Videoergebnis**. Die App prüft noch nicht, ob tatsächlich Treffer existieren oder Videos offiziell und authentisch sind. Sie behauptet keine Suchergebnisse, erstellt keine Thumbnails und liest weder Nutzernamen noch Wiedergabeverläufe ein. Eine Suche wird ausschließlich vom Anwender geöffnet. Keine API, keine YouTube-Werbung, keine Einbettung.
 
 ## Wikipedia: geprüfte Artikel, sonst klar bezeichnete Suche
-Quelle: `data/wikipedia-links.json`. Zum 10.11.2026 wurden für **18 der 32 deutschen Parteikandidaten** direkte Artikel-Links durch den Aufruf entsprechender Artikel/Suchergebnisse geprüft. Das ist eine **Linkzuordnung**, keine amtliche Parteiregisterprüfung und kein Audit der Wikipedia-Artikelinhalte. Artikel können später umbenannt, aktualisiert oder gelöscht werden.
+Quelle: `data/wikipedia-links.json`. Zum 10.11.2026 wurden für **23 unterschiedlichen deutschen, kanadischen und australischen Parteiidentitäten** direkte Artikel-Links durch den Aufruf entsprechender Artikel/Suchergebnisse geprüft. Das ist eine **Linkzuordnung**, keine amtliche Parteiregisterprüfung und kein Audit der Wikipedia-Artikelinhalte. Artikel können später umbenannt, aktualisiert oder gelöscht werden.
 
 Jeder direkte Link führt zu einer exakten `https://<sprache>.wikipedia.org/wiki/...`-Seite und trägt Parteikatalog-ID, Artikeltitel, Sprache, verifiziertes Linkdatum und Erfassungsmethode. Die Domain wird in `media.js` auf zulässige Wikipedia-Hostnamen begrenzt.
 
 Für Parteien **ohne bestätigten Artikel in der lokalen Referenzliste** zeigt die App lediglich `Wikipedia-Suche (kein Artikel bestätigt)`, z. B. eine Suche auf `de.wikipedia.org/w/index.php?search=...`. Das heißt **nicht**, dass Wikipedia keinen Artikel über diese Partei hat. Keine plausibel klingenden Artikel-URLs werden erfunden.
 
 Die offiziellen Parteienquellen bleiben eigene Felder. Eine Wikipedia-Seite darf nicht als bestätigter rechtlicher Parteistatus, aktueller Mandatsanteil oder Nachweis einer offiziellen Social-Media-Präsenz dargestellt werden.
+
+## Neu ab v0.1.6: Länder- und Sprachabdeckung
+
+- **62 Parteikatalogeinträge:** 32 Deutschland, 14 Kanada und 16 Australien, jeweils unter Verweis auf die nationale Primärquelle. Die Einträge sind keine vollständige Landesübersicht.
+- **27 direkte Wikipedia-Artikellinks für 23 Parteiidentitäten:** Englisch, Deutsch und Französisch, jeweils mit einer konkreten Party-ID und vom Inhalt unabhängiger URL-Prüfdatierung.
+- **Recherche in fünf Sprachen:** In jedem Parteienprofil kann eine Wikipedia-Suche in Deutsch, Englisch, Französisch, Spanisch oder Italienisch ausgelöst werden; ohne bestätigten Artikel wird kein Direktartikel behauptet.
+- **Amtliche Katalogquellen für sechs Länder:** Deutschland, Kanada, Australien, Vereinigtes Königreich, Schweden und Indien; hinterlegt in `config/party-registers.json`. Die drei zuletzt genannten haben zunächst nur Register-Verweise, keine bereits importierten Parteidaten.
+- **Wöchentliche technische Linkprüfung:** `.github/workflows/wiki-audit.yml` prüft öffentliches Wikipedia-`robots.txt`, dann maximal einmal pro URL die Erreichbarkeit des Artikelpfads. Ein HTTP 403/429, fehlende robots.txt-Freigabe oder eine Weiterleitung an eine unerlaubte URL werden respektiert bzw. als ungeklärt markiert.
+- **Prüfstatus separat:** `data/wiki-link-health.json` beginnt ausdrücklich mit `checked_at=null` (noch nicht automatisch abgefragt). Spätere Probeberichte dürfen lediglich `reachable`, `redirected`, `not_found` oder technische Fehler beschreiben; sie ändern nie die behauptete Parteidentität.
+- **Artikelidentität ≠ technische Erreichbarkeit ≠ offizieller Parteistatus.** Ein HTTP-200-Ergebnis bestätigt lediglich eine abrufbare Webseite, nicht deren politische oder redaktionelle Richtigkeit.
+
+Die Wikimedia-Linkprüfung archiviert keine Artikelinhalte. Wenn robots.txt nicht gelesen werden kann, wird **nicht** vorsorglich trotzdem abgerufen.
 
 ## Datenschutz, Quellen- und Produktgrenzen
 - Die UI lädt ausschließlich lokale JSON/JavaScript-Dateien. `connect-src 'self'` in der CSP verhindert zusätzliche externe Datenanforderungen.
@@ -38,7 +50,7 @@ Die offiziellen Parteienquellen bleiben eigene Felder. Eine Wikipedia-Seite darf
 - Zusätzlich bei öffentlicher Freigabe: Verantwortliche, Impressum, finale DSGVO-Prüfung, Plattformbedingungen, Barrierefreiheit und Lösch-/Korrekturprozesse.
 
 ## Qualitätssicherung und Erweiterung
-- `tests/test_media.cjs`: 18 Wiki-Links referenzieren genau eine katalogisierte Partei, keine Doppelzuordnung, nur HTTPS Wikipedia-Artikel-Hosts; fehlende Artikel führen zu Suche; YouTube-Fragezeichen, Sonderzeichen, Zeit- und Themenmodule werden geprüft.
+- `tests/test_media.cjs`: 27 Wiki-Links referenzieren genau eine katalogisierte Partei, keine Doppelzuordnung, nur HTTPS Wikipedia-Artikel-Hosts; fehlende Artikel führen zu Suche; YouTube-Fragezeichen, Sonderzeichen, Zeit- und Themenmodule werden geprüft.
 - `tests/smoke_ui.py`: echte Desktop- und Mobilansichten inklusive aufklappbarer YouTube-/Wikipedia-Bereiche sowie Linkzielprüfung, ohne externe Seiten aufzurufen.
 - Später: Wikipedia-Artikel-Links regelmäßig auf Erreichbarkeit, Weiterleitungen, Begriffsklärungen und Parteiidentität prüfen; mehrsprachige, länderbezogene Quellenbezüge aufbauen, nur nach Identitätsprüfung in die öffentliche Linkliste übernehmen.
 
