@@ -2,7 +2,7 @@
   "schema": 1,
   "updated_on": "2026-11-10",
   "scope": "Official candidate national party-register source directory; entries do not constitute a party data import, a licensing approval or complete global coverage.",
-  "countries_with_primary_source_lead": 7,
+  "countries_with_primary_source_lead": 8,
   "registries": [
     {
       "country": "DE",
@@ -80,6 +80,17 @@
       "accessed_on": "2026-11-10",
       "status": "reference_verified",
       "intake": "manual_primary_source_review"
+    },
+    {
+      "country": "IE",
+      "authority": "An Coimisiún Toghcháin · Electoral Commission of Ireland",
+      "title": "Register of Political Parties – dated publications",
+      "url": "https://www.electoralcommission.ie/publications/register-of-political-parties/",
+      "record_type": "official_dated_electoral_party_register_publications",
+      "national_scope": "Current registration must follow latest dated register; 27 party-name candidates were independently taken from the separate July 2026 SIPO appropriate-officer listing, not assumed current register entries.",
+      "accessed_on": "2026-11-10",
+      "status": "reference_verified",
+      "intake": "parties_seeded_from_separate_official_2026_sipo_document_not_current_register"
     }
   ],
   "license_note": "Do not bulk scrape or redistribute document text without rights and terms review. Use metadata and official links with attribution."
