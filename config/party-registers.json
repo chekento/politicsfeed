@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "updated_on": "2026-11-10",
+  "scope": "Official candidate national party-register source directory; entries do not constitute a party data import, a licensing approval or complete global coverage.",
+  "countries_with_primary_source_lead": 6,
+  "registries": [
+    {
+      "country": "DE",
+      "authority": "Die Bundeswahlleiterin",
+      "title": "Unterlagensammlung politischer Parteien",
+      "url": "https://www.bundeswahlleiterin.de/parteien/unterlagensammlung.html",
+      "record_type": "party_document_collection_not_general_legal_party_registry",
+      "national_scope": "German parties with submitted documents; no comprehensive legal registration or municipal Wählervereinigungen",
+      "accessed_on": "2026-11-10",
+      "status": "reference_verified",
+      "intake": "manual_primary_source_review"
+    },
+    {
+      "country": "CA",
+      "authority": "Elections Canada",
+      "title": "Registered Political Parties and Parties Eligible for Registration",
+      "url": "https://elections.ca/content.aspx?dir=par&document=index&lang=e&section=pol",
+      "record_type": "federal_political_party_registration",
+      "national_scope": "Federal registration only; provincial/territorial parties separate",
+      "accessed_on": "2026-11-10",
+      "status": "reference_verified",
+      "intake": "manual_primary_source_review"
+    },
+    {
+      "country": "AU",
+      "authority": "Australian Electoral Commission",
+      "title": "Register of political parties",
+      "url": "https://www.aec.gov.au/Parties_and_Representatives/party_registration/Registered_parties/",
+      "record_type": "federal_registration_including_registered_branches",
+      "national_scope": "Australian federal registry; national and registered state/territory branches; state election commission registries separate",
+      "accessed_on": "2026-11-10",
+      "status": "reference_verified",
+      "intake": "manual_primary_source_review"
+    },
+    {
+      "country": "GB",
+      "authority": "UK Electoral Commission",
+      "title": "Political party registration",
+      "url": "https://www.electoralcommission.org.uk/political-registration-and-regulation/political-party-registration",
+      "record_type": "political_party_registration_guidance_and_register_links",
+      "national_scope": "UK register navigation; national and local elections according to electoral rules",
+      "accessed_on": "2026-11-10",
+      "status": "reference_verified",
+      "intake": "discovery_not_yet_imported"
+    },
+    {
+      "country": "SE",
+      "authority": "Valmyndigheten",
+      "title": "Anmälda och registrerade partier",
+      "url": "https://www.val.se/stalla-upp-i-val/anmalda-och-registrerade-partier",
+      "record_type": "registered_party_designations_and_election_participation_distinct",
+      "national_scope": "Parliamentary, region, municipal and EU election scopes separate; designation registration not equivalent to electoral participation",
+      "accessed_on": "2026-11-10",
+      "status": "reference_verified",
+      "intake": "discovery_not_yet_imported"
+    },
+    {
+      "country": "IN",
+      "authority": "Election Commission of India",
+      "title": "List of Political Parties",
+      "url": "https://www.eci.gov.in/list-of-political-parties/",
+      "record_type": "recognized_national_and_state_and_registered_unrecognized_party_lists",
+      "national_scope": "Year/version-specific PDFs including recognized, unrecognized, delisted, disputed and inactive; MUST preserve publication date and differing statuses",
+      "accessed_on": "2026-11-10",
+      "status": "reference_verified",
+      "intake": "discovery_not_yet_imported"
+    }
+  ],
+  "license_note": "Do not bulk scrape or redistribute document text without rights and terms review. Use metadata and official links with attribution."
+}
