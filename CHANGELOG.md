@@ -1,5 +1,31 @@
 # Changelog
 
+## v0.1.10-alpha — 2026-11-11
+
+**Private engineering preview: updated AI/job-market YouTube shortcut and a first persistent, attributable RSS-title collection history.**
+
+### Changed — YouTube search example
+- Replaced the third built-in shortcut `Stormarn: Kreispolitik` with **`KI & Arbeitsmarkt Deutschland`**, searching for `Künstliche Intelligenz KI Arbeitsmarkt Deutschland Jobs Beschäftigung Auswirkungen`. The "sehr speziell" example continues to carry an **illustrative 10%**, explicitly NOT measured YouTube search frequency.
+- Upgrades **only an unchanged legacy default** in opt-in locally saved shortcuts. A user-edited original Stormarn query, custom order, additional shortcuts and consent remain untouched. Reset now restores the new AI/job-market example.
+- New Node and Chromium tests verify exact search URL, preserved custom terms and non-destructive migration.
+
+### Added — source-first long-range RSS analytics
+- Added `scripts/news_history.py` and `data/news-history.json` for **up to 365 UTC days** of title observations by first-seen URL hash.
+- RSS URL hashes are **deduplicated for 180 days** across repeated refreshes. Observations are aggregated per collector day by country assigned to the source, publisher feed and conservative literal headline-topic rules (including AI and employment). Older recurring URLs may be counted again after that bounded window.
+- Stale cache records do not enter new historical observations. No article bodies, user clicks, political preferences, fact judgements, verified event IDs or election results are inferred.
+- The first real new-series observation collected **814 distinct URL hashes on 2026-11-10 UTC**. This is an ingestion statistic, NOT 814 confirmed political events or backfilled historical data.
+- A new **Newsroom history panel** shows up to 14 actually observed UTC collection dates in an accessible horizontal bar view and data table. Country selection refers to the source country, never a verified article-event location; regional and personal priority filters do not manipulate retained historical counts.
+- The scheduled RSS workflow now publishes `data/news.json`, `data/source-health-history.json` and `data/news-history.json` together.
+- Added targeted offline unit tests for 180-day URL deduplication, historical bounds, dates, stale rejection, attribution, token-based topic labels and atomic report writes.
+- Added `docs/NEWS-HISTORY.md` to disclose time semantics, source coverage, rolling limits and required future immutable archival/backup infrastructure.
+
+### Remaining work
+- A confirmed event registry and historical party/election/council data **still require independent primary sources**; source headline-topic counts cannot serve as real event or party popularity statistics.
+- Repair or replace the two blocked Schleswig-Holstein feeds lawfully; continue global source licensing checks and country/municipality party coverage.
+- Full platform deployment, Android device accessibility testing, legal approval, independent backups and recovery drills remain open.
+
+---
+
 ## v0.1.9-alpha — 2026-11-11
 
 **Private development preview — configurable YouTube search shortcuts, source-first political media research, consent-based local storage.**
