@@ -3,9 +3,39 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **141**
+Anzahl dokumentierter Commits: **144**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T22:10:05+01:00 · `661e75847249`
+
+**Commit:** feat(parties): validate 195-country entity catalog, generate coverage reports and stage offline licensed CSV imports
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/661e75847249bad4e9bd88e716f2809bffe69f16)
+
+| Änderung | Pfad |
+|:--|:--|
+| A | `scripts/party_catalog.py` |
+
+## 2026-11-10T21:08:48Z · `e5e6679d911e`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/e5e6679d911e874fc41d871e81ca09fe4caed31b)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news.json` |
+
+## 2026-11-10T21:08:28Z · `6a1301642e34`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/6a1301642e34ad65e43544537d8c3748280a01b8)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T22:08:21+01:00 · `6b99f67a11c4`
 
