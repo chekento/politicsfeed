@@ -26,6 +26,12 @@ class SignalTests(unittest.TestCase):
         self.assertEqual(literal_mentions("Berliner Politik / Hamburger Bürgerschaft"), [])
         self.assertEqual(literal_mentions("Präsidentschaftswahl in Hamburg")[0]["id"], "DE-HH")
 
+    def test_compound_state_name_not_double_counted(self):
+        mentions=literal_mentions("Wahlen in Sachsen-Anhalt: Landtag tagt")
+        self.assertEqual({p["id"] for p in mentions}, {"DE-ST"})
+        mentions=literal_mentions("Baden-Württemberg beschließt neue Maßnahmen")
+        self.assertEqual({p["id"] for p in mentions}, {"DE-BW"})
+
     def test_group_near_identical_multi_source_headlines(self):
         a=item("a","Ahrensburg Stadtvertretung berät Haushaltsplan für das Jahr 2027","a")
         b=item("b","Ahrensburg Stadtvertretung berät Haushaltsplan für das Jahr 2027","b")
