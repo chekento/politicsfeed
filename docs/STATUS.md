@@ -1,6 +1,6 @@
 # PoliticsFeed — Entwicklungsstand / TODO
 
-**Stand:** 2026-11-10 · **Version:** 0.1.5-alpha · **Status:** private engineering preview, not production release.
+**Stand:** 2026-11-10 · **Version:** 0.1.6-alpha · **Status:** private engineering preview, not production release.
 
 This is a feature-delivery estimate (not factual coverage, test coverage, legal approval, or official political-data completeness). Each estimate refers to the *long-term complete product vision*, including 195 countries plus subnational Germany, not just the small alpha milestone. The final global score is a weighted engineering planning estimate.
 
@@ -10,16 +10,30 @@ This is a feature-delivery estimate (not factual coverage, test coverage, legal 
 | Interaktive Geokarten | 15 % | 32 % | Natural Earth Weltkarte, 16 Bundesländer, sichere Titel-Ortsnennungsfärbung mit Legende und Herkunftshinweis | Präzise Kreis-/Gemeinde-/Stimmbezirks-Layer, überprüfte amtliche Geometrie, Karten-Overlays |
 | Deutschland hyperlokal | 12 % | 10 % | SH / Stormarn / Ahrensburg-Pilotpfad und offizielle Verweise, Landeskarte | Sämtliche Kommunen, Ratsinfosysteme, Wahlbezirke, amtliche Layer |
 | Wahlzentrum und Ergebnisse | 12 % | 10 % | Länderfilter, echte Wahl-NEWS-Titel und Wahlradar, offizielle Links; keine Stimmzahlen | Amtliche Wahlimporte, Wahlkalender, Live-Ergebnisse, Auszählungsstand, Wahlhistorie, lizenzierte Prognosen |
-| Parteien & politische Entitäten | 10 % | 17 % | 32 nachgewiesene deutsche Parteinamen als nicht verifizierte Kandidaten; 195-Länder-Erfassung, Alias-Suche und Quellenplan | Verifiziertes internationales Parteienregister, Parteienstatus, regionale Organisationen, historische Daten |
-| Responsive App, Branding & UX | 8 % | 90 % | Web-PWA, Premium-SVG-Icon, orbitaler Ladebildschirm, mobile Diagrammalternative; Chromium-Screenshots | Android-native Assets/Launchscreen, Endgerätetest, Feinschliff und Zugänglichkeit-Audit |
+| Parteien & politische Entitäten | 10 % | 22 % | 62 quellenbelegte Parteinamen über DE/CA/AU; 195-Länder-Plan, Quellen- und Medienverknüpfungen | Verifiziertes internationales Parteienregister, Parteienstatus, regionale Organisationen, historische Daten |
+| Responsive App, Branding & UX | 8 % | 92 % | Web-PWA, Premium-SVG-Icon, orbitaler Ladebildschirm, mobile Diagrammalternative; Chromium-Screenshots | Android-native Assets/Launchscreen, Endgerätetest, Feinschliff und Zugänglichkeit-Audit |
 | Diagramme & Statistikvisualisierung | 6 % | 68 % | Tatsächliche RSS-Titel, regional erwähnte Ortsnamen, vorsichtige Ähnlichkeitsgruppen, Wahl-Stichwort-Radar und zugängliche Tabellen | Echte Wahl-, Parlaments-, Gesellschafts- und Haushaltsdaten samt Diagrammtypen |
 | Rechtskonformität / Datenschutzaudit | 8 % | 25 % | No-tracking Architektur, Quellenkennzeichnung, EU-AI-Act/DSGVO-Checkliste | Konkretes Betreiberimpressum, Datenschutzprüfung Hosting/Logs, Quellenrechte, juristische Freigabe |
-| Qualitätssicherung | 4 % | 75 % | Python-Retry-/Signaltests, Keywordtests, GeoJSON-CI und reale Desktop-/Mobil-Chromium-Screenshots | Browser-E2E, Accessibility/Screenreader, mobile Performance, Security Audit |
+| Qualitätssicherung | 4 % | 80 % | Python-Retry-/Signaltests, Keywordtests, GeoJSON-CI und reale Desktop-/Mobil-Chromium-Screenshots | Browser-E2E, Accessibility/Screenreader, mobile Performance, Security Audit |
 | Versionierung & Change-Dokumentation | 2 % | 92 % | Versioniertes CHANGELOG, alle Änderungen über Git-Commits, automatisierte Commit-Liste, Release-Branch | Regelmäßiges Release-Gate, Änderungsprüfung und weitere Release-Historie |
 | Einstellungen & Nutzerfokus | 3 % | 45 % | Länder- und Parteien-Merklisten, Source-Toggles, ausdrückliche lokale Speicherzustimmung | Personalisierbares Dashboard, Geo-Fokus, Import/Export, granularer Datenschutz |
-| **Gewichteter Projektfortschritt (Schätzung)** | **100 %** | **ca. 33 %** | **Funktionsfähige Alpha-Grundlage** | **Großer Daten- und Compliance-Ausbau offen** |
+| **Gewichteter Projektfortschritt (Schätzung)** | **100 %** | **ca. 34 %** | **Funktionsfähige Alpha-Grundlage** | **Großer Daten- und Compliance-Ausbau offen** |
 
 Weighted estimate = sum(weight × delivery estimate) / 100, rounded; scores are planning judgements and will be re-evaluated as acceptance tests are implemented.
+
+## v0.1.6-alpha — Internationalisierung & laufende Wikimedia-Linkkontrolle
+- [x] 14 Parteinamen aus dem öffentlich zugänglichen Bundesparteienregister von Elections Canada mit Primärquellenlinks, territorialem Geltungsbereich und Reviewtermin
+- [x] 16 zusätzlich erfasste australische bundesrechtliche Parteiregistrierungen einschließlich einzelner regionaler Parteiverbände aus der Australian Electoral Commission
+- [x] 62 Kandidateneinträge in 3 Ländern (DE 32, CA 14, AU 16); **192 Länder ohne Parteidatensätze**, vollständige nationale/kommunale Daten weiterhin nicht behauptet
+- [x] Sechs geprüfte offizielle Recherche-Einstiegsquellen für DE, CA, AU, GB, SE, IN; UK/Schweden/Indien ohne bereits importierte Parteinamen
+- [x] 27 direkte geprüfte Wikipedia-Artikellinks in DE/EN/FR für 23 unterschiedliche Parteiidentitäten; frei wählbare Wikipedia-Suche in DE/EN/FR/ES/IT
+- [x] Technisch vorbereitete, wöchentlich geplante Wikipedia-Link-Erreichbarkeitsprüfung mit robots.txt, Quellenschutz und 403/429-Respekt
+- [x] Direkte Artikelidentität, technische Linkgesundheit und rechtlicher Parteistatus werden getrennt. Kein Wikipedia-Bot darf Katalogeinträge ungesehen ändern
+- [x] Zusätzliche Python-Regressionstests und mobile Browser-Prüfungen für kanadische/australische Filter und mehrsprachige Quellen
+- [ ] Weltweite aktuelle Parteienregister für die restlichen 192 Staaten und kommunale Verzeichnisse integrieren; 62 Einträge sind nicht global vollständig
+- [ ] Wikipedia-Wochenworkflow erstmals produktiv ausführen und Ergebnisstatus prüfen; derzeit ist der technische Status ausdrücklich 'noch nicht automatisch getestet'
+- [ ] Quelle-für-Quelle Prüfregeln für Redirects, Disambiguierungen, historische Namensänderungen und maschinelle Wikidata-Kandidatenverknüpfungen ergänzen
+- [ ] Länder-/Sprachenabdeckung, Rechte-/Licensing-Audits, unabhängige Monitoring- und Recovery-Infrastruktur weiter ausbauen
 
 ## v0.1.5-alpha — YouTube & Wikipedia als modulare Recherchequellen
 - [x] Neun YouTube-Suchthemen pro Partei: Allgemein, News, Wahlkampf, Interviews, Parlamentsreden, Debatten, Pressekonferenzen, Programme und Regionalpolitik
