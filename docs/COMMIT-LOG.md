@@ -3,9 +3,39 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **120**
+Anzahl dokumentierter Commits: **123**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T21:55:57+01:00 · `41011aaf06ae`
+
+**Commit:** docs(signals): define provenance model, limitations and next steps for political geography research
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/41011aaf06ae870af692cc29f0b8827570eebea8)
+
+| Änderung | Pfad |
+|:--|:--|
+| A | `docs/SIGNALS.md` |
+
+## 2026-11-10T20:55:33Z · `9f1d1772e9ca`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/9f1d1772e9ca8a29247ea926b28fc4f42112122f)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news.json` |
+
+## 2026-11-10T20:55:11Z · `1e6e2346bf96`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/1e6e2346bf967187a22bd99e29e79c88f852aebc)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T21:55:03+01:00 · `9a18206423fd`
 
