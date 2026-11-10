@@ -3,9 +3,39 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **353**
+Anzahl dokumentierter Commits: **356**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-10T23:25:12+01:00 · `29939294545a`
+
+**Commit:** test(international): update audited counts to 106 candidates across five source-attributed countries
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/29939294545a2c1b4c7b3b6858d55d797727f418)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `tests/test_party_catalog.py` |
+
+## 2026-11-10T23:25:09+01:00 · `ccb28d0918a7`
+
+**Commit:** test(international): update audited counts to 106 candidates across five source-attributed countries
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/ccb28d0918a7a8e6f4d3ad87d34a4b281bb4c405)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `tests/test_media.cjs` |
+
+## 2026-11-10T22:24:40Z · `65da8597af43`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/65da8597af431d4c8d1ddd1852ee937533661ac3)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-10T23:24:32+01:00 · `85e61b2435d4`
 
