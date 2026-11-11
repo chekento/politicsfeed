@@ -1154,6 +1154,57 @@ function sourceReliabilityPanel(){
   return panel;
 }
 
+function confirmSourceAction(name,onConfirm,onCancel=()=>{}){
+  const dialog=E("dialog","confirm-source");
+  const title=E("h2","","Quelle wirklich entfernen?");
+  const explanation=E("p","",name+" wird ausschließlich aus deiner persönlichen Ansicht entfernt. Das zentrale Quellenregister bleibt unverändert.");
+  const buttons=E("div","confirm-buttons");
+  const dismiss=B("Abbrechen",()=>{dialog.close();onCancel()},"btn outline");
+  const approve=B("Ja, Quelle entfernen",()=>{onConfirm();dialog.close()},"btn warn");
+  append(buttons,dismiss,approve);append(dialog,title,explanation,buttons);
+  dialog.addEventListener("cancel",onCancel);
+  dialog.addEventListener("close",()=>dialog.remove(),{once:true});
+  document.body.append(dialog);dialog.showModal();dismiss.focus();
+}
+function sourceToolbox(){
+  const box=E("details","source-toolbox");
+  box.open=state.sourceToolsOpen;
+  box.addEventListener("toggle",()=>{state.sourceToolsOpen=box.open});
+  box.append(E("summary","","⚙ Persönliche Quellenwerkzeuge"));
+  const content=E("div","source-toolbox-content");
+  content.append(info("Hier kannst du zusätzliche RSS-/Medien-Adressen als persönliche **externe Links** sammeln und einzelne Katalogfeeds für dich ausblenden. Eigene Links werden in der Offline-APK nicht automatisch geladen; ein geprüfter RSS-Import benötigt später einen eigenen Backend-Prozess, Rechte- und Sicherheitsprüfung."));
+  const form=E("form","source-create-form");
+  const name=E("input","field");name.type="text";name.maxLength=90;name.required=true;
+  name.placeholder="Eigene Quelle · Name";name.setAttribute("aria-label","Eigene Quelle benennen");
+  const url=E("input","field");url.type="url";url.maxLength=500;url.required=true;
+  url.placeholder="https://beispiel.org/politik.rss";url.setAttribute("aria-label","Eigene Quelle HTTPS URL");
+  const msg=E("p","note source-feedback","Nur HTTPS-Domains, keine lokalen Netzwerkadressen oder Zugangsdaten. Maximal 30 persönliche Einträge.");
+  const add=E("button","btn primary","Quellenlink hinzufügen");add.type="submit";
+  form.addEventListener("submit",ev=>{
+    ev.preventDefault();
+    const result=window.PoliticsUserSources.add(state.userSources,{name:name.value,url:url.value});
+    if(!result.added){msg.textContent="Ungültiger, bereits vorhandener oder überzähliger Quellenlink. Bitte HTTPS-Adresse prüfen.";return}
+    state.userSources=result.items;persist();state.sourceToolsOpen=true;render();
+  });
+  append(form,name,url,add);content.append(form,msg);
+  const list=E("div","user-source-list");
+  if(!state.userSources.length)list.append(info("Noch keine persönlichen Quellenlinks. Die kuratierten RSS-Feeds bleiben unverändert."));
+  for(const item of state.userSources){
+    const row=E("div","user-source-item");
+    const description=E("div","user-source-description");
+    append(description,E("strong","",item.name),E("small","",new URL(item.url).hostname));
+    const actions=E("div","user-source-actions");
+    actions.append(A("Website öffnen ↗",item.url,"btn outline"));
+    actions.append(B("Entfernen",()=>confirmSourceAction(item.name,()=>{
+      state.userSources=window.PoliticsUserSources.remove(state.userSources,item.url);
+      state.sourceToolsOpen=true;persist();render()
+    }),"btn warn"));
+    append(row,description,actions);list.append(row);
+  }
+  content.append(list);
+  content.append(info("Entfernen verlangt immer eine zweite Bestätigung. „Abbrechen“ verändert nichts. Ohne lokale Speicher-Einwilligung gehen die persönlichen Quellenlinks beim Schließen verloren."));
+  box.append(content);return box;
+}
 function sources(){
   view.append(hero("SOURCE CONTROL","Transparenz statt Blackbox","Eine kuratierte Liste ohne kommerzielle Nachrichten-APIs. Die automatisierte Pipeline ruft ausschließlich explizit konfigurierte öffentliche RSS-/Atom-Feeds ab. Individuelle Ausschlüsse bleiben im Browser."));
   const stats=E("div","stats");append(stats,stat("Registriert",catalog.sources.length,"Quellenkatalog"),stat("Aktiv konfiguriert",catalog.sources.filter(s=>s.enabled).length,"Server-Pipeline"),stat("Aktuell erreichbar",news.sources.filter(s=>s.state==="ok").length,"Letzter Abruf"),stat("Fehlgeschlagen",news.sources.filter(s=>["failed","blocked","rate_limited","invalid"].includes(s.state)).length,"Inkl. Sperren und Rate-Limits"));view.append(stats,sourceReliabilityPanel());
@@ -1161,8 +1212,12 @@ function sources(){
   for(const source of catalog.sources){
     const status=news.sources.find(s=>s.id===source.id);
     const row=E("div","source-row");const label=E("div");append(label,E("strong","",source.name),E("small","",source.url));const tags=E("div","pill-row");append(tags,badge(source.type==="official"?"Institution":"Medienquelle",source.type==="official"?"":"muted"),badge(status?.state==="ok"?"Abruf OK":status?.state==="blocked"?"Gesperrt":status?.state==="rate_limited"?"Rate-Limit":status?.state==="failed"?"Fehler":!source.enabled?"Rechteprüfung":"Kein Abruf",status&&status.state==="ok"?"":"warn"));if(status?.attempts===2)tags.append(badge("2. Versuch","muted"));if(status?.error)tags.append(badge(status.error,"warn"));if((status?.consecutive_failures||0)>=3)tags.append(badge(status.consecutive_failures+" Fehlerläufe","warn"));if(status?.observed_checks)tags.append(badge(status.observed_success_pct+" % Abrufe · "+status.observed_checks+" Messungen","muted"));label.append(tags);
-    const wrap=E("label","switch");const check=E("input");check.type="checkbox";check.checked=source.enabled&&!state.disabledSources.has(source.id);check.disabled=!source.enabled;check.addEventListener("change",()=>{if(check.checked)state.disabledSources.delete(source.id);else state.disabledSources.add(source.id);persist();render()});append(wrap,check,E("span","",check.disabled?"Serverseitig aus":"Im Feed anzeigen"));append(row,label,wrap);p.append(row)
+    const wrap=E("label","switch");const check=E("input");check.type="checkbox";check.checked=source.enabled&&!state.disabledSources.has(source.id);check.disabled=!source.enabled;check.addEventListener("change",()=>{
+      if(check.checked){state.disabledSources.delete(source.id);persist();render();return}
+      confirmSourceAction(source.name,()=>{state.disabledSources.add(source.id);persist();render()},()=>{check.checked=true});
+    });append(wrap,check,E("span","",check.disabled?"Serverseitig aus":"Im Feed anzeigen"));append(row,label,wrap);p.append(row)
   }view.append(p);
+  view.append(sourceToolbox());
   view.append(createResearch("site:bundestag.de Politik Parlament Pressemitteilung"));
 }
 function settings(){
@@ -1174,6 +1229,7 @@ function settings(){
   left.append(B("Dashboard-Assistent öffnen",()=>{state.setupComplete=false;state.setupStep=0;state.setupDraft=null;changeView("dashboard")},"btn outline"));
   left.append(B("News-Prioritäten einstellen",()=>{state.priorityOpen=true;changeView("news")},"btn outline"));
   left.append(B("Meine YouTube-Shortcuts",()=>{state.partySubtab="shortcuts";changeView("parties")},"btn outline"));
+  left.append(B("Persönliche Quellenwerkzeuge",()=>{state.sourceToolsOpen=true;changeView("sources")},"btn outline"));
   left.append(E("div","divider"));left.append(B("Alle lokalen Einstellungen löschen",()=>{try{localStorage.removeItem(storageKey)}catch{}state.persist=false;state.disabledSources.clear();state.watch=[];state.countryWatch=[];state.country="ALL";state.search="";state.region="DE";state.land="";state.locationCity="";state.locationMethod="none";state.userSources=[];state.locale="de";state.sourceType="all";state.priorityMode="latest";state.priorityTopics=[];state.priorityKeywords=[];state.priorityCountry="ALL";state.priorityWeights={...window.PoliticsRanking.BASE};state.priorityOpen=false;state.youtubeShortcuts=window.PoliticsShortcuts.defaults();state.partySubtab="catalog";state.shortcutEditing=null;state.newsDensity="research";state.newsVisibleCount=null;state.newsPeriod="any";state.newsFeed="ALL";state.newsTopic="ALL";state.newsFreshness="all";state.newsFiltersOpen=false;state.setupComplete=false;state.setupDraft=null;state.setupStep=0;render()},"btn warn"));
   append(right,E("h3","","Rechts- und Transparenzstatus"),info("v0.1.0-alpha ist ein Entwicklungsstand, keine rechtsverbindliche Zertifizierung. Vor öffentlichem Betrieb sind vollständiges Impressum, konkrete Datenschutzhinweise und die Rechteprüfung aller Quellen erforderlich."));
   const tags=E("div","pill-row");append(tags,badge("Keine KI-generierten News"),badge("Kein Tracking"),badge("Launch-Gate offen","warn"));right.append(tags);
