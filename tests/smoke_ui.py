@@ -52,6 +52,34 @@ try:
                     page.locator("#menu").click()
                 page.locator('button[data-view="'+name+'"]').click()
                 page.wait_for_timeout(350)
+            go("dashboard")
+            assert page.locator(".dash-card").count()==6,"No interactive political dashboard summary"
+            assert page.locator(".setup-panel").count()==1,"Missing adaptive dashboard setup wizard"
+            assert "SCHRITT 1 VON 3" in page.locator(".setup-panel").inner_text()
+            page.locator('select[aria-label="Dashboard-Land auswählen"]').select_option("DE")
+            assert "direkt dem Staat" in page.locator(".setup-panel").inner_text()
+            page.get_by_role("button",name="Weiter").click()
+            page.locator('select[aria-label="Dashboard-Quellentyp"]').select_option("all")
+            page.locator('select[aria-label="Dashboard-Nachrichtentiefe"]').select_option("compact")
+            page.get_by_role("button",name="Weiter").click()
+            page.locator(".setup-topic").filter(has_text="Kommunalpolitik").locator("input").check()
+            assert not page.locator(".setup-consent input").is_checked()
+            page.get_by_role("button",name="Meine Politik-Zentrale übernehmen").click()
+            assert page.locator(".setup-complete").count()==1
+            assert "compact" in page.locator(".setup-complete").inner_text().lower()
+            assert page.evaluate("localStorage.getItem('politicsfeed-v0.1-local-settings')") is None,"Wizard must not save without opt-in"
+            page.screenshot(path=str(OUT/(device+"-dashboard.png")),full_page=True)
+            go("news")
+            assert page.locator(".articles .item").count()<=20,"Compact mode should initially render 20 news entries"
+            assert page.locator(".more-news button").count()==1,"Further political stories must remain accessible"
+            page.locator(".more-news button").click()
+            assert page.locator(".articles .item").count()>20
+            go("governments")
+            assert page.locator('select[aria-label="Regierungsland auswählen"]').count()==1
+            assert "keine geprüften Regierungsdatensätze" in page.locator("#view").inner_text()
+            page.locator('select[aria-label="Regierungsland auswählen"]').select_option("AD")
+            assert "nicht, dass dieses Land keine Regierung" in page.locator("#view").inner_text()
+            page.screenshot(path=str(OUT/(device+"-governments.png")),full_page=True)
             go("world")
             page.locator(".geo-map").wait_for(timeout=12000)
             page.screenshot(path=str(OUT/(device+"-worldmap.png")),full_page=True)
@@ -156,7 +184,7 @@ try:
             page.close()
         assert not errors,"Uncaught JavaScript errors: "+str(errors)
         browser.close()
-        print("Visual smoke passed: desktop + phone, evidence signals, headline mention map, charts, source health. Saved 16 actual app screenshots.")
+        print("Visual smoke passed: desktop + phone, adaptive dashboard, government unknown state, news paging, existing maps/charts/preferences.")
 finally:
     process.terminate()
     process.wait(timeout=5)
