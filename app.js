@@ -1,5 +1,5 @@
 "use strict";
-/* PoliticsFeed v0.1.14-alpha: no telemetry, remote scripts, AI output or direct publisher fetches. */
+/* PoliticsFeed v0.1.15-alpha: no telemetry, remote scripts, AI output or direct publisher fetches. */
 const ISO = "AD AE AF AG AL AM AO AR AT AU AZ BA BB BD BE BF BG BH BI BJ BN BO BR BS BT BW BY BZ CA CD CF CG CH CI CL CM CN CO CR CU CV CY CZ DE DJ DK DM DO DZ EC EE EG ER ES ET FI FJ FM FR GA GB GD GE GH GM GN GQ GR GT GW GY HN HR HT HU ID IE IL IN IQ IR IS IT JM JO JP KE KG KH KI KM KN KP KR KW KZ LA LB LC LI LK LR LS LT LU LV LY MA MC MD ME MG MH MK ML MM MN MR MT MU MV MW MX MY MZ NA NE NG NI NL NO NP NR NZ OM PA PE PG PH PK PL PS PT PW PY QA RO RS RU RW SA SB SC SD SE SG SI SK SL SM SN SO SR SS ST SV SY SZ TD TG TH TJ TL TM TN TO TR TT TV TZ UA UG US UY UZ VA VC VE VN VU WS YE ZA ZM ZW".split(" ");
 const REGIONS = [
   ["DE","Bundespolitik","Deutschland"],
@@ -29,12 +29,12 @@ let partyCoverage={countries_in_scope:195,countries_with_candidate_entries:0,can
 let partyRegisters={registries:[]};
 let governmentRegistry={entities:[],loaded:false,issues:[]};
 let governmentEvents={events:[],loaded:false,issues:[]};
-const state={view:"news",country:"ALL",region:"DE",land:"Schleswig-Holstein",search:"",sourceType:"all",disabledSources:new Set(),watch:[],countryWatch:[],persist:false,worldSearch:"",partySearch:"",partyCountry:"DE",partyFocus:null,priorityMode:"latest",
+const state={view:"dashboard",country:"ALL",region:"DE",land:"",locationCity:"",locationMethod:"none",userSources:[],locale:"de",search:"",sourceType:"all",disabledSources:new Set(),watch:[],countryWatch:[],persist:false,worldSearch:"",partySearch:"",partyCountry:"DE",partyFocus:null,priorityMode:"latest",
  priorityTopics:[],priorityKeywords:[],priorityCountry:"ALL",
  priorityWeights:{freshness:4,breadth:2,official:1,topics:4,locality:2},
  priorityOpen:false,partySubtab:"catalog",youtubeShortcuts:window.PoliticsShortcuts?.defaults()||[],shortcutEditing:null,
  newsDensity:"research",newsVisibleCount:null,setupComplete:false,setupStep:0,setupDraft:null,governmentCountry:"DE",
- newsPeriod:"any",newsFeed:"ALL",newsTopic:"ALL",newsFreshness:"all",newsFiltersOpen:false};
+ newsPeriod:"any",newsFeed:"ALL",newsTopic:"ALL",newsFreshness:"all",newsFiltersOpen:false,sourceToolsOpen:false};
 const view=document.getElementById("view");
 const nav=document.getElementById("nav");
 const sync=document.getElementById("sync");
@@ -48,6 +48,12 @@ try{
     if(ISO.includes(prior.country)||prior.country==="ALL")state.country=prior.country;
     if(REGIONS.some(r=>r[0]===prior.region))state.region=prior.region;
     if(STATES.includes(prior.land))state.land=prior.land;
+    if(window.PoliticsLocation){
+      const saved=window.PoliticsLocation.normalize(prior.location||{},ISO);
+      state.locationCity=saved.city;state.locationMethod=saved.method;
+    }
+    if(window.PoliticsUserSources)state.userSources=window.PoliticsUserSources.normalize(prior.userSources);
+    if(window.PoliticsTranslation)state.locale=window.PoliticsTranslation.normalizeLocale(prior.locale);
     if(["all","official","media"].includes(prior.sourceType))state.sourceType=prior.sourceType;
     if(Array.isArray(prior.disabledSources))state.disabledSources=new Set(prior.disabledSources.filter(x=>typeof x==="string"));
     if(Array.isArray(prior.watch))state.watch=prior.watch.filter(x=>typeof x==="string").slice(0,30);
@@ -78,7 +84,7 @@ try{
 }catch{ /* corrupt preferences are ignored */ }
 function persist(){
   if(!state.persist)return;
-  try{localStorage.setItem(storageKey,JSON.stringify({consent:true,country:state.country,region:state.region,land:state.land,sourceType:state.sourceType,disabledSources:[...state.disabledSources],watch:state.watch,countryWatch:state.countryWatch,priorityMode:state.priorityMode,priorityTopics:state.priorityTopics,priorityKeywords:state.priorityKeywords,priorityWeights:state.priorityWeights,priorityCountry:state.priorityCountry,youtubeShortcuts:state.youtubeShortcuts,newsDensity:state.newsDensity,setupComplete:state.setupComplete,newsFilters:{source:state.newsFeed,period:state.newsPeriod,topic:state.newsTopic,freshness:state.newsFreshness}}))}catch{}
+  try{localStorage.setItem(storageKey,JSON.stringify({consent:true,country:state.country,region:state.region,land:state.land,sourceType:state.sourceType,disabledSources:[...state.disabledSources],watch:state.watch,countryWatch:state.countryWatch,priorityMode:state.priorityMode,priorityTopics:state.priorityTopics,priorityKeywords:state.priorityKeywords,priorityWeights:state.priorityWeights,priorityCountry:state.priorityCountry,youtubeShortcuts:state.youtubeShortcuts,newsDensity:state.newsDensity,setupComplete:state.setupComplete,newsFilters:{source:state.newsFeed,period:state.newsPeriod,topic:state.newsTopic,freshness:state.newsFreshness},location:{country:state.country,city:state.locationCity,method:state.locationMethod},userSources:state.userSources,locale:state.locale}))}catch{}
 }
 function E(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=String(text);return e}
 function append(p,...kids){for(const k of kids){if(k)p.append(k)}return p}
@@ -118,7 +124,32 @@ nav.addEventListener("click",event=>{const b=event.target.closest("button[data-v
 document.getElementById("menu").addEventListener("click",()=>{
   const side=document.querySelector(".sidebar");const open=side.classList.toggle("open");document.getElementById("menu").setAttribute("aria-expanded",String(open))
 });
-document.querySelector(".brand").addEventListener("click",event=>{event.preventDefault();changeView("news")});
+document.querySelector(".brand").addEventListener("click",event=>{event.preventDefault();changeView("dashboard")});
+document.getElementById("global-search-trigger").addEventListener("click",()=>{
+  changeView("news");
+  const input=view.querySelector('input[aria-label="Feed durchsuchen"]');
+  input?.focus();
+});
+function updateCivicHeader(){
+  const code=state.country;
+  const illustrated=["DE","FR","GB","US","JP","CH"].includes(code)?code.toLowerCase():"world";
+  const img=document.getElementById("civic-art");
+  if(img)img.src="assets/header-"+illustrated+".svg";
+  const header=document.querySelector(".topbar");
+  if(header)header.dataset.civicCountry=illustrated.toUpperCase();
+  const label=document.getElementById("civic-country-label");
+  if(label)label.textContent=illustrated==="world"?
+    (code==="ALL"?"Globaler Fokus · neutrale Illustration":countryName(code)+" · noch keine regionale Gebäudeillustration"):
+    countryName(code)+" · originale Architekturillustration, keine amtliche Fotografie";
+  document.documentElement.lang=window.PoliticsTranslation?.normalizeLocale(state.locale)||"de";
+  const translations={dashboard:"dashboard",news:"news",world:"map",governments:"governments",settings:"settings",parties:"parties",sources:"sources",elections:"elections"};
+  for(const [key,token] of Object.entries(translations)){
+    const button=nav.querySelector('button[data-view="'+key+'"]');
+    if(button){const symbol=button.querySelector("span");button.lastChild.textContent=" "+(window.PoliticsTranslation?.label(token,state.locale)||button.lastChild.textContent.trim())}
+  }
+  const search=document.getElementById("global-search-label");
+  if(search)search.textContent=window.PoliticsTranslation?.label("search",state.locale)||"Politik, Länder, Parteien und Themen";
+}
 function allowedSource(sourceId){const s=catalog.sources.find(s=>s.id===sourceId);return Boolean(s&&s.enabled&&!state.disabledSources.has(sourceId)&&(state.sourceType==="all"||s.type===state.sourceType))}
 function visibleNews(){
   const q=state.search.toLocaleLowerCase("de");
@@ -1092,6 +1123,7 @@ function settings(){
   ]));
 }
 function render(){
+  updateCivicHeader();
   view.replaceChildren();
   switch(state.view){case "dashboard":dashboard();break;case "governments":governments();break;case "world":world();break;case "germany":germany();break;case "elections":elections();break;case "parties":parties();break;case "sources":sources();break;case "settings":settings();break;default:newsroom()}
 }
