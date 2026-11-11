@@ -253,6 +253,10 @@ try:
             assert page.evaluate("localStorage.getItem('politicsfeed-v0.1-local-settings')") is None,"Geolocation without opt-in must not persist"
             assert "GPS" in page.locator(".location-feedback").first.inner_text() or "Gerätefreigabe" in page.locator(".location-feedback").first.inner_text()
             if device=="phone":
+                page.locator('select[aria-label="Standort-Land manuell auswählen"]').select_option("ALL")
+                page.locator('input[aria-label="Ort oder Stadt manuell eingeben"]').fill("")
+                page.get_by_role("button",name="Region übernehmen").click()
+                assert page.locator("#civic-art").get_attribute("src").endswith("header-world.svg")
                 showcase=[("dashboard","01-dashboard"),("news","02-newsroom"),("world","03-world-atlas"),
                           ("germany","04-germany"),("elections","05-elections"),("governments","06-governments"),
                           ("parties","07-parties"),("sources","08-sources"),("settings","09-settings")]
