@@ -3,9 +3,41 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **495**
+Anzahl dokumentierter Commits: **498**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-11T13:15:52+01:00 · `fa793eaafe1a`
+
+**Commit:** docs(v0.1.11): mark green CI and merge in project TODO
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/fa793eaafe1a0ca2b46fa7986a0ed93a3ce5b45e)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/STATUS.md` |
+
+## 2026-11-11T12:15:23Z · `0301fa954f06`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/0301fa954f06afd29a6967ea9dce96bce10e4d1c)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news-history.json` |
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-11T12:15:01Z · `b6383645d6e3`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/b6383645d6e3618635b05ecc252fe082a35c5c72)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-11T13:14:52+01:00 · `239f926ebfe4`
 
