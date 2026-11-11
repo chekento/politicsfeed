@@ -21,6 +21,16 @@ This is a feature-delivery estimate (not factual coverage, test coverage, legal 
 
 Weighted estimate = sum(weight × delivery estimate) / 100, rounded; scores are planning judgements and will be re-evaluated as acceptance tests are implemented.
 
+## v0.1.14-alpha · Android-Test-APK – aktueller Entwicklungslauf
+- [x] Android-Projekt mit sicherem lokalen `WebViewAssetLoader`-Origin, JDK17/AGP8.7.3/SDK35 und versionsspezifischer Build-Konfiguration angelegt
+- [x] Sicheres Offline-Paket der unveränderten Web-PWA inkl. Karten, JS, CSS, Nachrichten-Snapshot, Regierungs-, Partei- und Geo-JSON mit reproduzierbarem Python-Packaging und Regressionstest vorbereitet
+- [x] Android-MainActivity, Branding, externe Browser-Links, Rücknavigation, Debug-Zertifikat und Datenschutzgrundsätze ohne INTERNET-/Location-Berechtigung im Projekt implementiert
+- [x] GitHub-Workflow für tatsächlich signierte Debug-APK, Inhalts-/Signaturprüfung, SHA-256, 30-Tage-Artefakt und Android-Alpha-GitHub-Prerelease hinzugefügt
+- [ ] Android-Workflow in PR erfolgreich kompilieren und APK/Archiv/Signatur verifizieren
+- [ ] Nach erfolgreichen GitHub-Checks mergen; `main`-APK erstellen und **echten direkten Release-APK-Link** kontrollieren
+- [ ] Test auf realem Android/Samsung mit Touch, Karte, Newsroom, Regierungschronik, externen Links, Speicheroption, Zurücknavigation und Displayausrichtung; Fehler dokumentieren
+- [ ] Dauerhaftes Android-Release-Zertifikat, Upgrade-/Rollback-Strategie, native aktuelle Newsdaten, Android-A11y/Datenschutz-/Security- und rechtliche Freigabe
+
 ## v0.1.14-alpha – 24 Regierungsquellenstaaten und offizielle Chronik
 - [x] Primärquellen-Recherche für 19 zusätzliche nationale Regierungsinstitutionen (AT, BE, CH, CZ, DK, ES, FI, FR, GB, IT, JP, NL, NO, PL, PT, SE, SI, SK, US) mit originären HTTPS-Staatsquellen, Datum der Quellenprüfung, begrenzter Geltung und eigenen IDs
 - [x] Nun **24 von 195 Staaten** mit mindestens einem amtlichen Regierungen-Einstieg; **171 unerschlossene Staaten** bleiben transparent und werden nicht als „ohne Regierung“ behandelt

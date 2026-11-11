@@ -1,5 +1,26 @@
 # Changelog
 
+## v0.1.14-alpha · Android-Debug-Preview (2026-11-11)
+
+**Android packaging extension for the existing 0.1.14-alpha web release.** Added a proper offline Android project and an automated installation-ready Debug APK build pipeline, subject to a successful GitHub-run.
+
+### Android project and private tester flow
+- Added the Gradle-based native Android wrapper in `android/`, `settings.gradle` and `gradle.properties` with Android Gradle Plugin 8.7.3, JDK 17, Gradle 8.10.2, Android SDK 35, package `cloud.kosch.politicsfeed`, minSdk 26, targetSdk 35, versionName `0.1.14-alpha`.
+- Local app content delivered via AndroidX `WebViewAssetLoader` and the reserved same-origin `https://appassets.androidplatform.net/assets/politicsfeed/` URL. Eliminates broken `file://` cross-origin JSON fetches, requires no server, no Android INTERNET, geolocation or personal-data bridge permission.
+- Preserves original PWA functionality, responsive layout and all packaged JSON metadata (news snapshot, world/German maps, historical RSS data, government source/event pilot and party registries). Source links route via Android external browser; offline data is not live and must not be described as current data.
+- Branded vector app launcher icon, disabled Android backup, WebView local file access disabled, secure content loading, Android status/navigation bar styling and basic hardware Back behavior.
+- Deterministic `scripts/package_android_assets.py` copies the actual repository PWA rather than a mock-up, `tests/test_android_packaging.py` verifies required files and explicitly absent location/network permissions.
+- New `.github/workflows/android-debug.yml`: build real signed Debug APK with JDK17 and SDK35 on pinned Ubuntu 24.04; verify APK ZIP resources, Android signing and package ID, publish GitHub Actions downloadable APK/SHA256 as build artifact; on successful main push create GitHub prerelease `v0.1.14-alpha` with an APK asset.
+- CI includes the packaging/manifest checks. Generated assets and debug output are excluded via `.gitignore`.
+
+### Test and release gate
+- **Pending until GitHub succeeds:** Android Gradle compilation, archive/signature checks, actual asset upload and prerelease publication. A source file or workflow alone is **not** an available APK.
+- No physical Samsung install, native accessibility check, Android system browser popup QA, production signing key or public-release/legal clearance is claimed. This preview uses standard disposable Debug signing and is intended only for visual/function inspection.
+- No native background RSS syncing or push; the snapshot becomes out of date after packaging.
+
+---
+
+
 ## v0.1.14-alpha — 2026-11-11
 
 **Private development preview – 24 officially sourced national government institution entrypoints, first five explicitly dated official government notices, and a usable interactive evidence explorer. This release does not establish global government/personnel completeness.**

@@ -77,6 +77,8 @@ jobs:
         run: node tests/test_charts.cjs
       - name: Explainable chronological, general and personal priority sorting
         run: node tests/test_ranking.cjs
+      - name: Android offline asset packaging and manifest safety
+        run: python3 tests/test_android_packaging.py
       - name: Government provenance registry validation
         run: node tests/test_governments.cjs
       - name: Government dated official notice provenance and chronology
