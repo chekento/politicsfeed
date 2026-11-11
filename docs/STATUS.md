@@ -1,6 +1,6 @@
 # PoliticsFeed — Entwicklungsstand / TODO
 
-**Stand:** 2026-11-11 · **Version:** 0.1.11-alpha · **Status:** private engineering preview, not production release.
+**Stand:** 2026-11-11 · **Version:** 0.1.12-alpha · **Status:** private engineering preview, not production release.
 
 This is a feature-delivery estimate (not factual coverage, test coverage, legal approval, or official political-data completeness). Each estimate refers to the *long-term complete product vision*, including 195 countries plus subnational Germany, not just the small alpha milestone. The final global score is a weighted engineering planning estimate.
 
@@ -11,15 +11,29 @@ This is a feature-delivery estimate (not factual coverage, test coverage, legal 
 | Deutschland hyperlokal | 12 % | 10 % | SH / Stormarn / Ahrensburg-Pilotpfad und offizielle Verweise, Landeskarte | Sämtliche Kommunen, Ratsinfosysteme, Wahlbezirke, amtliche Layer |
 | Wahlzentrum und Ergebnisse | 12 % | 10 % | Länderfilter, echte Wahl-NEWS-Titel und Wahlradar, offizielle Links; keine Stimmzahlen | Amtliche Wahlimporte, Wahlkalender, Live-Ergebnisse, Auszählungsstand, Wahlhistorie, lizenzierte Prognosen |
 | Parteien & politische Entitäten | 10 % | 30 % | 106 historische/quellenbelegte Namen aus DE/CA/AU/NZ/IE, 8 amtliche Register-Einstiegsquellen, Status-/Alias-/Quellenplanung | Verifiziertes internationales Parteienregister, Parteienstatus, regionale Organisationen, historische Daten |
-| Responsive App, Branding & UX | 8 % | 96 % | Web-PWA, Premium-SVG-Icon, orbitaler Ladebildschirm, mobile Diagrammalternative; Chromium-Screenshots | Android-native Assets/Launchscreen, Endgerätetest, Feinschliff und Zugänglichkeit-Audit |
+| Responsive App, Branding & UX | 8 % | 97 % | Web-PWA, Premium-SVG-Icon, orbitaler Ladebildschirm, mobile Diagrammalternative; Chromium-Screenshots | Android-native Assets/Launchscreen, Endgerätetest, Feinschliff und Zugänglichkeit-Audit |
 | Diagramme & Statistikvisualisierung | 6 % | 83 % | Tatsächliche RSS-Titel, Wahl-Stichwortradar, Quelle/Ort, erste 365-Tage-Erfassungshistorie mit 180-Tage-Deduplizierung und barrierefreier Zeitreihe | Echte Wahl-, Parlaments-, Gesellschafts- und Haushaltsdaten samt Diagrammtypen |
 | Rechtskonformität / Datenschutzaudit | 8 % | 25 % | No-tracking Architektur, Quellenkennzeichnung, EU-AI-Act/DSGVO-Checkliste | Konkretes Betreiberimpressum, Datenschutzprüfung Hosting/Logs, Quellenrechte, juristische Freigabe |
 | Qualitätssicherung | 4 % | 91 % | Python-Retry-/Signaltests, Keywordtests, GeoJSON-CI und reale Desktop-/Mobil-Chromium-Screenshots | Browser-E2E, Accessibility/Screenreader, mobile Performance, Security Audit |
 | Versionierung & Change-Dokumentation | 2 % | 95 % | Versioniertes CHANGELOG, alle Änderungen über Git-Commits, automatisierte Commit-Liste, Release-Branch | Regelmäßiges Release-Gate, Änderungsprüfung und weitere Release-Historie |
-| Einstellungen & Nutzerfokus | 3 % | 80 % | News-Prioritäten plus Untertab mit 3 YouTube-Vorlagen, 24 frei belegbaren Plätzen, Reihenfolge, Bearbeitung und einwilligungsbasierter lokaler Speicherung | Personalisierbares Dashboard, Geo-Fokus, Import/Export, granularer Datenschutz |
+| Einstellungen & Nutzerfokus | 3 % | 86 % | News-Prioritäten plus Untertab mit 3 YouTube-Vorlagen, 24 frei belegbaren Plätzen, Reihenfolge, Bearbeitung und einwilligungsbasierter lokaler Speicherung | Personalisierbares Dashboard, Geo-Fokus, Import/Export, granularer Datenschutz |
 | **Gewichteter Projektfortschritt (Schätzung)** | **100 %** | **ca. 39 %** | **Funktionsfähige Alpha-Grundlage** | **Großer Daten- und Compliance-Ausbau offen** |
 
 Weighted estimate = sum(weight × delivery estimate) / 100, rounded; scores are planning judgements and will be re-evaluated as acceptance tests are implemented.
+
+## v0.1.12-alpha – Implementiert: Dashboard-Einrichtung + quellenpflichtiges Regierungs-Grundregister
+- [x] Responsive sechs interaktive Politik-Dashboard-Kacheln mit echten Bestandszahlen bzw. explizit fehlenden Behörden-/Ergebnisdaten, Klick-Navigation und reduzierbarer Motion
+- [x] Freiwilliger 3-Stufen-Assistent (195-Staaten-Fokus/DE-Pilotregion, Quellentyp, Nachrichtentiefe 20/50/100, explizite Themen, lokales Opt-in)
+- [x] Nachladen aller aktuell passenden RSS-Titel in gewählten Schritten; nicht mehr endgültig bei 100 abschneiden
+- [x] Neu: Quellen-/Historienpflicht für künftige weltweite Regierungs-Entitäten, aktueller leerer Bestand als **nicht recherchiert**, nicht als „keine Regierung“ darstellen; 195 Länderauswahl im Regierungsmodul
+- [x] Node-Schema-/Einrichtungsregressionen, Playwright-Desktop-/Smartphone-Assertions und CI-Trigger für neue Dateien hinzugefügt
+- [ ] GitHub CI für v0.1.12 PR ausführen und erfolgreich bestätigen; ggf. Fehler reparieren
+- [ ] Nationale/regional-kommunale Regierungs-, Amts- und Ministerienbesetzungen aus geprüften Primärquellen importieren, inkl. Gültigkeit und Korrekturen ([Issue #21](https://github.com/chekento/politicsfeed/issues/21))
+- [ ] Partei- und Parteienstatus-Register weltweit sowie Verknüpfung Parteien–Regierungen–Parlament–Kabinett über belegte Datensatz-IDs ([Issue #11](https://github.com/chekento/politicsfeed/issues/11))
+- [ ] Ausbau für hyperdetaillierte Region-News mit quellengeprüften Geocodes, amtlichen Dokumenten, Mehrsprachigkeit und modularen individuellen Profilen ([Issue #22](https://github.com/chekento/politicsfeed/issues/22))
+- [ ] Der große Karten-, Diagramm- und Gestaltungs-Refresh aus [Issue #20](https://github.com/chekento/politicsfeed/issues/20), inkl. Kartenzomm, Interaktions- und Motion-Komponenten, ist noch nicht vollständig umgesetzt
+- [ ] Reale Android-Hardware, Screenreader, WCAG-Audit, Quellen-/Nutzungsrechte und Betreiberfreigabe
+- [ ] Detail-Dokumentation für jede neue Version im `CHANGELOG.md` aktualisieren und To-do-Checkliste fortführen
 
 ## Geplant: v0.1.12-alpha — Aktives, interaktives und animiertes Politik-Dashboard ([Issue #20](https://github.com/chekento/politicsfeed/issues/20))
 - [ ] Konsistentes hochwertiges Dark-UI mit neuer Dashboard-Informationsarchitektur und modularen Datenkarten für Newsroom, Länder, Wahlen, Quellen, Parteien und Historie
