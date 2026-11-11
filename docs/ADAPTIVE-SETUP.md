@@ -18,5 +18,8 @@ Die Dashboard-Kacheln nennen echte RSS-Titel, konfigurierte Quellen und dokument
 - `tests/test_setup.cjs` prüft fehlerhafte Eingaben, standardisierte Dichte, Einwilligung nur bei `true`.
 - `tests/smoke_ui.py` testet echten Desktop/390px-Smartphone-Browser, die 3 Schritte, kein lokales Speichern ohne Einwilligung, News-Nachladen, Regierungsdatenlücke und Rückwärtskompatibilität.
 
+## Neue erweiterte Nachrichtenfilter v0.1.13
+Das ursprüngliche dreistufige Onboarding bleibt bewusst einfach. Wer mehr Kontrolle benötigt, öffnet anschließend im Newsroom den Bereich **„Erweiterte News-Filter“**. Die dort verfügbaren Zusatzfelder (Veröffentlichungszeitraum, konkreter Quellen-Feed, Titelthema und Frisch-/Cache-Status) sind neutral voreingestellt, gemeinsam rücksetzbar und nur mit bestehendem lokaler Speicher-Einwilligung persistent. Details: [News-Filter](NEWS-FILTERS.md).
+
 ## Ausbaustufen
 Hochgradige Profi-Einstellungen (mehrere Profile, Aus-/Einfuhr, filterbare Zeiträume, verifizierte regionale Geo-IDs, Sprachen, Veröffentlichung vs Erfassungsdatum, institutionelle Hierarchien, semantische Ereignisdossiers, Benutzerrollen und Datensicherung) fehlen noch. Es gibt kein KI-Inferenzprofil oder automatisch lernende Ideologie-Präferenzen. Siehe [Issue #22](https://github.com/chekento/politicsfeed/issues/22).
