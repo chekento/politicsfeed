@@ -3,9 +3,72 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **566**
+Anzahl dokumentierter Commits: **571**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-11T23:18:35+01:00 · `599150668912`
+
+**Commit:** docs(v0.1.15): confirm merged GUI/mobile hotfix, 10 genuine screenshots and verified APK build
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/5991506689125415329f0c818fa7b85427bdd07c)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/STATUS.md` |
+
+## 2026-11-11T22:16:25Z · `076c407ddd2f`
+
+**Commit:** docs(showcase): capture 10 real PoliticsFeed app screens [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/076c407ddd2fa5cbb6c84b270e59e6eaf6dc1d7f)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/screenshots/showcase-01-dashboard.png` |
+| M | `docs/screenshots/showcase-02-newsroom.png` |
+| M | `docs/screenshots/showcase-03-world-atlas.png` |
+| M | `docs/screenshots/showcase-04-germany.png` |
+| M | `docs/screenshots/showcase-05-elections.png` |
+| M | `docs/screenshots/showcase-06-governments.png` |
+| M | `docs/screenshots/showcase-07-parties.png` |
+| M | `docs/screenshots/showcase-08-sources.png` |
+| M | `docs/screenshots/showcase-09-settings.png` |
+| M | `docs/screenshots/showcase-10-youtube-shortcuts.png` |
+
+## 2026-11-11T22:14:59Z · `c537459ef94a`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/c537459ef94a99272304d24cfbb98c25ffa47d7a)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news-history.json` |
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-11T22:13:49Z · `d7e295ec5389`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/d7e295ec5389d520787bc171e5cc91fd8965faff)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news-history.json` |
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-11T22:13:27Z · `bced00ffd08f`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/bced00ffd08fb68fdc47145f1fea33aff548c847)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-11T23:13:17+01:00 · `2209f420f7eb`
 
