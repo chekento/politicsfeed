@@ -11,7 +11,8 @@
 - First-seen news history does **not display misleading zero-height columns** for a country with no enabled national RSS feed; it presents a traceable missing-coverage notice instead. No archived measurements are rewritten.
 - The historical caption distinguishes a measured zero of newly discovered URLs from zero political events and from guaranteed successful data collection.
 
-### Verified by regression design
+### Verified — successful GitHub Actions CI (2026-11-11)
+- **Application Checks: success. Real Browser Visual QA (Chromium Desktop/Smartphone): success.** PR #19 was merged to `main` after both checks passed.
 - Added Chromium desktop and narrow Android-sized browser assertions for Andorra missing coverage and returning to genuine German measured history. Visual checks run on UI pull requests and main UI changes.
 - Adaptive country-row styling makes coverage labels readable on small screens without political or editorial ranking.
 - Updated README, status/TODO, history methodology and roadmap for this alpha release.
