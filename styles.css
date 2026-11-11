@@ -366,3 +366,16 @@
 @media(max-width:1040px){.dashboard-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.dashboard-grid{grid-template-columns:1fr}.dash-card{min-height:135px;padding:16px}.setup-topics{grid-template-columns:1fr}.setup-actions .btn{flex:1;justify-content:center}.more-news .btn{width:100%;justify-content:center}}
 @media(prefers-reduced-motion:reduce){.dash-card{animation:none!important;transition:none!important}.dash-card:hover{transform:none}}
+
+
+/* v0.1.13: opt-in advanced local RSS source metadata filters */
+.news-filter-panel{margin:14px 0;border:1px solid #33596b;background:linear-gradient(145deg,#102b3c,#0c2133);border-radius:15px;padding:15px 18px}
+.news-filter-panel>summary{cursor:pointer;color:#e3f9f4;font-weight:800;font-size:13px;line-height:1.5;list-style-position:inside}
+.news-filter-panel>summary:hover{color:var(--accent)}
+.news-filter-panel[open]>summary{margin-bottom:16px}
+.news-filter-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.news-filter-field{display:grid;gap:6px;min-width:0;color:#b8dce0;font-size:12px;font-weight:700}
+.news-filter-field select{width:100%;min-width:0;max-width:100%;text-overflow:ellipsis}
+.news-filter-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin-top:14px}
+.news-filter-bottom .note{max-width:650px;margin:0}
+@media(max-width:620px){.news-filter-panel{padding:13px}.news-filter-grid{grid-template-columns:1fr}}
