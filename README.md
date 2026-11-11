@@ -1,6 +1,6 @@
 # PoliticsFeed — Global Political Intelligence
 
-**Current private development target: v0.1.15-alpha (2026-11-11).** Pending GitHub CI, visual and APK release checks.
+**Current private engineering release: v0.1.15-alpha (2026-11-11).** Application checks, Android debug APK and ten real browser screenshots verified; public production and Android hardware approval remain open.
 
 [Historische Nachrichten-Zeitreihe](docs/NEWS-HISTORY.md) · [Meine YouTube-Shortcuts](docs/YOUTUBE-SHORTCUTS.md) · [News-Prioritäten](docs/PRIORITY.md) · [Quellenzuverlässigkeit](docs/RELIABILITY.md) · [YouTube-/Wikipedia-Quellen](docs/MEDIA.md) · [Globaler Parteienkatalog](docs/PARTIES.md) · [195-Länder-Erfassungsstand](docs/PARTY-COVERAGE.md) · [Nachrichten-Geografie & Quellengruppen](docs/SIGNALS.md) · [Erklärbare News-/Wahlanalytik](docs/ANALYTICS.md) · [Fortschritt & TODO mit Prozenten](docs/STATUS.md) · [Versions-Changelog](CHANGELOG.md) · [Vollständiges Commit-Protokoll](docs/COMMIT-LOG.md) · [Offene Karten-/Geodatenlizenzen](docs/MAPS.md) · [Rechtliche Freigabeliste](docs/COMPLIANCE.md) · [Roadmap](docs/ROADMAP.md)
 
@@ -10,18 +10,18 @@
 
 <table><tbody><tr><td align="center"><a href="docs/screenshots/showcase-01-dashboard.png"><img src="docs/screenshots/showcase-01-dashboard.png" width="150" alt="Echter PoliticsFeed-Screenshot Dashboard"></a><small>Dashboard</small></td><td align="center"><a href="docs/screenshots/showcase-02-newsroom.png"><img src="docs/screenshots/showcase-02-newsroom.png" width="150" alt="Echter PoliticsFeed-Screenshot Newsroom"></a><small>Newsroom</small></td><td align="center"><a href="docs/screenshots/showcase-03-world-atlas.png"><img src="docs/screenshots/showcase-03-world-atlas.png" width="150" alt="Echter PoliticsFeed-Screenshot Weltatlas"></a><small>Weltatlas</small></td><td align="center"><a href="docs/screenshots/showcase-04-germany.png"><img src="docs/screenshots/showcase-04-germany.png" width="150" alt="Echter PoliticsFeed-Screenshot Deutschland"></a><small>Deutschland</small></td><td align="center"><a href="docs/screenshots/showcase-05-elections.png"><img src="docs/screenshots/showcase-05-elections.png" width="150" alt="Echter PoliticsFeed-Screenshot Wahlzentrum"></a><small>Wahlzentrum</small></td></tr><tr><td align="center"><a href="docs/screenshots/showcase-06-governments.png"><img src="docs/screenshots/showcase-06-governments.png" width="150" alt="Echter PoliticsFeed-Screenshot Regierungen"></a><small>Regierungen</small></td><td align="center"><a href="docs/screenshots/showcase-07-parties.png"><img src="docs/screenshots/showcase-07-parties.png" width="150" alt="Echter PoliticsFeed-Screenshot Parteien"></a><small>Parteien</small></td><td align="center"><a href="docs/screenshots/showcase-08-sources.png"><img src="docs/screenshots/showcase-08-sources.png" width="150" alt="Echter PoliticsFeed-Screenshot Quellen"></a><small>Quellen</small></td><td align="center"><a href="docs/screenshots/showcase-09-settings.png"><img src="docs/screenshots/showcase-09-settings.png" width="150" alt="Echter PoliticsFeed-Screenshot Einstellungen"></a><small>Einstellungen</small></td><td align="center"><a href="docs/screenshots/showcase-10-youtube-shortcuts.png"><img src="docs/screenshots/showcase-10-youtube-shortcuts.png" width="150" alt="Echter PoliticsFeed-Screenshot YouTube"></a><small>YouTube</small></td></tr></tbody></table>
 
-Die PNGs entstehen **mit echtem Chromium aus der laufenden PWA auf einem 390 × 844 px Smartphone-Viewport**, nicht als KI-Renderings. **Sie erscheinen erst nach grüner Browser-QA und erfolgreicher Veröffentlichung in `docs/screenshots` auf `main`.** Die früher generierten 10 Illustrationen sind Designstudien mit hypothetischen Daten und werden nicht als reale Screenshots ausgegeben.
+Die PNGs entstehen **mit echtem Chromium aus der laufenden PWA auf einem 390 × 844 px Smartphone-Viewport**, nicht als KI-Renderings. **Sie sind nach grüner Browser-QA und tatsächlicher Veröffentlichung in `docs/screenshots` auf `main` verfügbar.** Die früher generierten 10 Illustrationen sind Designstudien mit hypothetischen Daten und werden nicht als reale Screenshots ausgegeben.
 
 [Gestaltungs- und Screenshot-Methode](docs/SHOWCASE.md) · [Standort und Länderheader](docs/LOCATION-PRIVACY.md) · [Eigene Quellen](docs/USER-SOURCES.md) · [Übersetzungsstrategie](docs/TRANSLATION.md)
 
 
-## Android-Test-APK · v0.1.14-alpha
+## Android-Test-APK · v0.1.15-alpha
 
 Für die erste installierbare **Android-Debug-Vorschau** gibt es jetzt ein eigenständiges Android-Gradle-Projekt. Der Build verwendet die lokale PoliticsFeed-PWA samt aktuellen JSON- und Geo-Daten; die APK braucht **keinen Webserver und keine Android-INTERNET-Berechtigung**. Amtliche externe Quellen werden über den Systembrowser geöffnet. Der mitgelieferte Nachrichtenstand ist ein **fixer Snapshot zum Buildzeitpunkt**, kein kontinuierlich synchronisierter Newsfeed.
 
-**APK-404 erklärt:** Das GitHub-Repository ist privat. Für private Release-Assets benötigt man eine angemeldete **zugriffsberechtigte GitHub-Sitzung**; ein anonymer In-App-Browser liefert 404, obwohl der Build vorhanden ist. [Privater Release-Stand v0.1.14](https://github.com/chekento/politicsfeed/releases/tag/v0.1.14-alpha) · [GitHub Actions Build](https://github.com/chekento/politicsfeed/actions/runs/43100534556) · [Issue #28: getrennte APK-Auslieferung](https://github.com/chekento/politicsfeed/issues/28). Das private Quellcode-Repository bleibt ohne Freigabe privat. Die v0.1.15-Debug-APK entsteht erst nach erfolgreichem Build.
+**APK-404 erklärt:** Das GitHub-Repository ist privat. Für private Release-Assets benötigt man eine angemeldete **zugriffsberechtigte GitHub-Sitzung**; ein anonymer In-App-Browser liefert 404, obwohl der Build vorhanden ist. [Privater Release-Stand v0.1.15](https://github.com/chekento/politicsfeed/releases/tag/v0.1.15-alpha) · [Erfolgreicher Android-Build #43109903757](https://github.com/chekento/politicsfeed/actions/runs/43109903757) · [Issue #28: getrennte APK-Auslieferung](https://github.com/chekento/politicsfeed/issues/28). Das private Quellcode-Repository bleibt ohne Freigabe privat. Die v0.1.15-Debug-APK ist nach erfolgreichem Android-Main-Build als privates Release-Asset vorhanden, aber **nicht anonym zugänglich**.
 
-**Vorheriger Build bestätigt:** v0.1.14 wurde kompiliert und v2-signiert; Prüfsummen müssen für jede APK-Ausgabe aus dem jeweiligen tatsächlichen Release-Asset neu ermittelt werden. Kein Play-Store-Release, keine physische Samsung-Abnahme.
+**Aktueller Build bestätigt:** v0.1.15-alpha aus main ist v2-signiert, 4.157.348 Bytes groß (SHA-256 `ded8d62975dcab4a08948cf436a53e484c0302224e4ef20bdd2d9d71279eedd4`). Download nur für GitHub-Berechtigte; keine öffentliche Play-Store-Version und noch keine physische Samsung-Abnahme.
 
 [Android-Bauanleitung, Installationshinweise und bekannte Grenzen](android/README.md).
 
@@ -34,7 +34,7 @@ Für die erste installierbare **Android-Debug-Vorschau** gibt es jetzt ein eigen
 - Mobil optimierte Karten, Header, Navigation und Smartphone-Bottom-Dock; echte politische Quelldaten statt Konzept-Fantasiewerte.
 - Dezenter persönlicher Quellenmanager: bis zu 30 eigene HTTPS-Lesezeichen (noch kein automatisches RSS-Ingest), Katalogquellen ausblenden, Löschen nur mit Bestätigung oder Abbruch.
 - Sprachmenü: Basistexte in DE/EN/FR/ES; nicht deployter serverseitiger Google-Cloud-Translation-v3-Gateway mit strengem Rechte-/Einwilligungsfilter. **Keine vollautomatische Übersetzung in alle Sprachen oder von ungeprüften Artikeln versprochen.**
-- Zehn echte Browser-Screenshots als GitHub-Galerie nach grünem Main-Branch-Workflow.
+- Genau zehn echte, aktuelle Browser-Screenshots in der klickbaren GitHub-Galerie, nach dem sichtbarkeitsgeprüften Bottom-Dock-Hotfix erneut aufgenommen.
 
 ### v0.1.14-alpha – Weltweites Regierungs-Quellenregister und datierte amtliche Chronik
 
