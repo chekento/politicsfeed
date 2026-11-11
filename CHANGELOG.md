@@ -1,5 +1,36 @@
 # Changelog
 
+## v0.1.14-alpha — 2026-11-11
+
+**Private development preview – 24 officially sourced national government institution entrypoints, first five explicitly dated official government notices, and a usable interactive evidence explorer. This release does not establish global government/personnel completeness.**
+
+### Added – internationally sourced institution directory
+- Extended `data/governments.json` from five (DE, CA, AU, NZ, IE) to **24** distinct country-specific official national executive **source entrypoints**. New countries: AT, BE, CH, CZ, DK, ES, FI, FR, GB, IT, JP, NL, NO, PL, PT, SE, SI, SK, US (19 additional). All entries contain a primary governmental HTTPS URL, an original institution label, an institutional `role`, source-check date `2026-11-11`, evidence-kind classification, stable ID and scope caveat; selected document dates are preserved separately.
+- As a strict coverage metric, **24 / 195 countries have one documented official government entry**, while 171 still lack even that entry. Do not interpret this count as “24 complete governments”, “195 completed governmental systems”, “official political status” or “only 171 governments exist.”
+- Diverse governmental structures remain native-language country facts, not normalized to a fictional universal Western cabinet hierarchy; no individual politicians, party affiliations or government appointment intervals were silently derived.
+- Added responsive government research quick-switch buttons for all 24 sourced countries. Existing universal 195-country selector stays available with an honest missing-evidence message for unresearched states.
+
+### Added – explicitly dated official government-change notices
+- Introduced separate `data/government-events.json` with **five** reviewed, directly sourced changes/dated official notices: FR 2026-02-26 (government appointment notice); DK 2026-06-03 (government period began); SI 2026-06-04 (documented appointment of the 16th government); NO 2026-09-11 (government reshuffle); JP 2026-09-17 (cabinet reshuffle, source as-of 2026-11-02).
+- `governments.js` now validates official events and their date, allowed event class, unique identity, HTTPS primary source, checked date, bounded source scope, and matching already-reviewed **same-country institution ID**. Unknown or unsupported event types and date inconsistencies are rejected; chronological ordering is deterministic.
+- Government view now includes **interactive official timeline** with chronological cards, in-country crosslinks and original source URLs. A country with no listed notice receives an explicit **pilot coverage gap**, not a claim that it experienced no events.
+- Secondary external link to `CIA World Leaders` is labeled **US-government research aid only**: no CIA records are imported, no replacement of sovereign national sources, no automatic harmonization of foreign cabinet names.
+
+### UI, accessibility and technical verification
+- New adaptive government-country chip grid and dated cards with low-cost entrance animation, responsive single-column phone mode, keyboard focus and `prefers-reduced-motion` override. Buttons actually change the selected country; no fake live counters or geolocation.
+- Updated Node government-registry regression for 24 countries; added `tests/test_government_events.cjs` for event provenance, foreign-key country integrity, duplicate prevention, chronological order, impossible dates and unresearched-country empty state.
+- Extended genuine Chromium desktop and 390px smartphone smoke tests: 24 source quicklinks, five dated events, Swiss institution drill-down, French notice crosslink, and unresearched Andorra case. CI checks JSON parse of both government datasets; Visual QA triggers include the new event file.
+- Updated README, STATUS, ROADMAP, detailed sources and method docs. **GitHub PR checks must pass and PR must be merged before this is marked a completed accepted release.**
+
+### Explicit incomplete scope and release gates
+- **171** nation-specific government source entrypoints remain to research and verify. Source-entry coverage is not political completeness.
+- Existing **106 party-name candidates in only 5 countries**; no complete national/global party, officials/party officeholders, government coalition datasets, regional/municipal government histories, official election results or licensed live-event data are supplied by this version.
+- Five dated government notices are **five evidence-backed examples**, not all changes in those countries; no full article scraping or prediction, no claims of all current national governments.
+- National publisher/gov licenses, GDPR/AI compliance and public legal review, record correction/archive workflow, real Android device + screenreader and security release review remain open.
+
+---
+
+
 ## v0.1.13-alpha — 2026-11-11
 
 **Private development preview — first researched official government institutions plus transparent source-first newsroom filtering.**
