@@ -6,13 +6,13 @@
 
 ![PoliticsFeed App-Icon](assets/icon.svg)
 
-## <span>Android-Test-APK · v0.1.14-alpha</span>
+## Android-Test-APK · v0.1.14-alpha
 
 Für die erste installierbare **Android-Debug-Vorschau** gibt es jetzt ein eigenständiges Android-Gradle-Projekt. Der Build verwendet die lokale PoliticsFeed-PWA samt aktuellen JSON- und Geo-Daten; die APK braucht **keinen Webserver und keine Android-INTERNET-Berechtigung**. Amtliche externe Quellen werden über den Systembrowser geöffnet. Der mitgelieferte Nachrichtenstand ist ein **fixer Snapshot zum Buildzeitpunkt**, kein kontinuierlich synchronisierter Newsfeed.
 
-**APK-Download nach erfolgreichem Build:** [PoliticsFeed GitHub Android-Prerelease](https://github.com/chekento/politicsfeed/releases/tag/v0.1.14-alpha) · [Android-Build-Workflow](https://github.com/chekento/politicsfeed/actions/workflows/android-debug.yml).
+**[PoliticsFeed 0.1.14-alpha – APK direkt herunterladen](https://github.com/chekento/politicsfeed/releases/download/v0.1.14-alpha/PoliticsFeed-0.1.14-alpha-debug.apk)** · [GitHub-Release](https://github.com/chekento/politicsfeed/releases/tag/v0.1.14-alpha) · [erfolgreicher Android-Build](https://github.com/chekento/politicsfeed/actions/runs/43100534556) · [Samsung-Test-Checkliste](https://github.com/chekento/politicsfeed/issues/27).
 
-**Hinweis:** Der Release-Link wird erst funktionieren, sobald der GitHub-Build eine tatsächlich signierte Debug-APK erfolgreich erstellt und hochgeladen hat. Die Android-Preview ist ausdrücklich kein finaler Play-Store-Release und nicht auf einem realen Samsung-Gerät zertifiziert.
+**Bestätigt 11.11.2026:** Android Gradle-Build, APK-v2-Signaturprüfung, APK-Paketinhalt und GitHub-Prerelease sind erfolgreich. Debug-APK 1.574.706 Bytes, SHA-256 `56e86d3d4a84da6c30d0d693065a75745154a2b2c79586e15b270b7a1a3f2497`. Kein Play-Store-Release und noch keine physische Samsung-Abnahme.
 
 [Android-Bauanleitung, Installationshinweise und bekannte Grenzen](android/README.md).
 
