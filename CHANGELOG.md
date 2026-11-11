@@ -21,7 +21,7 @@
 - Added deterministic `tests/test_setup.cjs` and `tests/test_governments.cjs`, JS syntax/JSON validation, and explicit CI workflow steps.
 - Expanded genuine Chromium desktop/390px phone smoke tests for wizard steps, explicit storage consent, interactive tiles, news pagination and government unknown-coverage state.
 - Expanded visual QA path triggers to include `setup.js`, `governments.js` and `data/governments.json`.
-- Documentation updated in README, STATUS, ROADMAP, ADAPTIVE-SETUP and GOVERNMENTS. **Workflow CI results must be observed after PR creation before declaring acceptance.**
+- Documentation updated in README, STATUS, ROADMAP, ADAPTIVE-SETUP and GOVERNMENTS. **PR #23: GitHub Application Checks passed; genuine Chromium desktop and 390px smartphone visual QA passed, including adaptive setup and unknown government registry states, before squash merge to main on 2026-11-11.**
 
 ### Still open
 - **No verified government entity records were imported in this version.** Source harvesting, review workflow, temporal office-holder histories, political party/coalition and government-institution linking are major tasks.
