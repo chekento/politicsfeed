@@ -35,7 +35,38 @@
     const matches=(entities||[]).filter(x=>x.country_iso2===country);
     return {country,records:matches.length,verified:matches.filter(x=>x.status==="source_verified").length,historical:matches.filter(x=>x.status==="historical").length,uncovered:matches.length===0};
   }
-  const api=Object.freeze({valid,load,coverage});
+  const EVENT_TYPES=new Set(["government_formation","cabinet_reshuffle","appointment_notice"]);
+  function validEvent(event,entities,countries=[]){
+    if(!event||typeof event!=="object"||Array.isArray(event))return false;
+    const validCountry=Array.isArray(countries)?countries.includes(event.country_iso2):/^[A-Z]{2}$/.test(event.country_iso2||"");
+    const referenced=(entities||[]).some(e=>e.id===event.institution_id&&e.country_iso2===event.country_iso2);
+    return validCountry&&referenced
+      &&typeof event.id==="string"&&/^[a-z0-9][a-z0-9._-]{2,90}$/.test(event.id)
+      &&EVENT_TYPES.has(event.event_type)
+      &&typeof event.original_title==="string"&&event.original_title.trim().length>0&&event.original_title.length<=180
+      &&date(event.effective_on)&&date(event.source_checked_on)&&event.effective_on<=event.source_checked_on
+      &&event.source_kind==="official_government_notice"
+      &&safeUrl(event.source_url)
+      &&typeof event.scope_note==="string"&&event.scope_note.length>=20&&event.scope_note.length<=400;
+  }
+  function loadEvents(data,entities,countries=[]){
+    if(!data||data.schema!==1||data.countries_in_scope!==195||!Array.isArray(data.events))
+      return {valid:false,events:[],issues:["Invalid government event schema"]};
+    const found=[],seen=new Set(),issues=[];
+    for(const event of data.events){
+      if(!validEvent(event,entities,countries)||seen.has(event.id)){
+        issues.push("Invalid/duplicate government notice or unverified institution reference");
+        continue;
+      }
+      seen.add(event.id);found.push(event);
+    }
+    return {valid:!issues.length,events:found,issues};
+  }
+  function timeline(events,country=null){
+    return (events||[]).filter(e=>!country||e.country_iso2===country)
+      .slice().sort((a,b)=>b.effective_on.localeCompare(a.effective_on)||a.id.localeCompare(b.id));
+  }
+  const api=Object.freeze({valid,load,coverage,validEvent,loadEvents,timeline});
   if(typeof window!=="undefined")window.PoliticsGovernments=api;
   if(typeof module!=="undefined"&&module.exports)module.exports=api;
 })();
