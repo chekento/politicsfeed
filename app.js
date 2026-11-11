@@ -1,5 +1,5 @@
 "use strict";
-/* PoliticsFeed v0.1.10-alpha: no telemetry, remote scripts, AI output or direct publisher fetches. */
+/* PoliticsFeed v0.1.11-alpha: no telemetry, remote scripts, AI output or direct publisher fetches. */
 const ISO = "AD AE AF AG AL AM AO AR AT AU AZ BA BB BD BE BF BG BH BI BJ BN BO BR BS BT BW BY BZ CA CD CF CG CH CI CL CM CN CO CR CU CV CY CZ DE DJ DK DM DO DZ EC EE EG ER ES ET FI FJ FM FR GA GB GD GE GH GM GN GQ GR GT GW GY HN HR HT HU ID IE IL IN IQ IR IS IT JM JO JP KE KG KH KI KM KN KP KR KW KZ LA LB LC LI LK LR LS LT LU LV LY MA MC MD ME MG MH MK ML MM MN MR MT MU MV MW MX MY MZ NA NE NG NI NL NO NP NR NZ OM PA PE PG PH PK PL PS PT PW PY QA RO RS RU RW SA SB SC SD SE SG SI SK SL SM SN SO SR SS ST SV SY SZ TD TG TH TJ TL TM TN TO TR TT TV TZ UA UG US UY UZ VA VC VE VN VU WS YE ZA ZM ZW".split(" ");
 const REGIONS = [
   ["DE","Bundespolitik","Deutschland"],
@@ -34,6 +34,7 @@ const state={view:"news",country:"ALL",region:"DE",land:"Schleswig-Holstein",sea
 const view=document.getElementById("view");
 const nav=document.getElementById("nav");
 const sync=document.getElementById("sync");
+function enabledCountryFeeds(country){return catalog.sources.filter(s=>s.enabled&&s.country===country)}
 const sourceHealth=()=>({active:catalog.sources.filter(s=>s.enabled).length,ok:news.sources.filter(s=>s.state==="ok").length,failed:news.sources.filter(s=>["failed","blocked","rate_limited","invalid"].includes(s.state)).length,retried:news.sources.filter(s=>s.attempts===2).length});
 const storageKey="politicsfeed-v0.1-local-settings";
 try{
@@ -310,6 +311,10 @@ function countryBrief(){
     const c=E("div","country-brief-stat");append(c,E("span","",name),E("strong","",value));rows.append(c)
   }
   panel.append(rows);
+  if(state.country!=="ALL"&&!enabledCountryFeeds(state.country).length)
+    panel.append(E("p","country-no-feed warning","Für "+countryName(state.country)+" ist aktuell keine nationale RSS-Quelle aktiviert. Fehlende RSS-Titel sagen nichts über die politischen Aktivitäten oder Nachrichten dieses Landes aus."));
+  else if(state.country==="DE"&&state.region!=="DE"&&!direct.length)
+    panel.append(E("p","country-no-feed warning","Für die gewählte Unterregion ist aktuell keine direkt zugeordnete RSS-Quelle aktiviert. Nationale Titel belegen keine kommunale Nachrichtenabdeckung."));
   panel.append(info(state.country==="ALL"?"Globale Feeds sind nicht einzelnen Ländern zugeordnet; Quellenmix ist keine vollständige Länderverteilung.":"Nur direkt diesem Land/Region registrierte Quellen. Grenzüberschreitende Global-Feeds werden NICHT fälschlich als nationale Berichterstattung gezählt. Fehlen Daten, ist die Abdeckung unvollständig."));
   return panel;
 }
@@ -361,6 +366,10 @@ function newsCollectionHistory(){
   append(panel,E("div","eyebrow","HISTORIE · ERSTE ERFASSUNG VON RSS-LINKS"),
     E("h2","","Politik-News im Zeitverlauf"));
   panel.append(info("Anzahl unterschiedlicher RSS-Links, die PoliticsFeed an einem UTC-Tag erstmals beobachtet hat. Keine belegten politischen Ereignisse, keine Veröffentlichungsdaten, keine vollständige Weltberichterstattung. Gleiche Link-IDs werden über 180 Tage nicht erneut gezählt."));
+  if(state.country!=="ALL"&&!enabledCountryFeeds(state.country).length){
+    panel.append(E("p","news-history-unavailable warning","Für "+countryName(state.country)+" ist aktuell kein direkt national zugeordneter RSS-Feed aktiviert. Eine länderspezifische RSS-Beobachtungszeitreihe ist hier nicht verfügbar. Fehlende Datenerfassung ist NICHT gleichbedeutend mit null politischen Nachrichten. Globale RSS-Feeds werden nicht automatisch einzelnen Ländern zugeschrieben."));
+    return panel;
+  }
   const rows=Object.entries(newsHistory.days||{}).sort((a,b)=>a[0].localeCompare(b[0])).slice(-14);
   if(!rows.length){
     panel.append(E("p","empty","Noch keine historischen News-Daten gemessen. Der erste neue RSS-Lauf legt den ersten Datentag an; es werden keine Werte rückdatiert."));
@@ -392,7 +401,7 @@ function newsCollectionHistory(){
   tbl.append(tbody);details.append(tbl);panel.append(details);
   panel.append(E("p","news-history-disclaimer",
     "Aktueller Filter: "+(state.country==="ALL"?"alle registrierten Quellländer":countryName(state.country))+
-    ". Die Ländereinteilung beschreibt den registrierten Quellenbereich, NICHT den Ereignisort. Region-, Themen- und persönliche Prioritätsfilter wirken nicht auf die gespeicherte Zeitreihe. Erfasst seit: "+(newsHistory.first_observed_date||"unbekannt")+"."));
+    ". Die Ländereinteilung beschreibt den registrierten Quellenbereich, NICHT den Ereignisort. Region-, Themen- und persönliche Prioritätsfilter wirken nicht auf die gespeicherte Zeitreihe. Null neue Link-IDs bedeuten weder null politische Ereignisse noch, dass alle Quellen erreichbar waren. Erfasst seit: "+(newsHistory.first_observed_date||"unbekannt")+"."));
   return panel;
 }
 
@@ -418,6 +427,8 @@ function world(){
   const wm=E("section","geo-host");view.append(wm);
   if(window.PoliticsMaps)window.PoliticsMaps.mount(wm,{mode:"world",codes:ISO,selected:state.country,onSelect:code=>{state.country=code;state.region="DE";persist();changeView("news")}});
   const p=E("div","panel");append(p,E("h3","","Land auswählen"),info("Wähle ein Land für Nachrichtenfilter und externe Quellenrecherche. Nachrichten werden einem Land nur zugeordnet, wenn die registrierte Quelle dies ausdrücklich definiert."));
+  const connected=ISO.filter(code=>enabledCountryFeeds(code).length>0);
+  p.append(E("p","country-source-summary",connected.length+" von "+ISO.length+" Staaten haben aktuell mindestens einen aktivierten, direkt national zugeordneten RSS-Feed. Überregionale und globale Feeds sind keine nationalen Länderfeeds. Fehlende Quellen bedeuten NICHT fehlende politische Nachrichten."));
   const form=E("form","toolbar");const inp=E("input","search-field");inp.type="search";inp.placeholder="Staat suchen …";inp.value=state.worldSearch;
   inp.setAttribute("aria-label","Land im Katalog suchen");
   form.addEventListener("submit",e=>{e.preventDefault();state.worldSearch=inp.value.trim();render()});
@@ -427,7 +438,7 @@ function world(){
   if(!state.countryWatch.length)chips.append(info("Noch keine Länder vorgemerkt."));focused.append(chips);view.append(focused);
   const list=E("div","country-list");
   const countryCodes=ISO.filter(c=>countryName(c).toLocaleLowerCase("de").includes(state.worldSearch.toLocaleLowerCase("de"))).sort((a,b)=>countryName(a).localeCompare(countryName(b),"de"));
-  for(const code of countryCodes){const box=E("div","country-option");const b=B(countryName(code),()=>{state.country=code;state.region="DE";persist();changeView("news")},"country-button");if(state.country===code)b.classList.add("chosen");const star=B(state.countryWatch.includes(code)?"★":"☆",()=>{if(state.countryWatch.includes(code))state.countryWatch=state.countryWatch.filter(v=>v!==code);else state.countryWatch.push(code);persist();render()},"country-star");star.setAttribute("aria-label",(state.countryWatch.includes(code)?"Land aus Fokus entfernen: ":"Land zum Fokus hinzufügen: ")+countryName(code));append(box,b,star);list.append(box)}
+  for(const code of countryCodes){const box=E("div","country-option");const b=B(countryName(code),()=>{state.country=code;state.region="DE";persist();changeView("news")},"country-button");if(state.country===code)b.classList.add("chosen");const star=B(state.countryWatch.includes(code)?"★":"☆",()=>{if(state.countryWatch.includes(code))state.countryWatch=state.countryWatch.filter(v=>v!==code);else state.countryWatch.push(code);persist();render()},"country-star");star.setAttribute("aria-label",(state.countryWatch.includes(code)?"Land aus Fokus entfernen: ":"Land zum Fokus hinzufügen: ")+countryName(code));const feedCount=enabledCountryFeeds(code).length;const coverage=E("span","country-coverage "+(feedCount?"available":"missing"),feedCount?feedCount+" aktivierte nationale RSS-Feeds":"Keine nationale RSS-Quelle");append(box,b,star,coverage);list.append(box)}
   p.append(list);view.append(p);
   view.append(headline("Unabhängig recherchieren","Externe Suchanfragen nur nach Klick"));
   view.append(createResearch(state.country==="ALL"?"internationale Wahlen Parteien Politik":countryName(state.country)+" Wahl Parteien Parlament"));
