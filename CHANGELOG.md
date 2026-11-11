@@ -5,11 +5,11 @@
 - Real 390×844 phone screenshots revealed an inherited pre-redesign `@media(max-width:820px)` sidebar rule (`width:270px;transform:translateX(-105%)`) that made the new mobile five-tab bottom dock **invisible** when the menu was closed, while old hamburger navigation still passed.
 - Fixed the mobile override with explicit `width:100%`, `transform:none` and `transition:none`, keeping the modal expanded-menu behavior on demand.
 - Added browser-level phone viewport geometry assertions: horizontal onscreen position, near-full phone width, viewport-bottom anchoring and all five navigation buttons visible. This prevents a repeat of a cosmetically successful but unusable mobile gallery screenshot.
-- The ten true phone gallery captures and Android APK must be regenerated after the fix. No fake concept previews are substituted.
+- **Regeneration confirmed:** main Visual QA [#43109903671](https://github.com/chekento/politicsfeed/actions/runs/43109903671) passed its real Chromium screenshot job and automatic gallery publication. All ten 390×844 real screenshots are now committed under `docs/screenshots/`, with visibly restored bottom dock. Main Android workflow [#43109903757](https://github.com/chekento/politicsfeed/actions/runs/43109903757) built, v2-signed and published the corrected private alpha APK (4,157,348 bytes; SHA-256 `ded8d62975dcab4a08948cf436a53e484c0302224e4ef20bdd2d9d71279eedd4`). For users without GitHub access, a separately authorized private file handoff is needed; repo remains private.
 
 ## v0.1.15-alpha — 2026-11-11
 
-**Development preview · pending final workflow acceptance.** Implements the user-selected visual identity as real HTML/CSS/JS, neutral global location startup, strictly opt-in location, personal source-bookmark management and secure translation architecture. The 10 earlier image-generated screens were **concept art**, not production screenshots or source-backed statistics.
+**Verified private engineering alpha (2026-11-11).** PR #30 merged after passing all three workflows; mobile navbar hotfix PR #31 also passed Application, real Chromium and Android APK tests before merging. Implements the user-selected visual identity as real HTML/CSS/JS, neutral global location startup, strictly opt-in location, personal source-bookmark management and secure translation architecture. The 10 earlier image-generated screens were **concept art**, not production screenshots or source-backed statistics.
 
 ### New UI / country-aware visual identity
 - Changed initial view to the interactive six-card political dashboard and removed any implied personal residence or Ahrensburg map pin. Existing Schleswig-Holstein → Stormarn → Ahrensburg path remains explicitly labelled an example/pilot, never a default user location.
