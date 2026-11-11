@@ -25,6 +25,9 @@ manifest = (ROOT / "android/src/main/AndroidManifest.xml").read_text()
 activity = (ROOT / "android/src/main/java/cloud/kosch/politicsfeed/MainActivity.java").read_text()
 assert 'android.permission.INTERNET' not in manifest
 assert 'android.permission.ACCESS_FINE_LOCATION' not in manifest
+assert 'android.permission.ACCESS_COARSE_LOCATION' in manifest
+assert 'onGeolocationPermissionsShowPrompt' in activity
+assert 'requestPermissions(new String[]{Manifest.permission.ACCESS_COARSE_LOCATION}' in activity
 assert 'android:allowBackup="false"' in manifest
 assert 'WebViewAssetLoader' in activity
 assert 'WebView.setWebContentsDebuggingEnabled' in activity
