@@ -26,6 +26,16 @@ try:
             assert "Ahrensburg" not in page.locator("#civic-country-label").inner_text()
             assert page.locator(".location-card").count()==1
             if device=="phone":
+                # A previous 820px sidebar slide-out transform must NEVER hide the new bottom dock.
+                sidebar=page.locator(".sidebar")
+                bounds=sidebar.bounding_box()
+                assert bounds is not None,"Mobile five-tab dock does not render"
+                assert 0 <= bounds["x"] <= 2,"Bottom dock was pushed off the left viewport: "+str(bounds)
+                assert bounds["width"] >= 388,"Mobile bottom dock must span the phone: "+str(bounds)
+                assert bounds["y"] >= 700 and bounds["y"] + bounds["height"] <= 845,"Dock must be anchored to viewport bottom: "+str(bounds)
+                for tab in ["dashboard","news","world","governments","settings"]:
+                    assert sidebar.locator('button[data-view="'+tab+'"]').is_visible(),"Mobile dock tab missing: "+tab
+            if device=="phone":
                 page.locator("#menu").click()
             page.locator('button[data-view="news"]').click()
             page.locator(".articles").wait_for(timeout=15000)
