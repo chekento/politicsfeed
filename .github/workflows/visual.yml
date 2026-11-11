@@ -21,6 +21,26 @@ on:
       - "data/geo/**"
       - "tests/smoke_ui.py"
       - ".github/workflows/visual.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "index.html"
+      - "app.js"
+      - "charts.js"
+      - "parties.js"
+      - "media.js"
+      - "youtube-shortcuts.js"
+      - "data/wikipedia-links.json"
+      - "data/wiki-link-health.json"
+      - "config/party-registers.json"
+      - "config/media-search.json"
+      - "data/parties.json"
+      - "data/party-coverage.json"
+      - "maps.js"
+      - "styles.css"
+      - "data/geo/**"
+      - "tests/smoke_ui.py"
+      - ".github/workflows/visual.yml"
 permissions:
   contents: read
 jobs:
