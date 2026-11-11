@@ -54,8 +54,8 @@
          p.addEventListener("mouseenter",()=>{status.textContent=mapLabel});count++}
        svg.append(p);
      }
-     if(de){const [x,y]=proj(10.24,53.68,true);const pin=el("g",{class:"geo-marker"});
-       pin.append(el("circle",{cx:x,cy:y,r:5}));pin.append(el("circle",{cx:x,cy:y,r:13,class:"geo-marker-halo"}));pin.append(el("text",{x:x+12,y:y-9},"Ahrensburg (ca.)"));svg.append(pin)}
+     // Do not mark Ahrensburg (or any other city) as a default "current location".
+     // A future municipal geometry layer must resolve consented user locations to verified coordinates.
      scroller.append(svg);status.textContent=String(count)+(de?" Bundesländer":" Länder-/Gebietsflächen")+" auswählbar";
    }catch(err){status.textContent="Karte nicht verfügbar";scroller.append(div("empty","Lokale GeoJSON-Datei konnte nicht geladen werden. Die Gebietslisten bleiben verfügbar."));console.warn("Map load:",err)}
  }
