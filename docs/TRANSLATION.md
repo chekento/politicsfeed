@@ -1,0 +1,15 @@
+# PoliticsFeed · Weltweite Lokalisierung und erlaubte Nachrichten-Übersetzung
+
+Stand v0.1.15-alpha (2026-11-11): **kein Google-Cloud-Übersetzungsdienst ist produktiv verbunden**. Es existiert ein lokaler UI-Sprachwähler für die Navigation in Deutsch, Englisch, Französisch und Spanisch, der explizit **nicht** als vollständige Seitenübersetzung bezeichnet wird. Die übrigen Inhaltsmodule sind vorerst überwiegend deutsch.
+
+## Geplante Google Cloud Translation v3 Architektur
+
+1. Eigene App-Oberflächentexte bekommen stabile `i18n`-Schlüssel. Die vollständigen lokal geprüften Referenztexte liegen in Deutsch/Englisch vor; weitere Sprachen werden bei einem autorisierten **Build-/Lokalisierungsschritt** maschinell übersetzt, von einem Editor prüfbar versioniert und als Offline-JSON ausgeliefert. Keine massenhafte clientseitige Seiten-Nachübersetzung ohne Quellkontext.
+2. Aktuelle Zielsprachen werden über den offiziellen `getSupportedLanguages`-Endpunkt **dynamisch** geprüft. „Jede Sprache der Welt“ kann nicht versprochen werden: Der Provider deckt viele Sprachen ab, nicht notwendigerweise jede gesprochene Sprache oder jede Sprachvariante. RTL-, UI-Platz-, Schriftsatz- und Gebietsformat-Tests sind Pflicht.
+3. Der separate nicht deployte Code `services/google_translation.py` verwendet serverseitige Google-Cloud-Authentifizierung (Application Default Credentials / Service Account), `projects.translateText`, HTTP-Autorisierung und `text/plain`; **keine API-Schlüssel in der PWA oder APK**. Ohne freigeschaltetes Backend gibt es keinen Übersetzungs-Request und keine Nutzungskosten.
+4. Ein künftiger Backend-Endpunkt benötigt Benutzer-Authentifizierung, Herkunftsprüfung, Rate Limits, Budget/Quotas, DPA/DSGVO-Prüfung und Fehler-/Auditprotokoll ohne unnötige Inhaltsretention. Das ist derzeit offen.
+5. **Urheberrecht:** Fremde Nachrichtentexte werden nur übersetzt, wenn eine geprüfte serverseitige Quelle-/Rechte-Registry `licensed`, `explicit_permission` oder `public_domain` ausweist. Dass ein Text als RSS-Titel öffentlich lesbar ist, erlaubt nicht pauschal die Übersetzung, Vervielfältigung oder Veröffentlichung vollständiger Artikel. Auch amtliche Quellen sind abhängig von ihrer konkreten Nutzungsregel gesondert zu prüfen.
+6. Fremde RSS-Artikel werden grundsätzlich **nicht volltextgescrapt**. Übersetzte lizenzierte Ausschnitte müssen als **maschinelle Übersetzung** ausgewiesen werden, zusammen mit Originaltext, Original-URL, Publisher und Version/Zeitstand.
+7. In der Rechteprüfung gilt **Fail-Closed**: Kein Nutzerklick allein kann unbekannte Dritttexte freigeben. `translation.js` und der serverseitige Gateway verlangen expliziten Übersetzungswunsch, erlaubten Inhaltstyp und bereits **serverseitig überprüfte** Rechte. Ungeprüfte Titel und Volltexte werden abgewiesen.
+
+Offizielle Dokumentation: [Google Cloud Translation API v3](https://docs.cloud.google.com/translate/docs/reference/rest) und [unterstützte Sprachen](https://cloud.google.com/translate/docs/languages). Offener Ausbau: [Issue #29](https://github.com/chekento/politicsfeed/issues/29).
