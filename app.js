@@ -799,8 +799,8 @@ function world(){
   view.append(createResearch(state.country==="ALL"?"internationale Wahlen Parteien Politik":countryName(state.country)+" Wahl Parteien Parlament"));
 }
 function germany(){
-  view.append(hero("GERMANY · HYPERLOCAL PILOT","Von Berlin bis vor die Haustür","Das Datenmodell trennt Bundesländer, Kreise, Gemeinden und Wahlbezirke. Der erste Gebietspfad führt nach Schleswig-Holstein, Stormarn und Ahrensburg. Nicht verfügbare kommunale Live-Daten werden ausdrücklich als solche ausgewiesen."));
-  const stats=E("div","stats");append(stats,stat("Bundesländer","16","Alle auswählbar"),stat("Pilotregion","Schleswig-Holstein","Offizielle Quellen + RSS"),stat("Kreis","Stormarn","Behördenverknüpfung"),stat("Gemeinde","Ahrensburg","Lokale Gremien-Recherche"));view.append(stats);
+  view.append(hero("GERMANY · HYPERLOCAL PILOT","Von Berlin bis vor die Haustür","Wähle dein Bundesland selbst aus. Schleswig-Holstein / Stormarn / Ahrensburg dienen lediglich als separat markierter Pilotfall, nicht als vorausgewählter Wohnort. Andere Bundesländer bleiben wählbar, ihre kommunalen Daten jedoch noch unvollständig."));
+  const stats=E("div","stats");append(stats,stat("Bundesländer","16","Alle auswählbar"),stat("Ausgewähltes Land",state.land||"Nicht gewählt","Erst nach eigener Auswahl"),stat("Gebietstiefe",state.region==="DE"?"Deutschland":REGIONS.find(r=>r[0]===state.region)?.[1]||state.region,"Regionaldaten noch Pilot"),stat("Beispielpfad","SH / Stormarn","Ahrensburg nur Demonstrationsfall"));view.append(stats);
   const gm=E("section","geo-host");view.append(gm);
   if(window.PoliticsMaps){
     const mentionCounts={};
@@ -814,7 +814,7 @@ function germany(){
     window.PoliticsMaps.mount(gm,{mode:"germany",selected:state.land,mentionCounts,onSelect:land=>{if(STATES.includes(land)){state.land=land;persist();render()}}});
   }
   const split=E("div","split");const left=E("div","panel");append(left,E("h3","","Gebietstiefe"),info("Bundesland auswählen (v0.1 unterstützt den Datenpfad Schleswig-Holstein, alle weiteren Bundesländer folgen)."));
-  const select=E("select","field");select.setAttribute("aria-label","Bundesland");for(const name of STATES)select.append(new Option(name,name));select.value=state.land;select.addEventListener("change",()=>{state.land=select.value;persist();render()});left.append(select);
+  const select=E("select","field");select.setAttribute("aria-label","Bundesland");select.append(new Option("Bundesland selbst auswählen",""));for(const name of STATES)select.append(new Option(name,name));select.value=state.land;select.addEventListener("change",()=>{state.land=select.value;persist();render()});left.append(select);
   if(state.land==="Schleswig-Holstein"){
     for(let i=0;i<REGIONS.length;i++){const [value,label,detail]=REGIONS[i];const line=E("div","step");append(line,E("span","index",String(i+1)),append(E("div"),E("strong","",label),E("small","",detail)));left.append(line)}
     const actions=E("div","links");for(const [code,label] of REGIONS)actions.append(B(label,()=>{state.country="DE";state.region=code;persist();changeView("news")},"btn small"));left.append(actions)
