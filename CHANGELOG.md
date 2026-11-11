@@ -21,6 +21,7 @@
 - Updated Node government-registry regression for 24 countries; added `tests/test_government_events.cjs` for event provenance, foreign-key country integrity, duplicate prevention, chronological order, impossible dates and unresearched-country empty state.
 - Extended genuine Chromium desktop and 390px smartphone smoke tests: 24 source quicklinks, five dated events, Swiss institution drill-down, French notice crosslink, and unresearched Andorra case. CI checks JSON parse of both government datasets; Visual QA triggers include the new event file.
 - Updated README, STATUS, ROADMAP, detailed sources and method docs. **GitHub PR checks must pass and PR must be merged before this is marked a completed accepted release.**
+- **CI environment repair:** GitHub Actions `ubuntu-latest` migrated to Ubuntu 26.04 during November 2026, where the pinned Playwright 1.56.0 Chromium installer fails before testing. Visual QA runner explicitly pinned to `ubuntu-24.04` to restore the supported browser QA environment. The initial Visual QA failure was infrastructure compatibility, not an app assertion failure; repeat run is required.
 
 ### Explicit incomplete scope and release gates
 - **171** nation-specific government source entrypoints remain to research and verify. Source-entry coverage is not political completeness.
