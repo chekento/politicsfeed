@@ -21,6 +21,16 @@ This is a feature-delivery estimate (not factual coverage, test coverage, legal 
 
 Weighted estimate = sum(weight × delivery estimate) / 100, rounded; scores are planning judgements and will be re-evaluated as acceptance tests are implemented.
 
+## Geplant: v0.1.12-alpha — Aktives, interaktives und animiertes Politik-Dashboard ([Issue #20](https://github.com/chekento/politicsfeed/issues/20))
+- [ ] Konsistentes hochwertiges Dark-UI mit neuer Dashboard-Informationsarchitektur und modularen Datenkarten für Newsroom, Länder, Wahlen, Quellen, Parteien und Historie
+- [ ] Interaktive Welt- und Deutschlandkarten: Fokus-/Hover-/Touch-Feedback, Zoom/Pan, Land-Drill-down, klare Quellen- und Datenverfügbarkeitsanzeigen
+- [ ] Animierte Diagramme, sauberer Zeitachsenwechsel, Tooltips und Filtertransitions ausschließlich auf tatsächlichen quellenbelegten Werten
+- [ ] Aktive Dashboard-Kacheln, Drill-down-Navigation, Schnellfilter und optionale benutzerdefinierte Widget-Anordnung; keine verdeckte politische Nutzerprofilbildung
+- [ ] Hochwertiges Motion-System mit dezenten Microinteractions, optionaler Tiefe, echten Lade-/Refreshzuständen, Verzicht auf fingierte Live-Werte
+- [ ] Mobile First, Touch, Keyboard-/Screenreader-Bedienung, Kontrast und `prefers-reduced-motion`; flüssige Darstellung ohne dauerhaft laufende Animationen
+- [ ] UI-/Performance-Regressionstests im echten Desktop-/Smartphone-Chromium und zusätzlich reale Android-Abnahme
+- [ ] Jede abgeschlossene Teilfunktion in `docs/STATUS.md` abhaken; bei Veröffentlichung von v0.1.12 vollständige, detaillierte Versionsnotizen in `CHANGELOG.md` mit Fixes, Änderungen, Tests und bekannten Grenzen
+
 ## v0.1.11-alpha — Quellennachweis je Land und Historien-Verfügbarkeit
 - [x] Nationale RSS-Quellenabdeckung strikt über aktivierte, ausdrücklich zugeordnete Quellen messen; globale Quellen nicht künstlich einzelnen Staaten zurechnen
 - [x] Im Weltatlas Quellenzahlen oder fehlende Abdeckung für alle 195 Staaten sichtbar machen, mit Ländergesamtmaß
