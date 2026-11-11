@@ -1055,12 +1055,14 @@
         "4cad02f487331e7f4dbeebf6",
         "2b2c7645ca9322573782ba19",
         "b8b6c30c6c7bae250c51c1fd",
-        "a3c8363cb226a9f5e7daf6c8"
+        "a3c8363cb226a9f5e7daf6c8",
+        "ed2ffd43443358ebb9e8f738",
+        "88e041e502dd2ca73013826d"
       ],
-      "collector_runs": 7,
-      "media_titles": 153,
+      "collector_runs": 8,
+      "media_titles": 155,
       "new_titles_by_country": {
-        "DE": 168,
+        "DE": 170,
         "GLOBAL": 15
       },
       "new_titles_by_source": {
@@ -1077,12 +1079,12 @@
         "ts-sh": 13,
         "ts-state-bb": 6,
         "ts-state-be": 3,
-        "ts-state-bw": 8,
+        "ts-state-bw": 9,
         "ts-state-hb": 1,
         "ts-state-he": 7,
         "ts-state-hh": 6,
         "ts-state-mv": 14,
-        "ts-state-ni": 22,
+        "ts-state-ni": 23,
         "ts-state-nw": 32,
         "ts-state-rp": 9,
         "ts-state-sl": 7,
@@ -1097,17 +1099,17 @@
         "local": 1,
         "parliament": 2
       },
-      "observed_new_titles": 183,
+      "observed_new_titles": 185,
       "official_titles": 30,
       "without_publication_date": 2
     }
   },
   "dedup_window_days": 180,
   "first_observed_date": "2026-11-10",
-  "last_run_new_titles": 3,
+  "last_run_new_titles": 2,
   "last_run_stale_skipped": 0,
   "notice": "Counts distinct new RSS URL hashes FIRST OBSERVED BY THIS COLLECTOR on each UTC date, not real-world event dates, election results, topic popularity, readers or total news output. Reappearing links after dedup window may be re-counted. Older days have aggregates but no individual URL hashes. Incomplete global RSS coverage.",
-  "observed_unique_title_count_in_retained_period": 997,
+  "observed_unique_title_count_in_retained_period": 999,
   "schema": 1,
-  "updated_at": "2026-11-11T12:15:21.843368Z"
+  "updated_at": "2026-11-11T12:32:33.057876Z"
 }
