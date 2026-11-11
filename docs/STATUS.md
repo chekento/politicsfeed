@@ -27,7 +27,7 @@ Weighted estimate = sum(weight × delivery estimate) / 100, rounded; scores are 
 - [x] Nachladen aller aktuell passenden RSS-Titel in gewählten Schritten; nicht mehr endgültig bei 100 abschneiden
 - [x] Neu: Quellen-/Historienpflicht für künftige weltweite Regierungs-Entitäten, aktueller leerer Bestand als **nicht recherchiert**, nicht als „keine Regierung“ darstellen; 195 Länderauswahl im Regierungsmodul
 - [x] Node-Schema-/Einrichtungsregressionen, Playwright-Desktop-/Smartphone-Assertions und CI-Trigger für neue Dateien hinzugefügt
-- [ ] GitHub CI für v0.1.12 PR ausführen und erfolgreich bestätigen; ggf. Fehler reparieren
+- [x] PR #23: Application Checks, neue Governance-/Setup-Node-Tests und echte Chromium-Desktop-/Smartphone-Browser-QA erfolgreich; Squash-Merge nach `main` am 2026-11-11
 - [ ] Nationale/regional-kommunale Regierungs-, Amts- und Ministerienbesetzungen aus geprüften Primärquellen importieren, inkl. Gültigkeit und Korrekturen ([Issue #21](https://github.com/chekento/politicsfeed/issues/21))
 - [ ] Partei- und Parteienstatus-Register weltweit sowie Verknüpfung Parteien–Regierungen–Parlament–Kabinett über belegte Datensatz-IDs ([Issue #11](https://github.com/chekento/politicsfeed/issues/11))
 - [ ] Ausbau für hyperdetaillierte Region-News mit quellengeprüften Geocodes, amtlichen Dokumenten, Mehrsprachigkeit und modularen individuellen Profilen ([Issue #22](https://github.com/chekento/politicsfeed/issues/22))
