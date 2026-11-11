@@ -1,4 +1,4 @@
-# PoliticsFeed – Langfristige News-Historie (v0.1.10-alpha)
+# PoliticsFeed – Langfristige News-Historie (v0.1.11-alpha)
 
 ## Zweck
 Die RSS-Datenpipeline erfasst bislang einen aktuellen Nachrichtensnapshot. Ein langfristiger Betrieb benötigt zusätzlich eine **revisionsfähige, nachvollziehbare Zeitreihe** und die Unterscheidung zwischen bereits gesehenen und neu erfassten Links. Diese Version ergänzt einen ersten **täglich aggregierten, quellenbezogenen Titel-Eingangsverlauf**. Sie behauptet ausdrücklich **keine historischen Ereigniszahlen oder weltweite Vollständigkeit**.
@@ -14,6 +14,10 @@ Datei `data/news-history.json`; Generator `scripts/news_history.py`; integriert 
 - Bereits im Snapshot mit `stale=true` gekennzeichnete ältere Titel zählen **nicht als neu beobachtet**. Die übrigen Feeds werden bei Ausfall einer Quelle unabhängig weiter verarbeitet.
 - Die Liste der täglichen Erfassungen ist eine technische Beobachtung des tatsächlich verfügbaren Quellenuniversums. Wenige registrierte Quellen für ein Land bedeuten keine Aussagen über die tatsächliche Nachrichtenzahl im Land.
 - Titel-Themen sind exakte, offengelegte Wort-/Phrasenvergleiche (Wahlen, Parlamente, Haushalt/Wirtschaft, Klima/Energie, Kommunales und KI/Arbeitsmarkt), keine semantisch geprüften Ereignisse oder gesellschaftlichen Trends.
+
+## Verbesserung v0.1.11 – Länder ohne direkte Quellen
+
+Der Weltatlas zählt nur **aktivierte, direkt dem jeweiligen Staat zugeordnete RSS-Feeds**; überregionale GLOBAL-Feeds gelten nicht als länderspezifische Erfassung. Für ein Land ohne aktive nationale RSS-Quelle erscheint eine **„Zeitreihe nicht verfügbar“**-Meldung statt historischer Nullbalken. Ein solches Land kann selbstverständlich Nachrichten, Medien und politische Aktivitäten besitzen, die der aktuelle Sammler nicht erfasst. Auch bei aktivierter Quelle bedeutet null neue RSS-Link-IDs **nicht** null politische Ereignisse und beweist keine Erreichbarkeit jedes Feeds. Bereits erfasste historische Daten bleiben unverändert.
 
 ## App-Darstellung
 Im **Newsroom unter den aktuellen Nachrichtendiagrammen** erscheint `Politik-News im Zeitverlauf`, eine bis zu 14 erfasste UTC-Tage umfassende Balkengrafik mit aufklappbarer Datentabelle. Ein vorhandener Länderfilter wirkt auf das registrierte **Quellenland**, nicht auf den tatsächlichen Ort eines Ereignisses. Die Einstellung „Meine Priorität“ und die regionalen Filter beeinflussen diesen Verlauf ausdrücklich nicht. Für fehlende Tage, Monate oder Länder werden keine erfundenen Nullzahlen rückwirkend ergänzt.
