@@ -6,6 +6,16 @@ on:
     branches: [main]
     paths:
       - "android/**"
+      - "index.html"
+      - "app.js"
+      - "maps.js"
+      - "styles.css"
+      - "location.js"
+      - "user-sources.js"
+      - "translation.js"
+      - "assets/header-*.svg"
+      - "services/**"
+      - "tests/test_google_translation.py"
       - "settings.gradle"
       - "gradle.properties"
       - "scripts/package_android_assets.py"
@@ -15,6 +25,16 @@ on:
     branches: [main]
     paths:
       - "android/**"
+      - "index.html"
+      - "app.js"
+      - "maps.js"
+      - "styles.css"
+      - "location.js"
+      - "user-sources.js"
+      - "translation.js"
+      - "assets/header-*.svg"
+      - "services/**"
+      - "tests/test_google_translation.py"
       - "settings.gradle"
       - "gradle.properties"
       - "scripts/package_android_assets.py"
