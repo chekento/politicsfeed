@@ -3,9 +3,90 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **536**
+Anzahl dokumentierter Commits: **542**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-11T22:08:41+01:00 · `aa56513bffeb`
+
+**Commit:** feat(android): installable offline PoliticsFeed 0.1.14 alpha debug APK and prerelease pipeline
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/aa56513bffeb138956c3ebe1826d159a13e30806)
+
+| Änderung | Pfad |
+|:--|:--|
+| A | `.github/workflows/android-debug.yml` |
+| M | `.github/workflows/ci.yml` |
+| A | `.gitignore` |
+| M | `CHANGELOG.md` |
+| M | `README.md` |
+| M | `docs/ROADMAP.md` |
+| M | `docs/STATUS.md` |
+
+## 2026-11-11T20:59:21Z · `05aba25969e2`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/05aba25969e27cf0bf19f50a30288a284f8496cd)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news-history.json` |
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-11T20:58:18Z · `2fa0a88c2fdd`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/2fa0a88c2fdd9233be70c13d881869d6a6bdb663)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news-history.json` |
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-11T21:57:46+01:00 · `7b64306d0b6e`
+
+**Commit:** android(preview): deterministic PWA asset packer and offline APK regression — tests/test_android_packaging.py
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/7b64306d0b6ece814f19387f47862be06bf68815)
+
+| Änderung | Pfad |
+|:--|:--|
+| A | `android/README.md` |
+| A | `android/RELEASE-NOTES.md` |
+| A | `android/build.gradle` |
+| A | `android/src/main/AndroidManifest.xml` |
+| A | `android/src/main/java/cloud/kosch/politicsfeed/MainActivity.java` |
+| A | `android/src/main/res/drawable/ic_politicsfeed.xml` |
+| A | `gradle.properties` |
+| A | `scripts/package_android_assets.py` |
+| A | `settings.gradle` |
+| A | `tests/test_android_packaging.py` |
+
+## 2026-11-11T19:27:21Z · `47402443538f`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/47402443538fc52906ce814cc66b090170807fa2)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news-history.json` |
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-11T19:27:19Z · `ec6bc5685550`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/ec6bc5685550e0f6df653e7249e4a1d55ea97815)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-11T19:27:10Z · `fd947807f31b`
 
