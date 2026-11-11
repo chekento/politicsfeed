@@ -21,6 +21,14 @@ This is a feature-delivery estimate (not factual coverage, test coverage, legal 
 
 Weighted estimate = sum(weight × delivery estimate) / 100, rounded; scores are planning judgements and will be re-evaluated as acceptance tests are implemented.
 
+## v0.1.15-alpha · Test-/Release-Nachweis 2026-11-11
+- [x] **GitHub PR #30 und Hotfix #31** in `main` integriert; vollständige Application-Checks, Android-Komplettbuild und echte Desktop-/Smartphone-Screenshot-Tests nach CSS-Fix erfolgreich
+- [x] Ursache des Mobile-Navbar-Bugs (aus altem @media≤820: `translateX(-105%)` + 270px) beseitigt; echter Chromium-Bounding-Box-Test prüft fünf sichtbare Tabs am unteren Rand
+- [x] Erneute `main`-Visual-QA samt automatisch gespeicherten 10 Bildern: [Run #43109903671](https://github.com/chekento/politicsfeed/actions/runs/43109903671) – beide Jobs grün
+- [x] Tatsächliche Main-Debug-APK: [Run #43109903757](https://github.com/chekento/politicsfeed/actions/runs/43109903757) erfolgreich; private Release-`v0.1.15-alpha`-APK v2-signiert, 4.157.348 Bytes, SHA-256 `ded8d62975dcab4a08948cf436a53e484c0302224e4ef20bdd2d9d71279eedd4`
+- [ ] **Vor einem für alle anonym zugänglichen APK-Download:** separaten öffentlichen Downloadbereich mit Eigentümerfreigabe aufsetzen; derzeit **private** GitHub-Release-URLs liefern extern 404 ([Issue #28](https://github.com/chekento/politicsfeed/issues/28)). Diese Chat-Sitzung kann eine authentifizierte APK-Kopie als separaten Datei-Anhang bereitstellen.
+- [ ] Prüfen, ob dokumentierte Screenshot-PNGs aus dem Android-Offline-Bundle ausgeschlossen werden sollen, um die Paketgröße nach der neuen Galerie wieder zu reduzieren
+
 ## v0.1.15-alpha · Architektur- und GUI-Ausbau · 2026-11-11
 
 - [x] Echte PWA-Oberfläche auf neue dunkelblaue/tealfarbene Politik-Dashboard-Gestaltung umgebaut: Header, mobile Bottom-Dock-Navigation, responsive Widgets/Karten, Tastaturfokus und Reduced Motion
@@ -32,8 +40,8 @@ Weighted estimate = sum(weight × delivery estimate) / 100, rounded; scores are 
 - [x] Erstes lokales DE/EN/FR/ES-Navigations-i18n, sichtbarer Sprachwähler und optionaler nicht aktivierter Google-Cloud-Translation-v3-Gateway nur serverseitig mit Einwilligungs-/Urheberrechtsfilter
 - [x] Zehn **echte** Chromium-390×844-Aufnahmen als UI-Testautomatisierung eingebaut; GitHub-Galerie als klickbare Thumbnails zu großen PNGs (Publikation auf Main nach grüner QA)
 - [x] APK-404 eindeutig auf privates GitHub-Repository zurückgeführt; [Issue #28](https://github.com/chekento/politicsfeed/issues/28) für separate freizugebende APK-Auslieferung; [Issue #29](https://github.com/chekento/politicsfeed/issues/29) für weltweite lizenzkonforme Übersetzung
-- [ ] PR-CI, echte Desktop/Mobil-QA und neue Android-v0.1.15-Debug-APK vollständig ausführen, erst dann mergen und den CI-Erfolg dokumentieren
-- [ ] Zehn durch echten Browser gemachte Screenshots im Repository unter `docs/screenshots/` nach Main-Merge verifizieren, README-Thumbnails testen
+- [x] PR #30 mit vollständig grünen Application Checks, echtem Desktop-/390px-Chromium-Smoketest und signiertem Android-Debug-Build nach `main` gemergt; zusätzlich PR #31 für sichtbare mobile Bottom-Navigation nach nachweislich grünen drei Teststrecken gemergt (2026-11-11)
+- [x] Genau 10 echte mobile Chromium-PNGs (je 390×844) in `docs/screenshots/` auf `main` veröffentlicht, nach dem Bottom-Dock-Fix erneut erstellt und verifiziert; README enthält anklickbare Vorschaubilder; GitHub-Run #43109903671 inkl. Gallery-Publish erfolgreich
 - [ ] Standort-Koordinaten nur nach Nutzer-Einwilligung landes- und regionengenau mit amtlichen Geoschlüsseln (nicht nur 177 vereinfachte Länderflächen), regionale RSS-Nachrichten wirklich zuordnen
 - [ ] Länderspezifische reale Gebäudefotos samt Quellenrechte und offiziellem Institutionenbezug für weitere Staaten recherchieren (aktuell 6 Illustrationen, keine Fotofreigaben)
 - [ ] Internationales maschinelles Übersetzungs-Backend mit Nutzerauthentifizierung, Lizenz-Registry, Quotas, Provider-Ländersprachen, RTL, UI Vollübersetzung und DSGVO-/Vertragspflichten umsetzen
