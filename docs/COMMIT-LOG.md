@@ -3,9 +3,39 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **500**
+Anzahl dokumentierter Commits: **503**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-11T13:23:19+01:00 · `9b5a73a68e32`
+
+**Commit:** docs(roadmap): prioritize v0.1.12 interactive motion dashboard design
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/9b5a73a68e32ff86fa9614a32db4960179d6c0fd)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/ROADMAP.md` |
+
+## 2026-11-11T13:23:16+01:00 · `dd32999ca146`
+
+**Commit:** docs(roadmap): prioritize v0.1.12 interactive motion dashboard design
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/dd32999ca14633d6ecc01dc2cf0d05a2725e8e68)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/STATUS.md` |
+
+## 2026-11-11T12:16:14Z · `81f379d0707c`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/81f379d0707ccf27c621a6e2447e64d0f5fb4f13)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-11T13:16:06+01:00 · `5c902dbd1a22`
 
