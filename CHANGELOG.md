@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.1.15-alpha · mobile navigation visibility fix — 2026-11-11
+
+- Real 390×844 phone screenshots revealed an inherited pre-redesign `@media(max-width:820px)` sidebar rule (`width:270px;transform:translateX(-105%)`) that made the new mobile five-tab bottom dock **invisible** when the menu was closed, while old hamburger navigation still passed.
+- Fixed the mobile override with explicit `width:100%`, `transform:none` and `transition:none`, keeping the modal expanded-menu behavior on demand.
+- Added browser-level phone viewport geometry assertions: horizontal onscreen position, near-full phone width, viewport-bottom anchoring and all five navigation buttons visible. This prevents a repeat of a cosmetically successful but unusable mobile gallery screenshot.
+- The ten true phone gallery captures and Android APK must be regenerated after the fix. No fake concept previews are substituted.
+
 ## v0.1.15-alpha — 2026-11-11
 
 **Development preview · pending final workflow acceptance.** Implements the user-selected visual identity as real HTML/CSS/JS, neutral global location startup, strictly opt-in location, personal source-bookmark management and secure translation architecture. The 10 earlier image-generated screens were **concept art**, not production screenshots or source-backed statistics.
