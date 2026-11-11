@@ -1234,6 +1234,18 @@ function settings(){
   append(right,E("h3","","Rechts- und Transparenzstatus"),info("v0.1.0-alpha ist ein Entwicklungsstand, keine rechtsverbindliche Zertifizierung. Vor öffentlichem Betrieb sind vollständiges Impressum, konkrete Datenschutzhinweise und die Rechteprüfung aller Quellen erforderlich."));
   const tags=E("div","pill-row");append(tags,badge("Keine KI-generierten News"),badge("Kein Tracking"),badge("Launch-Gate offen","warn"));right.append(tags);
   append(layout,left,right);view.append(layout);
+  const language=E("section","language-panel panel");
+  append(language,E("span","eyebrow","SPRACHE · FREIWILLIG"),
+    E("h2","","Sprache und Übersetzung"),
+    info("Die Navigation unterstützt derzeit Deutsch, Englisch, Französisch und Spanisch mit einer lokal eingebauten Wortliste. Tiefere Oberflächentexte bleiben vorerst teilweise deutsch. Weitere Sprachen sollen später über eine abgesicherte serverseitige Google Cloud Translation-Anbindung möglich werden."));
+  const select=E("select","field");select.setAttribute("aria-label","Sprache der App wählen");
+  for(const [code,name] of [["de","Deutsch"],["en","English"],["fr","Français"],["es","Español"]])select.append(new Option(name,code));
+  select.value=state.locale;
+  select.addEventListener("change",()=>{state.locale=window.PoliticsTranslation.normalizeLocale(select.value);persist();render()});
+  language.append(select);
+  language.append(info("Maschinelle Übersetzung: derzeit NICHT aktiviert. Es wird kein API-Schlüssel im Browser hinterlegt und kein Artikeltext versendet. Später: serverseitige Authentifizierung, Nutzerfreigabe, Kostenkontrolle und Quellenrechte vor jeder übersetzten Veröffentlichung."));
+  language.append(A("Google Cloud Translation – unterstützte Sprachen prüfen ↗","https://cloud.google.com/translate/docs/languages"));
+  view.append(language);
   view.append(headline("Dokumentation und Verantwortlichkeit"));
   view.append(sectionCards([
     {title:"Compliance-Freigabe",desc:"EU AI Act, DSGVO, DDG, Medienstaatsvertrag, Urheberrecht und GitHub-Richtlinien.",tag:"AUSSTEHENDE PRÜFUNGEN",url:"https://github.com/chekento/politicsfeed/blob/main/docs/COMPLIANCE.md"},
