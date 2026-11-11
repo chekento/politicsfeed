@@ -3,9 +3,29 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **573**
+Anzahl dokumentierter Commits: **575**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-11T23:19:53+01:00 · `834bce73e37b`
+
+**Commit:** docs(v0.1.15): verify main APK prerelease, screenshot gallery and owner-access explanation
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/834bce73e37ba04fc83f5d28fee8c50d5db5af67)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `README.md` |
+
+## 2026-11-11T22:19:30Z · `09b7502efa95`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/09b7502efa953755a3d58165a552b8dcb9e13b33)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-11T23:19:23+01:00 · `31a53831d76d`
 
