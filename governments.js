@@ -16,6 +16,9 @@
       &&typeof entity.original_name==="string"&&entity.original_name.trim().length>0&&entity.original_name.length<=180
       &&ROLES.has(entity.role)&&STATUS.has(entity.status)
       &&safeUrl(entity.source_url)&&date(entity.source_checked_on)
+      &&(!entity.source_document_date||date(entity.source_document_date)&&entity.source_document_date<=entity.source_checked_on)
+      &&(!entity.source_kind||entity.source_kind==="official_institutional_overview")
+      &&(!entity.scope_note||typeof entity.scope_note==="string"&&entity.scope_note.length<=400)
       &&(!entity.valid_from||date(entity.valid_from))&&(!entity.valid_to||date(entity.valid_to))
       &&(!entity.valid_from||!entity.valid_to||entity.valid_from<=entity.valid_to);
   }
