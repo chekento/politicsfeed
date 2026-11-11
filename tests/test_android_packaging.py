@@ -1,0 +1,33 @@
+#!/usr/bin/env python3
+"""PWA must be genuinely packaged, not merely loaded from an online GitHub Pages URL."""
+from pathlib import Path
+from tempfile import TemporaryDirectory
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+from package_android_assets import package, REQUIRED
+
+with TemporaryDirectory() as directory:
+    output = package(Path(directory) / "www")
+    for file in REQUIRED:
+        assert (output / file).is_file(), file
+    index = (output / "index.html").read_text()
+    assert 'src="app.js"' in index
+    assert 'src="governments.js"' in index
+    assert 'src="news-filter.js"' in index
+    assert 'href="styles.css"' in index
+    assert (output / "docs/GOVERNMENTS.md").exists()
+    assert not (output / ".github").exists()
+    assert not (output / "tests").exists()
+
+manifest = (ROOT / "android/src/main/AndroidManifest.xml").read_text()
+activity = (ROOT / "android/src/main/java/cloud/kosch/politicsfeed/MainActivity.java").read_text()
+assert 'android.permission.INTERNET' not in manifest
+assert 'android.permission.ACCESS_FINE_LOCATION' not in manifest
+assert 'android:allowBackup="false"' in manifest
+assert 'WebViewAssetLoader' in activity
+assert 'WebView.setWebContentsDebuggingEnabled' in activity
+assert 'ACTION_VIEW' in activity
+assert 'setAllowFileAccess(false)' in activity
+print("Android offline asset packaging, manifest constraints and source-link handoff passed.")

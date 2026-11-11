@@ -1,0 +1,37 @@
+plugins {
+    id 'com.android.application' version '8.7.3'
+}
+
+android {
+    namespace 'cloud.kosch.politicsfeed'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'cloud.kosch.politicsfeed'
+        minSdk 26
+        targetSdk 35
+        versionCode 14
+        versionName '0.1.14-alpha'
+    }
+
+    buildTypes {
+        debug {
+            debuggable true
+        }
+        release {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    // Static site snapshots are copied to src/main/assets/politicsfeed by CI
+    // immediately before each build; this directory is not committed or tracked.
+}
+
+dependencies {
+    implementation 'androidx.webkit:webkit:1.12.1'
+}
