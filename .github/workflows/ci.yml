@@ -29,6 +29,8 @@ jobs:
           node --check media.js
           node --check youtube-shortcuts.js
           node --check ranking.js
+          node --check setup.js
+          node --check governments.js
       - name: Regenerate derived party-coverage data for deterministic validation
         run: python scripts/party_catalog.py report
       - name: JSON and country registry
@@ -37,6 +39,7 @@ jobs:
           python -m json.tool data/news.json > /dev/null
           python -m json.tool data/source-health-history.json > /dev/null
           python -m json.tool data/news-history.json > /dev/null
+          python -m json.tool data/governments.json > /dev/null
           python -m json.tool manifest.webmanifest > /dev/null
           python -m json.tool data/parties.json > /dev/null
           python -m json.tool data/wikipedia-links.json > /dev/null
@@ -72,6 +75,10 @@ jobs:
         run: node tests/test_charts.cjs
       - name: Explainable chronological, general and personal priority sorting
         run: node tests/test_ranking.cjs
+      - name: Government provenance registry validation
+        run: node tests/test_governments.cjs
+      - name: User-declared adaptive dashboard settings validation
+        run: node tests/test_setup.cjs
       - name: Worldwide party search integrity and no fabricated social accounts
         run: node tests/test_parties.cjs
       - name: Worldwide country and party evidence validation
