@@ -1,7 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <!-- No INTERNET permission: the packaged PWA runs offline. External HTTPS sources
-         are opened in the device's browser via ACTION_VIEW after an explicit tap. -->
+         are opened in the device's browser via ACTION_VIEW after an explicit tap.
+         Approximate device location requires two explicit approvals: an in-app
+         user click and the Android runtime permission prompt; GPS is not stored. -->
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
     <application
         android:allowBackup="false"
         android:label="PoliticsFeed Alpha"
