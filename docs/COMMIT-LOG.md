@@ -3,9 +3,172 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **550**
+Anzahl dokumentierter Commits: **561**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-11T23:02:43+01:00 · `d0743194cfc9`
+
+**Commit:** feat(v0.1.15): consent-first world GUI, user source tools, locale foundation and real screenshot gallery
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/d0743194cfc9cfa07c7aa32438db69c0dff00245)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `.github/workflows/android-debug.yml` |
+| M | `.github/workflows/ci.yml` |
+| M | `.github/workflows/visual.yml` |
+| M | `CHANGELOG.md` |
+| M | `README.md` |
+| M | `android/build.gradle` |
+| M | `android/src/main/AndroidManifest.xml` |
+| M | `android/src/main/java/cloud/kosch/politicsfeed/MainActivity.java` |
+| M | `app.js` |
+| A | `assets/header-ch.svg` |
+| A | `assets/header-de.svg` |
+| A | `assets/header-fr.svg` |
+| A | `assets/header-gb.svg` |
+| A | `assets/header-jp.svg` |
+| A | `assets/header-us.svg` |
+| A | `assets/header-world.svg` |
+| A | `docs/LOCATION-PRIVACY.md` |
+| M | `docs/ROADMAP.md` |
+| A | `docs/SHOWCASE.md` |
+| M | `docs/STATUS.md` |
+| A | `docs/TRANSLATION.md` |
+| A | `docs/USER-SOURCES.md` |
+| M | `index.html` |
+| A | `location.js` |
+| M | `maps.js` |
+| A | `services/README.md` |
+| A | `services/google_translation.py` |
+| M | `styles.css` |
+| M | `tests/smoke_ui.py` |
+| M | `tests/test_android_packaging.py` |
+| A | `tests/test_google_translation.py` |
+| A | `tests/test_location.cjs` |
+| A | `tests/test_translation.cjs` |
+| A | `tests/test_user_sources.cjs` |
+| A | `translation.js` |
+| A | `user-sources.js` |
+
+## 2026-11-11T22:00:11Z · `7b2eeca4df15`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/7b2eeca4df1543ce98b39df044ddcf9c3d15a451)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news-history.json` |
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-11T21:58:39Z · `b803c10a66ca`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/b803c10a66cac9cacc550aade41e0b6a337320c0)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news-history.json` |
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-11T21:57:47Z · `46764867d3fc`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/46764867d3fca805daf5f283c7adfeda1475d2d4)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news-history.json` |
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-11T21:49:21Z · `a68073150808`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/a680731508080a50cc1c8f9bf463d665e4efcc19)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news-history.json` |
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-11T21:48:08Z · `071db193a0f7`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/071db193a0f7c12952014aee8519cfed047e3c4b)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news-history.json` |
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-11T21:47:18Z · `abb67363d43f`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/abb67363d43f9d6e04569b49060a65835725adc2)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news-history.json` |
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-11T21:46:20Z · `da47c407c3fe`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/da47c407c3fec9359b70280f68c4639bc384b2d7)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news-history.json` |
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-11T21:45:29Z · `ea0b83a43478`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/ea0b83a434780a505dd3f7574bf7596f2966885c)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news-history.json` |
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-11T21:42:10Z · `f0c082fda719`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/f0c082fda71981dd30ba73db04a819a728afd2e3)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news-history.json` |
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-11T21:14:17Z · `bd8fe08186e7`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/bd8fe08186e7afea401f2002c38720e676a46d43)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-11T21:14:08Z · `2d5ee11fad1d`
 
