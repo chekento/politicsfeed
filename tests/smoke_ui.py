@@ -103,7 +103,7 @@ try:
             assert page.locator('select[aria-label="Regierungsland auswählen"]').input_value()=="FR"
             assert "Composition du Gouvernement" in page.locator("#view").inner_text()
             assert page.locator(".gov-country-event").count()==1,"Date-backed French governmental notice not connected to institution"
-            assert "26.02.2026" not in page.locator(".gov-country-event").inner_text(),"Registry dates must be original ISO machine-readable here"
+            assert page.locator(".gov-country-event .gov-event-date").inner_text()=="2026-02-26","Official timeline effective date must be the verified ISO date"
             page.locator('select[aria-label="Regierungsland auswählen"]').select_option("AD")
             assert "nicht, dass dieses Land keine Regierung" in page.locator("#view").inner_text()
             assert "keine datiert überprüfte Regierungsänderung" in page.locator("#view").inner_text()
