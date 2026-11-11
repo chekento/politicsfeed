@@ -13,7 +13,7 @@ const a=s.add([],{name:"Example",url:"https://example.org/rss"});
 assert.equal(a.added,true);
 const b=s.add(a.items,{name:"Duplicate",url:"https://example.org/rss"});
 assert.equal(b.added,false);
-assert.equal(s.normalize([{name:"A",url:"https://example.org/a"},{name:"A",url:"https://example.org/a"}]).length,1);
+assert.equal(s.normalize([{name:"Source A",url:"https://example.org/a"},{name:"Source A",url:"https://example.org/a"}]).length,1);
 assert.equal(s.remove(a.items,"https://example.org/rss").length,0);
 assert.equal(s.normalize(Array.from({length:45},(_,i)=>({name:"RSS "+i,url:"https://example.org/"+i}))).length,30);
 console.log("Local HTTPS source-link validation, add/dedupe/cap and explicit deletion primitives passed.");
