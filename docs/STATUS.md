@@ -1,6 +1,6 @@
 # PoliticsFeed — Entwicklungsstand / TODO
 
-**Stand:** 2026-11-11 · **Version:** 0.1.12-alpha · **Status:** private engineering preview, not production release.
+**Stand:** 2026-11-11 · **Version:** 0.1.13-alpha · **Status:** private engineering preview, not production release.
 
 This is a feature-delivery estimate (not factual coverage, test coverage, legal approval, or official political-data completeness). Each estimate refers to the *long-term complete product vision*, including 195 countries plus subnational Germany, not just the small alpha milestone. The final global score is a weighted engineering planning estimate.
 
@@ -10,16 +10,29 @@ This is a feature-delivery estimate (not factual coverage, test coverage, legal 
 | Interaktive Geokarten | 15 % | 32 % | Natural Earth Weltkarte, 16 Bundesländer, sichere Titel-Ortsnennungsfärbung mit Legende und Herkunftshinweis | Präzise Kreis-/Gemeinde-/Stimmbezirks-Layer, überprüfte amtliche Geometrie, Karten-Overlays |
 | Deutschland hyperlokal | 12 % | 10 % | SH / Stormarn / Ahrensburg-Pilotpfad und offizielle Verweise, Landeskarte | Sämtliche Kommunen, Ratsinfosysteme, Wahlbezirke, amtliche Layer |
 | Wahlzentrum und Ergebnisse | 12 % | 10 % | Länderfilter, echte Wahl-NEWS-Titel und Wahlradar, offizielle Links; keine Stimmzahlen | Amtliche Wahlimporte, Wahlkalender, Live-Ergebnisse, Auszählungsstand, Wahlhistorie, lizenzierte Prognosen |
-| Parteien & politische Entitäten | 10 % | 30 % | 106 historische/quellenbelegte Namen aus DE/CA/AU/NZ/IE, 8 amtliche Register-Einstiegsquellen, Status-/Alias-/Quellenplanung | Verifiziertes internationales Parteienregister, Parteienstatus, regionale Organisationen, historische Daten |
+| Parteien & politische Entitäten | 10 % | 31 % | 106 historische/quellenbelegte Namen aus DE/CA/AU/NZ/IE, 8 amtliche Register-Einstiegsquellen, Status-/Alias-/Quellenplanung | Verifiziertes internationales Parteienregister, Parteienstatus, regionale Organisationen, historische Daten |
 | Responsive App, Branding & UX | 8 % | 97 % | Web-PWA, Premium-SVG-Icon, orbitaler Ladebildschirm, mobile Diagrammalternative; Chromium-Screenshots | Android-native Assets/Launchscreen, Endgerätetest, Feinschliff und Zugänglichkeit-Audit |
 | Diagramme & Statistikvisualisierung | 6 % | 83 % | Tatsächliche RSS-Titel, Wahl-Stichwortradar, Quelle/Ort, erste 365-Tage-Erfassungshistorie mit 180-Tage-Deduplizierung und barrierefreier Zeitreihe | Echte Wahl-, Parlaments-, Gesellschafts- und Haushaltsdaten samt Diagrammtypen |
 | Rechtskonformität / Datenschutzaudit | 8 % | 25 % | No-tracking Architektur, Quellenkennzeichnung, EU-AI-Act/DSGVO-Checkliste | Konkretes Betreiberimpressum, Datenschutzprüfung Hosting/Logs, Quellenrechte, juristische Freigabe |
-| Qualitätssicherung | 4 % | 91 % | Python-Retry-/Signaltests, Keywordtests, GeoJSON-CI und reale Desktop-/Mobil-Chromium-Screenshots | Browser-E2E, Accessibility/Screenreader, mobile Performance, Security Audit |
+| Qualitätssicherung | 4 % | 92 % | Python-Retry-/Signaltests, Keywordtests, GeoJSON-CI und reale Desktop-/Mobil-Chromium-Screenshots | Browser-E2E, Accessibility/Screenreader, mobile Performance, Security Audit |
 | Versionierung & Change-Dokumentation | 2 % | 95 % | Versioniertes CHANGELOG, alle Änderungen über Git-Commits, automatisierte Commit-Liste, Release-Branch | Regelmäßiges Release-Gate, Änderungsprüfung und weitere Release-Historie |
-| Einstellungen & Nutzerfokus | 3 % | 86 % | News-Prioritäten plus Untertab mit 3 YouTube-Vorlagen, 24 frei belegbaren Plätzen, Reihenfolge, Bearbeitung und einwilligungsbasierter lokaler Speicherung | Personalisierbares Dashboard, Geo-Fokus, Import/Export, granularer Datenschutz |
+| Einstellungen & Nutzerfokus | 3 % | 88 % | News-Prioritäten plus Untertab mit 3 YouTube-Vorlagen, 24 frei belegbaren Plätzen, Reihenfolge, Bearbeitung und einwilligungsbasierter lokaler Speicherung | Personalisierbares Dashboard, Geo-Fokus, Import/Export, granularer Datenschutz |
 | **Gewichteter Projektfortschritt (Schätzung)** | **100 %** | **ca. 39 %** | **Funktionsfähige Alpha-Grundlage** | **Großer Daten- und Compliance-Ausbau offen** |
 
 Weighted estimate = sum(weight × delivery estimate) / 100, rounded; scores are planning judgements and will be re-evaluated as acceptance tests are implemented.
+
+## v0.1.13-alpha — Amtlich recherchierte Regierungen-Einstiege und vier zusätzliche Newsroom-Filter
+- [x] Fünf amtliche nationale Regierungs-/Kabinett-Institutionsquellen mit Original-URL und Prüfung vom 2026-11-11: DE, CA, AU, NZ, IE; Quelldokumentdatum NZ 2026-08-13 und IE 2026-06-02 separat erfasst
+- [x] Regierungs-UI zeigt belegte Institutionsübersichten, jeweilige amtliche Links und Quellenstand sowie 5 von 195 Staaten mit wenigstens einem geprüften Einstieg; andere 190 bleiben **nicht erfasst**
+- [x] Datenmodellprüfungen verhindern ungültige Dokumentdaten und unerlaubte Quellenarten; **keine** aktuellen Amtsinhaber, Ministerien oder Regierungskoalitionen aus den Übersichten behauptet
+- [x] Im Newsroom zusätzliche Filter für Publikationszeitraum, exakten RSS-Feed, Titelthema und Frisch-/ALT-Status samt neutralem Reset und explizitem Datumshinweis
+- [x] News-Filter bleiben ohne bestehendes Opt-in im Sitzungsspeicher; mit Opt-in nach Validierung gespeichert; vollständige Löschfunktion schließt neue Filter ein
+- [x] Isolierte Node-Tests für alle Filter und Government-Quellen; echte Desktop-/Mobil-Chromium-Abläufe für Einstellungen und Quellenbelege hinzugefügt
+- [ ] CI von PR und Merge-Status erfolgreich verifizieren; anschließend tatsächliche Ergebnisse hier vermerken
+- [ ] Nachweise für aktuelle und historische Amtsinhaber je Land und Institution sowie jährliche Neuprüfung; noch **keine vollständigen Regierungen** erfasst
+- [ ] 190 weitere Staaten recherchieren, autorisierte Primärquellen prüfen und dokumentieren, Rechtslage und Länderabdeckung transparent halten
+- [ ] Mehrsprachige Region-News, amtliche Ereignis-IDs, Publisher-Gruppen, mehrere Profile und revisionsfähige Datenarchive als getrennte Folgebausteine
+- [ ] Physische Android-/Screenreader-/Rechtsprüfung vor Produktivfreigabe
 
 ## v0.1.12-alpha – Implementiert: Dashboard-Einrichtung + quellenpflichtiges Regierungs-Grundregister
 - [x] Responsive sechs interaktive Politik-Dashboard-Kacheln mit echten Bestandszahlen bzw. explizit fehlenden Behörden-/Ergebnisdaten, Klick-Navigation und reduzierbarer Motion

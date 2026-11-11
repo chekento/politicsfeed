@@ -1,0 +1,22 @@
+# PoliticsFeed – Erweiterte Nachrichtenfilter (v0.1.13-alpha)
+
+## Zweck
+Der Newsroom kann RSS-**Titelmetadaten** lokal, transparent und ohne Nutzerprofilierung einschränken. Dies ergänzt bestehende Länderauswahl, deutsche Pilot-Gebietsauswahl, Quelle als amtlich/journalistisch, Freitextsuche und die erklärbare Prioritätssortierung.
+
+## Neu: Vier weitere, ausdrücklich gewählte Filter
+- **Veröffentlichungszeitraum:** alle / 24 Stunden / 7 Tage / 30 Tage. Bezug ist die **aktuelle Gerätezeit** und das vom Publisher gelieferte Feld `published_at`, nicht der Zeitpunkt des RSS-Abrufs oder des politischen Ereignisses. Bei gewähltem Zeitraum werden fehlende/ungültige und zukünftige Veröffentlichungszeiten ausgeschlossen.
+- **Einzelner Quellen-Feed:** nur ein aktivierter `source_id` aus `config/sources.json`; dies ist **ein RSS-Feed**, nicht zwangsläufig eine unabhängige Redaktion oder ein Medienkonzern.
+- **Titelthema:** eines der sechs bereits dokumentierten `PoliticsCharts.matchedTopics`-Stichwortthemen (Wahlen, Parlament/Recht, Haushalt/Wirtschaft, Außenpolitik, Klima/Energie, Kommunalpolitik). Ein Treffer ist **keine semantisch oder redaktionell verifizierte Klassifikation**.
+- **Meldungsstatus:** alle / nur frische Snapshot-Titel / nur ausdrücklich als `stale` gekennzeichnete Cache-Titel. `stale` ist ein technischer Quellen-/Cache-Zustand, kein Faktencheck.
+
+Die Auswahl beeinflusst die sichtbaren RSS-Titel und die darauf basierenden **aktuellen** Newsroom-Grafiken; die konservierte Erstbeobachtungs-Historie in `data/news-history.json` wird nicht durch individuelle Filter umgeschrieben. Erweiterte Filter verändern keine Parteidatensätze und keine amtlichen Ergebnisse.
+
+## Einwilligung und Reversibilität
+- Standardeinstellungen: ohne Zeitraum, ohne Feed-/Themen-Einschränkung und inklusive älterer Cache-Titel.
+- Alle vier Filter sind durch einen sichtbaren Button zurücksetzbar.
+- Ohne bereits ausdrücklich erteilte lokale Einwilligung gelten sie nur während der aktuellen Sitzung. Mit Einwilligung werden sie unter `politicsfeed-v0.1-local-settings.newsFilters` gespeichert.
+- Beim Laden werden Werte validiert und ungültige/entfernte Feeds auf `ALL` zurückgesetzt; die vollständige lokale Löschfunktion löscht auch diese Filter.
+- Keine externen Skripte, personenbezogene Verhaltensanalyse, politische Sentimentklassifikation, verdecktes Interessenlernen oder Telemetrie.
+
+## Verifikation
+`news-filter.js` ist deterministisch bei vorgegebener Referenzzeit; `tests/test_news_filter.cjs` prüft Zeitgrenzen, Quellen, Themen, alten Cache, Veröffentlichungszeiten ohne Datum und zukünftige Termine. Die echten Chromium-Desktop-/390px-Browserprüfungen testen alle vier Auswahlfelder, Rücksetzen und Nichtpersistenz ohne Einwilligung. Ein vollständiges langfristiges Sucharchiv, mehrsprachige NLP-Analyse, Eigentümergruppen- und politische Ereigniszuordnung erfordern eigenständige Daten-/Rechte-/Faktenprüfungen (Issue #22).

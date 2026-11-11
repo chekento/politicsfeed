@@ -1,5 +1,34 @@
 # Changelog
 
+## v0.1.13-alpha — 2026-11-11
+
+**Private development preview — first researched official government institutions plus transparent source-first newsroom filtering.**
+
+### Added — evidence-based government registry
+- Added **5 distinct source-reviewed national executive institution entries** for Germany, Canada, Australia, New Zealand and Ireland to `data/governments.json`. Each entry holds an original name, stable ID, country ISO code, institutional category, primary HTTPS URL, date checked (2026-11-11) and an explicit scope disclaimer. The New Zealand and Ireland source-document dates (2026-08-13 and 2026-06-02) remain separate from their review dates.
+- Five official sources: German Federal Government **Bundeskabinett**; Canada.ca **Structure of Government / Cabinet**; Australian Prime Minister **Your Ministry**; New Zealand DPMC **Ministerial List**; Irish government **Government Ministers**. No politicians, personal office terms, coalition membership or legal party status are automatically imported.
+- Government view: exact official links, historical source-document dates where available, 5/195 institutional country coverage, and an explicit unknown-data state for 190 other countries. Dashboard tile distinguishes source-backed institutions from current cabinet completeness.
+- Government record validation extended to reject malformed source-document dates and unsupported entry source kinds. Documentation and tests distinguish **verified official source exists** from **officeholder currently in office**.
+
+### Added — advanced local Newsroom controls
+- New isolated `news-filter.js` engine for four interoperable filters: publisher **feed ID**, title-topic label, publication age (24 hours / 7 days / 30 days / any) and stale/fresh cache status. Existing country, region, keyword and institutional/media source controls continue to apply.
+- Responsive, keyboard-usable advanced filter panel. A single reset removes only the four new dimensions. Publication time is compared to the viewer's current device time; missing, invalid or future publication dates do not silently become fresh.
+- Existing source-first RSS current charts follow the manual article filters. The separate immutable daily news-ingestion history remains independent and unchanged. No new API or political preference tracking.
+- Four filters are never saved without explicit existing local storage consent; on consent they are version-tolerantly restored with available source validation. Full settings deletion resets them.
+
+### Tests and documentation
+- Added deterministic Node tests `tests/test_news_filter.cjs`, expanded `tests/test_governments.cjs` checks for 5 current official overview sources and missing-country semantics, and extended desktop/phone Chromium interaction tests. CI and visual workflow file-change triggers updated for the new module.
+- Updated `README.md`, `docs/STATUS.md`, `docs/GOVERNMENTS.md`, `docs/ROADMAP.md` and created `docs/NEWS-FILTERS.md` covering exact metadata semantics, opt-in, sources and limitations.
+- **GitHub workflow results remain to be confirmed after PR creation.** A green source-level test is not a physical Android accessibility audit.
+
+### Remaining work / launch gate
+- 190 countries lack even a researched national-government institutional entry, while all five pilot countries still lack complete up-to-date officeholder, ministry, government-history and coalition records. All 195 are far from complete.
+- Only 5 countries have the existing 106 party-name candidates. 195-country political parties and regional/municipal rights-verified sources, actual election/legislative/official event data, verified place IDs, independent archival backups and correction logs remain major tasks.
+- No worldwide official-election-live data, no full-text article scraper, no hidden ideology profiling, and no production legal/security/Android signoff are claimed.
+
+---
+
+
 ## v0.1.12-alpha — 2026-11-11
 
 **Private development preview: adaptive political dashboard and provenance-gated global government data scaffolding. This is NOT a populated worldwide government, parties or news dataset.**

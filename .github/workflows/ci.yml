@@ -31,6 +31,7 @@ jobs:
           node --check ranking.js
           node --check setup.js
           node --check governments.js
+          node --check news-filter.js
       - name: Regenerate derived party-coverage data for deterministic validation
         run: python scripts/party_catalog.py report
       - name: JSON and country registry
@@ -77,6 +78,8 @@ jobs:
         run: node tests/test_ranking.cjs
       - name: Government provenance registry validation
         run: node tests/test_governments.cjs
+      - name: Explicit news filtering regression tests
+        run: node tests/test_news_filter.cjs
       - name: User-declared adaptive dashboard settings validation
         run: node tests/test_setup.cjs
       - name: Worldwide party search integrity and no fabricated social accounts
