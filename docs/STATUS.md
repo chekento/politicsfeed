@@ -27,7 +27,7 @@ Weighted estimate = sum(weight × delivery estimate) / 100, rounded; scores are 
 - [x] Newsroom warnt bei fehlenden Quellen pro Staat oder gewählter deutscher Unterregion
 - [x] RSS-Historie zeigt für Länder ohne eigene RSS-Quelle „nicht verfügbar“ statt erfundener Nulldaten; Rohhistorie unverändert
 - [x] Desktop- und Mobil-Chromium-Regressionen für Länder ohne Quelle sowie für die tatsächlich beobachtete deutsche Historie ergänzt
-- [ ] CI-E2E nach Pull Request kontrollieren, Fehler vor Merge korrigieren
+- [x] Pull Request #19 nach erfolgreichen GitHub Application Checks und echter Chromium-Desktop-/Smartphone-Browser-QA am 2026-11-11 per Squash-Merge nach `main` integriert
 - [ ] Pro Staat verifizierte amtliche und journalistische RSS-Quellen nach Rechts-/Nutzungsbedingungen prüfen und anbinden; derzeit nur DE oder GLOBAL aktiv
 - [ ] Historische Quellenerreichbarkeit je Tag verknüpfen, damit fehlgeschlagene Abrufe sauber von Null neu entdeckten IDs unterschieden werden
 - [ ] Physisches Android-Gerät, Screenreader, Rechtsfreigabe, Wahl- und Kommunaldaten sowie internationale Parteien weiter bearbeiten
