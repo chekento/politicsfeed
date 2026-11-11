@@ -6,6 +6,9 @@ Source-first RSS/Atom snapshot collector; source controls; status and freshness;
 ## 0.1.11-alpha — evidence-first national RSS coverage
 The world catalogue now distinguishes all 195 selectable states from countries actually covered by enabled nationally attributed RSS feeds. Missing country feeds never become zero-news statistical claims. Next tasks: verified national publisher inventory, rights reviews, current/historical feed health per country, and genuinely improved source-country coverage.
 
+## 0.1.12-alpha (planned) — responsive, animated political dashboard
+Priority next iteration: rebuild the existing PoliticsFeed information architecture as a polished, accessible, animated and genuinely interactive political research dashboard. Include source-transparent modular overview widgets (news, country coverage, feed health, party and election-data availability), interactive global/German maps with pan/zoom and drill-down, smooth actual-data chart transitions, contextual tooltips, lightweight motion and keyboard/touch navigation. Preserve current data provenance, missing-data notices, GDPR-by-design, no invented live indicators, neutral political presentation, reduced-motion support, verified real-browser UI checks and measured Android performance. Checklist and acceptance gates: [Issue #20](https://github.com/chekento/politicsfeed/issues/20) and [STATUS.md](STATUS.md). Record *implemented* changes in a detailed `CHANGELOG.md` section when the version is actually built; this entry is a plan, not a release.
+
 ## 0.2 — genuine geographic depth
 Versioned Germany geographic IDs (AGS/ARS, NUTS, municipalities, boroughs, precincts with exact time-varying topology). Open-source boundary import and official dataset attribution; local council and meeting metadata per municipality with explicit rights checks. Regional name matching must not depend on keyword-only guesswork.
 
