@@ -1,25 +1,44 @@
 # PoliticsFeed — Entwicklungsstand / TODO
 
-**Stand:** 2026-11-11 · **Version:** 0.1.14-alpha · **Status:** private engineering preview, not production release.
+**Stand:** 2026-11-11 · **Version:** 0.1.15-alpha · **Status:** private engineering preview, not production release.
 
 This is a feature-delivery estimate (not factual coverage, test coverage, legal approval, or official political-data completeness). Each estimate refers to the *long-term complete product vision*, including 195 countries plus subnational Germany, not just the small alpha milestone. The final global score is a weighted engineering planning estimate.
 
 | Bereich | Gewicht | Geschätzter Fortschritt | Was funktioniert | Was fehlt für 100 % |
 |---|---:|---:|---|---|
 | Weltweite Nachrichtenquellen | 20 % | 30 % | 52 katalogisierte Feeds, 36 aktiviert; UN-Genf neu, zwei zuvor erfolgreiche NZ-Feeds nach HTTP 403 respektvoll pausiert; 180-Tage-Abrufmonitor | 195-Länder-Primärquelleninventar, Nutzungsrechte und viele internationale Redaktionen |
-| Interaktive Geokarten | 15 % | 32 % | Natural Earth Weltkarte, 16 Bundesländer, sichere Titel-Ortsnennungsfärbung mit Legende und Herkunftshinweis | Präzise Kreis-/Gemeinde-/Stimmbezirks-Layer, überprüfte amtliche Geometrie, Karten-Overlays |
-| Deutschland hyperlokal | 12 % | 10 % | SH / Stormarn / Ahrensburg-Pilotpfad und offizielle Verweise, Landeskarte | Sämtliche Kommunen, Ratsinfosysteme, Wahlbezirke, amtliche Layer |
+| Interaktive Geokarten | 15 % | 33 % | Natural Earth Weltkarte, 16 Bundesländer, sichere Titel-Ortsnennungsfärbung mit Legende und Herkunftshinweis | Präzise Kreis-/Gemeinde-/Stimmbezirks-Layer, überprüfte amtliche Geometrie, Karten-Overlays |
+| Deutschland hyperlokal | 12 % | 11 % | SH / Stormarn / Ahrensburg-Pilotpfad und offizielle Verweise, Landeskarte | Sämtliche Kommunen, Ratsinfosysteme, Wahlbezirke, amtliche Layer |
 | Wahlzentrum und Ergebnisse | 12 % | 10 % | Länderfilter, echte Wahl-NEWS-Titel und Wahlradar, offizielle Links; keine Stimmzahlen | Amtliche Wahlimporte, Wahlkalender, Live-Ergebnisse, Auszählungsstand, Wahlhistorie, lizenzierte Prognosen |
 | Parteien & politische Entitäten | 10 % | 33 % | 106 quellenbelegte Parteien-Namenskandidaten in 5 Staaten, 24 amtliche Regierungen-Institutionsquellen sowie 5 datierte Regierungsmitteilungen; separate Quellen-/Statuslogik | Verifiziertes internationales Parteienregister, Parteienstatus, regionale Organisationen, historische Daten |
-| Responsive App, Branding & UX | 8 % | 98 % | Web-PWA, Premium-SVG-Icon, orbitaler Ladebildschirm, mobile Diagrammalternative; Chromium-Screenshots | Android-native Assets/Launchscreen, Endgerätetest, Feinschliff und Zugänglichkeit-Audit |
+| Responsive App, Branding & UX | 8 % | 99 % | Web-PWA, Premium-SVG-Icon, orbitaler Ladebildschirm, mobile Diagrammalternative; Chromium-Screenshots | Android-native Assets/Launchscreen, Endgerätetest, Feinschliff und Zugänglichkeit-Audit |
 | Diagramme & Statistikvisualisierung | 6 % | 84 % | Tatsächliche RSS-Titel, Wahl-Stichwortradar, Quelle/Ort, erste 365-Tage-Erfassungshistorie mit 180-Tage-Deduplizierung und barrierefreier Zeitreihe | Echte Wahl-, Parlaments-, Gesellschafts- und Haushaltsdaten samt Diagrammtypen |
 | Rechtskonformität / Datenschutzaudit | 8 % | 25 % | No-tracking Architektur, Quellenkennzeichnung, EU-AI-Act/DSGVO-Checkliste | Konkretes Betreiberimpressum, Datenschutzprüfung Hosting/Logs, Quellenrechte, juristische Freigabe |
-| Qualitätssicherung | 4 % | 94 % | Python-Retry-/Signaltests, Keywordtests, GeoJSON-CI und reale Desktop-/Mobil-Chromium-Screenshots | Browser-E2E, Accessibility/Screenreader, mobile Performance, Security Audit |
-| Versionierung & Change-Dokumentation | 2 % | 96 % | Versioniertes CHANGELOG, alle Änderungen über Git-Commits, automatisierte Commit-Liste, Release-Branch | Regelmäßiges Release-Gate, Änderungsprüfung und weitere Release-Historie |
-| Einstellungen & Nutzerfokus | 3 % | 88 % | News-Prioritäten plus Untertab mit 3 YouTube-Vorlagen, 24 frei belegbaren Plätzen, Reihenfolge, Bearbeitung und einwilligungsbasierter lokaler Speicherung | Personalisierbares Dashboard, Geo-Fokus, Import/Export, granularer Datenschutz |
+| Qualitätssicherung | 4 % | 95 % | Python-Retry-/Signaltests, Keywordtests, GeoJSON-CI und reale Desktop-/Mobil-Chromium-Screenshots | Browser-E2E, Accessibility/Screenreader, mobile Performance, Security Audit |
+| Versionierung & Change-Dokumentation | 2 % | 97 % | Versioniertes CHANGELOG, alle Änderungen über Git-Commits, automatisierte Commit-Liste, Release-Branch | Regelmäßiges Release-Gate, Änderungsprüfung und weitere Release-Historie |
+| Einstellungen & Nutzerfokus | 3 % | 91 % | News-Prioritäten plus Untertab mit 3 YouTube-Vorlagen, 24 frei belegbaren Plätzen, Reihenfolge, Bearbeitung und einwilligungsbasierter lokaler Speicherung | Personalisierbares Dashboard, Geo-Fokus, Import/Export, granularer Datenschutz |
 | **Gewichteter Projektfortschritt (Schätzung)** | **100 %** | **ca. 40 %** | **Funktionsfähige Alpha-Grundlage** | **Großer Daten- und Compliance-Ausbau offen** |
 
 Weighted estimate = sum(weight × delivery estimate) / 100, rounded; scores are planning judgements and will be re-evaluated as acceptance tests are implemented.
+
+## v0.1.15-alpha · Architektur- und GUI-Ausbau · 2026-11-11
+
+- [x] Echte PWA-Oberfläche auf neue dunkelblaue/tealfarbene Politik-Dashboard-Gestaltung umgebaut: Header, mobile Bottom-Dock-Navigation, responsive Widgets/Karten, Tastaturfokus und Reduced Motion
+- [x] Quellengestützte original gezeichnete Länder-Architekturillustrationen DE/US/GB/FR/JP/CH plus neutrales Weltmotiv; alle anderen Länder zeigen vorerst keinen fälschlich deutschen Bundestag
+- [x] Dashboard als Startseite im **globalen** Fokus, statt eines impliziten Schleswig-Holstein-/Stormarn-/Ahrensburg-Wohnorts. Feste Ahrensburg-Kartenmarkierung entfernt, Pilotpfad bleibt freiwillig und klar bezeichnet
+- [x] 195-Ländermanualauswahl, freie Ortsangabe und optionale Einmal-Geolocation nur nach ausdrücklichem Knopfdruck und Browser-/Android-Freigabe; lokale Natural-Earth-Polygon-Zuordnung, keine Rohkoordinatenspeicherung/Geocoding-Datenabgabe
+- [x] Android WebView mit bedarfsgebundener `ACCESS_COARSE_LOCATION` und eingeschränkter WebView-Origin statt automatischer Standortpermission
+- [x] Ausklappbare persönliche RSS-/Quellenwerkzeuge: HTTPS-Bookmarks bis 30, Dubletten-/SSRF-Grundkontrolle, lokale Quellen-Ausblendung und Löschung nur nach Bestätigungsdialog mit Abbrechen; vollständige lokale Löschfunktion erweitert
+- [x] Erstes lokales DE/EN/FR/ES-Navigations-i18n, sichtbarer Sprachwähler und optionaler nicht aktivierter Google-Cloud-Translation-v3-Gateway nur serverseitig mit Einwilligungs-/Urheberrechtsfilter
+- [x] Zehn **echte** Chromium-390×844-Aufnahmen als UI-Testautomatisierung eingebaut; GitHub-Galerie als klickbare Thumbnails zu großen PNGs (Publikation auf Main nach grüner QA)
+- [x] APK-404 eindeutig auf privates GitHub-Repository zurückgeführt; [Issue #28](https://github.com/chekento/politicsfeed/issues/28) für separate freizugebende APK-Auslieferung; [Issue #29](https://github.com/chekento/politicsfeed/issues/29) für weltweite lizenzkonforme Übersetzung
+- [ ] PR-CI, echte Desktop/Mobil-QA und neue Android-v0.1.15-Debug-APK vollständig ausführen, erst dann mergen und den CI-Erfolg dokumentieren
+- [ ] Zehn durch echten Browser gemachte Screenshots im Repository unter `docs/screenshots/` nach Main-Merge verifizieren, README-Thumbnails testen
+- [ ] Standort-Koordinaten nur nach Nutzer-Einwilligung landes- und regionengenau mit amtlichen Geoschlüsseln (nicht nur 177 vereinfachte Länderflächen), regionale RSS-Nachrichten wirklich zuordnen
+- [ ] Länderspezifische reale Gebäudefotos samt Quellenrechte und offiziellem Institutionenbezug für weitere Staaten recherchieren (aktuell 6 Illustrationen, keine Fotofreigaben)
+- [ ] Internationales maschinelles Übersetzungs-Backend mit Nutzerauthentifizierung, Lizenz-Registry, Quotas, Provider-Ländersprachen, RTL, UI Vollübersetzung und DSGVO-/Vertragspflichten umsetzen
+- [ ] Echte benutzerbezogene RSS-Abos nur nach sicherer URL-Prüfung, zulässiger Ingestion und serverseitiger SSRF-/DDoS-/Copyright-Kontrolle
+- [ ] Realgerät-Samsung-Test, Accessibility-/Security-QA, unveränderliche Android-Signatur, rechtlich freigegebene Nutzerdaten- und Publisher-Richtlinien sowie öffentliche APK-only-Auslieferung erst nach Freigabe
 
 ## v0.1.14-alpha · Android-Test-APK – aktueller Entwicklungslauf
 - [x] Android-Projekt mit sicherem lokalen `WebViewAssetLoader`-Origin, JDK17/AGP8.7.3/SDK35 und versionsspezifischer Build-Konfiguration angelegt
