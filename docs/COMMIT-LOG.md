@@ -3,9 +3,61 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **491**
+Anzahl dokumentierter Commits: **495**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-11T13:14:52+01:00 · `239f926ebfe4`
+
+**Commit:** feat(v0.1.11): verifiable national RSS coverage and honest empty history
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/239f926ebfe44db49091a5154bcd2ce141a49402)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `CHANGELOG.md` |
+| M | `README.md` |
+| M | `app.js` |
+| M | `docs/NEWS-HISTORY.md` |
+| M | `docs/ROADMAP.md` |
+| M | `docs/STATUS.md` |
+| M | `index.html` |
+| M | `styles.css` |
+| M | `tests/smoke_ui.py` |
+
+## 2026-11-11T12:12:37Z · `a290437dd16c`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/a290437dd16c11ccde9f9d0b37abd79609286739)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news-history.json` |
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-11T07:06:57Z · `01c0d76d4e77`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/01c0d76d4e77f8eca8a7a1ce26f7b0c56db71ea8)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news-history.json` |
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-11T03:42:50Z · `b55c025aee06`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/b55c025aee064e16d3e67168918e39709cfdd1a9)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-11T04:42:41+01:00 · `6a38fbce6789`
 
