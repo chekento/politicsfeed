@@ -9,14 +9,16 @@ const ISO=isoMatch[1].split(" ");
 assert.equal(ISO.length,195);
 const loaded=gov.load(source,ISO);
 assert.equal(loaded.valid,true);
-assert.equal(loaded.entities.length,5);
-assert.equal(new Set(loaded.entities.map(e=>e.country_iso2)).size,5);
+assert.equal(loaded.entities.length,24);
+assert.equal(new Set(loaded.entities.map(e=>e.country_iso2)).size,24);
 assert.ok(loaded.entities.every(e=>e.source_kind==="official_institutional_overview"));
-assert.ok(loaded.entities.every(e=>e.scope_note.includes("keine")||e.scope_note.includes("Kein")));
+assert.ok(loaded.entities.every(e=>e.scope_note.length>=40));
 assert.ok(loaded.entities.every(e=>e.source_checked_on==="2026-11-11"));
 assert.equal(gov.coverage(loaded.entities,"DE").uncovered,false);
-assert.equal(gov.coverage(loaded.entities,"FR").uncovered,true);
+assert.equal(gov.coverage(loaded.entities,"FR").uncovered,false);
+assert.equal(gov.coverage(loaded.entities,"AD").uncovered,true);
 assert.equal(gov.coverage(loaded.entities,"NZ").records,1);
+assert.equal(gov.coverage(loaded.entities,"JP").records,1);
 assert.equal(gov.coverage(loaded.entities,"DE").verified,1);
 const documented={id:"de-federal-executive-sample",country_iso2:"DE",original_name:"Bundesregierung",
   role:"national_executive",status:"source_verified",source_url:"https://www.bundesregierung.de/",
