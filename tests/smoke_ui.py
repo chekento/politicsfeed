@@ -55,6 +55,16 @@ try:
             go("world")
             page.locator(".geo-map").wait_for(timeout=12000)
             page.screenshot(path=str(OUT/(device+"-worldmap.png")),full_page=True)
+            assert "aktivierten, direkt national zugeordneten" in page.locator(".country-source-summary").inner_text()
+            no_feed=page.locator(".country-option").filter(has_text="Andorra")
+            assert "Keine nationale RSS-Quelle" in no_feed.locator(".country-coverage").inner_text()
+            no_feed.locator(".country-button").click()
+            assert page.locator(".country-no-feed").count()==1,"No explicit missing national RSS notice"
+            assert page.locator(".news-history-unavailable").count()==1,"No sources must not create zero-value bars"
+            assert page.locator(".news-history-graph").count()==0
+            page.locator('select[aria-label="Land auswählen"]').select_option("DE")
+            assert page.locator(".news-history-unavailable").count()==0
+            assert page.locator(".news-history-graph").count()==1,"Existing observed German RSS history should be shown"
             go("germany")
             page.locator(".geo-map").wait_for(timeout=12000)
             assert page.locator(".geo-mention-legend .legend-item").count()==4,"Missing headline mention legend"
