@@ -3,9 +3,49 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **542**
+Anzahl dokumentierter Commits: **546**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-11T22:13:52+01:00 · `b08a9b44561d`
+
+**Commit:** docs(android): confirm real v0.1.14 APK release, SHA-256 and pending Samsung QA
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/b08a9b44561d03b8ae8453d8a150859de6bda185)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/STATUS.md` |
+
+## 2026-11-11T22:13:49+01:00 · `12e55ac56c6a`
+
+**Commit:** docs(android): confirm real v0.1.14 APK release, SHA-256 and pending Samsung QA
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/12e55ac56c6a1c074c17f3df564e0ec002f2898a)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `CHANGELOG.md` |
+
+## 2026-11-11T22:13:46+01:00 · `224759ebd0e3`
+
+**Commit:** docs(android): confirm real v0.1.14 APK release, SHA-256 and pending Samsung QA
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/224759ebd0e378139b65c5cca67e8c01eb21741b)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `README.md` |
+
+## 2026-11-11T21:08:55Z · `17fbf587a73a`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/17fbf587a73a86fafe36723d71033118bf4d9d71)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-11T22:08:41+01:00 · `aa56513bffeb`
 
