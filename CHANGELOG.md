@@ -1,5 +1,37 @@
 # Changelog
 
+## v0.1.15-alpha — 2026-11-11
+
+**Development preview · pending final workflow acceptance.** Implements the user-selected visual identity as real HTML/CSS/JS, neutral global location startup, strictly opt-in location, personal source-bookmark management and secure translation architecture. The 10 earlier image-generated screens were **concept art**, not production screenshots or source-backed statistics.
+
+### New UI / country-aware visual identity
+- Changed initial view to the interactive six-card political dashboard and removed any implied personal residence or Ahrensburg map pin. Existing Schleswig-Holstein → Stormarn → Ahrensburg path remains explicitly labelled an example/pilot, never a default user location.
+- New locally bundled original vector-illustration header themes: DE Bundestag dome, FR Élysée, US Capitol, GB Westminster, JP Diet and CH Bundeshaus. Any other country shows a neutral world illustration. The header follows an explicitly selected country, never guessing from IP or device language. No unlicensed images, generated fake press photographs or invented politicians.
+- Responsive global header search, horizontal desktop political navigation, mobile five-tab bottom dock (full menu on demand), upgraded dark navy/teal cards and purposeful lightweight interactions. Retain reduced-motion, focus/keyboard and no third-party tracking/scripts.
+- Ten genuine 390×844 Chromium viewport captures added to functional smoke; main workflow publishes only genuine `showcase-*.png` browser screenshots into `docs/screenshots` and README thumbnail-to-full-size gallery on successful QA.
+
+### Country, city and location privacy
+- New isolated `location.js`: manual country selection from 195 targets, optional free-text city, geolocation only after an explicit user click and the browser/Android OS permission prompt. Reads bundled 177-feature Natural Earth polygon boundaries and discards precise coordinates immediately; no external reverse geocoding, default location or hidden storage of latitude/longitude.
+- Android WebView now requests only `ACCESS_COARSE_LOCATION` at runtime on a user-requested local-origin geolocation call; it never requests location on app launch. No Android INTERNET permission and no privileged JS bridge. Without geolocation, the full app remains usable with manual selection. Microstates/territories can miss coarse geometry and must use manual fallback.
+- Existing local-storage consent is respected; only selected country, manually entered city and selection method are optionally saved. Full data deletion resets to global and clears all location/source/language preferences.
+
+### Personal sources and user control
+- Added `user-sources.js`: session-first up-to-30 named HTTPS link bookmarks with explicit validation, de-duplication and local/private-network host blocking. These are external bookmarks only — user URLs are NOT ingested into the publisher backend or presented as fetched RSS articles.
+- A small, normally closed `⚙ Persönliche Quellenwerkzeuge` detail panel inside source registry and an optional Settings access affordance. Hiding a pre-existing feed and deleting a personal source both require an accessible confirmation dialog with an explicit `Abbrechen` route; cancelling leaves state unchanged. No deletion from shared source data or historical RSS observations.
+
+### Language architecture and content rights
+- New `translation.js` opt-in locale foundation with selected navigation labels in de/en/fr/es and explicit nontranslated fallback for unsupported languages. Content modules are not yet fully localized, and no language pack or Google key is silently enabled.
+- New optional *undeployed* server-side Google Cloud Translation v3 Python gateway under `services/`, using Application Default Credentials, strict per-content-type checks, server-reviewed reuse rights, user request guard, bounded text size and plain-text payload. Translation of unreviewed RSS headlines or article full text is forbidden. A separately authenticated/budgeted production endpoint, provider-supported-language catalogue, GDPR/DPA and publisher rights review are still needed.
+
+### Regression, packaging and launch restrictions
+- Added deterministic Node location/source/translation tests, Python fail-closed translation gateway test, expanded real Chromium desktop/mobile UI actions for no defaults, country-responsive header, manual locale/location, location permission, source add/cancel/remove, data erasure and gallery PNG capture.
+- CI and Visual QA triggers updated; Android packaging and geolocation-permission checks updated; Android debug versionCode 15 / versionName 0.1.15-alpha. Android build must repackage current local PWA snapshot on relevant UI changes.
+- **GitHub Release 404 cause confirmed:** `chekento/politicsfeed` is a *private repository*; a valid private APK release asset is not anonymously downloadable, especially from an unauthenticated mobile in-app browser. No public APK-only distribution will be created without owner authorization; see Issue #28.
+- **Still open:** universal international localization, deployed Google API, vetted news translation permissions, complete 195-country institution/party/news data, municipal geocoding, exact country-specific photos for all states, real Samsung device/Accessibility and legal/release verification.
+
+---
+
+
 ## v0.1.14-alpha · Android-Debug-Preview (2026-11-11)
 
 **Android packaging extension for the existing 0.1.14-alpha web release.** Real installable Android Debug APK successfully built, signed, verified and published in the private GitHub prerelease on 2026-11-11.

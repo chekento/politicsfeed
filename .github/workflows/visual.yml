@@ -13,6 +13,11 @@ on:
       - "setup.js"
       - "governments.js"
       - "news-filter.js"
+      - "location.js"
+      - "user-sources.js"
+      - "translation.js"
+      - "assets/header-*.svg"
+      - "tests/test_location.cjs"
       - "data/governments.json"
       - "data/government-events.json"
       - "data/wikipedia-links.json"
@@ -38,6 +43,11 @@ on:
       - "setup.js"
       - "governments.js"
       - "news-filter.js"
+      - "location.js"
+      - "user-sources.js"
+      - "translation.js"
+      - "assets/header-*.svg"
+      - "tests/test_location.cjs"
       - "data/governments.json"
       - "data/government-events.json"
       - "data/wikipedia-links.json"
@@ -75,3 +85,41 @@ jobs:
           path: artifacts/visual/*.png
           if-no-files-found: warn
           retention-days: 30
+
+
+  publish-showcase:
+    name: Commit 10 real 390px screenshots to repository gallery
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: screenshots
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/download-artifact@v4
+        with:
+          name: politicsfeed-visual-qa
+          path: artifacts/visual
+      - name: Commit only genuine screenshot PNGs (never generated mockups)
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p docs/screenshots
+          for img in artifacts/visual/showcase-*.png; do
+            test -s "$img"
+            cp "$img" docs/screenshots/
+          done
+          COUNT="$(find docs/screenshots -maxdepth 1 -name 'showcase-*.png' | wc -l | tr -d ' ')"
+          test "$COUNT" -eq 10
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/screenshots/showcase-*.png
+          if git diff --cached --quiet; then
+            echo "Gallery already up to date."
+          else
+            git commit -m "docs(showcase): capture 10 real PoliticsFeed app screens [skip ci]"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi

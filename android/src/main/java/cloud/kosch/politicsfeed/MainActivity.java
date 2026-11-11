@@ -1,14 +1,17 @@
 package cloud.kosch.politicsfeed;
 
+import android.Manifest;
 import android.app.Activity;
 import android.content.ActivityNotFoundException;
 import android.content.Intent;
 import android.content.pm.ApplicationInfo;
+import android.content.pm.PackageManager;
 import android.graphics.Color;
 import android.net.Uri;
 import android.os.Bundle;
 import android.os.Message;
 import android.webkit.WebChromeClient;
+import android.webkit.GeolocationPermissions;
 import android.webkit.WebResourceRequest;
 import android.webkit.WebResourceResponse;
 import android.webkit.WebSettings;
@@ -20,7 +23,8 @@ import androidx.webkit.WebViewClientCompat;
 
 /**
  * Offline PoliticsFeed PWA preview, packaged with source-attributed snapshot JSON.
- * No INTERNET permission, location, analytics, cross-app permissions, or JS bridge.
+ * No INTERNET, analytics, cross-app permissions or JS bridge. Approximate location
+ * is requested only after the user presses the in-app location button.
  * Links to governmental/press sources leave the app via Android's default browser.
  */
 public final class MainActivity extends Activity {
@@ -28,6 +32,9 @@ public final class MainActivity extends Activity {
     private static final String ASSET_ROOT = "/assets/politicsfeed/";
     private static final String HOME = "https://" + ASSET_HOST + ASSET_ROOT + "index.html";
     private WebView webView;
+    private GeolocationPermissions.Callback pendingLocationCallback;
+    private String pendingLocationOrigin;
+    private static final int LOCATION_REQUEST = 17;
 
     @Override public void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -72,6 +79,20 @@ public final class MainActivity extends Activity {
         // Web app source links use target=_blank. Never load those remote pages
         // in the privileged local WebView: open through Android's browser instead.
         webView.setWebChromeClient(new WebChromeClient() {
+            @Override public void onGeolocationPermissionsShowPrompt(String origin, GeolocationPermissions.Callback callback) {
+                // Only the bundled WebViewAssetLoader origin may ask for approximate location.
+                if (!("https://" + ASSET_HOST).equals(origin)) {
+                    callback.invoke(origin, false, false);
+                    return;
+                }
+                if (checkSelfPermission(Manifest.permission.ACCESS_COARSE_LOCATION) == PackageManager.PERMISSION_GRANTED) {
+                    callback.invoke(origin, true, false);
+                    return;
+                }
+                pendingLocationCallback = callback;
+                pendingLocationOrigin = origin;
+                requestPermissions(new String[]{Manifest.permission.ACCESS_COARSE_LOCATION}, LOCATION_REQUEST);
+            }
             @Override public boolean onCreateWindow(WebView source, boolean isDialog,
                                                       boolean isUserGesture, Message resultMsg) {
                 if (!isUserGesture) return false;
@@ -111,6 +132,16 @@ public final class MainActivity extends Activity {
                 .addCategory(Intent.CATEGORY_BROWSABLE));
         } catch (ActivityNotFoundException ignored) {
             // External source is optional; do not redirect private app data.
+        }
+    }
+
+    @Override public void onRequestPermissionsResult(int requestCode, String[] permissions, int[] grantResults) {
+        super.onRequestPermissionsResult(requestCode, permissions, grantResults);
+        if (requestCode == LOCATION_REQUEST && pendingLocationCallback != null) {
+            boolean allowed = grantResults.length > 0 && grantResults[0] == PackageManager.PERMISSION_GRANTED;
+            pendingLocationCallback.invoke(pendingLocationOrigin, allowed, false);
+            pendingLocationCallback = null;
+            pendingLocationOrigin = null;
         }
     }
 

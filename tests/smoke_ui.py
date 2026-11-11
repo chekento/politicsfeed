@@ -21,6 +21,13 @@ try:
             page=browser.new_page(viewport=size,device_scale_factor=1)
             page.on("pageerror",lambda exc: errors.append(str(exc)))
             page.goto("http://127.0.0.1:8765",wait_until="networkidle",timeout=30000)
+            page.locator(".dash-card").first.wait_for(timeout=15000)
+            assert page.locator("#civic-art").get_attribute("src").endswith("header-world.svg"),"Global start must not default to Germany or Ahrensburg"
+            assert "Ahrensburg" not in page.locator("#civic-country-label").inner_text()
+            assert page.locator(".location-card").count()==1
+            if device=="phone":
+                page.locator("#menu").click()
+            page.locator('button[data-view="news"]').click()
             page.locator(".articles").wait_for(timeout=15000)
             assert page.locator(".chart-card").count() >= 2,"No actual data charts"
             assert page.locator(".signals-panel").count() == 1,"Missing evidence-labeled signals panel"
@@ -68,6 +75,9 @@ try:
                 page.wait_for_timeout(350)
             go("dashboard")
             assert page.locator(".dash-card").count()==6,"No interactive political dashboard summary"
+            assert page.locator(".location-card").count()==1
+            assert "freigabe" in page.locator(".location-card").inner_text().lower()
+            assert page.locator("#civic-art").get_attribute("src").endswith("header-world.svg")
             assert page.locator(".setup-panel").count()==1,"Missing adaptive dashboard setup wizard"
             assert "SCHRITT 1 VON 3" in page.locator(".setup-panel").inner_text()
             page.locator('select[aria-label="Dashboard-Land auswählen"]').select_option("DE")
@@ -79,6 +89,7 @@ try:
             page.locator(".setup-topic").filter(has_text="Kommunalpolitik").locator("input").check()
             assert not page.locator(".setup-consent input").is_checked()
             page.get_by_role("button",name="Meine Politik-Zentrale übernehmen").click()
+            assert page.locator("#civic-art").get_attribute("src").endswith("header-de.svg")
             assert page.locator(".setup-complete").count()==1
             assert "compact" in page.locator(".setup-complete").inner_text().lower()
             assert page.evaluate("localStorage.getItem('politicsfeed-v0.1-local-settings')") is None,"Wizard must not save without opt-in"
@@ -194,19 +205,67 @@ try:
             assert page.locator(".source-row").count() >= 52,"New Zealand official RSS and disabled RNZ candidate must be visible"
             assert page.locator(".reliability-panel").count()==1,"Missing RSS reliability dashboard"
             assert "Verlässlichkeit" in page.locator(".reliability-panel").inner_text()
+            toolbox=page.locator(".source-toolbox")
+            assert toolbox.count()==1
+            assert not toolbox.evaluate("(e) => e.open"),"User source tool must be unobtrusive by default"
+            toolbox.locator("summary").click()
+            page.locator('input[aria-label="Eigene Quelle benennen"]').fill("Meine regionale Politik")
+            page.locator('input[aria-label="Eigene Quelle HTTPS URL"]').fill("https://example.org/politics.rss")
+            page.get_by_role("button",name="Quellenlink hinzufügen").click()
+            assert page.locator(".user-source-item").count()==1
+            assert page.evaluate("localStorage.getItem('politicsfeed-v0.1-local-settings')") is None
+            page.locator(".user-source-item").get_by_role("button",name="Entfernen").click()
+            assert page.locator(".confirm-source").is_visible()
+            page.get_by_role("button",name="Abbrechen").click()
+            assert page.locator(".user-source-item").count()==1,"Cancel must keep source"
+            page.locator(".user-source-item").get_by_role("button",name="Entfernen").click()
+            page.get_by_role("button",name="Ja, Quelle entfernen").click()
+            assert page.locator(".user-source-item").count()==0,"Confirmed removal must be reversible via re-add"
             page.screenshot(path=str(OUT/(device+"-sources.png")),full_page=True)
             go("settings")
+            assert page.locator(".language-panel").count()==1
+            page.locator('select[aria-label="Sprache der App wählen"]').select_option("en")
+            assert page.locator("#global-search-label").inner_text().startswith("Politics")
+            page.locator('select[aria-label="Sprache der App wählen"]').select_option("de")
+            page.locator('select[aria-label="Standort-Land manuell auswählen"]').select_option("US")
+            page.locator('input[aria-label="Ort oder Stadt manuell eingeben"]').fill("  New York  ")
+            page.get_by_role("button",name="Region übernehmen").click()
+            assert page.locator("#civic-art").get_attribute("src").endswith("header-us.svg")
+            assert "New York" in page.locator(".location-feedback").first.inner_text()
             page.locator(".switch input[type=checkbox]").check()
             assert page.evaluate("JSON.parse(localStorage.getItem('politicsfeed-v0.1-local-settings')).priorityMode")=="personal"
             assert len(page.evaluate("JSON.parse(localStorage.getItem('politicsfeed-v0.1-local-settings')).youtubeShortcuts"))==4,"Explicit consent must save user-owned shortcuts"
             page.reload(wait_until="networkidle")
-            page.locator(".articles").wait_for(timeout=12000)
+            page.locator(".dash-card").first.wait_for(timeout=12000)
+            assert page.locator("#civic-art").get_attribute("src").endswith("header-us.svg"),"Opted-in manual place country did not restore"
             go("parties")
             page.get_by_role("button",name="YouTube-Shortcuts").click()
             assert page.locator(".shortcut-card").count()==4,"Custom shortcuts must restore after a reload with consent"
             go("settings")
             page.get_by_role("button",name="Alle lokalen Einstellungen löschen").click()
             assert page.evaluate("localStorage.getItem('politicsfeed-v0.1-local-settings')") is None,"Full deletion must erase personal ranking preferences"
+            assert page.locator("#civic-art").get_attribute("src").endswith("header-world.svg"),"Delete should restore global-first country"
+            go("dashboard")
+            page.context.grant_permissions(["geolocation"],origin="http://127.0.0.1:8765")
+            page.context.set_geolocation({"latitude":48.8566,"longitude":2.3522,"accuracy":5000})
+            page.get_by_role("button",name="Land einmalig per Standortfreigabe bestimmen").click()
+            page.locator('.topbar[data-civic-country="FR"]').wait_for(timeout=14000)
+            assert page.evaluate("localStorage.getItem('politicsfeed-v0.1-local-settings')") is None,"Geolocation without opt-in must not persist"
+            assert "GPS" in page.locator(".location-feedback").first.inner_text() or "Gerätefreigabe" in page.locator(".location-feedback").first.inner_text()
+            if device=="phone":
+                page.locator('select[aria-label="Standort-Land manuell auswählen"]').select_option("ALL")
+                page.locator('input[aria-label="Ort oder Stadt manuell eingeben"]').fill("")
+                page.get_by_role("button",name="Region übernehmen").click()
+                assert page.locator("#civic-art").get_attribute("src").endswith("header-world.svg")
+                showcase=[("dashboard","01-dashboard"),("news","02-newsroom"),("world","03-world-atlas"),
+                          ("germany","04-germany"),("elections","05-elections"),("governments","06-governments"),
+                          ("parties","07-parties"),("sources","08-sources"),("settings","09-settings")]
+                for route,name in showcase:
+                    go(route)
+                    page.screenshot(path=str(OUT/("showcase-"+name+".png")),full_page=False)
+                go("parties")
+                page.get_by_role("button",name="YouTube-Shortcuts").click()
+                page.screenshot(path=str(OUT/"showcase-10-youtube-shortcuts.png"),full_page=False)
             w=page.evaluate("({scroll:document.documentElement.scrollWidth,view:innerWidth})")
             assert w["scroll"] <= w["view"] + 2, "Horizontal viewport overflow: "+str(w)
             page.close()

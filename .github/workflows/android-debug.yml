@@ -6,6 +6,16 @@ on:
     branches: [main]
     paths:
       - "android/**"
+      - "index.html"
+      - "app.js"
+      - "maps.js"
+      - "styles.css"
+      - "location.js"
+      - "user-sources.js"
+      - "translation.js"
+      - "assets/header-*.svg"
+      - "services/**"
+      - "tests/test_google_translation.py"
       - "settings.gradle"
       - "gradle.properties"
       - "scripts/package_android_assets.py"
@@ -15,6 +25,16 @@ on:
     branches: [main]
     paths:
       - "android/**"
+      - "index.html"
+      - "app.js"
+      - "maps.js"
+      - "styles.css"
+      - "location.js"
+      - "user-sources.js"
+      - "translation.js"
+      - "assets/header-*.svg"
+      - "services/**"
+      - "tests/test_google_translation.py"
       - "settings.gradle"
       - "gradle.properties"
       - "scripts/package_android_assets.py"
@@ -65,24 +85,24 @@ jobs:
           APK="$(find android/build/outputs/apk/debug -maxdepth 1 -type f -name '*-debug.apk' -print -quit)"
           test -n "$APK" && test -s "$APK"
           mkdir -p dist
-          cp "$APK" "dist/PoliticsFeed-0.1.14-alpha-debug.apk"
-          unzip -l "dist/PoliticsFeed-0.1.14-alpha-debug.apk" | grep -F "assets/politicsfeed/index.html"
-          unzip -l "dist/PoliticsFeed-0.1.14-alpha-debug.apk" | grep -F "assets/politicsfeed/data/news.json"
-          unzip -l "dist/PoliticsFeed-0.1.14-alpha-debug.apk" | grep -F "assets/politicsfeed/data/governments.json"
-          unzip -l "dist/PoliticsFeed-0.1.14-alpha-debug.apk" | grep -F "assets/politicsfeed/data/government-events.json"
-          unzip -l "dist/PoliticsFeed-0.1.14-alpha-debug.apk" | grep -F "classes.dex"
-          "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose "dist/PoliticsFeed-0.1.14-alpha-debug.apk"
-          "$ANDROID_HOME/build-tools/35.0.0/aapt" dump badging "dist/PoliticsFeed-0.1.14-alpha-debug.apk" | grep '^package: '
-          sha256sum "dist/PoliticsFeed-0.1.14-alpha-debug.apk" | tee dist/SHA256SUMS.txt
+          cp "$APK" "dist/PoliticsFeed-0.1.15-alpha-debug.apk"
+          unzip -l "dist/PoliticsFeed-0.1.15-alpha-debug.apk" | grep -F "assets/politicsfeed/index.html"
+          unzip -l "dist/PoliticsFeed-0.1.15-alpha-debug.apk" | grep -F "assets/politicsfeed/data/news.json"
+          unzip -l "dist/PoliticsFeed-0.1.15-alpha-debug.apk" | grep -F "assets/politicsfeed/data/governments.json"
+          unzip -l "dist/PoliticsFeed-0.1.15-alpha-debug.apk" | grep -F "assets/politicsfeed/data/government-events.json"
+          unzip -l "dist/PoliticsFeed-0.1.15-alpha-debug.apk" | grep -F "classes.dex"
+          "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose "dist/PoliticsFeed-0.1.15-alpha-debug.apk"
+          "$ANDROID_HOME/build-tools/35.0.0/aapt" dump badging "dist/PoliticsFeed-0.1.15-alpha-debug.apk" | grep '^package: '
+          sha256sum "dist/PoliticsFeed-0.1.15-alpha-debug.apk" | tee dist/SHA256SUMS.txt
           echo "## Installierbare Android-Debug-Test-APK" >> "$GITHUB_STEP_SUMMARY"
-          echo "PoliticsFeed 0.1.14-alpha · Offline WebView mit verpacktem RSS-Snapshot. Keine Live-Synchronisation." >> "$GITHUB_STEP_SUMMARY"
+          echo "PoliticsFeed 0.1.15-alpha · Offline WebView mit verpacktem RSS-Snapshot. Keine Live-Synchronisation." >> "$GITHUB_STEP_SUMMARY"
           cat dist/SHA256SUMS.txt >> "$GITHUB_STEP_SUMMARY"
       - name: Upload actual debug APK artifact
         uses: actions/upload-artifact@v4
         with:
-          name: PoliticsFeed-0.1.14-alpha-Android-APK
+          name: PoliticsFeed-0.1.15-alpha-Android-APK
           path: |
-            dist/PoliticsFeed-0.1.14-alpha-debug.apk
+            dist/PoliticsFeed-0.1.15-alpha-debug.apk
             dist/SHA256SUMS.txt
           if-no-files-found: error
           retention-days: 30
@@ -97,15 +117,15 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
         with:
-          name: PoliticsFeed-0.1.14-alpha-Android-APK
+          name: PoliticsFeed-0.1.15-alpha-Android-APK
           path: dist
       - name: Publish genuine APK as GitHub prerelease asset
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
-          TAG="v0.1.14-alpha"
-          APK="dist/PoliticsFeed-0.1.14-alpha-debug.apk"
+          TAG="v0.1.15-alpha"
+          APK="dist/PoliticsFeed-0.1.15-alpha-debug.apk"
           test -s "$APK"
           if gh release view "$TAG" >/dev/null 2>&1; then
             gh release upload "$TAG" "$APK" --clobber

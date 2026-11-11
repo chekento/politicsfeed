@@ -32,6 +32,9 @@ jobs:
           node --check setup.js
           node --check governments.js
           node --check news-filter.js
+          node --check location.js
+          node --check user-sources.js
+          node --check translation.js
       - name: Regenerate derived party-coverage data for deterministic validation
         run: python scripts/party_catalog.py report
       - name: JSON and country registry
@@ -79,6 +82,12 @@ jobs:
         run: node tests/test_ranking.cjs
       - name: Android offline asset packaging and manifest safety
         run: python3 tests/test_android_packaging.py
+      - name: Consent-based location, user-provided sources, language and copyright tests
+        run: |
+          node tests/test_location.cjs
+          node tests/test_user_sources.cjs
+          node tests/test_translation.cjs
+          PYTHONPATH=. python tests/test_google_translation.py
       - name: Government provenance registry validation
         run: node tests/test_governments.cjs
       - name: Government dated official notice provenance and chronology
