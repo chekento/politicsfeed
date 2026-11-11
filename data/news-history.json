@@ -1067,12 +1067,14 @@
         "86dc04ec57411b69c9b01ece",
         "64f062f94be3068ff1c7b7fd",
         "184efe70f83e8ab88b83b183",
-        "1c9a35e8c677e8466ddfccca"
+        "1c9a35e8c677e8466ddfccca",
+        "b3d3b0c16b30b54bd2d5757c",
+        "84566c966ba4d1c40cbbeb63"
       ],
-      "collector_runs": 14,
-      "media_titles": 163,
+      "collector_runs": 15,
+      "media_titles": 165,
       "new_titles_by_country": {
-        "DE": 180,
+        "DE": 182,
         "GLOBAL": 15
       },
       "new_titles_by_source": {
@@ -1096,7 +1098,7 @@
         "ts-state-hh": 8,
         "ts-state-mv": 14,
         "ts-state-ni": 23,
-        "ts-state-nw": 34,
+        "ts-state-nw": 36,
         "ts-state-rp": 10,
         "ts-state-sl": 7,
         "ts-state-sn": 3,
@@ -1110,17 +1112,17 @@
         "local": 1,
         "parliament": 2
       },
-      "observed_new_titles": 195,
+      "observed_new_titles": 197,
       "official_titles": 32,
       "without_publication_date": 2
     }
   },
   "dedup_window_days": 180,
   "first_observed_date": "2026-11-10",
-  "last_run_new_titles": 0,
-  "last_run_stale_skipped": 0,
+  "last_run_new_titles": 2,
+  "last_run_stale_skipped": 30,
   "notice": "Counts distinct new RSS URL hashes FIRST OBSERVED BY THIS COLLECTOR on each UTC date, not real-world event dates, election results, topic popularity, readers or total news output. Reappearing links after dedup window may be re-counted. Older days have aggregates but no individual URL hashes. Incomplete global RSS coverage.",
-  "observed_unique_title_count_in_retained_period": 1009,
+  "observed_unique_title_count_in_retained_period": 1011,
   "schema": 1,
-  "updated_at": "2026-11-11T13:02:32.375433Z"
+  "updated_at": "2026-11-11T13:06:44.159793Z"
 }
