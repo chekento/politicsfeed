@@ -17,7 +17,7 @@ This is a feature-delivery estimate (not factual coverage, test coverage, legal 
 | Qualitätssicherung | 4 % | 93 % | Python-Retry-/Signaltests, Keywordtests, GeoJSON-CI und reale Desktop-/Mobil-Chromium-Screenshots | Browser-E2E, Accessibility/Screenreader, mobile Performance, Security Audit |
 | Versionierung & Change-Dokumentation | 2 % | 95 % | Versioniertes CHANGELOG, alle Änderungen über Git-Commits, automatisierte Commit-Liste, Release-Branch | Regelmäßiges Release-Gate, Änderungsprüfung und weitere Release-Historie |
 | Einstellungen & Nutzerfokus | 3 % | 88 % | News-Prioritäten plus Untertab mit 3 YouTube-Vorlagen, 24 frei belegbaren Plätzen, Reihenfolge, Bearbeitung und einwilligungsbasierter lokaler Speicherung | Personalisierbares Dashboard, Geo-Fokus, Import/Export, granularer Datenschutz |
-| **Gewichteter Projektfortschritt (Schätzung)** | **100 %** | **ca. 39 %** | **Funktionsfähige Alpha-Grundlage** | **Großer Daten- und Compliance-Ausbau offen** |
+| **Gewichteter Projektfortschritt (Schätzung)** | **100 %** | **ca. 40 %** | **Funktionsfähige Alpha-Grundlage** | **Großer Daten- und Compliance-Ausbau offen** |
 
 Weighted estimate = sum(weight × delivery estimate) / 100, rounded; scores are planning judgements and will be re-evaluated as acceptance tests are implemented.
 
@@ -29,7 +29,7 @@ Weighted estimate = sum(weight × delivery estimate) / 100, rounded; scores are 
 - [x] Responsive, aktive Länder-Schnellfilter für die aktuell 24 quellengestützten Staaten, echte Datumskarten und Links zu amtlichen Mitteilungen; `prefers-reduced-motion` respektiert
 - [x] Externer CIA-World-Leaders-Index als **sekundäre** internationale Recherchehilfe gekennzeichnet; keine Drittquellen-Besetzungen oder Personen automatisch übernommen
 - [x] Node-Regressionsprüfungen und Desktop-/390px-Smartphone-Chromium-Assertions für Quellen-, Ereignis-, Länderwechsel- und Datenlückenanzeige ergänzt
-- [ ] Pull Request mit grünen Application Checks + Browser-QA prüfen und danach nach `main` mergen; CI-/Release-Ergebnis dokumentieren
+- [x] PR #25 nach vollständig erfolgreichen Application Checks und echter Desktop-/390px-Chromium-Browser-QA am 11.11.2026 per Squash-Merge nach `main` übernommen (Merge SHA `26dcd98d91e338a9d0f6eb14f9bd54473b79dd74`)
 - [x] GitHub-Actions-Visual-QA auf `ubuntu-24.04` fixiert: `ubuntu-latest` migrierte auf das von Playwright 1.56 nicht unterstützte Ubuntu 26.04 und verhinderte Chromium-Installation. Neue grüne Browserprüfung nach Runner-Fix erforderlich.
 - [ ] Alle 171 bislang noch nicht erfassten Staaten einzeln mit offiziellen Institutionen-Primärquellen erschließen; Erreichbarkeit, Lizenz und regelmäßige Review-Intervalle pflegen
 - [ ] Für alle Staaten einzelne bestätigte Ämter, Amtsinhaber, Wahlverfahren, Koalitionen, Kabinettswechsel, Ministerien und regionale/kommunale Regierungen modellieren und datiert dokumentieren
