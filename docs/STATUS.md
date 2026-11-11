@@ -1,6 +1,6 @@
 # PoliticsFeed — Entwicklungsstand / TODO
 
-**Stand:** 2026-11-11 · **Version:** 0.1.13-alpha · **Status:** private engineering preview, not production release.
+**Stand:** 2026-11-11 · **Version:** 0.1.14-alpha · **Status:** private engineering preview, not production release.
 
 This is a feature-delivery estimate (not factual coverage, test coverage, legal approval, or official political-data completeness). Each estimate refers to the *long-term complete product vision*, including 195 countries plus subnational Germany, not just the small alpha milestone. The final global score is a weighted engineering planning estimate.
 
@@ -10,16 +10,31 @@ This is a feature-delivery estimate (not factual coverage, test coverage, legal 
 | Interaktive Geokarten | 15 % | 32 % | Natural Earth Weltkarte, 16 Bundesländer, sichere Titel-Ortsnennungsfärbung mit Legende und Herkunftshinweis | Präzise Kreis-/Gemeinde-/Stimmbezirks-Layer, überprüfte amtliche Geometrie, Karten-Overlays |
 | Deutschland hyperlokal | 12 % | 10 % | SH / Stormarn / Ahrensburg-Pilotpfad und offizielle Verweise, Landeskarte | Sämtliche Kommunen, Ratsinfosysteme, Wahlbezirke, amtliche Layer |
 | Wahlzentrum und Ergebnisse | 12 % | 10 % | Länderfilter, echte Wahl-NEWS-Titel und Wahlradar, offizielle Links; keine Stimmzahlen | Amtliche Wahlimporte, Wahlkalender, Live-Ergebnisse, Auszählungsstand, Wahlhistorie, lizenzierte Prognosen |
-| Parteien & politische Entitäten | 10 % | 31 % | 106 historische/quellenbelegte Namen aus DE/CA/AU/NZ/IE, 8 amtliche Register-Einstiegsquellen, Status-/Alias-/Quellenplanung | Verifiziertes internationales Parteienregister, Parteienstatus, regionale Organisationen, historische Daten |
+| Parteien & politische Entitäten | 10 % | 33 % | 106 quellenbelegte Parteien-Namenskandidaten in 5 Staaten, 24 amtliche Regierungen-Institutionsquellen sowie 5 datierte Regierungsmitteilungen; separate Quellen-/Statuslogik | Verifiziertes internationales Parteienregister, Parteienstatus, regionale Organisationen, historische Daten |
 | Responsive App, Branding & UX | 8 % | 97 % | Web-PWA, Premium-SVG-Icon, orbitaler Ladebildschirm, mobile Diagrammalternative; Chromium-Screenshots | Android-native Assets/Launchscreen, Endgerätetest, Feinschliff und Zugänglichkeit-Audit |
-| Diagramme & Statistikvisualisierung | 6 % | 83 % | Tatsächliche RSS-Titel, Wahl-Stichwortradar, Quelle/Ort, erste 365-Tage-Erfassungshistorie mit 180-Tage-Deduplizierung und barrierefreier Zeitreihe | Echte Wahl-, Parlaments-, Gesellschafts- und Haushaltsdaten samt Diagrammtypen |
+| Diagramme & Statistikvisualisierung | 6 % | 84 % | Tatsächliche RSS-Titel, Wahl-Stichwortradar, Quelle/Ort, erste 365-Tage-Erfassungshistorie mit 180-Tage-Deduplizierung und barrierefreier Zeitreihe | Echte Wahl-, Parlaments-, Gesellschafts- und Haushaltsdaten samt Diagrammtypen |
 | Rechtskonformität / Datenschutzaudit | 8 % | 25 % | No-tracking Architektur, Quellenkennzeichnung, EU-AI-Act/DSGVO-Checkliste | Konkretes Betreiberimpressum, Datenschutzprüfung Hosting/Logs, Quellenrechte, juristische Freigabe |
-| Qualitätssicherung | 4 % | 92 % | Python-Retry-/Signaltests, Keywordtests, GeoJSON-CI und reale Desktop-/Mobil-Chromium-Screenshots | Browser-E2E, Accessibility/Screenreader, mobile Performance, Security Audit |
+| Qualitätssicherung | 4 % | 93 % | Python-Retry-/Signaltests, Keywordtests, GeoJSON-CI und reale Desktop-/Mobil-Chromium-Screenshots | Browser-E2E, Accessibility/Screenreader, mobile Performance, Security Audit |
 | Versionierung & Change-Dokumentation | 2 % | 95 % | Versioniertes CHANGELOG, alle Änderungen über Git-Commits, automatisierte Commit-Liste, Release-Branch | Regelmäßiges Release-Gate, Änderungsprüfung und weitere Release-Historie |
 | Einstellungen & Nutzerfokus | 3 % | 88 % | News-Prioritäten plus Untertab mit 3 YouTube-Vorlagen, 24 frei belegbaren Plätzen, Reihenfolge, Bearbeitung und einwilligungsbasierter lokaler Speicherung | Personalisierbares Dashboard, Geo-Fokus, Import/Export, granularer Datenschutz |
 | **Gewichteter Projektfortschritt (Schätzung)** | **100 %** | **ca. 39 %** | **Funktionsfähige Alpha-Grundlage** | **Großer Daten- und Compliance-Ausbau offen** |
 
 Weighted estimate = sum(weight × delivery estimate) / 100, rounded; scores are planning judgements and will be re-evaluated as acceptance tests are implemented.
+
+## v0.1.14-alpha – 24 Regierungsquellenstaaten und offizielle Chronik
+- [x] Primärquellen-Recherche für 19 zusätzliche nationale Regierungsinstitutionen (AT, BE, CH, CZ, DK, ES, FI, FR, GB, IT, JP, NL, NO, PL, PT, SE, SI, SK, US) mit originären HTTPS-Staatsquellen, Datum der Quellenprüfung, begrenzter Geltung und eigenen IDs
+- [x] Nun **24 von 195 Staaten** mit mindestens einem amtlichen Regierungen-Einstieg; **171 unerschlossene Staaten** bleiben transparent und werden nicht als „ohne Regierung“ behandelt
+- [x] Neue unabhängige fünfteilige amtliche Regierungsmitteilungs-Chronik für FR (26.02.), DK (03.06.), SI (04.06.), NO (11.09.) und JP (17.09.2026) mit sachlichem Datum, Originalbeleg, Institutions-Fremdschlüssel und expliziten Grenzen
+- [x] Gov-Events-Datenvertrag mit nur drei belegbaren Typen, Datumsgültigkeit, Landesidentität, Verified-Institution-Referenz, HTTPS-Quelle und Dublettenprüfung
+- [x] Responsive, aktive Länder-Schnellfilter für die aktuell 24 quellengestützten Staaten, echte Datumskarten und Links zu amtlichen Mitteilungen; `prefers-reduced-motion` respektiert
+- [x] Externer CIA-World-Leaders-Index als **sekundäre** internationale Recherchehilfe gekennzeichnet; keine Drittquellen-Besetzungen oder Personen automatisch übernommen
+- [x] Node-Regressionsprüfungen und Desktop-/390px-Smartphone-Chromium-Assertions für Quellen-, Ereignis-, Länderwechsel- und Datenlückenanzeige ergänzt
+- [ ] Pull Request mit grünen Application Checks + Browser-QA prüfen und danach nach `main` mergen; CI-/Release-Ergebnis dokumentieren
+- [ ] Alle 171 bislang noch nicht erfassten Staaten einzeln mit offiziellen Institutionen-Primärquellen erschließen; Erreichbarkeit, Lizenz und regelmäßige Review-Intervalle pflegen
+- [ ] Für alle Staaten einzelne bestätigte Ämter, Amtsinhaber, Wahlverfahren, Koalitionen, Kabinettswechsel, Ministerien und regionale/kommunale Regierungen modellieren und datiert dokumentieren
+- [ ] Länder-/Region-News aus amtlich verifizierten Gebietsschlüsseln; mehrsprachige Quellen, Dokumente, politische Ereignisdossiers und nutzerkontrollierte Profi-Filter
+- [ ] Validierte Quellenimport-/Korrektur- und revisionsfähige Backup-Verfahren samt Quellen-/Nutzungsrechtsprüfung, Accessibility, reale Android- und juristische Launch-Prüfung
+- [ ] Weiteres interaktives Karten- und Dashboard-Redesign, das neue Regierungs-Länder- und amtliche Ereignisregister einbindet
 
 ## v0.1.13-alpha — Amtlich recherchierte Regierungen-Einstiege und vier zusätzliche Newsroom-Filter
 - [x] Fünf amtliche nationale Regierungs-/Kabinett-Institutionsquellen mit Original-URL und Prüfung vom 2026-11-11: DE, CA, AU, NZ, IE; Quelldokumentdatum NZ 2026-08-13 und IE 2026-06-02 separat erfasst
