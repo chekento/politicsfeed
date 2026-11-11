@@ -14,6 +14,7 @@ on:
       - "governments.js"
       - "news-filter.js"
       - "data/governments.json"
+      - "data/government-events.json"
       - "data/wikipedia-links.json"
       - "data/wiki-link-health.json"
       - "config/party-registers.json"
@@ -38,6 +39,7 @@ on:
       - "governments.js"
       - "news-filter.js"
       - "data/governments.json"
+      - "data/government-events.json"
       - "data/wikipedia-links.json"
       - "data/wiki-link-health.json"
       - "config/party-registers.json"
@@ -53,7 +55,7 @@ permissions:
   contents: read
 jobs:
   screenshots:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04 # Playwright 1.56 Chromium does not support ubuntu-26.04 (ubuntu-latest migration, Nov 2026)
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4

@@ -1,5 +1,5 @@
 "use strict";
-/* PoliticsFeed v0.1.13-alpha: no telemetry, remote scripts, AI output or direct publisher fetches. */
+/* PoliticsFeed v0.1.14-alpha: no telemetry, remote scripts, AI output or direct publisher fetches. */
 const ISO = "AD AE AF AG AL AM AO AR AT AU AZ BA BB BD BE BF BG BH BI BJ BN BO BR BS BT BW BY BZ CA CD CF CG CH CI CL CM CN CO CR CU CV CY CZ DE DJ DK DM DO DZ EC EE EG ER ES ET FI FJ FM FR GA GB GD GE GH GM GN GQ GR GT GW GY HN HR HT HU ID IE IL IN IQ IR IS IT JM JO JP KE KG KH KI KM KN KP KR KW KZ LA LB LC LI LK LR LS LT LU LV LY MA MC MD ME MG MH MK ML MM MN MR MT MU MV MW MX MY MZ NA NE NG NI NL NO NP NR NZ OM PA PE PG PH PK PL PS PT PW PY QA RO RS RU RW SA SB SC SD SE SG SI SK SL SM SN SO SR SS ST SV SY SZ TD TG TH TJ TL TM TN TO TR TT TV TZ UA UG US UY UZ VA VC VE VN VU WS YE ZA ZM ZW".split(" ");
 const REGIONS = [
   ["DE","Bundespolitik","Deutschland"],
@@ -28,6 +28,7 @@ let newsHistory={days:{},updated_at:null,first_observed_date:null};
 let partyCoverage={countries_in_scope:195,countries_with_candidate_entries:0,candidate_party_entries:0,reviewed_party_entries:0,country_rows:[]};
 let partyRegisters={registries:[]};
 let governmentRegistry={entities:[],loaded:false,issues:[]};
+let governmentEvents={events:[],loaded:false,issues:[]};
 const state={view:"news",country:"ALL",region:"DE",land:"Schleswig-Holstein",search:"",sourceType:"all",disabledSources:new Set(),watch:[],countryWatch:[],persist:false,worldSearch:"",partySearch:"",partyCountry:"DE",partyFocus:null,priorityMode:"latest",
  priorityTopics:[],priorityKeywords:[],priorityCountry:"ALL",
  priorityWeights:{freshness:4,breadth:2,official:1,topics:4,locality:2},
@@ -581,11 +582,25 @@ function governments(){
     "Langfristiges Ziel: nachweisbare staatliche Institutionen, Kabinette und Ämter für alle 195 Staaten sowie Regionen und Kommunen. Unbestätigte Besetzungen werden niemals ergänzt oder als aktuell ausgegeben."));
   const stats=E("div","stats");
   append(stats,stat("Staaten im Zielkatalog",ISO.length,"Nicht gleich erfasste Regierungen"),
-    stat("Amtlich belegte Regierungsinstitutionen",governmentRegistry.entities.length,"Nur überprüfte Einstiegsdatensätze · keine Amtsinhaberlisten"));
+    stat("Amtlich belegte Regierungsinstitutionen",governmentRegistry.entities.length,"Nur überprüfte Einstiegsdatensätze · keine Amtsinhaberlisten"),
+    stat("Datiert belegte Regierungsmitteilungen",governmentEvents.events.length,"Unvollständiger Pilotbestand · keine Echtzeit-Chronik"));
   view.append(stats);
   if(!governmentRegistry.loaded)view.append(E("p","warning","Das Regierungsregister konnte nicht vollständig validiert oder geladen werden. Anzeige enthält keine erfundenen Ersatzdaten."));
   const covered=new Set(governmentRegistry.entities.map(g=>g.country_iso2)).size;
   view.append(info(covered+" von "+ISO.length+" Staaten haben bislang mindestens einen amtlich belegten Institutions-Einstieg. Dies ist keine Vollerfassung und kein Verzeichnis aller Minister oder aktuellen Amtsinhaber."));
+  const availableCountries=[...new Set(governmentRegistry.entities.map(g=>g.country_iso2))]
+    .sort((a,b)=>countryName(a).localeCompare(countryName(b),"de"));
+  const jump=E("section","gov-jump-panel");
+  append(jump,E("h2","","Länder mit amtlichen Einstiegsquellen"),
+    info("Nur "+availableCountries.length+" von "+ISO.length+" Staaten haben mindestens einen geprüften Regierungs-Quelleneinstieg. Diese Auswahl behauptet weder ein vollständiges Kabinett noch eine aktuelle Personenliste."));
+  const shortcuts=E("div","gov-country-quicklinks");
+  for(const code of availableCountries){
+    const btn=B(countryName(code),()=>{state.governmentCountry=code;render()},"gov-country-chip");
+    btn.setAttribute("aria-pressed",String(state.governmentCountry===code));
+    if(code===state.governmentCountry)btn.classList.add("active");
+    shortcuts.append(btn);
+  }
+  jump.append(shortcuts);view.append(jump);
   const country=E("div","panel");append(country,E("h2","","Regierungsstrukturen recherchieren"));
   const label=E("label","setup-field");label.append(E("span","","Land auswählen"));
   const select=E("select","field");select.setAttribute("aria-label","Regierungsland auswählen");
@@ -605,10 +620,45 @@ function governments(){
       A("Amtlichen Originalbeleg öffnen",entity.source_url));
     country.append(card);
   }
+  const countryNotices=window.PoliticsGovernments?.timeline(governmentEvents.events,state.governmentCountry)||[];
+  if(countryNotices.length){
+    country.append(E("h3","gov-subheading","Amtlich datierte Mitteilungen für "+countryName(state.governmentCountry)));
+    for(const item of countryNotices){
+      const row=E("article","gov-event-card gov-country-event");
+      append(row,E("span","gov-event-date",item.effective_on),E("h4","",item.original_title),
+        info(item.scope_note),A("Datierte Primärquelle öffnen",item.source_url));
+      country.append(row);
+    }
+  }else country.append(info("Für "+countryName(state.governmentCountry)+" ist keine datiert überprüfte Regierungsänderung in diesem Pilotbestand hinterlegt. Das bedeutet nicht, dass dort keine politischen Ereignisse stattfanden."));
   if(state.governmentCountry==="DE")country.append(A("Bundesregierung · offizielle Rechercheeinstiegsseite (keine geprüfte Amtsbesetzung)","https://www.bundesregierung.de/"));
   country.append(info("Quellenvertrag: Landeszuordnung, Institution/Amt, Originalname, offizieller HTTPS-Nachweis, Prüftag und historische Gültigkeit. Kein Nachrichten- oder Parteistichwort dient als automatischer Regierungsbeleg."));
   country.append(A("Methodik und Aufbau des Regierungsregisters","https://github.com/chekento/politicsfeed/blob/main/docs/GOVERNMENTS.md"));
   view.append(country);
+  const timeline=E("section","gov-timeline");
+  append(timeline,E("div","eyebrow","AMTLICHE MITTEILUNGEN · ZEITSTAND"),
+    E("h2","","Internationale Regierungs-Chronik · Pilot"));
+  timeline.append(info("Derzeit "+governmentEvents.events.length+" einzelne, geprüfte amtliche Mitteilungen aus "+
+    new Set(governmentEvents.events.map(item=>item.country_iso2)).size+" Staaten. Das ist kein vollständiger Ereignisstrom, keine aktuelle Kabinettsbesetzung und keine algorithmisch erschlossene Nachrichtenlage."));
+  if(!governmentEvents.loaded)timeline.append(E("p","warning","Chronikdaten konnten nicht vollständig geladen oder validiert werden."));
+  const eventGrid=E("div","gov-event-grid");
+  for(const item of window.PoliticsGovernments?.timeline(governmentEvents.events)||[]){
+    const card=E("article","gov-event-card");
+    append(card,E("span","gov-event-date",item.effective_on),E("h3","",item.original_title),
+      E("p","gov-event-country",countryName(item.country_iso2)+" · "+({
+        government_formation:"Regierungsbildung",
+        cabinet_reshuffle:"Kabinettsumbildung",
+        appointment_notice:"Amtliche Ernennungsmitteilung"
+      }[item.event_type]||"Amtliche Mitteilung")),
+      info(item.scope_note));
+    const actions=E("div","gov-event-actions");
+    append(actions,B("Land auswählen",()=>{state.governmentCountry=item.country_iso2;render()},"btn outline"),
+      A("Amtliche Quelle öffnen",item.source_url,"btn outline"));
+    card.append(actions);eventGrid.append(card);
+  }
+  timeline.append(eventGrid);
+  timeline.append(A("Weiterführender weltweiter Vergleich: CIA World Leaders · US-Behördenübersicht (keine nationale Primärquelle)", "https://www.cia.gov/resources/world-leaders"));
+  timeline.append(info("Das US-Verzeichnis ist eine externe sekundäre Recherchehilfe. Die nationale Primärquelle und deren Quellenzeitstand haben für veröffentlichte Regierungen-Datensätze Vorrang; durch die Verlinkung werden keine CIA-Daten importiert."));
+  view.append(timeline);
 }
 
 function newsroom(){
@@ -1103,6 +1153,12 @@ async function boot(){
     const registry=window.PoliticsGovernments.load(await response.json(),ISO);
     governmentRegistry={entities:registry.entities,loaded:registry.valid,issues:registry.issues};
   }catch(err){governmentRegistry={entities:[],loaded:false,issues:["Government registry data not loaded"]};console.warn("PoliticsFeed government registry:",err)}
+  try{
+    const response=await fetch("data/government-events.json",{cache:"no-store"});
+    if(!response.ok)throw Error("Official government notice data missing");
+    const events=window.PoliticsGovernments.loadEvents(await response.json(),governmentRegistry.entities,ISO);
+    governmentEvents={events:events.events,loaded:events.valid,issues:events.issues};
+  }catch(err){governmentEvents={events:[],loaded:false,issues:["Government notices could not be loaded"]};console.warn("PoliticsFeed government notices:",err)}
   const hash=location.hash.replace("#","");
   if(["dashboard","world","germany","elections","parties","governments","sources","settings"].includes(hash))state.view=hash;
   changeView(state.view);

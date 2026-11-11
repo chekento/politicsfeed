@@ -41,6 +41,7 @@ jobs:
           python -m json.tool data/source-health-history.json > /dev/null
           python -m json.tool data/news-history.json > /dev/null
           python -m json.tool data/governments.json > /dev/null
+          python -m json.tool data/government-events.json > /dev/null
           python -m json.tool manifest.webmanifest > /dev/null
           python -m json.tool data/parties.json > /dev/null
           python -m json.tool data/wikipedia-links.json > /dev/null
@@ -78,6 +79,8 @@ jobs:
         run: node tests/test_ranking.cjs
       - name: Government provenance registry validation
         run: node tests/test_governments.cjs
+      - name: Government dated official notice provenance and chronology
+        run: node tests/test_government_events.cjs
       - name: Explicit news filtering regression tests
         run: node tests/test_news_filter.cjs
       - name: User-declared adaptive dashboard settings validation
