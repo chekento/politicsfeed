@@ -21,7 +21,7 @@ try:
             page=browser.new_page(viewport=size,device_scale_factor=1)
             page.on("pageerror",lambda exc: errors.append(str(exc)))
             page.goto("http://127.0.0.1:8765",wait_until="networkidle",timeout=30000)
-            page.locator(".dash-card").wait_for(timeout=15000)
+            page.locator(".dash-card").first.wait_for(timeout=15000)
             assert page.locator("#civic-art").get_attribute("src").endswith("header-world.svg"),"Global start must not default to Germany or Ahrensburg"
             assert "Ahrensburg" not in page.locator("#civic-country-label").inner_text()
             assert page.locator(".location-card").count()==1
@@ -236,7 +236,7 @@ try:
             assert page.evaluate("JSON.parse(localStorage.getItem('politicsfeed-v0.1-local-settings')).priorityMode")=="personal"
             assert len(page.evaluate("JSON.parse(localStorage.getItem('politicsfeed-v0.1-local-settings')).youtubeShortcuts"))==4,"Explicit consent must save user-owned shortcuts"
             page.reload(wait_until="networkidle")
-            page.locator(".dash-card").wait_for(timeout=12000)
+            page.locator(".dash-card").first.wait_for(timeout=12000)
             assert page.locator("#civic-art").get_attribute("src").endswith("header-us.svg"),"Opted-in manual place country did not restore"
             go("parties")
             page.get_by_role("button",name="YouTube-Shortcuts").click()
