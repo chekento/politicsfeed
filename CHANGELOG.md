@@ -2,7 +2,7 @@
 
 ## v0.1.14-alpha · Android-Debug-Preview (2026-11-11)
 
-**Android packaging extension for the existing 0.1.14-alpha web release.** Added a proper offline Android project and an automated installation-ready Debug APK build pipeline, subject to a successful GitHub-run.
+**Android packaging extension for the existing 0.1.14-alpha web release.** Real installable Android Debug APK successfully built, signed, verified and published in the private GitHub prerelease on 2026-11-11.
 
 ### Android project and private tester flow
 - Added the Gradle-based native Android wrapper in `android/`, `settings.gradle` and `gradle.properties` with Android Gradle Plugin 8.7.3, JDK 17, Gradle 8.10.2, Android SDK 35, package `cloud.kosch.politicsfeed`, minSdk 26, targetSdk 35, versionName `0.1.14-alpha`.
@@ -14,8 +14,10 @@
 - CI includes the packaging/manifest checks. Generated assets and debug output are excluded via `.gitignore`.
 
 ### Test and release gate
-- **Pending until GitHub succeeds:** Android Gradle compilation, archive/signature checks, actual asset upload and prerelease publication. A source file or workflow alone is **not** an available APK.
-- No physical Samsung install, native accessibility check, Android system browser popup QA, production signing key or public-release/legal clearance is claimed. This preview uses standard disposable Debug signing and is intended only for visual/function inspection.
+- **Build verified and published:** PR #26 passed GitHub Application Checks, Python asset bundling test and real Android `:android:assembleDebug` with Android SDK 35. PR #26 was squash-merged to `main`, then [Android workflow run #43100534556](https://github.com/chekento/politicsfeed/actions/runs/43100534556) succeeded in both its build and prerelease jobs. Verified `classes.dex`, packaged `index.html`, news JSON, governments JSON, government events JSON, package ID `cloud.kosch.politicsfeed`, version `0.1.14-alpha` and APK Signature Scheme **v2** via `apksigner`.
+- **Real APK:** [PoliticsFeed-0.1.14-alpha-debug.apk](https://github.com/chekento/politicsfeed/releases/download/v0.1.14-alpha/PoliticsFeed-0.1.14-alpha-debug.apk) · 1,574,706 bytes · SHA-256: `56e86d3d4a84da6c30d0d693065a75745154a2b2c79586e15b270b7a1a3f2497`. Release `v0.1.14-alpha` is a **prerelease**, not final or publicly approved production distribution.
+- **Build fix before release:** the first workflow attempt failed in `android-actions/setup-android@v3` while requesting the obsolete `sdkmanager tools` package on the November 2026 runner. Replaced it with direct use of preinstalled SDK command-line tools; subsequent complete Android build and release succeeded.
+- No physical Samsung install, native accessibility check, Android system browser popup QA, production signing key or public-release/legal clearance is claimed. Device-testing backlog: [Issue #27](https://github.com/chekento/politicsfeed/issues/27). This preview uses standard disposable Debug signing and is intended only for visual/function inspection.
 - No native background RSS syncing or push; the snapshot becomes out of date after packaging.
 
 ---
