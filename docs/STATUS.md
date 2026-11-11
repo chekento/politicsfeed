@@ -30,6 +30,7 @@ Weighted estimate = sum(weight × delivery estimate) / 100, rounded; scores are 
 - [x] Externer CIA-World-Leaders-Index als **sekundäre** internationale Recherchehilfe gekennzeichnet; keine Drittquellen-Besetzungen oder Personen automatisch übernommen
 - [x] Node-Regressionsprüfungen und Desktop-/390px-Smartphone-Chromium-Assertions für Quellen-, Ereignis-, Länderwechsel- und Datenlückenanzeige ergänzt
 - [ ] Pull Request mit grünen Application Checks + Browser-QA prüfen und danach nach `main` mergen; CI-/Release-Ergebnis dokumentieren
+- [x] GitHub-Actions-Visual-QA auf `ubuntu-24.04` fixiert: `ubuntu-latest` migrierte auf das von Playwright 1.56 nicht unterstützte Ubuntu 26.04 und verhinderte Chromium-Installation. Neue grüne Browserprüfung nach Runner-Fix erforderlich.
 - [ ] Alle 171 bislang noch nicht erfassten Staaten einzeln mit offiziellen Institutionen-Primärquellen erschließen; Erreichbarkeit, Lizenz und regelmäßige Review-Intervalle pflegen
 - [ ] Für alle Staaten einzelne bestätigte Ämter, Amtsinhaber, Wahlverfahren, Koalitionen, Kabinettswechsel, Ministerien und regionale/kommunale Regierungen modellieren und datiert dokumentieren
 - [ ] Länder-/Region-News aus amtlich verifizierten Gebietsschlüsseln; mehrsprachige Quellen, Dokumente, politische Ereignisdossiers und nutzerkontrollierte Profi-Filter
