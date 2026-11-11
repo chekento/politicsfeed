@@ -1,12 +1,23 @@
 # PoliticsFeed — Global Political Intelligence
 
-**Current private release: v0.1.11-alpha (2026-11-11)**
+**Current private release: v0.1.12-alpha (2026-11-11)**
 
 [Historische Nachrichten-Zeitreihe](docs/NEWS-HISTORY.md) · [Meine YouTube-Shortcuts](docs/YOUTUBE-SHORTCUTS.md) · [News-Prioritäten](docs/PRIORITY.md) · [Quellenzuverlässigkeit](docs/RELIABILITY.md) · [YouTube-/Wikipedia-Quellen](docs/MEDIA.md) · [Globaler Parteienkatalog](docs/PARTIES.md) · [195-Länder-Erfassungsstand](docs/PARTY-COVERAGE.md) · [Nachrichten-Geografie & Quellengruppen](docs/SIGNALS.md) · [Erklärbare News-/Wahlanalytik](docs/ANALYTICS.md) · [Fortschritt & TODO mit Prozenten](docs/STATUS.md) · [Versions-Changelog](CHANGELOG.md) · [Vollständiges Commit-Protokoll](docs/COMMIT-LOG.md) · [Offene Karten-/Geodatenlizenzen](docs/MAPS.md) · [Rechtliche Freigabeliste](docs/COMPLIANCE.md) · [Roadmap](docs/ROADMAP.md)
 
 ![PoliticsFeed App-Icon](assets/icon.svg)
 
 **Die GitHub-Startseite enthält dauerhaft die Links zu allen Versionen und jedem dokumentierten Änderungs-Commit.** Der genaue technische Änderungsverlauf wird nach Code-Pushes automatisch erzeugt. Die Versionshinweise werden für jedes Release zusätzlich im CHANGELOG.md geführt.
+
+### v0.1.12-alpha – Geführtes Politik-Dashboard und weltweites Regierungsregister-Grundmodell
+
+- **Neuer Menüpunkt „Mein Dashboard“:** sechs klickbare, datenquellentransparente Kacheln für aktuelle RSS-Titel, Quelleneinträge, Parteiennamen, Regierungen, Wahlzentrum und Weltatlas; visuelle Microinteractions (inklusive Unterstützung für reduzierte Bewegung).
+- **Freiwillige dreistufige Einrichtung:** Land/DE-Pilotregion, Quellentyp und Anzeigeumfang (20/50/100 nachladbare Meldungen), ausdrücklich markierte Themen und optionales lokales Speicher-Opt-in. Ohne Einwilligung keine dauerhafte Speicherung, kein politisches Profil.
+- **Newsroom:** Weitere passende RSS-Titel lassen sich nachladen, statt nach 100 Einträgen endgültig abgeschnitten zu bleiben; technische Daten- und Quellenfilter bleiben transparent.
+- **Regierungen der Welt:** neue quellenpflichtige **Registerstruktur** und Ländersuche (195 Staaten), anfänglich ohne aktuelle Regierungsbesetzungs-Datensätze. „Nicht erfasst“ ist keine Behauptung, dass eine Regierung fehlt.
+- **Tests:** Node-Validierung für Regierungsschema und Einrichtung; Desktop-/Smartphone-Chromium-Smoketests für Wizard, Datendichte, Datenlücken und Navigation.
+- **Wichtig:** Weder 195 vollständige Regierungsprofile noch vollständige weltweite Parteien- oder Regionalnews-Abdeckung sind damit erreicht. Die erweiterte global-hyperlokale Erfassung steht weiterhin aus.
+
+Details: [Adaptive Einrichtung](docs/ADAPTIVE-SETUP.md) · [Weltweite Regierungen – Methodik](docs/GOVERNMENTS.md) · [Backlog](docs/STATUS.md) · [Changelog](CHANGELOG.md).
 
 ### v0.1.11 – Reale Länderquellen-Abdeckung statt irreführender Nullen
 

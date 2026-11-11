@@ -1,5 +1,37 @@
 # Changelog
 
+## v0.1.12-alpha — 2026-11-11
+
+**Private development preview: adaptive political dashboard and provenance-gated global government data scaffolding. This is NOT a populated worldwide government, parties or news dataset.**
+
+### Added — Mein Dashboard / aktive Oberfläche
+- New **Mein Dashboard** navigation target with six clickable, source-labeled tiles: currently visible fresh RSS headlines, enabled feeds, source-attributed party-name candidates, government records (if verified), explicit election results non-availability, and world country selector. Tiles open real existing app modules.
+- Responsive two-/three-/one-column dashboard layouts with lightweight entrance motion, hover/focus transitions, clear action affordances and full `prefers-reduced-motion` support. Animation does not imply live data or create synthetic counts.
+- **Three-step guided, non-blocking setup:** explicit country and pilot Germany region, RSS source type, article-display density (20/50/100 entries per user-requested load), manual topic preferences and *unticked* local-storage consent. Values are validated by a separate `setup.js`; no geolocation, political inference or click tracking.
+- Existing privacy controls respected: without opt-in only memory state; a prior opt-in can be withdrawn; full deletion now also resets wizard and article density. Backwards-compatible preference key.
+- Newsroom now has a clear **Weitere Meldungen anzeigen** action, making all currently matching RSS titles accessible beyond the previous hard 100-entry display cap. Compact mode retains publisher metadata and original link; filters still show their effect.
+
+### Added — governments worldwide, structurally only
+- `data/governments.json`: empty, explicit 195-country targeted provenance registry **without invented ministers, governments or office-holder data**. Zero registered entities means **not yet researched**, not no governments.
+- `governments.js`: source-required record validation (ISO 2, stable entity ID, role, source HTTPS URL, UTC date string, status, optional validity window), duplicate and invalid record rejection, separate historical/current-documentation coverage outputs.
+- New Governments view with full 195-country selector, explicitly unresearched state, German official research entry link and methodology; no unreviewed political office-holder claims.
+- Documentation `docs/GOVERNMENTS.md` specifies long-term verified government, institution and historic-officeholder data contract and regional expansion.
+
+### Verification / expected acceptance
+- Added deterministic `tests/test_setup.cjs` and `tests/test_governments.cjs`, JS syntax/JSON validation, and explicit CI workflow steps.
+- Expanded genuine Chromium desktop/390px phone smoke tests for wizard steps, explicit storage consent, interactive tiles, news pagination and government unknown-coverage state.
+- Expanded visual QA path triggers to include `setup.js`, `governments.js` and `data/governments.json`.
+- Documentation updated in README, STATUS, ROADMAP, ADAPTIVE-SETUP and GOVERNMENTS. **Workflow CI results must be observed after PR creation before declaring acceptance.**
+
+### Still open
+- **No verified government entity records were imported in this version.** Source harvesting, review workflow, temporal office-holder histories, political party/coalition and government-institution linking are major tasks.
+- No comprehensive global party coverage or nation/region news provider coverage; no current official election results, no confirmed event dossier, no source-licensed public launch.
+- More fine-grained newsroom custom views, owner groups, languages, advanced search, chronology/entity context, live publication ingestion and deep multi-year archives remain planned.
+- Physical Android accessibility/performance testing and legal/publication rights clearance remain mandatory.
+
+---
+
+
 ## v0.1.11-alpha — 2026-11-11
 
 **Private development preview — transparent national RSS coverage and defensible history empty states. No new international source asserted.**
