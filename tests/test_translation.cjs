@@ -1,0 +1,16 @@
+"use strict";
+const assert=require("node:assert/strict");
+const t=require("../translation.js");
+assert.equal(t.normalizeLocale("en-US"),"en");
+assert.equal(t.normalizeLocale("fr-CA"),"fr");
+assert.equal(t.normalizeLocale("ar"),"de","Unsupported locale must never falsely promise translation");
+assert.equal(t.label("governments","fr"),"Gouvernements");
+assert.equal(t.label("news","es"),"Noticias");
+assert.equal(t.label("dashboard","zz"),"Dashboard");
+assert.equal(t.requestPolicy({userRequested:true,contentType:"app_ui",rights:"app_owned",targetLocale:"it"}),true);
+assert.equal(t.requestPolicy({userRequested:true,contentType:"licensed_excerpt",rights:"licensed",targetLocale:"ja"}),true);
+assert.equal(t.requestPolicy({userRequested:true,contentType:"permitted_full_text",rights:"explicit_permission",targetLocale:"fr"}),true);
+assert.equal(t.requestPolicy({userRequested:true,contentType:"rss_headline",rights:"unreviewed",targetLocale:"fr"}),false);
+assert.equal(t.requestPolicy({userRequested:true,contentType:"permitted_full_text",rights:"unknown",targetLocale:"fr"}),false);
+assert.equal(t.requestPolicy({userRequested:false,contentType:"app_ui",rights:"app_owned",targetLocale:"fr"}),false);
+console.log("Offline language labels and strict translation copyright/consent policy passed.");
