@@ -3,9 +3,90 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **504**
+Anzahl dokumentierter Commits: **510**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-11T13:43:17+01:00 · `b176f620ce7e`
+
+**Commit:** feat(v0.1.12): adaptive political dashboard and sourced government registry foundation
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/b176f620ce7e99180749645506dc18a9264badcc)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `.github/workflows/ci.yml` |
+| M | `.github/workflows/visual.yml` |
+| M | `CHANGELOG.md` |
+| M | `README.md` |
+| M | `app.js` |
+| A | `docs/ADAPTIVE-SETUP.md` |
+| A | `docs/GOVERNMENTS.md` |
+| M | `docs/ROADMAP.md` |
+| M | `docs/STATUS.md` |
+| M | `index.html` |
+| A | `setup.js` |
+| M | `styles.css` |
+| M | `tests/smoke_ui.py` |
+| A | `tests/test_setup.cjs` |
+
+## 2026-11-11T12:38:23Z · `8a1cc2142f48`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/8a1cc2142f48ff5fd3df1794c7f51a296226ebc7)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news-history.json` |
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-11T12:34:13Z · `d22810f0405d`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/d22810f0405dbed8e750ae258fa97fae259acc1d)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news-history.json` |
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-11T12:32:35Z · `294e8dbae97d`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/294e8dbae97dcb78efcf06efacc0802017d0f7d8)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news-history.json` |
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-11T13:32:00+01:00 · `0cf22b76ae60`
+
+**Commit:** feat(v0.1.12): scaffold sourced government registry — tests/test_governments.cjs
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/0cf22b76ae60f4d23a9d79c3b259e5952b8bf029)
+
+| Änderung | Pfad |
+|:--|:--|
+| A | `data/governments.json` |
+| A | `governments.js` |
+| A | `tests/test_governments.cjs` |
+
+## 2026-11-11T12:23:41Z · `2e7365ec2a2f`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/2e7365ec2a2f5071e690acd649c6573a1ba06b70)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-11T12:23:26Z · `6f4529d09f0d`
 
