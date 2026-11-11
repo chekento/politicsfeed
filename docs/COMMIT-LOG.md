@@ -3,9 +3,39 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **575**
+Anzahl dokumentierter Commits: **578**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-11T23:20:51+01:00 · `2350b6a4b06d`
+
+**Commit:** docs(android): v0.1.15 GPS opt-in, corrected APK checksum and private 404 access guidance
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/2350b6a4b06de28511032d55b3114eba96594eed)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `android/RELEASE-NOTES.md` |
+
+## 2026-11-11T23:20:49+01:00 · `a3c8923ff7da`
+
+**Commit:** docs(android): v0.1.15 GPS opt-in, corrected APK checksum and private 404 access guidance
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/a3c8923ff7da2731960a81adb5501ddaf8099488)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `android/README.md` |
+
+## 2026-11-11T22:20:02Z · `022eca85a707`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/022eca85a7077b44af16b4bb3e729aa64358470a)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-11T23:19:53+01:00 · `834bce73e37b`
 
