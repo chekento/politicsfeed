@@ -5,6 +5,7 @@ Calendar days are UTC *collection* dates, NEVER assumed event dates.
 No article text, user interests, political scores, authors or external requests.
 A publisher may syndicate the same URL in multiple feeds: count its ID once.
 """
+import copy
 import datetime as dt
 import json
 import re
@@ -50,7 +51,9 @@ def aggregate(previous,articles,checked_at,topic_classifier=None):
     for key,record in days.items():
         if key>=cutoff.isoformat():
             recent_ids.update(record.get("article_ids") or [])
-    record=dict(days.get(day) or {
+    # Nested counters/IDs belong to the new snapshot, not to previous.
+    # A second collector run on the same date must never mutate its input.
+    record=copy.deepcopy(days.get(day) or {
         "observed_new_titles":0,
         "new_titles_by_country":{},
         "new_titles_by_source":{},
