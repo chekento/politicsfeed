@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 290" role="img" aria-label="Originalillustration einer Regierungsarchitektur">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071b31"/><stop offset=".55" stop-color="#164764"/><stop offset="1" stop-color="#061827"/></linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#adf4e6" stop-opacity=".62"/><stop offset=".6" stop-color="#50afd1" stop-opacity=".35"/><stop offset="1" stop-color="#082a3d"/></linearGradient>
+<linearGradient id="stone" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#607b88"/><stop offset="1" stop-color="#172e41"/></linearGradient>
+</defs><rect width="1160" height="290" fill="url(#sky)"/>
+<g opacity=".22" stroke="#8cbed7" fill="none"><path d="M0 76q210-88 430-6t400-30 330 4"/><path d="M0 132q260-72 470-18t380-24 310 24"/></g>
+<g opacity=".62"><circle cx="1030" cy="42" r="77" fill="#32bbc9" opacity=".07"/><circle cx="830" cy="115" r="125" fill="#5dcab2" opacity=".05"/></g><g transform="translate(370 -10)" fill="none" stroke="#7adbd0" stroke-width="4" opacity=".8"><circle cx="450" cy="155" r="125"/><ellipse cx="450" cy="155" rx="54" ry="125"/><path d="M330 155h240M350 98h200M350 212h200"/><path d="M450 30v250"/></g><rect x="0" y="255" width="1160" height="35" fill="#071421"/><path d="M0 254h1160" stroke="#39aaa8" stroke-opacity=".45"/><g stroke="#5ac5d0" stroke-opacity=".28"><path d="M22 270h1114M115 279h900"/></g></svg>
