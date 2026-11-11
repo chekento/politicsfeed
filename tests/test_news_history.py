@@ -30,6 +30,19 @@ class HistoryTests(unittest.TestCase):
         self.assertEqual(third["days"]["2026-11-12"]["observed_new_titles"],1)
         self.assertEqual(third["observed_unique_title_count_in_retained_period"],4)
 
+    def test_same_day_runs_do_not_mutate_previous_snapshot(self):
+        first=aggregate({},[story(31)],"2026-11-11T01:00:00Z",classify_topics)
+        original=json.loads(json.dumps(first))
+        second=aggregate(first,[story(31),story(32,"GB",source="publisher-b")],
+                         "2026-11-11T02:00:00Z",classify_topics)
+        self.assertEqual(first,original,"Aggregation must not mutate its previous input")
+        self.assertEqual(first["days"]["2026-11-11"]["observed_new_titles"],1)
+        self.assertEqual(first["days"]["2026-11-11"]["collector_runs"],1)
+        self.assertEqual(second["days"]["2026-11-11"]["collector_runs"],2)
+        self.assertEqual(second["days"]["2026-11-11"]["observed_new_titles"],2)
+        self.assertEqual(second["days"]["2026-11-11"]["new_titles_by_country"],{"DE":1,"GB":1})
+        self.assertEqual(len(second["days"]["2026-11-11"]["article_ids"]),2)
+
     def test_stale_and_invalid_are_excluded(self):
         result=aggregate({},[story(1,stale=True),{"id":"bad","title":"Wahl"},story(3,published=None)],
                          "2026-11-11T22:00:00Z",classify_topics)
