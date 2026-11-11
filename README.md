@@ -1,12 +1,22 @@
 # PoliticsFeed — Global Political Intelligence
 
-**Current private release: v0.1.12-alpha (2026-11-11)**
+**Current private release: v0.1.13-alpha (2026-11-11)**
 
 [Historische Nachrichten-Zeitreihe](docs/NEWS-HISTORY.md) · [Meine YouTube-Shortcuts](docs/YOUTUBE-SHORTCUTS.md) · [News-Prioritäten](docs/PRIORITY.md) · [Quellenzuverlässigkeit](docs/RELIABILITY.md) · [YouTube-/Wikipedia-Quellen](docs/MEDIA.md) · [Globaler Parteienkatalog](docs/PARTIES.md) · [195-Länder-Erfassungsstand](docs/PARTY-COVERAGE.md) · [Nachrichten-Geografie & Quellengruppen](docs/SIGNALS.md) · [Erklärbare News-/Wahlanalytik](docs/ANALYTICS.md) · [Fortschritt & TODO mit Prozenten](docs/STATUS.md) · [Versions-Changelog](CHANGELOG.md) · [Vollständiges Commit-Protokoll](docs/COMMIT-LOG.md) · [Offene Karten-/Geodatenlizenzen](docs/MAPS.md) · [Rechtliche Freigabeliste](docs/COMPLIANCE.md) · [Roadmap](docs/ROADMAP.md)
 
 ![PoliticsFeed App-Icon](assets/icon.svg)
 
 **Die GitHub-Startseite enthält dauerhaft die Links zu allen Versionen und jedem dokumentierten Änderungs-Commit.** Der genaue technische Änderungsverlauf wird nach Code-Pushes automatisch erzeugt. Die Versionshinweise werden für jedes Release zusätzlich im CHANGELOG.md geführt.
+
+### v0.1.13-alpha – Amtliche Regierungsquellen und erweiterte Nachrichtenfilter
+
+- **Fünf tatsächlich recherchierte institutionelle Regierungs-Einstiege** in Deutschland, Kanada, Australien, Neuseeland und Irland: jeweils amtliche Original-URL, Prüfdatum und auf den einzelnen Quellenbeleg begrenzte Gültigkeitsaussage. Keine Behauptung vollständiger Kabinette oder der heutigen Amtsinhaber.
+- Die Regierungen-Seite zeigt recherchierte Quellen pro Staat, Originalbelege, Quellenstände und **190 Staaten ohne erfasste Regierungs-Institutions-Einstiege**. Keine künstliche Nullregierung.
+- **Vier neue kombinierbare Newsroom-Filter:** Veröffentlichungszeitraum (alle/24h/7d/30d), konkreter Quellen-Feed, wörtliches Titelthema und Frisch-/ALT-Status. Zeitfilter sind an das `published_at`-Feld und die Gerätezeit gebunden, nicht an ein nachweisbares politisches Ereignisdatum.
+- Reset auf eine neutrale vollständige Ansicht; alle Filter lokal und nur nach bereits erteilter Einwilligung persistent. Original-Metadaten und Historien werden nicht manipuliert.
+- Neue Offline-Regressionstests sowie echte Chromium-Desktop-/Phone-UI-Szenarien für Regierungseinträge und Nachrichtenfilter. Weiterhin kein öffentlich freigegebenes Produkt.
+
+[Methodik Regierungsregister](docs/GOVERNMENTS.md) · [News-Filter-Handbuch](docs/NEWS-FILTERS.md) · [Fortschritt](docs/STATUS.md).
 
 ### v0.1.12-alpha – Geführtes Politik-Dashboard und weltweites Regierungsregister-Grundmodell
 
