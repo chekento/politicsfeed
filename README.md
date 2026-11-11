@@ -1,12 +1,23 @@
 # PoliticsFeed — Global Political Intelligence
 
-**Current private release: v0.1.13-alpha (2026-11-11)**
+**Current private release: v0.1.14-alpha (2026-11-11)**
 
 [Historische Nachrichten-Zeitreihe](docs/NEWS-HISTORY.md) · [Meine YouTube-Shortcuts](docs/YOUTUBE-SHORTCUTS.md) · [News-Prioritäten](docs/PRIORITY.md) · [Quellenzuverlässigkeit](docs/RELIABILITY.md) · [YouTube-/Wikipedia-Quellen](docs/MEDIA.md) · [Globaler Parteienkatalog](docs/PARTIES.md) · [195-Länder-Erfassungsstand](docs/PARTY-COVERAGE.md) · [Nachrichten-Geografie & Quellengruppen](docs/SIGNALS.md) · [Erklärbare News-/Wahlanalytik](docs/ANALYTICS.md) · [Fortschritt & TODO mit Prozenten](docs/STATUS.md) · [Versions-Changelog](CHANGELOG.md) · [Vollständiges Commit-Protokoll](docs/COMMIT-LOG.md) · [Offene Karten-/Geodatenlizenzen](docs/MAPS.md) · [Rechtliche Freigabeliste](docs/COMPLIANCE.md) · [Roadmap](docs/ROADMAP.md)
 
 ![PoliticsFeed App-Icon](assets/icon.svg)
 
 **Die GitHub-Startseite enthält dauerhaft die Links zu allen Versionen und jedem dokumentierten Änderungs-Commit.** Der genaue technische Änderungsverlauf wird nach Code-Pushes automatisch erzeugt. Die Versionshinweise werden für jedes Release zusätzlich im CHANGELOG.md geführt.
+
+### v0.1.14-alpha – Weltweites Regierungs-Quellenregister und datierte amtliche Chronik
+
+- **Von 5 auf 24 Staaten mit individuell recherchierten amtlichen Regierungs-/Kabinetts-Quelleneinstiegen** (19 neue Länder; originale HTTPS-Primärquellen mit Prüfdatum 11.11.2026 und ausdrücklichem Quellenumfang). **171 Staaten sind weiterhin nicht recherchiert** – kein Beleg für fehlende Regierungen.
+- **Neue separate amtliche Regierungsmitteilungs-Chronik mit fünf datierten Belegen** (FR, DK, SI, NO, JP), jeweils Original-URL, Ereignisdatum, Institutionsreferenz und überprüftem Reviewdatum. Der Verlauf ist kein vollständiger Ereignisfeed und enthält keine importierten aktuellen Amtsträger oder Wahlresultate.
+- **Interaktiver Regierungsbrowser:** 24 direkt anklickbare Länderchips, 195-staatiger Selektor bleibt vorhanden; Länder ohne bestätigte Quellen oder Ereignisse werden klar als **nicht recherchiert** ausgewiesen. Neue Timeline mit auswählbaren Ländern und direkten amtlichen Originalbelegen; reduzierte Animationen und Smartphone-Layout.
+- **Forschungshilfe:** externer Link auf das CIA-World-Leaders-Verzeichnis als ausdrücklich **sekundäre** US-Behördenperspektive, die nationale Primärquellen nicht ersetzt und deren Daten nicht importiert werden.
+- Strengere Schema- und Ereignistests, gültige Institution-Land-Verknüpfung, ausschließlich zulässige offizielle Ereignistypen und kalendarisch korrekte Datumsvorgaben; Desktop-/Mobil-Chromium-Smoke erweitert.
+- **Detaillierte Quellen-/Rechts- und Abdeckungsdokumentation:** [24 Regierungs-Einstiege](docs/GOVERNMENTS.md), [Amtliche Ereignis-Chronik](docs/GOVERNMENT-EVENTS.md), [Status und Aufgaben](docs/STATUS.md), [CHANGELOG](CHANGELOG.md).
+
+**Weiter offen:** vollständige Regierungen, aktuelle Amtsinhaber, parteipolitische Beziehungen, Quellenrechte, alle internationalen Parteien, 171 andere Länderquellen, regionale Nachrichten- und Wahlregister sowie der rechtliche Produktiv-Release.
 
 ### v0.1.13-alpha – Amtliche Regierungsquellen und erweiterte Nachrichtenfilter
 
