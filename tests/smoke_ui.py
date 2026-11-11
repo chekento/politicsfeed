@@ -249,7 +249,7 @@ try:
             page.context.grant_permissions(["geolocation"],origin="http://127.0.0.1:8765")
             page.context.set_geolocation({"latitude":48.8566,"longitude":2.3522,"accuracy":5000})
             page.get_by_role("button",name="Land einmalig per Standortfreigabe bestimmen").click()
-            page.wait_for_function("document.querySelector('#civic-art').getAttribute('src').endsWith('header-fr.svg')",timeout=14000)
+            page.locator('.topbar[data-civic-country="FR"]').wait_for(timeout=14000)
             assert page.evaluate("localStorage.getItem('politicsfeed-v0.1-local-settings')") is None,"Geolocation without opt-in must not persist"
             assert "GPS" in page.locator(".location-feedback").first.inner_text() or "Gerätefreigabe" in page.locator(".location-feedback").first.inner_text()
             if device=="phone":
