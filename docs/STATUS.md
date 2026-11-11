@@ -28,7 +28,7 @@ Weighted estimate = sum(weight × delivery estimate) / 100, rounded; scores are 
 - [x] Im Newsroom zusätzliche Filter für Publikationszeitraum, exakten RSS-Feed, Titelthema und Frisch-/ALT-Status samt neutralem Reset und explizitem Datumshinweis
 - [x] News-Filter bleiben ohne bestehendes Opt-in im Sitzungsspeicher; mit Opt-in nach Validierung gespeichert; vollständige Löschfunktion schließt neue Filter ein
 - [x] Isolierte Node-Tests für alle Filter und Government-Quellen; echte Desktop-/Mobil-Chromium-Abläufe für Einstellungen und Quellenbelege hinzugefügt
-- [ ] CI von PR und Merge-Status erfolgreich verifizieren; anschließend tatsächliche Ergebnisse hier vermerken
+- [x] PR #24 nach erfolgreichen Application Checks, Node-Schema-/Newsfilter-Regressionsprüfungen und echter Chromium-Desktop-/390px-Mobile-Browser-QA am 2026-11-11 per Squash-Merge nach `main` integriert
 - [ ] Nachweise für aktuelle und historische Amtsinhaber je Land und Institution sowie jährliche Neuprüfung; noch **keine vollständigen Regierungen** erfasst
 - [ ] 190 weitere Staaten recherchieren, autorisierte Primärquellen prüfen und dokumentieren, Rechtslage und Länderabdeckung transparent halten
 - [ ] Mehrsprachige Region-News, amtliche Ereignis-IDs, Publisher-Gruppen, mehrere Profile und revisionsfähige Datenarchive als getrennte Folgebausteine
