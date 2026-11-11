@@ -96,6 +96,56 @@ function A(text,url,cls="external"){
 function B(label,action,cls="btn"){const b=E("button",cls,label);b.type="button";b.addEventListener("click",action);return b}
 function info(text){return E("p","note",text)}
 function hero(kicker,title,description){const out=E("section","hero");append(out,E("div","eyebrow",kicker),E("h1","title",title),E("p","lead",description));return out}
+function requestDeviceCountry(target=state){
+  const status=view.querySelector(".location-feedback");
+  if(!navigator.geolocation){if(status)status.textContent="Standortzugriff auf diesem Gerät nicht verfügbar. Bitte Land manuell auswählen.";return}
+  if(status)status.textContent="Warte auf ausdrückliche Standortfreigabe des Browsers/Android-Systems …";
+  // This call ONLY follows a user's click. Coordinates remain volatile, are never saved or sent.
+  navigator.geolocation.getCurrentPosition(async pos=>{
+    try{
+      const r=await fetch("data/geo/world-110m.geojson");
+      if(!r.ok)throw Error("Lokale Geometrie nicht verfügbar");
+      const code=window.PoliticsLocation.countryFromCoordinates(pos.coords.latitude,pos.coords.longitude,await r.json(),ISO);
+      if(!code){if(status)status.textContent="Dein Land ist in dieser vereinfachten Karte nicht eindeutig bestimmbar. Bitte manuell wählen.";return}
+      target.country=code;target.region="DE";target.city="";
+      if(target===state){state.locationCity="";state.locationMethod="device";persist()}
+      else target.locationMethod="device";
+      render();
+    }catch(err){if(status)status.textContent="Lokale Länderzuordnung fehlgeschlagen. Bitte Land manuell auswählen."}
+  },error=>{
+    if(status)status.textContent=(error.code===1?"Standortzugriff abgelehnt":"Standort nicht verfügbar")+
+      ". Die App bleibt weltweit nutzbar; wähle dein Land manuell.";
+  },{enableHighAccuracy:false,timeout:12000,maximumAge:300000});
+}
+function locationPanel(){
+  const panel=E("section","location-card");
+  append(panel,E("span","eyebrow","STANDORT · FREIWILLIG · LOKAL"),
+    E("h2","","Deine Region bestimmen"),
+    info("Kein vorausgewählter Wohnort. Du kannst weltweit starten, ein Land und eine Stadt manuell eingeben oder einmalig nach Freigabe dein Land auf diesem Gerät erkennen lassen. Der Standort wird nicht an einen Geocoding-Dienst übertragen."));
+  const form=E("form","location-form");
+  const select=E("select","field");
+  select.setAttribute("aria-label","Standort-Land manuell auswählen");
+  select.append(new Option("Weltweit / kein Standort","ALL"));
+  for(const code of [...ISO].sort((a,b)=>countryName(a).localeCompare(countryName(b),"de")))
+    select.append(new Option(countryName(code),code));
+  select.value=state.country;
+  const city=E("input","field");city.type="text";city.maxLength=80;
+  city.placeholder="Ort / Stadt (optional; manuell)";
+  city.setAttribute("aria-label","Ort oder Stadt manuell eingeben");city.value=state.locationCity;
+  const save=E("button","btn primary","Region übernehmen");save.type="submit";
+  form.addEventListener("submit",ev=>{
+    ev.preventDefault();state.country=select.value;state.region="DE";state.locationCity=window.PoliticsLocation.cleanCity(city.value);
+    state.locationMethod="manual";persist();render();
+  });
+  append(form,select,city,save);panel.append(form);
+  panel.append(B("Land einmalig per Standortfreigabe bestimmen",()=>requestDeviceCountry(),"btn outline location-detect"));
+  const feedback=E("p","note location-feedback",state.locationMethod==="none"?"Weltweit ist der neutrale Startzustand.":state.locationMethod==="manual"?
+    "Manueller Fokus: "+(state.country==="ALL"?"Weltweit":countryName(state.country))+
+      (state.locationCity?" · "+state.locationCity:"")+". Stadtnamen sind noch keine bestätigte kommunale Nachrichten-Zuordnung.":
+    "Land durch einmalige Gerätefreigabe bestimmt: "+countryName(state.country)+". Es wurden keine GPS-Koordinaten gespeichert.");
+  panel.append(feedback);
+  return panel;
+}
 function headline(title,small){const h=E("div","heading");append(h,E("h2","",title),E("span","note",small||""));return h}
 function stat(label,value,sub){const c=E("div","stat");append(c,E("div","label",label),E("div","num",value),E("div","micro",sub));return c}
 function card(title,description,tag){const c=E("article","card");if(tag)c.append(E("span","badge",tag));append(c,E("h3","",title),E("p","",description));return c}
@@ -519,6 +569,7 @@ function dashboard(){
     shortcut("Weltatlas","195 Staaten","Wählbar · aktuelle nationale RSS-Abdeckung stark begrenzt","world")
   );
   view.append(headline("Datenlage auf einen Blick","Jede Kachel öffnet einen echten Bereich · Stand: "+(news.checked_at?time(news.checked_at):"kein RSS-Abruf")),cards);
+  view.append(locationPanel());
   if(!state.setupComplete){
     view.append(setupWizard());
   }else{
@@ -537,7 +588,7 @@ function setupWizard(){
   const api=window.PoliticsSetup;
   const panel=E("section","setup-panel");
   panel.setAttribute("aria-label","Geführte Dashboard-Einrichtung");
-  const draft=state.setupDraft||{country:state.country,region:state.region,sourceType:state.sourceType,
+  const draft=state.setupDraft||{country:state.country,region:state.region,city:state.locationCity,locationMethod:state.locationMethod,sourceType:state.sourceType,
     density:state.newsDensity,topics:[...state.priorityTopics],consent:state.persist};
   state.setupDraft=draft;
   const step=Math.max(0,Math.min(2,state.setupStep));
@@ -553,6 +604,15 @@ function setupWizard(){
       country.append(new Option(countryName(code),code));
     country.value=draft.country;country.addEventListener("change",()=>{draft.country=country.value;draft.region="DE";render()});
     label.append(country);content.append(label);
+    const geo=B("Mein Land nach Freigabe bestimmen",()=>requestDeviceCountry(draft),"btn outline location-detect");
+    content.append(geo);
+    const city=E("label","setup-field");city.append(E("span","","Ort/Stadt (optional, frei eingetragen; keine automatische Lokalnews-Garantie)"));
+    const cityField=E("input","field");cityField.type="text";cityField.maxLength=80;
+    cityField.setAttribute("aria-label","Dashboard-Ort manuell eingeben");
+    cityField.value=draft.city||"";
+    cityField.addEventListener("change",()=>{draft.city=window.PoliticsLocation.cleanCity(cityField.value);draft.locationMethod="manual"});
+    city.append(cityField);content.append(city);
+    content.append(E("p","note location-feedback","GPS wird nur auf Knopfdruck angefragt. Keine Standortübermittlung an externe Anbieter."));
     if(draft.country==="DE"){
       const regional=E("label","setup-field");regional.append(E("span","","Deutschland: Gebietstiefe"));
       const select=E("select","field");select.setAttribute("aria-label","Dashboard-Region auswählen");
@@ -599,6 +659,8 @@ function setupWizard(){
   else actions.append(B("Meine Politik-Zentrale übernehmen",()=>{
     const options=api.normalize(draft,ISO,REGIONS.map(r=>r[0]),(window.PoliticsRanking?.TOPICS||[]).map(t=>t.id));
     state.country=options.country;state.region=options.region;state.sourceType=options.sourceType;
+    state.locationCity=window.PoliticsLocation.cleanCity(draft.city);
+    state.locationMethod=draft.locationMethod||"manual";
     state.newsDensity=options.density;state.newsVisibleCount=null;state.priorityTopics=options.topics;
     if(options.topics.length)state.priorityMode="personal";
     if(!options.consent){try{localStorage.removeItem(storageKey)}catch{}}
@@ -1105,13 +1167,14 @@ function sources(){
 }
 function settings(){
   view.append(hero("PRIVACY BY DESIGN","Settings & Compliance","Kein Konto, keine Werbetracker, keine Remote-Schriftarten, keine KI-Stimmenanalyse und keine politische Nutzerbewertung. Es werden nur lokale Einstellungen für den freiwilligen Fokus angeboten."));
+  view.append(locationPanel());
   const layout=E("div","split"),left=E("div","panel"),right=E("div","panel");
   append(left,E("h3","","Lokale Speicherung"),info("Ohne Einwilligung bleiben Filter, YouTube-Suchshortcuts, bevorzugte Themen, Prioritätsgewichte und selbst eingetragene Schlagwörter nur im Arbeitsspeicher dieser Browsersitzung. Erst nach ausdrücklicher Zustimmung speichert der Browser sie lokal. Die App übermittelt daraus kein politisches Nutzerprofil an einen Server."));
   const wrap=E("label","switch");const checkbox=E("input");checkbox.type="checkbox";checkbox.checked=state.persist;checkbox.addEventListener("change",()=>{state.persist=checkbox.checked;if(state.persist)persist();else try{localStorage.removeItem(storageKey)}catch{};render()});append(wrap,checkbox,E("span","","Ich stimme ausdrücklich dem lokalen Speichern meiner Auswahl zu."));left.append(wrap);
   left.append(B("Dashboard-Assistent öffnen",()=>{state.setupComplete=false;state.setupStep=0;state.setupDraft=null;changeView("dashboard")},"btn outline"));
   left.append(B("News-Prioritäten einstellen",()=>{state.priorityOpen=true;changeView("news")},"btn outline"));
   left.append(B("Meine YouTube-Shortcuts",()=>{state.partySubtab="shortcuts";changeView("parties")},"btn outline"));
-  left.append(E("div","divider"));left.append(B("Alle lokalen Einstellungen löschen",()=>{try{localStorage.removeItem(storageKey)}catch{}state.persist=false;state.disabledSources.clear();state.watch=[];state.countryWatch=[];state.country="ALL";state.search="";state.region="DE";state.sourceType="all";state.priorityMode="latest";state.priorityTopics=[];state.priorityKeywords=[];state.priorityCountry="ALL";state.priorityWeights={...window.PoliticsRanking.BASE};state.priorityOpen=false;state.youtubeShortcuts=window.PoliticsShortcuts.defaults();state.partySubtab="catalog";state.shortcutEditing=null;state.newsDensity="research";state.newsVisibleCount=null;state.newsPeriod="any";state.newsFeed="ALL";state.newsTopic="ALL";state.newsFreshness="all";state.newsFiltersOpen=false;state.setupComplete=false;state.setupDraft=null;state.setupStep=0;render()},"btn warn"));
+  left.append(E("div","divider"));left.append(B("Alle lokalen Einstellungen löschen",()=>{try{localStorage.removeItem(storageKey)}catch{}state.persist=false;state.disabledSources.clear();state.watch=[];state.countryWatch=[];state.country="ALL";state.search="";state.region="DE";state.land="";state.locationCity="";state.locationMethod="none";state.userSources=[];state.locale="de";state.sourceType="all";state.priorityMode="latest";state.priorityTopics=[];state.priorityKeywords=[];state.priorityCountry="ALL";state.priorityWeights={...window.PoliticsRanking.BASE};state.priorityOpen=false;state.youtubeShortcuts=window.PoliticsShortcuts.defaults();state.partySubtab="catalog";state.shortcutEditing=null;state.newsDensity="research";state.newsVisibleCount=null;state.newsPeriod="any";state.newsFeed="ALL";state.newsTopic="ALL";state.newsFreshness="all";state.newsFiltersOpen=false;state.setupComplete=false;state.setupDraft=null;state.setupStep=0;render()},"btn warn"));
   append(right,E("h3","","Rechts- und Transparenzstatus"),info("v0.1.0-alpha ist ein Entwicklungsstand, keine rechtsverbindliche Zertifizierung. Vor öffentlichem Betrieb sind vollständiges Impressum, konkrete Datenschutzhinweise und die Rechteprüfung aller Quellen erforderlich."));
   const tags=E("div","pill-row");append(tags,badge("Keine KI-generierten News"),badge("Kein Tracking"),badge("Launch-Gate offen","warn"));right.append(tags);
   append(layout,left,right);view.append(layout);
