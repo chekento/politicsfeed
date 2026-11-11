@@ -38,10 +38,18 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: "8.10.2"
-      - name: Install Android SDK
-        uses: android-actions/setup-android@v3
-      - name: Install Android platform and build tools
-        run: sdkmanager --install "platforms;android-35" "build-tools;35.0.0"
+      - name: Use runner's preinstalled Android SDK (avoid obsolete "sdkmanager tools" command)
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -n "${ANDROID_HOME:-}" && test -d "$ANDROID_HOME"
+          SDKMANAGER="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+          test -x "$SDKMANAGER"
+          # GitHub Ubuntu 24.04 already includes cmdline-tools and licenses.
+          # Explicitly request only the API/build-tools versions needed by Gradle.
+          "$SDKMANAGER" --install "platforms;android-35" "build-tools;35.0.0"
+          test -f "$ANDROID_HOME/platforms/android-35/android.jar"
+          test -x "$ANDROID_HOME/build-tools/35.0.0/apksigner"
       - name: Validate and package offline PoliticsFeed PWA snapshot
         run: |
           python3 tests/test_android_packaging.py
