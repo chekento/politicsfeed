@@ -29,6 +29,20 @@ try:
             assert page.locator(".news-history-panel").count()==1,"No long-term first-seen RSS history panel"
             assert "keine belegten politischen ereignisse" in page.locator(".news-history-panel").inner_text().lower()
             assert page.locator("link[rel='icon']").count()==1
+            filter_panel=page.locator(".news-filter-panel")
+            assert filter_panel.count()==1,"Advanced metadata filters absent"
+            filter_panel.locator("summary").click()
+            page.locator('select[aria-label="Zeitraum nach Veröffentlichungsdatum"]').select_option("7d")
+            assert page.locator('select[aria-label="Zeitraum nach Veröffentlichungsdatum"]').input_value()=="7d"
+            page.locator('select[aria-label="Quellen-Feed"]').select_option("bt-topics")
+            page.locator('select[aria-label="Titelthema"]').select_option("election")
+            page.locator('select[aria-label="Meldungsstatus"]').select_option("fresh")
+            assert page.locator(".news-filter-panel").is_visible(),"Filters must remain open after rerender"
+            page.get_by_role("button",name="Zusatzfilter zurücksetzen").click()
+            assert page.locator('select[aria-label="Zeitraum nach Veröffentlichungsdatum"]').input_value()=="any"
+            assert page.locator('select[aria-label="Quellen-Feed"]').input_value()=="ALL"
+            assert page.locator('select[aria-label="Titelthema"]').input_value()=="ALL"
+            assert page.evaluate("localStorage.getItem('politicsfeed-v0.1-local-settings')") is None
             page.screenshot(path=str(OUT/(device+"-newsroom.png")),full_page=True)
             sorter=page.locator('select[aria-label="Priorität und Sortierung der Nachrichten"]')
             sorter.select_option("general")
@@ -76,8 +90,9 @@ try:
             assert page.locator(".articles .item").count()>20
             go("governments")
             assert page.locator('select[aria-label="Regierungsland auswählen"]').count()==1
-            assert "keine geprüften Regierungsdatensätze" in page.locator("#view").inner_text()
-            page.locator('select[aria-label="Regierungsland auswählen"]').select_option("AD")
+            assert "Bundeskabinett" in page.locator("#view").inner_text(),"German official institutional source missing"
+            assert "5 von 195 Staaten" in page.locator("#view").inner_text()
+            page.locator('select[aria-label="Regierungsland auswählen"]').select_option("FR")
             assert "nicht, dass dieses Land keine Regierung" in page.locator("#view").inner_text()
             page.screenshot(path=str(OUT/(device+"-governments.png")),full_page=True)
             go("world")
