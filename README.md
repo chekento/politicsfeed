@@ -1,12 +1,19 @@
 # PoliticsFeed — Global Political Intelligence
 
-**Current private release: v0.1.10-alpha (2026-11-11)**
+**Current private release: v0.1.11-alpha (2026-11-11)**
 
 [Historische Nachrichten-Zeitreihe](docs/NEWS-HISTORY.md) · [Meine YouTube-Shortcuts](docs/YOUTUBE-SHORTCUTS.md) · [News-Prioritäten](docs/PRIORITY.md) · [Quellenzuverlässigkeit](docs/RELIABILITY.md) · [YouTube-/Wikipedia-Quellen](docs/MEDIA.md) · [Globaler Parteienkatalog](docs/PARTIES.md) · [195-Länder-Erfassungsstand](docs/PARTY-COVERAGE.md) · [Nachrichten-Geografie & Quellengruppen](docs/SIGNALS.md) · [Erklärbare News-/Wahlanalytik](docs/ANALYTICS.md) · [Fortschritt & TODO mit Prozenten](docs/STATUS.md) · [Versions-Changelog](CHANGELOG.md) · [Vollständiges Commit-Protokoll](docs/COMMIT-LOG.md) · [Offene Karten-/Geodatenlizenzen](docs/MAPS.md) · [Rechtliche Freigabeliste](docs/COMPLIANCE.md) · [Roadmap](docs/ROADMAP.md)
 
 ![PoliticsFeed App-Icon](assets/icon.svg)
 
 **Die GitHub-Startseite enthält dauerhaft die Links zu allen Versionen und jedem dokumentierten Änderungs-Commit.** Der genaue technische Änderungsverlauf wird nach Code-Pushes automatisch erzeugt. Die Versionshinweise werden für jedes Release zusätzlich im CHANGELOG.md geführt.
+
+### v0.1.11 – Reale Länderquellen-Abdeckung statt irreführender Nullen
+
+- **Weltatlas:** Aktuelle Länderzahl mit mindestens einem aktivierten, direkt zugeordneten RSS-Feed sowie sichtbarer Quellenstatus für jeden der 195 Staaten. Globale Feeds zählen nicht als nationale Quellen.
+- **Newsroom und Historie:** Länder ohne nationale Quelle zeigen einen klaren Warnhinweis statt fehlende Erfassung als Nullwert zu präsentieren.
+- **Neue Desktop-/Smartphone-Regressionstests** für ein Land ohne Quelle (Andorra) und den Rückwechsel auf Deutschlands tatsächliche Zeitreihe.
+- **Keine zusätzlichen RSS-Quellen behauptet:** Bisher sind aktivierte Feeds nur DE oder GLOBAL zugeordnet. Internationale Erweiterung erfordert Rechte- und Quellenprüfungen.
 
 ### v0.1.10 – KI/Arbeitsmarkt und historischer Nachrichten-Eingangsverlauf
 

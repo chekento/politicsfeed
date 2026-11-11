@@ -1,5 +1,27 @@
 # Changelog
 
+## v0.1.11-alpha — 2026-11-11
+
+**Private development preview — transparent national RSS coverage and defensible history empty states. No new international source asserted.**
+
+### Added
+- World Atlas calculates national RSS source coverage strictly from **enabled and directly country-attributed** entries in `config/sources.json`. Global/region-wide feeds are not silently distributed to 195 countries.
+- Every country selection displays the actual number of configured enabled national RSS feeds, or explicitly **„Keine nationale RSS-Quelle“**. A prominent summary distinguishes selectable countries from actual data coverage.
+- Newsroom Country Brief warns when the country has no enabled national source, and separately identifies missing directly attributed RSS sources for selected German subregions.
+- First-seen news history does **not display misleading zero-height columns** for a country with no enabled national RSS feed; it presents a traceable missing-coverage notice instead. No archived measurements are rewritten.
+- The historical caption distinguishes a measured zero of newly discovered URLs from zero political events and from guaranteed successful data collection.
+
+### Verified by regression design
+- Added Chromium desktop and narrow Android-sized browser assertions for Andorra missing coverage and returning to genuine German measured history. Visual checks run on UI pull requests and main UI changes.
+- Adaptive country-row styling makes coverage labels readable on small screens without political or editorial ranking.
+- Updated README, status/TODO, history methodology and roadmap for this alpha release.
+
+### Open issues / release gate
+- Existing enabled feeds are directly scoped only to Germany or GLOBAL. National source expansion, publisher ownership and rights review, historical per-day feed-success coverage, official election statistics, international verified parties, municipal data and legal approval remain outstanding.
+- **No public-release approval, Android physical-device certification, or automatic political event verification is claimed.**
+
+---
+
 ## v0.1.10-alpha — 2026-11-11
 
 **Private engineering preview: updated AI/job-market YouTube shortcut and a first persistent, attributable RSS-title collection history.**

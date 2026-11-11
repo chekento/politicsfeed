@@ -3,6 +3,9 @@
 ## 0.1.0-alpha — foundation
 Source-first RSS/Atom snapshot collector; source controls; status and freshness; 195-state selector; selectable country research queries; Germany -> SH -> Stormarn -> Ahrensburg pilot; party research watchlist; election authority links; accessible responsive dashboard; no API-provider dependency for news; privacy-first.
 
+## 0.1.11-alpha — evidence-first national RSS coverage
+The world catalogue now distinguishes all 195 selectable states from countries actually covered by enabled nationally attributed RSS feeds. Missing country feeds never become zero-news statistical claims. Next tasks: verified national publisher inventory, rights reviews, current/historical feed health per country, and genuinely improved source-country coverage.
+
 ## 0.2 — genuine geographic depth
 Versioned Germany geographic IDs (AGS/ARS, NUTS, municipalities, boroughs, precincts with exact time-varying topology). Open-source boundary import and official dataset attribution; local council and meeting metadata per municipality with explicit rights checks. Regional name matching must not depend on keyword-only guesswork.
 
