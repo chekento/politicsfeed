@@ -19,7 +19,7 @@
 ### Tests and documentation
 - Added deterministic Node tests `tests/test_news_filter.cjs`, expanded `tests/test_governments.cjs` checks for 5 current official overview sources and missing-country semantics, and extended desktop/phone Chromium interaction tests. CI and visual workflow file-change triggers updated for the new module.
 - Updated `README.md`, `docs/STATUS.md`, `docs/GOVERNMENTS.md`, `docs/ROADMAP.md` and created `docs/NEWS-FILTERS.md` covering exact metadata semantics, opt-in, sources and limitations.
-- **GitHub workflow results remain to be confirmed after PR creation.** A green source-level test is not a physical Android accessibility audit.
+- **PR #24 confirmed:** GitHub Application Checks and genuine Chromium desktop/390px smartphone Visual QA both passed (2026-11-11). Squash-merged into `main` after both checks were green. This remains a private engineering alpha and is not a physical Android accessibility audit.
 
 ### Remaining work / launch gate
 - 190 countries lack even a researched national-government institutional entry, while all five pilot countries still lack complete up-to-date officeholder, ministry, government-history and coalition records. All 195 are far from complete.
