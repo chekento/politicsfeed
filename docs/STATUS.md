@@ -11,11 +11,11 @@ This is a feature-delivery estimate (not factual coverage, test coverage, legal 
 | Deutschland hyperlokal | 12 % | 10 % | SH / Stormarn / Ahrensburg-Pilotpfad und offizielle Verweise, Landeskarte | Sämtliche Kommunen, Ratsinfosysteme, Wahlbezirke, amtliche Layer |
 | Wahlzentrum und Ergebnisse | 12 % | 10 % | Länderfilter, echte Wahl-NEWS-Titel und Wahlradar, offizielle Links; keine Stimmzahlen | Amtliche Wahlimporte, Wahlkalender, Live-Ergebnisse, Auszählungsstand, Wahlhistorie, lizenzierte Prognosen |
 | Parteien & politische Entitäten | 10 % | 33 % | 106 quellenbelegte Parteien-Namenskandidaten in 5 Staaten, 24 amtliche Regierungen-Institutionsquellen sowie 5 datierte Regierungsmitteilungen; separate Quellen-/Statuslogik | Verifiziertes internationales Parteienregister, Parteienstatus, regionale Organisationen, historische Daten |
-| Responsive App, Branding & UX | 8 % | 97 % | Web-PWA, Premium-SVG-Icon, orbitaler Ladebildschirm, mobile Diagrammalternative; Chromium-Screenshots | Android-native Assets/Launchscreen, Endgerätetest, Feinschliff und Zugänglichkeit-Audit |
+| Responsive App, Branding & UX | 8 % | 98 % | Web-PWA, Premium-SVG-Icon, orbitaler Ladebildschirm, mobile Diagrammalternative; Chromium-Screenshots | Android-native Assets/Launchscreen, Endgerätetest, Feinschliff und Zugänglichkeit-Audit |
 | Diagramme & Statistikvisualisierung | 6 % | 84 % | Tatsächliche RSS-Titel, Wahl-Stichwortradar, Quelle/Ort, erste 365-Tage-Erfassungshistorie mit 180-Tage-Deduplizierung und barrierefreier Zeitreihe | Echte Wahl-, Parlaments-, Gesellschafts- und Haushaltsdaten samt Diagrammtypen |
 | Rechtskonformität / Datenschutzaudit | 8 % | 25 % | No-tracking Architektur, Quellenkennzeichnung, EU-AI-Act/DSGVO-Checkliste | Konkretes Betreiberimpressum, Datenschutzprüfung Hosting/Logs, Quellenrechte, juristische Freigabe |
-| Qualitätssicherung | 4 % | 93 % | Python-Retry-/Signaltests, Keywordtests, GeoJSON-CI und reale Desktop-/Mobil-Chromium-Screenshots | Browser-E2E, Accessibility/Screenreader, mobile Performance, Security Audit |
-| Versionierung & Change-Dokumentation | 2 % | 95 % | Versioniertes CHANGELOG, alle Änderungen über Git-Commits, automatisierte Commit-Liste, Release-Branch | Regelmäßiges Release-Gate, Änderungsprüfung und weitere Release-Historie |
+| Qualitätssicherung | 4 % | 94 % | Python-Retry-/Signaltests, Keywordtests, GeoJSON-CI und reale Desktop-/Mobil-Chromium-Screenshots | Browser-E2E, Accessibility/Screenreader, mobile Performance, Security Audit |
+| Versionierung & Change-Dokumentation | 2 % | 96 % | Versioniertes CHANGELOG, alle Änderungen über Git-Commits, automatisierte Commit-Liste, Release-Branch | Regelmäßiges Release-Gate, Änderungsprüfung und weitere Release-Historie |
 | Einstellungen & Nutzerfokus | 3 % | 88 % | News-Prioritäten plus Untertab mit 3 YouTube-Vorlagen, 24 frei belegbaren Plätzen, Reihenfolge, Bearbeitung und einwilligungsbasierter lokaler Speicherung | Personalisierbares Dashboard, Geo-Fokus, Import/Export, granularer Datenschutz |
 | **Gewichteter Projektfortschritt (Schätzung)** | **100 %** | **ca. 40 %** | **Funktionsfähige Alpha-Grundlage** | **Großer Daten- und Compliance-Ausbau offen** |
 
@@ -26,9 +26,9 @@ Weighted estimate = sum(weight × delivery estimate) / 100, rounded; scores are 
 - [x] Sicheres Offline-Paket der unveränderten Web-PWA inkl. Karten, JS, CSS, Nachrichten-Snapshot, Regierungs-, Partei- und Geo-JSON mit reproduzierbarem Python-Packaging und Regressionstest vorbereitet
 - [x] Android-MainActivity, Branding, externe Browser-Links, Rücknavigation, Debug-Zertifikat und Datenschutzgrundsätze ohne INTERNET-/Location-Berechtigung im Projekt implementiert
 - [x] GitHub-Workflow für tatsächlich signierte Debug-APK, Inhalts-/Signaturprüfung, SHA-256, 30-Tage-Artefakt und Android-Alpha-GitHub-Prerelease hinzugefügt
-- [ ] Android-Workflow in PR erfolgreich kompilieren und APK/Archiv/Signatur verifizieren
-- [ ] Nach erfolgreichen GitHub-Checks mergen; `main`-APK erstellen und **echten direkten Release-APK-Link** kontrollieren
-- [ ] Test auf realem Android/Samsung mit Touch, Karte, Newsroom, Regierungschronik, externen Links, Speicheroption, Zurücknavigation und Displayausrichtung; Fehler dokumentieren
+- [x] PR #26: GitHub Application Checks, `tests/test_android_packaging.py`, echter Gradle-Android-APK-Build und Signatur-/Asset-Prüfungen erfolgreich
+- [x] PR #26 nach Grün-Suite nach `main` gemergt; Android-Build #43100534556 erfolgreich; GitHub-Prerelease mit echter [APK-Datei](https://github.com/chekento/politicsfeed/releases/download/v0.1.14-alpha/PoliticsFeed-0.1.14-alpha-debug.apk) (1.574.706 Bytes; Debug-v2-signiert, SHA-256 `56e86d3d4a84da6c30d0d693065a75745154a2b2c79586e15b270b7a1a3f2497`) veröffentlicht
+- [ ] Test auf realem Android/Samsung mit Touch, Karte, Newsroom, Regierungschronik, externen Links, Speicheroption, Zurücknavigation und Displayausrichtung; Fehler dokumentieren ([Issue #27](https://github.com/chekento/politicsfeed/issues/27))
 - [ ] Dauerhaftes Android-Release-Zertifikat, Upgrade-/Rollback-Strategie, native aktuelle Newsdaten, Android-A11y/Datenschutz-/Security- und rechtliche Freigabe
 
 ## v0.1.14-alpha – 24 Regierungsquellenstaaten und offizielle Chronik
