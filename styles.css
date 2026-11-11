@@ -379,3 +379,26 @@
 .news-filter-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin-top:14px}
 .news-filter-bottom .note{max-width:650px;margin:0}
 @media(max-width:620px){.news-filter-panel{padding:13px}.news-filter-grid{grid-template-columns:1fr}}
+
+
+/* v0.1.14 – international official government evidence explorer */
+.gov-jump-panel,.gov-timeline{margin:22px 0;padding:clamp(16px,2.8vw,25px);background:radial-gradient(ellipse at 93% 0,#195c6452,transparent 55%),linear-gradient(145deg,#102b3d,#0b2131);border:1px solid #2b5764;border-radius:18px}
+.gov-jump-panel h2,.gov-timeline h2{font-size:clamp(18px,2.3vw,23px);letter-spacing:-.025em;margin:4px 0 9px}
+.gov-jump-panel .note,.gov-timeline .note{line-height:1.6}
+.gov-country-quicklinks{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.gov-country-chip{border:1px solid #356070;color:#c6e0e8;background:#143448;border-radius:100px;padding:9px 13px;font-size:12px;transition:transform .18s ease,background .18s ease,border-color .18s ease}
+.gov-country-chip:hover,.gov-country-chip:focus-visible{transform:translateY(-2px);border-color:var(--accent);color:#ecfff9}
+.gov-country-chip.active,.gov-country-chip[aria-pressed="true"]{background:#16534d;border-color:#70deca;color:#f1fffa}
+.gov-event-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin:16px 0 18px}
+.gov-event-card{display:flex;flex-direction:column;gap:8px;background:linear-gradient(150deg,#143749,#0d2739);border:1px solid #37596b;border-radius:14px;padding:17px;min-width:0;animation:gov-arrival .25s ease both}
+.gov-event-card h3,.gov-event-card h4{margin:0;font-size:16px;color:#eefcf8;overflow-wrap:anywhere}
+.gov-event-date{color:#80f0d2;font-size:11px;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:.11em}
+.gov-event-country{color:#a1c9d4;font-size:12px;margin:0}
+.gov-event-actions{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:10px}
+.gov-event-actions .btn{font-size:11px}
+.gov-subheading{font-size:15px;margin:24px 0 11px;color:#c7f8ed}
+.gov-country-event{margin:10px 0}
+@keyframes gov-arrival{from{opacity:.45;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:790px){.gov-event-grid{grid-template-columns:1fr}}
+@media(max-width:460px){.gov-jump-panel,.gov-timeline{padding:14px}.gov-country-chip{padding:8px 11px;font-size:11px}.gov-event-actions .btn{flex:1;justify-content:center}}
+@media(prefers-reduced-motion:reduce){.gov-country-chip{transition:none!important}.gov-country-chip:hover{transform:none}.gov-event-card{animation:none!important}}
