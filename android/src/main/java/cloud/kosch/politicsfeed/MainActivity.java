@@ -21,6 +21,8 @@ import android.net.Uri;
 import android.os.Bundle;
 import android.os.Message;
 import android.webkit.WebChromeClient;
+import android.webkit.ValueCallback;
+import org.json.JSONObject;
 import android.webkit.GeolocationPermissions;
 import android.webkit.WebResourceRequest;
 import android.webkit.WebResourceResponse;
@@ -44,6 +46,10 @@ public final class MainActivity extends Activity {
     private WebView webView;
     private boolean snapshotBusy;
     private static final int IMPORT_SNAPSHOT = 18;
+    private static final int CHOOSE_WEB_FILE = 19;
+    private static final int EXPORT_SETTINGS = 20;
+    private ValueCallback<Uri[]> pendingFileCallback;
+    private byte[] pendingSettingsExport;
     private GeolocationPermissions.Callback pendingLocationCallback;
     private String pendingLocationOrigin;
     private static final int LOCATION_REQUEST = 17;
@@ -90,6 +96,10 @@ public final class MainActivity extends Activity {
 
             @Override public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {
                 final Uri uri = request.getUrl();
+                if (isPackagedAppUrl(uri) && (ASSET_ROOT + "settings-export").equals(uri.getPath())) {
+                    if (request.hasGesture()) chooseSettingsDestination(uri.getQueryParameter("payload"));
+                    return true;
+                }
                 if (isPackagedAppUrl(uri) && (ASSET_ROOT + "snapshot-import").equals(uri.getPath())) {
                     if (request.hasGesture()) chooseSnapshot();
                     return true;
@@ -107,6 +117,15 @@ public final class MainActivity extends Activity {
         // Web app source links use target=_blank. Never load those remote pages
         // in the privileged local WebView: open through Android's browser instead.
         webView.setWebChromeClient(new WebChromeClient() {
+            @Override public boolean onShowFileChooser(WebView view, ValueCallback<Uri[]> callback, FileChooserParams params) {
+                if (pendingFileCallback != null) pendingFileCallback.onReceiveValue(null);
+                pendingFileCallback = callback;
+                Intent intent = new Intent(Intent.ACTION_OPEN_DOCUMENT).setType("application/json")
+                    .addCategory(Intent.CATEGORY_OPENABLE);
+                try {startActivityForResult(intent, CHOOSE_WEB_FILE);}
+                catch(ActivityNotFoundException e){callback.onReceiveValue(null);pendingFileCallback=null;}
+                return true;
+            }
             @Override public void onGeolocationPermissionsShowPrompt(String origin, GeolocationPermissions.Callback callback) {
                 // Only the bundled WebViewAssetLoader origin may ask for approximate location.
                 if (!("https://" + ASSET_HOST).equals(origin)) {
@@ -156,6 +175,24 @@ public final class MainActivity extends Activity {
         content.requestApplyInsets();
         if (savedInstanceState == null) webView.loadUrl(HOME);
         else webView.restoreState(savedInstanceState);
+    }
+
+    private void chooseSettingsDestination(String json) {
+        if (json == null || pendingSettingsExport != null) return;
+        try {
+            byte[] bytes = json.getBytes(StandardCharsets.UTF_8);
+            if (bytes.length > 65536) throw new IllegalArgumentException("Settings size");
+            JSONObject profile = new JSONObject(json);
+            if (!"politicsfeed-settings".equals(profile.getString("format")) || profile.getInt("schema") != 1
+                || !(profile.get("preferences") instanceof JSONObject)) throw new IllegalArgumentException("Settings format");
+            pendingSettingsExport = bytes;
+            Intent intent = new Intent(Intent.ACTION_CREATE_DOCUMENT).setType("application/json")
+                .addCategory(Intent.CATEGORY_OPENABLE).putExtra(Intent.EXTRA_TITLE,"PoliticsFeed-Einstellungen.json");
+            startActivityForResult(intent, EXPORT_SETTINGS);
+        } catch(Exception e) {
+            pendingSettingsExport = null;
+            Toast.makeText(this,"Einstellungsexport konnte nicht geöffnet werden",Toast.LENGTH_LONG).show();
+        }
     }
 
     private void chooseSnapshot() {
@@ -212,6 +249,19 @@ public final class MainActivity extends Activity {
 
     @Override protected void onActivityResult(int requestCode,int resultCode,Intent data) {
         super.onActivityResult(requestCode,resultCode,data);
+        if(requestCode==CHOOSE_WEB_FILE) {
+            if(pendingFileCallback!=null){pendingFileCallback.onReceiveValue(resultCode==RESULT_OK&&data!=null&&data.getData()!=null?new Uri[]{data.getData()}:null);pendingFileCallback=null;}
+            return;
+        }
+        if(requestCode==EXPORT_SETTINGS) {
+            byte[] bytes=pendingSettingsExport;pendingSettingsExport=null;
+            if(resultCode!=RESULT_OK||data==null||data.getData()==null||bytes==null)return;
+            try(OutputStream out=getContentResolver().openOutputStream(data.getData())) {
+                if(out==null)throw new IOException("Keine Zieldatei");out.write(bytes);out.flush();
+                Toast.makeText(this,"Einstellungen exportiert",Toast.LENGTH_LONG).show();
+            }catch(IOException e){Toast.makeText(this,"Export fehlgeschlagen",Toast.LENGTH_LONG).show();}
+            return;
+        }
         if(requestCode!=IMPORT_SNAPSHOT||resultCode!=RESULT_OK||data==null||data.getData()==null||snapshotBusy)return;
         final Uri uri=data.getData();snapshotBusy=true;
         new Thread(()->{boolean success=false;try(InputStream in=getContentResolver().openInputStream(uri)){
@@ -259,6 +309,8 @@ public final class MainActivity extends Activity {
     }
 
     @Override protected void onDestroy() {
+        if(pendingFileCallback!=null){pendingFileCallback.onReceiveValue(null);pendingFileCallback=null;}
+        pendingSettingsExport=null;
         if (webView != null) {
             webView.destroy();
             webView = null;

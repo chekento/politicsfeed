@@ -2,6 +2,7 @@
 Never takes example statistics from the supplied concepts as production data.
 """
 import os
+import json
 from pathlib import Path
 import subprocess
 import time
@@ -42,8 +43,23 @@ try:
      box=page.locator('.sidebar [data-view="'+tab+'"]').bounding_box()
      assert box and 0<=box['x'] and box['x']+box['width']<=width+1
     page.screenshot(path=str(OUT/f'design-{device}-{route}.png'))
+    if route=='parties':
+     assert page.locator('.party-entry').count()==116,'Party list must not silently truncate at 70'
+     assert not page.locator('.party-entry-details').first.evaluate('(e)=>e.open')
+     page.locator('.party-entry-details > summary').first.click()
+     assert page.locator('.party-entry-details').first.evaluate('(e)=>e.open')
+    if route=='sources':
+     page.locator('[data-source-status="problem"]').click()
+     assert page.locator('.compact-source-row[data-source-state="ok"]').count()==0
+     page.locator('[data-source-status="all"]').click()
+     page.get_by_label('Quellenregister durchsuchen',exact=True).fill('no-source-with-this-name')
+     page.get_by_role('button',name='Filtern',exact=True).click()
+     assert page.locator('.compact-source-row').count()==0
     if route=='governments':
      page.locator('.chronicle-jump').click();page.wait_for_timeout(250)
+     page.get_by_label('Chronik nach Land filtern',exact=True).select_option('FR')
+     assert page.locator('.gov-event-grid .gov-event-card').count()==1
+     page.get_by_label('Chronik nach Land filtern',exact=True).select_option('ALL')
      page.screenshot(path=str(OUT/f'design-{device}-chronicle.png'))
     if route=='settings':
      page.get_by_role('button',name='☀ Hell',exact=True).click()
@@ -52,6 +68,27 @@ try:
      page.get_by_label('Reduzierte Animationen',exact=True).check()
      assert 'reduce-motion' in page.locator('html').get_attribute('class')
      assert page.evaluate("localStorage.getItem('politicsfeed-v0.1-local-settings')") is None
+   page.locator('.sidebar [data-view="settings"]').click()
+   profile={'format':'politicsfeed-settings','schema':1,'preferences':{'country':'US','theme':'dark','location':{'city':'New York','method':'device','latitude':40.7},'consent':True}}
+   upload={'name':'settings.json','mimeType':'application/json','buffer':json.dumps(profile).encode()}
+   page.get_by_label('Einstellungsdatei auswählen',exact=True).set_input_files(upload)
+   page.locator('.profile-confirm').wait_for(state='visible')
+   page.locator('.profile-confirm').get_by_role('button',name='Abbrechen',exact=True).click()
+   assert page.get_by_label('Standort-Land manuell auswählen',exact=True).input_value()=='ALL'
+   page.get_by_label('Einstellungsdatei auswählen',exact=True).set_input_files(upload)
+   page.locator('.profile-confirm').get_by_role('button',name='Datei übernehmen',exact=True).click()
+   assert page.get_by_label('Standort-Land manuell auswählen',exact=True).input_value()=='US'
+   assert page.evaluate("localStorage.getItem('politicsfeed-v0.1-local-settings')") is None
+   with page.expect_download() as download_info:
+    page.get_by_role('button',name='Exportieren …',exact=True).click()
+   saved=json.loads(Path(download_info.value.path()).read_text())
+   assert saved['preferences']['country']=='US'
+   assert saved['preferences']['location']=={'country':'US','city':'New York','method':'manual'}
+   assert 'consent' not in saved['preferences'] and 'latitude' not in json.dumps(saved)
+   profile['schema']=99
+   page.get_by_label('Einstellungsdatei auswählen',exact=True).set_input_files({'name':'invalid.json','mimeType':'application/json','buffer':json.dumps(profile).encode()})
+   page.locator('.profile-feedback').filter(has_text='Keine unterstützte').wait_for()
+   assert page.get_by_label('Standort-Land manuell auswählen',exact=True).input_value()=='US'
    page.locator('.sidebar [data-view="settings"]').click()
    page.locator('select[aria-label="Standort-Land manuell auswählen"]').select_option('DE')
    page.get_by_role('button',name='Region übernehmen',exact=True).click()
@@ -68,6 +105,6 @@ try:
    page.close()
   assert not errors,errors
   browser.close()
- print('Responsive design checks passed at 390px, 834px and 1440px; 27 current screenshots captured.')
+ print('Responsive design checks passed at 390px, 834px and 1440px; 30 current screenshots captured.')
 finally:
  server.terminate();server.wait(timeout=5)

@@ -25,6 +25,7 @@ with TemporaryDirectory() as directory:
     assert (output / 'design.css').exists()
     assert (output / 'design.js').exists()
     assert (output / 'regions.js').exists()
+    assert (output / 'profiles.js').exists()
     assert (output / "docs/GOVERNMENTS.md").exists()
     assert not (output / ".github").exists()
     assert not (output / "tests").exists()

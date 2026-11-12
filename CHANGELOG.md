@@ -1,5 +1,15 @@
 # Changelog
 
+## v0.1.17-alpha — compact directories and local preference files, 2026-11-12
+
+- Government sources use compact country/institution rows with explicit primary links and collapsible scope notes; chronology gains country and event-type filters.
+- Party catalogue uses country badges, search monograms (not claimed official logos), compact expandable research details and a distribution calculated from the actual partial register. Removed a silent 70-row limit: all 116 matching entries remain available.
+- Source analysis adds actual snapshot status filters, source/country search and last-success/title-count columns. Counts reflect downloaded data, not concept-screen example numbers.
+- Settings now support versioned JSON import/export, bounded to 64 KB. Preview and confirmation precede replacement. Existing local-storage consent stays on the device; no GPS coordinates or device-location grant are exported/imported. Invalid files leave preferences unchanged.
+- Android uses system document pickers for local preference files, without a JavaScript bridge. Existing snapshot import and opt-in location remain intact. Android version code 17; compile and hardware validation status recorded separately.
+- Country/region defaults remain worldwide/manual; no dedicated example-region navigation. Government/party data coverage is unchanged.
+- Added preference-contract regression suite and expanded three-width Chromium interaction checks. Native document-provider behavior still needs Samsung hardware review.
+
 ## v0.1.16-alpha — released 2026-11-12
 
 Published private engineering alpha from source `4aecd8ed7f7b57f11e8f949a255395e6e76ff5f2`. APK: 1,645,881 bytes, SHA-256 `e238a5087864568b5b2cbf254e6a11ac53b055537cc22d15c7abfbea26891642`. Release includes importable news, SHA256SUMS, release and asset manifests. All five file digests match published GitHub assets; 69 embedded file hashes were verified. [Main APK/publication #43278505779](https://github.com/chekento/politicsfeed/actions/runs/43278505779) and [main Chromium/gallery #43278051302](https://github.com/chekento/politicsfeed/actions/runs/43278051302) pass. Main dependency-resolution failure was fixed with explicit refresh of pinned dependencies; tests remained enabled.
