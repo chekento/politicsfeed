@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "scope_note": "Amtlich belegter Pilotpfad. Gebietshierarchie ist kein Nachweis eines Nachrichtenereignisorts und keine Vollabdeckung.",
+  "nodes": [
+    {"id":"DE","parent_id":null,"name":"Deutschland","country":"DE","level":"country","feed_region":"DE","status":"officially_confirmed","checked_on":"2026-11-12","source_url":"https://www.statistikportal.de/de/gemeindeverzeichnis/01062001"},
+    {"id":"DE-SH","parent_id":"DE","name":"Schleswig-Holstein","country":"DE","level":"state","official_code":"01","feed_region":"SH","status":"officially_confirmed","checked_on":"2026-11-12","source_url":"https://www.statistikportal.de/de/gemeindeverzeichnis/01062001"},
+    {"id":"DE-01062","parent_id":"DE-SH","name":"Stormarn","country":"DE","level":"district","official_code":"01062","feed_region":"STORMARN","status":"officially_confirmed","checked_on":"2026-11-12","source_url":"https://www.statistikportal.de/de/gemeindeverzeichnis/01062001","institution_url":"https://www.kreis-stormarn.de/kreis/ausschuesse/index.html"},
+    {"id":"DE-01062001","parent_id":"DE-01062","name":"Ahrensburg","country":"DE","level":"municipality","official_code":"01062001","feed_region":"AHRENSBURG","status":"officially_confirmed","checked_on":"2026-11-12","source_url":"https://www.statistikportal.de/de/gemeindeverzeichnis/01062001","institution_url":"https://www.ahrensburg.de/Politik/Stadtvertretung/","territorial_date":"2026-09-30","area_km2":35.29,"population":34531}
+  ]
+}

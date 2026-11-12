@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "updated_on": "2026-11-10",
+  "updated_on": "2026-11-12",
   "scope": "Official candidate national party-register source directory; entries do not constitute a party data import, a licensing approval or complete global coverage.",
-  "countries_with_primary_source_lead": 8,
+  "countries_with_primary_source_lead": 9,
   "registries": [
     {
       "country": "DE",
@@ -91,6 +91,17 @@
       "accessed_on": "2026-11-10",
       "status": "reference_verified",
       "intake": "parties_seeded_from_separate_official_2026_sipo_document_not_current_register"
+    },
+    {
+      "country": "BR",
+      "authority": "Tribunal Superior Eleitoral",
+      "title": "Partidos políticos registrados no TSE",
+      "url": "https://www.tse.jus.br/partidos/partidos-registrados-no-tse",
+      "record_type": "official_national_party_registration_directory",
+      "national_scope": "Partial import of ten names, no party office holders or completeness claim.",
+      "accessed_on": "2026-11-12",
+      "status": "reference_verified",
+      "intake": "manual_primary_source_review"
     }
   ],
   "license_note": "Do not bulk scrape or redistribute document text without rights and terms review. Use metadata and official links with attribution."

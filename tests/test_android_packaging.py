@@ -17,13 +17,20 @@ with TemporaryDirectory() as directory:
     assert 'src="governments.js"' in index
     assert 'src="news-filter.js"' in index
     assert 'href="styles.css"' in index
+    assert (output / 'design.css').exists()
+    assert (output / 'design.js').exists()
+    assert (output / 'regions.js').exists()
     assert (output / "docs/GOVERNMENTS.md").exists()
     assert not (output / ".github").exists()
     assert not (output / "tests").exists()
 
 manifest = (ROOT / "android/src/main/AndroidManifest.xml").read_text()
 activity = (ROOT / "android/src/main/java/cloud/kosch/politicsfeed/MainActivity.java").read_text()
-assert 'android.permission.INTERNET' not in manifest
+assert 'android.permission.INTERNET' in manifest
+assert 'setInstanceFollowRedirects(false)' in activity
+assert 'SnapshotValidator.validate(bytes)' in activity
+assert 'AtomicFile' in activity
+assert 'request.hasGesture()' in activity
 assert 'android.permission.ACCESS_FINE_LOCATION' not in manifest
 assert 'android.permission.ACCESS_COARSE_LOCATION' in manifest
 assert 'onGeolocationPermissionsShowPrompt' in activity
@@ -34,3 +41,4 @@ assert 'WebView.setWebContentsDebuggingEnabled' in activity
 assert 'ACTION_VIEW' in activity
 assert 'setAllowFileAccess(false)' in activity
 print("Android offline asset packaging, manifest constraints and source-link handoff passed.")
+

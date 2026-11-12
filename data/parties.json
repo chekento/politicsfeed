@@ -4124,6 +4124,416 @@
         "method": "sipo_official_appropriate_officer_named_parties_2026",
         "manual_review_required": true
       }
+    },
+    {
+      "id": "pf:br:mdb",
+      "country": "BR",
+      "jurisdiction": "national",
+      "official_name": "Movimento Democrático Brasileiro",
+      "short_name": "MDB",
+      "aliases": [
+        "Movimento Democrático Brasileiro",
+        "MDB"
+      ],
+      "search_tags": [
+        {
+          "term": "Movimento Democrático Brasileiro",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "MDB",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_party_directory",
+        "url": "https://www.tse.jus.br/partidos/partidos-registrados-no-tse",
+        "accessed_on": "2026-11-12",
+        "scope_note": "Ten selected names in TSE register; partial import, no current activity or legal-status claim."
+      },
+      "review": {
+        "last_checked_on": "2026-11-12",
+        "next_check_on": "2027-02-12",
+        "method": "named_party_collection",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:br:pdt",
+      "country": "BR",
+      "jurisdiction": "national",
+      "official_name": "Partido Democrático Trabalhista",
+      "short_name": "PDT",
+      "aliases": [
+        "Partido Democrático Trabalhista",
+        "PDT"
+      ],
+      "search_tags": [
+        {
+          "term": "Partido Democrático Trabalhista",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "PDT",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_party_directory",
+        "url": "https://www.tse.jus.br/partidos/partidos-registrados-no-tse",
+        "accessed_on": "2026-11-12",
+        "scope_note": "Ten selected names in TSE register; partial import, no current activity or legal-status claim."
+      },
+      "review": {
+        "last_checked_on": "2026-11-12",
+        "next_check_on": "2027-02-12",
+        "method": "named_party_collection",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:br:pt",
+      "country": "BR",
+      "jurisdiction": "national",
+      "official_name": "Partido dos Trabalhadores",
+      "short_name": "PT",
+      "aliases": [
+        "Partido dos Trabalhadores",
+        "PT"
+      ],
+      "search_tags": [
+        {
+          "term": "Partido dos Trabalhadores",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "PT",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_party_directory",
+        "url": "https://www.tse.jus.br/partidos/partidos-registrados-no-tse",
+        "accessed_on": "2026-11-12",
+        "scope_note": "Ten selected names in TSE register; partial import, no current activity or legal-status claim."
+      },
+      "review": {
+        "last_checked_on": "2026-11-12",
+        "next_check_on": "2027-02-12",
+        "method": "named_party_collection",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:br:pcdob",
+      "country": "BR",
+      "jurisdiction": "national",
+      "official_name": "Partido Comunista do Brasil",
+      "short_name": "PCdoB",
+      "aliases": [
+        "Partido Comunista do Brasil",
+        "PCdoB"
+      ],
+      "search_tags": [
+        {
+          "term": "Partido Comunista do Brasil",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "PCdoB",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_party_directory",
+        "url": "https://www.tse.jus.br/partidos/partidos-registrados-no-tse",
+        "accessed_on": "2026-11-12",
+        "scope_note": "Ten selected names in TSE register; partial import, no current activity or legal-status claim."
+      },
+      "review": {
+        "last_checked_on": "2026-11-12",
+        "next_check_on": "2027-02-12",
+        "method": "named_party_collection",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:br:psb",
+      "country": "BR",
+      "jurisdiction": "national",
+      "official_name": "Partido Socialista Brasileiro",
+      "short_name": "PSB",
+      "aliases": [
+        "Partido Socialista Brasileiro",
+        "PSB"
+      ],
+      "search_tags": [
+        {
+          "term": "Partido Socialista Brasileiro",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "PSB",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_party_directory",
+        "url": "https://www.tse.jus.br/partidos/partidos-registrados-no-tse",
+        "accessed_on": "2026-11-12",
+        "scope_note": "Ten selected names in TSE register; partial import, no current activity or legal-status claim."
+      },
+      "review": {
+        "last_checked_on": "2026-11-12",
+        "next_check_on": "2027-02-12",
+        "method": "named_party_collection",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:br:psol",
+      "country": "BR",
+      "jurisdiction": "national",
+      "official_name": "Partido Socialismo e Liberdade",
+      "short_name": "PSOL",
+      "aliases": [
+        "Partido Socialismo e Liberdade",
+        "PSOL"
+      ],
+      "search_tags": [
+        {
+          "term": "Partido Socialismo e Liberdade",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "PSOL",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_party_directory",
+        "url": "https://www.tse.jus.br/partidos/partidos-registrados-no-tse",
+        "accessed_on": "2026-11-12",
+        "scope_note": "Ten selected names in TSE register; partial import, no current activity or legal-status claim."
+      },
+      "review": {
+        "last_checked_on": "2026-11-12",
+        "next_check_on": "2027-02-12",
+        "method": "named_party_collection",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:br:pl",
+      "country": "BR",
+      "jurisdiction": "national",
+      "official_name": "Partido Liberal",
+      "short_name": "PL",
+      "aliases": [
+        "Partido Liberal",
+        "PL"
+      ],
+      "search_tags": [
+        {
+          "term": "Partido Liberal",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "PL",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_party_directory",
+        "url": "https://www.tse.jus.br/partidos/partidos-registrados-no-tse",
+        "accessed_on": "2026-11-12",
+        "scope_note": "Ten selected names in TSE register; partial import, no current activity or legal-status claim."
+      },
+      "review": {
+        "last_checked_on": "2026-11-12",
+        "next_check_on": "2027-02-12",
+        "method": "named_party_collection",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:br:psd",
+      "country": "BR",
+      "jurisdiction": "national",
+      "official_name": "Partido Social Democrático",
+      "short_name": "PSD",
+      "aliases": [
+        "Partido Social Democrático",
+        "PSD"
+      ],
+      "search_tags": [
+        {
+          "term": "Partido Social Democrático",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "PSD",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_party_directory",
+        "url": "https://www.tse.jus.br/partidos/partidos-registrados-no-tse",
+        "accessed_on": "2026-11-12",
+        "scope_note": "Ten selected names in TSE register; partial import, no current activity or legal-status claim."
+      },
+      "review": {
+        "last_checked_on": "2026-11-12",
+        "next_check_on": "2027-02-12",
+        "method": "named_party_collection",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:br:novo",
+      "country": "BR",
+      "jurisdiction": "national",
+      "official_name": "Partido Novo",
+      "short_name": "NOVO",
+      "aliases": [
+        "Partido Novo",
+        "NOVO"
+      ],
+      "search_tags": [
+        {
+          "term": "Partido Novo",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "NOVO",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_party_directory",
+        "url": "https://www.tse.jus.br/partidos/partidos-registrados-no-tse",
+        "accessed_on": "2026-11-12",
+        "scope_note": "Ten selected names in TSE register; partial import, no current activity or legal-status claim."
+      },
+      "review": {
+        "last_checked_on": "2026-11-12",
+        "next_check_on": "2027-02-12",
+        "method": "named_party_collection",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:br:rede",
+      "country": "BR",
+      "jurisdiction": "national",
+      "official_name": "Rede Sustentabilidade",
+      "short_name": "REDE",
+      "aliases": [
+        "Rede Sustentabilidade",
+        "REDE"
+      ],
+      "search_tags": [
+        {
+          "term": "Rede Sustentabilidade",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "REDE",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_electoral_party_directory",
+        "url": "https://www.tse.jus.br/partidos/partidos-registrados-no-tse",
+        "accessed_on": "2026-11-12",
+        "scope_note": "Ten selected names in TSE register; partial import, no current activity or legal-status claim."
+      },
+      "review": {
+        "last_checked_on": "2026-11-12",
+        "next_check_on": "2027-02-12",
+        "method": "named_party_collection",
+        "manual_review_required": true
+      }
     }
   ]
 }

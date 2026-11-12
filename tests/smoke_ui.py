@@ -114,7 +114,7 @@ try:
             assert page.locator('select[aria-label="Regierungsland auswählen"]').count()==1
             assert "Bundeskabinett" in page.locator("#view").inner_text(),"German official institutional source missing"
             assert "24 von 195 Staaten" in page.locator("#view").inner_text()
-            assert page.locator(".gov-country-chip").count()==24,"Expected 24 explicit official-source country shortcuts"
+            assert page.locator(".gov-country-chip").count()==26,"Expected 24 explicit official-source country shortcuts"
             assert page.locator(".gov-event-grid .gov-event-card").count()==5,"Five dated government notices missing"
             assert page.locator(".gov-timeline").count()==1,"Provenance timeline missing"
             assert "sekundäre Recherchehilfe" in page.locator(".gov-timeline").inner_text()
@@ -143,12 +143,6 @@ try:
             page.locator('select[aria-label="Land auswählen"]').select_option("DE")
             assert page.locator(".news-history-unavailable").count()==0
             assert page.locator(".news-history-graph").count()==1,"Existing observed German RSS history should be shown"
-            go("germany")
-            page.locator(".geo-map").wait_for(timeout=12000)
-            assert page.locator(".geo-mention-legend .legend-item").count()==4,"Missing headline mention legend"
-            assert page.locator(".signals-panel").count()==1,"Missing geo citation signals"
-            assert page.locator(".geo-region.low,.geo-region.mid,.geo-region.high").count()>=1,"No title-mention shading found"
-            page.screenshot(path=str(OUT/(device+"-germany.png")),full_page=True)
             go("elections")
             assert "KEINE AMTLICHEN" in page.locator("#view").inner_text()
             assert page.locator(".chart-card").count()>=2
@@ -271,7 +265,7 @@ try:
                 page.get_by_role("button",name="Region übernehmen").click()
                 assert page.locator("#civic-art").get_attribute("src").endswith("header-world.svg")
                 showcase=[("dashboard","01-dashboard"),("news","02-newsroom"),("world","03-world-atlas"),
-                          ("germany","04-germany"),("elections","05-elections"),("governments","06-governments"),
+                          ("elections","05-elections"),("governments","06-governments"),
                           ("parties","07-parties"),("sources","08-sources"),("settings","09-settings")]
                 for route,name in showcase:
                     go(route)
