@@ -1,6 +1,6 @@
 const assert=require('node:assert/strict'),fs=require('node:fs'),r=require('../regions.js');
 const data=JSON.parse(fs.readFileSync('config/regions.json'));
-const {nodes,issues}=r.load(data);assert.deepEqual(issues,[]);assert.equal(nodes.length,4);
+const {nodes,issues}=r.load(data);assert.deepEqual(issues,[]);assert.equal(nodes.length,19);assert.equal(nodes.filter(n=>n.level==="state").length,16);
 assert.deepEqual(r.chain(nodes,'DE-01062001').map(n=>n.level),['country','state','district','municipality']);
 assert.equal(r.matchesSource({country:'DE',region:'AHRENSBURG'},nodes[3]),true);
 assert.equal(r.matchesSource({country:'DE',region:'SH',title:'Ahrensburg'},nodes[3]),false,'A title mention must not imply confirmed municipal source scope');

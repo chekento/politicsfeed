@@ -4,7 +4,7 @@ PR [#32](https://github.com/chekento/politicsfeed/pull/32) contains the referenc
 
 - [x] Shared UI shell, five-tab dock, compact page headers and four-card dashboard.
 - [x] No Germany-specific default or extra menu item. Worldwide party/government defaults; regions are manually selected.
-- [x] Primary-source-backed regional identity validation; no local event inference from city names.
+- [x] All 16 German federal states equally selectable; primary-source-backed regional identity validation; no local event inference from city names.
 - [x] Personal-source deletion confirmation and opt-in location preserved.
 - [x] Coverage increment: 26 governmental institution entries, 116 party-name candidates in six countries; country gaps remain explicit.
 - [x] Android JSON snapshot import/cache, optional confirmation-gated HTTPS fetch, validator tests and deterministic asset hashes.
