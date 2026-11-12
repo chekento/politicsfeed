@@ -49,4 +49,17 @@ Real Samsung installation, permanent production signing, complete design parity,
 
 ## 0.1.17 increment
 
-Compact directories, all 116 party records accessible, actual source search/status filtering, chronology filters and confirmed local preference backup/restore. No new country data is claimed. Responsive estimate stays at 80% pending physical-device/performance review. Local 14 JS suites and 50 Python tests pass; exact CI/release results are recorded after completion.
+Compact directories, all 116 party records accessible, actual source search/status filtering, chronology filters and confirmed local preference backup/restore. No new country data is claimed. Responsive estimate stays at 80% pending physical-device/performance review. Local 14 JS suites and 50 Python tests pass; full candidate Chromium and Android checks pass. Exact final 0.1.18 evidence is linked below.
+
+## Signing correction for 0.1.18
+
+Certificate comparison found 0.1.16 and 0.1.17 had different debug identities. Their caches missed the actual SDK key directory. Version 0.1.18 retains the actual and legacy paths and becomes the fixed alpha certificate baseline. Future main publication fails on certificate drift. Previous keys were not retained; direct upgrades from 0.1.16/17 are not promised and no app/settings are automatically removed. This does not replace durable production signing.
+
+## Released 0.1.18 Alpha
+
+Final release checklist: **10/10 complete for this alpha**, distinct from the product estimates above.
+
+- [Release and installable APK](https://github.com/chekento/politicsfeed/releases/tag/v0.1.18-alpha); [exact tests, hashes, signer and source](releases/v0.1.18-alpha.md).
+- Source `c2c3ad12c92ed6f5de44a688b2fbbb63788948c8`; APK 1,659,650 bytes; SHA-256 `4adf3b7ca1c307430d19d5dcaa30e67698d790e7cbaf682a37a0a2ae51a7d766`.
+- Five release files and 72 embedded assets verified. Complete three-width candidate Chromium, main application and main Android build/publication pass.
+- Actual SDK signing key retention confirmed by main build log. 0.1.18 becomes the alpha certificate baseline; older 0.1.16/17 direct upgrades are not promised. Permanent production signing and Samsung hardware review remain open.

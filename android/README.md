@@ -10,7 +10,7 @@ Android 15+ uses explicit system-bar and display-cutout insets around the shared
 
 ## Release files
 
-[0.1.16 Alpha release](https://github.com/chekento/politicsfeed/releases/tag/v0.1.16-alpha) includes the signed debug APK, importable `PoliticsFeed-news-snapshot.json`, SHA256SUMS, release manifest and asset manifest. JSON import is available under Settings → Android news synchronization. Invalid input preserves the known-good snapshot.
+[0.1.18 Alpha release](https://github.com/chekento/politicsfeed/releases/tag/v0.1.18-alpha) includes the signed debug APK, importable `PoliticsFeed-news-snapshot.json`, SHA256SUMS, release manifest and asset manifest. JSON import is available under Settings → Android news synchronization. Invalid input preserves the known-good snapshot.
 
 The debug signing identity is cached when available. This is not permanent production signing; an older installed debug version can have a different certificate. No real-device installation is claimed by CI.
 

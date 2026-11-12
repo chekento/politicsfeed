@@ -62,7 +62,7 @@ No real-time election results or vote estimates, no full article scraping, no po
 - [x] Local versioned preference backup/restore with preview confirmation and consent exclusion.
 - [x] Android document-picker transport for preference files.
 - [x] Local 14 JavaScript suites and 50 Python checks.
-- [ ] Chromium desktop/tablet/phone interaction and screenshots on current commit.
-- [ ] Android build, nine native validator tests and APK provenance verification.
-- [ ] Publish 0.1.17 prerelease with installable APK and refresh gallery.
+- [x] Chromium desktop/tablet/phone interaction and screenshots on current commit.
+- [x] Android build, nine native validator tests and APK provenance verification.
+- [x] Publish UI increment and refreshed gallery; 0.1.17 superseded by 0.1.18 signing correction.
 - [ ] Samsung hardware check: document picker, exported JSON, import/cancel and Android insets.

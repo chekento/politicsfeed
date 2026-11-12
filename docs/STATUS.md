@@ -2,7 +2,7 @@
 
 Current target percentages and alpha-release checklist: [PROGRESS.md](PROGRESS.md). The older percentage table below is historical.
 
-**0.1.16 Alpha is released.** PR [#32](https://github.com/chekento/politicsfeed/pull/32) is merged. [Published APK, snapshot and checksums](https://github.com/chekento/politicsfeed/releases/tag/v0.1.16-alpha). Main application, browser/gallery and Android publication checks pass. APK source commit: `4aecd8e`; exact hashes and percentages: [PROGRESS.md](PROGRESS.md). Full design parity, worldwide dataset completion and real-device approval remain open.
+**0.1.18 Alpha is released.** PR [#34](https://github.com/chekento/politicsfeed/pull/34) is merged. [Published APK, snapshot and checksums](https://github.com/chekento/politicsfeed/releases/tag/v0.1.18-alpha). Complete candidate Chromium, main application and Android publication checks pass; the current gallery refresh is linked in SHOWCASE.md. APK source commit: `c2c3ad1`; exact hashes and percentages: [PROGRESS.md](PROGRESS.md). Full design parity, worldwide dataset completion and real-device approval remain open.
 
 - [x] Shared UI shell, five-tab dock, compact page headers and four-card dashboard.
 - [x] No Germany-specific default or extra menu item. Worldwide party/government defaults; regions are manually selected.
@@ -10,12 +10,14 @@ Current target percentages and alpha-release checklist: [PROGRESS.md](PROGRESS.m
 - [x] Personal-source deletion confirmation and opt-in location preserved.
 - [x] Coverage increment: 26 governmental institution entries, 116 party-name candidates in six countries; country gaps remain explicit.
 - [x] Android JSON snapshot import/cache, optional confirmation-gated HTTPS fetch, validator tests and deterministic asset hashes.
-- [x] Chromium reference/navigation/privacy checks at 390 / 834 / 1440 pixels; 12 current screenshots saved from green run #43273801843. Android run #43273801838 also passes.
-- [ ] Exact design completion across all reference views: photographic imagery, compact country/source cards, elected-body/poll data only when verified, map interaction polish and settings import/export.
+- [x] Chromium reference/navigation/privacy checks at 390 / 834 / 1440 pixels; 30 current gallery screenshots and complete Chromium checks; release-specific runs and Android evidence are linked in [v0.1.18-alpha](releases/v0.1.18-alpha.md).
+- [ ] Exact design completion across all reference views: photographic imagery, compact country/source cards, elected-body/poll data only when verified, map interaction polish and complete accessibility/theme review.
 - [ ] Complete and maintain source-backed party/government coverage for all 195 states and their applicable regional levels.
 - [ ] Deploy an approved public snapshot endpoint for private Android builds; validate network error handling and file import on real Samsung hardware.
 - [ ] Permanent production signing, final performance and accessibility verification.
-- [x] 0.1.16 Alpha publication, exact APK/asset hash verification and direct file handoff.
+- [x] 0.1.18 Alpha publication, exact APK/asset hash verification and direct file handoff.
+- [x] Compact party/government lists, full 116-party rendering, source search/status and chronology filters.
+- [x] Local preference-file import/export with confirmation and device-only consent.
 
 The historical assessment below predates this increment and must not be read as a current completion claim.
 
@@ -314,3 +316,7 @@ Weighted estimate = sum(weight × delivery estimate) / 100, rounded; scores are 
 
 See [YOUTUBE-SHORTCUTS.md](YOUTUBE-SHORTCUTS.md), [PRIORITY.md](PRIORITY.md), [MEDIA.md](MEDIA.md), [PARTIES.md](PARTIES.md), [PARTY-COVERAGE.md](PARTY-COVERAGE.md), [SIGNALS.md](SIGNALS.md), [CHANGELOG.md](../CHANGELOG.md), [commit-by-commit history](COMMIT-LOG.md), [MAPS.md](MAPS.md), [COMPLIANCE.md](COMPLIANCE.md).
 
+
+### 0.1.18 release correction
+
+0.1.17 added compact directories, untruncated parties, source/chronology filters and confirmed local preference files. An extra signer comparison found that 0.1.16/17 keys were not retained at the actual SDK location. The 0.1.18 correction caches both locations and blocks future main publication on identity drift. Existing old debug installs may reject updates; no automatic uninstall/data erasure. [Current percentages and exact release evidence](PROGRESS.md).
