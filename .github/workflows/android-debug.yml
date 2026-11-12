@@ -94,7 +94,7 @@ jobs:
           path: ~/.android/debug.keystore
           key: politicsfeed-alpha-debug-keystore-v1
       - name: Build real installable signed debug APK
-        run: gradle :android:testDebugUnitTest :android:assembleDebug --no-daemon --stacktrace
+        run: gradle :android:testDebugUnitTest :android:assembleDebug --refresh-dependencies --no-daemon --stacktrace --info
       - name: Confirm APK package, signed manifest and bundled JSON
         shell: bash
         run: |
