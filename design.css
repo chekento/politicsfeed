@@ -21,3 +21,9 @@ body{background:radial-gradient(ellipse at 65% 0,#063b5366,transparent 46%),#001
 .section-link:last-child{display:flex}
 .verified-region-panel{margin:0 0 20px}.region-breadcrumb{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 18px}
 .verified-region-panel .btn{margin:10px 10px 0 0}
+.dash-card-label{text-transform:none;letter-spacing:0;color:#e4f2fa}.dash-card{animation:none}
+.news-sidebar>.stats{grid-template-columns:repeat(2,minmax(0,1fr));margin:0}.news-sidebar .topic-overview-grid{grid-template-columns:1fr}
+:root[data-theme=light] .theme-option,:root[data-theme=light] .item h3 a,:root[data-theme=light] .panel h3{color:var(--text)}
+@media(max-width:600px){.overview-grid,.newsroom-grid,.settings-design-grid{grid-template-columns:minmax(0,1fr)}}
+.item>div{min-width:0;overflow-wrap:anywhere}.dash-card-label,.dash-card-detail{max-width:100%;overflow-wrap:anywhere}
+.app,.overview-grid,.activity-chart,.news-sidebar,.filter-suite{min-width:0}

@@ -7,6 +7,7 @@
   for(const [id,label,token] of [['dashboard','Übersicht','dashboard'],['news','Themen','sources'],['world','Länder','world'],['parties','Parteien','parties'],['elections','Wahlen','elections'],['sources','Trends','sources']]){
    const b=B('',()=>changeView(id),'section-link'+(state.view===id?' active':''));b.append(icon(token),E('span','',label));b.setAttribute('aria-current',state.view===id?'page':'false');b.dataset.destination=id;root.append(b);
   }
+  const dashboard=nav.querySelector('[data-view=dashboard]');if(dashboard)nav.prepend(dashboard);
   for(const b of nav.querySelectorAll('[data-view]')){const span=b.querySelector('span');if(span){span.replaceChildren(icon(b.dataset.view));}b.setAttribute('aria-current',b.dataset.view===state.view?'page':'false')}
  }
  function lineChart(items){const rows=window.PoliticsCharts.days(items),p=E('div','activity-chart');
@@ -29,7 +30,8 @@
   if(state.view==='news'){
    const list=view.querySelector('.articles'),side=E('aside','news-sidebar'),grid=E('div','newsroom-grid');
    for(const sel of ['.topic-overview','.signals-panel','.insights-section','.news-history-panel']){const n=view.querySelector(sel);if(n)side.append(n)}
-   if(list){list.before(grid);grid.append(list,side)}
+   if(list){list.before(grid);grid.append(list,side);view.querySelector('.filter-suite')?.after(grid)}
+   const stats=view.querySelector('.stats');if(stats)side.prepend(stats);const brief=view.querySelector('.country-brief');if(brief)side.append(brief);
   }
   if(state.view==='governments'){
    const timeline=view.querySelector('.gov-timeline');if(timeline){const link=B('Regierungs-Chronik ansehen',()=>timeline.scrollIntoView({behavior:'smooth'}),'btn outline chronicle-jump');hero?.after(link)}

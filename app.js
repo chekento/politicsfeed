@@ -181,6 +181,7 @@ function changeView(name){
   document.querySelector(".sidebar").classList.remove("open");
   document.getElementById("menu").setAttribute("aria-expanded","false");
   render();
+  window.scrollTo({top:0,behavior:"instant"});
 }
 nav.addEventListener("click",event=>{const b=event.target.closest("button[data-view]");if(b)changeView(b.dataset.view)});
 document.getElementById("menu").addEventListener("click",()=>{
@@ -706,7 +707,7 @@ function governments(){
   }
   const countryNotices=window.PoliticsGovernments?.timeline(governmentEvents.events,state.governmentCountry==="ALL"?null:state.governmentCountry)||[];
   if(countryNotices.length){
-    country.append(E("h3","gov-subheading","Amtlich datierte Mitteilungen für "+countryName(state.governmentCountry)));
+    country.append(E("h3","gov-subheading",state.governmentCountry==="ALL"?"Amtlich datierte Mitteilungen weltweit":"Amtlich datierte Mitteilungen für "+countryName(state.governmentCountry)));
     for(const item of countryNotices){
       const row=E("article","gov-event-card gov-country-event");
       append(row,E("span","gov-event-date",item.effective_on),E("h4","",item.original_title),
@@ -1135,7 +1136,7 @@ function sourceReliabilityPanel(){
 
 function confirmSourceAction(name,onConfirm,onCancel=()=>{}){
   const dialog=E("dialog","confirm-source");
-  const title=E("h2","","Quelle wirklich entfernen?");
+  const title=E("h2","","Quelle wirklich entfernen?");title.id="confirm-source-title";dialog.setAttribute("aria-labelledby",title.id);
   const explanation=E("p","",name+" wird ausschließlich aus deiner persönlichen Ansicht entfernt. Das zentrale Quellenregister bleibt unverändert.");
   const buttons=E("div","confirm-buttons");
   const dismiss=B("Abbrechen",()=>{dialog.close();onCancel()},"btn outline");

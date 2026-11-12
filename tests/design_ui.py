@@ -26,8 +26,13 @@ try:
     if route in ['dashboard','news','world','governments','settings']:
      page.locator('.sidebar [data-view="'+route+'"]').click()
     else: page.locator('.section-nav [data-destination="'+route+'"]').click()
-    page.wait_for_timeout(200)
+    page.wait_for_timeout(450)
+    page.evaluate("window.scrollTo(0,0)")
+    assert page.locator(".hero h1").is_visible(),device+" "+route+" missing title"
     assert page.locator('#view').get_attribute('data-page')==route
+    if page.evaluate('document.documentElement.scrollWidth')>width+2:
+     print('Overflow elements:',page.evaluate("[...document.querySelectorAll('body *')].map(e=>({tag:e.tagName,cls:e.className,x:e.getBoundingClientRect().x,right:e.getBoundingClientRect().right})).filter(e=>e.right>innerWidth+2&&e.x>=0).slice(0,20)"),flush=True)
+     page.screenshot(path=str(OUT/f'failure-{device}-{route}.png'))
     assert page.evaluate('document.documentElement.scrollWidth')<=width+2,device+' '+route+' overflow'
     for tab in ['dashboard','news','world','governments','settings']:
      box=page.locator('.sidebar [data-view="'+tab+'"]').bounding_box()
@@ -46,6 +51,6 @@ try:
    page.close()
   assert not errors,errors
   browser.close()
- print('Responsive design checks passed at 390px, 834px and 1440px; 30 current screenshots captured.')
+ print('Responsive design checks passed at 390px, 834px and 1440px; 27 current screenshots captured.')
 finally:
  server.terminate();server.wait(timeout=5)

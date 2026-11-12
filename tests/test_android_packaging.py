@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """PWA must be genuinely packaged, not merely loaded from an online GitHub Pages URL."""
 from pathlib import Path
+import json
 from tempfile import TemporaryDirectory
 import sys
 
@@ -10,6 +11,9 @@ from package_android_assets import package, REQUIRED
 
 with TemporaryDirectory() as directory:
     output = package(Path(directory) / "www")
+    second = package(Path(directory) / "www-second")
+    assert (output / "snapshot-manifest.json").read_bytes() == (second / "snapshot-manifest.json").read_bytes(), "Asset manifest must be deterministic"
+    assert 'design.css' in json.loads((output / "snapshot-manifest.json").read_text())['files']
     for file in REQUIRED:
         assert (output / file).is_file(), file
     index = (output / "index.html").read_text()

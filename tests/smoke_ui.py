@@ -113,8 +113,8 @@ try:
             go("governments")
             assert page.locator('select[aria-label="Regierungsland auswählen"]').count()==1
             assert "Bundeskabinett" in page.locator("#view").inner_text(),"German official institutional source missing"
-            assert "24 von 195 Staaten" in page.locator("#view").inner_text()
-            assert page.locator(".gov-country-chip").count()==26,"Expected 24 explicit official-source country shortcuts"
+            assert "26 von 195 Staaten" in page.locator("#view").inner_text()
+            assert page.locator(".gov-country-chip").count()==26,"Expected 26 explicit official-source country shortcuts"
             assert page.locator(".gov-event-grid .gov-event-card").count()==5,"Five dated government notices missing"
             assert page.locator(".gov-timeline").count()==1,"Provenance timeline missing"
             assert "sekundäre Recherchehilfe" in page.locator(".gov-timeline").inner_text()

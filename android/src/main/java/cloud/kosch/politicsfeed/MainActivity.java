@@ -7,7 +7,6 @@ import android.widget.Toast;
 import java.io.*;
 import java.net.*;
 import java.nio.charset.StandardCharsets;
-import java.util.concurrent.Executors;
 import android.util.AtomicFile;
 import android.content.ActivityNotFoundException;
 import android.content.Intent;

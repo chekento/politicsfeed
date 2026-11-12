@@ -1,3 +1,15 @@
+# Android 0.1.16 implementation update
+
+The shared responsive app remains available offline. Build and snapshot synchronization details are in [DESIGN-IMPLEMENTATION](../docs/DESIGN-IMPLEMENTATION.md). Run `bash scripts/build_android.sh` with JDK 17, Gradle 8.10.2 and Android SDK 35. The build executes validator unit tests before `assembleDebug`.
+
+In Settings, import a bounded, validated `news.json` through Android's document picker. An optional deployed public HTTPS endpoint can be compiled via `-PpoliticsfeedSnapshotUrl=https://HOST/path/news.json`; each fetch needs explicit confirmation. Private repositories have no assumed public endpoint. Failed downloads/imports preserve the last-good snapshot. The web and Android interfaces use the same presentation and data contract; feed source/catalogue differences can limit approximate parity.
+
+No background sync, remote WebView scripts or JS bridge. INTERNET supports only the explicit native fetch. Location remains optional coarse permission after a user gesture. Samsung hardware validation remains open.
+
+---
+
+## Historical build notes (before 0.1.16)
+
 # PoliticsFeed Android – installierbare Offline-Debug-Testversion
 
 **Status:** Android-Debug-Test-APK `0.1.15-alpha` signiert, im privaten GitHub-Prerelease veröffentlicht und durch [Main-Build #43109903757](https://github.com/chekento/politicsfeed/actions/runs/43109903757) verifiziert. Das [private Release](https://github.com/chekento/politicsfeed/releases/tag/v0.1.15-alpha) ist nur für angemeldete Berechtigte zugänglich; ohne GitHub-Zugang kann der Link als **404** erscheinen. Ein allgemeiner APK-Downloadweg steht noch aus ([Issue #28](https://github.com/chekento/politicsfeed/issues/28)). Nicht im Play Store, nicht produktiv oder rechtlich freigegeben. Die APK zeigt den jeweils **beim Build** gespeicherten Daten-/News-Snapshot der Web-PWA. Sie ruft **keine** neuen RSS-Meldungen vom Telefon ab.
@@ -29,3 +41,4 @@ Für lokale Builds kann der Workflow-Schritt zum Kopieren der Webassets wiederho
 3. Bei Problemen Version, Gerätemodell, Bildschirmgröße und betroffenen Bereich notieren und in [GitHub-Issue #27](https://github.com/chekento/politicsfeed/issues/27) melden. Eine weitere Debug-APK kann einen anderen temporären Signaturschlüssel besitzen; falls das Update darüber scheitert, vor der Neuinstallation die alte Test-App deinstallieren (vorher gewollte Einstellungen sichern).
 
 **Einschränkungen:** Keine native Feed-Synchronisierung, Push-Nachrichten, Widget-Integration oder Offline-Datenupdates. Die Debug-APK ist nur mit einem temporären Android-Debug-Zertifikat signiert; künftige offizielle Android-Versionen benötigen ein gesondertes dauerhaftes Release-Schlüsselpaar, Updatestrategie, aktuelle Datenschutzhinweise, Android-Gerätetest und Sicherheits-/Barrierefreiheitsaudit. **Es gibt hier keine Behauptung, dass die APK bereits auf einem realen Samsung getestet wurde.**
+

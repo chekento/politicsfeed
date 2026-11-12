@@ -1,5 +1,17 @@
 # Changelog
 
+## v0.1.16-alpha — implementation branch, 2026-11-12
+
+- Shared responsive UI: navy/teal cards, compact masthead, secondary section strip, persistent Dashboard / News / Map / Governments / Settings dock; data-backed four-card dashboard, map, current headlines, temporal chart and official chronology. Existing filters, ranking, source management and guided setup retained.
+- User correction: **no special Germany / Schleswig-Holstein / Stormarn / Ahrensburg navigation, default or prominently exposed example path**. Country focus, party catalogue and government explorer start worldwide. Regional data is shown only after explicit manual country/region selection; the old Germany bookmark opens the general map.
+- Added a validated administrative hierarchy with official geographic identifiers and dated primary evidence. Arbitrary city text and title mentions never establish a confirmed municipal news location.
+- Expanded source-backed coverage to 26 national governmental institution entries and 116 party-name candidates in six countries. Added Brazil's TSE directory with ten selected names and government institutional sources for Brazil and South Africa. This remains partial worldwide coverage, not a complete world register or current cabinet database.
+- Settings gain theme and reduced-motion controls, session-first unless local storage consent is given. Existing personal-source removal confirmation remains required; modal gets an accessible title.
+- Android 0.1.16: bounded JSON snapshot validator, Android document-picker import, atomic last-good cache, optional foreground HTTPS snapshot fetch after explicit confirmation. No JS bridge, remote scripts, automatic background sync or location upload. Private builds use no online endpoint unless a deployed HTTPS endpoint is configured at build time.
+- Added six Android validator tests, regional contract tests and screenshot navigation/overflow checks for 390px, 834px and 1440px. Android assets include deterministic SHA-256 manifest; pinned build inputs remain JDK 17 / Gradle 8.10.2 / AGP 8.7.3 / SDK 35.
+- Validation: local 48 Python tests and 13 JS suites pass. Initial real-browser CI caught a hidden tablet route and phone overflow; fixes and reruns are tracked in PR #32. Full screenshot parity and worldwide source completion remain open; see `docs/DESIGN-IMPLEMENTATION.md`.
+
+
 ## v0.1.15-alpha · mobile navigation visibility fix — 2026-11-11
 
 - Real 390×844 phone screenshots revealed an inherited pre-redesign `@media(max-width:820px)` sidebar rule (`width:270px;transform:translateX(-105%)`) that made the new mobile five-tab bottom dock **invisible** when the menu was closed, while old hamburger navigation still passed.
@@ -530,3 +542,4 @@
 
 ### Next
 See [Roadmap](docs/ROADMAP.md) and [Compliance gate](docs/COMPLIANCE.md).
+

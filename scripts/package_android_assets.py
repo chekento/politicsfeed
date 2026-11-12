@@ -2,6 +2,8 @@
 """Package an immutable PoliticsFeed PWA snapshot into an Android WebView APK."""
 import argparse
 import shutil
+import hashlib
+import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -35,6 +37,9 @@ def package(output: Path):
         shutil.copytree(ROOT / directory, output / directory)
     for needed in REQUIRED:
         assert (output / needed).is_file(), f"Missing Android-embedded PWA resource: {needed}"
+    manifest = {"schema": 1, "files": {str(p.relative_to(output)): hashlib.sha256(p.read_bytes()).hexdigest()
+                for p in sorted(output.rglob("*")) if p.is_file()}}
+    (output / "snapshot-manifest.json").write_text(json.dumps(manifest, sort_keys=True, indent=2) + "\n")
     print(f"Packaged {len(list(output.rglob('*')))} files/dirs to {output}")
     return output
 
