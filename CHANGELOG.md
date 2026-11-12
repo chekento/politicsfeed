@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.16 Alpha release preparation — 2026-11-12
+
+- Consistent SVG dashboard icons and masthead settings shortcut; system theme reacts to OS changes; reduced motion also applies to chronology jumps.
+- APK excludes documentation screenshots; packaging refuses project source directories and ancestors. Exact source commit, APK hash, embedded asset hash and pinned toolchain are recorded in release manifests. Release uploads include checksums and both manifests.
+- Snapshot import rejects string schema/boolean values and unknown source states; Android validator now has nine tests. Added release-manifest regression tests; local Python suite now has 50 tests.
+- Alpha debug keystore is cached for subsequent builds where that cache is available. This does not replace permanent production release signing or guarantee compatibility with earlier debug certificates.
+- Full GUI parity, worldwide coverage and a default online-sync endpoint remain future targets. This release is an installable engineering alpha.
+
 ## v0.1.16-alpha — implementation branch, 2026-11-12
 
 - Shared responsive UI: navy/teal cards, compact masthead, secondary section strip, persistent Dashboard / News / Map / Governments / Settings dock; data-backed four-card dashboard, map, current headlines, temporal chart and official chronology. Existing filters, ranking, source management and guided setup retained.

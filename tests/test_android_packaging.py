@@ -3,6 +3,7 @@
 from pathlib import Path
 import json
 from tempfile import TemporaryDirectory
+from unittest.mock import patch
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -27,6 +28,15 @@ with TemporaryDirectory() as directory:
     assert (output / "docs/GOVERNMENTS.md").exists()
     assert not (output / ".github").exists()
     assert not (output / "tests").exists()
+    assert not (output / "docs/screenshots").exists(), "Documentation screenshots must not inflate the APK"
+
+for protected in [ROOT, ROOT.parent, ROOT / "data", ROOT / "assets", ROOT / "android", ROOT / "tests"]:
+    with patch("package_android_assets.shutil.rmtree", side_effect=AssertionError("Unsafe delete attempted")):
+        try:
+            package(protected)
+            raise AssertionError("Source path must never be deleted by packaging")
+        except ValueError:
+            pass
 
 manifest = (ROOT / "android/src/main/AndroidManifest.xml").read_text()
 activity = (ROOT / "android/src/main/java/cloud/kosch/politicsfeed/MainActivity.java").read_text()

@@ -24,7 +24,7 @@ REQUIRED = (
 
 def package(output: Path):
     output = output.resolve()
-    if output == ROOT or ROOT in output.parents and output == ROOT / "data":
+    if output == ROOT or output in ROOT.parents or (ROOT in output.parents and output != ROOT / "android/src/main/assets/politicsfeed"):
         raise ValueError("Refusing to overwrite project root or data directory")
     if output.exists():
         shutil.rmtree(output)
@@ -34,7 +34,8 @@ def package(output: Path):
     for js in ROOT.glob("*.js"):
         shutil.copy2(js, output / js.name)
     for directory in DIRS:
-        shutil.copytree(ROOT / directory, output / directory)
+        shutil.copytree(ROOT / directory, output / directory,
+                        ignore=shutil.ignore_patterns("screenshots", "__pycache__") if directory == "docs" else None)
     for needed in REQUIRED:
         assert (output / needed).is_file(), f"Missing Android-embedded PWA resource: {needed}"
     manifest = {"schema": 1, "files": {str(p.relative_to(output)): hashlib.sha256(p.read_bytes()).hexdigest()

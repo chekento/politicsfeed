@@ -30,3 +30,9 @@ body{background:radial-gradient(ellipse at 65% 0,#063b5366,transparent 46%),#001
 .news-sidebar .insight{flex-direction:column;align-items:flex-start;gap:7px}.news-sidebar .insight-label{overflow-wrap:anywhere}
 .news-sidebar .country-brief-stats{grid-template-columns:minmax(0,1fr)}.news-sidebar .country-brief-stat:nth-child(3){grid-column:auto}
 .news-sidebar .insights-section .chart-grid{grid-template-columns:minmax(0,1fr)}.news-sidebar .insights-section .chart-grid .chart-card:first-child{grid-column:auto}
+
+/* Release polish: shared outlined symbols and settings shortcut, no account implied. */
+.profile-settings{position:relative;display:flex;align-items:center;justify-content:center;flex:0 0 45px;height:45px;border:1px solid #37657b;border-radius:50%;background:linear-gradient(150deg,#193f53,#072131);color:#d1e8f1}
+.profile-settings .ui-icon{width:26px;height:26px}.profile-settings:after{content:'';position:absolute;width:7px;height:7px;right:3px;bottom:3px;border-radius:50%;background:#00e5b5}
+.dash-card-icon .ui-icon{width:29px;height:29px}
+@media(max-width:600px){.profile-settings{height:40px;flex-basis:40px}.topbar-toolbar{gap:9px}}

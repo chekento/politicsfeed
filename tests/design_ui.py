@@ -19,6 +19,10 @@ try:
    page.on('pageerror',lambda e:errors.append(str(e)))
    page.goto('http://127.0.0.1:8766',wait_until='networkidle')
    page.locator('.dash-card').first.wait_for()
+   assert page.locator('.dash-card-icon svg').count()==4
+   page.get_by_role('button',name='Einstellungen öffnen',exact=True).click()
+   assert page.locator('#view').get_attribute('data-page')=='settings'
+   page.locator('.sidebar [data-view="dashboard"]').click()
    assert page.locator('.section-nav').get_by_text('Hyperlokal',exact=True).count()==0
    assert page.locator('.hero').inner_text().find('Ahrensburg')==-1
    assert page.evaluate("localStorage.getItem('politicsfeed-v0.1-local-settings')") is None

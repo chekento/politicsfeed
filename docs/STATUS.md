@@ -1,5 +1,7 @@
 # Current implementation update — 2026-11-12
 
+Current target percentages and alpha-release checklist: [PROGRESS.md](PROGRESS.md). The older percentage table below is historical.
+
 PR [#32](https://github.com/chekento/politicsfeed/pull/32) contains the reference-design implementation work. It remains a draft because full visual parity and worldwide dataset completion are still open. The implemented increment passes all checks at `b762878`.
 
 - [x] Shared UI shell, five-tab dock, compact page headers and four-card dashboard.
