@@ -38,7 +38,25 @@
   if(state.view==='governments'){
    const timeline=view.querySelector('.gov-timeline');if(timeline){const link=B('Regierungs-Chronik ansehen',()=>timeline.scrollIntoView({behavior:state.reduceMotion||matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}),'btn outline chronicle-jump');hero?.after(link)}
   }
+  if(state.view==='governments')governmentDesign();
+  if(state.view==='parties'&&state.partySubtab!=='shortcuts')partyDesign();
   if(state.view==='settings')settingsDesign();
+ }
+ function disclosure(node,label,cls){if(!node)return null;const d=E('details',cls||'evidence-disclosure');const summary=E('summary','',label);node.before(d);d.append(summary,node);return d}
+ function governmentDesign(){
+  const country=view.querySelector('.compact-gov-entry')?.parentElement;
+  if(country){country.classList.add('government-register');const grid=E('div','government-list');const entries=[...country.querySelectorAll(':scope>.gov-entry')];if(entries.length){entries[0].before(grid);grid.append(...entries)}
+   for(const row of entries){const notes=[...row.querySelectorAll(':scope>p.note')];if(notes[1])disclosure(notes[1],'Umfang und Grenzen','gov-scope-details');}
+  }
+  const jump=view.querySelector('.gov-jump-panel');if(jump){jump.querySelector('h2').textContent='Länder mit Quellen';const notes=jump.querySelector('.note');if(notes)notes.textContent='Amtliche Einstiegsquellen für '+new Set(governmentRegistry.entities.map(g=>g.country_iso2)).size+' von '+ISO.length+' Staaten. Keine vollständigen Kabinette.';}
+ }
+ function partyDesign(){
+  const hero=view.querySelector('.hero'),tabs=view.querySelector('.party-subtabs');if(hero&&tabs)hero.after(tabs);
+  const primary=view.querySelector('.registry-panel');disclosure(primary,'Amtliche Register und Quellenmethodik','party-register-method');
+  const catalogue=view.querySelector('.party-catalog'),coverage=view.querySelector('.country-brief');if(catalogue&&coverage){const wrap=E('div','party-overview');coverage.before(wrap);wrap.append(coverage);const chart=E('section','panel party-country-chart');chart.append(headline('Dokumentierte Namen nach Land'),info('Teilbestand des Katalogs; keine Parteistärke oder Vollständigkeit.'));
+   const counted=new Map();for(const p of partyRegistry.parties)counted.set(p.country,(counted.get(p.country)||0)+1);const max=Math.max(...counted.values(),1);
+   for(const [code,count] of [...counted].sort((a,b)=>b[1]-a[1])){const row=E('div','party-country-count'),track=E('div','count-track'),fill=E('span','count-fill');fill.style.width=count/max*100+'%';track.append(fill);row.append(E('span','',countryName(code)),track,E('strong','',count));chart.append(row)}wrap.append(chart);
+  }
  }
  function settingsDesign(){
   if(view.querySelector('.theme-panel'))return;
@@ -46,7 +64,7 @@
   const opts=E('div','theme-options');for(const [id,label] of [['light','☀ Hell'],['dark','☾ Dunkel'],['system','▣ System']]){const b=B(label,()=>{state.theme=id;applyTheme();persist();render()},'theme-option'+((state.theme||'dark')===id?' selected':''));b.setAttribute('aria-pressed',String((state.theme||'dark')===id));opts.append(b)}p.append(opts);
   const reduce=E('label','switch'),input=E('input');input.type='checkbox';input.checked=Boolean(state.reduceMotion);input.addEventListener('change',()=>{state.reduceMotion=input.checked;applyTheme();persist()});reduce.append(input,E('span','','Reduzierte Animationen'));p.append(reduce);
   const sources=E('section','panel settings-shortcuts');sources.append(headline('YouTube-Shortcuts'),info('Schnellzugriffe auf deine politischen Suchbegriffe.'));for(const item of state.youtubeShortcuts.filter(x=>x.query).slice(0,3))sources.append(A(item.query,'https://www.youtube.com/results?search_query='+encodeURIComponent(item.query),'shortcut-link'));sources.append(B('Shortcuts bearbeiten',()=>{state.partySubtab='shortcuts';changeView('parties')},'btn outline'));
-  const row=E('div','settings-design-grid');row.append(p,sources);view.querySelector('.hero')?.after(row);
+  const row=E('div','settings-design-grid');row.append(p,sources);view.querySelector('.hero')?.after(row);const transfer=view.querySelector('.profile-transfer');if(transfer)row.after(transfer);
  }
  function applyTheme(){const theme=state.theme||'dark';document.documentElement.dataset.theme=theme==='system'?(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'):theme;document.documentElement.classList.toggle('reduce-motion',Boolean(state.reduceMotion));}
  const systemTheme=matchMedia('(prefers-color-scheme: light)');systemTheme.addEventListener?.('change',()=>{if(state.theme==='system')applyTheme()});

@@ -4,10 +4,10 @@ Engineering estimates below assess the complete requested product, not test cove
 
 | Target | Estimated implementation | Main remaining work |
 | --- | ---: | --- |
-| GUI across ten reference concepts | 45% | imagery, compact detail layouts, map and settings polish |
+| GUI across ten reference concepts | 55% | imagery, map/election fidelity and accessibility polish |
 | Responsive Web / Android UI | 80% | real-device review, performance/accessibility refinement |
 | Manual regions; no example default/menu | 100% | delivered behavior with browser regression checks |
-| Personal source management | 85% | actual user-source RSS ingestion beyond bookmarks |
+| Personal source management | 90% | actual user-source RSS ingestion beyond bookmarks |
 | Consent-first location | 90% | Samsung hardware review |
 | Pinned Android build / release process | 90% | permanent production signing and hardware validation |
 | Approximate news sync | 55% | deployed public endpoint, hardware end-to-end verification |
@@ -46,3 +46,7 @@ Alpha release checklist: **10/10 = 100% complete**. This is distinct from the lo
 - One main build could not resolve two pinned test dependencies. Explicit dependency refresh fixed the build; all nine Android tests were retained.
 
 Real Samsung installation, permanent production signing, complete design parity, full international data coverage and deployed online sync remain open product targets.
+
+## 0.1.17 increment
+
+Compact directories, all 116 party records accessible, actual source search/status filtering, chronology filters and confirmed local preference backup/restore. No new country data is claimed. Responsive estimate stays at 80% pending physical-device/performance review. Local 14 JS suites and 50 Python tests pass; exact CI/release results are recorded after completion.

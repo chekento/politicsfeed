@@ -151,6 +151,7 @@ try:
             assert page.locator(".party-entry").count() >= 30,"Global party seed catalog not visible"
             assert page.locator(".party-term").count() >= 30,"Missing party source aliases/tags"
             assert "Dokumentierte Namen" in page.locator("#view").inner_text()
+            page.locator(".party-entry-details > summary").first.click()
             media=page.locator(".party-entry").first.locator(".party-media")
             media.locator("summary").click()
             assert media.locator(".party-media-links a").count()==1
@@ -167,6 +168,7 @@ try:
             page.locator('select[aria-label="Land des Parteienkatalogs"]').select_option("CA")
             assert page.locator(".party-entry").count()==14,"Missing official Canadian party registry candidates"
             canada=page.locator(".party-entry").filter(has_text="Conservative Party of Canada").first
+            canada.locator(".party-entry-details > summary").click()
             canada.locator(".party-media summary").click()
             assert canada.locator(".party-media-links a").count()>=2,"Missing multilingual English/German Wikipedia articles"
             page.locator('select[aria-label="Land des Parteienkatalogs"]').select_option("AU")

@@ -24,6 +24,8 @@ jobs:
         run: |
           node --check app.js
           node --check design.js
+          node --check profiles.js
+          node tests/test_profiles.cjs
           node --check regions.js
           node tests/test_regions.cjs
           node --check charts.js

@@ -54,3 +54,15 @@ Legal clearance, accessibility, reproducible build, monitoring without unnecessa
 ### Non-goals for 0.1
 No real-time election results or vote estimates, no full article scraping, no political profile inference, no automated campaigning, no generative AI text output, no asserted legal certification.
 
+
+## 0.1.17 delivery tasks
+
+- [x] Compact government and party rows; all 116 party names accessible.
+- [x] Actual source status/search controls and chronology filters.
+- [x] Local versioned preference backup/restore with preview confirmation and consent exclusion.
+- [x] Android document-picker transport for preference files.
+- [x] Local 14 JavaScript suites and 50 Python checks.
+- [ ] Chromium desktop/tablet/phone interaction and screenshots on current commit.
+- [ ] Android build, nine native validator tests and APK provenance verification.
+- [ ] Publish 0.1.17 prerelease with installable APK and refresh gallery.
+- [ ] Samsung hardware check: document picker, exported JSON, import/cancel and Android insets.

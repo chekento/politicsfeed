@@ -31,4 +31,8 @@ Verified implementation head: `b762878ea5f38d53d2f4aefd516a8e6aaebb2d76`. [Appli
 
 ## Remaining work
 
-Full visual parity is not complete: architectural raster/header photography and article imagery, compact list designs on all data pages, further map gestures/layers, a standalone filtered chronology view, verified election/seat/polling data, settings import/export and complete theme/accessibility review. Worldwide evidence collection remains a substantive ongoing dataset task: current coverage is 26 countries with government institution entries and six countries with party-name candidates, not 195 completed datasets.
+Full visual parity is not complete: architectural raster/header photography and article imagery, further compact list polish and architectural/article imagery, map gestures/layers, a standalone chronology destination, verified election/seat/polling data and complete theme/accessibility review. Worldwide evidence collection remains a substantive ongoing dataset task: current coverage is 26 countries with government institution entries and six countries with party-name candidates, not 195 completed datasets.
+
+## 0.1.17 increment
+
+Compact government rows expose source scope in disclosures. All 116 party candidates now remain visible, with country badges and collapsible research panels; the previous silent 70-row cap is removed. Country-distribution bars use the actual partial register, not ideological strength estimates. Source analysis adds status/search controls and real snapshot counts. Chronology has country/type filtering. Settings add local JSON backup/restore with confirmation, version/size checks and no exported consent or coordinates. These changes advance visual/interaction coverage; they do not complete all ten reference screens.
