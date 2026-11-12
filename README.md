@@ -21,6 +21,8 @@
 
 ## Android-Test-APK · v0.1.16-alpha
 
+**Veröffentlicht und geprüft:** 1.645.881 Bytes · alle fünf Release-Dateien per SHA-256 mit den veröffentlichten Assets abgeglichen. [Erfolgreicher Build und Veröffentlichung](https://github.com/chekento/politicsfeed/actions/runs/43278505779).
+
 Die installierbare, signierte Debug-APK enthält die gemeinsame Weboberfläche und einen lokalen Datenbestand. In den Einstellungen lassen sich neue Nachrichten-Snapshots als JSON-Datei importieren. Optionaler HTTPS-Abgleich erfolgt nur nach Nutzerfreigabe und benötigt einen ausdrücklich konfigurierten Endpunkt; für das private Repository wird kein öffentlicher Endpunkt angenommen. Die INTERNET-Berechtigung dient diesem nativen Abruf; es gibt keine Hintergrundsynchronisierung oder Standortübermittlung.
 
 [APK herunterladen](https://github.com/chekento/politicsfeed/releases/download/v0.1.16-alpha/PoliticsFeed-0.1.16-alpha-debug.apk) · [Importierbarer Nachrichten-Snapshot](https://github.com/chekento/politicsfeed/releases/download/v0.1.16-alpha/PoliticsFeed-news-snapshot.json) · [Release mit SHA-256 und Herkunftsnachweisen](https://github.com/chekento/politicsfeed/releases/tag/v0.1.16-alpha).

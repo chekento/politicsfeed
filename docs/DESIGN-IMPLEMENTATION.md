@@ -1,5 +1,7 @@
 # Design implementation, 2026-11-12
 
+**Released as 0.1.16 Alpha.** [APK and release assets](https://github.com/chekento/politicsfeed/releases/tag/v0.1.16-alpha); exact source and verified hashes: [PROGRESS.md](PROGRESS.md). The b762878 verification section below records the earlier implementation checkpoint; current gallery captures are refreshed by green main CI.
+
 The ten user-supplied screenshots are the visual target. Their illustrative figures, percentages, sample headlines, polling, elected seats and alleged live indicators are not production facts.
 
 The UI is a shared HTML/CSS/JavaScript app packaged in Android WebView. `design.css` and `design.js` form its presentation layer; existing data modules and privacy controls remain in place. The dark dashboard has four navigable metric cards and a responsive map/news/activity/chronicle grid. The fixed dock is ordered Dashboard, News, Map, Governments, Settings. The secondary strip exposes overview, topics, countries, parties, elections and analytics.

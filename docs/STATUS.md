@@ -2,7 +2,7 @@
 
 Current target percentages and alpha-release checklist: [PROGRESS.md](PROGRESS.md). The older percentage table below is historical.
 
-PR [#32](https://github.com/chekento/politicsfeed/pull/32) contains the reference-design implementation work. It remains a draft because full visual parity and worldwide dataset completion are still open. The implemented increment passes all checks at `b762878`.
+**0.1.16 Alpha is released.** PR [#32](https://github.com/chekento/politicsfeed/pull/32) is merged. [Published APK, snapshot and checksums](https://github.com/chekento/politicsfeed/releases/tag/v0.1.16-alpha). Main application, browser/gallery and Android publication checks pass. APK source commit: `4aecd8e`; exact hashes and percentages: [PROGRESS.md](PROGRESS.md). Full design parity, worldwide dataset completion and real-device approval remain open.
 
 - [x] Shared UI shell, five-tab dock, compact page headers and four-card dashboard.
 - [x] No Germany-specific default or extra menu item. Worldwide party/government defaults; regions are manually selected.
@@ -14,7 +14,8 @@ PR [#32](https://github.com/chekento/politicsfeed/pull/32) contains the referenc
 - [ ] Exact design completion across all reference views: photographic imagery, compact country/source cards, elected-body/poll data only when verified, map interaction polish and settings import/export.
 - [ ] Complete and maintain source-backed party/government coverage for all 195 states and their applicable regional levels.
 - [ ] Deploy an approved public snapshot endpoint for private Android builds; validate network error handling and file import on real Samsung hardware.
-- [ ] Stable release signing, final performance and accessibility verification.
+- [ ] Permanent production signing, final performance and accessibility verification.
+- [x] 0.1.16 Alpha publication, exact APK/asset hash verification and direct file handoff.
 
 The historical assessment below predates this increment and must not be read as a current completion claim.
 

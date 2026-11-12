@@ -1,6 +1,6 @@
 # Current implementation screenshots — 2026-11-12
 
-These genuine Chromium captures come from implementation commit `b762878ea5f38d53d2f4aefd516a8e6aaebb2d76`, [green complete visual QA #43273801843](https://github.com/chekento/politicsfeed/actions/runs/43273801843). They show the current implementation increment, not completed parity with the supplied concepts. The region capture follows an explicit manual selection; there is no region-specific navigation item or default residence.
+These are genuine Chromium captures, maintained by green [main Visual QA runs](https://github.com/chekento/politicsfeed/actions/workflows/visual.yml). Release 0.1.16 passed [main QA and 30-image gallery publication #43278051302](https://github.com/chekento/politicsfeed/actions/runs/43278051302). The gallery follows current implementation progress, not completed parity with the supplied concepts. Region captures follow explicit manual selection; there is no region-specific menu item or default residence.
 
 | View | Current phone screenshot |
 | --- | --- |

@@ -1,6 +1,8 @@
 # Changelog
 
-## 0.1.16 Alpha release preparation — 2026-11-12
+## v0.1.16-alpha — released 2026-11-12
+
+Published private engineering alpha from source `4aecd8ed7f7b57f11e8f949a255395e6e76ff5f2`. APK: 1,645,881 bytes, SHA-256 `e238a5087864568b5b2cbf254e6a11ac53b055537cc22d15c7abfbea26891642`. Release includes importable news, SHA256SUMS, release and asset manifests. All five file digests match published GitHub assets; 69 embedded file hashes were verified. [Main APK/publication #43278505779](https://github.com/chekento/politicsfeed/actions/runs/43278505779) and [main Chromium/gallery #43278051302](https://github.com/chekento/politicsfeed/actions/runs/43278051302) pass. Main dependency-resolution failure was fixed with explicit refresh of pinned dependencies; tests remained enabled.
 
 - Android 15+ edge-to-edge insets now protect the masthead and bottom dock from system bars/cutouts.
 - Consistent SVG dashboard icons and masthead settings shortcut; system theme reacts to OS changes; reduced motion also applies to chronology jumps.
