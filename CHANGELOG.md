@@ -9,7 +9,7 @@
 - Settings gain theme and reduced-motion controls, session-first unless local storage consent is given. Existing personal-source removal confirmation remains required; modal gets an accessible title.
 - Android 0.1.16: bounded JSON snapshot validator, Android document-picker import, atomic last-good cache, optional foreground HTTPS snapshot fetch after explicit confirmation. No JS bridge, remote scripts, automatic background sync or location upload. Private builds use no online endpoint unless a deployed HTTPS endpoint is configured at build time.
 - Added six Android validator tests, regional contract tests and screenshot navigation/overflow checks for 390px, 834px and 1440px. Android assets include deterministic SHA-256 manifest; pinned build inputs remain JDK 17 / Gradle 8.10.2 / AGP 8.7.3 / SDK 35.
-- Validation: local 48 Python tests and 13 JS suites pass. Initial real-browser CI caught a hidden tablet route and phone overflow; fixes and reruns are tracked in PR #32. Full screenshot parity and worldwide source completion remain open; see `docs/DESIGN-IMPLEMENTATION.md`.
+- Validation: local 48 Python tests and 13 JS suites pass. Initial real-browser CI caught a hidden tablet route and metric overflow. Both were fixed. Implementation head `b762878` passes Application #43273801824, full Visual QA #43273801843 and Android #43273801838. Twelve genuine screenshots from that revision are saved under `docs/screenshots/design-*.png`. Full screenshot parity and worldwide source completion remain open; see `docs/DESIGN-IMPLEMENTATION.md`.
 
 
 ## v0.1.15-alpha · mobile navigation visibility fix — 2026-11-11

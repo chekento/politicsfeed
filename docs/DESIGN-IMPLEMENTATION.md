@@ -25,7 +25,7 @@ Optional foreground HTTPS fetch is configured with `-PpoliticsfeedSnapshotUrl=ht
 
 Local: 48 Python tests, 13 JavaScript suites and syntax checks pass. Real Chromium runs in GitHub Actions because local browser sockets are prohibited. `tests/design_ui.py` captures current viewport screenshots for three sizes; `tests/smoke_ui.py` retains the existing interaction/privacy checks. The first run identified the hidden tablet region menu; after the user's clarification that menu was removed entirely. The next run caught phone overflow, which is fixed with bounded grid/flex content and verified again in CI.
 
-Screenshots are CI artifacts under `politicsfeed-visual-qa`; final verified captures will be added to `docs/screenshots/`. Earlier screenshots are historical, not evidence that the current head passed.
+Verified implementation head: `b762878ea5f38d53d2f4aefd516a8e6aaebb2d76`. [Application checks](https://github.com/chekento/politicsfeed/actions/runs/43273801824), [complete Chromium reference/navigation/privacy regressions](https://github.com/chekento/politicsfeed/actions/runs/43273801843) and [Android build + validator tests + APK signature verification](https://github.com/chekento/politicsfeed/actions/runs/43273801838) all passed. The visual job captures 30 reference-view images (ten per size) plus the retained regression screenshots. Twelve selected current captures are committed under `docs/screenshots/design-*.png`; their source is this exact green implementation head. They document progress, not full parity with the concepts.
 
 ## Remaining work
 

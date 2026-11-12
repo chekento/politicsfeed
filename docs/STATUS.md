@@ -1,6 +1,6 @@
 # Current implementation update — 2026-11-12
 
-PR [#32](https://github.com/chekento/politicsfeed/pull/32) contains the reference-design implementation work. It is a draft until real-browser checks and the new Android build pass.
+PR [#32](https://github.com/chekento/politicsfeed/pull/32) contains the reference-design implementation work. It remains a draft because full visual parity and worldwide dataset completion are still open. The implemented increment passes all checks at `b762878`.
 
 - [x] Shared UI shell, five-tab dock, compact page headers and four-card dashboard.
 - [x] No Germany-specific default or extra menu item. Worldwide party/government defaults; regions are manually selected.
@@ -8,7 +8,7 @@ PR [#32](https://github.com/chekento/politicsfeed/pull/32) contains the referenc
 - [x] Personal-source deletion confirmation and opt-in location preserved.
 - [x] Coverage increment: 26 governmental institution entries, 116 party-name candidates in six countries; country gaps remain explicit.
 - [x] Android JSON snapshot import/cache, optional confirmation-gated HTTPS fetch, validator tests and deterministic asset hashes.
-- [ ] Final current-head Chromium checks and visual inspection of Desktop / Tablet / Phone screenshots.
+- [x] Chromium reference/navigation/privacy checks at 390 / 834 / 1440 pixels; 12 current screenshots saved from green run #43273801843. Android run #43273801838 also passes.
 - [ ] Exact design completion across all reference views: photographic imagery, compact country/source cards, elected-body/poll data only when verified, map interaction polish and settings import/export.
 - [ ] Complete and maintain source-backed party/government coverage for all 195 states and their applicable regional levels.
 - [ ] Deploy an approved public snapshot endpoint for private Android builds; validate network error handling and file import on real Samsung hardware.

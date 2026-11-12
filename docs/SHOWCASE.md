@@ -1,3 +1,26 @@
+# Current implementation screenshots — 2026-11-12
+
+These genuine Chromium captures come from implementation commit `b762878ea5f38d53d2f4aefd516a8e6aaebb2d76`, [green complete visual QA #43273801843](https://github.com/chekento/politicsfeed/actions/runs/43273801843). They show the current implementation increment, not completed parity with the supplied concepts. The region capture follows an explicit manual selection; there is no region-specific navigation item or default residence.
+
+| View | Current phone screenshot |
+| --- | --- |
+| Dashboard | [Open screenshot](screenshots/design-phone-dashboard.png) |
+| Newsroom | [Open screenshot](screenshots/design-phone-news.png) |
+| Map | [Open screenshot](screenshots/design-phone-world.png) |
+| Election center | [Open screenshot](screenshots/design-phone-elections.png) |
+| Government sources | [Open screenshot](screenshots/design-phone-governments.png) |
+| Official chronology | [Open screenshot](screenshots/design-phone-chronicle.png) |
+| Party catalogue | [Open screenshot](screenshots/design-phone-parties.png) |
+| Source analysis | [Open screenshot](screenshots/design-phone-sources.png) |
+| Settings | [Open screenshot](screenshots/design-phone-settings.png) |
+| Manually selected region | [Open screenshot](screenshots/design-phone-manual-region.png) |
+
+[Desktop dashboard](screenshots/design-desktop-dashboard.png) · [Tablet dashboard](screenshots/design-tablet-dashboard.png)
+
+---
+
+## Historical gallery
+
 # PoliticsFeed · 10 echte App-Aufnahmen, keine Konzept-Renderings
 
 Die zehn in `docs/screenshots/` automatisch abgelegten PNGs werden durch `tests/smoke_ui.py` mit **echtem Chromium bei 390 × 844 px** und lokal geladenem PoliticsFeed-Code aufgenommen. Der GitHub-Workflow `.github/workflows/visual.yml` prüft zunächst die App auf Desktop und Smartphone, erzeugt dann die PNGs und speichert sie nach erfolgreichem Main-Branch-Lauf in `docs/screenshots/`. Ein Galerie-Klick auf der Repository-Startseite öffnet die jeweilige Original-PNG.
@@ -17,3 +40,4 @@ Die früheren von KI generierten **Designstudien** sind kein Beleg für aktuelle
 10. YouTube-Kurzwahlsuche / eigene Suchshortcuts
 
 **Hinweise:** Die zehn Bildschirmaufnahmen werden erst nach erfolgreichem GitHub-Main-Browserlauf ins Repository übernommen. Bis dahin sind mögliche Bildlinks in der README noch nicht befüllt. Screenshots sind technische Demoansichten der aktuellen PWA mit ihrem zum Buildzeitpunkt veröffentlichten RSS-Snapshot; sie belegen keine vollständige weltweite Datenabdeckung, keine Live-Ausgabe und keine Rechtsfreigabe.
+
