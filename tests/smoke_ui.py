@@ -59,7 +59,7 @@ try:
             assert page.locator('select[aria-label="Quellen-Feed"]').input_value()=="ALL"
             assert page.locator('select[aria-label="Titelthema"]').input_value()=="ALL"
             assert page.evaluate("localStorage.getItem('politicsfeed-v0.1-local-settings')") is None
-            page.screenshot(path=str(OUT/(device+"-newsroom.png")),full_page=True)
+            page.screenshot(animations="disabled",path=str(OUT/(device+"-newsroom.png")),full_page=True)
             sorter=page.locator('select[aria-label="Priorität und Sortierung der Nachrichten"]')
             sorter.select_option("general")
             assert page.locator(".priority-why").count()>0,"General prioritization has no reason breakdown"
@@ -76,7 +76,7 @@ try:
             assert page.locator(".priority-why").count()>0
             assert "Meine priorisierten Themen" in page.locator(".topic-overview").inner_text()
             assert page.evaluate("localStorage.getItem('politicsfeed-v0.1-local-settings')") is None,"Ranking settings must not persist without opt-in"
-            page.screenshot(path=str(OUT/(device+"-priority.png")),full_page=True)
+            page.screenshot(animations="disabled",path=str(OUT/(device+"-priority.png")),full_page=True)
             def go(name):
                 if name in ["dashboard","news","world","governments","settings"]:
                     page.locator('.sidebar button[data-view="'+name+'"]').click()
@@ -104,7 +104,7 @@ try:
             assert page.locator(".setup-complete").count()==1
             assert "compact" in page.locator(".setup-complete").inner_text().lower()
             assert page.evaluate("localStorage.getItem('politicsfeed-v0.1-local-settings')") is None,"Wizard must not save without opt-in"
-            page.screenshot(path=str(OUT/(device+"-dashboard.png")),full_page=True)
+            page.screenshot(animations="disabled",path=str(OUT/(device+"-dashboard.png")),full_page=True)
             go("news")
             assert page.locator(".articles .item").count()<=20,"Compact mode should initially render 20 news entries"
             assert page.locator(".more-news button").count()==1,"Further political stories must remain accessible"
@@ -130,10 +130,10 @@ try:
             page.locator('select[aria-label="Regierungsland auswählen"]').select_option("AD")
             assert "nicht, dass dieses Land keine Regierung" in page.locator("#view").inner_text()
             assert "keine datiert überprüfte Regierungsänderung" in page.locator("#view").inner_text()
-            page.screenshot(path=str(OUT/(device+"-governments.png")),full_page=True)
+            page.screenshot(animations="disabled",path=str(OUT/(device+"-governments.png")),full_page=True)
             go("world")
             page.locator(".geo-map").wait_for(timeout=12000)
-            page.screenshot(path=str(OUT/(device+"-worldmap.png")),full_page=True)
+            page.screenshot(animations="disabled",path=str(OUT/(device+"-worldmap.png")),full_page=True)
             assert "aktivierten, direkt national zugeordneten" in page.locator(".country-source-summary").inner_text()
             no_feed=page.locator(".country-option").filter(has_text="Andorra")
             assert "Keine nationale RSS-Quelle" in no_feed.locator(".country-coverage").inner_text()
@@ -147,7 +147,7 @@ try:
             go("elections")
             assert "KEINE AMTLICHEN" in page.locator("#view").inner_text()
             assert page.locator(".chart-card").count()>=2
-            page.screenshot(path=str(OUT/(device+"-elections.png")),full_page=True)
+            page.screenshot(animations="disabled",path=str(OUT/(device+"-elections.png")),full_page=True)
             go("parties")
             assert page.locator(".party-entry").count() >= 30,"Global party seed catalog not visible"
             assert page.locator(".party-term").count() >= 30,"Missing party source aliases/tags"
@@ -165,7 +165,7 @@ try:
             language=media.locator('select[aria-label^="Wikipedia-Sprache"]')
             language.select_option("fr")
             assert media.locator('a:has-text("Wikipedia-Suche")').get_attribute("href").startswith("https://fr.wikipedia.org/w/index.php?search=")
-            page.screenshot(path=str(OUT/(device+"-parties.png")),full_page=True)
+            page.screenshot(animations="disabled",path=str(OUT/(device+"-parties.png")),full_page=True)
             page.locator('select[aria-label="Land des Parteienkatalogs"]').select_option("CA")
             assert page.locator(".party-entry").count()==14,"Missing official Canadian party registry candidates"
             canada=page.locator(".party-entry").filter(has_text="Conservative Party of Canada").first
@@ -206,7 +206,7 @@ try:
             assert "Meine Politik-News" in page.locator(".shortcut-card").first.inner_text()
             assert "60 %" not in page.locator(".shortcut-card").first.inner_text(),"Edited examples must not retain unearned popularity estimates"
             assert page.evaluate("localStorage.getItem('politicsfeed-v0.1-local-settings')") is None,"Personal YouTube searches should not persist without consent"
-            page.screenshot(path=str(OUT/(device+"-youtube-shortcuts.png")),full_page=True)
+            page.screenshot(animations="disabled",path=str(OUT/(device+"-youtube-shortcuts.png")),full_page=True)
             page.get_by_role("button",name="Parteienverzeichnis").click()
             assert page.locator(".party-entry").count()==0,"Party subtab must return to selected country without losing filters"
             go("sources")
@@ -229,7 +229,7 @@ try:
             page.locator(".user-source-item").get_by_role("button",name="Entfernen").click()
             page.get_by_role("button",name="Ja, Quelle entfernen").click()
             assert page.locator(".user-source-item").count()==0,"Confirmed removal must be reversible via re-add"
-            page.screenshot(path=str(OUT/(device+"-sources.png")),full_page=True)
+            page.screenshot(animations="disabled",path=str(OUT/(device+"-sources.png")),full_page=True)
             go("settings")
             assert page.locator(".language-panel").count()==1
             page.locator('select[aria-label="Sprache der App wählen"]').select_option("en")
@@ -272,10 +272,10 @@ try:
                           ("parties","07-parties"),("sources","08-sources"),("settings","09-settings")]
                 for route,name in showcase:
                     go(route)
-                    page.screenshot(path=str(OUT/("showcase-"+name+".png")),full_page=False)
+                    page.screenshot(animations="disabled",path=str(OUT/("showcase-"+name+".png")),full_page=False)
                 go("parties")
                 page.get_by_role("button",name="YouTube-Shortcuts").click()
-                page.screenshot(path=str(OUT/"showcase-10-youtube-shortcuts.png"),full_page=False)
+                page.screenshot(animations="disabled",path=str(OUT/"showcase-10-youtube-shortcuts.png"),full_page=False)
             w=page.evaluate("({scroll:document.documentElement.scrollWidth,view:innerWidth})")
             assert w["scroll"] <= w["view"] + 2, "Horizontal viewport overflow: "+str(w)
             page.close()

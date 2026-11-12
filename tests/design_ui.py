@@ -40,12 +40,12 @@ try:
     assert page.locator('#view').get_attribute('data-page')==route
     if page.evaluate('document.documentElement.scrollWidth')>width+2:
      print('Overflow elements:',page.evaluate("[...document.querySelectorAll('body *')].map(e=>({tag:e.tagName,cls:e.className,x:e.getBoundingClientRect().x,right:e.getBoundingClientRect().right})).filter(e=>e.right>innerWidth+2&&e.x>=0).slice(0,20)"),flush=True)
-     page.screenshot(path=str(OUT/f'failure-{device}-{route}.png'))
+     page.screenshot(animations="disabled",path=str(OUT/f'failure-{device}-{route}.png'))
     assert page.evaluate('document.documentElement.scrollWidth')<=width+2,device+' '+route+' overflow'
     for tab in ['dashboard','news','world','governments','settings']:
      box=page.locator('.sidebar [data-view="'+tab+'"]').bounding_box()
      assert box and 0<=box['x'] and box['x']+box['width']<=width+1
-    page.screenshot(path=str(OUT/f'design-{device}-{route}.png'))
+    page.screenshot(animations="disabled",path=str(OUT/f'design-{device}-{route}.png'))
     if route=='parties':
      page.get_by_label('Land des Parteienkatalogs',exact=True).select_option('ZA')
      assert page.locator('.party-entry').count()==18
@@ -74,7 +74,7 @@ try:
      assert page.locator('.gov-event-grid .gov-event-card').count()==5
      assert page.locator('.gov-event-grid .gov-event-card').first.bounding_box()['y']<height-80
      assert page.evaluate('document.documentElement.scrollWidth')<=width+2
-     page.screenshot(path=str(OUT/f'design-{device}-chronicle.png'))
+     page.screenshot(animations="disabled",path=str(OUT/f'design-{device}-chronicle.png'))
      page.locator('.chronicle-back').click()
      assert page.locator('#view').get_attribute('data-page')=='governments'
     if route=='settings':
@@ -112,7 +112,7 @@ try:
    page.locator('.sidebar [data-view="world"]').click()
    assert page.locator('.verified-region-panel').count()==1
    assert '01062001' in page.locator('.verified-region-panel').inner_text()
-   page.screenshot(path=str(OUT/f'design-{device}-manual-region.png'))
+   page.screenshot(animations="disabled",path=str(OUT/f'design-{device}-manual-region.png'))
    page.locator('.sidebar [data-view="settings"]').click()
    page.locator('select[aria-label="Standort-Land manuell auswählen"]').select_option('ALL')
    page.get_by_role('button',name='Region übernehmen',exact=True).click()
