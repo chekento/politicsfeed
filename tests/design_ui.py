@@ -48,6 +48,19 @@ try:
      page.get_by_label('Reduzierte Animationen',exact=True).check()
      assert 'reduce-motion' in page.locator('html').get_attribute('class')
      assert page.evaluate("localStorage.getItem('politicsfeed-v0.1-local-settings')") is None
+   page.locator('.sidebar [data-view="settings"]').click()
+   page.locator('select[aria-label="Standort-Land manuell auswählen"]').select_option('DE')
+   page.get_by_role('button',name='Region übernehmen',exact=True).click()
+   page.locator('select[aria-label="Amtlich bestätigte Region manuell auswählen"]').select_option('AHRENSBURG')
+   page.locator('.sidebar [data-view="world"]').click()
+   assert page.locator('.verified-region-panel').count()==1
+   assert '01062001' in page.locator('.verified-region-panel').inner_text()
+   page.screenshot(path=str(OUT/f'design-{device}-manual-region.png'))
+   page.locator('.sidebar [data-view="settings"]').click()
+   page.locator('select[aria-label="Standort-Land manuell auswählen"]').select_option('ALL')
+   page.get_by_role('button',name='Region übernehmen',exact=True).click()
+   page.locator('.sidebar [data-view="world"]').click()
+   assert page.locator('.verified-region-panel').count()==0
    page.close()
   assert not errors,errors
   browser.close()

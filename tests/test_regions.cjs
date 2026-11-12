@@ -9,4 +9,6 @@ assert.equal(r.load({...data,nodes:[...data.nodes,{...nodes[3],id:'fake',status:
 assert.equal(r.load({...data,nodes:[...data.nodes,{...nodes[3],id:'orphan',parent_id:'missing'}]}).issues.length,1);
 assert.equal(r.load({...data,nodes:[...data.nodes,{...nodes[3],id:'skip',parent_id:'DE'}]}).issues.length,1);
 assert.equal(r.load({...data,nodes:[...data.nodes,nodes[3]]}).issues.length,1);
+assert.equal(r.load({...data,nodes:[...data.nodes,{...nodes[3],id:'date',checked_on:'2026-02-31'}]}).issues.length,1);
+assert.equal(r.load({...data,nodes:[...data.nodes,{...nodes[3],id:'missing-scope',feed_region:null}]}).issues.length,1);
 console.log('Official hierarchy, evidence rejection and strict regional source filtering passed.');

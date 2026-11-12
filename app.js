@@ -1,19 +1,11 @@
 "use strict";
 /* PoliticsFeed v0.1.15-alpha: no telemetry, remote scripts, AI output or direct publisher fetches. */
 const ISO = "AD AE AF AG AL AM AO AR AT AU AZ BA BB BD BE BF BG BH BI BJ BN BO BR BS BT BW BY BZ CA CD CF CG CH CI CL CM CN CO CR CU CV CY CZ DE DJ DK DM DO DZ EC EE EG ER ES ET FI FJ FM FR GA GB GD GE GH GM GN GQ GR GT GW GY HN HR HT HU ID IE IL IN IQ IR IS IT JM JO JP KE KG KH KI KM KN KP KR KW KZ LA LB LC LI LK LR LS LT LU LV LY MA MC MD ME MG MH MK ML MM MN MR MT MU MV MW MX MY MZ NA NE NG NI NL NO NP NR NZ OM PA PE PG PH PK PL PS PT PW PY QA RO RS RU RW SA SB SC SD SE SG SI SK SL SM SN SO SR SS ST SV SY SZ TD TG TH TJ TL TM TN TO TR TT TV TZ UA UG US UY UZ VA VC VE VN VU WS YE ZA ZM ZW".split(" ");
-const REGIONS = [
-  ["DE","Bundespolitik","Deutschland"],
-  ["SH","Schleswig-Holstein","Landespolitik"],
-  ["STORMARN","Kreis Stormarn","Kreisverwaltung und Kreistag"],
-  ["AHRENSBURG","Stadt Ahrensburg","Stadtvertretung und Ausschüsse"]
-];
+const REGIONS = []; // Populated only from validated administrative records during boot.
 const STATES = ["Baden-Württemberg","Bayern","Berlin","Brandenburg","Bremen","Hamburg","Hessen","Mecklenburg-Vorpommern","Niedersachsen","Nordrhein-Westfalen","Rheinland-Pfalz","Saarland","Sachsen","Sachsen-Anhalt","Schleswig-Holstein","Thüringen"];
 const OFFICIAL = [
   {title:"Bundeswahlleiterin – Wahlergebnisse und Open Data",url:"https://www.bundeswahlleiterin.de/bundestagswahlen/2025/ergebnisse/opendata.html",desc:"Amtliche Bundestagswahldaten, CSV/XML, Status und Datenstände"},
-  {title:"Deutscher Bundestag – parlamentarische Nachrichten",url:"https://www.bundestag.de/services/rss/",desc:"Direkte RSS-Quellen aus dem Parlament"},
-  {title:"Kreis Stormarn – Politik",url:"https://www.kreis-stormarn.de/kreis/ausschuesse/index.html",desc:"Offizieller Kreistag, Ausschüsse und Bürgerinformation mit Sitzungskalender"},
-  {title:"Stadt Ahrensburg – Stadtvertretung",url:"https://www.ahrensburg.de/Politik/Stadtvertretung/",desc:"Amtliche Stadtvertretung, Ausschüsse und Bürgerinfoportal"},
-  {title:"Land Schleswig-Holstein – RSS-Quellen",url:"https://www.schleswig-holstein.de/DE/landesportal/service/RSS/rss_node",desc:"Öffentliche Quellen und Medieninformationen"}
+  {title:"Deutscher Bundestag – parlamentarische Nachrichten",url:"https://www.bundestag.de/services/rss/",desc:"Direkte RSS-Quellen aus dem Parlament"}
 ];
 const COUNTRY_NAMES = new Intl.DisplayNames(["de"],{type:"region"});
 function countryName(code){try{return COUNTRY_NAMES.of(code) || code}catch{return code}}
@@ -47,7 +39,7 @@ try{
   if(prior && prior.consent===true){
     state.persist=true;
     if(ISO.includes(prior.country)||prior.country==="ALL")state.country=prior.country;
-    if(REGIONS.some(r=>r[0]===prior.region))state.region=prior.region;
+    if(typeof prior.region==="string"&&/^[A-Z0-9_-]{2,30}$/.test(prior.region))state.region=prior.region;
     if(STATES.includes(prior.land))state.land=prior.land;
     if(window.PoliticsLocation){
       const saved=window.PoliticsLocation.normalize(prior.location||{},ISO);
@@ -605,10 +597,10 @@ function setupWizard(){
     cityField.addEventListener("change",()=>{draft.city=window.PoliticsLocation.cleanCity(cityField.value);draft.locationMethod="manual"});
     city.append(cityField);content.append(city);
     content.append(E("p","note location-feedback","GPS wird nur auf Knopfdruck angefragt. Keine Standortübermittlung an externe Anbieter."));
-    if(draft.country==="DE"){
-      const regional=E("label","setup-field");regional.append(E("span","","Deutschland: Gebietstiefe"));
+    if(regionRegistry.nodes.some(n=>n.country===draft.country)){
+      const regional=E("label","setup-field");regional.append(E("span","","Region manuell auswählen (optional)"));
       const select=E("select","field");select.setAttribute("aria-label","Dashboard-Region auswählen");
-      for(const [value,name] of REGIONS)select.append(new Option(name,value));
+      for(const node of regionRegistry.nodes.filter(n=>n.country===draft.country))select.append(new Option(node.name,node.feed_region));
       select.value=draft.region;select.addEventListener("change",()=>{draft.region=select.value});
       regional.append(select);content.append(regional);
     }
@@ -818,15 +810,16 @@ function elections(){
   const orderedHits=rankedNews(hits);
   const list=E("div","articles");if(!hits.length)list.append(E("div","empty","Keine aktuell erfassten Wahl-Schlagworttreffer für diesen Filter. Das bedeutet NICHT, dass im ausgewählten Land keine Wahlen oder Wahlkampfthemen stattfinden."));else for(const row of orderedHits.slice(0,20))list.append(articleItem(row.article,row));view.append(list);
   view.append(sectionCards([
-    {title:"Offizielle Ergebnisdaten",desc:"Zukünftig CSV/XML mit Gebietsstand, Auszählungsstatus, Zeitpunkt und Korrekturhistorie.",tag:"DATENPIPELINE GEPLANT",url:OFFICIAL[0].url},
+    {title:"Offizielle Ergebnisdaten",desc:"Zukünftig CSV/XML mit Gebietsstand, Auszählungsstatus, Zeitpunkt und Korrekturhistorie.",tag:"DATENPIPELINE GEPLANT",url:state.country==="DE"?OFFICIAL[0].url:"https://www.idea.int/data-tools"},
     {title:"Wahlkalender",desc:"Wahltermine, Wahlarten und Verweise auf nationale Wahlbehörden. Noch kein automatisierter Kalender.",tag:"AUSBAU"},
     {title:"Wahlkampf & Debatten",desc:"Parteiprogramme, Wahlkampfveranstaltungen und Finanzierungsberichte aus belegbaren Primärquellen.",tag:"AUSBAU"}
   ]));
   view.append(headline("Direkt zu Wahl- und Parlamentsquellen"));
   const links=E("div","panel");
-  for(const s of [OFFICIAL[0],OFFICIAL[1]]){const line=E("div","list-row");append(line,A(s.title,s.url),info(s.desc));links.append(line)}
+  const officialLinks=state.country==="DE"?OFFICIAL:partyRegisters.registries.filter(r=>r.country===state.country).map(r=>({title:r.authority,url:r.url,desc:r.national_scope}));if(!officialLinks.length)officialLinks.push({title:"International IDEA · Daten und Werkzeuge",url:"https://www.idea.int/data-tools",desc:"Internationale Recherche; kein eingebundener Ergebnisdienst."});
+  for(const s of officialLinks){const line=E("div","list-row");append(line,A(s.title,s.url),info(s.desc));links.append(line)}
   view.append(links);
-  view.append(createResearch("Bundeswahlleiterin Landtagswahl Schleswig-Holstein Wahltermin Ergebnis"));
+  view.append(createResearch((state.country==="ALL"?"weltweit":countryName(state.country))+" Wahlbehörde Wahltermin amtliches Ergebnis"));
 }
 
 function partyMediaResearch(party){
@@ -1307,7 +1300,7 @@ async function boot(){
     const events=window.PoliticsGovernments.loadEvents(await response.json(),governmentRegistry.entities,ISO);
     governmentEvents={events:events.events,loaded:events.valid,issues:events.issues};
   }catch(err){governmentEvents={events:[],loaded:false,issues:["Government notices could not be loaded"]};console.warn("PoliticsFeed government notices:",err)}
-  try{const r=await fetch("config/regions.json");if(r.ok)regionRegistry=window.PoliticsRegions.load(await r.json())}catch(err){console.warn("Region registry unavailable",err)}
+  try{const r=await fetch("config/regions.json");if(r.ok){regionRegistry=window.PoliticsRegions.load(await r.json());REGIONS.splice(0,REGIONS.length,...regionRegistry.nodes.map(n=>[n.feed_region,n.name,n.level]));if(state.region!=="DE"&&!regionRegistry.nodes.some(n=>n.country===state.country&&n.feed_region===state.region))state.region="DE"}}catch(err){console.warn("Region registry unavailable",err)}
   const hash=location.hash.replace("#","");
   if(["dashboard","world","germany","elections","parties","governments","sources","settings"].includes(hash))state.view=hash;
   changeView(state.view);
