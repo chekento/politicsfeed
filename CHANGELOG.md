@@ -2,6 +2,7 @@
 
 ## 0.1.16 Alpha release preparation — 2026-11-12
 
+- Android 15+ edge-to-edge insets now protect the masthead and bottom dock from system bars/cutouts.
 - Consistent SVG dashboard icons and masthead settings shortcut; system theme reacts to OS changes; reduced motion also applies to chronology jumps.
 - APK excludes documentation screenshots; packaging refuses project source directories and ancestors. Exact source commit, APK hash, embedded asset hash and pinned toolchain are recorded in release manifests. Release uploads include checksums and both manifests.
 - Snapshot import rejects string schema/boolean values and unknown source states; Android validator now has nine tests. Added release-manifest regression tests; local Python suite now has 50 tests.

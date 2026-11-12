@@ -13,6 +13,10 @@ import android.content.Intent;
 import android.content.pm.ApplicationInfo;
 import android.content.pm.PackageManager;
 import android.graphics.Color;
+import android.graphics.Insets;
+import android.os.Build;
+import android.view.WindowInsets;
+import android.widget.FrameLayout;
 import android.net.Uri;
 import android.os.Bundle;
 import android.os.Message;
@@ -135,7 +139,21 @@ public final class MainActivity extends Activity {
             }
         });
 
-        setContentView(webView);
+        // SDK 35+ enforces edge-to-edge on Android 15+. Keep the shared
+        // masthead and fixed tab dock outside system bars and display cutouts.
+        FrameLayout content = new FrameLayout(this);
+        content.setBackgroundColor(Color.rgb(0, 21, 34));
+        content.addView(webView, new FrameLayout.LayoutParams(
+            FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.MATCH_PARENT));
+        if (Build.VERSION.SDK_INT >= 35) {
+            content.setOnApplyWindowInsetsListener((root, insets) -> {
+                Insets safe = insets.getInsets(WindowInsets.Type.systemBars() | WindowInsets.Type.displayCutout());
+                root.setPadding(safe.left, safe.top, safe.right, safe.bottom);
+                return insets;
+            });
+        }
+        setContentView(content);
+        content.requestApplyInsets();
         if (savedInstanceState == null) webView.loadUrl(HOME);
         else webView.restoreState(savedInstanceState);
     }

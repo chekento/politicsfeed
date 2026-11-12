@@ -6,6 +6,8 @@ In Settings, import a bounded, validated `news.json` through Android's document 
 
 No background sync, remote WebView scripts or JS bridge. INTERNET supports only the explicit native fetch. Location remains optional coarse permission after a user gesture. Samsung hardware validation remains open.
 
+Android 15+ uses explicit system-bar and display-cutout insets around the shared WebView, following the [SDK 35 edge-to-edge guidance](https://developer.android.com/develop/ui/views/layout/edge-to-edge). Real Samsung device validation remains open.
+
 ## Release files
 
 [0.1.16 Alpha release](https://github.com/chekento/politicsfeed/releases/tag/v0.1.16-alpha) includes the signed debug APK, importable `PoliticsFeed-news-snapshot.json`, SHA256SUMS, release manifest and asset manifest. JSON import is available under Settings → Android news synchronization. Invalid input preserves the known-good snapshot.
