@@ -204,7 +204,7 @@ function sectionCards(data){
   const grid=E("div","cards");for(const x of data){const c=card(x.title,x.desc,x.tag);if(x.url)c.append(A("Offizielle Seite öffnen ↗",x.url));grid.append(c)}return grid;
 }
 function changeView(name){
-  state.view=name;for(const b of nav.querySelectorAll("button[data-view]"))b.classList.toggle("active",b.dataset.view===name);
+  state.view=name;for(const b of nav.querySelectorAll("button[data-view]"))b.classList.toggle("active",b.dataset.view===(name==="chronicle"?"governments":name));
   document.getElementById("crumb").textContent=name.toUpperCase();
   document.querySelector(".sidebar").classList.remove("open");
   document.getElementById("menu").setAttribute("aria-expanded","false");
@@ -598,7 +598,7 @@ function dashboard(){
   const latest=window.PoliticsGovernments.timeline(governmentEvents.events)[0];
   if(latest){append(chronicle,badge(countryName(latest.country_iso2)),E("h3","",latest.original_title),info(latest.scope_note),info(latest.effective_on),A("Originalquelle öffnen ↗",latest.source_url,"btn outline"))}
   else chronicle.append(info("Keine amtlich belegten Mitteilungen geladen."));
-  chronicle.append(B("Alle Mitteilungen",()=>{changeView("governments");document.querySelector(".gov-timeline")?.scrollIntoView({behavior:"smooth"})},"btn outline"));grid.append(chronicle);view.append(grid);
+  chronicle.append(B("Alle Mitteilungen",()=>changeView("chronicle"),"btn outline"));grid.append(chronicle);view.append(grid);
   window.PoliticsMaps.mount(host,{mode:"world",codes:ISO,selected:state.country,onSelect:code=>{state.country=code;persist();changeView("news")}});
   const quick=E("div","quick-filters");quick.append(E("strong","","Schnellfilter"));for(const [code,label] of [["ALL","Alle"],["DE","🇩🇪 Deutschland"],["FR","🇫🇷 Frankreich"],["US","🇺🇸 USA"]])quick.append(B(label,()=>{state.country=code;persist();render()},"pill"+(state.country===code?" selected":"")));view.append(quick);
   const configuration=E("details","dashboard-configuration");configuration.open=Boolean(state.dashboardConfigureOpen);configuration.addEventListener("toggle",()=>{state.dashboardConfigureOpen=configuration.open});configuration.append(E("summary","","Standort & Dashboard einrichten"),locationPanel());
@@ -694,9 +694,9 @@ function governments(){
   view.append(hero("GLOBAL GOVERNMENT REGISTRY · EVIDENCE GATE","Regierungsquellen",
     "Langfristiges Ziel: nachweisbare staatliche Institutionen, Kabinette und Ämter für alle 195 Staaten sowie Regionen und Kommunen. Unbestätigte Besetzungen werden niemals ergänzt oder als aktuell ausgegeben."));
   const stats=E("div","stats");
-  append(stats,stat("Staaten im Zielkatalog",ISO.length,"Nicht gleich erfasste Regierungen"),
-    stat("Amtlich belegte Regierungsinstitutionen",governmentRegistry.entities.length,"Nur überprüfte Einstiegsdatensätze · keine Amtsinhaberlisten"),
-    stat("Datiert belegte Regierungsmitteilungen",governmentEvents.events.length,"Unvollständiger Pilotbestand · keine Echtzeit-Chronik"));
+  append(stats,stat("Amtliche Quellenstaaten",new Set(governmentRegistry.entities.map(e=>e.country_iso2)).size,"Institutions-Einstiege"),
+    stat("Noch offen",ISO.length-new Set(governmentRegistry.entities.map(e=>e.country_iso2)).size,"Staaten ohne erfassten Einstieg"),
+    stat("Chronik-Einträge",governmentEvents.events.length,"Amtliche Mitteilungen · Pilot"));
   view.append(stats);
   if(!governmentRegistry.loaded)view.append(E("p","warning","Das Regierungsregister konnte nicht vollständig validiert oder geladen werden. Anzeige enthält keine erfundenen Ersatzdaten."));
   const covered=new Set(governmentRegistry.entities.map(g=>g.country_iso2)).size;
@@ -748,6 +748,13 @@ function governments(){
   country.append(info("Quellenvertrag: Landeszuordnung, Institution/Amt, Originalname, offizieller HTTPS-Nachweis, Prüftag und historische Gültigkeit. Kein Nachrichten- oder Parteistichwort dient als automatischer Regierungsbeleg."));
   country.append(A("Methodik und Aufbau des Regierungsregisters","https://github.com/chekento/politicsfeed/blob/main/docs/GOVERNMENTS.md"));
   view.append(country);
+  view.append(governmentTimeline());
+}
+function governmentChronicle(){
+  view.append(hero("OFFICIAL GOVERNMENT CHRONICLE","Regierungs-Chronik","Amtlich datierte Mitteilungen von Regierungen weltweit."));
+  view.append(B("Zurück zu Regierungsquellen",()=>changeView("governments"),"btn outline chronicle-back"),governmentTimeline());
+}
+function governmentTimeline(){
   const timeline=E("section","gov-timeline");
   append(timeline,E("div","eyebrow","AMTLICHE MITTEILUNGEN · ZEITSTAND"),
     E("h2","","Internationale Regierungs-Chronik · Pilot"));
@@ -765,6 +772,9 @@ function governments(){
   if(!events.length)eventGrid.append(E("p","empty","Für diese Auswahl liegen im Pilotarchiv noch keine bestätigten Mitteilungen vor."));
   for(const item of events){
     const card=E("article","gov-event-card");
+    if(state.view==="chronicle"){
+      const picture=E("img","gov-event-illustration");picture.src="assets/header-"+(["FR","JP","DE","GB","US","CH"].includes(item.country_iso2)?item.country_iso2.toLowerCase():"world")+".svg";picture.alt="";picture.loading="lazy";card.append(picture);
+    }
     append(card,E("span","gov-event-date",item.effective_on),E("h3","",item.original_title),
       E("p","gov-event-country",countryName(item.country_iso2)+" · "+({
         government_formation:"Regierungsbildung",
@@ -773,14 +783,14 @@ function governments(){
       }[item.event_type]||"Amtliche Mitteilung")),
       info(item.scope_note));
     const actions=E("div","gov-event-actions");
-    append(actions,B("Land auswählen",()=>{state.governmentCountry=item.country_iso2;render()},"btn outline"),
+    append(actions,B("Land auswählen",()=>{state.governmentCountry=item.country_iso2;changeView("governments")},"btn outline"),
       A("Amtliche Quelle öffnen",item.source_url,"btn outline"));
     card.append(actions);eventGrid.append(card);
   }
   timeline.append(eventGrid);
   timeline.append(A("Weiterführender weltweiter Vergleich: CIA World Leaders · US-Behördenübersicht (keine nationale Primärquelle)", "https://www.cia.gov/resources/world-leaders"));
   timeline.append(info("Das US-Verzeichnis ist eine externe sekundäre Recherchehilfe. Die nationale Primärquelle und deren Quellenzeitstand haben für veröffentlichte Regierungen-Datensätze Vorrang; durch die Verlinkung werden keine CIA-Daten importiert."));
-  view.append(timeline);
+  return timeline;
 }
 
 function newsroom(){
@@ -1040,12 +1050,11 @@ function parties(){
   view.append(hero("PARTY INTELLIGENCE · OPEN WORLD REGISTRY","Parteienkatalog","Historisch erweiterbarer Parteienkatalog für 195 Länder. Einträge werden nur mit belegbarer Quelle angezeigt; Namen in Schlagzeilen sind keine Aussage über rechtlichen Parteistatus oder politische Unterstützung."));
   const stats=E("div","stats");
   append(stats,
-    stat("Erfassungsraum",partyCoverage.countries_in_scope||195,"Staaten im Arbeitsplan"),
-    stat("Länder mit Kandidaten",partyCoverage.countries_with_candidate_entries||0,"Nicht gleich vollständige Erfassung"),
+    stat("Länder mit Namen",partyCoverage.countries_with_candidate_entries||0,"Nicht gleich vollständige Erfassung"),
     stat("Dokumentierte Namen",partyRegistry.parties.length,"Status jeweils einzeln prüfen"),
-    stat("Manuell geprüft",partyCoverage.reviewed_party_entries||0,"Kein automatisch bestätigter Parteistatus"));
+    stat("Rechtsstatus geprüft",partyCoverage.reviewed_party_entries||0,"Kein automatisch bestätigter Parteistatus"));
   view.append(stats);
-  view.append(E("div","warning","Datenqualität: Die Unterlagensammlung der Bundeswahlleiterin ist kein rechtsverbindliches Parteienregister. Die Einträge sind Quellenbelege, keine dauerhafte Bestätigung von Aktivität oder Wahlzulassung. "+(195-partyCoverage.countries_with_candidate_entries)+" Länder sind noch nicht erfasst."));
+  view.append(E("div","warning","Quellenbasierter Teilbestand; kein vollständiges Rechtsregister. Namen belegen weder heutige Aktivität noch Wahlzulassung. "+(195-partyCoverage.countries_with_candidate_entries)+" Länder sind noch nicht erfasst."));
   const controls=E("form","toolbar party-controls");
   const country=E("select","field");
   country.setAttribute("aria-label","Land des Parteienkatalogs");
@@ -1299,7 +1308,7 @@ function settings(){
 function render(){
   updateCivicHeader();
   view.replaceChildren();
-  switch(state.view){case "dashboard":dashboard();break;case "governments":governments();break;case "world":world();break;case "germany":world();break;case "elections":elections();break;case "parties":parties();break;case "sources":sources();break;case "settings":settings();break;default:newsroom()}
+  switch(state.view){case "dashboard":dashboard();break;case "governments":governments();break;case "chronicle":governmentChronicle();break;case "world":world();break;case "germany":world();break;case "elections":elections();break;case "parties":parties();break;case "sources":sources();break;case "settings":settings();break;default:newsroom()}
   window.PoliticsDesign?.enhance();
 }
 async function boot(){

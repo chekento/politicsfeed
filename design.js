@@ -8,7 +8,7 @@
    const b=B('',()=>changeView(id),'section-link'+(state.view===id?' active':''));b.append(icon(token),E('span','',label));b.setAttribute('aria-current',state.view===id?'page':'false');b.dataset.destination=id;root.append(b);
   }
   const dashboard=nav.querySelector('[data-view=dashboard]');if(dashboard)nav.prepend(dashboard);
-  for(const b of nav.querySelectorAll('[data-view]')){const span=b.querySelector('span');if(span){span.replaceChildren(icon(b.dataset.view));}b.setAttribute('aria-current',b.dataset.view===state.view?'page':'false')}
+  for(const b of nav.querySelectorAll('[data-view]')){const span=b.querySelector('span');if(span){span.replaceChildren(icon(b.dataset.view));}b.setAttribute('aria-current',b.dataset.view===(state.view==='chronicle'?'governments':state.view)?'page':'false')}
  }
  function lineChart(items){const rows=window.PoliticsCharts.days(items),p=E('div','activity-chart');
   p.append(E('strong','activity-total',items.length.toLocaleString('de-DE')),E('span','note','RSS-Titel im gewählten Snapshot'));
@@ -25,7 +25,7 @@
   applyTheme();sectionNavigation();view.dataset.page=state.view;
   if(!document.getElementById('profile-settings')){const button=B('',()=>changeView('settings'),'profile-settings');button.id='profile-settings';button.setAttribute('aria-label','Einstellungen öffnen');button.append(icon('profile'));document.querySelector('.topbar-toolbar')?.append(button)}
   view.querySelectorAll('.dash-card-icon').forEach((slot,i)=>slot.replaceChildren(icon(['news','governments','parties','elections'][i])));
-  const titles={dashboard:'Politische Lage, Quellen und Entwicklungen auf einen Blick.',news:'Aktuelle politische Nachrichten, Analysen und Entwicklungen.',world:'Interaktive politische Weltkarte – Länder, Quellen und Aktivitäten.',governments:'Amtliche Quellen von Regierungen und staatlichen Institutionen.',parties:'Recherchierte Parteien, Namenskandidaten und Metadaten weltweit.',elections:'Wahlen weltweit – Nachrichten, Analysen und verlässliche Quellen.',sources:'Quellen- und Feed-Analyse',settings:'PoliticsFeed an deine Interessen, Quellen und Arbeitsweise anpassen.',germany:'Politik, Verwaltung und Entwicklungen in deiner Region.'};
+  const titles={dashboard:'Politische Lage, Quellen und Entwicklungen auf einen Blick.',news:'Aktuelle politische Nachrichten, Analysen und Entwicklungen.',world:'Interaktive politische Weltkarte – Länder, Quellen und Aktivitäten.',chronicle:'Amtlich datierte Mitteilungen von Regierungen weltweit.',governments:'Amtliche Quellen von Regierungen und staatlichen Institutionen.',parties:'Recherchierte Parteien, Namenskandidaten und Metadaten weltweit.',elections:'Wahlen weltweit – Nachrichten, Analysen und verlässliche Quellen.',sources:'Quellen- und Feed-Analyse',settings:'PoliticsFeed an deine Interessen, Quellen und Arbeitsweise anpassen.',germany:'Politik, Verwaltung und Entwicklungen in deiner Region.'};
   const hero=view.querySelector('.hero');if(hero){const lead=hero.querySelector('.lead');if(lead)lead.textContent=titles[state.view]||lead.textContent;
    const status=E('span','page-status',news.last_success_at?'Snapshot · '+new Date(news.last_success_at).toLocaleDateString('de-DE'):'Keine Daten geladen');status.prepend(E('span','state-dot'));hero.append(status);
   }
@@ -36,7 +36,7 @@
    const stats=view.querySelector('.stats');if(stats)side.prepend(stats);const brief=view.querySelector('.country-brief');if(brief)side.append(brief);
   }
   if(state.view==='governments'){
-   const timeline=view.querySelector('.gov-timeline');if(timeline){const link=B('Regierungs-Chronik ansehen',()=>timeline.scrollIntoView({behavior:state.reduceMotion||matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}),'btn outline chronicle-jump');hero?.after(link)}
+   const timeline=view.querySelector('.gov-timeline');if(timeline){const link=B('Regierungs-Chronik ansehen',()=>changeView('chronicle'),'btn outline chronicle-jump');hero?.after(link)}
   }
   if(state.view==='governments')governmentDesign();
   if(state.view==='parties'&&state.partySubtab!=='shortcuts')partyDesign();
@@ -48,7 +48,7 @@
   if(country){country.classList.add('government-register');const grid=E('div','government-list');const entries=[...country.querySelectorAll(':scope>.gov-entry')];if(entries.length){entries[0].before(grid);grid.append(...entries)}
    for(const row of entries){const notes=[...row.querySelectorAll(':scope>p.note')];if(notes[1])disclosure(notes[1],'Umfang und Grenzen','gov-scope-details');}
   }
-  const jump=view.querySelector('.gov-jump-panel');if(jump){jump.querySelector('h2').textContent='Länder mit Quellen';const notes=jump.querySelector('.note');if(notes)notes.textContent='Amtliche Einstiegsquellen für '+new Set(governmentRegistry.entities.map(g=>g.country_iso2)).size+' von '+ISO.length+' Staaten. Keine vollständigen Kabinette.';}
+  const jump=view.querySelector('.gov-jump-panel');if(jump){disclosure(jump,'Quellen-Länder ('+new Set(governmentRegistry.entities.map(g=>g.country_iso2)).size+')','gov-country-picker');jump.querySelector('h2').textContent='Länder mit Quellen';const notes=jump.querySelector('.note');if(notes)notes.textContent='Amtliche Einstiegsquellen für '+new Set(governmentRegistry.entities.map(g=>g.country_iso2)).size+' von '+ISO.length+' Staaten. Keine vollständigen Kabinette.';}
  }
  function partyDesign(){
   const hero=view.querySelector('.hero'),tabs=view.querySelector('.party-subtabs');if(hero&&tabs)hero.after(tabs);
@@ -56,6 +56,7 @@
   const catalogue=view.querySelector('.party-catalog'),coverage=view.querySelector('.country-brief');if(catalogue&&coverage){const wrap=E('div','party-overview');coverage.before(wrap);wrap.append(coverage);const chart=E('section','panel party-country-chart');chart.append(headline('Dokumentierte Namen nach Land'),info('Teilbestand des Katalogs; keine Parteistärke oder Vollständigkeit.'));
    const counted=new Map();for(const p of partyRegistry.parties)counted.set(p.country,(counted.get(p.country)||0)+1);const max=Math.max(...counted.values(),1);
    for(const [code,count] of [...counted].sort((a,b)=>b[1]-a[1])){const row=E('div','party-country-count'),track=E('div','count-track'),fill=E('span','count-fill');fill.style.width=count/max*100+'%';track.append(fill);row.append(E('span','',countryName(code)),track,E('strong','',count));chart.append(row)}wrap.append(chart);
+   const details=E('details','party-evidence');details.append(E('summary','','Quellen, Länderabdeckung und Methodik'));const method=view.querySelector('.party-register-method');if(method)method.before(details);else wrap.before(details);details.append(wrap);if(method)details.append(method);
   }
  }
  function settingsDesign(){

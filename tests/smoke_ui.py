@@ -113,11 +113,12 @@ try:
             go("governments")
             assert page.locator('select[aria-label="Regierungsland auswählen"]').count()==1
             assert "Bundeskabinett" in page.locator("#view").inner_text(),"German official institutional source missing"
-            assert "26 von 195 Staaten" in page.locator("#view").inner_text()
-            assert page.locator(".gov-country-chip").count()==26,"Expected 26 explicit official-source country shortcuts"
+            assert "38 von 195 Staaten" in page.locator("#view").inner_text()
+            assert page.locator(".gov-country-chip").count()==38,"Expected 38 explicit official-source country shortcuts"
             assert page.locator(".gov-event-grid .gov-event-card").count()==5,"Five dated government notices missing"
             assert page.locator(".gov-timeline").count()==1,"Provenance timeline missing"
             assert "sekundäre Recherchehilfe" in page.locator(".gov-timeline").inner_text()
+            page.locator(".gov-country-picker > summary").click()
             page.locator(".gov-country-chip").filter(has_text="Schweiz").click()
             assert "Schweizerischer Bundesrat" in page.locator("#view").inner_text(),"Swiss government source not selectable"
             assert page.locator('select[aria-label="Regierungsland auswählen"]').input_value()=="CH"

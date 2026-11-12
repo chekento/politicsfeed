@@ -27,6 +27,8 @@ class PartyCatalogTests(unittest.TestCase):
         self.assertEqual(rows["AU"]["candidate_records"],16)
         self.assertEqual(rows["NZ"]["candidate_records"],17)
         self.assertEqual(rows["IE"]["candidate_records"],27)
+        self.assertEqual(rows["ZA"]["candidate_records"],18)
+        self.assertIsNone(rows["ZA"]["party_total"])
         self.assertEqual(rows["DE"]["coverage_status"],"seeded_incomplete")
         self.assertEqual(rows["FR"]["coverage_status"],"not_started")
         self.assertIsNone(rows["FR"]["party_total"])
@@ -47,10 +49,10 @@ class PartyCatalogTests(unittest.TestCase):
     def test_coverage_summary_is_honest(self):
         data,_=report(self.countries,self.data)
         self.assertEqual(data["countries_in_scope"],195)
-        self.assertEqual(data["countries_with_candidate_entries"],6)
+        self.assertEqual(data["countries_with_candidate_entries"],7)
         self.assertEqual(data["reviewed_party_entries"],0)
         self.assertEqual(data["fully_covered_countries"],0)
-        self.assertEqual(data["candidate_party_entries"],116)
+        self.assertEqual(data["candidate_party_entries"],134)
 
     def test_bulk_import_stages_without_assuming_active_party(self):
         with tempfile.TemporaryDirectory() as td:
