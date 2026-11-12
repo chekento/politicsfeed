@@ -1600,25 +1600,37 @@
         "9e92600fa32e6776d8f09c1e",
         "75dc76a3df29bd8f2eb545ae",
         "2a33a65db7da936adcffa67d",
-        "7aee0dfa8336a27cc9ce30d6"
+        "7aee0dfa8336a27cc9ce30d6",
+        "3fda7203b2f264084e0a1dde",
+        "43f9f11c0c97ff6d00d999b6",
+        "84a72b6db5d962f3a38571a3",
+        "c786373c899c3112760fee65",
+        "5f7e092eed273b8ffe2427f1",
+        "50686235053e8e0da9ba3bc7",
+        "2d4733549a2c4ec9b351dc3a",
+        "38efaf3adb5cfcf8d02d4a49",
+        "0aa450b7c80d4ef391ba3f3f",
+        "5bb4a00588801b97451cb1f9",
+        "f93ddee5642428966322d60e",
+        "61d7381dc21f88fc30a0727e"
       ],
-      "collector_runs": 9,
-      "media_titles": 267,
+      "collector_runs": 10,
+      "media_titles": 276,
       "new_titles_by_country": {
-        "DE": 274,
-        "GLOBAL": 28
+        "DE": 284,
+        "GLOBAL": 30
       },
       "new_titles_by_source": {
         "breg": 5,
-        "bt-hib": 7,
+        "bt-hib": 8,
         "bt-press": 1,
-        "bt-topics": 8,
+        "bt-topics": 9,
         "eu-commission-en": 9,
-        "eu-council-en": 4,
+        "eu-council-en": 5,
         "ts-europe": 7,
         "ts-inland": 1,
         "ts-politics": 6,
-        "ts-sh": 17,
+        "ts-sh": 18,
         "ts-state-bb": 13,
         "ts-state-be": 7,
         "ts-state-bw": 17,
@@ -1626,33 +1638,33 @@
         "ts-state-hb": 4,
         "ts-state-he": 12,
         "ts-state-hh": 11,
-        "ts-state-mv": 26,
-        "ts-state-ni": 37,
-        "ts-state-nw": 55,
+        "ts-state-mv": 27,
+        "ts-state-ni": 39,
+        "ts-state-nw": 58,
         "ts-state-rp": 13,
-        "ts-state-sl": 10,
+        "ts-state-sl": 11,
         "ts-state-sn": 3,
         "ts-state-st": 9,
         "ts-state-th": 9,
-        "ts-world": 7,
+        "ts-world": 8,
         "un-world": 1
       },
       "new_titles_by_topic": {
-        "economy": 4,
+        "economy": 5,
         "local": 2,
-        "parliament": 4
+        "parliament": 5
       },
-      "observed_new_titles": 302,
-      "official_titles": 35,
-      "without_publication_date": 4
+      "observed_new_titles": 314,
+      "official_titles": 38,
+      "without_publication_date": 5
     }
   },
   "dedup_window_days": 180,
   "first_observed_date": "2026-11-10",
-  "last_run_new_titles": 4,
+  "last_run_new_titles": 12,
   "last_run_stale_skipped": 30,
   "notice": "Counts distinct new RSS URL hashes FIRST OBSERVED BY THIS COLLECTOR on each UTC date, not real-world event dates, election results, topic popularity, readers or total news output. Reappearing links after dedup window may be re-counted. Older days have aggregates but no individual URL hashes. Incomplete global RSS coverage.",
-  "observed_unique_title_count_in_retained_period": 1493,
+  "observed_unique_title_count_in_retained_period": 1505,
   "schema": 1,
-  "updated_at": "2026-11-12T18:16:42.879274Z"
+  "updated_at": "2026-11-12T18:49:10.417476Z"
 }
