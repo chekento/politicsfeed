@@ -3,9 +3,306 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **579**
+Anzahl dokumentierter Commits: **598**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-12T19:16:07+01:00 · `7fb3727223bf`
+
+**Commit:** Release PoliticsFeed 0.1.16 Alpha
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/7fb3727223bf66548508fb380c5c2fabcf69209b)
+
+_Keine Dateiliste im Git-Log._
+
+## 2026-11-12T19:10:21+01:00 · `67ce3c33a54e`
+
+**Commit:** fix(android): respect system bars and display cutouts on Android 15+
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/67ce3c33a54e131e23d91ec822d3243d5f50f230)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `CHANGELOG.md` |
+| M | `android/README.md` |
+| M | `android/RELEASE-NOTES.md` |
+| M | `android/src/main/java/cloud/kosch/politicsfeed/MainActivity.java` |
+
+## 2026-11-12T19:07:05+01:00 · `9dde03292170`
+
+**Commit:** release: ship importable news and current gallery with APK manifests
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/9dde0329217076e7c8f7ac49d1e1580539363c75)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `.github/workflows/android-debug.yml` |
+| M | `.github/workflows/visual.yml` |
+| M | `README.md` |
+| M | `android/README.md` |
+
+## 2026-11-12T18:06:40Z · `adc44f745359`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/adc44f7453598efd5efc944253a8bb2c0f5d6b0c)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news-history.json` |
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-12T19:05:45+01:00 · `2778dc64eb6e`
+
+**Commit:** release: harden 0.1.16 APK packaging, typed snapshots and provenance
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/2778dc64eb6e4464fb03b6218f0205e7cf5c22fb)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `.github/workflows/android-debug.yml` |
+| M | `CHANGELOG.md` |
+| M | `android/RELEASE-NOTES.md` |
+| M | `android/src/main/java/cloud/kosch/politicsfeed/SnapshotValidator.java` |
+| M | `android/src/test/java/cloud/kosch/politicsfeed/SnapshotValidatorTest.java` |
+| M | `design.css` |
+| M | `design.js` |
+| A | `docs/PROGRESS.md` |
+| M | `docs/STATUS.md` |
+| M | `index.html` |
+| M | `scripts/package_android_assets.py` |
+| A | `scripts/release_manifest.py` |
+| M | `tests/design_ui.py` |
+| M | `tests/test_android_packaging.py` |
+| A | `tests/test_release_manifest.py` |
+
+## 2026-11-12T18:57:55+01:00 · `807c84581a2e`
+
+**Commit:** docs: record green validation and twelve actual responsive screenshots [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/807c84581a2e8aa6a085f6a7cf31488423389c00)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `CHANGELOG.md` |
+| M | `docs/DESIGN-IMPLEMENTATION.md` |
+| M | `docs/SHOWCASE.md` |
+| M | `docs/STATUS.md` |
+| A | `docs/screenshots/design-desktop-dashboard.png` |
+| A | `docs/screenshots/design-phone-chronicle.png` |
+| A | `docs/screenshots/design-phone-dashboard.png` |
+| A | `docs/screenshots/design-phone-elections.png` |
+| A | `docs/screenshots/design-phone-governments.png` |
+| A | `docs/screenshots/design-phone-manual-region.png` |
+| A | `docs/screenshots/design-phone-news.png` |
+| A | `docs/screenshots/design-phone-parties.png` |
+| A | `docs/screenshots/design-phone-settings.png` |
+| A | `docs/screenshots/design-phone-sources.png` |
+| A | `docs/screenshots/design-phone-world.png` |
+| A | `docs/screenshots/design-tablet-dashboard.png` |
+
+## 2026-11-12T17:52:11Z · `f86f5cf15e88`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/f86f5cf15e886024c8f9cd35ddb97247768f9e40)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news-history.json` |
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-12T18:51:20+01:00 · `b762878ea5f3`
+
+**Commit:** feat(regions): offer every German state equally without a default example path
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/b762878ea5f38d53d2f4aefd516a8e6aaebb2d76)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `CHANGELOG.md` |
+| M | `android/RELEASE-NOTES.md` |
+| M | `app.js` |
+| M | `config/regions.json` |
+| M | `docs/DESIGN-IMPLEMENTATION.md` |
+| M | `docs/STATUS.md` |
+| M | `tests/test_regions.cjs` |
+
+## 2026-11-12T17:49:49Z · `22f5ae3ce65e`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/22f5ae3ce65ec569430d7a189a47b130328feb5b)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news-history.json` |
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-12T18:48:56+01:00 · `9fc7891fc3c0`
+
+**Commit:** fix: bound sidebar metrics and verify manual-only regional navigation
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/9fc7891fc3c0d39c8c68d8a1abb3a4cc8e14656d)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `app.js` |
+| M | `design.css` |
+| M | `index.html` |
+| M | `regions.js` |
+| M | `tests/design_ui.py` |
+| M | `tests/test_regions.cjs` |
+
+## 2026-11-12T17:47:24Z · `8b2c588f308e`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/8b2c588f308e509cadea670094afc04d3ee7c856)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news-history.json` |
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-12T18:46:30+01:00 · `bed6c9d89c39`
+
+**Commit:** fix(ui): remove special local defaults and require manual region selection
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/bed6c9d89c395e396f8f4cd6abfafebdf59b22eb)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `CHANGELOG.md` |
+| M | `android/README.md` |
+| M | `android/src/main/java/cloud/kosch/politicsfeed/MainActivity.java` |
+| M | `app.js` |
+| M | `assets/icon.svg` |
+| M | `design.css` |
+| M | `design.js` |
+| A | `docs/DESIGN-IMPLEMENTATION.md` |
+| M | `docs/ROADMAP.md` |
+| M | `docs/STATUS.md` |
+| A | `scripts/build_android.sh` |
+| M | `scripts/package_android_assets.py` |
+| M | `tests/design_ui.py` |
+| M | `tests/smoke_ui.py` |
+| M | `tests/test_android_packaging.py` |
+
+## 2026-11-12T17:44:10Z · `9cba29eaa883`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/9cba29eaa88336991c1af8d889c574dc41e3d707)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news-history.json` |
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-12T18:43:18+01:00 · `a044e9e1e964`
+
+**Commit:** feat: add verified regions, expand source coverage and implement opt-in Android snapshots
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/a044e9e1e9645a65b47bab19453b38ae5d001d2f)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `.github/workflows/android-debug.yml` |
+| M | `.github/workflows/ci.yml` |
+| M | `.github/workflows/visual.yml` |
+| M | `android/build.gradle` |
+| M | `android/src/main/AndroidManifest.xml` |
+| M | `android/src/main/java/cloud/kosch/politicsfeed/MainActivity.java` |
+| A | `android/src/main/java/cloud/kosch/politicsfeed/SnapshotValidator.java` |
+| A | `android/src/test/java/cloud/kosch/politicsfeed/SnapshotValidatorTest.java` |
+| M | `app.js` |
+| M | `config/party-registers.json` |
+| A | `config/regions.json` |
+| M | `data/governments.json` |
+| M | `data/parties.json` |
+| M | `data/party-coverage.json` |
+| M | `data/party-source-plan.json` |
+| M | `design.css` |
+| M | `design.js` |
+| M | `docs/PARTY-COVERAGE.md` |
+| M | `index.html` |
+| A | `regions.js` |
+| A | `tests/design_ui.py` |
+| M | `tests/smoke_ui.py` |
+| M | `tests/test_android_packaging.py` |
+| M | `tests/test_governments.cjs` |
+| M | `tests/test_media.cjs` |
+| M | `tests/test_party_catalog.py` |
+| A | `tests/test_regions.cjs` |
+
+## 2026-11-12T17:37:25Z · `895a05578876`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/895a0557887610dca20187c65d3661eefb155c9b)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news-history.json` |
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-12T18:36:31+01:00 · `a0461d8f0339`
+
+**Commit:** feat(ui): introduce reference-driven responsive dashboard and shared navigation
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/a0461d8f0339a284ac4434189a0928e939fc64dd)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `.github/workflows/android-debug.yml` |
+| M | `.github/workflows/visual.yml` |
+| M | `app.js` |
+| A | `design.css` |
+| A | `design.js` |
+| M | `index.html` |
+| M | `scripts/package_android_assets.py` |
+| M | `tests/smoke_ui.py` |
+
+## 2026-11-12T11:47:13Z · `bda36c0a100d`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/bda36c0a100da8d0e60a6d3b44754af9afe09730)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news-history.json` |
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-12T03:19:18Z · `157e5696f0dd`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/157e5696f0ddc02f5527ce04428f4f5b1d697d17)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news-history.json` |
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-11T22:21:11Z · `4288df1a0abb`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/4288df1a0abb78477b4c17991b62e60177ffdc60)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-11T22:21:02Z · `22c130767650`
 
