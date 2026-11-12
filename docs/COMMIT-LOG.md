@@ -3,9 +3,41 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **598**
+Anzahl dokumentierter Commits: **601**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-12T19:18:44+01:00 · `4aecd8ed7f7b`
+
+**Commit:** fix(build): refresh pinned test dependencies for clean main APK builds
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/4aecd8ed7f7b57f11e8f949a255395e6e76ff5f2)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `.github/workflows/android-debug.yml` |
+
+## 2026-11-12T18:16:44Z · `9874ffb4029e`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/9874ffb4029e005251413cae991f31983ccef6ef)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news-history.json` |
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-12T18:16:19Z · `5f3731efc7ff`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/5f3731efc7ff35ead6e44e054e3a00a62de531df)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-12T19:16:07+01:00 · `7fb3727223bf`
 
