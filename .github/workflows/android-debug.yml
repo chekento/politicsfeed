@@ -128,28 +128,28 @@ jobs:
           APK="$(find android/build/outputs/apk/debug -maxdepth 1 -type f -name '*-debug.apk' -print -quit)"
           test -n "$APK" && test -s "$APK"
           mkdir -p dist
-          cp "$APK" "dist/PoliticsFeed-0.1.18-alpha-debug.apk"
-          unzip -l "dist/PoliticsFeed-0.1.18-alpha-debug.apk" | grep -F "assets/politicsfeed/index.html"
-          unzip -l "dist/PoliticsFeed-0.1.18-alpha-debug.apk" | grep -F "assets/politicsfeed/data/news.json"
-          unzip -l "dist/PoliticsFeed-0.1.18-alpha-debug.apk" | grep -F "assets/politicsfeed/data/governments.json"
-          unzip -l "dist/PoliticsFeed-0.1.18-alpha-debug.apk" | grep -F "assets/politicsfeed/data/government-events.json"
-          unzip -l "dist/PoliticsFeed-0.1.18-alpha-debug.apk" | grep -F "classes.dex"
-          "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose "dist/PoliticsFeed-0.1.18-alpha-debug.apk"
-          "$ANDROID_HOME/build-tools/35.0.0/aapt" dump badging "dist/PoliticsFeed-0.1.18-alpha-debug.apk" | grep '^package: '
+          cp "$APK" "dist/PoliticsFeed-0.1.19-alpha-debug.apk"
+          unzip -l "dist/PoliticsFeed-0.1.19-alpha-debug.apk" | grep -F "assets/politicsfeed/index.html"
+          unzip -l "dist/PoliticsFeed-0.1.19-alpha-debug.apk" | grep -F "assets/politicsfeed/data/news.json"
+          unzip -l "dist/PoliticsFeed-0.1.19-alpha-debug.apk" | grep -F "assets/politicsfeed/data/governments.json"
+          unzip -l "dist/PoliticsFeed-0.1.19-alpha-debug.apk" | grep -F "assets/politicsfeed/data/government-events.json"
+          unzip -l "dist/PoliticsFeed-0.1.19-alpha-debug.apk" | grep -F "classes.dex"
+          "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose "dist/PoliticsFeed-0.1.19-alpha-debug.apk"
+          "$ANDROID_HOME/build-tools/35.0.0/aapt" dump badging "dist/PoliticsFeed-0.1.19-alpha-debug.apk" | grep '^package: '
           python3 tests/test_release_manifest.py
-          python3 scripts/release_manifest.py --apk dist/PoliticsFeed-0.1.18-alpha-debug.apk --commit "$GITHUB_SHA" --output dist/RELEASE-MANIFEST.json
+          python3 scripts/release_manifest.py --apk dist/PoliticsFeed-0.1.19-alpha-debug.apk --commit "$GITHUB_SHA" --output dist/RELEASE-MANIFEST.json
           cp android/src/main/assets/politicsfeed/snapshot-manifest.json dist/ASSET-MANIFEST.json
           cp android/src/main/assets/politicsfeed/data/news.json dist/PoliticsFeed-news-snapshot.json
-          (cd dist && sha256sum PoliticsFeed-0.1.18-alpha-debug.apk RELEASE-MANIFEST.json ASSET-MANIFEST.json PoliticsFeed-news-snapshot.json) | tee dist/SHA256SUMS.txt
+          (cd dist && sha256sum PoliticsFeed-0.1.19-alpha-debug.apk RELEASE-MANIFEST.json ASSET-MANIFEST.json PoliticsFeed-news-snapshot.json) | tee dist/SHA256SUMS.txt
           echo "## Installierbare Android-Debug-Test-APK" >> "$GITHUB_STEP_SUMMARY"
-          echo "PoliticsFeed 0.1.18-alpha · Offline WebView mit verpacktem RSS-Snapshot. Keine Live-Synchronisation." >> "$GITHUB_STEP_SUMMARY"
+          echo "PoliticsFeed 0.1.19-alpha · Offline WebView mit verpacktem RSS-Snapshot. Keine Live-Synchronisation." >> "$GITHUB_STEP_SUMMARY"
           cat dist/SHA256SUMS.txt >> "$GITHUB_STEP_SUMMARY"
       - name: Upload actual debug APK artifact
         uses: actions/upload-artifact@v4
         with:
-          name: PoliticsFeed-0.1.18-alpha-Android-APK
+          name: PoliticsFeed-0.1.19-alpha-Android-APK
           path: |
-            dist/PoliticsFeed-0.1.18-alpha-debug.apk
+            dist/PoliticsFeed-0.1.19-alpha-debug.apk
             dist/SHA256SUMS.txt
             dist/RELEASE-MANIFEST.json
             dist/ASSET-MANIFEST.json
@@ -167,15 +167,15 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
         with:
-          name: PoliticsFeed-0.1.18-alpha-Android-APK
+          name: PoliticsFeed-0.1.19-alpha-Android-APK
           path: dist
       - name: Publish genuine APK as GitHub prerelease asset
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
-          TAG="v0.1.18-alpha"
-          APK="dist/PoliticsFeed-0.1.18-alpha-debug.apk"
+          TAG="v0.1.19-alpha"
+          APK="dist/PoliticsFeed-0.1.19-alpha-debug.apk"
           test -s "$APK"
           if gh release view "$TAG" >/dev/null 2>&1; then
             test "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/tags/$TAG" --jq '.object.sha')" = "$GITHUB_SHA"
@@ -183,7 +183,7 @@ jobs:
           else
             gh release create "$TAG" "$APK" dist/SHA256SUMS.txt dist/RELEASE-MANIFEST.json dist/ASSET-MANIFEST.json dist/PoliticsFeed-news-snapshot.json \
               --target "$GITHUB_SHA" \
-              --title "PoliticsFeed 0.1.18 Alpha · Android-Test-APK" \
+              --title "PoliticsFeed 0.1.19 Alpha · Android-Test-APK" \
               --notes-file android/RELEASE-NOTES.md \
               --prerelease
           fi

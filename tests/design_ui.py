@@ -21,6 +21,9 @@ try:
    page.goto('http://127.0.0.1:8766',wait_until='networkidle')
    page.locator('.dash-card').first.wait_for()
    assert page.locator('.dash-card-icon svg').count()==4
+   page.get_by_role('button',name='Alle Mitteilungen',exact=True).click()
+   assert page.locator('#view').get_attribute('data-page')=='chronicle'
+   page.locator('.sidebar [data-view="dashboard"]').click()
    page.get_by_role('button',name='Einstellungen öffnen',exact=True).click()
    assert page.locator('#view').get_attribute('data-page')=='settings'
    page.locator('.sidebar [data-view="dashboard"]').click()
@@ -44,7 +47,11 @@ try:
      assert box and 0<=box['x'] and box['x']+box['width']<=width+1
     page.screenshot(path=str(OUT/f'design-{device}-{route}.png'))
     if route=='parties':
-     assert page.locator('.party-entry').count()==116,'Party list must not silently truncate at 70'
+     page.get_by_label('Land des Parteienkatalogs',exact=True).select_option('ZA')
+     assert page.locator('.party-entry').count()==18
+     assert page.locator('.party-entry').filter(has_text='uMkhonto weSizwe').count()==1
+     page.get_by_label('Land des Parteienkatalogs',exact=True).select_option('ALL')
+     assert page.locator('.party-entry').count()==134,'Party list must not silently truncate at 70'
      assert not page.locator('.party-entry-details').first.evaluate('(e)=>e.open')
      page.locator('.party-entry-details > summary').first.click()
      assert page.locator('.party-entry-details').first.evaluate('(e)=>e.open')
@@ -56,11 +63,20 @@ try:
      page.get_by_role('button',name='Filtern',exact=True).click()
      assert page.locator('.compact-source-row').count()==0
     if route=='governments':
-     page.locator('.chronicle-jump').click();page.wait_for_timeout(250)
+     page.locator('.chronicle-jump').click()
+     assert page.locator('#view').get_attribute('data-page')=='chronicle'
+     assert page.locator('.hero h1').inner_text()=='Regierungs-Chronik'
+     assert page.locator('.sidebar [data-view="governments"]').get_attribute('aria-current')=='page'
      page.get_by_label('Chronik nach Land filtern',exact=True).select_option('FR')
      assert page.locator('.gov-event-grid .gov-event-card').count()==1
      page.get_by_label('Chronik nach Land filtern',exact=True).select_option('ALL')
+     page.evaluate('window.scrollTo(0,0)')
+     assert page.locator('.gov-event-grid .gov-event-card').count()==5
+     assert page.locator('.gov-event-grid .gov-event-card').first.bounding_box()['y']<height-80
+     assert page.evaluate('document.documentElement.scrollWidth')<=width+2
      page.screenshot(path=str(OUT/f'design-{device}-chronicle.png'))
+     page.locator('.chronicle-back').click()
+     assert page.locator('#view').get_attribute('data-page')=='governments'
     if route=='settings':
      page.get_by_role('button',name='☀ Hell',exact=True).click()
      assert page.locator('html').get_attribute('data-theme')=='light'

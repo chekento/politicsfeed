@@ -3,6 +3,17 @@
   "countries_in_scope": 195,
   "entities": [
     {
+      "id": "gov-ar-institution-overview",
+      "country_iso2": "AR",
+      "original_name": "Jefatura de Gabinete de Ministros",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.argentina.gob.ar/jefatura",
+      "source_checked_on": "2026-11-13",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Koordination der nationalen Ministerien; Institutionsquelle, keine aktuelle Kabinettsbesetzung importiert."
+    },
+    {
       "id": "gov-at-executive-overview",
       "country_iso2": "AT",
       "original_name": "Österreichische Bundesregierung",
@@ -34,6 +45,17 @@
       "source_checked_on": "2026-11-11",
       "source_kind": "official_institutional_overview",
       "scope_note": "Offizielle Seite zur belgischen föderalen Regierung; Personenstatus nicht unabhängig als aktuell validiert."
+    },
+    {
+      "id": "gov-br-executive-overview",
+      "country_iso2": "BR",
+      "original_name": "Presidência da República",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.gov.br/pt-br/orgaos/presidencia-da-republica",
+      "source_checked_on": "2026-11-12",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher institutioneller Quelleneinstieg. Kein vollständiges Kabinett; aktuelle Personenbesetzungen werden daraus nicht automatisch abgeleitet."
     },
     {
       "id": "gov-ca-cabinet",
@@ -92,6 +114,17 @@
       "scope_note": "Amtlich dokumentierte Regierungsperiode ab 03.06.2026; keine Garantie, dass jede dargestellte Person weiterhin amtierend ist."
     },
     {
+      "id": "gov-eg-institution-overview",
+      "country_iso2": "EG",
+      "original_name": "Presidency of the Arab Republic of Egypt",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.presidency.eg/en/",
+      "source_checked_on": "2026-11-13",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliche Präsidentschaft mit Mitteilungen und Institutionsinformationen; kein vollständiges Kabinett importiert."
+    },
+    {
       "id": "gov-es-executive-overview",
       "country_iso2": "ES",
       "original_name": "Consejo de Ministros – Composición del Gobierno",
@@ -137,6 +170,17 @@
       "scope_note": "Amtliches Verzeichnis der Minister und Zuständigkeiten; kein dauerhaft aktueller Personal-Snapshot."
     },
     {
+      "id": "gov-gh-institution-overview",
+      "country_iso2": "GH",
+      "original_name": "The Presidency, Republic of Ghana",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://presidency.gov.gh/",
+      "source_checked_on": "2026-11-13",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliche Präsidentschaft mit Kabinettsverweisen; keine Namen oder Amtszeiten als aktuell übernommen."
+    },
+    {
       "id": "gov-ie-government",
       "country_iso2": "IE",
       "original_name": "Government of Ireland",
@@ -147,6 +191,17 @@
       "source_document_date": "2026-06-02",
       "source_kind": "official_institutional_overview",
       "scope_note": "Amtliche Regierungsminister-Übersicht der irischen Regierung (Seitenstand 02.06.2026); keine unabhängige aktuelle Personen-/Amtszeitprüfung."
+    },
+    {
+      "id": "gov-in-institution-overview",
+      "country_iso2": "IN",
+      "original_name": "Prime Minister’s Office, Government of India",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.pmindia.gov.in/en/",
+      "source_checked_on": "2026-11-13",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Einstieg des Premierministeramts mit Verweis auf Ministerportfolios; keine aktuelle Personenliste importiert."
     },
     {
       "id": "gov-it-executive-overview",
@@ -170,6 +225,61 @@
       "source_document_date": "2026-11-02",
       "source_kind": "official_institutional_overview",
       "scope_note": "Amtliches japanisches Kabinettsverzeichnis, in Kraft seit 17.09.2026; abgebildeter Quellenstand 02.11.2026, keine Live-Garantie."
+    },
+    {
+      "id": "gov-ke-institution-overview",
+      "country_iso2": "KE",
+      "original_name": "The Presidency, Republic of Kenya",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.president.go.ke/",
+      "source_checked_on": "2026-11-13",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliche Präsidentschaft mit Administration und Kabinettsverweisen; keine Kabinettsvollständigkeit oder Personenstatus behauptet."
+    },
+    {
+      "id": "gov-kr-institution-overview",
+      "country_iso2": "KR",
+      "original_name": "국무조정실·국무총리비서실",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.opm.go.kr/opm/index.do",
+      "source_checked_on": "2026-11-13",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliches Portal von Regierungskoordination und Premierministersekretariat; keine Minister- oder Amtszeitliste importiert."
+    },
+    {
+      "id": "gov-ma-institution-overview",
+      "country_iso2": "MA",
+      "original_name": "Head of Government, Kingdom of Morocco",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.cg.gov.ma/en",
+      "source_checked_on": "2026-11-13",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Regierungschefsitz mit Regierungsaufgaben und Zusammensetzungsverweisen; keine aktuelle Kabinettsbesetzung importiert."
+    },
+    {
+      "id": "gov-my-institution-overview",
+      "country_iso2": "MY",
+      "original_name": "Prime Minister’s Office of Malaysia",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.pmo.gov.my/en/",
+      "source_checked_on": "2026-11-13",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliche Website des Premierministeramts mit Mitteilungen; kein vollständiges aktuelles Kabinett übernommen."
+    },
+    {
+      "id": "gov-ng-institution-overview",
+      "country_iso2": "NG",
+      "original_name": "The Presidency, State House Abuja",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://statehouse.gov.ng/presidency/",
+      "source_checked_on": "2026-11-13",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliche Beschreibung der Präsidentschaftsämter und Regierungskoordination; keine Personen als aktuell importiert."
     },
     {
       "id": "gov-nl-executive-overview",
@@ -206,6 +316,28 @@
       "scope_note": "DPMC-Ministerial List (Stand 13.08.2026) dokumentiert die Mitgliederstruktur des Executive Council; keine Prüfung der aktuellen Amtsinhaber zum Abfragezeitpunkt."
     },
     {
+      "id": "gov-ph-institution-overview",
+      "country_iso2": "PH",
+      "original_name": "Office of the President of the Philippines",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://op-proper.gov.ph/",
+      "source_checked_on": "2026-11-13",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliche Seite des Präsidentenamts mit Mandat, Organisations- und Erlassverweisen; kein vollständiges Kabinett importiert."
+    },
+    {
+      "id": "gov-pk-institution-overview",
+      "country_iso2": "PK",
+      "original_name": "Cabinet Division, Government of Pakistan",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://cabinet.gov.pk/",
+      "source_checked_on": "2026-11-13",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliche Cabinet Division mit Verweisen auf Bundesminister und Kabinettsausschüsse; keine aktuelle Personenliste importiert."
+    },
+    {
       "id": "gov-pl-executive-overview",
       "country_iso2": "PL",
       "original_name": "Rada Ministrów",
@@ -237,6 +369,17 @@
       "source_checked_on": "2026-11-11",
       "source_kind": "official_institutional_overview",
       "scope_note": "Offizielle Regierungs- und Ressortübersicht Schwedens; keine heutige Amtszeitenprüfung der dargestellten Personen."
+    },
+    {
+      "id": "gov-sg-institution-overview",
+      "country_iso2": "SG",
+      "original_name": "Prime Minister’s Office Singapore",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.pmo.gov.sg/",
+      "source_checked_on": "2026-11-13",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliches Premierministeramt mit datiertem Kabinettsverweis; konkrete Amtsinhaber und Amtszeiten nicht importiert."
     },
     {
       "id": "gov-si-executive-overview",
@@ -271,17 +414,6 @@
       "source_checked_on": "2026-11-11",
       "source_kind": "official_institutional_overview",
       "scope_note": "Amtliche US-Cabinet-Übersicht; keine geprüften Einzelpersonen oder laufende Updates importiert."
-    },
-    {
-      "id": "gov-br-executive-overview",
-      "country_iso2": "BR",
-      "original_name": "Presidência da República",
-      "role": "national_executive",
-      "status": "source_verified",
-      "source_url": "https://www.gov.br/pt-br/orgaos/presidencia-da-republica",
-      "source_checked_on": "2026-11-12",
-      "source_kind": "official_institutional_overview",
-      "scope_note": "Amtlicher institutioneller Quelleneinstieg. Kein vollständiges Kabinett; aktuelle Personenbesetzungen werden daraus nicht automatisch abgeleitet."
     },
     {
       "id": "gov-za-executive-overview",

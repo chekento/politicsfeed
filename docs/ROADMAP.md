@@ -66,3 +66,14 @@ No real-time election results or vote estimates, no full article scraping, no po
 - [x] Android build, nine native validator tests and APK provenance verification.
 - [x] Publish UI increment and refreshed gallery; 0.1.17 superseded by 0.1.18 signing correction.
 - [ ] Samsung hardware check: document picker, exported JSON, import/cancel and Android insets.
+
+## 0.1.19 delivery
+
+- [x] Dedicated, filtered official chronology and return navigation.
+- [x] Compact register statistics and expandable evidence sections.
+- [x] Twelve newly reviewed government institutional source countries.
+- [x] Eighteen South African parliamentary party-name candidates, with explicit legal-status limitations.
+- [x] Local JavaScript and Python regression checks.
+- [ ] Complete three-width Chromium checks and current 30-image gallery.
+- [ ] Build APK, verify signature matches 0.1.18 and compare every published file hash.
+- [ ] Samsung hardware validation, photographic imagery, complete worldwide/subnational data and deployed optional snapshot endpoint.

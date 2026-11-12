@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "updated_on": "2026-11-12",
+  "updated_on": "2026-11-13",
   "scope": "Official candidate national party-register source directory; entries do not constitute a party data import, a licensing approval or complete global coverage.",
-  "countries_with_primary_source_lead": 9,
+  "countries_with_primary_source_lead": 10,
   "registries": [
     {
       "country": "DE",
@@ -102,6 +102,17 @@
       "accessed_on": "2026-11-12",
       "status": "reference_verified",
       "intake": "manual_primary_source_review"
+    },
+    {
+      "country": "ZA",
+      "authority": "Parliament of the Republic of South Africa",
+      "title": "National Assembly · state of the parties",
+      "url": "https://www.parliament.gov.za/national-assembly",
+      "record_type": "official_parliamentary_listing_not_general_legal_register",
+      "national_scope": "18 names in the parliamentary listing. Excludes non-parliamentary parties; not a full IEC legal register. Seat counts and current legal status are not imported.",
+      "accessed_on": "2026-11-13",
+      "status": "reference_verified",
+      "intake": "manual_primary_source_name_review"
     }
   ],
   "license_note": "Do not bulk scrape or redistribute document text without rights and terms review. Use metadata and official links with attribution."

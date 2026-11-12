@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "version": "0.1.8-alpha",
-  "generated_on": "2026-11-10",
-  "scope": "Historical evidence-labeled party-name candidates in DE, CA, AU, NZ and IE. Ireland 27 name snapshot from the 2026 SIPO officer list, not a current legal party register. Global and subnational coverage incomplete.",
+  "version": "0.1.19-alpha",
+  "generated_on": "2026-11-13",
+  "scope": "Partial primary-source party-name candidates in DE, CA, AU, NZ, IE, BR and ZA. South African names are a parliamentary listing snapshot, not the complete legal party register. Global and subnational coverage incomplete.",
   "source_policy": "Party entries remain unverified until checked against country-specific legal authority; public title-only facts with primary source. Social handles MUST be sourced before addition.",
   "parties": [
     {
@@ -4532,6 +4532,726 @@
         "last_checked_on": "2026-11-12",
         "next_check_on": "2027-02-12",
         "method": "named_party_collection",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:za:african-national-congress",
+      "country": "ZA",
+      "jurisdiction": "national",
+      "official_name": "African National Congress",
+      "short_name": "ANC",
+      "aliases": [
+        "African National Congress",
+        "ANC"
+      ],
+      "search_tags": [
+        {
+          "term": "African National Congress",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "ANC",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.parliament.gov.za/national-assembly",
+        "accessed_on": "2026-11-13",
+        "scope_note": "Name documented in Parliament’s National Assembly party table; not a complete legal registry or independently verified current registration. No seat totals imported."
+      },
+      "review": {
+        "last_checked_on": "2026-11-13",
+        "next_check_on": "2027-02-13",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:za:democratic-alliance",
+      "country": "ZA",
+      "jurisdiction": "national",
+      "official_name": "Democratic Alliance",
+      "short_name": "DA",
+      "aliases": [
+        "Democratic Alliance",
+        "DA"
+      ],
+      "search_tags": [
+        {
+          "term": "Democratic Alliance",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "DA",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.parliament.gov.za/national-assembly",
+        "accessed_on": "2026-11-13",
+        "scope_note": "Name documented in Parliament’s National Assembly party table; not a complete legal registry or independently verified current registration. No seat totals imported."
+      },
+      "review": {
+        "last_checked_on": "2026-11-13",
+        "next_check_on": "2027-02-13",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:za:umkhonto-wesizwe",
+      "country": "ZA",
+      "jurisdiction": "national",
+      "official_name": "uMkhonto weSizwe",
+      "short_name": "MK",
+      "aliases": [
+        "uMkhonto weSizwe",
+        "MK"
+      ],
+      "search_tags": [
+        {
+          "term": "uMkhonto weSizwe",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "MK",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.parliament.gov.za/national-assembly",
+        "accessed_on": "2026-11-13",
+        "scope_note": "Name documented in Parliament’s National Assembly party table; not a complete legal registry or independently verified current registration. No seat totals imported."
+      },
+      "review": {
+        "last_checked_on": "2026-11-13",
+        "next_check_on": "2027-02-13",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:za:economic-freedom-fighters",
+      "country": "ZA",
+      "jurisdiction": "national",
+      "official_name": "Economic Freedom Fighters",
+      "short_name": "EFF",
+      "aliases": [
+        "Economic Freedom Fighters",
+        "EFF"
+      ],
+      "search_tags": [
+        {
+          "term": "Economic Freedom Fighters",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "EFF",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.parliament.gov.za/national-assembly",
+        "accessed_on": "2026-11-13",
+        "scope_note": "Name documented in Parliament’s National Assembly party table; not a complete legal registry or independently verified current registration. No seat totals imported."
+      },
+      "review": {
+        "last_checked_on": "2026-11-13",
+        "next_check_on": "2027-02-13",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:za:inkatha-freedom-party",
+      "country": "ZA",
+      "jurisdiction": "national",
+      "official_name": "Inkatha Freedom Party",
+      "short_name": "IFP",
+      "aliases": [
+        "Inkatha Freedom Party",
+        "IFP"
+      ],
+      "search_tags": [
+        {
+          "term": "Inkatha Freedom Party",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "IFP",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.parliament.gov.za/national-assembly",
+        "accessed_on": "2026-11-13",
+        "scope_note": "Name documented in Parliament’s National Assembly party table; not a complete legal registry or independently verified current registration. No seat totals imported."
+      },
+      "review": {
+        "last_checked_on": "2026-11-13",
+        "next_check_on": "2027-02-13",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:za:patriotic-alliance",
+      "country": "ZA",
+      "jurisdiction": "national",
+      "official_name": "Patriotic Alliance",
+      "short_name": "PA",
+      "aliases": [
+        "Patriotic Alliance",
+        "PA"
+      ],
+      "search_tags": [
+        {
+          "term": "Patriotic Alliance",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "PA",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.parliament.gov.za/national-assembly",
+        "accessed_on": "2026-11-13",
+        "scope_note": "Name documented in Parliament’s National Assembly party table; not a complete legal registry or independently verified current registration. No seat totals imported."
+      },
+      "review": {
+        "last_checked_on": "2026-11-13",
+        "next_check_on": "2027-02-13",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:za:freedom-front-plus",
+      "country": "ZA",
+      "jurisdiction": "national",
+      "official_name": "Freedom Front Plus",
+      "short_name": "FF Plus",
+      "aliases": [
+        "Freedom Front Plus",
+        "FF Plus"
+      ],
+      "search_tags": [
+        {
+          "term": "Freedom Front Plus",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "FF Plus",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.parliament.gov.za/national-assembly",
+        "accessed_on": "2026-11-13",
+        "scope_note": "Name documented in Parliament’s National Assembly party table; not a complete legal registry or independently verified current registration. No seat totals imported."
+      },
+      "review": {
+        "last_checked_on": "2026-11-13",
+        "next_check_on": "2027-02-13",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:za:actionsa",
+      "country": "ZA",
+      "jurisdiction": "national",
+      "official_name": "ActionSA",
+      "short_name": "",
+      "aliases": [
+        "ActionSA"
+      ],
+      "search_tags": [
+        {
+          "term": "ActionSA",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.parliament.gov.za/national-assembly",
+        "accessed_on": "2026-11-13",
+        "scope_note": "Name documented in Parliament’s National Assembly party table; not a complete legal registry or independently verified current registration. No seat totals imported."
+      },
+      "review": {
+        "last_checked_on": "2026-11-13",
+        "next_check_on": "2027-02-13",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:za:african-christian-democratic-party",
+      "country": "ZA",
+      "jurisdiction": "national",
+      "official_name": "African Christian Democratic Party",
+      "short_name": "ACDP",
+      "aliases": [
+        "African Christian Democratic Party",
+        "ACDP"
+      ],
+      "search_tags": [
+        {
+          "term": "African Christian Democratic Party",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "ACDP",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.parliament.gov.za/national-assembly",
+        "accessed_on": "2026-11-13",
+        "scope_note": "Name documented in Parliament’s National Assembly party table; not a complete legal registry or independently verified current registration. No seat totals imported."
+      },
+      "review": {
+        "last_checked_on": "2026-11-13",
+        "next_check_on": "2027-02-13",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:za:united-democratic-movement",
+      "country": "ZA",
+      "jurisdiction": "national",
+      "official_name": "United Democratic Movement",
+      "short_name": "UDM",
+      "aliases": [
+        "United Democratic Movement",
+        "UDM"
+      ],
+      "search_tags": [
+        {
+          "term": "United Democratic Movement",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "UDM",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.parliament.gov.za/national-assembly",
+        "accessed_on": "2026-11-13",
+        "scope_note": "Name documented in Parliament’s National Assembly party table; not a complete legal registry or independently verified current registration. No seat totals imported."
+      },
+      "review": {
+        "last_checked_on": "2026-11-13",
+        "next_check_on": "2027-02-13",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:za:rise-mzansi",
+      "country": "ZA",
+      "jurisdiction": "national",
+      "official_name": "RISE Mzansi",
+      "short_name": "",
+      "aliases": [
+        "RISE Mzansi"
+      ],
+      "search_tags": [
+        {
+          "term": "RISE Mzansi",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.parliament.gov.za/national-assembly",
+        "accessed_on": "2026-11-13",
+        "scope_note": "Name documented in Parliament’s National Assembly party table; not a complete legal registry or independently verified current registration. No seat totals imported."
+      },
+      "review": {
+        "last_checked_on": "2026-11-13",
+        "next_check_on": "2027-02-13",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:za:build-one-south-africa",
+      "country": "ZA",
+      "jurisdiction": "national",
+      "official_name": "Build One South Africa",
+      "short_name": "BOSA",
+      "aliases": [
+        "Build One South Africa",
+        "BOSA"
+      ],
+      "search_tags": [
+        {
+          "term": "Build One South Africa",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "BOSA",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.parliament.gov.za/national-assembly",
+        "accessed_on": "2026-11-13",
+        "scope_note": "Name documented in Parliament’s National Assembly party table; not a complete legal registry or independently verified current registration. No seat totals imported."
+      },
+      "review": {
+        "last_checked_on": "2026-11-13",
+        "next_check_on": "2027-02-13",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:za:african-transformation-movement",
+      "country": "ZA",
+      "jurisdiction": "national",
+      "official_name": "African Transformation Movement",
+      "short_name": "ATM",
+      "aliases": [
+        "African Transformation Movement",
+        "ATM"
+      ],
+      "search_tags": [
+        {
+          "term": "African Transformation Movement",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "ATM",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.parliament.gov.za/national-assembly",
+        "accessed_on": "2026-11-13",
+        "scope_note": "Name documented in Parliament’s National Assembly party table; not a complete legal registry or independently verified current registration. No seat totals imported."
+      },
+      "review": {
+        "last_checked_on": "2026-11-13",
+        "next_check_on": "2027-02-13",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:za:al-jama-ah",
+      "country": "ZA",
+      "jurisdiction": "national",
+      "official_name": "Al Jama-ah",
+      "short_name": "",
+      "aliases": [
+        "Al Jama-ah"
+      ],
+      "search_tags": [
+        {
+          "term": "Al Jama-ah",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.parliament.gov.za/national-assembly",
+        "accessed_on": "2026-11-13",
+        "scope_note": "Name documented in Parliament’s National Assembly party table; not a complete legal registry or independently verified current registration. No seat totals imported."
+      },
+      "review": {
+        "last_checked_on": "2026-11-13",
+        "next_check_on": "2027-02-13",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:za:national-coloured-congress",
+      "country": "ZA",
+      "jurisdiction": "national",
+      "official_name": "National Coloured Congress",
+      "short_name": "NCC",
+      "aliases": [
+        "National Coloured Congress",
+        "NCC"
+      ],
+      "search_tags": [
+        {
+          "term": "National Coloured Congress",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "NCC",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.parliament.gov.za/national-assembly",
+        "accessed_on": "2026-11-13",
+        "scope_note": "Name documented in Parliament’s National Assembly party table; not a complete legal registry or independently verified current registration. No seat totals imported."
+      },
+      "review": {
+        "last_checked_on": "2026-11-13",
+        "next_check_on": "2027-02-13",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:za:pan-africanist-congress-of-azania",
+      "country": "ZA",
+      "jurisdiction": "national",
+      "official_name": "Pan Africanist Congress of Azania",
+      "short_name": "PAC",
+      "aliases": [
+        "Pan Africanist Congress of Azania",
+        "PAC"
+      ],
+      "search_tags": [
+        {
+          "term": "Pan Africanist Congress of Azania",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "PAC",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.parliament.gov.za/national-assembly",
+        "accessed_on": "2026-11-13",
+        "scope_note": "Name documented in Parliament’s National Assembly party table; not a complete legal registry or independently verified current registration. No seat totals imported."
+      },
+      "review": {
+        "last_checked_on": "2026-11-13",
+        "next_check_on": "2027-02-13",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:za:united-africans-transformation",
+      "country": "ZA",
+      "jurisdiction": "national",
+      "official_name": "United Africans Transformation",
+      "short_name": "UAT",
+      "aliases": [
+        "United Africans Transformation",
+        "UAT"
+      ],
+      "search_tags": [
+        {
+          "term": "United Africans Transformation",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "UAT",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.parliament.gov.za/national-assembly",
+        "accessed_on": "2026-11-13",
+        "scope_note": "Name documented in Parliament’s National Assembly party table; not a complete legal registry or independently verified current registration. No seat totals imported."
+      },
+      "review": {
+        "last_checked_on": "2026-11-13",
+        "next_check_on": "2027-02-13",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:za:good-party",
+      "country": "ZA",
+      "jurisdiction": "national",
+      "official_name": "Good Party",
+      "short_name": "GOOD",
+      "aliases": [
+        "Good Party",
+        "GOOD"
+      ],
+      "search_tags": [
+        {
+          "term": "Good Party",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "GOOD",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.parliament.gov.za/national-assembly",
+        "accessed_on": "2026-11-13",
+        "scope_note": "Name documented in Parliament’s National Assembly party table; not a complete legal registry or independently verified current registration. No seat totals imported."
+      },
+      "review": {
+        "last_checked_on": "2026-11-13",
+        "next_check_on": "2027-02-13",
+        "method": "named_parliamentary_party_listing",
         "manual_review_required": true
       }
     }

@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.1.19-alpha — chronology destination and wider primary-source coverage, 2026-11-13
+
+- Dedicated government chronology view with country/event-type filtering, original evidence links, illustrative local architecture, persistent Governments navigation selection and return navigation. Screenshots assert actual visible event cards, preventing empty captures after a long-page scroll and rerender.
+- Compact three-column government/party statistics. Government country shortcuts and party collection methods/coverage are expandable, keeping records easier to reach without removing evidence or filters.
+- Added 12 national official institutional sources in Africa, Asia and South America: 38 / 195 countries (19.5%). Added 18 South African party-name candidates from Parliament’s National Assembly listing: 134 names in seven countries (3.6%). No current cabinet, seats, legal party status or completeness is inferred.
+- Party coverage/report/source-plan version now follows the actual dataset version. Dated source audit and full government link table updated.
+- Android code 19 retains the immutable 0.1.18 alpha signing baseline; certificate continuity is a publication gate. Snapshot/file import, explicit location permission and worldwide/manual regional defaults retained.
+
 ## v0.1.18-alpha — signing retention correction, 2026-11-12
 
 - A certificate comparison found that 0.1.16 and 0.1.17 used different debug identities. AGP on this runner created the key at `~/.config/.android/debug.keystore`, while the cache covered only `~/.android/debug.keystore`; logs confirm that no key was saved.

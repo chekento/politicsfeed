@@ -52,3 +52,18 @@ body{background:radial-gradient(ellipse at 65% 0,#063b5366,transparent 46%),#001
 :root[data-theme=light] .party-entry-details>summary,:root[data-theme=light] .party-register-method>summary{color:#006653}
 :root[data-theme=light] .gov-source-host,:root[data-theme=light] .gov-scope-details,:root[data-theme=light] .source-measurements span{color:#365d6c}
 :root[data-theme=light] .source-measurements{background:#e6f3f5;color:var(--text)}
+
+/* Compact reference registers and a genuine chronology destination. */
+#view[data-page=governments]>.stats,#view[data-page=parties]>.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.gov-country-picker,.party-evidence{border:1px solid #326177;border-radius:14px;margin:12px 0;padding:12px 16px;background:#062d3c}
+.gov-country-picker>summary,.party-evidence>summary{cursor:pointer;color:#91efda;font-size:13px;font-weight:600;padding:3px 0}
+.gov-country-picker .gov-jump-panel{border:0;background:none;padding:10px 0;margin:0;box-shadow:none}
+.gov-country-picker .gov-jump-panel h2{font-size:16px}.party-evidence .party-overview{margin-top:16px}.party-evidence .party-register-method{margin-bottom:0}
+#view[data-page=chronicle]>.gov-timeline{padding:18px;margin:18px 0}#view[data-page=chronicle] .gov-timeline>h2,#view[data-page=chronicle] .gov-timeline>.eyebrow{display:none}
+#view[data-page=chronicle] .gov-event-card{border-left:1px solid #18c5ac;box-shadow:inset 0 1px #7dffe822}.chronicle-back{margin:0 0 4px}
+:root[data-theme=light] .gov-country-picker,:root[data-theme=light] .party-evidence{background:#edf7f9}
+:root[data-theme=light] .gov-country-picker>summary,:root[data-theme=light] .party-evidence>summary{color:#006653}
+@media(max-width:600px){#view[data-page=governments]>.stats,#view[data-page=parties]>.stats{gap:7px}#view[data-page=governments]>.stats>.stat,#view[data-page=parties]>.stats>.stat{padding:10px 9px;min-height:105px}#view[data-page=governments]>.stats .label,#view[data-page=parties]>.stats .label{font-size:11px;line-height:1.3}#view[data-page=governments]>.stats .num,#view[data-page=parties]>.stats .num{font-size:25px}#view[data-page=governments]>.stats .micro,#view[data-page=parties]>.stats .micro{font-size:9px}.gov-country-picker,.party-evidence{padding:10px 13px}#view[data-page=chronicle]>.gov-timeline{padding:13px 10px}#view[data-page=chronicle] .gov-event-grid{padding-left:19px}#view[data-page=chronicle] .gov-event-card{padding:14px}#view[data-page=chronicle] .gov-event-card:before{left:-23px}#view[data-page=chronicle] .gov-event-card h3{font-size:17px}}
+
+#view[data-page=chronicle] .gov-event-card{display:grid;grid-template-columns:112px minmax(0,1fr);gap:7px 16px;align-items:start}#view[data-page=chronicle] .gov-event-illustration{width:112px;height:126px;object-fit:cover;object-position:70% center;border-radius:11px;grid-column:1;grid-row:1/6;background:#042638;border:1px solid #276078}#view[data-page=chronicle] .gov-event-card>:not(.gov-event-illustration){grid-column:2}#view[data-page=chronicle] .gov-event-card h3{margin:0}#view[data-page=chronicle] .gov-event-card .note{font-size:12px;margin:2px 0;line-height:1.5}#view[data-page=chronicle] .gov-event-country{margin:0;font-size:12px;color:var(--accent)}
+@media(max-width:600px){#view[data-page=chronicle] .gov-event-card{grid-template-columns:56px minmax(0,1fr);gap:7px 10px}#view[data-page=chronicle] .gov-event-illustration{width:56px;height:79px;grid-row:1/4}#view[data-page=chronicle] .gov-event-card>.note,#view[data-page=chronicle] .gov-event-card>.gov-event-actions{grid-column:1/-1}#view[data-page=chronicle] .gov-event-card h3{font-size:15px}#view[data-page=chronicle] .gov-event-country{font-size:10px}}

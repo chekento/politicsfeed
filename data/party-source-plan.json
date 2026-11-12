@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "0.1.8-alpha",
-  "generated_on": "2026-11-10",
-  "party_plan_count": 116,
+  "version": "0.1.19-alpha",
+  "generated_on": "2026-11-13",
+  "party_plan_count": 134,
   "discovery_policy": "As new party records are added, generate source-discovery recipes. Sources become active only after URL, rights, public RSS availability, authenticity, and maintenance audit. Searches do not automatically scrape social networks or news sites.",
   "plans": [
     {
@@ -2974,6 +2974,471 @@
         "official_social_only_after_verification"
       ],
       "provenance_url": "https://www.tse.jus.br/partidos/partidos-registrados-no-tse",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:za:african-national-congress",
+      "country": "ZA",
+      "name": "African National Congress",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"African National Congress\" Partei Nachrichten",
+        "\"African National Congress\" Pressemitteilungen offizielle Webseite",
+        "\"African National Congress\" social media offiziell"
+      ],
+      "search_tags": [
+        "African National Congress",
+        "ANC"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.parliament.gov.za/national-assembly",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:za:democratic-alliance",
+      "country": "ZA",
+      "name": "Democratic Alliance",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Democratic Alliance\" Partei Nachrichten",
+        "\"Democratic Alliance\" Pressemitteilungen offizielle Webseite",
+        "\"Democratic Alliance\" social media offiziell"
+      ],
+      "search_tags": [
+        "Democratic Alliance",
+        "DA"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.parliament.gov.za/national-assembly",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:za:umkhonto-wesizwe",
+      "country": "ZA",
+      "name": "uMkhonto weSizwe",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"uMkhonto weSizwe\" Partei Nachrichten",
+        "\"uMkhonto weSizwe\" Pressemitteilungen offizielle Webseite",
+        "\"uMkhonto weSizwe\" social media offiziell"
+      ],
+      "search_tags": [
+        "uMkhonto weSizwe",
+        "MK"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.parliament.gov.za/national-assembly",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:za:economic-freedom-fighters",
+      "country": "ZA",
+      "name": "Economic Freedom Fighters",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Economic Freedom Fighters\" Partei Nachrichten",
+        "\"Economic Freedom Fighters\" Pressemitteilungen offizielle Webseite",
+        "\"Economic Freedom Fighters\" social media offiziell"
+      ],
+      "search_tags": [
+        "Economic Freedom Fighters",
+        "EFF"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.parliament.gov.za/national-assembly",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:za:inkatha-freedom-party",
+      "country": "ZA",
+      "name": "Inkatha Freedom Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Inkatha Freedom Party\" Partei Nachrichten",
+        "\"Inkatha Freedom Party\" Pressemitteilungen offizielle Webseite",
+        "\"Inkatha Freedom Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "Inkatha Freedom Party",
+        "IFP"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.parliament.gov.za/national-assembly",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:za:patriotic-alliance",
+      "country": "ZA",
+      "name": "Patriotic Alliance",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Patriotic Alliance\" Partei Nachrichten",
+        "\"Patriotic Alliance\" Pressemitteilungen offizielle Webseite",
+        "\"Patriotic Alliance\" social media offiziell"
+      ],
+      "search_tags": [
+        "Patriotic Alliance",
+        "PA"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.parliament.gov.za/national-assembly",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:za:freedom-front-plus",
+      "country": "ZA",
+      "name": "Freedom Front Plus",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Freedom Front Plus\" Partei Nachrichten",
+        "\"Freedom Front Plus\" Pressemitteilungen offizielle Webseite",
+        "\"Freedom Front Plus\" social media offiziell"
+      ],
+      "search_tags": [
+        "Freedom Front Plus",
+        "FF Plus"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.parliament.gov.za/national-assembly",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:za:actionsa",
+      "country": "ZA",
+      "name": "ActionSA",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"ActionSA\" Partei Nachrichten",
+        "\"ActionSA\" Pressemitteilungen offizielle Webseite",
+        "\"ActionSA\" social media offiziell"
+      ],
+      "search_tags": [
+        "ActionSA"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.parliament.gov.za/national-assembly",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:za:african-christian-democratic-party",
+      "country": "ZA",
+      "name": "African Christian Democratic Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"African Christian Democratic Party\" Partei Nachrichten",
+        "\"African Christian Democratic Party\" Pressemitteilungen offizielle Webseite",
+        "\"African Christian Democratic Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "African Christian Democratic Party",
+        "ACDP"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.parliament.gov.za/national-assembly",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:za:united-democratic-movement",
+      "country": "ZA",
+      "name": "United Democratic Movement",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"United Democratic Movement\" Partei Nachrichten",
+        "\"United Democratic Movement\" Pressemitteilungen offizielle Webseite",
+        "\"United Democratic Movement\" social media offiziell"
+      ],
+      "search_tags": [
+        "United Democratic Movement",
+        "UDM"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.parliament.gov.za/national-assembly",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:za:rise-mzansi",
+      "country": "ZA",
+      "name": "RISE Mzansi",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"RISE Mzansi\" Partei Nachrichten",
+        "\"RISE Mzansi\" Pressemitteilungen offizielle Webseite",
+        "\"RISE Mzansi\" social media offiziell"
+      ],
+      "search_tags": [
+        "RISE Mzansi"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.parliament.gov.za/national-assembly",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:za:build-one-south-africa",
+      "country": "ZA",
+      "name": "Build One South Africa",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Build One South Africa\" Partei Nachrichten",
+        "\"Build One South Africa\" Pressemitteilungen offizielle Webseite",
+        "\"Build One South Africa\" social media offiziell"
+      ],
+      "search_tags": [
+        "Build One South Africa",
+        "BOSA"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.parliament.gov.za/national-assembly",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:za:african-transformation-movement",
+      "country": "ZA",
+      "name": "African Transformation Movement",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"African Transformation Movement\" Partei Nachrichten",
+        "\"African Transformation Movement\" Pressemitteilungen offizielle Webseite",
+        "\"African Transformation Movement\" social media offiziell"
+      ],
+      "search_tags": [
+        "African Transformation Movement",
+        "ATM"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.parliament.gov.za/national-assembly",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:za:al-jama-ah",
+      "country": "ZA",
+      "name": "Al Jama-ah",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Al Jama-ah\" Partei Nachrichten",
+        "\"Al Jama-ah\" Pressemitteilungen offizielle Webseite",
+        "\"Al Jama-ah\" social media offiziell"
+      ],
+      "search_tags": [
+        "Al Jama-ah"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.parliament.gov.za/national-assembly",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:za:national-coloured-congress",
+      "country": "ZA",
+      "name": "National Coloured Congress",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"National Coloured Congress\" Partei Nachrichten",
+        "\"National Coloured Congress\" Pressemitteilungen offizielle Webseite",
+        "\"National Coloured Congress\" social media offiziell"
+      ],
+      "search_tags": [
+        "National Coloured Congress",
+        "NCC"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.parliament.gov.za/national-assembly",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:za:pan-africanist-congress-of-azania",
+      "country": "ZA",
+      "name": "Pan Africanist Congress of Azania",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Pan Africanist Congress of Azania\" Partei Nachrichten",
+        "\"Pan Africanist Congress of Azania\" Pressemitteilungen offizielle Webseite",
+        "\"Pan Africanist Congress of Azania\" social media offiziell"
+      ],
+      "search_tags": [
+        "Pan Africanist Congress of Azania",
+        "PAC"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.parliament.gov.za/national-assembly",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:za:united-africans-transformation",
+      "country": "ZA",
+      "name": "United Africans Transformation",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"United Africans Transformation\" Partei Nachrichten",
+        "\"United Africans Transformation\" Pressemitteilungen offizielle Webseite",
+        "\"United Africans Transformation\" social media offiziell"
+      ],
+      "search_tags": [
+        "United Africans Transformation",
+        "UAT"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.parliament.gov.za/national-assembly",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:za:good-party",
+      "country": "ZA",
+      "name": "Good Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Good Party\" Partei Nachrichten",
+        "\"Good Party\" Pressemitteilungen offizielle Webseite",
+        "\"Good Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "Good Party",
+        "GOOD"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.parliament.gov.za/national-assembly",
       "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
     }
   ]

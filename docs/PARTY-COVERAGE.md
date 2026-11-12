@@ -1,10 +1,10 @@
 # PoliticsFeed – World Party Coverage
 
-**Version:** v0.1.8-alpha · **State:** Incomplete global parties registry
+**Version:** v0.1.19-alpha · **State:** Incomplete global parties registry
 
-Countries in scope: **195** · countries with candidate records: **6** · remaining countries: **189**.
+Countries in scope: **195** · countries with candidate records: **7** · remaining countries: **188**.
 
-Candidate party entries: **116** · manually reviewed: **0** · fully audited countries: **0**.
+Candidate party entries: **134** · manually reviewed: **0** · fully audited countries: **0**.
 
 **Do not confuse a listed party with an active party.** A German entry from the Bundeswahlleiterin documents collection is not a legally definitive party recognition, and local electoral lists may be absent.
 
@@ -208,7 +208,7 @@ For each country the registry will later add current official register/party sou
 | VU | 0 | 0 | not_started |
 | WS | 0 | 0 | not_started |
 | YE | 0 | 0 | not_started |
-| ZA | 0 | 0 | not_started |
+| ZA | 18 | 0 | seeded_incomplete |
 | ZM | 0 | 0 | not_started |
 | ZW | 0 | 0 | not_started |
 
