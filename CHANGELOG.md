@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.1.18-alpha — signing retention correction, 2026-11-12
+
+- A certificate comparison found that 0.1.16 and 0.1.17 used different debug identities. AGP on this runner created the key at `~/.config/.android/debug.keystore`, while the cache covered only `~/.android/debug.keystore`; logs confirm that no key was saved.
+- Cache both actual and legacy paths under a fresh key; fail the build when neither signing file exists. From the 0.1.18 baseline onward, main builds compare their APK signer against the published baseline and refuse publication after identity drift, including cache expiry. Cache retention still does not replace durable production signing.
+- 0.1.18 starts a new alpha signing baseline. The lost 0.1.16/17 private keys cannot be reconstructed from their certificates; an in-place update from those versions is not promised. Never automatically uninstall an existing app or erase local settings.
+- Includes all 0.1.17 UI and preference-file improvements. The 0.1.17 artifact is superseded for new installations.
+
 ## v0.1.17-alpha — compact directories and local preference files, 2026-11-12
 
 - Government sources use compact country/institution rows with explicit primary links and collapsible scope notes; chronology gains country and event-type filters.
