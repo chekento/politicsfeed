@@ -61,5 +61,5 @@ Final release checklist: **10/10 complete for this alpha**, distinct from the pr
 
 - [Release and installable APK](https://github.com/chekento/politicsfeed/releases/tag/v0.1.18-alpha); [exact tests, hashes, signer and source](releases/v0.1.18-alpha.md).
 - Source `c2c3ad12c92ed6f5de44a688b2fbbb63788948c8`; APK 1,659,650 bytes; SHA-256 `4adf3b7ca1c307430d19d5dcaa30e67698d790e7cbaf682a37a0a2ae51a7d766`.
-- Five release files and 72 embedded assets verified. Complete three-width candidate Chromium, main application and main Android build/publication pass.
+- Five release files and 72 embedded assets verified. Complete three-width candidate/main Chromium, main application and main Android build/publication pass. All 30 current gallery images were published by green main #43286746282.
 - Actual SDK signing key retention confirmed by main build log. 0.1.18 becomes the alpha certificate baseline; older 0.1.16/17 direct upgrades are not promised. Permanent production signing and Samsung hardware review remain open.

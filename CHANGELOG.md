@@ -6,6 +6,7 @@
 - Cache both actual and legacy paths under a fresh key; fail the build when neither signing file exists. From the 0.1.18 baseline onward, main builds compare their APK signer against the published baseline and refuse publication after identity drift, including cache expiry. Cache retention still does not replace durable production signing.
 - 0.1.18 starts a new alpha signing baseline. The lost 0.1.16/17 private keys cannot be reconstructed from their certificates; an in-place update from those versions is not promised. Never automatically uninstall an existing app or erase local settings.
 - Includes all 0.1.17 UI and preference-file improvements. The 0.1.17 artifact is superseded for new installations.
+- Final main application, full three-width Chromium/gallery and Android publication checks pass. Downloaded APK, five release files and 72 embedded assets match their published hashes; actual key retention is confirmed in the build log. [Exact source, hashes, signer and tests](docs/releases/v0.1.18-alpha.md).
 
 ## v0.1.17-alpha — compact directories and local preference files, 2026-11-12
 

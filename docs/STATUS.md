@@ -2,7 +2,7 @@
 
 Current target percentages and alpha-release checklist: [PROGRESS.md](PROGRESS.md). The older percentage table below is historical.
 
-**0.1.18 Alpha is released.** PR [#34](https://github.com/chekento/politicsfeed/pull/34) is merged. [Published APK, snapshot and checksums](https://github.com/chekento/politicsfeed/releases/tag/v0.1.18-alpha). Complete candidate Chromium, main application and Android publication checks pass; the current gallery refresh is linked in SHOWCASE.md. APK source commit: `c2c3ad1`; exact hashes and percentages: [PROGRESS.md](PROGRESS.md). Full design parity, worldwide dataset completion and real-device approval remain open.
+**0.1.18 Alpha is released.** PR [#34](https://github.com/chekento/politicsfeed/pull/34) is merged. [Published APK, snapshot and checksums](https://github.com/chekento/politicsfeed/releases/tag/v0.1.18-alpha). Complete candidate/main Chromium, main application and Android publication checks pass; all 30 current gallery captures were published by green main #43286746282. APK source commit: `c2c3ad1`; exact hashes and percentages: [PROGRESS.md](PROGRESS.md). Full design parity, worldwide dataset completion and real-device approval remain open.
 
 - [x] Shared UI shell, five-tab dock, compact page headers and four-card dashboard.
 - [x] No Germany-specific default or extra menu item. Worldwide party/government defaults; regions are manually selected.
