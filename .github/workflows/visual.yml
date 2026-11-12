@@ -28,6 +28,10 @@ on:
       - "data/party-coverage.json"
       - "maps.js"
       - "styles.css"
+      - "design.css"
+      - "design.js"
+      - "regions.js"
+      - "config/regions.json"
       - "data/geo/**"
       - "tests/smoke_ui.py"
       - ".github/workflows/visual.yml"
@@ -58,6 +62,10 @@ on:
       - "data/party-coverage.json"
       - "maps.js"
       - "styles.css"
+      - "design.css"
+      - "design.js"
+      - "regions.js"
+      - "config/regions.json"
       - "data/geo/**"
       - "tests/smoke_ui.py"
       - ".github/workflows/visual.yml"
@@ -123,3 +131,4 @@ jobs:
             git pull --rebase origin main
             git push origin HEAD:main
           fi
+

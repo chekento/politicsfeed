@@ -10,6 +10,10 @@ on:
       - "app.js"
       - "maps.js"
       - "styles.css"
+      - "design.css"
+      - "design.js"
+      - "regions.js"
+      - "config/regions.json"
       - "location.js"
       - "user-sources.js"
       - "translation.js"
@@ -29,6 +33,10 @@ on:
       - "app.js"
       - "maps.js"
       - "styles.css"
+      - "design.css"
+      - "design.js"
+      - "regions.js"
+      - "config/regions.json"
       - "location.js"
       - "user-sources.js"
       - "translation.js"
@@ -137,3 +145,4 @@ jobs:
               --prerelease
           fi
           gh release view "$TAG" --json url,assets --jq '{url,assets:[.assets[].name]}' 
+

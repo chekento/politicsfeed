@@ -5,7 +5,7 @@ import shutil
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-FILES = ("index.html", "styles.css", "manifest.webmanifest")
+FILES = ("index.html", "styles.css", "design.css", "manifest.webmanifest")
 DIRS = ("assets", "config", "data", "docs")
 REQUIRED = (
     "index.html",
@@ -43,3 +43,4 @@ if __name__ == "__main__":
     parser.add_argument("--output", type=Path, default=ROOT / "android/src/main/assets/politicsfeed")
     args = parser.parse_args()
     package(args.output)
+
