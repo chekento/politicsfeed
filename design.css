@@ -48,3 +48,7 @@ body{background:radial-gradient(ellipse at 65% 0,#063b5366,transparent 46%),#001
 @media(max-width:600px){.party-overview{grid-template-columns:minmax(0,1fr)}.compact-party-entry .party-entry-head{gap:8px}.compact-party-entry .party-entry-head>.badge{font-size:8px;padding:4px;max-width:80px;white-space:normal}.compact-party-entry h3{font-size:14px}.party-monogram{width:39px;min-width:39px;height:43px;font-size:11px}.party-entry-details>summary{margin-left:47px}.gov-entry.compact-gov-entry{padding:13px;grid-template-columns:minmax(0,1fr)}.gov-row-heading{gap:8px}.gov-row-heading h3{font-size:15px}.gov-row-heading .badge{font-size:8px}.gov-entry>a.external{grid-column:1;grid-row:auto;justify-self:start}.compact-source-row{grid-template-columns:minmax(0,1fr);gap:9px}.source-measurements{padding:8px 10px;background:#082d3f;border-radius:10px}.compact-source-row>.switch{grid-column:1}.profile-transfer{padding:15px}.profile-transfer-actions .btn{flex:1;justify-content:center}}
 
 .chronology-filters{display:flex;gap:12px;flex-wrap:wrap;margin:14px 0}.chronology-filters select{flex:1;min-width:0;width:100%}
+
+:root[data-theme=light] .party-entry-details>summary,:root[data-theme=light] .party-register-method>summary{color:#006653}
+:root[data-theme=light] .gov-source-host,:root[data-theme=light] .gov-scope-details,:root[data-theme=light] .source-measurements span{color:#365d6c}
+:root[data-theme=light] .source-measurements{background:#e6f3f5;color:var(--text)}
