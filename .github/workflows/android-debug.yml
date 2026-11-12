@@ -113,7 +113,8 @@ jobs:
           python3 tests/test_release_manifest.py
           python3 scripts/release_manifest.py --apk dist/PoliticsFeed-0.1.16-alpha-debug.apk --commit "$GITHUB_SHA" --output dist/RELEASE-MANIFEST.json
           cp android/src/main/assets/politicsfeed/snapshot-manifest.json dist/ASSET-MANIFEST.json
-          (cd dist && sha256sum PoliticsFeed-0.1.16-alpha-debug.apk RELEASE-MANIFEST.json ASSET-MANIFEST.json) | tee dist/SHA256SUMS.txt
+          cp android/src/main/assets/politicsfeed/data/news.json dist/PoliticsFeed-news-snapshot.json
+          (cd dist && sha256sum PoliticsFeed-0.1.16-alpha-debug.apk RELEASE-MANIFEST.json ASSET-MANIFEST.json PoliticsFeed-news-snapshot.json) | tee dist/SHA256SUMS.txt
           echo "## Installierbare Android-Debug-Test-APK" >> "$GITHUB_STEP_SUMMARY"
           echo "PoliticsFeed 0.1.16-alpha · Offline WebView mit verpacktem RSS-Snapshot. Keine Live-Synchronisation." >> "$GITHUB_STEP_SUMMARY"
           cat dist/SHA256SUMS.txt >> "$GITHUB_STEP_SUMMARY"
@@ -126,6 +127,7 @@ jobs:
             dist/SHA256SUMS.txt
             dist/RELEASE-MANIFEST.json
             dist/ASSET-MANIFEST.json
+            dist/PoliticsFeed-news-snapshot.json
           if-no-files-found: error
           retention-days: 30
 
@@ -151,9 +153,9 @@ jobs:
           test -s "$APK"
           if gh release view "$TAG" >/dev/null 2>&1; then
             test "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/tags/$TAG" --jq '.object.sha')" = "$GITHUB_SHA"
-            gh release upload "$TAG" "$APK" dist/SHA256SUMS.txt dist/RELEASE-MANIFEST.json dist/ASSET-MANIFEST.json --clobber
+            gh release upload "$TAG" "$APK" dist/SHA256SUMS.txt dist/RELEASE-MANIFEST.json dist/ASSET-MANIFEST.json dist/PoliticsFeed-news-snapshot.json --clobber
           else
-            gh release create "$TAG" "$APK" dist/SHA256SUMS.txt dist/RELEASE-MANIFEST.json dist/ASSET-MANIFEST.json \
+            gh release create "$TAG" "$APK" dist/SHA256SUMS.txt dist/RELEASE-MANIFEST.json dist/ASSET-MANIFEST.json dist/PoliticsFeed-news-snapshot.json \
               --target "$GITHUB_SHA" \
               --title "PoliticsFeed 0.1.16 Alpha · Android-Test-APK" \
               --notes-file android/RELEASE-NOTES.md \

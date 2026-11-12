@@ -100,7 +100,7 @@ jobs:
 
 
   publish-showcase:
-    name: Commit 10 real 390px screenshots to repository gallery
+    name: Commit current responsive screenshots to repository gallery
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     needs: screenshots
     runs-on: ubuntu-24.04
@@ -119,19 +119,19 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p docs/screenshots
-          for img in artifacts/visual/showcase-*.png; do
+          for img in artifacts/visual/design-*.png; do
             test -s "$img"
             cp "$img" docs/screenshots/
           done
-          COUNT="$(find docs/screenshots -maxdepth 1 -name 'showcase-*.png' | wc -l | tr -d ' ')"
-          test "$COUNT" -eq 10
+          COUNT="$(find docs/screenshots -maxdepth 1 -name 'design-*.png' | wc -l | tr -d ' ')"
+          test "$COUNT" -eq 30
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/screenshots/showcase-*.png
+          git add docs/screenshots/design-*.png
           if git diff --cached --quiet; then
             echo "Gallery already up to date."
           else
-            git commit -m "docs(showcase): capture 10 real PoliticsFeed app screens [skip ci]"
+            git commit -m "docs(showcase): capture 30 real responsive PoliticsFeed app screens [skip ci]"
             git pull --rebase origin main
             git push origin HEAD:main
           fi
