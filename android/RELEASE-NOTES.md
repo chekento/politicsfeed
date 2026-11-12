@@ -1,13 +1,11 @@
-# PoliticsFeed 0.1.15-alpha · Android Test-APK
+# PoliticsFeed 0.1.16-alpha · Android test build
 
-**Debug-Prerelease für die private technische Vorschau.** Enthält die beim Build mitgelieferte PoliticsFeed-Web-App als lokale Android-WebView-Anwendung, inklusive 195-Staaten-Auswahl, Newsroom und RSS-Snapshot, 24 staatlichen Regierungs-Quelleneinstiegen, fünf amtlichen Regierungschronik-Einträgen und bisherigen Parteien-/Kartenmodulen.
+Shared responsive navy/teal UI, four-card dashboard, five-tab navigation and compact page headings. Country focus starts worldwide; all regional views require manual selection. There is no special Germany/hyperlocal menu item or assumed residence.
 
-Die App lädt lokal verpackte Daten und hat keine Android-INTERNET-Berechtigung. Eine **ungefähre Standortfreigabe** ist optional: nur auf einen aktiven Klick zur Länderbestimmung und nach Android-Systemeinwilligung; es werden keine Standortkoordinaten gespeichert. **Live-RSS-Updates sind in dieser Test-APK nicht möglich**. Die Links zu externen Quellen öffnen den Systembrowser. Datenschutz-Einwilligung bleibt wie in der Web-App.
+News snapshots can be imported from a JSON file via Android's picker. Valid imports atomically replace a private last-good cache. Optional single-fetch HTTPS synchronization requires an explicitly configured deployed endpoint and user confirmation. The default private-repository build has no public endpoint and offers file import. It does not fetch in the background or transmit location/preferences.
 
-**Neu:** Dunkelblau/Teal-GUI, sechs original gezeichnete nationale Regierungsgebäude-Header-Motive plus neutrale Weltansicht, globale Standardeinstellung statt Ahrensburg, manuell wählbare Länder/Städte, persönlicher Quellenlinkmanager mit Löschbestätigung, Basis-Sprachauswahl DE/EN/FR/ES und eine **geprüft sichtbare** mobile Fünf-Tab-Navigation. Google Translation ist lediglich vorbereitet, nicht aktiv. Zehn tatsächliche Chromium-Screenshots können als klickbare PNG-Thumbnails im privaten Repository geöffnet werden.
+On Android 15 and newer, system-bar and display-cutout insets protect the header and bottom navigation from overlap.
 
-**Privater GitHub-Zugriff:** APK-Asset kann ohne Login/Berechtigung HTTP 404 liefern. Eine private Chat-Dateiübermittlung oder später genehmigte öffentliche APK-only-Auslieferung ist der alternative Weg.
+Approximate coarse location is requested only after an explicit user gesture and Android permission. Manual location selection remains available. External sources open in the system browser. No JS bridge or remote WebView scripts.
 
-**Wichtig:** Dies ist eine Debug-APK für Sicht- und Funktionstests, keine Google-Play-Veröffentlichung, keine vollständige globale politische Datenbank und keine abschließend auf Android-Hardware zertifizierte Version.
-
-Ausführliche Informationen: `android/README.md`, `CHANGELOG.md` und `docs/STATUS.md`.
+The build includes nine Android snapshot validator tests, strict typed fields, a source/APK provenance manifest, published checksums and excludes documentation screenshots. Alpha debug signing is cached when available, but previous debug certificates may differ. The build includes Android snapshot validator tests and a deterministic SHA-256 asset manifest. Full screenshot parity, worldwide government/party coverage, real Samsung device testing and release signing remain open. This is an engineering alpha, not a stable public release.

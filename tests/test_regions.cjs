@@ -1,0 +1,14 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),r=require('../regions.js');
+const data=JSON.parse(fs.readFileSync('config/regions.json'));
+const {nodes,issues}=r.load(data);assert.deepEqual(issues,[]);assert.equal(nodes.length,19);assert.equal(nodes.filter(n=>n.level==="state").length,16);
+assert.deepEqual(r.chain(nodes,'DE-01062001').map(n=>n.level),['country','state','district','municipality']);
+assert.equal(r.matchesSource({country:'DE',region:'AHRENSBURG'},nodes[3]),true);
+assert.equal(r.matchesSource({country:'DE',region:'SH',title:'Ahrensburg'},nodes[3]),false,'A title mention must not imply confirmed municipal source scope');
+assert.equal(r.matchesSource({country:'US',region:'AHRENSBURG'},nodes[3]),false);
+assert.equal(r.load({...data,nodes:[...data.nodes,{...nodes[3],id:'fake',status:'inferred'}]}).issues.length,1);
+assert.equal(r.load({...data,nodes:[...data.nodes,{...nodes[3],id:'orphan',parent_id:'missing'}]}).issues.length,1);
+assert.equal(r.load({...data,nodes:[...data.nodes,{...nodes[3],id:'skip',parent_id:'DE'}]}).issues.length,1);
+assert.equal(r.load({...data,nodes:[...data.nodes,nodes[3]]}).issues.length,1);
+assert.equal(r.load({...data,nodes:[...data.nodes,{...nodes[3],id:'date',checked_on:'2026-02-31'}]}).issues.length,1);
+assert.equal(r.load({...data,nodes:[...data.nodes,{...nodes[3],id:'missing-scope',feed_region:null}]}).issues.length,1);
+console.log('Official hierarchy, evidence rejection and strict regional source filtering passed.');

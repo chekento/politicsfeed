@@ -8,7 +8,7 @@ const partyData=JSON.parse(fs.readFileSync("data/parties.json","utf8"));
 const wikipedia=JSON.parse(fs.readFileSync("data/wikipedia-links.json","utf8"));
 const templates=JSON.parse(fs.readFileSync("config/media-search.json","utf8"));
 const parties=partyData.parties,byId=new Map(parties.map(x=>[x.id,x]));
-assert.equal(parties.length,106);
+assert.equal(parties.length,116);
 assert.equal(templates.terms.length,9);
 assert.equal(wikipedia.direct_article_links.length,27);
 assert.equal(new Set(wikipedia.direct_article_links.map(x=>x.party_id)).size,23);
@@ -47,3 +47,4 @@ assert(templates.terms.every(t=>/^[a-z]+$/.test(t.id)&&t.label&&typeof t.terms_d
 assert(templates.time_scopes.every(t=>t.id&&t.label&&typeof t.suffix_de==="string"&&typeof t.suffix_en==="string"));
 assert(media.wikiArticles(byId.get(wikipedia.direct_article_links.find(x=>x.language==="fr").party_id),wikipedia).length>=2);
 console.log("Media search tests passed: 27 verified article links across 23 parties, 9 modular YouTube topics");
+

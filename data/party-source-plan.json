@@ -2,7 +2,7 @@
   "schema": 1,
   "version": "0.1.8-alpha",
   "generated_on": "2026-11-10",
-  "party_plan_count": 106,
+  "party_plan_count": 116,
   "discovery_policy": "As new party records are added, generate source-discovery recipes. Sources become active only after URL, rights, public RSS availability, authenticity, and maintenance audit. Searches do not automatically scrape social networks or news sites.",
   "plans": [
     {
@@ -2714,6 +2714,266 @@
         "official_social_only_after_verification"
       ],
       "provenance_url": "https://www.sipo.ie/en/publication/296d2-list-of-appropriate-officers-2026/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:br:mdb",
+      "country": "BR",
+      "name": "Movimento Democrático Brasileiro",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Movimento Democrático Brasileiro\" Partei Nachrichten",
+        "\"Movimento Democrático Brasileiro\" Pressemitteilungen offizielle Webseite",
+        "\"Movimento Democrático Brasileiro\" social media offiziell"
+      ],
+      "search_tags": [
+        "Movimento Democrático Brasileiro",
+        "MDB"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.tse.jus.br/partidos/partidos-registrados-no-tse",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:br:pdt",
+      "country": "BR",
+      "name": "Partido Democrático Trabalhista",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Partido Democrático Trabalhista\" Partei Nachrichten",
+        "\"Partido Democrático Trabalhista\" Pressemitteilungen offizielle Webseite",
+        "\"Partido Democrático Trabalhista\" social media offiziell"
+      ],
+      "search_tags": [
+        "Partido Democrático Trabalhista",
+        "PDT"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.tse.jus.br/partidos/partidos-registrados-no-tse",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:br:pt",
+      "country": "BR",
+      "name": "Partido dos Trabalhadores",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Partido dos Trabalhadores\" Partei Nachrichten",
+        "\"Partido dos Trabalhadores\" Pressemitteilungen offizielle Webseite",
+        "\"Partido dos Trabalhadores\" social media offiziell"
+      ],
+      "search_tags": [
+        "Partido dos Trabalhadores",
+        "PT"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.tse.jus.br/partidos/partidos-registrados-no-tse",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:br:pcdob",
+      "country": "BR",
+      "name": "Partido Comunista do Brasil",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Partido Comunista do Brasil\" Partei Nachrichten",
+        "\"Partido Comunista do Brasil\" Pressemitteilungen offizielle Webseite",
+        "\"Partido Comunista do Brasil\" social media offiziell"
+      ],
+      "search_tags": [
+        "Partido Comunista do Brasil",
+        "PCdoB"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.tse.jus.br/partidos/partidos-registrados-no-tse",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:br:psb",
+      "country": "BR",
+      "name": "Partido Socialista Brasileiro",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Partido Socialista Brasileiro\" Partei Nachrichten",
+        "\"Partido Socialista Brasileiro\" Pressemitteilungen offizielle Webseite",
+        "\"Partido Socialista Brasileiro\" social media offiziell"
+      ],
+      "search_tags": [
+        "Partido Socialista Brasileiro",
+        "PSB"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.tse.jus.br/partidos/partidos-registrados-no-tse",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:br:psol",
+      "country": "BR",
+      "name": "Partido Socialismo e Liberdade",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Partido Socialismo e Liberdade\" Partei Nachrichten",
+        "\"Partido Socialismo e Liberdade\" Pressemitteilungen offizielle Webseite",
+        "\"Partido Socialismo e Liberdade\" social media offiziell"
+      ],
+      "search_tags": [
+        "Partido Socialismo e Liberdade",
+        "PSOL"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.tse.jus.br/partidos/partidos-registrados-no-tse",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:br:pl",
+      "country": "BR",
+      "name": "Partido Liberal",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Partido Liberal\" Partei Nachrichten",
+        "\"Partido Liberal\" Pressemitteilungen offizielle Webseite",
+        "\"Partido Liberal\" social media offiziell"
+      ],
+      "search_tags": [
+        "Partido Liberal",
+        "PL"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.tse.jus.br/partidos/partidos-registrados-no-tse",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:br:psd",
+      "country": "BR",
+      "name": "Partido Social Democrático",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Partido Social Democrático\" Partei Nachrichten",
+        "\"Partido Social Democrático\" Pressemitteilungen offizielle Webseite",
+        "\"Partido Social Democrático\" social media offiziell"
+      ],
+      "search_tags": [
+        "Partido Social Democrático",
+        "PSD"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.tse.jus.br/partidos/partidos-registrados-no-tse",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:br:novo",
+      "country": "BR",
+      "name": "Partido Novo",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Partido Novo\" Partei Nachrichten",
+        "\"Partido Novo\" Pressemitteilungen offizielle Webseite",
+        "\"Partido Novo\" social media offiziell"
+      ],
+      "search_tags": [
+        "Partido Novo",
+        "NOVO"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.tse.jus.br/partidos/partidos-registrados-no-tse",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:br:rede",
+      "country": "BR",
+      "name": "Rede Sustentabilidade",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Rede Sustentabilidade\" Partei Nachrichten",
+        "\"Rede Sustentabilidade\" Pressemitteilungen offizielle Webseite",
+        "\"Rede Sustentabilidade\" social media offiziell"
+      ],
+      "search_tags": [
+        "Rede Sustentabilidade",
+        "REDE"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.tse.jus.br/partidos/partidos-registrados-no-tse",
       "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
     }
   ]

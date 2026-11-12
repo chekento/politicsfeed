@@ -2,10 +2,12 @@
 """Package an immutable PoliticsFeed PWA snapshot into an Android WebView APK."""
 import argparse
 import shutil
+import hashlib
+import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-FILES = ("index.html", "styles.css", "manifest.webmanifest")
+FILES = ("index.html", "styles.css", "design.css", "manifest.webmanifest")
 DIRS = ("assets", "config", "data", "docs")
 REQUIRED = (
     "index.html",
@@ -22,7 +24,7 @@ REQUIRED = (
 
 def package(output: Path):
     output = output.resolve()
-    if output == ROOT or ROOT in output.parents and output == ROOT / "data":
+    if output == ROOT or output in ROOT.parents or (ROOT in output.parents and output != ROOT / "android/src/main/assets/politicsfeed"):
         raise ValueError("Refusing to overwrite project root or data directory")
     if output.exists():
         shutil.rmtree(output)
@@ -32,9 +34,13 @@ def package(output: Path):
     for js in ROOT.glob("*.js"):
         shutil.copy2(js, output / js.name)
     for directory in DIRS:
-        shutil.copytree(ROOT / directory, output / directory)
+        shutil.copytree(ROOT / directory, output / directory,
+                        ignore=shutil.ignore_patterns("screenshots", "__pycache__") if directory == "docs" else None)
     for needed in REQUIRED:
         assert (output / needed).is_file(), f"Missing Android-embedded PWA resource: {needed}"
+    manifest = {"schema": 1, "files": {str(p.relative_to(output)): hashlib.sha256(p.read_bytes()).hexdigest()
+                for p in sorted(output.rglob("*")) if p.is_file()}}
+    (output / "snapshot-manifest.json").write_text(json.dumps(manifest, sort_keys=True, indent=2) + "\n")
     print(f"Packaged {len(list(output.rglob('*')))} files/dirs to {output}")
     return output
 
@@ -43,3 +49,4 @@ if __name__ == "__main__":
     parser.add_argument("--output", type=Path, default=ROOT / "android/src/main/assets/politicsfeed")
     args = parser.parse_args()
     package(args.output)
+

@@ -2,11 +2,21 @@ package cloud.kosch.politicsfeed;
 
 import android.Manifest;
 import android.app.Activity;
+import android.app.AlertDialog;
+import android.widget.Toast;
+import java.io.*;
+import java.net.*;
+import java.nio.charset.StandardCharsets;
+import android.util.AtomicFile;
 import android.content.ActivityNotFoundException;
 import android.content.Intent;
 import android.content.pm.ApplicationInfo;
 import android.content.pm.PackageManager;
 import android.graphics.Color;
+import android.graphics.Insets;
+import android.os.Build;
+import android.view.WindowInsets;
+import android.widget.FrameLayout;
 import android.net.Uri;
 import android.os.Bundle;
 import android.os.Message;
@@ -23,7 +33,7 @@ import androidx.webkit.WebViewClientCompat;
 
 /**
  * Offline PoliticsFeed PWA preview, packaged with source-attributed snapshot JSON.
- * No INTERNET, analytics, cross-app permissions or JS bridge. Approximate location
+ * Optional user-triggered HTTPS JSON sync, no analytics or JS bridge. Approximate location
  * is requested only after the user presses the in-app location button.
  * Links to governmental/press sources leave the app via Android's default browser.
  */
@@ -32,6 +42,8 @@ public final class MainActivity extends Activity {
     private static final String ASSET_ROOT = "/assets/politicsfeed/";
     private static final String HOME = "https://" + ASSET_HOST + ASSET_ROOT + "index.html";
     private WebView webView;
+    private boolean snapshotBusy;
+    private static final int IMPORT_SNAPSHOT = 18;
     private GeolocationPermissions.Callback pendingLocationCallback;
     private String pendingLocationOrigin;
     private static final int LOCATION_REQUEST = 17;
@@ -65,11 +77,27 @@ public final class MainActivity extends Activity {
 
         webView.setWebViewClient(new WebViewClientCompat() {
             @Override public WebResourceResponse shouldInterceptRequest(WebView view, WebResourceRequest request) {
-                return loader.shouldInterceptRequest(request.getUrl());
+                Uri uri=request.getUrl();
+                if (isPackagedAppUrl(uri) && (ASSET_ROOT + "data/news.json").equals(uri.getPath())) {
+                    File cached=new File(getFilesDir(), "news-snapshot.json");
+                    if (cached.exists()) try {
+                        return new WebResourceResponse("application/json", "UTF-8", new AtomicFile(cached).openRead());
+                    } catch (IOException ignored) { /* Use embedded snapshot. */ }
+                }
+                if (isPackagedAppUrl(uri)) return loader.shouldInterceptRequest(uri);
+                return new WebResourceResponse("text/plain", "UTF-8", new ByteArrayInputStream(new byte[0]));
             }
 
             @Override public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {
                 final Uri uri = request.getUrl();
+                if (isPackagedAppUrl(uri) && (ASSET_ROOT + "snapshot-import").equals(uri.getPath())) {
+                    if (request.hasGesture()) chooseSnapshot();
+                    return true;
+                }
+                if (isPackagedAppUrl(uri) && (ASSET_ROOT + "snapshot-sync").equals(uri.getPath())) {
+                    if (request.hasGesture()) confirmSync();
+                    return true;
+                }
                 if (isPackagedAppUrl(uri)) return false;
                 openExternal(uri);
                 return true;
@@ -111,9 +139,84 @@ public final class MainActivity extends Activity {
             }
         });
 
-        setContentView(webView);
+        // SDK 35+ enforces edge-to-edge on Android 15+. Keep the shared
+        // masthead and fixed tab dock outside system bars and display cutouts.
+        FrameLayout content = new FrameLayout(this);
+        content.setBackgroundColor(Color.rgb(0, 21, 34));
+        content.addView(webView, new FrameLayout.LayoutParams(
+            FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.MATCH_PARENT));
+        if (Build.VERSION.SDK_INT >= 35) {
+            content.setOnApplyWindowInsetsListener((root, insets) -> {
+                Insets safe = insets.getInsets(WindowInsets.Type.systemBars() | WindowInsets.Type.displayCutout());
+                root.setPadding(safe.left, safe.top, safe.right, safe.bottom);
+                return insets;
+            });
+        }
+        setContentView(content);
+        content.requestApplyInsets();
         if (savedInstanceState == null) webView.loadUrl(HOME);
         else webView.restoreState(savedInstanceState);
+    }
+
+    private void chooseSnapshot() {
+        Intent intent=new Intent(Intent.ACTION_OPEN_DOCUMENT).setType("application/json")
+            .addCategory(Intent.CATEGORY_OPENABLE);
+        try {startActivityForResult(intent, IMPORT_SNAPSHOT);}
+        catch(ActivityNotFoundException e){Toast.makeText(this,"Kein Dateiauswahldienst verfügbar",Toast.LENGTH_LONG).show();}
+    }
+
+    private void confirmSync() {
+        if (BuildConfig.SNAPSHOT_URL.isEmpty()) {
+            new AlertDialog.Builder(this).setTitle("Online-Abgleich noch nicht eingerichtet")
+                .setMessage("Für dieses private Repository ist kein öffentlicher Snapshot-Endpunkt konfiguriert. Du kannst einen aktuellen news.json-Snapshot als Datei importieren.")
+                .setPositiveButton("Datei auswählen",(d,w)->chooseSnapshot()).setNegativeButton("Abbrechen",null).show();
+            return;
+        }
+        new AlertDialog.Builder(this).setTitle("Nachrichten-Snapshot aktualisieren?")
+            .setMessage("Einmaliger HTTPS-Abruf von " + BuildConfig.SNAPSHOT_URL + ". Dabei erhält der Server deine IP-Adresse. Standort und Einstellungen werden nicht gesendet. Bei Fehlern bleibt der letzte Snapshot erhalten.")
+            .setPositiveButton("Jetzt abrufen",(d,w)->refreshSnapshot()).setNegativeButton("Abbrechen",null).show();
+    }
+
+    private byte[] readSnapshot(InputStream stream) throws IOException {
+        ByteArrayOutputStream out=new ByteArrayOutputStream();byte[] buffer=new byte[8192];int n;
+        while((n=stream.read(buffer))!=-1){if(out.size()+n>SnapshotValidator.MAX_BYTES)throw new IOException("Snapshot zu groß");out.write(buffer,0,n);}return out.toByteArray();
+    }
+
+    private void storeSnapshot(byte[] bytes) throws Exception {
+        SnapshotValidator.validate(bytes);
+        AtomicFile file=new AtomicFile(new File(getFilesDir(),"news-snapshot.json"));
+        FileOutputStream out=null;
+        try{out=file.startWrite();out.write(bytes);file.finishWrite(out);}
+        catch(IOException e){if(out!=null)file.failWrite(out);throw e;}
+    }
+
+    private void finishSnapshot(boolean success) {
+        runOnUiThread(()->{snapshotBusy=false;if(isFinishing()||isDestroyed())return;
+            Toast.makeText(this,success?"Nachrichten-Snapshot aktualisiert":"Abgleich fehlgeschlagen. Der bisherige Snapshot bleibt verfügbar.",Toast.LENGTH_LONG).show();
+            if(success&&webView!=null)webView.reload();});
+    }
+
+    private void refreshSnapshot() {
+        if(snapshotBusy)return;snapshotBusy=true;
+        new Thread(()->{boolean success=false;HttpURLConnection connection=null;
+            try{URL url=new URL(BuildConfig.SNAPSHOT_URL);
+                if(!"https".equals(url.getProtocol())||url.getUserInfo()!=null)throw new IOException("HTTPS erforderlich");
+                connection=(HttpURLConnection)url.openConnection();connection.setInstanceFollowRedirects(false);
+                connection.setConnectTimeout(12000);connection.setReadTimeout(15000);connection.setRequestProperty("Accept","application/json");
+                if(connection.getResponseCode()!=200)throw new IOException("Snapshot nicht verfügbar");
+                try(InputStream in=connection.getInputStream()){storeSnapshot(readSnapshot(in));}success=true;
+            }catch(Exception ignored){/* Preserve known-good cache. */}
+            finally{if(connection!=null)connection.disconnect();finishSnapshot(success);}
+        },"politicsfeed-snapshot").start();
+    }
+
+    @Override protected void onActivityResult(int requestCode,int resultCode,Intent data) {
+        super.onActivityResult(requestCode,resultCode,data);
+        if(requestCode!=IMPORT_SNAPSHOT||resultCode!=RESULT_OK||data==null||data.getData()==null||snapshotBusy)return;
+        final Uri uri=data.getData();snapshotBusy=true;
+        new Thread(()->{boolean success=false;try(InputStream in=getContentResolver().openInputStream(uri)){
+            if(in==null)throw new IOException("Keine Datei");storeSnapshot(readSnapshot(in));success=true;
+        }catch(Exception ignored){}finally{finishSnapshot(success);}},"politicsfeed-import").start();
     }
 
     private static boolean isPackagedAppUrl(Uri uri) {
@@ -163,3 +266,4 @@ public final class MainActivity extends Activity {
         super.onDestroy();
     }
 }
+

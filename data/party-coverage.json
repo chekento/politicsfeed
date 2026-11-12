@@ -3,12 +3,12 @@
   "version": "0.1.8-alpha",
   "catalog_checked_on": "2026-11-10",
   "countries_in_scope": 195,
-  "countries_with_candidate_entries": 5,
-  "countries_without_entries": 190,
-  "candidate_party_entries": 106,
+  "countries_with_candidate_entries": 6,
+  "countries_without_entries": 189,
+  "candidate_party_entries": 116,
   "reviewed_party_entries": 0,
   "fully_covered_countries": 0,
-  "sources_referenced": 5,
+  "sources_referenced": 6,
   "country_rows": [
     {
       "country": "AD",
@@ -232,11 +232,11 @@
     },
     {
       "country": "BR",
-      "candidate_records": 0,
+      "candidate_records": 10,
       "reviewed_records": 0,
       "party_total": null,
-      "coverage_status": "not_started",
-      "source_count": 0,
+      "coverage_status": "seeded_incomplete",
+      "source_count": 1,
       "review_due": 0,
       "note": "Country total unknown; political parties cannot be inferred from news headline counts"
     },

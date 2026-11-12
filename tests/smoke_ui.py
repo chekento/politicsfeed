@@ -5,6 +5,7 @@ Screenshots are CI artifacts; these are not concept art. Does not visit external
 from pathlib import Path
 import subprocess
 import time
+import os
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -15,9 +16,9 @@ process = subprocess.Popen(["python3","-m","http.server","8765","--bind","127.0.
 try:
     time.sleep(1.5)
     with sync_playwright() as p:
-        browser = p.chromium.launch(headless=True)
+        browser = p.chromium.launch(headless=True, **({"executable_path":os.environ["CHROMIUM_PATH"]} if os.environ.get("CHROMIUM_PATH") else {}))
         errors=[]
-        for device, size in [("desktop",{"width":1440,"height":900}),("phone",{"width":390,"height":844})]:
+        for device, size in [("desktop",{"width":1440,"height":900}),("tablet",{"width":834,"height":1112}),("phone",{"width":390,"height":844})]:
             page=browser.new_page(viewport=size,device_scale_factor=1)
             page.on("pageerror",lambda exc: errors.append(str(exc)))
             page.goto("http://127.0.0.1:8765",wait_until="networkidle",timeout=30000)
@@ -35,8 +36,6 @@ try:
                 assert bounds["y"] >= 700 and bounds["y"] + bounds["height"] <= 845,"Dock must be anchored to viewport bottom: "+str(bounds)
                 for tab in ["dashboard","news","world","governments","settings"]:
                     assert sidebar.locator('button[data-view="'+tab+'"]').is_visible(),"Mobile dock tab missing: "+tab
-            if device=="phone":
-                page.locator("#menu").click()
             page.locator('button[data-view="news"]').click()
             page.locator(".articles").wait_for(timeout=15000)
             assert page.locator(".chart-card").count() >= 2,"No actual data charts"
@@ -79,12 +78,14 @@ try:
             assert page.evaluate("localStorage.getItem('politicsfeed-v0.1-local-settings')") is None,"Ranking settings must not persist without opt-in"
             page.screenshot(path=str(OUT/(device+"-priority.png")),full_page=True)
             def go(name):
-                if device=="phone":
-                    page.locator("#menu").click()
-                page.locator('button[data-view="'+name+'"]').click()
+                if name in ["dashboard","news","world","governments","settings"]:
+                    page.locator('.sidebar button[data-view="'+name+'"]').click()
+                else:
+                    page.locator('.section-nav button[data-destination="'+name+'"]').click()
                 page.wait_for_timeout(350)
             go("dashboard")
-            assert page.locator(".dash-card").count()==6,"No interactive political dashboard summary"
+            page.locator(".dashboard-configuration > summary").click()
+            assert page.locator(".dash-card").count()==4,"No interactive political dashboard summary"
             assert page.locator(".location-card").count()==1
             assert "freigabe" in page.locator(".location-card").inner_text().lower()
             assert page.locator("#civic-art").get_attribute("src").endswith("header-world.svg")
@@ -112,8 +113,8 @@ try:
             go("governments")
             assert page.locator('select[aria-label="Regierungsland auswählen"]').count()==1
             assert "Bundeskabinett" in page.locator("#view").inner_text(),"German official institutional source missing"
-            assert "24 von 195 Staaten" in page.locator("#view").inner_text()
-            assert page.locator(".gov-country-chip").count()==24,"Expected 24 explicit official-source country shortcuts"
+            assert "26 von 195 Staaten" in page.locator("#view").inner_text()
+            assert page.locator(".gov-country-chip").count()==26,"Expected 26 explicit official-source country shortcuts"
             assert page.locator(".gov-event-grid .gov-event-card").count()==5,"Five dated government notices missing"
             assert page.locator(".gov-timeline").count()==1,"Provenance timeline missing"
             assert "sekundäre Recherchehilfe" in page.locator(".gov-timeline").inner_text()
@@ -142,12 +143,6 @@ try:
             page.locator('select[aria-label="Land auswählen"]').select_option("DE")
             assert page.locator(".news-history-unavailable").count()==0
             assert page.locator(".news-history-graph").count()==1,"Existing observed German RSS history should be shown"
-            go("germany")
-            page.locator(".geo-map").wait_for(timeout=12000)
-            assert page.locator(".geo-mention-legend .legend-item").count()==4,"Missing headline mention legend"
-            assert page.locator(".signals-panel").count()==1,"Missing geo citation signals"
-            assert page.locator(".geo-region.low,.geo-region.mid,.geo-region.high").count()>=1,"No title-mention shading found"
-            page.screenshot(path=str(OUT/(device+"-germany.png")),full_page=True)
             go("elections")
             assert "KEINE AMTLICHEN" in page.locator("#view").inner_text()
             assert page.locator(".chart-card").count()>=2
@@ -242,7 +237,7 @@ try:
             page.get_by_role("button",name="Region übernehmen").click()
             assert page.locator("#civic-art").get_attribute("src").endswith("header-us.svg")
             assert "New York" in page.locator(".location-feedback").first.inner_text()
-            page.locator(".switch input[type=checkbox]").check()
+            page.get_by_label("Ich stimme ausdrücklich dem lokalen Speichern meiner Auswahl zu.").check()
             assert page.evaluate("JSON.parse(localStorage.getItem('politicsfeed-v0.1-local-settings')).priorityMode")=="personal"
             assert len(page.evaluate("JSON.parse(localStorage.getItem('politicsfeed-v0.1-local-settings')).youtubeShortcuts"))==4,"Explicit consent must save user-owned shortcuts"
             page.reload(wait_until="networkidle")
@@ -258,6 +253,8 @@ try:
             go("dashboard")
             page.context.grant_permissions(["geolocation"],origin="http://127.0.0.1:8765")
             page.context.set_geolocation({"latitude":48.8566,"longitude":2.3522,"accuracy":5000})
+            if not page.locator(".dashboard-configuration").evaluate("el=>el.open"):
+                page.locator(".dashboard-configuration > summary").click()
             page.get_by_role("button",name="Land einmalig per Standortfreigabe bestimmen").click()
             page.locator('.topbar[data-civic-country="FR"]').wait_for(timeout=14000)
             assert page.evaluate("localStorage.getItem('politicsfeed-v0.1-local-settings')") is None,"Geolocation without opt-in must not persist"
@@ -268,7 +265,7 @@ try:
                 page.get_by_role("button",name="Region übernehmen").click()
                 assert page.locator("#civic-art").get_attribute("src").endswith("header-world.svg")
                 showcase=[("dashboard","01-dashboard"),("news","02-newsroom"),("world","03-world-atlas"),
-                          ("germany","04-germany"),("elections","05-elections"),("governments","06-governments"),
+                          ("elections","05-elections"),("governments","06-governments"),
                           ("parties","07-parties"),("sources","08-sources"),("settings","09-settings")]
                 for route,name in showcase:
                     go(route)
@@ -285,3 +282,4 @@ try:
 finally:
     process.terminate()
     process.wait(timeout=5)
+

@@ -10,8 +10,18 @@ android {
         applicationId 'cloud.kosch.politicsfeed'
         minSdk 26
         targetSdk 35
-        versionCode 15
-        versionName '0.1.15-alpha'
+        versionCode 16
+        versionName '0.1.16-alpha'
+    }
+
+    buildFeatures { buildConfig true }
+    defaultConfig {
+        // Supply only a deployed public HTTPS metadata endpoint. Empty keeps private builds offline.
+        def snapshotUrl = providers.gradleProperty('politicsfeedSnapshotUrl').getOrElse('')
+        if (snapshotUrl && !(snapshotUrl ==~ /https:\/\/[A-Za-z0-9.-]+(?::443)?\/[^\s"\\]*/)) {
+            throw new GradleException('politicsfeedSnapshotUrl must be a credential-free HTTPS URL')
+        }
+        buildConfigField 'String', 'SNAPSHOT_URL', '"' + snapshotUrl + '"'
     }
 
     buildTypes {
@@ -34,4 +44,7 @@ android {
 
 dependencies {
     implementation 'androidx.webkit:webkit:1.12.1'
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.json:json:20240303'
 }
+

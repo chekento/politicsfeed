@@ -1,3 +1,7 @@
+# 2026-11-12 implementation increment
+
+See [current work and open tasks](DESIGN-IMPLEMENTATION.md) and [PR #32](https://github.com/chekento/politicsfeed/pull/32). Regional scope is user-selected; no example path is a default or extra navigation item. Full screenshot parity and global evidence coverage remain open.
+
 # PoliticsFeed roadmap
 
 ## 0.1.0-alpha — foundation
@@ -49,3 +53,4 @@ Legal clearance, accessibility, reproducible build, monitoring without unnecessa
 
 ### Non-goals for 0.1
 No real-time election results or vote estimates, no full article scraping, no political profile inference, no automated campaigning, no generative AI text output, no asserted legal certification.
+

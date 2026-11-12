@@ -271,6 +271,28 @@
       "source_checked_on": "2026-11-11",
       "source_kind": "official_institutional_overview",
       "scope_note": "Amtliche US-Cabinet-Übersicht; keine geprüften Einzelpersonen oder laufende Updates importiert."
+    },
+    {
+      "id": "gov-br-executive-overview",
+      "country_iso2": "BR",
+      "original_name": "Presidência da República",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.gov.br/pt-br/orgaos/presidencia-da-republica",
+      "source_checked_on": "2026-11-12",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher institutioneller Quelleneinstieg. Kein vollständiges Kabinett; aktuelle Personenbesetzungen werden daraus nicht automatisch abgeleitet."
+    },
+    {
+      "id": "gov-za-executive-overview",
+      "country_iso2": "ZA",
+      "original_name": "Government of South Africa",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.gov.za/about-government/government-system",
+      "source_checked_on": "2026-11-12",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher institutioneller Quelleneinstieg. Kein vollständiges Kabinett; aktuelle Personenbesetzungen werden daraus nicht automatisch abgeleitet."
     }
   ],
   "last_review_at": "2026-11-11",
