@@ -3,9 +3,258 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **646**
+Anzahl dokumentierter Commits: **666**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-13T21:57:19+01:00 · `745d0b49154a`
+
+**Commit:** Merge pull request #37 from chekento/release/0.1.21-election-archive
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/745d0b49154a41fdb58f72bce3933ada6389a014)
+
+_Keine Dateiliste im Git-Log._
+
+## 2026-11-13T20:52:14Z · `2b8c6a2124f6`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/2b8c6a2124f61d0fe51d83f4534a18574bb7f19f)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news-history.json` |
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-13T21:51:17+01:00 · `e9fb6b3c2c99`
+
+**Commit:** Show official vote shares to two decimals and guard near-five rounding
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/e9fb6b3c2c9950034643a418e098e510ae93e7ae)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `app.js` |
+| M | `docs/ELECTION-ARCHIVE.md` |
+| M | `election-ui.js` |
+| M | `elections.js` |
+| M | `tests/election_ui.py` |
+| M | `tests/test_elections.cjs` |
+
+## 2026-11-13T20:44:35Z · `cbe7b7184563`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/cbe7b7184563c4d0d7fe51cd46d01ef814f71f64)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news-history.json` |
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-13T21:43:34+01:00 · `4d176a3b49ea`
+
+**Commit:** Capture focused election and regional atlas review images
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/4d176a3b49eaddc44b6634e65f3bed3a10d32cc5)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `.github/workflows/visual.yml` |
+| M | `tests/election_ui.py` |
+
+## 2026-11-13T20:43:21Z · `4d1667f151fd`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/4d1667f151fd02711a5ceadab9b1b092a07360cf)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news-history.json` |
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-13T21:42:23+01:00 · `f2ffe1c28f09`
+
+**Commit:** Keep election controls open reliably across region and search updates
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/f2ffe1c28f09510cc2f8d790a6bfdad9ef4aa846)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `.github/workflows/visual.yml` |
+| M | `election-ui.js` |
+| M | `tests/election_ui.py` |
+
+## 2026-11-13T20:40:55Z · `1b977ecdb577`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/1b977ecdb577da9373a5ed368f28b20319f26184)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news-history.json` |
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-13T21:40:00+01:00 · `16233c7fb139`
+
+**Commit:** Show election data sooner on phones with compact archive controls
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/16233c7fb1397f949859a13dda0c4e5227406719)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `design.css` |
+| M | `election-ui.js` |
+| M | `tests/election_ui.py` |
+
+## 2026-11-13T20:36:17Z · `1c3a83d14ec9`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/1c3a83d14ec99dda4b484daad805a819ea1640f1)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news-history.json` |
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-13T21:35:23+01:00 · `597f42518e96`
+
+**Commit:** Verify both atlas maps explicitly and clarify first-vote map labels
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/597f42518e96a7e585f2bafe46366a22e6c8287d)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `.github/workflows/visual.yml` |
+| M | `app.js` |
+| M | `election-ui.js` |
+| M | `elections.js` |
+| M | `tests/smoke_ui.py` |
+
+## 2026-11-13T20:32:24Z · `8bd56e034031`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/8bd56e034031bb420ea5a298ef81fe79a6a08d8a)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news-history.json` |
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-13T21:31:28+01:00 · `c4d329d91785`
+
+**Commit:** Complete 0.1.21 candidate documentation and reconcile current RSS main
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/c4d329d91785270ad86e6cee4c3511b303615080)
+
+_Keine Dateiliste im Git-Log._
+
+## 2026-11-13T20:28:16Z · `b51f2e48ab1f`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/b51f2e48ab1f44e6930a3a69f734f3cf95778c69)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news-history.json` |
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-13T21:27:16+01:00 · `9837633a2737`
+
+**Commit:** feat: interactive election archive, regional atlas and 0.1.21 candidate
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/9837633a2737167ae0a3120b0d2f51589abf1a7a)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `.github/workflows/android-debug.yml` |
+| M | `.github/workflows/ci.yml` |
+| M | `.github/workflows/visual.yml` |
+| M | `android/build.gradle` |
+| M | `app.js` |
+| M | `design.css` |
+| M | `design.js` |
+| A | `election-ui.js` |
+| M | `elections.js` |
+| M | `index.html` |
+| M | `maps.js` |
+| M | `scripts/election_import.py` |
+| M | `scripts/package_android_assets.py` |
+| M | `scripts/release_manifest.py` |
+| A | `tests/election_ui.py` |
+| M | `tests/smoke_ui.py` |
+| A | `tests/test_election_import.py` |
+| A | `tests/test_elections.cjs` |
+
+## 2026-11-13T20:19:28Z · `963267093d47`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/963267093d4706f39fac5a767782e26dca68f5e4)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news-history.json` |
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-13T21:18:57+01:00 · `875ae55fa4b1`
+
+**Commit:** feat(elections): import final 2025 official results for 316 voting areas
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/875ae55fa4b10a517e650eba1b53fe6f5efdb98e)
+
+| Änderung | Pfad |
+|:--|:--|
+| A | `data/elections/btw2025.json` |
+| A | `elections.js` |
+| A | `scripts/election_import.py` |
+
+## 2026-11-13T21:18:57+01:00 · `19c91e38f12a`
+
+**Commit:** feat(elections): import final 2025 official results for 316 voting areas
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/19c91e38f12a33980b2ea15001fc55e1393cc265)
+
+| Änderung | Pfad |
+|:--|:--|
+| A | `data/elections/btw2025.json` |
+| A | `elections.js` |
+| A | `scripts/election_import.py` |
+
+## 2026-11-13T16:11:53Z · `f8a2bbcd101d`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/f8a2bbcd101d1bf578227440f199b1a1858ec78a)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news-history.json` |
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-13T14:06:52Z · `e9bc8fd4a26f`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/e9bc8fd4a26fa85fee2b073ce01009770c857d30)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-13T14:06:38Z · `d34c6c1d8863`
 
