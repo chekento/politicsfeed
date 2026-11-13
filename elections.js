@@ -37,7 +37,7 @@
  function mapValues(data,vote="second",metric="leader"){
   return Object.fromEntries(areas(data,"DE").map(a=>{const lead=results(a,vote).find(p=>p.share!==null),value=metric==="turnout"?turnout(a):lead?.share;
    const color=metric==="turnout"?(value===null?"#204453":value>=85?"#33edbb":value>=80?"#18af9a":value>=75?"#368281":"#486071"):lead?.color||"#204453";
-   return [a.id,{color,label:metric==="turnout"?"Wahlbeteiligung: "+formatPercent(value):"Stimmenstärkste Liste: "+(lead?.name||"unbekannt")+" · "+formatPercent(value)}];
+   return [a.id,{color,label:metric==="turnout"?"Wahlbeteiligung: "+formatPercent(value):(vote==="first"?"Stimmenstärkster Wahlvorschlag: ":"Stimmenstärkste Liste: ")+(lead?.name||"unbekannt")+" · "+formatPercent(value)}];
   }));
  }
  function formatPercent(value){return value===null||!Number.isFinite(value)?"–":value.toLocaleString("de-DE",{minimumFractionDigits:1,maximumFractionDigits:1})+" %";}
