@@ -16,12 +16,18 @@
   const coverage=[...new Set(enabled.map(r=>r.source.country).filter(c=>countries.includes(c)))].sort();
   return {rows,counts,total:sources.length,enabled:enabled.length,checked:checked.length,success:checked.length?100*counts.ok/checked.length:null,coverage,articles:articles.length};
  }
+ function observedWindow(data,limit){
+  const rows=Object.entries(data?.days||{}).filter(([day])=>/^\d{4}-\d{2}-\d{2}$/.test(day)&&Number.isFinite(Date.parse(day+'T00:00:00Z'))).sort(([a],[b])=>a.localeCompare(b));
+  if(!rows.length)return [];
+  const end=Date.parse(rows.at(-1)[0]+'T00:00:00Z'),cutoff=end-(Math.max(1,limit)-1)*86400000;
+  return rows.filter(([day])=>Date.parse(day+'T00:00:00Z')>=cutoff);
+ }
  function history(data,limit=7){
-  return Object.entries(data?.days||{}).filter(([day])=>/^\d{4}-\d{2}-\d{2}$/.test(day)).sort(([a],[b])=>a.localeCompare(b)).slice(-limit)
+  return observedWindow(data,limit)
    .map(([day,row])=>({day,count:n(row.observed_new_titles),official:n(row.official_titles),media:n(row.media_titles)}));
  }
  function healthDays(data,id,limit=7){
-  return Object.entries(data?.days||{}).sort(([a],[b])=>a.localeCompare(b)).slice(-limit).map(([day,row])=>{
+  return observedWindow(data,limit).map(([day,row])=>{
    const record=row.sources?.[id];if(!record)return {day,success:null,checks:0};
    const ok=n(record.ok),checks=ok+n(record.failed)+n(record.blocked)+n(record.rate_limited)+n(record.invalid);
    return {day,success:checks?100*ok/checks:null,checks};

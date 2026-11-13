@@ -13,3 +13,5 @@ assert.equal(api.history(history,1)[0].count,3);
 const health={days:{'2026-11-10':{sources:{a:{ok:2,failed:1,blocked:1,rate_limited:0,invalid:0,disabled:9}}},'2026-11-11':{sources:{}}}};
 assert.deepEqual(api.healthDays(health,'a'),[{day:'2026-11-10',checks:4,success:50},{day:'2026-11-11',checks:0,success:null}]);
 console.log('Source analysis: observed denominator, unknown states, country coverage and real-day history passed.');
+
+assert.deepEqual(api.history({days:{'2026-01-01':{observed_new_titles:10},'2026-11-13':{observed_new_titles:2}}},7).map(r=>r.day),['2026-11-13'],'7 days means calendar days anchored to the latest observation');

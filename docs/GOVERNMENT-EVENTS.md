@@ -1,7 +1,7 @@
-# PoliticsFeed – amtlich belegte Regierungswechsel / Chronik (v0.1.14-alpha)
+# PoliticsFeed – amtlich belegte Regierungswechsel / Chronik (v0.1.20-alpha)
 
 ## Worum es sich handelt
-Fünf handkuratierte **historische bzw. datierte amtliche Regierungsmitteilungen**, kein vollständiges nationales Kabinettsarchiv, kein Newsfeed und keine Aussage darüber, dass in anderen Ländern keine Regierungswechsel stattfanden. Die Nachrichten-RSS-Zeitreihe und diese datierten amtlichen Belege sind bewusst unterschiedliche Datenarten.
+Sieben handkuratierte **historische bzw. datierte amtliche Regierungsmitteilungen**, kein vollständiges nationales Kabinettsarchiv, kein Newsfeed und keine Aussage darüber, dass in anderen Ländern keine Regierungswechsel stattfanden. Die Nachrichten-RSS-Zeitreihe und diese datierten amtlichen Belege sind bewusst unterschiedliche Datenarten.
 
 ## Dokumentierte Pilotereignisse
 
@@ -13,7 +13,7 @@ Fünf handkuratierte **historische bzw. datierte amtliche Regierungsmitteilungen
 | 11.09.2026 | Norwegen (NO) | Offizielle Mitteilung über Regierungsumbildung und Personalwechsel | [regjeringen.no](https://www.regjeringen.no/en/whats-new/changes-in-the-government/id3172378/) |
 | 17.09.2026 | Japan (JP) | Startdatum der auf der offiziellen Liste als Kabinettsumbildung dokumentierten Regierung, Listenstand 02.11.2026 | [Prime Minister's Office](https://japan.kantei.go.jp/105/meibo/daijin/index.html) |
 
-**Achtung:** Das Ereignisdatum `effective_on` wird nur gesetzt, wenn eine amtliche Seite das Datum ausdrücklich trägt. Ein amtlich datierter Wechsel ist kein Beleg dafür, dass die damaligen Ministerinnen und Minister heute noch im Amt sind. Das Datum der Quellenprüfung (`source_checked_on`, hier 11.11.2026) ist ein anderes Feld.
+**Achtung:** Das Ereignisdatum `effective_on` wird nur gesetzt, wenn eine amtliche Seite das Datum ausdrücklich trägt. Ein amtlich datierter Wechsel ist kein Beleg dafür, dass die damaligen Ministerinnen und Minister heute noch im Amt sind. Das Datum der Quellenprüfung (`source_checked_on`, 11.–13.11.2026) ist ein anderes Feld.
 
 ## Datensatz- und Prüfregeln
 - `data/government-events.json`: Schema 1, 195 Staaten Zielhorizont, Liste `events`, letzter manueller Review. Je Ereignis: stabile ID, ISO-2-Code, `institution_id` mit prüfbar vorhandenem nationalem `data/governments.json`-Datensatz, Ereignistyp, `effective_on`, amtliche Originalüberschrift, HTTPS-Originalbeleg, `source_kind: official_government_notice`, `source_checked_on` und erklärende `scope_note`.
