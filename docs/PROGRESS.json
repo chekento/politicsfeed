@@ -1,0 +1,75 @@
+{
+  "version": "0.1.22-alpha",
+  "status": "candidate",
+  "method": "Weighted engineering estimates for the full requested scope; not test coverage, data completeness or measured work hours.",
+  "weighted_estimate": 45.0,
+  "design_reference_estimate": 68,
+  "targets": [
+    {
+      "target": "Nachrichten und weltweite Quellen",
+      "weight": 20,
+      "estimate": 30,
+      "remaining": "52 Katalogeinträge; nationale Quellenabdeckung noch sehr begrenzt."
+    },
+    {
+      "target": "Interaktive Karten",
+      "weight": 15,
+      "estimate": 50,
+      "remaining": "Welt-/Bundesländerkarte, Länderbrief, neue Wahlvorschlagskarte und sortierbare Landeswerte. Präzise Kreis-/Gemeindelayer fehlen."
+    },
+    {
+      "target": "Deutschland bis zur Kommune",
+      "weight": 12,
+      "estimate": 15,
+      "remaining": "Alle 16 Länder auswählbar; ein Kreis und eine Gemeinde im Pilotregister. Kein flächendeckendes kommunales Register."
+    },
+    {
+      "target": "Weltweites Wahlzentrum",
+      "weight": 12,
+      "estimate": 35,
+      "remaining": "Eine amtliche Wahl mit 316 Gebieten, beiden Stimmenarten und Vergleichen. Weitere Länder, Wahlen, Kalender, Sitze und Live-Ergebnisse fehlen."
+    },
+    {
+      "target": "Parteien und Regierungsverzeichnisse",
+      "weight": 10,
+      "estimate": 35,
+      "remaining": "Suchbare Quellen-/Namensregister. Weltweite aktuelle Parteienstatus und vollständige Kabinette fehlen."
+    },
+    {
+      "target": "Responsive App und Bedienung",
+      "weight": 8,
+      "estimate": 83,
+      "remaining": "Web/Android-Oberfläche und neue Hellmoduskorrekturen; aktueller Endgerätetest und vollständiger Zugänglichkeitsaudit offen."
+    },
+    {
+      "target": "Diagramme und Datenauswertung",
+      "weight": 6,
+      "estimate": 88,
+      "remaining": "Reale RSS-/Wahlwerte, Quellenhistorie und neue Landesvergleiche; weitere politische Zeitreihen fehlen."
+    },
+    {
+      "target": "Betrieb und Quellenfreigaben",
+      "weight": 8,
+      "estimate": 25,
+      "remaining": "Technische Datenschutzgrundlage vorhanden; Produktionsbetrieb und vollständige betreiber-/quellenbezogene Freigaben fehlen."
+    },
+    {
+      "target": "Qualitätssicherung",
+      "weight": 4,
+      "estimate": 85,
+      "remaining": "Unit-, Paket-, Browser- und Kontrastprüfungen; vollständige Hardware-/Screenreader-/Performanceabnahme offen."
+    },
+    {
+      "target": "Versionierung und Veröffentlichung",
+      "weight": 2,
+      "estimate": 97,
+      "remaining": "Nachvollziehbare Commits, Releases, Signaturkontinuität und Prüfsummen. Dauerhafte Produktionssignierung offen."
+    },
+    {
+      "target": "Einstellungen und persönlicher Fokus",
+      "weight": 3,
+      "estimate": 93,
+      "remaining": "Freiwilliger Standort, Themen, Quellenmanager, Import/Export, Darstellung. Eigene RSS-Abos bleiben Ausbauziel."
+    }
+  ]
+}

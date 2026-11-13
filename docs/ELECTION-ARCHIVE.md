@@ -47,3 +47,9 @@ python -m unittest tests/test_election_import.py
 Im **Atlas** zählen die deutschen Flächenfarben ausschließlich wörtliche Bundesland-Nennungen in RSS-Titeln. Im **Wahlarchiv** kommen die Flächenfarben aus amtlichen Wahlergebnissen. Legenden und Quellenbeschriftungen unterscheiden beide Modi. Die Natural-Earth-Flächen sind generalisiert und keine amtlich exakten Wahlkreisgeometrien.
 
 Noch offen: weitere deutsche und internationale Wahlen, kommunale Wahlergebnisse, Kalender, Sitze/Wahlrechtsmodell, Umfragen, lizenzierte Prognosen und Live-Auszählung. Die vollständige Abdeckung dieser einen Wahl ist keine vollständige weltweite Wahlabdeckung.
+
+## Erweiterung 0.1.22
+
+**Anteil eines Wahlvorschlags** färbt die Landeskarte nach den tatsächlichen Landesanteilen des gewählten Namens. Die festen Klassen sind unter 5 %, 5–unter 15 %, 15–unter 30 % und ab 30 %. Grau bezeichnet einen fehlenden Stimmenwert, keinen Stimmenanteil von null. Die geöffnete Landesliste lässt sich nach Name, Anteil oder Beteiligung sortieren und nennt absolute Stimmen.
+
+Positive Anteile unter 0,01 % erhalten die Anzeige `<0,01 %`; echte Nullen und unbekannte Werte bleiben unterscheidbar.

@@ -36,6 +36,7 @@ on:
       - "election-ui.js"
       - "data/elections/**"
       - "tests/election_ui.py"
+      - "tests/theme_ui.py"
       - "regions.js"
       - "config/regions.json"
       - "data/geo/**"
@@ -77,6 +78,7 @@ on:
       - "election-ui.js"
       - "data/elections/**"
       - "tests/election_ui.py"
+      - "tests/theme_ui.py"
       - "regions.js"
       - "config/regions.json"
       - "data/geo/**"
@@ -100,6 +102,16 @@ jobs:
           python -m playwright install --with-deps chromium
       - name: Reference views at Desktop Tablet Phone
         run: python tests/design_ui.py
+      - name: Light-mode contrast and system theme behavior
+        run: python tests/theme_ui.py
+      - name: Upload focused theme review captures
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: politicsfeed-theme-views
+          path: artifacts/visual/theme-*.png
+          if-no-files-found: warn
+          retention-days: 30
       - name: Official result archive and atlas interactions at three widths
         if: always()
         run: python tests/election_ui.py

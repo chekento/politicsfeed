@@ -1,3 +1,11 @@
+# Current 0.1.22 candidate
+
+Detailed current estimates, exact coverage counts and acceptance checklist: [PROGRESS.md](PROGRESS.md). Light-mode contrast and selected voting-group state maps are implemented; candidate/main acceptance and APK verification are pending.
+
+The entries below describe previous source snapshots.
+
+---
+
 # Current 0.1.21 candidate
 
 The official 2025 Bundestag archive and linked atlas are implemented; browser/Android validation and publication are in progress. Current scoped completion, counted data coverage and estimates: [PROGRESS.md](PROGRESS.md). Source/method: [ELECTION-ARCHIVE.md](ELECTION-ARCHIVE.md).

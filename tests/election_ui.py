@@ -35,6 +35,24 @@ try:
    assert page.evaluate('document.documentElement.scrollWidth')<=width+2
    page.screenshot(path=str(OUT/f'election-{device}-results.png'),animations='disabled',full_page=True)
    if device=='phone':page.screenshot(path=str(OUT/'election-phone-first-screen.png'),animations='disabled')
+   page.get_by_label('Darstellung der Wahlkarte',exact=True).select_option('party')
+   page.get_by_label('Wahlvorschlag für Landesvergleich',exact=True).select_option('SSW')
+   page.locator('.election-region[data-id="DE-SH"]').filter(has=page.locator('title').filter(has_text='SSW')).wait_for()
+   sh=next(a for a in data['areas'] if a['id']=='DE-SH')
+   ssw=next(p for p in sh['groups'] if p['name']=='SSW')
+   expected_share=f"{ssw['votes'][1]/sh['valid'][1]*100:.2f}".replace('.',',')+' %'
+   assert expected_share in page.locator('.election-region[data-id="DE-SH"]').get_attribute('aria-label')
+   assert 'kein Stimmenwert' in page.locator('.election-region[data-id="DE-BY"]').get_attribute('aria-label')
+   page.locator('.election-state-list>summary').click()
+   assert page.locator('.election-state-button').count()==16
+   assert page.locator('.election-state-button').first.get_attribute('data-state')=='DE-SH'
+   page.get_by_label('Landesvergleich sortieren',exact=True).select_option('name')
+   assert page.locator('.election-state-button').first.get_attribute('data-state')=='DE-BW'
+   page.get_by_label('Landesvergleich sortieren',exact=True).select_option('turnout')
+   highest=max((a for a in data['areas'] if a['level']=='state'),key=lambda a:a['voters'][0]/a['eligible'][0])
+   assert page.locator('.election-state-button').first.get_attribute('data-state')==highest['id']
+   page.locator('.election-map-panel').screenshot(path=str(OUT/f'election-{device}-party-map.png'),animations='disabled')
+   page.get_by_label('Darstellung der Wahlkarte',exact=True).select_option('leader')
    page.get_by_label('Vorperiode vergleichen',exact=True).uncheck()
    assert page.locator('.election-track.previous').count()==0
    page.get_by_label('Vorperiode vergleichen',exact=True).check()

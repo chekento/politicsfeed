@@ -88,3 +88,28 @@ body{background:radial-gradient(ellipse at 65% 0,#063b5366,transparent 46%),#001
 .election-area-controls{border:1px solid #2c5969;border-radius:12px;padding:12px 14px;margin:12px 0}.election-area-controls>summary{cursor:pointer;font-size:12px;color:var(--accent);line-height:1.5}.election-area-controls[open]>.election-controls{margin-top:15px}
 .election-country-filter{margin:10px 0 14px}.election-country-filter>summary{cursor:pointer;font-size:12px;line-height:1.6;color:var(--muted)}.election-country-filter .election-catalog{margin:12px 0}
 @media(max-width:600px){.election-result-header{margin:10px 0 12px;padding:11px 12px;position:relative}.election-result-header h2{font-size:20px;margin:4px 0 8px}.election-result-header .eyebrow{font-size:8px}.election-result-header>.note{font-size:9px;margin-top:7px}.election-status{font-size:9px;padding:3px 8px}.election-metrics>.stat{min-height:78px!important;padding:10px!important}.election-metrics .num{font-size:24px;margin:6px 0}.election-metrics .micro{font-size:9px;line-height:1.3}.election-modes{gap:8px}.election-modes .pill-row{gap:5px}.election-modes .pill{padding:6px 10px}.election-compare{font-size:10px;gap:5px}.election-area-controls{padding:10px 12px}.election-country-filter>summary{font-size:11px}.election-grid h2{margin-bottom:8px}.election-grid .note{margin:6px 0}}
+
+/* Readable light surfaces, including controls and cards that retain dark defaults. */
+:root[data-theme=light]{--accent:#006653}
+:root[data-theme=light] .topbar-title strong{color:#f1f6fb}
+:root[data-theme=light] .topbar-title strong span{color:#00e6b6}
+:root[data-theme=light] .field,:root[data-theme=light] .search-field,:root[data-theme=light] textarea,:root[data-theme=light] select{color:#072a3c;background:#fff;border-color:#547d8c;color-scheme:light}
+:root[data-theme=light] input::placeholder,:root[data-theme=light] textarea::placeholder{color:#365d6c;opacity:1}
+:root[data-theme=light] option{color:#072a3c;background:#fff}
+:root[data-theme=light] .stat{background:#f4fbfd}
+:root[data-theme=light] .stat .num{color:#072a3c}
+:root[data-theme=light] .stat .label,:root[data-theme=light] .stat .micro{color:#365d6c}
+:root[data-theme=light] .dash-card{background:#f4fbfd;color:#072a3c}
+:root[data-theme=light] .dash-card-value,:root[data-theme=light] .dash-card-label{color:#072a3c}
+:root[data-theme=light] .dash-card-detail{color:#365d6c}
+:root[data-theme=light] .btn.outline{background:#e0eef3;color:#072a3c;border-color:#547d8c}
+:root[data-theme=light] .btn.outline:hover{background:#d0e9ec}
+:root[data-theme=light] .btn.primary,:root[data-theme=light] .pill.selected{background:#006653;color:#fff;border-color:#006653}
+:root[data-theme=light] .geo-card{background:#f4fbfd}
+:root[data-theme=light] .geo-heading{color:#072a3c}
+:root[data-theme=light] .geo-info{color:#365d6c}
+:root[data-theme=light] .geo-footer{color:#b3c7d4}
+:root[data-theme=light] .election-area-controls>summary,:root[data-theme=light] .election-state-list>summary,:root[data-theme=light] .election-more>summary{color:#006653}
+.election-map-options{display:grid;gap:12px;margin-bottom:12px}.election-state-sort{margin:12px 0}.election-state-name{min-width:0}.election-state-value{text-align:right;white-space:nowrap}.election-state-missing{color:var(--muted)}
+.election-party-summary{padding:11px 12px;border:1px solid #3a6b75;border-radius:10px;margin:12px 0;font-size:12px;line-height:1.6;background:#123d4c66}
+:root[data-theme=light] .election-party-summary{background:#e4f2f4;color:#072a3c}
