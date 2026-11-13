@@ -2038,7 +2038,7 @@
         "316ea5910dd84f0d7d777176",
         "2f7011ef46d59bdf6438800a"
       ],
-      "collector_runs": 12,
+      "collector_runs": 13,
       "media_titles": 296,
       "new_titles_by_country": {
         "DE": 308,
@@ -2090,5 +2090,5 @@
   "notice": "Counts distinct new RSS URL hashes FIRST OBSERVED BY THIS COLLECTOR on each UTC date, not real-world event dates, election results, topic popularity, readers or total news output. Reappearing links after dedup window may be re-counted. Older days have aggregates but no individual URL hashes. Incomplete global RSS coverage.",
   "observed_unique_title_count_in_retained_period": 1881,
   "schema": 1,
-  "updated_at": "2026-11-13T20:36:15.447713Z"
+  "updated_at": "2026-11-13T20:40:52.961546Z"
 }
