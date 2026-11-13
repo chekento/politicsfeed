@@ -69,4 +69,12 @@ Final release checklist: **10/10 complete for this alpha**, distinct from the pr
 
 Government directory and source analysis substantially redesigned toward the corresponding reference images. New combined filters, per-country chronology and genuine view-history navigation. Four new national primary-source entries and two dated official notices. Seven notices are not a complete world chronology. Existing lack of current cabinet/office-holder records and worldwide parties/elections remains open.
 
-GUI estimate moves from 55% to 60% for the full ten-view target; this is a planning estimate. Responsive/function estimates stay unchanged until hardware verification. Local 15 JS suites, 50 Python tests and packaging pass; browser/Android candidate results recorded after CI.
+GUI estimate moves from 55% to 60% for the full ten-view target; this is a planning estimate. Responsive/function estimates stay unchanged until hardware verification. Local 15 JS suites, 50 Python tests and packaging pass; candidate and main browser/Android checks pass; final release evidence below.
+
+## Released 0.1.20 Alpha
+
+The release and exact integrity checks are documented in [v0.1.20-alpha](releases/v0.1.20-alpha.md). Main application, complete three-width layout and Desktop/Phone functional browser checks, 30-screen gallery publication, Android build/signature continuity/publication and RSS refresh all pass.
+
+APK source: `327eb157d4f030d798491172c223e8468e28609f`; 1,686,715 bytes; SHA-256 `281d5b1302d14543e40581a6a3e72ff4ec8fc7232a80f7de2025fe12a16e4396`. All five release files and 76 embedded assets verified. Contains 818 RSS titles, 134 party-name candidates, 42 institutional entries and seven dated notices.
+
+These successful checks do not imply worldwide dataset completeness, full reference parity or Samsung hardware acceptance. Product estimates at the top remain in force.
