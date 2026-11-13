@@ -68,6 +68,7 @@ try:
    page.locator('.election-region[data-id="DE-BY"]').focus()
    page.keyboard.press('Enter')
    assert page.locator('.election-workspace').get_attribute('data-area')=='DE-BY'
+   page.locator('.election-country-filter>summary').click()
    page.get_by_label('Land des Wahlarchivs',exact=True).select_option('FR')
    assert page.locator('.election-unavailable').count()==1
    assert page.locator('.election-results').count()==0
