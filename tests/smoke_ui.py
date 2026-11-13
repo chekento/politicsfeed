@@ -210,6 +210,8 @@ try:
             go("sources")
             assert page.locator(".source-row").count() >= 52,"New Zealand official RSS and disabled RNZ candidate must be visible"
             assert page.locator(".reliability-panel").count()==1,"Missing RSS reliability dashboard"
+            page.locator(".source-method > summary").click()
+            assert page.locator(".reliability-panel").is_visible()
             assert "Verlässlichkeit" in page.locator(".reliability-panel").inner_text()
             toolbox=page.locator(".source-toolbox")
             assert toolbox.count()==1

@@ -71,6 +71,8 @@ try:
      page.get_by_role('button',name='Filtern',exact=True).click()
      assert page.locator('.compact-source-row').count()==0
     if route=='governments':
+     if device=='phone':
+      assert page.locator('.compact-gov-entry').first.bounding_box()['y']<height-80,'A phone must show the first government record without a wall of setup text'
      assert page.locator('.compact-gov-entry').count()==42
      page.get_by_label('Regierungsquellen durchsuchen',exact=True).fill('kmu.gov.ua')
      page.get_by_role('button',name='Suchen',exact=True).click()
