@@ -244,7 +244,8 @@ try:
             assert page.evaluate("JSON.parse(localStorage.getItem('politicsfeed-v0.1-local-settings')).priorityMode")=="personal"
             assert len(page.evaluate("JSON.parse(localStorage.getItem('politicsfeed-v0.1-local-settings')).youtubeShortcuts"))==4,"Explicit consent must save user-owned shortcuts"
             page.reload(wait_until="networkidle")
-            page.locator(".dash-card").first.wait_for(timeout=12000)
+            page.locator('.location-card').first.wait_for(timeout=12000)
+            assert page.locator('#view').get_attribute('data-page')=='settings',"Reload must retain the current #settings route"
             assert page.locator("#civic-art").get_attribute("src").endswith("header-us.svg"),"Opted-in manual place country did not restore"
             go("parties")
             page.get_by_role("button",name="YouTube-Shortcuts").click()
