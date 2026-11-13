@@ -2039,13 +2039,17 @@
         "2f7011ef46d59bdf6438800a",
         "539ffa7af540caba638316da",
         "3a0059f8e9ef00d92513562e",
-        "a6e3656d0ae59f0bd10c9087"
+        "a6e3656d0ae59f0bd10c9087",
+        "d8171e2551dbfe049edbaa3c",
+        "2bd9ef9ce81d658550793ef8",
+        "f8711a1036858bf5509793a7",
+        "f3f3e6f13a532321774c76da"
       ],
-      "collector_runs": 17,
-      "media_titles": 297,
+      "collector_runs": 18,
+      "media_titles": 301,
       "new_titles_by_country": {
-        "DE": 309,
-        "GLOBAL": 31
+        "DE": 312,
+        "GLOBAL": 32
       },
       "new_titles_by_source": {
         "breg": 16,
@@ -2059,18 +2063,18 @@
         "ts-sh": 26,
         "ts-state-bb": 11,
         "ts-state-be": 6,
-        "ts-state-bw": 23,
+        "ts-state-bw": 24,
         "ts-state-hb": 9,
         "ts-state-he": 13,
         "ts-state-hh": 12,
         "ts-state-mv": 31,
         "ts-state-ni": 42,
-        "ts-state-nw": 67,
+        "ts-state-nw": 68,
         "ts-state-rp": 7,
-        "ts-state-sl": 17,
+        "ts-state-sl": 18,
         "ts-state-sn": 7,
         "ts-state-th": 5,
-        "ts-world": 6,
+        "ts-world": 7,
         "un-geneva-official-press": 1,
         "un-world": 6
       },
@@ -2081,17 +2085,17 @@
         "employment_ai": 1,
         "parliament": 2
       },
-      "observed_new_titles": 340,
+      "observed_new_titles": 344,
       "official_titles": 43,
       "without_publication_date": 4
     }
   },
   "dedup_window_days": 180,
   "first_observed_date": "2026-11-10",
-  "last_run_new_titles": 2,
+  "last_run_new_titles": 4,
   "last_run_stale_skipped": 0,
   "notice": "Counts distinct new RSS URL hashes FIRST OBSERVED BY THIS COLLECTOR on each UTC date, not real-world event dates, election results, topic popularity, readers or total news output. Reappearing links after dedup window may be re-counted. Older days have aggregates but no individual URL hashes. Incomplete global RSS coverage.",
-  "observed_unique_title_count_in_retained_period": 1884,
+  "observed_unique_title_count_in_retained_period": 1888,
   "schema": 1,
-  "updated_at": "2026-11-13T20:58:32.436095Z"
+  "updated_at": "2026-11-13T22:08:24.951470Z"
 }
