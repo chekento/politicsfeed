@@ -88,6 +88,8 @@ try:
    page.locator('.atlas-state-panel .geo-region[data-id="DE-HH"]').focus()
    page.keyboard.press('Enter')
    assert page.get_by_label('Bundesland auf der Nachrichtenkarte',exact=True).input_value()=='Hamburg'
+   page.locator('.world-country-detail').screenshot(path=str(OUT/f'election-{device}-atlas-brief.png'),animations='disabled')
+   page.locator('.atlas-state-panel').screenshot(path=str(OUT/f'election-{device}-atlas-states.png'),animations='disabled')
    page.get_by_role('button',name='Regionale Quellenmeldungen öffnen',exact=True).click()
    assert page.locator('#view').get_attribute('data-page')=='news'
    page.locator('.sidebar [data-view="world"]').click()
