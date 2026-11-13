@@ -1,8 +1,8 @@
 {
   "schema": 3,
   "status": "partial",
-  "last_success_at": "2026-11-13T13:55:53.921249Z",
-  "checked_at": "2026-11-13T13:55:53.921249Z",
+  "last_success_at": "2026-11-13T14:01:28.937518Z",
+  "checked_at": "2026-11-13T14:01:28.937518Z",
   "articles": [
     {
       "id": "1e7bceb863e3a34ace9fa95d",
@@ -16,6 +16,163 @@
       "published_at": "2026-11-13T14:27:47Z",
       "stale": false,
       "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "d9bd7f74063a3bd5272d6e6d",
+      "title": "Gefängnisstrafen nach Angriff auf Wachpersonal von Asylheim",
+      "url": "https://www.tagesschau.de/inland/regional/brandenburg/rbb-gefaengnisstrafen-nach-angriff-auf-wachpersonal-von-asylheim-102.html",
+      "source_id": "ts-state-bb",
+      "source_name": "tagesschau · Brandenburg",
+      "type": "media",
+      "country": "DE",
+      "region": "BB",
+      "published_at": "2026-11-13T13:58:39Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "c1fd881b87fb80628454db28",
+      "title": "Tödliche Schüsse in Stade: Partnerin und Fahrerin angeklagt",
+      "url": "https://www.tagesschau.de/inland/regional/bremen/rb-zwei-frauen-nach-toedlichen-schuessen-von-stade-angeklagt-102.html",
+      "source_id": "ts-state-hb",
+      "source_name": "tagesschau · Bremen",
+      "type": "media",
+      "country": "DE",
+      "region": "HB",
+      "published_at": "2026-11-13T13:57:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "b3523a14272ec8da5fd1cfe4",
+      "title": "Linksfraktion lehnt Einführung eines 28. Regimes ab",
+      "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1233230",
+      "source_id": "bt-hib",
+      "source_name": "Bundestag · Kurzmeldungen (hib)",
+      "type": "official",
+      "country": "DE",
+      "region": "DE",
+      "published_at": "2026-11-13T13:54:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "3b3720f32df9c1bb8f7fd6d9",
+      "title": "Grüne fordern Reform des Suchthilfesystems",
+      "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1233232",
+      "source_id": "bt-hib",
+      "source_name": "Bundestag · Kurzmeldungen (hib)",
+      "type": "official",
+      "country": "DE",
+      "region": "DE",
+      "published_at": "2026-11-13T13:54:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "6a1a98943adeaa7adf0f78ab",
+      "title": "Standorte und Infrastruktur der GIZ im In- und Ausland",
+      "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1233238",
+      "source_id": "bt-hib",
+      "source_name": "Bundestag · Kurzmeldungen (hib)",
+      "type": "official",
+      "country": "DE",
+      "region": "DE",
+      "published_at": "2026-11-13T13:54:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "5bfee27983c662e67a493b9c",
+      "title": "Linke fordert Aktionsplan gegen Antifeminismus",
+      "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1233228",
+      "source_id": "bt-hib",
+      "source_name": "Bundestag · Kurzmeldungen (hib)",
+      "type": "official",
+      "country": "DE",
+      "region": "DE",
+      "published_at": "2026-11-13T13:54:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "e8403a6cfa598d6779b232cc",
+      "title": "AfD-Wahlvorschlag für Parlament des Europarates",
+      "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1233234",
+      "source_id": "bt-hib",
+      "source_name": "Bundestag · Kurzmeldungen (hib)",
+      "type": "official",
+      "country": "DE",
+      "region": "DE",
+      "published_at": "2026-11-13T13:54:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "67fa500d5997d1414e0d1d35",
+      "title": "Regierung verteidigt Reform der Kinder- und Jugendhilfe",
+      "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1233236",
+      "source_id": "bt-hib",
+      "source_name": "Bundestag · Kurzmeldungen (hib)",
+      "type": "official",
+      "country": "DE",
+      "region": "DE",
+      "published_at": "2026-11-13T13:54:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "0492eabee2fddedc3c0d8753",
+      "title": "Mann stirbt bei schwerem Verkehrsunfall auf A61 bei Frankenthal",
+      "url": "https://www.tagesschau.de/inland/regional/rheinlandpfalz/swr-rhein-pfalz-kreis-104.html",
+      "source_id": "ts-state-rp",
+      "source_name": "tagesschau · Rheinland-Pfalz",
+      "type": "media",
+      "country": "DE",
+      "region": "RP",
+      "published_at": "2026-11-13T13:53:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "301a49358e832bfcd0cccd92",
+      "title": "Auto von \"Nius\"-Chefredakteur Reichelt in Berlin angezündet",
+      "url": "https://www.tagesschau.de/inland/regional/berlin/rbb-auto-von-nius-chefredakteur-reichelt-in-berlin-angezuendet-100.html",
+      "source_id": "ts-state-be",
+      "source_name": "tagesschau · Berlin",
+      "type": "media",
+      "country": "DE",
+      "region": "BE",
+      "published_at": "2026-11-13T13:52:59Z",
+      "stale": false,
+      "geo_mentions": [
+        {
+          "id": "DE-BE",
+          "name": "Berlin",
+          "level": "federal_state",
+          "basis": "literal_headline_mention"
+        }
+      ],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
     },
@@ -178,6 +335,21 @@
       "type": "official",
       "country": "DE",
       "region": "DE",
+      "published_at": "2026-11-13T13:30:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "5cb7f5ea022f770a9ca4e108",
+      "title": "Soest NRW-Spitzenreiter: Jugendliche mit Alkoholvergiftung in Kliniken",
+      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-soest-nrw-spitzenreiter-jugendliche-mit-alkoholvergiftung-in-kliniken-100.html",
+      "source_id": "ts-state-nw",
+      "source_name": "tagesschau · Nordrhein-Westfalen",
+      "type": "media",
+      "country": "DE",
+      "region": "NW",
       "published_at": "2026-11-13T13:30:00Z",
       "stale": false,
       "geo_mentions": [],
@@ -382,6 +554,21 @@
           "basis": "literal_headline_mention"
         }
       ],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "212729535dc25dd1967112e5",
+      "title": "Zugstrecke zwischen Oldenburg und Leer gesperrt: Busse ersetzen Bahn",
+      "url": "https://www.tagesschau.de/inland/regional/niedersachsen/zugstrecke-zwischen-oldenburg-und-leer-gesperrt-busse-ersetzen-bahn,aktuelloldenburg-4880.html",
+      "source_id": "ts-state-ni",
+      "source_name": "tagesschau · Niedersachsen",
+      "type": "media",
+      "country": "DE",
+      "region": "NI",
+      "published_at": "2026-11-13T13:10:12Z",
+      "stale": false,
+      "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
     },
@@ -707,21 +894,6 @@
       "source_scope_is_event_location": false
     },
     {
-      "id": "c1fd881b87fb80628454db28",
-      "title": "2 Frauen nach tödlichen Schüssen von Stade angeklagt",
-      "url": "https://www.tagesschau.de/inland/regional/bremen/rb-zwei-frauen-nach-toedlichen-schuessen-von-stade-angeklagt-102.html",
-      "source_id": "ts-state-hb",
-      "source_name": "tagesschau · Bremen",
-      "type": "media",
-      "country": "DE",
-      "region": "HB",
-      "published_at": "2026-11-13T12:29:00Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
       "id": "b3cadfec94cdc44d4199eda6",
       "title": "Commissioner Roswall's address at the Circular Valley Forum",
       "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2437",
@@ -731,14 +903,14 @@
       "country": "GLOBAL",
       "region": "EU",
       "published_at": "2026-11-13T12:24:19Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
     },
     {
       "id": "8b0e7aa05a4bdab4b8b7c5ad",
-      "title": "Fortsetzung des Bundeswehreinsatzes „Sea Guardian“ im Mittelmeer beschlossen",
+      "title": "Fortsetzung des Einsatzes „Sea Guardian“ im Mittelmeer beschlossen",
       "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw46-de-bundeswehr-sea-guardian-1231538",
       "source_id": "bt-topics",
       "source_name": "Deutscher Bundestag · Aktuelle Themen",
@@ -1240,7 +1412,7 @@
       "country": "GLOBAL",
       "region": "EU",
       "published_at": "2026-11-13T11:14:23Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -1604,28 +1776,6 @@
       "source_scope_is_event_location": false
     },
     {
-      "id": "301a49358e832bfcd0cccd92",
-      "title": "Auto von \"Nius\"-Chefredakteur Reichelt in Berlin angezündet",
-      "url": "https://www.tagesschau.de/inland/regional/berlin/rbb-auto-von-nius-chefredakteur-reichelt-in-berlin-angezuendet-100.html",
-      "source_id": "ts-state-be",
-      "source_name": "tagesschau · Berlin",
-      "type": "media",
-      "country": "DE",
-      "region": "BE",
-      "published_at": "2026-11-13T10:14:02Z",
-      "stale": false,
-      "geo_mentions": [
-        {
-          "id": "DE-BE",
-          "name": "Berlin",
-          "level": "federal_state",
-          "basis": "literal_headline_mention"
-        }
-      ],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
       "id": "797e3d59f6fb96f8f1dc05dc",
       "title": "Zehn Tonnen Tannengrün aus emsländischen Wäldern gestohlen",
       "url": "https://www.tagesschau.de/inland/regional/niedersachsen/zehn-tonnen-tannengruen-aus-emslaendischen-waeldern-gestohlen-kiefern,tannengruen-100.html",
@@ -1963,21 +2113,6 @@
       "source_scope_is_event_location": false
     },
     {
-      "id": "0492eabee2fddedc3c0d8753",
-      "title": "Rhein-Pfalz-Kreis: Mensch stirbt bei schwerem Verkehrsunfall auf A61",
-      "url": "https://www.tagesschau.de/inland/regional/rheinlandpfalz/swr-rhein-pfalz-kreis-104.html",
-      "source_id": "ts-state-rp",
-      "source_name": "tagesschau · Rheinland-Pfalz",
-      "type": "media",
-      "country": "DE",
-      "region": "RP",
-      "published_at": "2026-11-13T09:15:41Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
       "id": "6544b7171a66faaa61e3ecdb",
       "title": "Konzert von Rechtsrocker Thompson - Die Frankfurter Kapitulation",
       "url": "https://www.tagesschau.de/inland/regional/hessen/hr-konzert-von-rechtsrocker-thompson-die-frankfurter-kapitulation-100.html",
@@ -2107,7 +2242,7 @@
       "country": "GLOBAL",
       "region": "EU",
       "published_at": "2026-11-13T08:53:08Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -2480,21 +2615,6 @@
       "source_scope_is_event_location": false
     },
     {
-      "id": "f67eff63e52dec0c1c2c398e",
-      "title": "Düsseldorf beschließt Rauchverbot an Haltestellen",
-      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-kein-qualm-im-wartehaeuschen-duesseldorf-plant-rauchverbot-an-haltestellen-100.html",
-      "source_id": "ts-state-nw",
-      "source_name": "tagesschau · Nordrhein-Westfalen",
-      "type": "media",
-      "country": "DE",
-      "region": "NW",
-      "published_at": "2026-11-13T07:19:00Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
       "id": "3a09e0f9ec166d126a4aa1cd",
       "title": "Gespräche zur Krankenhausreform auf Föhr geplant",
       "url": "https://www.tagesschau.de/inland/regional/schleswigholstein/gespraeche-zur-krankenhausreform-auf-foehr-geplant,regionflensburgnews-3818.html",
@@ -2606,9 +2726,9 @@
       "source_scope_is_event_location": false
     },
     {
-      "id": "01bfecec57ee287bbdf1b345",
-      "title": "Bundeszuschuss für niedrigere Stromkosten",
-      "url": "https://www.bundesregierung.de/breg-de/aktuelles/niedrigere-netzentgelte-2382396",
+      "id": "1ac1f025fa253046dd4669cf",
+      "title": "Mehr Geld für Mutter-und-Kind-Stiftung",
+      "url": "https://www.bundesregierung.de/breg-de/aktuelles/stiftung-mutter-und-kind-2447910",
       "source_id": "breg",
       "source_name": "Bundesregierung · Aktuelles",
       "type": "official",
@@ -2621,9 +2741,9 @@
       "source_scope_is_event_location": false
     },
     {
-      "id": "1ac1f025fa253046dd4669cf",
-      "title": "Mehr Geld für Mutter-und-Kind-Stiftung",
-      "url": "https://www.bundesregierung.de/breg-de/aktuelles/stiftung-mutter-und-kind-2447910",
+      "id": "01bfecec57ee287bbdf1b345",
+      "title": "Bundeszuschuss für niedrigere Stromkosten",
+      "url": "https://www.bundesregierung.de/breg-de/aktuelles/niedrigere-netzentgelte-2382396",
       "source_id": "breg",
       "source_name": "Bundesregierung · Aktuelles",
       "type": "official",
@@ -2997,7 +3117,7 @@
       "country": "GLOBAL",
       "region": "EU",
       "published_at": "2026-11-12T23:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [
         {
           "id": "DE-HH",
@@ -4132,7 +4252,7 @@
       "country": "GLOBAL",
       "region": "EU",
       "published_at": "2026-11-12T14:32:38Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -4199,7 +4319,7 @@
       "country": "GLOBAL",
       "region": "EU",
       "published_at": "2026-11-12T14:23:11Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -4398,7 +4518,7 @@
       "country": "GLOBAL",
       "region": "EU",
       "published_at": "2026-11-12T13:46:04Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -4435,7 +4555,7 @@
       "country": "GLOBAL",
       "region": "EU",
       "published_at": "2026-11-12T13:42:51Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -4480,7 +4600,7 @@
       "country": "GLOBAL",
       "region": "EU",
       "published_at": "2026-11-12T13:39:17Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -5005,7 +5125,7 @@
       "country": "GLOBAL",
       "region": "EU",
       "published_at": "2026-11-12T10:44:38Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -5521,21 +5641,6 @@
       "id": "bd1eff94fe76bb005e253b59",
       "title": "AfD will European Green Deal beenden",
       "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1232976",
-      "source_id": "bt-hib",
-      "source_name": "Bundestag · Kurzmeldungen (hib)",
-      "type": "official",
-      "country": "DE",
-      "region": "DE",
-      "published_at": "2026-11-12T08:16:00Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "7bf848ba51030dedcadda586",
-      "title": "Abgeordnete sehen Regelungsbedarf bei Smart Glasses",
-      "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1232972",
       "source_id": "bt-hib",
       "source_name": "Bundestag · Kurzmeldungen (hib)",
       "type": "official",
@@ -6347,51 +6452,6 @@
       "source_scope_is_event_location": false
     },
     {
-      "id": "0cd2560b6e5bfdffcb0abff6",
-      "title": "AfD will BpB \"perspektivisch\" abwickeln",
-      "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1232952",
-      "source_id": "bt-hib",
-      "source_name": "Bundestag · Kurzmeldungen (hib)",
-      "type": "official",
-      "country": "DE",
-      "region": "DE",
-      "published_at": "2026-11-11T17:08:00Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "6b0f0cfa3a2410d689cb0ac4",
-      "title": "AfD fordert \"Schutz auf Zeit statt Einbürgerung\"",
-      "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1232954",
-      "source_id": "bt-hib",
-      "source_name": "Bundestag · Kurzmeldungen (hib)",
-      "type": "official",
-      "country": "DE",
-      "region": "DE",
-      "published_at": "2026-11-11T17:08:00Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "b24ee29d86e45153ae9279a3",
-      "title": "Lob und Kritik für Vorschläge zur Patientenrechtereform",
-      "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1232950",
-      "source_id": "bt-hib",
-      "source_name": "Bundestag · Kurzmeldungen (hib)",
-      "type": "official",
-      "country": "DE",
-      "region": "DE",
-      "published_at": "2026-11-11T17:08:00Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
       "id": "240f3261a02d5fe792c9a201",
       "title": "Nach Vorwürfen im NVG-U-Ausschuss: Meng wehrt sich gegen Schaufert",
       "url": "https://www.tagesschau.de/inland/regional/saarland/sr-nach-vorwuerfen-im-u-ausschuss-meng-wehrt-sich-gegen-schaufert-100.html",
@@ -6691,36 +6751,6 @@
           "basis": "literal_headline_mention"
         }
       ],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "e89f2cea564cb9caa6d693e3",
-      "title": "Haushalt 2027: Etat des Deutschen Bundestages beschlossen",
-      "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1232928",
-      "source_id": "bt-hib",
-      "source_name": "Bundestag · Kurzmeldungen (hib)",
-      "type": "official",
-      "country": "DE",
-      "region": "DE",
-      "published_at": "2026-11-11T15:32:00Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "4030139be5eb025da00237bb",
-      "title": "Vorwürfe gegen UN-Organisation für industrielle Entwicklung",
-      "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1232930",
-      "source_id": "bt-hib",
-      "source_name": "Bundestag · Kurzmeldungen (hib)",
-      "type": "official",
-      "country": "DE",
-      "region": "DE",
-      "published_at": "2026-11-11T15:32:00Z",
-      "stale": false,
-      "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
     },
@@ -8161,28 +8191,6 @@
       "published_at": "2026-11-10T14:09:14Z",
       "stale": false,
       "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "c1dfcc51c0e67e160e22ec1b",
-      "title": "Brandenburg stellt Förderung für neuen Ökolandbau 2027 ein",
-      "url": "https://www.tagesschau.de/inland/regional/brandenburg/rbb-brandenburg-stellt-foerderung-fuer-neuen-oekolandbau-2027-ein-102.html",
-      "source_id": "ts-state-bb",
-      "source_name": "tagesschau · Brandenburg",
-      "type": "media",
-      "country": "DE",
-      "region": "BB",
-      "published_at": "2026-11-10T13:26:00Z",
-      "stale": false,
-      "geo_mentions": [
-        {
-          "id": "DE-BB",
-          "name": "Brandenburg",
-          "level": "federal_state",
-          "basis": "literal_headline_mention"
-        }
-      ],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
     },
@@ -12957,40 +12965,40 @@
       "state": "ok",
       "count": 15,
       "attempts": 1,
-      "last_success_at": "2026-11-13T13:55:53.921249Z",
+      "last_success_at": "2026-11-13T14:01:28.937518Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 78
+      "observed_checks": 79
     },
     {
       "id": "bt-hib",
       "state": "ok",
       "count": 15,
       "attempts": 1,
-      "last_success_at": "2026-11-13T13:55:53.921249Z",
+      "last_success_at": "2026-11-13T14:01:28.937518Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 78
+      "observed_checks": 79
     },
     {
       "id": "bt-press",
       "state": "ok",
       "count": 15,
       "attempts": 1,
-      "last_success_at": "2026-11-13T13:55:53.921249Z",
+      "last_success_at": "2026-11-13T14:01:28.937518Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 78
+      "observed_checks": 79
     },
     {
       "id": "breg",
       "state": "ok",
       "count": 20,
       "attempts": 1,
-      "last_success_at": "2026-11-13T13:55:53.921249Z",
+      "last_success_at": "2026-11-13T14:01:28.937518Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 78
+      "observed_checks": 79
     },
     {
       "id": "sh-press",
@@ -12998,9 +13006,9 @@
       "count": 0,
       "attempts": 2,
       "error": "URLError",
-      "consecutive_failures": 78,
+      "consecutive_failures": 79,
       "observed_success_pct": 0.0,
-      "observed_checks": 78
+      "observed_checks": 79
     },
     {
       "id": "sh-news",
@@ -13008,69 +13016,69 @@
       "count": 0,
       "attempts": 2,
       "error": "URLError",
-      "consecutive_failures": 78,
+      "consecutive_failures": 79,
       "observed_success_pct": 0.0,
-      "observed_checks": 78
+      "observed_checks": 79
     },
     {
       "id": "ts-politics",
       "state": "ok",
       "count": 26,
       "attempts": 1,
-      "last_success_at": "2026-11-13T13:55:53.921249Z",
+      "last_success_at": "2026-11-13T14:01:28.937518Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 78
+      "observed_checks": 79
     },
     {
       "id": "ts-europe",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-11-13T13:55:53.921249Z",
+      "last_success_at": "2026-11-13T14:01:28.937518Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 78
+      "observed_checks": 79
     },
     {
       "id": "ts-world",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-13T13:55:53.921249Z",
+      "last_success_at": "2026-11-13T14:01:28.937518Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 78
+      "observed_checks": 79
     },
     {
       "id": "ts-sh",
       "state": "ok",
       "count": 18,
       "attempts": 1,
-      "last_success_at": "2026-11-13T13:55:53.921249Z",
+      "last_success_at": "2026-11-13T14:01:28.937518Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 78
+      "observed_checks": 79
     },
     {
       "id": "ts-fact",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-13T13:55:53.921249Z",
+      "last_success_at": "2026-11-13T14:01:28.937518Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 78
+      "observed_checks": 79
     },
     {
       "id": "un-world",
       "state": "ok",
       "count": 30,
       "attempts": 1,
-      "last_success_at": "2026-11-13T13:55:53.921249Z",
+      "last_success_at": "2026-11-13T14:01:28.937518Z",
       "consecutive_failures": 0,
-      "observed_success_pct": 52.6,
-      "observed_checks": 78
+      "observed_success_pct": 53.2,
+      "observed_checks": 79
     },
     {
       "id": "un-geneva",
@@ -13086,230 +13094,231 @@
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-13T13:55:53.921249Z",
+      "last_success_at": "2026-11-13T14:01:28.937518Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 78
+      "observed_checks": 79
     },
     {
       "id": "ts-state-by",
       "state": "ok",
       "count": 33,
       "attempts": 1,
-      "last_success_at": "2026-11-13T13:55:53.921249Z",
+      "last_success_at": "2026-11-13T14:01:28.937518Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 78
+      "observed_checks": 79
     },
     {
       "id": "ts-state-be",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-13T13:55:53.921249Z",
+      "last_success_at": "2026-11-13T14:01:28.937518Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 78
+      "observed_checks": 79
     },
     {
       "id": "ts-state-bb",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-13T13:55:53.921249Z",
+      "last_success_at": "2026-11-13T14:01:28.937518Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 78
+      "observed_checks": 79
     },
     {
       "id": "ts-state-hb",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-13T13:55:53.921249Z",
+      "last_success_at": "2026-11-13T14:01:28.937518Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 78
+      "observed_checks": 79
     },
     {
       "id": "ts-state-hh",
       "state": "ok",
       "count": 15,
       "attempts": 1,
-      "last_success_at": "2026-11-13T13:55:53.921249Z",
+      "last_success_at": "2026-11-13T14:01:28.937518Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 78
+      "observed_checks": 79
     },
     {
       "id": "ts-state-he",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-13T13:55:53.921249Z",
+      "last_success_at": "2026-11-13T14:01:28.937518Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 78
+      "observed_checks": 79
     },
     {
       "id": "ts-state-mv",
       "state": "ok",
       "count": 14,
       "attempts": 1,
-      "last_success_at": "2026-11-13T13:55:53.921249Z",
+      "last_success_at": "2026-11-13T14:01:28.937518Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 78
+      "observed_checks": 79
     },
     {
       "id": "ts-state-ni",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-13T13:55:53.921249Z",
+      "last_success_at": "2026-11-13T14:01:28.937518Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 78
+      "observed_checks": 79
     },
     {
       "id": "ts-state-nw",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-13T13:55:53.921249Z",
+      "last_success_at": "2026-11-13T14:01:28.937518Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 78
+      "observed_checks": 79
     },
     {
       "id": "ts-state-rp",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-13T13:55:53.921249Z",
+      "last_success_at": "2026-11-13T14:01:28.937518Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 78
+      "observed_checks": 79
     },
     {
       "id": "ts-state-sl",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-13T13:55:53.921249Z",
+      "last_success_at": "2026-11-13T14:01:28.937518Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 78
+      "observed_checks": 79
     },
     {
       "id": "ts-state-sn",
       "state": "ok",
       "count": 15,
       "attempts": 1,
-      "last_success_at": "2026-11-13T13:55:53.921249Z",
+      "last_success_at": "2026-11-13T14:01:28.937518Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 78
+      "observed_checks": 79
     },
     {
       "id": "ts-state-st",
       "state": "ok",
       "count": 26,
       "attempts": 1,
-      "last_success_at": "2026-11-13T13:55:53.921249Z",
+      "last_success_at": "2026-11-13T14:01:28.937518Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 78
+      "observed_checks": 79
     },
     {
       "id": "ts-state-th",
       "state": "ok",
       "count": 33,
       "attempts": 1,
-      "last_success_at": "2026-11-13T13:55:53.921249Z",
+      "last_success_at": "2026-11-13T14:01:28.937518Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 78
+      "observed_checks": 79
     },
     {
       "id": "ts-inland",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-13T13:55:53.921249Z",
+      "last_success_at": "2026-11-13T14:01:28.937518Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 78
+      "observed_checks": 79
     },
     {
       "id": "ts-investigativ",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-11-13T13:55:53.921249Z",
+      "last_success_at": "2026-11-13T14:01:28.937518Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 78
+      "observed_checks": 79
     },
     {
       "id": "ts-africa",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-11-13T13:55:53.921249Z",
+      "last_success_at": "2026-11-13T14:01:28.937518Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 78
+      "observed_checks": 79
     },
     {
       "id": "ts-asia",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-11-13T13:55:53.921249Z",
+      "last_success_at": "2026-11-13T14:01:28.937518Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 78
+      "observed_checks": 79
     },
     {
       "id": "ts-americas",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-11-13T13:55:53.921249Z",
+      "last_success_at": "2026-11-13T14:01:28.937518Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 78
+      "observed_checks": 79
     },
     {
       "id": "ts-oceania",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-11-13T13:55:53.921249Z",
+      "last_success_at": "2026-11-13T14:01:28.937518Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 78
+      "observed_checks": 79
     },
     {
       "id": "eu-commission-en",
-      "state": "ok",
-      "count": 10,
-      "attempts": 1,
-      "last_success_at": "2026-11-13T13:55:53.921249Z",
-      "consecutive_failures": 0,
-      "observed_success_pct": 96.2,
-      "observed_checks": 78
+      "state": "failed",
+      "count": 0,
+      "attempts": 2,
+      "error": "TimeoutError",
+      "consecutive_failures": 1,
+      "observed_success_pct": 94.9,
+      "observed_checks": 79,
+      "last_success_at": "2026-11-13T13:55:53.921249Z"
     },
     {
       "id": "eu-council-en",
       "state": "ok",
       "count": 20,
       "attempts": 1,
-      "last_success_at": "2026-11-13T13:55:53.921249Z",
+      "last_success_at": "2026-11-13T14:01:28.937518Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 78
+      "observed_checks": 79
     },
     {
       "id": "ndr-sh",
@@ -13453,10 +13462,10 @@
       "state": "ok",
       "count": 10,
       "attempts": 1,
-      "last_success_at": "2026-11-13T13:55:53.921249Z",
+      "last_success_at": "2026-11-13T14:01:28.937518Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 73
+      "observed_checks": 74
     }
   ],
   "errors": [
@@ -13469,17 +13478,22 @@
       "id": "sh-news",
       "error": "URLError",
       "attempts": 2
+    },
+    {
+      "id": "eu-commission-en",
+      "error": "TimeoutError",
+      "attempts": 2
     }
   ],
   "summary": {
     "active": 36,
-    "ok": 34,
-    "retried": 2,
-    "failed": 2,
-    "fresh_articles": 818,
-    "stale_articles": 0,
+    "ok": 33,
+    "retried": 3,
+    "failed": 3,
+    "fresh_articles": 809,
+    "stale_articles": 10,
     "headline_similarity_groups": 0,
-    "literal_geo_mentions": 97
+    "literal_geo_mentions": 96
   },
   "notice": "RSS titles and outbound publisher links only. Fresh vs stale marked. Title-based place mentions and similarity groups are unverified leads, NOT event locations or confirmed event identities. No verified election results. Source usage rights pending review."
 }
