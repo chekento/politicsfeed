@@ -44,8 +44,10 @@ try:
    assert 'Wahlbeteiligung' in page.locator('.election-region[data-id="DE-HH"]').get_attribute('aria-label')
    page.locator('.election-area-controls>summary').click()
    page.get_by_label('Ergebnisgebiet: Bundesland',exact=True).select_option('DE-HH')
+   assert page.locator('.election-area-controls').evaluate('(e)=>e.open'),'Area controls must stay open during selection'
    assert page.get_by_label('Ergebnisgebiet: Wahlkreis',exact=True).locator('option').count()==7
    page.get_by_label('Ergebnisgebiet: Wahlkreis',exact=True).select_option('DE-WK-018')
+   assert page.locator('.election-area-controls').evaluate('(e)=>e.open')
    assert page.locator('.election-workspace').get_attribute('data-area')=='DE-WK-018'
    assert '1 Wahlkreis' in page.locator('.election-metrics').inner_text()
    page.locator('.election-table-details>summary').click()
