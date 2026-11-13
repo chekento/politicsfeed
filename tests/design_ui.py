@@ -56,6 +56,14 @@ try:
      page.locator('.party-entry-details > summary').first.click()
      assert page.locator('.party-entry-details').first.evaluate('(e)=>e.open')
     if route=='sources':
+     assert page.locator('.source-metrics>.stat').count()==5
+     assert page.locator('.source-analytics-grid>.panel').count()==4
+     page.get_by_label('Zeitraum der Feed-Aktivität',exact=True).select_option('30')
+     page.get_by_label('Quellen nach Land filtern',exact=True).select_option('GLOBAL')
+     assert page.locator('.compact-source-row').count()>0
+     assert all('International' in t for t in page.locator('.source-measurements').all_inner_texts())
+     page.get_by_label('Quellen sortieren',exact=True).select_option('volume')
+     page.get_by_role('button',name='Zurücksetzen',exact=True).click()
      page.locator('[data-source-status="problem"]').click()
      assert page.locator('.compact-source-row[data-source-state="ok"]').count()==0
      page.locator('[data-source-status="all"]').click()
@@ -63,6 +71,17 @@ try:
      page.get_by_role('button',name='Filtern',exact=True).click()
      assert page.locator('.compact-source-row').count()==0
     if route=='governments':
+     if device=='phone':
+      assert page.locator('.compact-gov-entry').first.bounding_box()['y']<height-80,'A phone must show the first government record without a wall of setup text'
+     assert page.locator('.compact-gov-entry').count()==42
+     page.get_by_label('Regierungsquellen durchsuchen',exact=True).fill('kmu.gov.ua')
+     page.get_by_role('button',name='Suchen',exact=True).click()
+     assert page.locator('.compact-gov-entry').count()==1
+     assert 'Ukraine' in page.locator('.compact-gov-entry').inner_text()
+     page.get_by_label('Regierungsquellen durchsuchen',exact=True).fill('')
+     page.get_by_role('button',name='Suchen',exact=True).click()
+     page.get_by_label('Regierungsquellen sortieren',exact=True).select_option('events')
+     assert page.locator('.compact-gov-entry').first.locator('.country-chronicle').count()==1
      page.locator('.chronicle-jump').click()
      assert page.locator('#view').get_attribute('data-page')=='chronicle'
      assert page.locator('.hero h1').inner_text()=='Regierungs-Chronik'
@@ -71,7 +90,7 @@ try:
      assert page.locator('.gov-event-grid .gov-event-card').count()==1
      page.get_by_label('Chronik nach Land filtern',exact=True).select_option('ALL')
      page.evaluate('window.scrollTo(0,0)')
-     assert page.locator('.gov-event-grid .gov-event-card').count()==5
+     assert page.locator('.gov-event-grid .gov-event-card').count()==7
      assert page.locator('.gov-event-grid .gov-event-card').first.bounding_box()['y']<height-80
      assert page.evaluate('document.documentElement.scrollWidth')<=width+2
      page.screenshot(animations="disabled",path=str(OUT/f'design-{device}-chronicle.png'))
@@ -118,6 +137,13 @@ try:
    page.get_by_role('button',name='Region übernehmen',exact=True).click()
    page.locator('.sidebar [data-view="world"]').click()
    assert page.locator('.verified-region-panel').count()==0
+   page.goto('http://127.0.0.1:8766/#chronicle',wait_until='networkidle')
+   assert page.locator('#view').get_attribute('data-page')=='chronicle'
+   page.locator('.sidebar [data-view="news"]').click()
+   page.go_back()
+   assert page.locator('#view').get_attribute('data-page')=='chronicle'
+   page.go_forward()
+   assert page.locator('#view').get_attribute('data-page')=='news'
    page.close()
   assert not errors,errors
   browser.close()

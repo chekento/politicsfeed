@@ -5,3 +5,7 @@ dist/
 local.properties
 .idea/
 *.iml
+
+
+__pycache__/
+artifacts/

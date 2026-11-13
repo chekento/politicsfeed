@@ -181,6 +181,17 @@
       "scope_note": "Amtliche Präsidentschaft mit Kabinettsverweisen; keine Namen oder Amtszeiten als aktuell übernommen."
     },
     {
+      "id": "gov-hr-executive-overview",
+      "country_iso2": "HR",
+      "original_name": "Vlada Republike Hrvatske",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://vlada.gov.hr/government-members/15051",
+      "source_checked_on": "2026-11-13",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliche Regierungsübersicht Kroatiens mit Verweisen auf Regierungsmitglieder; keine aktuelle Personenliste oder Amtszeiten importiert."
+    },
+    {
       "id": "gov-ie-government",
       "country_iso2": "IE",
       "original_name": "Government of Ireland",
@@ -247,6 +258,28 @@
       "source_checked_on": "2026-11-13",
       "source_kind": "official_institutional_overview",
       "scope_note": "Amtliches Portal von Regierungskoordination und Premierministersekretariat; keine Minister- oder Amtszeitliste importiert."
+    },
+    {
+      "id": "gov-lt-executive-overview",
+      "country_iso2": "LT",
+      "original_name": "Lietuvos Respublikos Vyriausybė",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://lrv.lt/en/ministries/",
+      "source_checked_on": "2026-11-13",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliches litauisches Regierungsportal mit Ministerienverzeichnis; keine aktuelle Kabinettsbesetzung oder Amtszeiten importiert."
+    },
+    {
+      "id": "gov-lv-executive-overview",
+      "country_iso2": "LV",
+      "original_name": "Ministru kabinets",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.mk.gov.lv/en/cabinet-composition",
+      "source_checked_on": "2026-11-13",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliche Kabinettsübersicht Lettlands; Quellenidentität geprüft, keine vollständige aktuelle Besetzung als Personendatensätze importiert."
     },
     {
       "id": "gov-ma-institution-overview",
@@ -403,6 +436,17 @@
       "source_checked_on": "2026-11-11",
       "source_kind": "official_institutional_overview",
       "scope_note": "Amtliches Regierungspersonenverzeichnis; dort erscheinende historische Namen werden nicht als heute amtierend übernommen."
+    },
+    {
+      "id": "gov-ua-executive-overview",
+      "country_iso2": "UA",
+      "original_name": "Cabinet of Ministers of Ukraine",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.kmu.gov.ua/en/catalog",
+      "source_checked_on": "2026-11-13",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Einstieg zu zentralen und lokalen Exekutivbehörden der Ukraine; keine aktuelle Kabinettsbesetzung als Personendatensätze importiert."
     },
     {
       "id": "gov-us-executive-overview",

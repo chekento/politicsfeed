@@ -58,3 +58,10 @@ Jede offizielle Wahlstatistik benötigt mindestens:
 - Nationaler Wahlkalender aus verifizierten Behördenangaben mit Datenstand.
 - Vollständige kommunale Geografie Deutschlands mit versionierten Verwaltungs- und Wahlgebietsgrenzen.
 - Barrierefreie Legenden und auditierbare Quellenformeln für echte Ergebnisstatistiken.
+
+
+## Quellenanalyse 0.1.20
+
+`source-analytics.js` computes metrics independently of UI. Success denominator = configured active feeds with a measured non-unknown state in the loaded snapshot. Paused feeds are excluded; missing states remain unknown. National coverage = unique active country IDs in the 195-state registry, excluding GLOBAL. Source title counts come from actual snapshot items.
+
+The daily charts display `news-history.json` first-observed URL counts for existing UTC observation days only, within the selected 7/30/365 calendar days ending on the latest observation. Sparklines display per-day successful transport checks divided by measured checks; days with no check break the line. These are transport and collection measures, never political reliability, popularity or real-world event counts.

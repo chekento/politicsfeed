@@ -31,6 +31,7 @@ on:
       - "design.css"
       - "design.js"
       - "profiles.js"
+      - "source-analytics.js"
       - "regions.js"
       - "config/regions.json"
       - "data/geo/**"
@@ -67,6 +68,7 @@ on:
       - "design.css"
       - "design.js"
       - "profiles.js"
+      - "source-analytics.js"
       - "regions.js"
       - "config/regions.json"
       - "data/geo/**"
@@ -137,4 +139,5 @@ jobs:
             git pull --rebase origin main
             git push origin HEAD:main
           fi
+
 

@@ -9,8 +9,8 @@ const ISO=isoMatch[1].split(" ");
 assert.equal(ISO.length,195);
 const loaded=gov.load(source,ISO);
 assert.equal(loaded.valid,true);
-assert.equal(loaded.entities.length,38);
-assert.equal(new Set(loaded.entities.map(e=>e.country_iso2)).size,38);
+assert.equal(loaded.entities.length,42);
+assert.equal(new Set(loaded.entities.map(e=>e.country_iso2)).size,42);
 assert.ok(loaded.entities.every(e=>e.source_kind==="official_institutional_overview"));
 assert.ok(loaded.entities.every(e=>e.scope_note.length>=40));
 assert.ok(loaded.entities.every(e=>["2026-11-11","2026-11-12","2026-11-13"].includes(e.source_checked_on)));
@@ -36,3 +36,6 @@ console.log("Government provenance, unknown coverage and input validation passed
 
 
 for(const c of ["AR","EG","GH","IN","KE","KR","MA","MY","NG","PH","PK","SG"])assert.equal(gov.coverage(loaded.entities,c).verified,1);
+
+
+for(const c of ["HR","LT","LV","UA"])assert.equal(gov.coverage(loaded.entities,c).verified,1);

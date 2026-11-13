@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.1.20-alpha — government directory and data-backed source analysis, 2026-11-13
+
+- Government screen follows the reference layout with a single summary strip, flag chips, local architectural illustrations, compact source cards and direct country-specific chronology actions. Search countries/institutions/domains, sort by country/review date/chronicle, and reset empty results.
+- Source analysis uses five computed metrics, daily-title area/bar charts, actual transport-status donut, national-feed coverage map and per-source observed success sparklines. Search, status, country and sorting combine; all plots have accessible descriptions or data tables. Missing measurements stay unknown.
+- Added independently checked institutional entries for Croatia, Lithuania, Latvia and Ukraine: 42 / 195 countries (21.5%). Added two dated Latvian/Ukrainian government notices: seven notices in seven countries. Party catalogue remains 134 name candidates in seven countries.
+- Browser/Android Back and Forward and direct #chronicle/#news links resolve to the right view and selected dock item.
+- Android code 20, shared web assets and retained 0.1.18 signing baseline. Native hardware review, worldwide full datasets, current cabinets and default online sync remain open.
+- Unit/packaging tests and three-width interactive browser regressions cover calculations, filters, country-specific chronology and navigation. Build results are recorded separately after CI.
+
 ## v0.1.19-alpha — chronology destination and wider primary-source coverage, 2026-11-13
 
 - Dedicated government chronology view with country/event-type filtering, original evidence links, illustrative local architecture, persistent Governments navigation selection and return navigation. Screenshots assert actual visible event cards, preventing empty captures after a long-page scroll and rerender.
@@ -579,4 +588,5 @@ Published private engineering alpha from source `4aecd8ed7f7b57f11e8f949a255395e
 
 ### Next
 See [Roadmap](docs/ROADMAP.md) and [Compliance gate](docs/COMPLIANCE.md).
+
 

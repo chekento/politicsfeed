@@ -1,8 +1,8 @@
 # PoliticsFeed — Global Political Intelligence
 
-**0.1.18 Alpha · installable private engineering preview.** Compact government/party directories, source and chronology filters, confirmed local preference files, manual-only regional selection and validated snapshot import. Complete design parity, worldwide coverage and real Samsung hardware approval remain open.
+**0.1.20 Alpha · government directory and source analysis update.** Compact government cards, combined search/sort filters, data-backed source metrics and charts, country-specific chronology and working Back/Forward links. Full design parity, worldwide datasets and Samsung hardware approval remain open.
 
-[**Download Android APK 0.1.18 Alpha**](https://github.com/chekento/politicsfeed/releases/download/v0.1.18-alpha/PoliticsFeed-0.1.18-alpha-debug.apk) · [Release and checksums](https://github.com/chekento/politicsfeed/releases/tag/v0.1.18-alpha) · [Target progress](docs/PROGRESS.md)
+[**Download Android APK 0.1.20 Alpha**](https://github.com/chekento/politicsfeed/releases/download/v0.1.20-alpha/PoliticsFeed-0.1.20-alpha-debug.apk) · [Release and checksums](https://github.com/chekento/politicsfeed/releases/tag/v0.1.20-alpha) · [Target progress](docs/PROGRESS.md)
 
 [Historische Nachrichten-Zeitreihe](docs/NEWS-HISTORY.md) · [Meine YouTube-Shortcuts](docs/YOUTUBE-SHORTCUTS.md) · [News-Prioritäten](docs/PRIORITY.md) · [Quellenzuverlässigkeit](docs/RELIABILITY.md) · [YouTube-/Wikipedia-Quellen](docs/MEDIA.md) · [Globaler Parteienkatalog](docs/PARTIES.md) · [195-Länder-Erfassungsstand](docs/PARTY-COVERAGE.md) · [Nachrichten-Geografie & Quellengruppen](docs/SIGNALS.md) · [Erklärbare News-/Wahlanalytik](docs/ANALYTICS.md) · [Fortschritt & TODO mit Prozenten](docs/STATUS.md) · [Versions-Changelog](CHANGELOG.md) · [Vollständiges Commit-Protokoll](docs/COMMIT-LOG.md) · [Offene Karten-/Geodatenlizenzen](docs/MAPS.md) · [Rechtliche Freigabeliste](docs/COMPLIANCE.md) · [Roadmap](docs/ROADMAP.md)
 
@@ -19,15 +19,15 @@
 [Gestaltungs- und Screenshot-Methode](docs/SHOWCASE.md) · [Standort und Länderheader](docs/LOCATION-PRIVACY.md) · [Eigene Quellen](docs/USER-SOURCES.md) · [Übersetzungsstrategie](docs/TRANSLATION.md)
 
 
-## Android-Test-APK · v0.1.18-alpha
+## Android-Test-APK · v0.1.20-alpha
 
-**Release-Nachweise:** [Exakte APK-Herkunft, Hashes und Prüfungen](docs/releases/v0.1.18-alpha.md). Alle fünf Dateien werden gegen die veröffentlichten SHA-256-Digests geprüft.
+**Release-Nachweise:** [Exakte APK-Herkunft, Hashes und Prüfungen](docs/releases/v0.1.20-alpha.md). Alle fünf Dateien werden gegen die veröffentlichten SHA-256-Digests geprüft.
 
-**Signaturhinweis:** 0.1.18 beginnt eine neue Alpha-Signatur. Die verlorenen Debug-Schlüssel der 0.1.16/17 erlauben kein zugesichertes direktes Update. Es wird nichts automatisch deinstalliert oder gelöscht. Künftige Main-Releases stoppen bei einer abweichenden Signatur.
+**Signaturhinweis:** 0.1.20 verwendet die seit 0.1.18 festgelegte Alpha-Signatur. Die verlorenen Debug-Schlüssel der 0.1.16/17 erlauben kein zugesichertes direktes Update. Es wird nichts automatisch deinstalliert oder gelöscht. Künftige Main-Releases stoppen bei einer abweichenden Signatur.
 
 Die installierbare, signierte Debug-APK enthält die gemeinsame Weboberfläche und einen lokalen Datenbestand. In den Einstellungen lassen sich neue Nachrichten-Snapshots als JSON-Datei importieren. Optionaler HTTPS-Abgleich erfolgt nur nach Nutzerfreigabe und benötigt einen ausdrücklich konfigurierten Endpunkt; für das private Repository wird kein öffentlicher Endpunkt angenommen. Die INTERNET-Berechtigung dient diesem nativen Abruf; es gibt keine Hintergrundsynchronisierung oder Standortübermittlung.
 
-[APK herunterladen](https://github.com/chekento/politicsfeed/releases/download/v0.1.18-alpha/PoliticsFeed-0.1.18-alpha-debug.apk) · [Importierbarer Nachrichten-Snapshot](https://github.com/chekento/politicsfeed/releases/download/v0.1.18-alpha/PoliticsFeed-news-snapshot.json) · [Release mit SHA-256 und Herkunftsnachweisen](https://github.com/chekento/politicsfeed/releases/tag/v0.1.18-alpha).
+[APK herunterladen](https://github.com/chekento/politicsfeed/releases/download/v0.1.20-alpha/PoliticsFeed-0.1.20-alpha-debug.apk) · [Importierbarer Nachrichten-Snapshot](https://github.com/chekento/politicsfeed/releases/download/v0.1.20-alpha/PoliticsFeed-news-snapshot.json) · [Release mit SHA-256 und Herkunftsnachweisen](https://github.com/chekento/politicsfeed/releases/tag/v0.1.20-alpha).
 
 Private GitHub-Downloads erfordern eine berechtigte Anmeldung. Details zu Version, exakter Quellcode-Revision, Paketgröße, APK- und Asset-Prüfsummen stehen in `RELEASE-MANIFEST.json`, `ASSET-MANIFEST.json` und `SHA256SUMS.txt` beim Release. Alpha-Debug-Signierung ist keine dauerhafte Produktionssignierung; ältere Debug-Zertifikate können abweichen. [Bauen, installieren und bekannte Grenzen](android/README.md).
 
@@ -217,3 +217,4 @@ No external JavaScript, cookies, trackers, remote fonts, embedded ads, accounts 
 | Public deployment | Not configured; repository stays private |
 
 This is a substantial initial scaffold, not the completed global coverage goal.
+
