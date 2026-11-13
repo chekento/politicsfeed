@@ -2037,13 +2037,15 @@
         "f366791bb43e0b8e1a6ed711",
         "316ea5910dd84f0d7d777176",
         "2f7011ef46d59bdf6438800a",
-        "539ffa7af540caba638316da"
+        "539ffa7af540caba638316da",
+        "3a0059f8e9ef00d92513562e",
+        "a6e3656d0ae59f0bd10c9087"
       ],
-      "collector_runs": 16,
+      "collector_runs": 17,
       "media_titles": 297,
       "new_titles_by_country": {
         "DE": 309,
-        "GLOBAL": 29
+        "GLOBAL": 31
       },
       "new_titles_by_source": {
         "breg": 16,
@@ -2070,26 +2072,26 @@
         "ts-state-th": 5,
         "ts-world": 6,
         "un-geneva-official-press": 1,
-        "un-world": 4
+        "un-world": 6
       },
       "new_titles_by_topic": {
-        "climate": 2,
+        "climate": 3,
         "economy": 2,
         "election": 1,
         "employment_ai": 1,
         "parliament": 2
       },
-      "observed_new_titles": 338,
-      "official_titles": 41,
+      "observed_new_titles": 340,
+      "official_titles": 43,
       "without_publication_date": 4
     }
   },
   "dedup_window_days": 180,
   "first_observed_date": "2026-11-10",
-  "last_run_new_titles": 0,
-  "last_run_stale_skipped": 30,
+  "last_run_new_titles": 2,
+  "last_run_stale_skipped": 0,
   "notice": "Counts distinct new RSS URL hashes FIRST OBSERVED BY THIS COLLECTOR on each UTC date, not real-world event dates, election results, topic popularity, readers or total news output. Reappearing links after dedup window may be re-counted. Older days have aggregates but no individual URL hashes. Incomplete global RSS coverage.",
-  "observed_unique_title_count_in_retained_period": 1882,
+  "observed_unique_title_count_in_retained_period": 1884,
   "schema": 1,
-  "updated_at": "2026-11-13T20:52:12.312684Z"
+  "updated_at": "2026-11-13T20:58:32.436095Z"
 }
