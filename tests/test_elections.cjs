@@ -18,6 +18,7 @@ assert.equal(api.formatPercent(rows.find(p=>p.name==='AfD').share),'20,8 %');
 assert.equal(api.formatDelta(rows.find(p=>p.name==='SPD').delta),'-9,3 Pp.');
 assert.equal(rows.find(p=>p.name==='BSW').previousShare,null);
 assert.equal(rows.find(p=>p.name==='BSW').delta,null,'A new party must not get a fabricated previous zero');
+assert.equal(api.formatShare(rows.find(p=>p.name==='BSW').share),'4,98 %','Rounding must not present a below-five share as five percent');
 assert.equal(rows.find(p=>p.name==='Übrige').share,null,'Missing current results remain unknown');
 assert.equal(api.formatPercent(null),'–');
 assert.equal(api.results(national,'first').find(p=>p.name==='SPD').votes,9936433);

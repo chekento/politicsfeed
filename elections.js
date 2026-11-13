@@ -37,10 +37,11 @@
  function mapValues(data,vote="second",metric="leader"){
   return Object.fromEntries(areas(data,"DE").map(a=>{const lead=results(a,vote).find(p=>p.share!==null),value=metric==="turnout"?turnout(a):lead?.share;
    const color=metric==="turnout"?(value===null?"#204453":value>=85?"#33edbb":value>=80?"#18af9a":value>=75?"#368281":"#486071"):lead?.color||"#204453";
-   return [a.id,{color,label:metric==="turnout"?"Wahlbeteiligung: "+formatPercent(value):(vote==="first"?"Stimmenstärkster Wahlvorschlag: ":"Stimmenstärkste Liste: ")+(lead?.name||"unbekannt")+" · "+formatPercent(value)}];
+   return [a.id,{color,label:metric==="turnout"?"Wahlbeteiligung: "+formatPercent(value):(vote==="first"?"Stimmenstärkster Wahlvorschlag: ":"Stimmenstärkste Liste: ")+(lead?.name||"unbekannt")+" · "+formatShare(value)}];
   }));
  }
  function formatPercent(value){return value===null||!Number.isFinite(value)?"–":value.toLocaleString("de-DE",{minimumFractionDigits:1,maximumFractionDigits:1})+" %";}
+ function formatShare(value){return value===null||!Number.isFinite(value)?"–":value.toLocaleString("de-DE",{minimumFractionDigits:2,maximumFractionDigits:2})+" %";}
  function formatDelta(value){return value===null||!Number.isFinite(value)?"kein Vergleich":(value>0?"+":"")+value.toLocaleString("de-DE",{minimumFractionDigits:1,maximumFractionDigits:1})+" Pp.";}
  function sourceUrl(area){const base="https://www.bundeswahlleiterin.de/bundestagswahlen/2025/ergebnisse/";
   if(!area||area.level==="country")return base+"bund-99.html";
@@ -48,5 +49,5 @@
   const codes={SH:1,HH:2,NI:3,HB:4,NW:5,HE:6,RP:7,BW:8,BY:9,SL:10,BE:11,BB:12,MV:13,SN:14,ST:15,TH:16};
   return base+"bund-99/land-"+codes[area.parent_id.slice(3)]+"/wahlkreis-"+Number(area.code)+".html";
  }
- window.PoliticsElections=Object.freeze({load,results,turnout,areas,mapValues,formatPercent,formatDelta,sourceUrl,COLORS});
+ window.PoliticsElections=Object.freeze({load,results,turnout,areas,mapValues,formatPercent,formatShare,formatDelta,sourceUrl,COLORS});
 })();

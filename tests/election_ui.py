@@ -28,8 +28,9 @@ try:
    assert '82,5 %' in page.locator('.election-metrics').inner_text()
    assert '49.649.512' in page.locator('.election-metrics').inner_text()
    assert 'Wahlarchiv' in page.locator('.page-status').inner_text() and 'Snapshot' not in page.locator('.page-status').inner_text()
-   assert '22,6 %' in page.locator('.election-party-row[data-party="CDU"]').inner_text()
-   assert '6,0 %' in page.locator('.election-party-row[data-party="CSU"]').inner_text()
+   assert '22,55 %' in page.locator('.election-party-row[data-party="CDU"]').inner_text()
+   assert '5,97 %' in page.locator('.election-party-row[data-party="CSU"]').inner_text()
+   assert '4,98 %' in page.locator('.election-party-row[data-party="BSW"]').inner_text()
    assert 'kein Vergleich' in page.locator('.election-party-row[data-party="BSW"]').inner_text()
    assert page.evaluate('document.documentElement.scrollWidth')<=width+2
    page.screenshot(path=str(OUT/f'election-{device}-results.png'),animations='disabled',full_page=True)

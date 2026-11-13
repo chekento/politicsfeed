@@ -26,7 +26,7 @@ Jedes Gebiet verlinkt sein amtliches Originalergebnis. Quelle, Lizenz, Dateihash
 
 ## Berechnung und Prüfung
 
-- Stimmenanteil = Stimmen des Wahlvorschlags / gültige Stimmen der entsprechenden Stimmenart × 100.
+- Stimmenanteil = Stimmen des Wahlvorschlags / gültige Stimmen der entsprechenden Stimmenart × 100. Die Anzeige verwendet zwei Nachkommastellen, damit zum Beispiel 4,98 % nicht zu 5,0 % gerundet wird. Es wird keine Sitz- oder Sperrklauselentscheidung daraus abgeleitet.
 - Wahlbeteiligung = Wählende / Wahlberechtigte × 100.
 - Änderung = Anteil 2025 minus Anteil der amtlichen Vorperiode, in **Prozentpunkten**.
 - Vorperiodenwerte stammen aus derselben amtlichen 2025-Datei. Sie sind auf deren Gebietsstand vergleichbar gemacht; kein gesonderter Import der ursprünglichen 2021-Wahlkreisgeometrie.

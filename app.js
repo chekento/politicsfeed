@@ -612,7 +612,7 @@ function dashboard(){
 }
 function electionPreview(){
   const api=window.PoliticsElections,panel=E("section","panel dashboard-election-preview"),area=electionRegistry.data.areas.find(a=>a.id==="DE");panel.append(headline("Wahlarchiv · Deutschland 2025","Amtliches Endergebnis"));
-  const rows=E("div","election-preview-row");for(const row of api.results(area).slice(0,3)){const item=E("div");item.append(E("span","",row.name),E("strong","",api.formatPercent(row.share)),E("small","","Zweitstimmen"));rows.append(item)}
+  const rows=E("div","election-preview-row");for(const row of api.results(area).slice(0,3)){const item=E("div");item.append(E("span","",row.name),E("strong","",api.formatShare(row.share)),E("small","","Zweitstimmen"));rows.append(item)}
   const turnout=E("div");turnout.append(E("span","","Wahlbeteiligung"),E("strong","",api.formatPercent(api.turnout(area))),E("small","","Wahltag 23.02.2025"));rows.append(turnout);panel.append(rows,info("Die Bundeswahlleiterin · Datenstand 14.03.2025 · Historischer Import mit 16 Ländern und 299 Wahlkreisen."),B("Amtliche Ergebnisse erkunden",()=>{state.electionTab="results";Object.assign(electionSelection,{country:"DE",state:"DE",constituency:"",search:""});changeView("elections")},"btn outline"));return panel;
 }
 function setupWizard(){
