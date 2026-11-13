@@ -1,3 +1,19 @@
+# Current 0.1.21 candidate
+
+The official 2025 Bundestag archive and linked atlas are implemented; browser/Android validation and publication are in progress. Current scoped completion, counted data coverage and estimates: [PROGRESS.md](PROGRESS.md). Source/method: [ELECTION-ARCHIVE.md](ELECTION-ARCHIVE.md).
+
+- [x] Official results: Bund, all 16 Länder, all 299 Wahlkreise; first/second votes and comparable prior period.
+- [x] Turnout, party shares, null-value handling, aggregate/party reconciliation and strict invalid-data rejection.
+- [x] Searchable constituency selector, selectable state maps, complete data table and source evidence.
+- [x] Dashboard result entry; linked country brief and all-state German headline-mention map.
+- [x] 16 local JavaScript suites, 58 Python tests and deterministic offline packaging.
+- [ ] Candidate browser/Android checks and exact release verification.
+- [ ] Full worldwide datasets, live results and real-device acceptance.
+
+Earlier entries below are historical and do not override the current table.
+
+---
+
 # Current implementation update — 2026-11-12
 
 Current target percentages and alpha-release checklist: [PROGRESS.md](PROGRESS.md). The older percentage table below is historical.
@@ -320,3 +336,4 @@ See [YOUTUBE-SHORTCUTS.md](YOUTUBE-SHORTCUTS.md), [PRIORITY.md](PRIORITY.md), [M
 ### 0.1.18 release correction
 
 0.1.17 added compact directories, untruncated parties, source/chronology filters and confirmed local preference files. An extra signer comparison found that 0.1.16/17 keys were not retained at the actual SDK location. The 0.1.18 correction caches both locations and blocks future main publication on identity drift. Existing old debug installs may reject updates; no automatic uninstall/data erasure. [Current percentages and exact release evidence](PROGRESS.md).
+

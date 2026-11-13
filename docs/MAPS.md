@@ -1,3 +1,9 @@
+# Aktueller Kartenstand 0.1.21
+
+Der Atlas öffnet nach der Landesauswahl einen verknüpften Länderüberblick. Alle 16 deutschen Bundesländer sind über die Nachrichten-Ortsnennungskarte auswählbar. Das separate [Wahlarchiv](ELECTION-ARCHIVE.md) bietet Landesfarben für amtliche Stimmenmehrheiten und Wahlbeteiligung der Bundestagswahl 2025. Die Grenzflächen bleiben vereinfachte Natural-Earth-Geometrien; keine Wahlkreis- oder Gemeindegrenzen.
+
+Es gibt keinen festen Ortsmarker oder persönlichen Standardstandort. Freiwillige Geräteortung erfolgt ausschließlich nach bewusster Freigabe und lokal. Ältere Konzeptnotizen unten sind historisch.
+
 # Maps and open geodata — PoliticsFeed v0.1.1-alpha
 
 ## v0.1.3-alpha — Einfache quellengestützte Ortsnennungs-Ebene
@@ -10,7 +16,7 @@ Die genaue Signalmethode und Einschränkungen stehen in [SIGNALS.md](SIGNALS.md)
 - World: 177 simplified Natural Earth Admin-0 geometries in data/geo/world-110m.geojson. Source: https://github.com/datasets/geo-boundaries-world-110m/blob/main/countries.geojson; original dataset Natural Earth, public domain / ODC-PDDL distribution.
 - Germany: 16 states from https://github.com/BenPortner/geojson-atlas/blob/main/geojson/natural_earth/countries/10m/DE.geojson; Natural Earth Admin-1; derived collection published CC0.
 - Both copies were reduced by retaining sampled vertices, rounding coordinates to 3 decimal places, and removing extraneous properties. This is modified, non-official geometry. Not suitable for legal use or detailed municipality boundaries.
-- Coarse marker Ahrensburg at approximately 10.24 E / 53.68 N does not represent the user location. No location permissions.
+- No fixed city marker. Coarse device location is optional and requires explicit consent.
 
 ## Geographic quality / disputed borders
 - Natural Earth's presentation may differ from individual states' interpretations of disputed borders. PoliticsFeed endorses no border claims.
@@ -30,3 +36,4 @@ Die genaue Signalmethode und Einschränkungen stehen in [SIGNALS.md](SIGNALS.md)
 - OpenStreetMap tile usage: https://operations.osmfoundation.org/policies/tiles/
 - OSM tile servers are a volunteer-funded service, NOT unrestricted free infrastructure. In particular public OSM tiles prohibit bulk downloading and offline prefetch.
 - Before a public release, re-check each dataset's attribution, source and deployment licence.
+

@@ -101,6 +101,15 @@ try:
    page.screenshot(path=str(OUT/f'election-{device}-light.png'),animations='disabled',full_page=True)
    assert page.evaluate('document.documentElement.scrollWidth')<=width+2
    page.close()
+  failure=browser.new_page()
+  failure.on('pageerror',lambda e:errors.append(str(e)))
+  failure.route('**/data/elections/btw2025.json',lambda route:route.fulfill(status=503,body='unavailable'))
+  failure.goto('http://127.0.0.1:8767/#elections',wait_until='networkidle')
+  assert failure.locator('.election-unavailable').count()==1
+  assert failure.locator('.election-results').count()==0
+  failure.locator('.sidebar [data-view="news"]').click()
+  assert failure.locator('.articles').count()==1
+  failure.close()
   assert not errors,errors
   browser.close()
  print('Official election/atlas checks passed: 390/834/1440px, votes, comparisons, search, maps, missing data, tables, light mode, no persistence.')
