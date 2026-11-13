@@ -3,7 +3,7 @@ import os
 from pathlib import Path
 import subprocess
 import time
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import sync_playwright, expect
 
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'artifacts/visual';OUT.mkdir(parents=True,exist_ok=True)
@@ -47,9 +47,9 @@ try:
    page.get_by_role('button',name='▣ System',exact=True).click()
    page.emulate_media(color_scheme='light')
    # The system setting follows the OS without an additional user click.
-   page.wait_for_function("document.documentElement.dataset.theme==='light'")
+   expect(page.locator('html')).to_have_attribute('data-theme','light')
    page.emulate_media(color_scheme='dark')
-   page.wait_for_function("document.documentElement.dataset.theme==='dark'")
+   expect(page.locator('html')).to_have_attribute('data-theme','dark')
    assert page.evaluate("localStorage.getItem('politicsfeed-v0.1-local-settings')") is None
    page.close()
   assert not errors,errors
