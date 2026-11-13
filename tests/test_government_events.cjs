@@ -9,8 +9,8 @@ assert.equal(entries.valid,true);
 const events=JSON.parse(fs.readFileSync("data/government-events.json","utf8"));
 const result=gov.loadEvents(events,entries.entities,ISO);
 assert.equal(result.valid,true);
-assert.equal(result.events.length,5);
-assert.deepEqual(new Set(result.events.map(x=>x.country_iso2)),new Set(["FR","DK","SI","NO","JP"]));
+assert.equal(result.events.length,7);
+assert.deepEqual(new Set(result.events.map(x=>x.country_iso2)),new Set(["FR","DK","SI","NO","JP","LV","UA"]));
 for(const event of result.events){
   assert.equal(gov.validEvent(event,entries.entities,ISO),true);
   assert.ok(entries.entities.some(x=>x.id===event.institution_id&&x.country_iso2===event.country_iso2));
@@ -32,3 +32,4 @@ assert.equal(all[all.length-1].country_iso2,"FR");
 assert.equal(gov.timeline(result.events,"AD").length,0);
 assert.equal(result.events.filter(x=>x.event_type==="cabinet_reshuffle").length,2);
 console.log("Official government notice evidence, timing, references and chronology passed.");
+

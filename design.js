@@ -8,7 +8,7 @@
    const b=B('',()=>changeView(id),'section-link'+(state.view===id?' active':''));b.append(icon(token),E('span','',label));b.setAttribute('aria-current',state.view===id?'page':'false');b.dataset.destination=id;root.append(b);
   }
   const dashboard=nav.querySelector('[data-view=dashboard]');if(dashboard)nav.prepend(dashboard);
-  for(const b of nav.querySelectorAll('[data-view]')){const span=b.querySelector('span');if(span){span.replaceChildren(icon(b.dataset.view));}b.setAttribute('aria-current',b.dataset.view===(state.view==='chronicle'?'governments':state.view)?'page':'false')}
+  for(const b of nav.querySelectorAll('[data-view]')){const span=b.querySelector('span');if(span){span.replaceChildren(icon(b.dataset.view));}b.classList.toggle('active',b.dataset.view===(state.view==='chronicle'?'governments':state.view));b.setAttribute('aria-current',b.dataset.view===(state.view==='chronicle'?'governments':state.view)?'page':'false')}
  }
  function lineChart(items){const rows=window.PoliticsCharts.days(items),p=E('div','activity-chart');
   p.append(E('strong','activity-total',items.length.toLocaleString('de-DE')),E('span','note','RSS-Titel im gewählten Snapshot'));
@@ -38,9 +38,43 @@
   if(state.view==='governments'){
    const timeline=view.querySelector('.gov-timeline');if(timeline){const link=B('Regierungs-Chronik ansehen',()=>changeView('chronicle'),'btn outline chronicle-jump');hero?.after(link)}
   }
-  if(state.view==='governments')governmentDesign();
+  if(state.view==='sources')sourceDesign();
   if(state.view==='parties'&&state.partySubtab!=='shortcuts')partyDesign();
   if(state.view==='settings')settingsDesign();
+ }
+ function sourceDesign(){
+  const model=window.PoliticsSourceAnalytics.summarize(catalog,news,ISO),stats=view.querySelector(':scope>.stats');
+  stats.classList.add('source-metrics');stats.replaceChildren();
+  for(const [label,value,detail] of [['Aktive Feeds',model.enabled,'von '+model.total+' Quellen'],['Erfolgreiche Abrufe',model.success===null?'–':model.success.toLocaleString('de-DE',{maximumFractionDigits:1})+' %',model.counts.ok+' von '+model.checked+' gemessenen Feeds'],['Nationale Abdeckung',model.coverage.length+' / '+ISO.length,'Länder mit eigenen Feeds'],['RSS-Titel',model.articles.toLocaleString('de-DE'),'Im geladenen Snapshot'],['Erfasste Tage',Object.keys(newsHistory.days||{}).length,'Tatsächliche Beobachtungen']])stats.append(stat(label,value,detail));
+  const oldHealth=view.querySelector('.reliability-panel'),grid=E('div','source-analytics-grid');stats.after(grid);
+  const activity=E('section','panel source-volume'),period=E('select','field');period.setAttribute('aria-label','Zeitraum der Feed-Aktivität');for(const [v,l] of [[7,'7 Tage'],[30,'30 Tage'],[365,'365 Tage']])period.append(new Option(l,v));period.value=state.sourceChartPeriod;period.addEventListener('change',()=>{state.sourceChartPeriod=Number(period.value);render()});const heading=headline('Erstmals erfasste Titel');heading.lastChild.replaceWith(period);activity.append(heading);
+  const days=window.PoliticsSourceAnalytics.history(newsHistory,state.sourceChartPeriod);activity.append(historyChart(days),info(days.length+' belegte Tage · neue URL-Hashes je Erfassungstag, keine Ereigniszahl. Fehlende Tage werden nicht ergänzt.'));grid.append(activity);
+  const health=E('section','panel source-status-panel');health.append(headline('Abrufstatus','Letzter Snapshot'));
+  const labels={ok:'Abruf OK',failed:'Fehler',blocked:'Gesperrt',rate_limited:'Rate-Limit',invalid:'Ungültig',unknown:'Nicht gemessen',disabled:'Serverseitig aus'},colors={ok:'#00e6b6',failed:'#ff757d',blocked:'#f4b75b',rate_limited:'#e2d166',invalid:'#ce8fff',unknown:'#8398ac',disabled:'#355e73'};
+  const donut=E('div','source-donut-layout'),svg=svgNode('svg',{viewBox:'0 0 180 180',role:'img','aria-label':'Abrufstatus: '+Object.entries(model.counts).map(([key,count])=>labels[key]+': '+count).join(', ')});let offset=0;
+  svg.append(svgNode('circle',{cx:90,cy:90,r:68,fill:'none',stroke:'#234b60','stroke-width':17}));
+  for(const [key,count] of Object.entries(model.counts)){if(!count||!model.total)continue;const share=count/model.total*100;svg.append(svgNode('circle',{cx:90,cy:90,r:68,fill:'none',stroke:colors[key],'stroke-width':17,pathLength:100,'stroke-dasharray':share+' '+(100-share),'stroke-dashoffset':-offset,transform:'rotate(-90 90 90)'}));offset+=share;}
+  svg.append(svgNode('text',{x:90,y:87,'text-anchor':'middle',class:'donut-value'},String(model.counts.ok)),svgNode('text',{x:90,y:110,'text-anchor':'middle',class:'donut-caption'},'Abruf OK'));
+  const legend=E('div','source-status-legend');for(const [key,count] of Object.entries(model.counts)){if(!count)continue;const line=E('div'),dot=E('i');dot.style.backgroundColor=colors[key];line.append(dot,E('span','',labels[key]),E('strong','',count));legend.append(line)}donut.append(svg,legend);health.append(donut,info('Technischer Abrufstatus, keine Bewertung der journalistischen Verlässlichkeit.'));grid.append(health);
+  const geography=E('section','panel source-coverage');geography.append(headline('Geografische Abdeckung',model.coverage.length+' / '+ISO.length+' Staaten'));const map=E('div','source-coverage-map');geography.append(map,info('Eigene nationale Feeds: '+(model.coverage.map(countryName).join(', ')||'noch keine')+'. Internationale Feeds zählen nicht als nationale Abdeckung.'));grid.append(geography);
+  window.PoliticsMaps.mount(map,{mode:'world',codes:ISO,selected:state.sourceRegistryCountry,onSelect:code=>{state.sourceRegistryCountry=code;render()}}).then(()=>{for(const region of map.querySelectorAll('.geo-region'))if(model.coverage.includes(region.dataset.id))region.classList.add('has-source')});
+  const history=E('section','panel source-history-summary');history.append(headline('Erfassungsverlauf','Belegte Messreihe'),E('strong','source-history-total',days.reduce((sum,d)=>sum+d.count,0).toLocaleString('de-DE')),info('Neue Titel im ausgewählten Zeitraum'),historyChart(days,true));const details=E('details','source-method');details.append(E('summary','','Abrufhistorie und Methodik'));if(oldHealth)details.append(oldHealth);history.append(details);grid.append(history);
+  const register=view.querySelector('.registry-controls')?.parentElement;if(register){register.classList.add('source-register-panel');const header=E('div','source-register-header');for(const label of ['Quelle / Feed','Gebiet · Titel im Snapshot','Anzeige'])header.append(E('span','',label));register.querySelector('.registry-result-count')?.after(header);}
+  for(const row of view.querySelectorAll('.compact-source-row')){
+   const id=row.dataset.sourceId,source=catalog.sources.find(s=>s.id===id),name=row.querySelector('.source-description strong');if(name){const mark=E('span','source-avatar',source.type==='official'?'▥':source.name.slice(0,1));name.before(mark);}
+   const trend=window.PoliticsSourceAnalytics.healthDays(sourceHistory,id,7),metrics=row.querySelector('.source-measurements');if(metrics){const spark=E('div','source-sparkline');spark.append(E('span','','Abruf-Erfolg je Messtag'),miniTrend(trend));metrics.append(spark);}
+  }
+ }
+ function svgNode(tag,attrs={},text){const element=document.createElementNS('http://www.w3.org/2000/svg',tag);for(const [k,v] of Object.entries(attrs))element.setAttribute(k,v);if(text!==undefined)element.textContent=text;return element;}
+ function miniTrend(rows){const svg=svgNode('svg',{viewBox:'0 0 110 28',role:'img','aria-label':rows.length?rows.map(r=>r.day+': '+(r.success===null?'nicht gemessen':Math.round(r.success)+' Prozent')).join(', '):'Keine Abrufhistorie'});let previous=null;for(let i=0;i<rows.length;i++){const r=rows[i];if(r.success===null){previous=null;continue;}const point=[6+i*98/Math.max(rows.length-1,1),23-r.success/100*18];if(previous)svg.append(svgNode('line',{x1:previous[0],y1:previous[1],x2:point[0],y2:point[1],stroke:'#36efc6','stroke-width':2}));svg.append(svgNode('circle',{cx:point[0],cy:point[1],r:2.3,fill:'#36efc6'}));previous=point;}return svg;}
+ function historyChart(rows,bars=false){
+  const wrapper=E('div','source-history-chart');if(!rows.length){wrapper.append(E('p','empty','Noch keine Erfassungstage vorhanden.'));return wrapper;}
+  const max=Math.max(1,...rows.map(r=>r.count)),svg=svgNode('svg',{viewBox:'0 0 540 190',role:'img','aria-label':'Erstmals erfasste RSS-Titel je belegtem Tag'});
+  for(let i=0;i<4;i++){const y=20+i*43;svg.append(svgNode('line',{x1:42,y1:y,x2:520,y2:y,stroke:'#275064','stroke-width':1}),svgNode('text',{x:35,y:y+4,'text-anchor':'end',class:'source-axis'},Math.round(max*(1-i/3)).toLocaleString('de-DE')));}
+  const points=rows.map((row,i)=>[rows.length===1?280:55+i*450/(rows.length-1),149-row.count/max*129]);
+  if(!bars){if(points.length>1){const d=points.map(([x,y],i)=>(i?'L':'M')+x+','+y).join(' ');svg.append(svgNode('path',{d:d+' L'+points.at(-1)[0]+',149 L'+points[0][0]+',149 Z',fill:'#00d9b2','fill-opacity':'.15'}),svgNode('path',{d,stroke:'#2ce9bd','stroke-width':3,fill:'none'}));}}
+  rows.forEach((row,i)=>{const [x,y]=points[i],node=bars?svgNode('rect',{x:x-9,y,width:18,height:Math.max(1,149-y),rx:3,fill:'#14d5ad'}):svgNode('circle',{cx:x,cy:y,r:4,fill:'#81ffe0'});node.append(svgNode('title',{},row.day+': '+row.count));svg.append(node);if(i%Math.max(1,Math.ceil(rows.length/6))===0)svg.append(svgNode('text',{x,y:174,'text-anchor':'middle',class:'source-axis'},row.day.slice(5)));});wrapper.append(svg);
+  const table=E('details','chart-data-list');table.append(E('summary','','Datentabelle'));const t=E('table'),caption=E('caption','','Tatsächlich beobachtete Erfassungstage');t.append(caption);const head=E('tr');for(const title of ['Tag (UTC)','Neue Titel','Amtliche Titel','Medientitel'])head.append(E('th','',title));const thead=E('thead');thead.append(head);t.append(thead);const body=E('tbody');for(const row of rows){const tr=E('tr');for(const value of [row.day,row.count,row.official,row.media])tr.append(E('td','',value));body.append(tr)}t.append(body);table.append(t);wrapper.append(table);return wrapper;
  }
  function disclosure(node,label,cls){if(!node)return null;const d=E('details',cls||'evidence-disclosure');const summary=E('summary','',label);node.before(d);d.append(summary,node);return d}
  function governmentDesign(){
@@ -71,3 +105,4 @@
  const systemTheme=matchMedia('(prefers-color-scheme: light)');systemTheme.addEventListener?.('change',()=>{if(state.theme==='system')applyTheme()});
  window.PoliticsDesign=Object.freeze({enhance,lineChart,applyTheme,icon});
 })();
+

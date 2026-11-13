@@ -24,3 +24,11 @@ Fünf handkuratierte **historische bzw. datierte amtliche Regierungsmitteilungen
 
 ## Was für eine belastbare globale Chronik fehlt
 Vollständiges datiertes Amts-/Kabinettsregister, Änderungs-/Korrekturversionen, Quellen-Ausfälle, mehrsprachige Semantik, Länder- und Regionalschlüssel, partei-/koalitionshistorische Beziehungen, unabhängige Archivierung, prüfbare Regierungsbeschlüsse und öffentlicher Nutzungs-/Personendatenaudit. Siehe [GOVERNMENTS.md](GOVERNMENTS.md) und [GitHub Issue #21](https://github.com/chekento/politicsfeed/issues/21).
+
+
+## Neue Belege in 0.1.20 · geprüft 13.11.2026
+
+- [Lettland: Regierungsantritt am 28.05.2026](https://www.mk.gov.lv/en/article/government-led-andris-kulbergs-assumes-office), Mitteilung vom 29.05.2026. Ereignisdatum und Veröffentlichungsdatum bleiben getrennt.
+- [Ukraine: Ernennungsmitteilung vom 16.07.2026](https://www.kmu.gov.ua/en/news/verkhovna-rada-pryznachyla-serhiia-koretskoho-premier-ministrom-ukrainy).
+
+Gesamt: sieben einzelne datierte Mitteilungen aus sieben Ländern. Die Quelle belegt jeweils den damaligen Vorgang, keine unveränderte heutige Besetzung.

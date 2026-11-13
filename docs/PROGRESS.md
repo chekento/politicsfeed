@@ -1,10 +1,10 @@
-# Target progress — 2026-11-12
+# Target progress — 2026-11-13
 
 Engineering estimates below assess the complete requested product, not test coverage or factual dataset completeness. They are rounded planning assessments, not measured percentages of code or work hours. This table supersedes the older historical percentage table in STATUS.md.
 
 | Target | Estimated implementation | Main remaining work |
 | --- | ---: | --- |
-| GUI across ten reference concepts | 55% | imagery, map/election fidelity and accessibility polish |
+| GUI across ten reference concepts | 60% | remaining header/article imagery, map/election fidelity, accessibility review |
 | Responsive Web / Android UI | 80% | real-device review, performance/accessibility refinement |
 | Manual regions; no example default/menu | 100% | delivered behavior with browser regression checks |
 | Personal source management | 90% | actual user-source RSS ingestion beyond bookmarks |
@@ -14,9 +14,9 @@ Engineering estimates below assess the complete requested product, not test cove
 
 ## Counted source coverage (different metric)
 
-- Government institutional entry countries: 26 / 195 = 13.3%. This is not complete cabinet coverage.
-- Party-name candidate countries: 6 / 195 = 3.1%. None is claimed fully covered.
-- National party-name candidates: 116; legal/activity status is not automatically verified.
+- Government institutional entry countries: 42 / 195 = 21.5%. This is not complete cabinet coverage.
+- Party-name candidate countries: 7 / 195 = 3.6%. None is claimed fully covered.
+- National party-name candidates: 134; legal/activity status is not automatically verified.
 - German federal states manually selectable with official evidence: 16 / 16 = 100%. This is not complete district/municipality coverage.
 
 ## 0.1.16 Alpha release checklist
@@ -63,3 +63,10 @@ Final release checklist: **10/10 complete for this alpha**, distinct from the pr
 - Source `c2c3ad12c92ed6f5de44a688b2fbbb63788948c8`; APK 1,659,650 bytes; SHA-256 `4adf3b7ca1c307430d19d5dcaa30e67698d790e7cbaf682a37a0a2ae51a7d766`.
 - Five release files and 72 embedded assets verified. Complete three-width candidate/main Chromium, main application and main Android build/publication pass. All 30 current gallery images were published by green main #43286746282.
 - Actual SDK signing key retention confirmed by main build log. 0.1.18 becomes the alpha certificate baseline; older 0.1.16/17 direct upgrades are not promised. Permanent production signing and Samsung hardware review remain open.
+
+
+## 0.1.20 increment · 2026-11-13
+
+Government directory and source analysis substantially redesigned toward the corresponding reference images. New combined filters, per-country chronology and genuine view-history navigation. Four new national primary-source entries and two dated official notices. Seven notices are not a complete world chronology. Existing lack of current cabinet/office-holder records and worldwide parties/elections remains open.
+
+GUI estimate moves from 55% to 60% for the full ten-view target; this is a planning estimate. Responsive/function estimates stay unchanged until hardware verification. Local 15 JS suites, 50 Python tests and packaging pass; browser/Android candidate results recorded after CI.

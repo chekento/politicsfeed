@@ -113,23 +113,21 @@ try:
             go("governments")
             assert page.locator('select[aria-label="Regierungsland auswählen"]').count()==1
             assert "Bundeskabinett" in page.locator("#view").inner_text(),"German official institutional source missing"
-            assert "38 von 195 Staaten" in page.locator("#view").inner_text()
-            assert page.locator(".gov-country-chip").count()==38,"Expected 38 explicit official-source country shortcuts"
-            assert page.locator(".gov-event-grid .gov-event-card").count()==5,"Five dated government notices missing"
-            assert page.locator(".gov-timeline").count()==1,"Provenance timeline missing"
-            assert "sekundäre Recherchehilfe" in page.locator(".gov-timeline").inner_text()
-            page.locator(".gov-country-picker > summary").click()
-            page.locator(".gov-country-chip").filter(has_text="Schweiz").click()
-            assert "Schweizerischer Bundesrat" in page.locator("#view").inner_text(),"Swiss government source not selectable"
-            assert page.locator('select[aria-label="Regierungsland auswählen"]').input_value()=="CH"
-            page.locator(".gov-event-grid .gov-event-card").filter(has_text="Nomination du gouvernement").get_by_role("button",name="Land auswählen").click()
-            assert page.locator('select[aria-label="Regierungsland auswählen"]').input_value()=="FR"
-            assert "Composition du Gouvernement" in page.locator("#view").inner_text()
-            assert page.locator(".gov-country-event").count()==1,"Date-backed French governmental notice not connected to institution"
-            assert page.locator(".gov-country-event .gov-event-date").inner_text()=="2026-02-26","Official timeline effective date must be the verified ISO date"
-            page.locator('select[aria-label="Regierungsland auswählen"]').select_option("AD")
-            assert "nicht, dass dieses Land keine Regierung" in page.locator("#view").inner_text()
-            assert "keine datiert überprüfte Regierungsänderung" in page.locator("#view").inner_text()
+            assert page.locator('.compact-gov-entry').count()==42
+            assert page.locator('.gov-country-chip').count()==9
+            page.locator('.gov-country-chip').filter(has_text='Schweiz').click()
+            assert 'Schweizerischer Bundesrat' in page.locator('#view').inner_text()
+            assert page.get_by_label('Regierungsland auswählen',exact=True).input_value()=='CH'
+            page.get_by_label('Regierungsland auswählen',exact=True).select_option('FR')
+            assert 'Composition du Gouvernement' in page.locator('#view').inner_text()
+            page.locator('.country-chronicle').click()
+            assert page.locator('#view').get_attribute('data-page')=='chronicle'
+            assert page.locator('.gov-event-card').count()==1
+            assert page.locator('.gov-event-date').inner_text()=='2026-02-26'
+            page.locator('.gov-event-card').get_by_role('button',name='Land auswählen').click()
+            assert page.get_by_label('Regierungsland auswählen',exact=True).input_value()=='FR'
+            page.get_by_label('Regierungsland auswählen',exact=True).select_option('AD')
+            assert 'nicht, dass dieses Land keine Regierung' in page.locator('#view').inner_text()
             page.screenshot(animations="disabled",path=str(OUT/(device+"-governments.png")),full_page=True)
             go("world")
             page.locator(".geo-map").wait_for(timeout=12000)

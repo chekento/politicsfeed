@@ -36,3 +36,12 @@ Full visual parity is not complete: architectural raster/header photography and 
 ## 0.1.17 increment
 
 Compact government rows expose source scope in disclosures. All 116 party candidates now remain visible, with country badges and collapsible research panels; the previous silent 70-row cap is removed. Country-distribution bars use the actual partial register, not ideological strength estimates. Source analysis adds status/search controls and real snapshot counts. Chronology has country/type filtering. Settings add local JSON backup/restore with confirmation, version/size checks and no exported consent or coordinates. These changes advance visual/interaction coverage; they do not complete all ten reference screens.
+
+
+## 0.1.20 · 13.11.2026
+
+Government reference: integrated metrics strip, country/flag chips, compact illustrated source cards, primary-source actions, scoped chronology, search and three sort orders. Illustrations are local SVGs, no implied institutional photography.
+
+Source-analysis reference: five measured metrics, observed daily-title history (7/30/365-day selectors), area/bar chart with tables, transport-status donut, national-feed map, compact source rows and success sparklines, country/status/search/sort combinations. The map counts only explicitly enabled national sources; global feeds never count as coverage of 195 states. Charts never interpolate missing days or rate journalistic truth. Source health method stays expandable.
+
+Routes are reflected in URL hashes and respond to native browser history, including direct chronicle links. No physical-device approval implied by Chromium checks.

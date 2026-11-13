@@ -68,3 +68,19 @@ Das externe US-Behördenverzeichnis [CIA World Leaders](https://www.cia.gov/reso
 
 ## Technische Prüfungen
 `tests/test_governments.cjs`, `tests/test_government_events.cjs` und echte Chromium-Desktop-/Smartphone-Prüfungen testen Quellen-/Ereignisvalidierung, Quellenabdeckung, Länderwechsler, Länder ohne Daten und amtliche Beleglinks. Ein grüner Test ist keine amtliche Zertifizierung, keine aktuelle ministerielle Besetzungsprüfung und keine Freigabe zur öffentlichen Veröffentlichung.
+
+
+## Ergänzung 0.1.20 · 13.11.2026
+
+42 von 195 Staaten (21,5 %) besitzen mindestens einen Institutions-Einstieg; 153 sind noch offen. Vier neue amtliche Seiten wurden inhaltlich abgerufen:
+
+| Staat | Institution | Amtlicher Beleg | Prüftag |
+| --- | --- | --- | --- |
+| HR | Vlada Republike Hrvatske | [Government Members](https://vlada.gov.hr/government-members/15051) | 2026-11-13 |
+| LT | Lietuvos Respublikos Vyriausybė | [Ministries](https://lrv.lt/en/ministries/) | 2026-11-13 |
+| LV | Ministru kabinets | [Cabinet composition](https://www.mk.gov.lv/en/cabinet-composition) | 2026-11-13 |
+| UA | Cabinet of Ministers of Ukraine | [Central and local executive authorities](https://www.kmu.gov.ua/en/catalog) | 2026-11-13 |
+
+Die beiden datierten Mitteilungen zu Lettland (28.05.2026, veröffentlicht 29.05.) und Ukraine (16.07.2026) sind als Einzelereignisse hinzugekommen. Aktuelle Personenbesetzungen werden daraus nicht abgeleitet. Gesamtchronik: sieben Mitteilungen in sieben Staaten. Suche, Sortierung und Direktwahl der jeweiligen Landes-Chronik sind vollständig auf den vorhandenen Bestand beschränkt.
+
+Weitere recherchierte Seiten aus CL, MX, IL, CO, ID und AE wurden bei unlesbarem Abruf/403/Timeout nicht in den neuen verifizierten Bestand aufgenommen.
