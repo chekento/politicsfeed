@@ -130,12 +130,14 @@ try:
             assert 'nicht, dass dieses Land keine Regierung' in page.locator('#view').inner_text()
             page.screenshot(animations="disabled",path=str(OUT/(device+"-governments.png")),full_page=True)
             go("world")
-            page.locator(".geo-map").wait_for(timeout=12000)
+            page.get_by_role('img',name='Interaktive politische Weltkarte',exact=True).wait_for(timeout=12000)
             page.screenshot(animations="disabled",path=str(OUT/(device+"-worldmap.png")),full_page=True)
             assert "aktivierten, direkt national zugeordneten" in page.locator(".country-source-summary").inner_text()
             no_feed=page.locator(".country-option").filter(has_text="Andorra")
             assert "Keine nationale RSS-Quelle" in no_feed.locator(".country-coverage").inner_text()
             no_feed.locator(".country-button").click()
+            assert page.locator('#view').get_attribute('data-page')=='world'
+            page.locator('.world-country-detail').get_by_role('button',name='Nachrichten',exact=True).click()
             assert page.locator(".country-no-feed").count()==1,"No explicit missing national RSS notice"
             assert page.locator(".news-history-unavailable").count()==1,"No sources must not create zero-value bars"
             assert page.locator(".news-history-graph").count()==0
@@ -143,6 +145,7 @@ try:
             assert page.locator(".news-history-unavailable").count()==0
             assert page.locator(".news-history-graph").count()==1,"Existing observed German RSS history should be shown"
             go("elections")
+            page.get_by_role('button',name='Wahl-Nachrichten',exact=True).click()
             assert "KEINE AMTLICHEN" in page.locator("#view").inner_text()
             assert page.locator(".chart-card").count()>=2
             page.screenshot(animations="disabled",path=str(OUT/(device+"-elections.png")),full_page=True)
@@ -286,4 +289,5 @@ try:
 finally:
     process.terminate()
     process.wait(timeout=5)
+
 

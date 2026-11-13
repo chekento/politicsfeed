@@ -1,3 +1,15 @@
+# v0.1.21-alpha · 2026-11-13
+
+- New official Bundestag 2025 result archive: 1 federal / 16 state / 299 constituency results, first and second votes, turnout, comparable prior-period changes and complete tables.
+- Official state result / turnout maps, accessible state list and constituency search. Original source, dates, licence and CSV checksum remain visible; unknown values remain null.
+- Result ingestion and browser validation reconcile total and party votes across all territorial levels. Invalid data fails closed.
+- Linked atlas country briefs and all-state German RSS-mention map. Explicit links to news, government sources, parties and available election results.
+- Dashboard historical-result preview; independent archive country filter; no personal German default.
+- New three-width election/atlas browser regression suite, 16 JavaScript suites and 58 Python unit tests. Candidate browser/Android verification and final APK checks are documented separately.
+- Still incomplete: worldwide elections/parties/governments, live results, actual Samsung acceptance and full photographic reference parity.
+
+---
+
 # Changelog
 
 ## v0.1.20-alpha — government directory and data-backed source analysis, 2026-11-13
@@ -588,5 +600,6 @@ Published private engineering alpha from source `4aecd8ed7f7b57f11e8f949a255395e
 
 ### Next
 See [Roadmap](docs/ROADMAP.md) and [Compliance gate](docs/COMPLIANCE.md).
+
 
 

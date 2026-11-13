@@ -1,3 +1,9 @@
+# Aktueller Stand 0.1.21
+
+Das **[amtliche Wahlarchiv](ELECTION-ARCHIVE.md)** ist implementiert: Bundestagswahl 2025, Bund / 16 Länder / 299 Wahlkreise, Erst-/Zweitstimmen, Beteiligung und amtliche Vorperiodenvergleiche. Es ist vom RSS-Wahl-Nachrichtenradar getrennt. Weitere weltweite Wahlen, Sitze, Prognosen und Live-Auszählung bleiben offen.
+
+Der folgende Konzeptteil dokumentiert ältere Planungsstände.
+
 # PoliticsFeed — intelligentes Nachrichten- und Wahldashboard (Konzept & implementierter Teil)
 
 **Stand:** v0.1.2-alpha, 2026-11-10. Die Newsroom-Diagramme sind implementiert. Amtliche Ergebnisstatistiken sind vorerst nur ein Datenvertrag und KEINE Live-Funktion.
@@ -65,3 +71,4 @@ Jede offizielle Wahlstatistik benötigt mindestens:
 `source-analytics.js` computes metrics independently of UI. Success denominator = configured active feeds with a measured non-unknown state in the loaded snapshot. Paused feeds are excluded; missing states remain unknown. National coverage = unique active country IDs in the 195-state registry, excluding GLOBAL. Source title counts come from actual snapshot items.
 
 The daily charts display `news-history.json` first-observed URL counts for existing UTC observation days only, within the selected 7/30/365 calendar days ending on the latest observation. Sparklines display per-day successful transport checks divided by measured checks; days with no check break the line. These are transport and collection measures, never political reliability, popularity or real-world event counts.
+

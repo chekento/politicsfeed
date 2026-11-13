@@ -26,6 +26,9 @@ jobs:
           node --check design.js
           node --check profiles.js
           node --check source-analytics.js
+          node --check elections.js
+          node --check election-ui.js
+          node tests/test_elections.cjs
           node tests/test_source_analytics.cjs
           node tests/test_profiles.cjs
           node --check regions.js
@@ -171,5 +174,6 @@ jobs:
           grep -q 'assets/icon.svg' index.html
           test -s docs/COMPLIANCE.md
           grep -q "Content-Security-Policy" index.html
+
 
 

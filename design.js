@@ -25,7 +25,7 @@
   applyTheme();sectionNavigation();view.dataset.page=state.view;
   if(!document.getElementById('profile-settings')){const button=B('',()=>changeView('settings'),'profile-settings');button.id='profile-settings';button.setAttribute('aria-label','Einstellungen öffnen');button.append(icon('profile'));document.querySelector('.topbar-toolbar')?.append(button)}
   view.querySelectorAll('.dash-card-icon').forEach((slot,i)=>slot.replaceChildren(icon(['news','governments','parties','elections'][i])));
-  const titles={dashboard:'Politische Lage, Quellen und Entwicklungen auf einen Blick.',news:'Aktuelle politische Nachrichten, Analysen und Entwicklungen.',world:'Interaktive politische Weltkarte – Länder, Quellen und Aktivitäten.',chronicle:'Amtlich datierte Mitteilungen von Regierungen weltweit.',governments:'Amtliche Quellen von Regierungen und staatlichen Institutionen.',parties:'Recherchierte Parteien, Namenskandidaten und Metadaten weltweit.',elections:'Wahlen weltweit – Nachrichten, Analysen und verlässliche Quellen.',sources:'Quellen- und Feed-Analyse',settings:'PoliticsFeed an deine Interessen, Quellen und Arbeitsweise anpassen.',germany:'Politik, Verwaltung und Entwicklungen in deiner Region.'};
+  const titles={dashboard:'Politische Lage, Quellen und Entwicklungen auf einen Blick.',news:'Aktuelle politische Nachrichten, Analysen und Entwicklungen.',world:'Interaktive politische Weltkarte – Länder, Quellen und Aktivitäten.',chronicle:'Amtlich datierte Mitteilungen von Regierungen weltweit.',governments:'Amtliche Quellen von Regierungen und staatlichen Institutionen.',parties:'Recherchierte Parteien, Namenskandidaten und Metadaten weltweit.',elections:'Amtliche Wahlarchive und aktuelle Wahl-Nachrichten.',sources:'Quellen- und Feed-Analyse',settings:'PoliticsFeed an deine Interessen, Quellen und Arbeitsweise anpassen.',germany:'Politik, Verwaltung und Entwicklungen in deiner Region.'};
   const hero=view.querySelector('.hero');if(hero){const lead=hero.querySelector('.lead');if(lead)lead.textContent=titles[state.view]||lead.textContent;
    const status=E('span','page-status',news.last_success_at?'Snapshot · '+new Date(news.last_success_at).toLocaleDateString('de-DE'):'Keine Daten geladen');status.prepend(E('span','state-dot'));hero.append(status);
   }
@@ -38,6 +38,7 @@
   if(state.view==='governments'){
    const timeline=view.querySelector('.gov-timeline');if(timeline){const link=B('Regierungs-Chronik ansehen',()=>changeView('chronicle'),'btn outline chronicle-jump');hero?.after(link)}
   }
+  if(state.view==='elections'&&state.electionTab!=='news'){const status=hero?.querySelector('.page-status');if(status)status.textContent=electionRegistry.valid?'Wahlarchiv · Endgültiges Ergebnis 2025':'Wahlarchiv · Daten nicht verfügbar';}
   if(state.view==='sources')sourceDesign();
   if(state.view==='parties'&&state.partySubtab!=='shortcuts')partyDesign();
   if(state.view==='settings')settingsDesign();
@@ -106,4 +107,5 @@
  const systemTheme=matchMedia('(prefers-color-scheme: light)');systemTheme.addEventListener?.('change',()=>{if(state.theme==='system')applyTheme()});
  window.PoliticsDesign=Object.freeze({enhance,lineChart,applyTheme,icon});
 })();
+
 

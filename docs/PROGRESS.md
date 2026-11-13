@@ -1,3 +1,46 @@
+# Current 0.1.21 candidate · 2026-11-13
+
+These are implementation estimates for the complete requested product, not measured test percentages. They supersede the historical tables below. Full worldwide delivery remains incomplete.
+
+| Target | Estimated implementation | Remaining work |
+| --- | ---: | --- |
+| GUI across ten reference concepts | 65% | imagery, remaining density/fidelity and accessibility refinement |
+| Responsive Web / Android UI | 80% | real Samsung verification and performance refinement |
+| Interactive geography | 45% | precise district/municipality geometry, OSM basemap and international regional adapters |
+| Worldwide election center | 30% | more elections/countries, calendar, seats, live results and licensed projections |
+| Manual regions; no example default | 100% | implemented, consent-based behavior retained |
+| Personal source management | 90% | actual custom RSS ingestion beyond bookmarks |
+| Consent-first location | 90% | hardware verification |
+| Pinned Android release process | 90% | durable production signing and hardware verification |
+| Optional news sync | 55% | approved deployed endpoint and hardware end-to-end verification |
+
+## Completed data package
+
+**Bundestagswahl 2025 import: 316/316 = 100% of this one election's geographic scope.** Bund 1/1, Länder 16/16, Wahlkreise 299/299, both vote types and the official comparable previous-period columns. Turnout, valid/invalid votes and party totals reconcile across all territorial levels. Source hash, dates and licence recorded. This is not 100% of worldwide elections.
+
+The associated result UI, search, maps, complete tables, dashboard entry and linked atlas are implemented. Candidate browser and Android validation are pending; implementation must not yet be called an accepted release.
+
+Local checks: **16 JavaScript suites and 58 Python tests passed**, including 8 new import tests and complete election arithmetic/corruption checks. Android offline asset packaging passes. Local Chromium is blocked by the environment's socket restriction; genuine browser checks run in the existing GitHub workflow.
+
+## Counted worldwide coverage
+
+Government institutional sources: **42/195 countries**. Party-name candidate countries: **7/195**, 134 names. Official election imports: **1 election in 1 country**. None of these inventories is a complete current worldwide cabinet/party/election database.
+
+## 0.1.21 release checklist
+
+- [x] Official data, arithmetic and invalid-data rejection.
+- [x] Offline archive UI, search, map and original-source references.
+- [x] Country-linked atlas and optional all-state Germany navigation.
+- [x] Local JavaScript/Python and offline-packaging checks.
+- [ ] Candidate three-width browser tests and visual review.
+- [ ] Candidate Android build and native tests.
+- [ ] Merge validated candidate, publish APK and verify signature/hashes/assets.
+- [ ] Downloadable APK handoff; physical Samsung acceptance remains a separate open test.
+
+---
+
+# Historical progress before 0.1.21
+
 # Target progress — 2026-11-13
 
 Engineering estimates below assess the complete requested product, not test coverage or factual dataset completeness. They are rounded planning assessments, not measured percentages of code or work hours. This table supersedes the older historical percentage table in STATUS.md.
@@ -78,3 +121,4 @@ The release and exact integrity checks are documented in [v0.1.20-alpha](release
 APK source: `327eb157d4f030d798491172c223e8468e28609f`; 1,686,715 bytes; SHA-256 `281d5b1302d14543e40581a6a3e72ff4ec8fc7232a80f7de2025fe12a16e4396`. All five release files and 76 embedded assets verified. Contains 818 RSS titles, 134 party-name candidates, 42 institutional entries and seven dated notices.
 
 These successful checks do not imply worldwide dataset completeness, full reference parity or Samsung hardware acceptance. Product estimates at the top remain in force.
+

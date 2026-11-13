@@ -1,9 +1,9 @@
-# PoliticsFeed 0.1.20-alpha · Android test build
+# PoliticsFeed 0.1.21 Alpha · Amtliches Wahlarchiv und verknüpfter Atlas
 
-Government sources now use compact architectural cards, country chips, institution/domain search and review/chronicle sorting. Country chronology buttons select the matching country's notices directly.
+Das Wahlzentrum enthält jetzt ein echtes amtliches Ergebnisarchiv zur Bundestagswahl 2025: Bund, alle 16 Länder und alle 299 Wahlkreise. Erst- und Zweitstimmen, Wahlbeteiligung, Vorperiodenvergleich, Wahlkreissuche, zugängliche Ergebnistabellen und Bundesländerkarten sind offline eingebettet. Jede Ansicht nennt historischen Datenstand, Quelle und Lizenz. Keine Live-Auszählung oder Sitzschätzung.
 
-Source analysis now has five computed metrics, daily-title area/bar charts, a transport-status donut, national-feed map, per-source success sparklines and combined search/status/country/sort controls. All figures use observed data. Missing measurements remain unknown.
+Der Atlas zeigt nach einer Länderauswahl direkt die erfassten Quellen, Parteien, Regierungsquellen und Nachrichten. Schaltflächen öffnen den passenden Bereich. Für Deutschland ist die Bundesländerkarte mit regionalen Nachrichtenfiltern verknüpft. Nachrichten-Ortsnennungen und amtliche Wahlkarten bleiben klar getrennt. Das Dashboard verlinkt die Wahlauswertung.
 
-Four new checked national institutions (Croatia, Lithuania, Latvia, Ukraine): 42 / 195 countries. Two new dated official notices: seven in seven countries. Party-name candidates remain 134 in seven countries. Full worldwide data and current cabinets remain incomplete.
+Datenschutz: kein voreingestellter Wohnort, keine automatische Standortabfrage und keine Speicherung ohne bestehende Einwilligung. Länder ohne Wahlimport zeigen die Datenlücke. Fehlende Vergleichswerte werden nicht zu Nullen.
 
-Direct view links and Back/Forward navigation work. No location default. Snapshot import and opt-in device location retained. No default public synchronization endpoint. Main publication verifies the 0.1.18 alpha signing baseline. Physical Samsung testing remains open.
+Weiter offen: vollständige weltweite Daten, aktuelle Kabinette, Live-Wahldaten, dauerhafte Produktionssignierung, optionaler öffentlicher Nachrichten-Endpunkt und Samsung-Gerätetest. Der Alpha-Upgradetest kontrolliert weiterhin die Signaturkontinuität zu 0.1.18.

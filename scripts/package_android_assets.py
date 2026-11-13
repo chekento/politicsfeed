@@ -15,6 +15,9 @@ REQUIRED = (
     "setup.js",
     "governments.js",
     "news-filter.js",
+    "elections.js",
+    "election-ui.js",
+    "data/elections/btw2025.json",
     "data/news.json",
     "data/governments.json",
     "data/government-events.json",
@@ -49,4 +52,5 @@ if __name__ == "__main__":
     parser.add_argument("--output", type=Path, default=ROOT / "android/src/main/assets/politicsfeed")
     args = parser.parse_args()
     package(args.output)
+
 

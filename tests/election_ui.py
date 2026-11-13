@@ -1,0 +1,123 @@
+"""Real browser tests: official archive, missing countries, linked atlas and privacy."""
+import json
+import os
+from pathlib import Path
+import subprocess
+import time
+from playwright.sync_api import sync_playwright
+
+ROOT=Path(__file__).resolve().parents[1]
+OUT=ROOT/'artifacts/visual'
+OUT.mkdir(parents=True,exist_ok=True)
+data=json.loads((ROOT/'data/elections/btw2025.json').read_text())
+server=subprocess.Popen(['python3','-m','http.server','8767','--bind','127.0.0.1'],cwd=ROOT,stdout=subprocess.DEVNULL,stderr=subprocess.STDOUT)
+try:
+ time.sleep(1)
+ with sync_playwright() as p:
+  browser=p.chromium.launch(**({'executable_path':os.environ['CHROMIUM_PATH']} if os.environ.get('CHROMIUM_PATH') else {}))
+  errors=[]
+  for device,width,height in [('phone',390,844),('tablet',834,1112),('desktop',1440,1000)]:
+   page=browser.new_page(viewport={'width':width,'height':height})
+   page.on('pageerror',lambda e:errors.append(str(e)))
+   page.goto('http://127.0.0.1:8767/#elections',wait_until='networkidle')
+   page.locator('.election-region').first.wait_for()
+   assert page.locator('.election-region').count()==16
+   assert page.locator('.election-workspace').get_attribute('data-area')=='DE'
+   assert page.get_by_label('Land des Wahlarchivs',exact=True).input_value()=='ALL'
+   assert 'Endgültiges Ergebnis' in page.locator('.election-status').inner_text()
+   assert '82,5 %' in page.locator('.election-metrics').inner_text()
+   assert '49.649.512' in page.locator('.election-metrics').inner_text()
+   assert 'Wahlarchiv' in page.locator('.page-status').inner_text() and 'Snapshot' not in page.locator('.page-status').inner_text()
+   assert '22,55 %' in page.locator('.election-party-row[data-party="CDU"]').inner_text()
+   assert '5,97 %' in page.locator('.election-party-row[data-party="CSU"]').inner_text()
+   assert '4,98 %' in page.locator('.election-party-row[data-party="BSW"]').inner_text()
+   assert 'kein Vergleich' in page.locator('.election-party-row[data-party="BSW"]').inner_text()
+   assert page.evaluate('document.documentElement.scrollWidth')<=width+2
+   page.screenshot(path=str(OUT/f'election-{device}-results.png'),animations='disabled',full_page=True)
+   if device=='phone':page.screenshot(path=str(OUT/'election-phone-first-screen.png'),animations='disabled')
+   page.get_by_label('Vorperiode vergleichen',exact=True).uncheck()
+   assert page.locator('.election-track.previous').count()==0
+   page.get_by_label('Vorperiode vergleichen',exact=True).check()
+   page.get_by_role('button',name='Erststimmen',exact=True).click()
+   assert '9.936.433' in page.locator('.election-party-row[data-party="SPD"]').inner_text()
+   page.get_by_label('Darstellung der Wahlkarte',exact=True).select_option('turnout')
+   page.locator('.election-map .geo-heading').filter(has_text='Wahlbeteiligung').wait_for()
+   assert 'Wahlbeteiligung' in page.locator('.election-region[data-id="DE-HH"]').get_attribute('aria-label')
+   page.locator('.election-area-controls>summary').click()
+   page.get_by_label('Ergebnisgebiet: Bundesland',exact=True).select_option('DE-HH')
+   assert page.locator('.election-area-controls').evaluate('(e)=>e.open'),'Area controls must stay open during selection'
+   assert page.get_by_label('Ergebnisgebiet: Wahlkreis',exact=True).locator('option').count()==7
+   page.get_by_label('Ergebnisgebiet: Wahlkreis',exact=True).select_option('DE-WK-018')
+   assert page.locator('.election-area-controls').evaluate('(e)=>e.open')
+   assert page.locator('.election-workspace').get_attribute('data-area')=='DE-WK-018'
+   assert '1 Wahlkreis' in page.locator('.election-metrics').inner_text()
+   page.locator('.election-table-details>summary').click()
+   expected=next(a for a in data['areas'] if a['id']=='DE-WK-018')
+   for party in expected['groups']:
+    if party['votes'][0] is not None:
+     row=page.locator('.election-table-scroll tbody tr').filter(has=page.get_by_role('rowheader',name=party['name'],exact=True))
+     assert row.count()==1
+     assert row.locator('td').first.inner_text()==f"{party['votes'][0]:,}".replace(',','.')
+   assert page.evaluate('document.documentElement.scrollWidth')<=width+2
+   page.get_by_label('Ergebnisgebiet: Bundesland',exact=True).select_option('DE')
+   page.get_by_label('Wahlkreis suchen',exact=True).fill('Hamburg')
+   page.locator('.election-search').get_by_role('button',name='Suchen',exact=True).click()
+   assert '6 von 299' in page.locator('.election-search-count').inner_text()
+   page.get_by_label('Wahlkreis suchen',exact=True).fill('no-such-constituency')
+   page.locator('.election-search').get_by_role('button',name='Suchen',exact=True).click()
+   assert page.get_by_label('Ergebnisgebiet: Wahlkreis',exact=True).locator('option').count()==1
+   page.get_by_label('Wahlkreis suchen',exact=True).fill('')
+   page.locator('.election-search').get_by_role('button',name='Suchen',exact=True).click()
+   page.locator('.election-region[data-id="DE-BY"]').focus()
+   page.keyboard.press('Enter')
+   assert page.locator('.election-workspace').get_attribute('data-area')=='DE-BY'
+   page.locator('.election-country-filter>summary').click()
+   page.get_by_label('Land des Wahlarchivs',exact=True).select_option('FR')
+   assert page.locator('.election-unavailable').count()==1
+   assert page.locator('.election-results').count()==0
+   page.get_by_role('button',name='Alle erfassten Wahlen',exact=True).click()
+   assert page.locator('.election-results').count()==1
+   assert page.evaluate("localStorage.getItem('politicsfeed-v0.1-local-settings')") is None
+   page.get_by_role('button',name='Wahl-Nachrichten',exact=True).click()
+   assert page.locator('.election-workspace').count()==0
+   assert page.locator('.chart-card').count()>=2
+   page.locator('.sidebar [data-view="world"]').click()
+   page.locator('.geo-region[data-id="DE"]').focus()
+   page.keyboard.press('Enter')
+   assert page.locator('#view').get_attribute('data-page')=='world'
+   assert 'Deutschland' in page.locator('.world-country-detail').inner_text()
+   page.locator('.atlas-state-panel .geo-region[data-id="DE-HH"]').focus()
+   page.keyboard.press('Enter')
+   assert page.get_by_label('Bundesland auf der Nachrichtenkarte',exact=True).input_value()=='Hamburg'
+   page.locator('.world-country-detail').screenshot(path=str(OUT/f'election-{device}-atlas-brief.png'),animations='disabled')
+   page.locator('.atlas-state-panel').screenshot(path=str(OUT/f'election-{device}-atlas-states.png'),animations='disabled')
+   page.get_by_role('button',name='Regionale Quellenmeldungen öffnen',exact=True).click()
+   assert page.locator('#view').get_attribute('data-page')=='news'
+   page.locator('.sidebar [data-view="world"]').click()
+   page.locator('.world-country-detail').get_by_role('button',name='Wahlergebnisse',exact=True).click()
+   assert page.get_by_label('Land des Wahlarchivs',exact=True).input_value()=='DE'
+   page.locator('.sidebar [data-view="dashboard"]').click()
+   assert page.locator('.dashboard-election-preview').count()==1
+   page.get_by_role('button',name='Amtliche Ergebnisse erkunden',exact=True).click()
+   assert page.locator('.election-workspace').get_attribute('data-area')=='DE'
+   page.locator('.sidebar [data-view="settings"]').click()
+   page.get_by_role('button',name='☀ Hell',exact=True).click()
+   page.locator('.section-nav [data-destination="elections"]').click()
+   assert page.locator('html').get_attribute('data-theme')=='light'
+   page.screenshot(path=str(OUT/f'election-{device}-light.png'),animations='disabled',full_page=True)
+   assert page.evaluate('document.documentElement.scrollWidth')<=width+2
+   page.close()
+  failure=browser.new_page()
+  failure.on('pageerror',lambda e:errors.append(str(e)))
+  failure.route('**/data/elections/btw2025.json',lambda route:route.fulfill(status=503,body='unavailable'))
+  failure.goto('http://127.0.0.1:8767/#elections',wait_until='networkidle')
+  assert failure.locator('.election-unavailable').count()==1
+  assert failure.locator('.election-results').count()==0
+  failure.locator('.sidebar [data-view="news"]').click()
+  assert failure.locator('.articles').count()==1
+  failure.close()
+  assert not errors,errors
+  browser.close()
+ print('Official election/atlas checks passed: 390/834/1440px, votes, comparisons, search, maps, missing data, tables, light mode, no persistence.')
+finally:
+ server.terminate();server.wait(timeout=5)
