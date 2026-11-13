@@ -7,7 +7,7 @@
  function load(data){
   const issues=[];
   if(!data||data.schema!==1||data.id!=="DE-BT-2025"||data.country!=="DE"||data.status!=="final"||data.election_date!=="2025-02-23")return {valid:false,issues:["Ungültige Wahl-Metadaten"],data:null};
-  if(!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/.test(data.source_as_of||"")||!/^\d{4}-\d{2}-\d{2}$/.test(data.retrieved_on||"")||data.source_timezone!=="Europe/Berlin"||!(/^[a-f0-9]{64}$/).test(data.source?.sha256||"")||data.source?.url!=="https://www.bundeswahlleiterin.de/bundestagswahlen/2025/ergebnisse/opendata/btw25/csv/kerg2.csv")issues.push("Quellenstand oder Herkunft fehlt");
+  if(!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/.test(data.source_as_of||"")||!/^\d{4}-\d{2}-\d{2}$/.test(data.retrieved_on||"")||data.source_timezone!=="Europe/Berlin"||!(/^[a-f0-9]{64}$/).test(data.source?.sha256||"")||data.source?.url!=="https://www.bundeswahlleiterin.de/bundestagswahlen/2025/ergebnisse/opendata/btw25/csv/kerg2.csv"||data.source?.licence_url!=="https://www.govdata.de/dl-de/by-2-0")issues.push("Quellenstand oder Herkunft fehlt");
   if(!Array.isArray(data.areas)||data.areas.length!==316)return {valid:false,issues:["Unvollständiger Gebietsbestand"],data:null};
   const ids=new Set(data.areas.map(a=>a?.id)),byId=new Map(data.areas.map(a=>[a?.id,a])),levels={country:0,state:0,constituency:0};
   if(ids.size!==316)issues.push("Doppelte Gebiete");
@@ -15,14 +15,14 @@
    if(!a||!Object.hasOwn(levels,a.level)||typeof a.name!=="string"||!a.name||a.name.length>180){issues.push("Ungültiges Gebiet");continue;}
    levels[a.level]++;
    if(a.level==="country"?(a.id!=="DE"||a.parent_id!==null||a.code!=="99"):(!ids.has(a.parent_id)||byId.get(a.parent_id)?.level!==(a.level==="state"?"country":"state")))issues.push("Ungültige Gebietskette");
-   if(a.level==="state"&&!/^DE-(SH|HH|NI|HB|NW|HE|RP|BW|BY|SL|BE|BB|MV|SN|ST|TH)$/.test(a.id)||a.level==="constituency"&&(!/^DE-WK-\d{3}$/.test(a.id)||Number(a.code)<1||Number(a.code)>299||a.id!=="DE-WK-"+a.code.padStart(3,"0")))issues.push("Ungültige Gebietskennung");
+   if(typeof a.code!=="string"||a.level==="state"&&!/^DE-(SH|HH|NI|HB|NW|HE|RP|BW|BY|SL|BE|BB|MV|SN|ST|TH)$/.test(a.id)||a.level==="constituency"&&(!/^DE-WK-\d{3}$/.test(a.id)||Number(a.code)<1||Number(a.code)>299||a.id!=="DE-WK-"+String(a.code).padStart(3,"0")))issues.push("Ungültige Gebietskennung");
    if(!["eligible","voters","valid","invalid"].every(k=>Array.isArray(a[k])&&a[k].length===(k==="eligible"||k==="voters"?2:4)&&a[k].every(numeric))){issues.push("Ungültige Wahlbasis");continue;}
    if(!Array.isArray(a.groups)||!a.groups.length||a.groups.some(p=>!p||typeof p.name!=="string"||!p.name||p.name.length>180||!["Partei","Einzelbewerber/Wählergruppe","System-Gruppe"].includes(p.type)||!Array.isArray(p.votes)||p.votes.length!==4||!p.votes.every(n=>n===null||numeric(n)))){issues.push("Ungültige Stimmen");continue;}
    if(new Set(a.groups.map(p=>p.name)).size!==a.groups.length)issues.push("Doppelte Gruppen");
    for(let i=0;i<4;i++)if(a.valid[i]+a.invalid[i]!==a.voters[Math.floor(i/2)]||a.voters[Math.floor(i/2)]>a.eligible[Math.floor(i/2)]||a.groups.reduce((n,p)=>n+(p.votes[i]??0),0)!==a.valid[i])issues.push("Unstimmige Stimmenbasis");
   }
   if(levels.country!==1||levels.state!==16||levels.constituency!==299)issues.push("Unvollständige Gebietsebenen");
-  if(!issues.length)for(const a of data.areas){const children=data.areas.filter(c=>c.parent_id===a.id);if(children.length)for(const k of ["eligible","voters","valid","invalid"])a[k].forEach((n,i)=>{if(children.reduce((sum,c)=>sum+c[k][i],0)!==n)issues.push("Unstimmige Gebietssummen")});}
+  if(!issues.length)for(const a of data.areas){const children=data.areas.filter(c=>c.parent_id===a.id);if(children.length){for(const k of ["eligible","voters","valid","invalid"])a[k].forEach((n,i)=>{if(children.reduce((sum,c)=>sum+c[k][i],0)!==n)issues.push("Unstimmige Gebietssummen")});for(const group of a.groups.filter(p=>p.type==="Partei"))group.votes.forEach((v,i)=>{if(v!==null&&children.reduce((sum,c)=>sum+(c.groups.find(p=>p.name===group.name)?.votes[i]??0),0)!==v)issues.push("Unstimmige Partei-Gebietssummen")});}}
   return {valid:issues.length===0,issues:[...new Set(issues)],data:issues.length?null:data};
  }
  function results(area,vote="second"){

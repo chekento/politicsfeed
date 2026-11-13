@@ -50,6 +50,12 @@ def validate(data):
                 for index, expected in enumerate(area[key]):
                     if sum(c[key][index] for c in children) != expected:
                         raise ValueError('Territorial totals differ: ' + area['id'])
+            for group in area['groups']:
+                if group['type'] != 'Partei':
+                    continue
+                for index, expected in enumerate(group['votes']):
+                    if expected is not None and sum(next((p['votes'][index] or 0 for p in c['groups'] if p['name'] == group['name']), 0) for c in children) != expected:
+                        raise ValueError('Party territorial totals differ: ' + area['id'])
     return data
 
 

@@ -23,6 +23,8 @@ let partyRegisters={registries:[]};
 let regionRegistry={nodes:[],issues:[]};
 let governmentRegistry={entities:[],loaded:false,issues:[]};
 let governmentEvents={events:[],loaded:false,issues:[]};
+let electionRegistry={data:null,valid:false,issues:[]};
+const electionSelection={country:"ALL",state:"DE",constituency:"",search:"",vote:"second",compare:true,metric:"leader"};
 const state={view:"dashboard",country:"ALL",region:"DE",land:"",locationCity:"",locationMethod:"none",userSources:[],locale:"de",search:"",sourceType:"all",disabledSources:new Set(),watch:[],countryWatch:[],persist:false,worldSearch:"",partySearch:"",partyCountry:"ALL",partyFocus:null,priorityMode:"latest",
  priorityTopics:[],priorityKeywords:[],priorityCountry:"ALL",
  priorityWeights:{freshness:4,breadth:2,official:1,topics:4,locality:2},
@@ -586,7 +588,7 @@ function dashboard(){
   const rows=[["Nachrichtenquellen",catalog.sources.filter(s=>s.enabled).length,"Aktiv konfigurierte Feeds","news"],
     ["Regierungsquellen",governmentRegistry.entities.length,"Belegte Institutionen","governments"],
     ["Parteien",partyRegistry.parties.length,"Quellenbelegte Namenskandidaten","parties"],
-    ["Wahlradar",window.PoliticsCharts.electionMatches(visibleNews()).length,"RSS-Titel mit Wahlbezug","elections"]];
+    ["Wahlarchiv",electionRegistry.valid?1:0,electionRegistry.valid?"Amtliche Wahl · 316 Gebiete":"Kein Ergebnisimport geladen","elections"]];
   for(const [label,value,detail,dest] of rows){const c=B("",()=>changeView(dest),"dash-card");c.setAttribute("aria-label",label+" öffnen");
     append(c,E("span","dash-card-icon",{news:"▤",governments:"♜",parties:"♧",elections:"☑"}[dest]),E("span","dash-card-label",label),E("strong","dash-card-value",value.toLocaleString("de-DE")),E("span","dash-card-detail",detail));cards.append(c)}
   view.append(cards);
@@ -603,9 +605,15 @@ function dashboard(){
   else chronicle.append(info("Keine amtlich belegten Mitteilungen geladen."));
   chronicle.append(B("Alle Mitteilungen",()=>changeView("chronicle"),"btn outline"));grid.append(chronicle);view.append(grid);
   window.PoliticsMaps.mount(host,{mode:"world",codes:ISO,selected:state.country,onSelect:code=>{state.country=code;persist();changeView("news")}});
+  if(electionRegistry.valid&&(state.country==="ALL"||state.country==="DE"))view.append(electionPreview());
   const quick=E("div","quick-filters");quick.append(E("strong","","Schnellfilter"));for(const [code,label] of [["ALL","Alle"],["DE","🇩🇪 Deutschland"],["FR","🇫🇷 Frankreich"],["US","🇺🇸 USA"]])quick.append(B(label,()=>{state.country=code;persist();render()},"pill"+(state.country===code?" selected":"")));view.append(quick);
   const configuration=E("details","dashboard-configuration");configuration.open=Boolean(state.dashboardConfigureOpen);configuration.addEventListener("toggle",()=>{state.dashboardConfigureOpen=configuration.open});configuration.append(E("summary","","Standort & Dashboard einrichten"),locationPanel());
   if(!state.setupComplete)configuration.append(setupWizard());else {const done=E("section","panel setup-complete");done.append(info("Dein Dashboard ist eingerichtet · "+state.newsDensity),B("Dashboard neu konfigurieren",()=>{state.setupComplete=false;state.setupStep=0;state.setupDraft=null;render()},"btn outline"));configuration.append(done)}view.append(configuration);
+}
+function electionPreview(){
+  const api=window.PoliticsElections,panel=E("section","panel dashboard-election-preview"),area=electionRegistry.data.areas.find(a=>a.id==="DE");panel.append(headline("Wahlarchiv · Deutschland 2025","Amtliches Endergebnis"));
+  const rows=E("div","election-preview-row");for(const row of api.results(area).slice(0,3)){const item=E("div");item.append(E("span","",row.name),E("strong","",api.formatPercent(row.share)),E("small","","Zweitstimmen"));rows.append(item)}
+  const turnout=E("div");turnout.append(E("span","","Wahlbeteiligung"),E("strong","",api.formatPercent(api.turnout(area))),E("small","","Wahltag 23.02.2025"));rows.append(turnout);panel.append(rows,info("Die Bundeswahlleiterin · Datenstand 14.03.2025 · Historischer Import mit 16 Ländern und 299 Wahlkreisen."),B("Amtliche Ergebnisse erkunden",()=>{state.electionTab="results";Object.assign(electionSelection,{country:"DE",state:"DE",constituency:"",search:""});changeView("elections")},"btn outline"));return panel;
 }
 function setupWizard(){
   const api=window.PoliticsSetup;
@@ -793,7 +801,16 @@ function world(){
   if(state.country!=="ALL"&&state.region!=="DE"&&regionRegistry.nodes.some(n=>n.country===state.country&&n.feed_region===state.region))view.append(verifiedRegionPanel());
   view.append(hero("GLOBAL RESEARCH","Karte","195 Staaten nach der UN-bezogenen Zählung. Die Open-Data-Karte zeigt generalisierte Länderflächen, während das Länderregister alle Staaten umfasst. Umfangreiche nationale Parteienregister und Wahlstatistiken bleiben Ausbauziele."),topStats());
   const wm=E("section","geo-host");view.append(wm);
-  if(window.PoliticsMaps)window.PoliticsMaps.mount(wm,{mode:"world",codes:ISO,selected:state.country,onSelect:code=>{state.country=code;state.region="DE";persist();changeView("news")}});
+  if(window.PoliticsMaps)window.PoliticsMaps.mount(wm,{mode:"world",codes:ISO,selected:state.country,onSelect:code=>{state.country=code;state.region="DE";state.land="";persist();render()}});
+  view.append(worldCountryDetail());
+  if(state.country==="DE"){
+    const panel=E("section","panel atlas-state-panel"),host=E("div","geo-host"),select=E("select","field");select.setAttribute("aria-label","Bundesland auf der Nachrichtenkarte");select.append(new Option("Bundesland auswählen",""));for(const name of STATES)select.append(new Option(name,name));select.value=state.land;
+    const choose=name=>{state.land=name;const node=regionRegistry.nodes.find(n=>n.level==="state"&&n.name===name);state.region=node?.feed_region||"DE";persist();render()};select.addEventListener("change",()=>choose(select.value));
+    panel.append(headline("Deutschland · Nachrichten-Geografie"),info("Wörtliche Bundesland-Nennungen in RSS-Titeln. Die Farben zählen Titel, keine Wahlergebnisse oder bestätigten Ereignisse."),select,host);
+    if(state.land){const node=regionRegistry.nodes.find(n=>n.level==="state"&&n.name===state.land);panel.append(info("Ausgewählt: "+state.land),B("Regionale Quellenmeldungen öffnen",()=>changeView("news"),"btn outline"));if(node)panel.append(A("Amtlichen Gebietsbeleg öffnen ↗",node.source_url));}
+    view.append(panel);const mentionCounts={};for(const a of news.articles.filter(a=>!a.stale&&allowedSource(a.source_id))){for(const m of a.geo_mentions||[])if(m.level==="federal_state")mentionCounts[m.id]=(mentionCounts[m.id]||0)+1;}
+    window.PoliticsMaps.mount(host,{mode:"germany",codes:ISO,selected:state.land,mentionCounts,onSelect:choose});
+  }
   const p=E("div","panel");append(p,E("h3","","Land auswählen"),info("Wähle ein Land für Nachrichtenfilter und externe Quellenrecherche. Nachrichten werden einem Land nur zugeordnet, wenn die registrierte Quelle dies ausdrücklich definiert."));
   const connected=ISO.filter(code=>enabledCountryFeeds(code).length>0);
   p.append(E("p","country-source-summary",connected.length+" von "+ISO.length+" Staaten haben aktuell mindestens einen aktivierten, direkt national zugeordneten RSS-Feed. Überregionale und globale Feeds sind keine nationalen Länderfeeds. Fehlende Quellen bedeuten NICHT fehlende politische Nachrichten."));
@@ -806,10 +823,18 @@ function world(){
   if(!state.countryWatch.length)chips.append(info("Noch keine Länder vorgemerkt."));focused.append(chips);view.append(focused);
   const list=E("div","country-list");
   const countryCodes=ISO.filter(c=>countryName(c).toLocaleLowerCase("de").includes(state.worldSearch.toLocaleLowerCase("de"))).sort((a,b)=>countryName(a).localeCompare(countryName(b),"de"));
-  for(const code of countryCodes){const box=E("div","country-option");const b=B(countryName(code),()=>{state.country=code;state.region="DE";persist();changeView("news")},"country-button");if(state.country===code)b.classList.add("chosen");const star=B(state.countryWatch.includes(code)?"★":"☆",()=>{if(state.countryWatch.includes(code))state.countryWatch=state.countryWatch.filter(v=>v!==code);else state.countryWatch.push(code);persist();render()},"country-star");star.setAttribute("aria-label",(state.countryWatch.includes(code)?"Land aus Fokus entfernen: ":"Land zum Fokus hinzufügen: ")+countryName(code));const feedCount=enabledCountryFeeds(code).length;const coverage=E("span","country-coverage "+(feedCount?"available":"missing"),feedCount?feedCount+" aktivierte nationale RSS-Feeds":"Keine nationale RSS-Quelle");append(box,b,star,coverage);list.append(box)}
+  for(const code of countryCodes){const box=E("div","country-option");const b=B(countryName(code),()=>{state.country=code;state.region="DE";state.land="";persist();render()},"country-button");if(state.country===code)b.classList.add("chosen");const star=B(state.countryWatch.includes(code)?"★":"☆",()=>{if(state.countryWatch.includes(code))state.countryWatch=state.countryWatch.filter(v=>v!==code);else state.countryWatch.push(code);persist();render()},"country-star");star.setAttribute("aria-label",(state.countryWatch.includes(code)?"Land aus Fokus entfernen: ":"Land zum Fokus hinzufügen: ")+countryName(code));const feedCount=enabledCountryFeeds(code).length;const coverage=E("span","country-coverage "+(feedCount?"available":"missing"),feedCount?feedCount+" aktivierte nationale RSS-Feeds":"Keine nationale RSS-Quelle");append(box,b,star,coverage);list.append(box)}
   p.append(list);view.append(p);
   view.append(headline("Unabhängig recherchieren","Externe Suchanfragen nur nach Klick"));
   view.append(createResearch(state.country==="ALL"?"internationale Wahlen Parteien Politik":countryName(state.country)+" Wahl Parteien Parlament"));
+}
+function worldCountryDetail(){
+  const panel=E("section","panel world-country-detail");
+  if(state.country==="ALL"){panel.append(headline("Land auf der Karte auswählen"),info("Ein Klick zeigt erfasste Quellen, Parteien, Regierungsquellen und passende Nachrichten. Der weltweite Einstieg bleibt ohne voreingestellten Wohnort."));return panel;}
+  const code=state.country,feeds=enabledCountryFeeds(code),gov=governmentRegistry.entities.filter(g=>g.country_iso2===code),parties=partyRegistry.parties.filter(p=>p.country===code),items=visibleNews().filter(a=>a.country===code);
+  panel.append(headline(flag(code)+" "+countryName(code),"Ausgewähltes Rechercheland"));const stats=E("div","stats");stats.append(stat("Nationale Feeds",feeds.length,"Aktiviert im Katalog"),stat("Regierungsquellen",gov.length,"Belegte Institutionen"),stat("Parteiennamen",parties.length,"Erfasste Namenskandidaten"));panel.append(stats);
+  const tools=E("div","hero-actions");tools.append(B("Nachrichten",()=>changeView("news"),"btn outline"),B("Regierungsquellen",()=>{state.governmentCountry=code;changeView("governments")},"btn outline"),B("Parteien",()=>{state.partyCountry=code;changeView("parties")},"btn outline"),B("Wahlergebnisse",()=>{state.electionTab="results";Object.assign(electionSelection,{country:code,state:"DE",constituency:"",search:""});changeView("elections")},"btn outline"),B("Weltweiten Fokus wiederherstellen",()=>{state.country="ALL";state.region="DE";state.land="";persist();render()},"btn outline"));panel.append(tools);
+  if(items.length){panel.append(headline("Meldungen aus nationalen Quellen",items.length+" Titel für den aktuellen Filter"));for(const a of items.slice(0,3))panel.append(articleItem(a));}else panel.append(info("Keine passenden Titel aus nationalen Quellen vorhanden. Das bedeutet nicht, dass in diesem Land keine politischen Nachrichten existieren."));return panel;
 }
 function verifiedRegionPanel(){
   const panel=E("section","panel verified-region-panel"),path=E("nav","region-breadcrumb");path.setAttribute("aria-label","Amtlich bestätigte Gebietskette");
@@ -829,6 +854,11 @@ function verifiedRegionPanel(){
 }
 function elections(){
   view.append(hero("ELECTION COMMAND","Wahlzentrum","Schneller Länderwechsel, nachvollziehbare Stichwortanalyse und Originalquellen. Nachrichtentitel über Wahlen sind etwas anderes als Wahlresultate, Hochrechnungen oder Umfragen."));
+  const tabs=E("div","pill-row election-tabs");tabs.setAttribute("role","group");tabs.setAttribute("aria-label","Bereich des Wahlzentrums");
+  for(const [id,label] of [["results","Amtliche Ergebnisse"],["news","Wahl-Nachrichten"]]){const selected=(state.electionTab||"results")===id,b=B(label,()=>{state.electionTab=id;render()},"pill"+(selected?" selected":""));b.setAttribute("aria-pressed",String(selected));tabs.append(b)}view.append(tabs);
+  if(state.electionTab!=="news"){
+    view.append(window.PoliticsElectionUI.render(electionRegistry.data,electionSelection,{countries:[...ISO].sort((a,b)=>countryName(a).localeCompare(countryName(b),"de")),countryName},patch=>{Object.assign(electionSelection,patch);render()}));return;
+  }
   view.append(E("div","warning","NOCH KEINE AMTLICHEN LIVE-WAHLERGEBNISSE. Die Zahlen in den folgenden Grafiken zählen ausschließlich RSS-Titel mit Wahl-Stichwörtern. Keine Wähleranteile, keine Prognose, keine Hochrechnung."));
   view.append(filters(),countryBrief());
   const items=visibleNews().filter(a=>!a.stale);
@@ -838,7 +868,7 @@ function elections(){
   const orderedHits=rankedNews(hits);
   const list=E("div","articles");if(!hits.length)list.append(E("div","empty","Keine aktuell erfassten Wahl-Schlagworttreffer für diesen Filter. Das bedeutet NICHT, dass im ausgewählten Land keine Wahlen oder Wahlkampfthemen stattfinden."));else for(const row of orderedHits.slice(0,20))list.append(articleItem(row.article,row));view.append(list);
   view.append(sectionCards([
-    {title:"Offizielle Ergebnisdaten",desc:"Zukünftig CSV/XML mit Gebietsstand, Auszählungsstatus, Zeitpunkt und Korrekturhistorie.",tag:"DATENPIPELINE GEPLANT",url:state.country==="DE"?OFFICIAL[0].url:"https://www.idea.int/data-tools"},
+    {title:"Offizielle Ergebnisdaten",desc:"Bundestagswahl 2025: Bund, 16 Länder und 299 Wahlkreise im Reiter Amtliche Ergebnisse. Weitere Länder folgen.",tag:"1 WAHL IMPORTIERT",url:state.country==="DE"?OFFICIAL[0].url:"https://www.idea.int/data-tools"},
     {title:"Wahlkalender",desc:"Wahltermine, Wahlarten und Verweise auf nationale Wahlbehörden. Noch kein automatisierter Kalender.",tag:"AUSBAU"},
     {title:"Wahlkampf & Debatten",desc:"Parteiprogramme, Wahlkampfveranstaltungen und Finanzierungsberichte aus belegbaren Primärquellen.",tag:"AUSBAU"}
   ]));
@@ -1351,10 +1381,12 @@ async function boot(){
     governmentEvents={events:events.events,loaded:events.valid,issues:events.issues};
   }catch(err){governmentEvents={events:[],loaded:false,issues:["Government notices could not be loaded"]};console.warn("PoliticsFeed government notices:",err)}
   try{const r=await fetch("config/regions.json");if(r.ok){regionRegistry=window.PoliticsRegions.load(await r.json());REGIONS.splice(0,REGIONS.length,...regionRegistry.nodes.map(n=>[n.feed_region,n.name,n.level]));if(state.region!=="DE"&&!regionRegistry.nodes.some(n=>n.country===state.country&&n.feed_region===state.region))state.region="DE"}}catch(err){console.warn("Region registry unavailable",err)}
+  try{const r=await fetch("data/elections/btw2025.json");if(!r.ok)throw Error("Election data missing");electionRegistry=window.PoliticsElections.load(await r.json());if(!electionRegistry.valid)console.warn("Election data invalid",electionRegistry.issues)}catch(err){console.warn("Election results unavailable",err)}
   const hash=location.hash.replace("#","");
   if(["dashboard","news","world","germany","elections","parties","governments","chronicle","sources","settings"].includes(hash))state.view=hash;
   changeView(state.view);
 }
 boot();
+
 
 

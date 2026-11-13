@@ -10,8 +10,8 @@ android {
         applicationId 'cloud.kosch.politicsfeed'
         minSdk 26
         targetSdk 35
-        versionCode 20
-        versionName '0.1.20-alpha'
+        versionCode 21
+        versionName '0.1.21-alpha'
     }
 
     buildFeatures { buildConfig true }
@@ -47,5 +47,6 @@ dependencies {
     testImplementation 'junit:junit:4.13.2'
     testImplementation 'org.json:json:20240303'
 }
+
 
 

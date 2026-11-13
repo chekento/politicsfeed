@@ -18,14 +18,14 @@
    const request=fetch(de?"data/geo/germany-states.geojson":"data/geo/world-110m.geojson").then(r=>{if(!r.ok)throw Error("GeoJSON HTTP "+r.status);return r.json()}).then(j=>{if(!Array.isArray(j.features))throw Error("GeoJSON invalid");return j}).catch(e=>{cache.delete(key);throw e});cache.set(key,request);return request}
  function link(label,url){const a=document.createElement("a");a.textContent=label;a.href=url;a.target="_blank";a.rel="noopener noreferrer";return a}
  async function mount(host,opts){
-   const de=opts.mode==="germany";host.classList.add("geo-card");host.replaceChildren();
+   const de=opts.mode==="germany",election=de&&opts.dataKind==="election";host.classList.add("geo-card");host.replaceChildren();
    const header=div("geo-card-header"),status=div("geo-info","Karte wird geladen …");
-   header.append(div("geo-heading",de?"Deutschland · Bundesländer":"Interaktive Weltkarte"),status);host.append(header);
+   header.append(div("geo-heading",opts.heading||(de?"Deutschland · Bundesländer":"Interaktive Weltkarte")),status);host.append(header);
    const scroller=div("geo-scroller");scroller.setAttribute("role","region");scroller.setAttribute("aria-label",de?"Deutschlandkarte":"Weltkarte");host.append(scroller);
    const footer=div("geo-footer");
    footer.append(link("Natural Earth · Public Domain ↗","https://www.naturalearthdata.com/about/terms-of-use/"));
-   footer.append(div("geo-note",de?"Titel-Ortsnennungen in regionalen Schlagzeilen; keine tatsächlichen Ereignisorte, keine Wahlwerte.":"177 generalisierte Länder-/Gebietspolygone; Grenzdarstellungen können umstritten sein. Keine Wahldaten."));
-   if(de){
+   footer.append(div("geo-note",opts.note||(de?"Titel-Ortsnennungen in regionalen Schlagzeilen; keine tatsächlichen Ereignisorte, keine Wahlwerte.":"177 generalisierte Länder-/Gebietspolygone; Grenzdarstellungen können umstritten sein. Keine Wahldaten.")));
+   if(de&&!election){
      const legend=div("geo-mention-legend");
      for(const [key,label] of [["none","0"],["low","1–3"],["mid","4–9"],["high","10+"]]){
        const element=div("legend-item"),swatch=div("legend-swatch "+key);
@@ -44,9 +44,10 @@
        const valid=de?Boolean(code):opts.codes.includes(code);
        const selected=opts.selected===(de?name:code);
        const n=de?Math.max(0,Math.floor(Number(opts.mentionCounts?.[code]||0))):0;
-       const intensity=de?(n>=10?" high":n>=4?" mid":n>0?" low":" none"):"";
-       const mapLabel=de?name+" · "+n+" Titel nennen diesen Ortsnamen (kein Ereignisort)":name;
+       const intensity=de&&!election?(n>=10?" high":n>=4?" mid":n>0?" low":" none"):"";
+       const mapLabel=election?name+" · "+(opts.values?.[code]?.label||"keine Ergebnisdaten"):de?name+" · "+n+" Titel nennen diesen Ortsnamen (kein Ereignisort)":name;
        const p=el("path",{d,class:"geo-region"+intensity+(selected?" selected":"")+(valid?" interactive":""),"data-id":code||"", "aria-label":mapLabel,"fill-rule":"evenodd"});p.append(el("title",{},mapLabel));
+       if(election){p.classList.add("election-region");const color=opts.values?.[code]?.color;if(/^#[a-fA-F0-9]{6}$/.test(color||""))p.style.fill=color;}
        if(valid){p.setAttribute("tabindex","0");p.setAttribute("role","button");
          p.addEventListener("click",()=>opts.onSelect?.(de?name:code));
          p.addEventListener("keydown",ev=>{if(ev.key==="Enter"||ev.key===" "){ev.preventDefault();opts.onSelect?.(de?name:code)}});
@@ -61,3 +62,4 @@
  }
  window.PoliticsMaps=Object.freeze({mount});
 })();
+

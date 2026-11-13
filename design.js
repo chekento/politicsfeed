@@ -38,6 +38,7 @@
   if(state.view==='governments'){
    const timeline=view.querySelector('.gov-timeline');if(timeline){const link=B('Regierungs-Chronik ansehen',()=>changeView('chronicle'),'btn outline chronicle-jump');hero?.after(link)}
   }
+  if(state.view==='elections'&&state.electionTab!=='news'){const status=hero?.querySelector('.page-status');if(status)status.textContent=electionRegistry.valid?'Wahlarchiv · Endgültiges Ergebnis 2025':'Wahlarchiv · Daten nicht verfügbar';}
   if(state.view==='sources')sourceDesign();
   if(state.view==='parties'&&state.partySubtab!=='shortcuts')partyDesign();
   if(state.view==='settings')settingsDesign();
@@ -106,4 +107,5 @@
  const systemTheme=matchMedia('(prefers-color-scheme: light)');systemTheme.addEventListener?.('change',()=>{if(state.theme==='system')applyTheme()});
  window.PoliticsDesign=Object.freeze({enhance,lineChart,applyTheme,icon});
 })();
+
 
