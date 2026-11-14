@@ -1,7 +1,9 @@
-# PoliticsFeed 0.1.23 Alpha · Mehr Länderquellen und kompakter Newsroom
+# PoliticsFeed 0.1.24 Alpha
 
-Neun neue, tatsächlich abgerufene RSS-/Atom-Feeds für Großbritannien, Luxemburg, Norwegen, Brasilien, USA, Kanada, Spanien und Irland. Jetzt 61 Katalogquellen, davon 45 aktiviert, mit nationalen Feeds für 9 von 195 Staaten. Quellenstatus und Abrufzeiten werden weiter einzeln ausgewiesen.
+- Realistischere, lokal gebündelte KI-Architekturillustrationen für Deutschland und den globalen Fokus; übrige Länder behalten ihre SVG-Illustrationen.
+- Karten mit 100–800 % Zoom, Verschieben, Tastatursteuerung und Zurücksetzen. Touch-Verschieben wird ausdrücklich aktiviert, damit normales Seitenscrollen möglich bleibt.
+- Weitere Meldungen werden direkt angehängt. Geöffnete Begründungen, bestehende Meldungsknoten und Leseposition bleiben erhalten; Tastaturfokus geht zur ersten neuen Schlagzeile.
+- Gemeinsame Nachrichtenfilter werden innerhalb eines Renderdurchlaufs einmal berechnet; Quellen werden über einen Index aufgelöst.
+- Größere mobile Such-/Profilflächen, kompaktere Dashboard-Karte und bedarfsgerechtes Rendering langer Meldungslisten.
 
-Das Dashboard zeigt vier Kennzahlen nebeneinander sowie kompaktere Karten-/Meldungs-/Verlaufsmodule. Im Newsroom erscheinen Meldungen vor den ausführlichen Analysen; Quellgebiet-Illustrationen, Themenchips und ein gemessener Feedstatus verbessern die Orientierung. Die Bilder sind eigene Illustrationen, keine Ereignisfotos.
-
-Enthält die Hellmodus- und Landesvergleichskorrekturen aus 0.1.22 sowie das amtliche Bundestagswahlarchiv mit 316 Gebieten und beiden Stimmenarten. Weltweite Vollständigkeit, Live-Ergebnisse und physischer Samsung-Gerätetest bleiben offen. Die Alpha-Signatur wird gegen 0.1.18 geprüft.
+Test-APK mit Offline-Snapshot. Nationale RSS-Quellen in 9 von 195 Staaten, 42 Regierungsquellenstaaten, 134 Parteien-Namenskandidaten und ein amtliches Wahlarchiv. Weltweite vollständige Daten, Live-Ergebnisse, Produktionssignierung und physische Samsung-Abnahme sind weiterhin offen.

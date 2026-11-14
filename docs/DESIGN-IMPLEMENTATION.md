@@ -45,3 +45,12 @@ Government reference: integrated metrics strip, country/flag chips, compact illu
 Source-analysis reference: five measured metrics, observed daily-title history (7/30/365-day selectors), area/bar chart with tables, transport-status donut, national-feed map, compact source rows and success sparklines, country/status/search/sort combinations. The map counts only explicitly enabled national sources; global feeds never count as coverage of 195 states. Charts never interpolate missing days or rate journalistic truth. Source health method stays expandable.
 
 Routes are reflected in URL hashes and respond to native browser history, including direct chronicle links. No physical-device approval implied by Chromium checks.
+
+
+## 0.1.24 · design and interaction increment
+
+Two AI-generated architectural illustrations (global, DE) are locally bundled as WebP assets totalling under 185 KB. They illustrate source geography and are neither documentary photographs nor evidence of the named institution. Other available country SVGs remain in use. No article images are copied from publishers.
+
+Maps now expose bounded zoom, reset, keyboard controls and an opt-in drag mode for pointer/touch navigation. Default touch scrolling remains page scrolling. Additional news is appended to existing DOM nodes; existing disclosures and the surrounding panels remain intact. Focus moves to the first new headline without forced scrolling and a live region announces the added count. Filtering/source indexing is memoized only within the synchronous render.
+
+The new four-width usability suite measures news render time under Chromium 4× CPU throttling and checks map controls, retained nodes/disclosures/focus/scroll position, filter invalidation and absence of horizontal overflow. These are browser measurements, not Samsung hardware results. Full ten-screen parity and the worldwide dataset goals remain open.

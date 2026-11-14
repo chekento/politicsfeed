@@ -1,3 +1,16 @@
+# PoliticsFeed · 0.1.24 in Prüfung
+
+Umgesetzt: erste realistischere KI-Architekturillustrationen, Kartenzoom und explizites Verschieben, inkrementelles Nachladen ohne vollständigen Neuaufbau, Filter-/Quellenindex pro Renderdurchlauf und größere mobile Such-/Profilflächen.
+
+- [x] 16 JavaScript-Suiten und 59 Python-Prüfungen lokal bestanden.
+- [ ] Neue Vier-Breiten-Browserprüfung, bestehende Darstellungs-/Kontrast-/Wahl-/Smoke-Prüfungen.
+- [ ] Android-Build, Signaturkontinuität und APK-Prüfsummen.
+- [ ] Physische Samsung-Abnahme und vollständige Screenreader-Abnahme.
+
+Die bisherige bestätigte Gesamtschätzung beträgt 47,3 %; die neue Schätzung folgt nach erfolgreicher Abnahme. Es wurden in diesem Ausbau keine zusätzlichen Länderbestände behauptet. Die vollständige To-do-Liste und die zuletzt verifizierte Veröffentlichung stehen nachfolgend.
+
+---
+
 # PoliticsFeed · detaillierter Stand 0.1.23
 
 **Status: 0.1.23 veröffentlicht; Kandidat und Hauptzweig vollständig geprüft, APK verifiziert und zum Testen bereitgestellt.** [Auslieferungsnachweis](releases/v0.1.23-alpha.md).
