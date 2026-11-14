@@ -4,6 +4,7 @@ on:
     branches: [main, "release/**"]
     paths:
       - "scripts/probe_research.py"
+      - "scripts/refresh.py"
       - "config/sources.json"
       - "live-news.js"
       - ".github/workflows/research-probe.yml"

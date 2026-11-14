@@ -123,6 +123,38 @@ class RestrictedRedirect(urllib.request.HTTPRedirectHandler):
         return super().redirect_request(req, fp, code, msg, headers, newurl)
 
 
+def parse_feed_stream(stream):
+    """Parse bounded chunks; callers can stop after enough valid metadata.
+
+    Large public archive feeds need not be downloaded in full just to read
+    their first 35 entries. The existing 1.5 MB read cap still applies.
+    """
+    parser = ET.XMLPullParser(events=("start", "end"))
+    root_tag = None
+    read_bytes = 0
+    roots = {"rss", "{http://www.w3.org/2005/Atom}feed", "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}RDF"}
+    items = {"item", "{http://purl.org/rss/1.0/}item", "{http://www.w3.org/2005/Atom}entry"}
+    while True:
+        chunk = stream.read(min(16_384, LIMIT_BYTES + 1 - read_bytes))
+        if not chunk:
+            break
+        read_bytes += len(chunk)
+        if read_bytes > LIMIT_BYTES:
+            raise ValueError("Source exceeds maximum RSS size before enough valid metadata")
+        parser.feed(chunk)
+        for event, element in parser.read_events():
+            if root_tag is None:
+                root_tag = element.tag
+                if root_tag not in roots:
+                    raise ValueError("Not a supported RSS/Atom/RDF feed; possibly an HTML block page")
+            if event == "end" and element.tag in items:
+                wrapper = ET.Element(root_tag)
+                wrapper.append(element)
+                yield from parse_feed(ET.tostring(wrapper, encoding="utf-8"))
+                element.clear()
+    parser.close()  # Reject truncated XML if the consumer needed the whole response.
+
+
 def fetch_source(source, opener=None):
     """Return article metadata. Raises on failed network/XML/parsing access."""
     feed_hosts = hostnames(source, "feed_hosts", source["site"])
@@ -137,11 +169,12 @@ def fetch_source(source, opener=None):
         headers={"User-Agent": USER_AGENT, "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml"},
     )
     with opener(req, timeout=TIMEOUT) as res:
-        payload = res.read(LIMIT_BYTES + 1)
-    if len(payload) > LIMIT_BYTES:
-        raise ValueError("Source exceeds maximum RSS size")
+        return records_from_items(source, parse_feed_stream(res), link_hosts)
+
+
+def records_from_items(source, items, link_hosts):
     records = []
-    for item in parse_feed(payload):
+    for item in items:
         title = " ".join(html.unescape(item["title"]).split())[:240]
         # Official feeds also publish root-relative/protocol-relative links.
         # Resolve against the registered HTTPS feed, then enforce the SAME
@@ -296,4 +329,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
 

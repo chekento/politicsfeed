@@ -1,5 +1,6 @@
 """No-network regression tests for resilient deferred-RSS ingestion."""
 import sys
+import io
 import threading
 import unittest
 import urllib.error
@@ -17,13 +18,13 @@ def source(sid,enabled=True,url=None):
 
 class MockResponse:
     def __init__(self, data):
-        self.data = data
+        self.data = io.BytesIO(data)
     def __enter__(self):
         return self
     def __exit__(self,*args):
         pass
     def read(self, count):
-        return self.data[:count]
+        return self.data.read(count)
 
 
 class IngestionTests(unittest.TestCase):
@@ -103,4 +104,5 @@ class IngestionTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
 

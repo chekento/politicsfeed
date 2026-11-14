@@ -20,7 +20,7 @@
     const {E,B,A,info,time,countries,countryName}=ui;
     host.replaceChildren();host.open=model.expanded;
     host.append(E("summary","live-research-summary","Live-Recherche · neue Nachrichten zu eigenen Suchbegriffen"));
-    host.append(info("Erst „Live bei GDELT suchen“ sendet Suchbegriffe, den gewählten Landbezug und Ihre IP-Adresse an GDELT. Keine Anmeldung; Ergebnisse bleiben nur in dieser Sitzung. Die kuratierten RSS-Titel und deren Filter bleiben separat."));
+    host.append(info("Erst der Live-Klick sendet Ihre Suchbegriffe, den Landbezug und Ihre IP-Adresse an GDELT. Treffer bleiben nur in dieser Sitzung."));
     const form=E("form","live-research-form");
     const queryLabel=E("label","live-research-query");queryLabel.append(E("span","","Live-Suchbegriffe"));
     const query=E("input","field");query.type="search";query.required=true;query.minLength=2;query.maxLength=250;query.value=model.query;query.placeholder='z. B. "artificial intelligence" jobs';query.setAttribute("aria-label","Live-Suchbegriffe");query.setAttribute("aria-describedby","live-research-help");query.addEventListener("input",()=>{model.query=query.value});queryLabel.append(query);
@@ -30,7 +30,8 @@
     const periodLabel=E("label");periodLabel.append(E("span","","Live-Zeitraum"));const period=E("select","field");period.setAttribute("aria-label","Zeitraum der Live-Recherche");for(const [value,label] of [["24h","Letzte 24 Stunden"],["7d","Letzte 7 Tage"],["30d","Letzte 30 Tage"]])period.append(new Option(label,value));period.value=model.period;period.addEventListener("change",()=>{model.period=period.value});periodLabel.append(period);
     const submit=E("button","btn primary","Live bei GDELT suchen");submit.type="submit";submit.disabled=model.status==="loading";
     form.append(queryLabel,countryLabel,periodLabel,submit);form.addEventListener("submit",event=>{event.preventDefault();model.query=query.value.trim();model.expanded=true;run()});host.append(form);
-    const help=info('Englische Suchbegriffe sind für die sprachübergreifende Suche empfohlen. GDELT unterstützt "Wortgruppen", OR und -Ausschlüsse. Der Landbezug ergänzt einen englischen Ländernamen im Suchtext; er bestätigt keinen Ereignisort. RSS-Feed-, Quellentyp- und Themenfilter gelten hier nicht.');help.id="live-research-help";host.append(help);
+    const helpBox=E("details","live-research-help");helpBox.append(E("summary","","Suchhilfe und Datenquelle"));
+    const help=info('Englische Suchbegriffe sind für die sprachübergreifende Suche empfohlen. GDELT unterstützt "Wortgruppen", OR und -Ausschlüsse. Der Landbezug ergänzt einen englischen Ländernamen im Suchtext; er bestätigt keinen Ereignisort. RSS-Feed-, Quellentyp- und Themenfilter gelten hier nicht.');help.id="live-research-help";helpBox.append(help);host.append(helpBox);
     const actions=E("div","live-research-actions");
     if(model.status==="loading")actions.append(B("Live-Suche abbrechen",cancel,"btn outline"));
     if(model.result&&model.status!=="loading")actions.append(B("Live-Treffer neu abrufen",()=>{Object.assign(model,{query:model.result.query,country:model.result.country,period:model.result.period});run(true)},"btn outline"));

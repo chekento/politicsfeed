@@ -40,7 +40,7 @@ try:
             page.get_by_label('Zeitraum der Live-Recherche',exact=True).select_option('7d')
             assert not calls,'Editing options must not call GDELT'
             page.get_by_role('button',name='Live bei GDELT suchen',exact=True).click()
-            page.wait_for_function("document.querySelector('.live-research-status').textContent.includes('1 Treffer')")
+            page.wait_for_function("() => document.querySelector('.live-research-status').textContent.includes('1 Treffer')")
             assert len(calls)==1
             assert 'Germany' in calls[0] and 'timespan=7d' in calls[0]
             assert page.locator('.live-research-item').count()==1
@@ -71,7 +71,7 @@ try:
             page.wait_for_timeout(6100)
             page.get_by_role('searchbox',name='Live-Suchbegriffe',exact=True).fill('elections')
             page.get_by_role('button',name='Live bei GDELT suchen',exact=True).click()
-            page.wait_for_function("document.querySelector('.live-research-status').textContent.includes('begrenzt')")
+            page.wait_for_function("() => document.querySelector('.live-research-status').textContent.includes('begrenzt')")
             assert len(limited)==1
             page.get_by_role('button',name='Live bei GDELT suchen',exact=True).click()
             assert len(limited)==1
