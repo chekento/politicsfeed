@@ -94,6 +94,26 @@ on:
 permissions:
   contents: read
 jobs:
+  live-search:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install browser automation
+        run: |
+          python -m pip install playwright==1.56.0
+          python -m playwright install --with-deps chromium
+      - name: Explicit live search at four widths
+        run: python tests/live_search_ui.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: politicsfeed-live-search-views
+          path: artifacts/visual/live-search-*.png
+          if-no-files-found: ignore
   screenshots:
     runs-on: ubuntu-24.04 # Playwright 1.56 Chromium does not support ubuntu-26.04 (ubuntu-latest migration, Nov 2026)
     timeout-minutes: 20
@@ -113,9 +133,6 @@ jobs:
       - name: Combined newsroom search on phone and desktop
         if: always()
         run: python tests/search_ui.py
-      - name: Explicit live search, session cache, provider limits and responsive layouts
-        if: always()
-        run: python tests/live_search_ui.py
       - name: Light-mode contrast and system theme behavior
         run: python tests/theme_ui.py
       - name: Upload focused dashboard and newsroom captures

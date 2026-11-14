@@ -39,7 +39,7 @@
    const brief=view.querySelector('.country-brief');if(brief){const d=E('details','news-evidence');d.append(E('summary','','Länderabdeckung und Recherche'),brief);side.append(d)}
    for(const h of view.querySelectorAll(':scope>.heading')){if(h.textContent.includes('Quellenmeldungen'))main.append(h);else if(h.textContent.includes('Nachrichtenstatistik'))h.remove()}
    const warning=view.querySelector(':scope>.warning');if(warning)side.append(warning);
-   if(list){main.append(list);const more=view.querySelector('.more-news');if(more)main.append(more);grid.append(status,main,side);view.querySelector('.filter-suite')?.after(grid)}
+   if(list){main.append(list);const more=view.querySelector('.more-news');if(more)main.append(more);grid.append(status,main,side);(view.querySelector('.live-research')||view.querySelector('.filter-suite'))?.after(grid)}
    const notes=E('p','news-image-note','Die Kachelbilder illustrieren das Quellengebiet. Es werden keine Ereignisfotos oder Artikelvolltexte übernommen.');main.append(notes);
   }
   if(state.view==='governments'){
@@ -123,5 +123,6 @@
  const systemTheme=matchMedia('(prefers-color-scheme: light)');systemTheme.addEventListener?.('change',()=>{if(state.theme==='system')applyTheme()});
  window.PoliticsDesign=Object.freeze({enhance,lineChart,applyTheme,icon});
 })();
+
 
 
