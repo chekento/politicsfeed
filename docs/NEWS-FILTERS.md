@@ -3,6 +3,24 @@
 ## Zweck
 Der Newsroom kann RSS-**Titelmetadaten** lokal, transparent und ohne Nutzerprofilierung einschränken. Dies ergänzt bestehende Länderauswahl, deutsche Pilot-Gebietsauswahl, Quelle als amtlich/journalistisch, Freitextsuche und die erklärbare Prioritätssortierung.
 
+## Kombinierbare Suche (Entwicklungsstand nach 0.1.24)
+
+Die Suche prüft Titel und Quellennamen des geladenen Snapshots. Mehrere Wörter sind UND-verknüpft, unabhängig von ihrer Reihenfolge; einzelne Wörter dürfen in unterschiedlichen Feldern stehen. Groß-/Kleinschreibung und diakritische Zeichen werden vereinheitlicht. Es bleibt eine wörtliche Teilstringsuche ohne Übersetzung, Bedeutungsanalyse oder automatische Partei-Zuordnung.
+
+| Eingabe | Bedeutung |
+| --- | --- |
+| `KI Jobs` | Beide Begriffe müssen vorkommen. |
+| `"künstliche Intelligenz" Arbeitsmarkt` | Exakte Wortgruppe und zusätzlicher Begriff. |
+| `KI Jobs OR "künstliche Intelligenz" Arbeitsmarkt` | Mindestens eine der beiden UND-Gruppen muss passen. |
+| `KI -Sport` | KI muss vorkommen, Sport darf nicht vorkommen. |
+| `KI -"soziale Medien"` | Eine ganze Wortgruppe ausschließen. |
+
+`|` ist eine Alternative zu großgeschriebenem `OR`. Ausschlüsse gelten innerhalb ihrer jeweiligen UND-Gruppe. Klammern und reguläre Ausdrücke werden nicht ausgewertet. Die Oberfläche begrenzt Eingaben auf 500 Zeichen. Unvollständige Anführungszeichen blockieren die Suche nicht; leere OR-Gruppen werden ignoriert. Eine Wortgruppe wird niemals aus Titelende und Quellenanfang zusammengesetzt.
+
+Die Ergebnisanzeige nennt Trefferzahl, Suchausdruck und Snapshot-Prüfzeitpunkt. Länder-, Quellen- und Zusatzfilter gelten weiterhin zusätzlich. „Suche löschen“ entfernt ausschließlich den Suchausdruck und stellt den Fokus wieder her. Neue Suchanfragen setzen die Nachladezahl zurück.
+
+Die Suche veranlasst **keinen Live-Abruf**. Ein ausdrücklich angeklickter Websuche-Link übernimmt dieselben Begriffe in DuckDuckGo. Externe Treffer werden weder in den Snapshot importiert noch als verifiziert behandelt. Neue Titel erfordern weiterhin einen erfolgreich aktualisierten Snapshot beziehungsweise einen konfigurierten, freigegebenen Android-Abgleich. Datenabdeckung und Aktualisierungsbetrieb bleiben getrennte Ausbauziele.
+
 ## Neu: Vier weitere, ausdrücklich gewählte Filter
 - **Veröffentlichungszeitraum:** alle / 24 Stunden / 7 Tage / 30 Tage. Bezug ist die **aktuelle Gerätezeit** und das vom Publisher gelieferte Feld `published_at`, nicht der Zeitpunkt des RSS-Abrufs oder des politischen Ereignisses. Bei gewähltem Zeitraum werden fehlende/ungültige und zukünftige Veröffentlichungszeiten ausgeschlossen.
 - **Einzelner Quellen-Feed:** nur ein aktivierter `source_id` aus `config/sources.json`; dies ist **ein RSS-Feed**, nicht zwangsläufig eine unabhängige Redaktion oder ein Medienkonzern.
@@ -20,3 +38,4 @@ Die Auswahl beeinflusst die sichtbaren RSS-Titel und die darauf basierenden **ak
 
 ## Verifikation
 `news-filter.js` ist deterministisch bei vorgegebener Referenzzeit; `tests/test_news_filter.cjs` prüft Zeitgrenzen, Quellen, Themen, alten Cache, Veröffentlichungszeiten ohne Datum und zukünftige Termine. Die echten Chromium-Desktop-/390px-Browserprüfungen testen alle vier Auswahlfelder, Rücksetzen und Nichtpersistenz ohne Einwilligung. Ein vollständiges langfristiges Sucharchiv, mehrsprachige NLP-Analyse, Eigentümergruppen- und politische Ereigniszuordnung erfordern eigenständige Daten-/Rechte-/Faktenprüfungen (Issue #22).
+
