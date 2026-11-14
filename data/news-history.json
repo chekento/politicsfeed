@@ -2663,14 +2663,19 @@
         "28ad8e46c7931a8fb375f610",
         "2b5eced44644829e5e611bca",
         "ce068477489bdfffbac2b35d",
-        "9079110145887ada4d24040b"
+        "9079110145887ada4d24040b",
+        "329bf0072d35aedf7919e43e",
+        "875ca35ab3ff4cac02119c06",
+        "d9a4c3ede1b55c0bdbcccda7",
+        "2006a781ba2ae58bd4e345ca",
+        "3e8b8eb9f34592dd4dabc91a"
       ],
-      "collector_runs": 10,
-      "media_titles": 145,
+      "collector_runs": 11,
+      "media_titles": 148,
       "new_titles_by_country": {
         "BR": 10,
-        "CA": 51,
-        "DE": 174,
+        "CA": 53,
+        "DE": 177,
         "ES": 4,
         "FI": 20,
         "GB": 22,
@@ -2683,7 +2688,7 @@
       },
       "new_titles_by_source": {
         "br-agencia-politica": 10,
-        "ca-government-news": 51,
+        "ca-government-news": 53,
         "es-cabinet-news": 4,
         "eu-council-en": 1,
         "fi-government-releases": 20,
@@ -2703,13 +2708,13 @@
         "ts-state-be": 6,
         "ts-state-bw": 12,
         "ts-state-by": 1,
-        "ts-state-he": 13,
+        "ts-state-he": 14,
         "ts-state-hh": 10,
         "ts-state-mv": 17,
         "ts-state-ni": 9,
         "ts-state-nw": 16,
         "ts-state-rp": 4,
-        "ts-state-sl": 5,
+        "ts-state-sl": 7,
         "ts-state-sn": 6,
         "ts-state-st": 5,
         "ts-state-th": 4,
@@ -2721,21 +2726,21 @@
       },
       "new_titles_by_topic": {
         "climate": 10,
-        "economy": 44,
+        "economy": 45,
         "employment_ai": 2,
         "parliament": 5
       },
-      "observed_new_titles": 571,
-      "official_titles": 426,
+      "observed_new_titles": 576,
+      "official_titles": 428,
       "without_publication_date": 51
     }
   },
   "dedup_window_days": 180,
   "first_observed_date": "2026-11-10",
-  "last_run_new_titles": 120,
+  "last_run_new_titles": 5,
   "last_run_stale_skipped": 80,
   "notice": "Counts distinct new RSS URL hashes FIRST OBSERVED BY THIS COLLECTOR on each UTC date, not real-world event dates, election results, topic popularity, readers or total news output. Reappearing links after dedup window may be re-counted. Older days have aggregates but no individual URL hashes. Incomplete global RSS coverage.",
-  "observed_unique_title_count_in_retained_period": 2461,
+  "observed_unique_title_count_in_retained_period": 2466,
   "schema": 1,
-  "updated_at": "2026-11-14T19:47:19.962757Z"
+  "updated_at": "2026-11-14T21:24:03.026722Z"
 }
