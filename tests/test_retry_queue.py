@@ -27,6 +27,12 @@ class MockResponse:
 
 
 class IngestionTests(unittest.TestCase):
+    def test_relative_official_links_still_enforce_allowlist(self):
+        xml = b'<rss><channel><item><title>Budget &amp;nbsp; 2027</title><link>//example.org/a</link></item><item><title>Law</title><link>/b</link></item><item><title>Missing</title></item><item><title>Unsafe</title><link>//evil.test/c</link></item><item><title>Insecure</title><link>http://example.org/d</link></item><item><title>Script</title><link>javascript:alert(1)</link></item></channel></rss>'
+        records = fetch_source(source('official'), opener=lambda req,timeout: MockResponse(xml))
+        self.assertEqual([r['url'] for r in records], ['https://example.org/a', 'https://example.org/b'])
+        self.assertEqual(records[0]['title'], 'Budget 2027')
+
     def test_source_failure_does_not_block_later_feeds(self):
         attempts = {}
         lock = threading.Lock()
@@ -97,3 +103,4 @@ class IngestionTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+

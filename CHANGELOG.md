@@ -1,3 +1,16 @@
+# v0.1.23-alpha
+
+- Add nine verified RSS/Atom feeds across eight additional countries: GB, LU, NO, BR, US, CA, ES and IE. National coverage becomes 9/195; global sources stay separate.
+- Resolve relative official RSS links under the existing HTTPS host allowlist; decode headline entities as plain text.
+- Prioritize actual headlines in the Newsroom, add measured source-status panels, illustrated source-origin cards and translated topic chips.
+- Show four compact dashboard metrics in one row and two-column overview panels on phones from 380 CSS pixels.
+- Restrict automatic main-branch RSS commits to main pushes; release branches cannot push unreviewed changes through the collector.
+- Preserve all source/analysis details and expand three-width browser density checks.
+- Fix queued disclosure-toggle race when rapidly changing dashboard setup or filter selections.
+- Retain 0.1.22 light-mode and official voting-group comparison fixes.
+
+---
+
 # v0.1.22-alpha
 
 - Fix unreadable light-mode controls, statistics, dashboard cards, map headings and masthead branding.

@@ -1,3 +1,9 @@
+# Current 0.1.23 candidate
+
+Nine new verified feeds, national coverage 9/195, compact dashboard and headline-first newsroom. Current detailed estimates and measured coverage: [PROGRESS.md](PROGRESS.md). Source evidence: [SOURCE-EXPANSION.md](SOURCE-EXPANSION.md). Candidate browser/Android acceptance and publication pending. Earlier entries are historical.
+
+---
+
 # Current 0.1.22 candidate
 
 Detailed current estimates, exact coverage counts and acceptance checklist: [PROGRESS.md](PROGRESS.md). Light-mode contrast and selected voting-group state maps are implemented; candidate/main acceptance and APK verification are pending.

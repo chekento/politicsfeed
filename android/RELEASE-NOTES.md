@@ -1,9 +1,7 @@
-# PoliticsFeed 0.1.22 Alpha · Hellmodus und Landesvergleich
+# PoliticsFeed 0.1.23 Alpha · Mehr Länderquellen und kompakter Newsroom
 
-Formularfelder, Kennzahlen, Dashboard-Karten und Kartenüberschriften sind im Hellmodus wieder lesbar. Zusätzliche Browserprüfungen kontrollieren den Textkontrast der zentralen Felder und Kennzahlen an drei Bildschirmbreiten.
+Neun neue, tatsächlich abgerufene RSS-/Atom-Feeds für Großbritannien, Luxemburg, Norwegen, Brasilien, USA, Kanada, Spanien und Irland. Jetzt 61 Katalogquellen, davon 45 aktiviert, mit nationalen Feeds für 9 von 195 Staaten. Quellenstatus und Abrufzeiten werden weiter einzeln ausgewiesen.
 
-Die amtliche Bundesländerkarte zeigt nun auch Anteile einzelner Wahlvorschläge. Die Legende nutzt feste Prozentklassen; fehlende Werte bleiben unbekannt. Alle 16 Landeswerte lassen sich nach Name, Anteil oder Wahlbeteiligung sortieren. Kleine positive Anteile unter 0,01 % werden entsprechend gekennzeichnet.
+Das Dashboard zeigt vier Kennzahlen nebeneinander sowie kompaktere Karten-/Meldungs-/Verlaufsmodule. Im Newsroom erscheinen Meldungen vor den ausführlichen Analysen; Quellgebiet-Illustrationen, Themenchips und ein gemessener Feedstatus verbessern die Orientierung. Die Bilder sind eigene Illustrationen, keine Ereignisfotos.
 
-Enthalten: Bundestagswahl 2025, Bund + 16 Länder + 299 Wahlkreise, Erst-/Zweitstimmen, Beteiligung und amtliche Vorperiodenwerte. Kein Live-Ticker oder Sitzmodell.
-
-Weltweite Datensätze, aktuelle Kabinette, öffentliche optionale Synchronisation, Produktionssignierung und Samsung-Gerätetest bleiben offen. Die Alpha-Signatur wird gegen 0.1.18 geprüft.
+Enthält die Hellmodus- und Landesvergleichskorrekturen aus 0.1.22 sowie das amtliche Bundestagswahlarchiv mit 316 Gebieten und beiden Stimmenarten. Weltweite Vollständigkeit, Live-Ergebnisse und physischer Samsung-Gerätetest bleiben offen. Die Alpha-Signatur wird gegen 0.1.18 geprüft.

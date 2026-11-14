@@ -30,10 +30,17 @@
    const status=E('span','page-status',news.last_success_at?'Snapshot · '+new Date(news.last_success_at).toLocaleDateString('de-DE'):'Keine Daten geladen');status.prepend(E('span','state-dot'));hero.append(status);
   }
   if(state.view==='news'){
-   const list=view.querySelector('.articles'),side=E('aside','news-sidebar'),grid=E('div','newsroom-grid');
+   const list=view.querySelector('.articles'),side=E('aside','news-sidebar'),grid=E('div','newsroom-grid'),main=E('div','news-main');
+   side.setAttribute('aria-label','Quellenstatus und Nachrichtenanalyse');
+   const status=newsFeedStatus();
+   // Preserve every analysis panel, while putting the actual headlines first.
    for(const sel of ['.topic-overview','.signals-panel','.insights-section','.news-history-panel']){const n=view.querySelector(sel);if(n)side.append(n)}
-   if(list){list.before(grid);grid.append(list,side);view.querySelector('.filter-suite')?.after(grid)}
-   const stats=view.querySelector('.stats');if(stats)side.prepend(stats);const brief=view.querySelector('.country-brief');if(brief)side.append(brief);
+   const stats=view.querySelector(':scope>.stats');if(stats){const d=E('details','news-evidence');d.append(E('summary','','Snapshot-Kennzahlen'),stats);side.append(d)}
+   const brief=view.querySelector('.country-brief');if(brief){const d=E('details','news-evidence');d.append(E('summary','','Länderabdeckung und Recherche'),brief);side.append(d)}
+   for(const h of view.querySelectorAll(':scope>.heading')){if(h.textContent.includes('Quellenmeldungen'))main.append(h);else if(h.textContent.includes('Nachrichtenstatistik'))h.remove()}
+   const warning=view.querySelector(':scope>.warning');if(warning)side.append(warning);
+   if(list){main.append(list);const more=view.querySelector('.more-news');if(more)main.append(more);grid.append(status,main,side);view.querySelector('.filter-suite')?.after(grid)}
+   const notes=E('p','news-image-note','Die Kachelbilder illustrieren das Quellengebiet. Es werden keine Ereignisfotos oder Artikelvolltexte übernommen.');main.append(notes);
   }
   if(state.view==='governments'){
    const timeline=view.querySelector('.gov-timeline');if(timeline){const link=B('Regierungs-Chronik ansehen',()=>changeView('chronicle'),'btn outline chronicle-jump');hero?.after(link)}
@@ -42,6 +49,15 @@
   if(state.view==='sources')sourceDesign();
   if(state.view==='parties'&&state.partySubtab!=='shortcuts')partyDesign();
   if(state.view==='settings')settingsDesign();
+ }
+ function newsFeedStatus(){
+  const panel=E('section','panel newsroom-feed-status');panel.append(headline('Feed-Status','Gemessener Snapshot'));
+  const enabled=catalog.sources.filter(s=>s.enabled),measured=new Map(news.sources.map(s=>[s.id,s]));
+  const available=enabled.filter(s=>measured.get(s.id)?.state==='ok');
+  const countries=new Set(enabled.map(s=>s.country).filter(code=>ISO.includes(code)));
+  const rows=[['Abruf OK',available.length+' / '+enabled.length,'Gemessen beim letzten Lauf'],['Nationale Quellländer',countries.size+' / '+ISO.length,'Internationale Feeds separat'],['Titel im Filter',visibleNews().length.toLocaleString('de-DE'),'Keine Ereigniszahl']];
+  for(const [label,value,detail] of rows){const row=E('div','feed-status-row');row.append(E('span','',label),E('strong','',value),E('small','',detail));panel.append(row)}
+  panel.append(B('Alle Quellen prüfen',()=>changeView('sources'),'btn outline'));return panel;
  }
  function sourceDesign(){
   const model=window.PoliticsSourceAnalytics.summarize(catalog,news,ISO),stats=view.querySelector(':scope>.stats');

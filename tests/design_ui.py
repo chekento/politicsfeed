@@ -21,6 +21,8 @@ try:
    page.goto('http://127.0.0.1:8766',wait_until='networkidle')
    page.locator('.dash-card').first.wait_for()
    assert page.locator('.dash-card-icon svg').count()==4
+   cards=page.locator('.dash-card').all()
+   assert len({round(c.bounding_box()['y']) for c in cards})==1,'Four source/data cards must share one row'
    page.get_by_role('button',name='Alle Mitteilungen',exact=True).click()
    assert page.locator('#view').get_attribute('data-page')=='chronicle'
    page.locator('.sidebar [data-view="dashboard"]').click()
@@ -38,6 +40,14 @@ try:
     page.evaluate("window.scrollTo(0,0)")
     assert page.locator(".hero h1").is_visible(),device+" "+route+" missing title"
     assert page.locator('#view').get_attribute('data-page')==route
+    if route=='news':
+     assert page.locator('.newsroom-feed-status').count()==1
+     assert page.locator('.news-main .articles .item').first.bounding_box()['y']<(650 if device=='phone' else 1000),'Headlines must be visible before long analysis blocks'
+     assert page.locator('.news-origin-art img').first.evaluate('(e)=>e.complete && e.naturalWidth>0')
+     assert page.locator('.news-main .articles .item').first.locator('.meta').inner_text()
+    if route=='dashboard' and width>=380:
+     panels=page.locator('.overview-grid>.panel').all()
+     assert abs(panels[0].bounding_box()['y']-panels[1].bounding_box()['y'])<2,'Map and headlines should share the overview row'
     if page.evaluate('document.documentElement.scrollWidth')>width+2:
      print('Overflow elements:',page.evaluate("[...document.querySelectorAll('body *')].map(e=>({tag:e.tagName,cls:e.className,x:e.getBoundingClientRect().x,right:e.getBoundingClientRect().right})).filter(e=>e.right>innerWidth+2&&e.x>=0).slice(0,20)"),flush=True)
      page.screenshot(animations="disabled",path=str(OUT/f'failure-{device}-{route}.png'))
@@ -150,3 +160,4 @@ try:
  print('Responsive design checks passed at 390px, 834px and 1440px; 30 current screenshots captured.')
 finally:
  server.terminate();server.wait(timeout=5)
+
