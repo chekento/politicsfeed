@@ -1,10 +1,10 @@
 # PoliticsFeed – World Party Coverage
 
-**Version:** v0.1.19-alpha · **State:** Incomplete global parties registry
+**Version:** v0.1.25-alpha · **State:** Incomplete global parties registry
 
-Countries in scope: **195** · countries with candidate records: **7** · remaining countries: **188**.
+Countries in scope: **195** · countries with candidate records: **12** · remaining countries: **183**.
 
-Candidate party entries: **134** · manually reviewed: **0** · fully audited countries: **0**.
+Candidate party entries: **182** · manually reviewed: **0** · fully audited countries: **0**.
 
 **Do not confuse a listed party with an active party.** A German entry from the Bundeswahlleiterin documents collection is not a legally definitive party recognition, and local electoral lists may be absent.
 
@@ -24,7 +24,7 @@ For each country the registry will later add current official register/party sou
 | AM | 0 | 0 | not_started |
 | AO | 0 | 0 | not_started |
 | AR | 0 | 0 | not_started |
-| AT | 0 | 0 | not_started |
+| AT | 5 | 0 | seeded_incomplete |
 | AU | 16 | 0 | seeded_incomplete |
 | AZ | 0 | 0 | not_started |
 | BA | 0 | 0 | not_started |
@@ -48,7 +48,7 @@ For each country the registry will later add current official register/party sou
 | CD | 0 | 0 | not_started |
 | CF | 0 | 0 | not_started |
 | CG | 0 | 0 | not_started |
-| CH | 0 | 0 | not_started |
+| CH | 10 | 0 | seeded_incomplete |
 | CI | 0 | 0 | not_started |
 | CL | 0 | 0 | not_started |
 | CM | 0 | 0 | not_started |
@@ -61,7 +61,7 @@ For each country the registry will later add current official register/party sou
 | CZ | 0 | 0 | not_started |
 | DE | 32 | 0 | seeded_incomplete |
 | DJ | 0 | 0 | not_started |
-| DK | 0 | 0 | not_started |
+| DK | 16 | 0 | seeded_incomplete |
 | DM | 0 | 0 | not_started |
 | DO | 0 | 0 | not_started |
 | DZ | 0 | 0 | not_started |
@@ -146,7 +146,7 @@ For each country the registry will later add current official register/party sou
 | NG | 0 | 0 | not_started |
 | NI | 0 | 0 | not_started |
 | NL | 0 | 0 | not_started |
-| NO | 0 | 0 | not_started |
+| NO | 9 | 0 | seeded_incomplete |
 | NP | 0 | 0 | not_started |
 | NR | 0 | 0 | not_started |
 | NZ | 17 | 0 | seeded_incomplete |
@@ -170,7 +170,7 @@ For each country the registry will later add current official register/party sou
 | SB | 0 | 0 | not_started |
 | SC | 0 | 0 | not_started |
 | SD | 0 | 0 | not_started |
-| SE | 0 | 0 | not_started |
+| SE | 8 | 0 | seeded_incomplete |
 | SG | 0 | 0 | not_started |
 | SI | 0 | 0 | not_started |
 | SK | 0 | 0 | not_started |

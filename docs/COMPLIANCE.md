@@ -1,3 +1,7 @@
+## Technische Ergänzung 0.1.25
+
+Die freiwillige Live-Recherche sendet nach dem ausdrücklichen Live-Klick Suchbegriffe, Landbezug und die für den Netzaufruf erforderliche IP-Adresse an GDELT. Cookies und Referer werden ausgelassen; keine Hintergrundabrufe. Die einzige zusätzliche CSP-/Android-Netzfreigabe gilt dem festen GDELT-DOC-Endpunkt. Ergebnisse und die letzten acht Anfragen bleiben im Arbeitsspeicher; keine neuen dauerhaft gespeicherten Suchprofile. Herkunft, Datenumfang und Grenzen: [LIVE-SEARCH.md](LIVE-SEARCH.md). Die folgenden bisherigen Freigabeaufgaben bleiben davon unberührt.
+
 # Compliance and deployment gate — v0.1.0-alpha (10 Nov 2026)
 
 **Not legal advice or a compliance certificate.** Every deployment requires operator-specific review with legal and data protection specialists. A private code repository does not itself constitute production launch.
@@ -37,3 +41,4 @@
 [ ] Tests pass and end-to-end feed refresh checked
 [ ] Static deployment configured, link/CSP/accessibility checked
 [ ] Election live data and AI disabled unless independently verified
+

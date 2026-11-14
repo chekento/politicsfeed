@@ -91,6 +91,11 @@ public final class MainActivity extends Activity {
                     } catch (IOException ignored) { /* Use embedded snapshot. */ }
                 }
                 if (isPackagedAppUrl(uri)) return loader.shouldInterceptRequest(uri);
+                // Fixed-endpoint metadata search, explicitly started in the app.
+                if (!request.isForMainFrame() && "GET".equals(request.getMethod())
+                    && "https".equals(uri.getScheme()) && "api.gdeltproject.org".equals(uri.getHost())
+                    && (uri.getPort() == -1 || uri.getPort() == 443) && uri.getUserInfo() == null
+                    && "/api/v2/doc/doc".equals(uri.getPath())) return null;
                 return new WebResourceResponse("text/plain", "UTF-8", new ByteArrayInputStream(new byte[0]));
             }
 
@@ -318,4 +323,5 @@ public final class MainActivity extends Activity {
         super.onDestroy();
     }
 }
+
 

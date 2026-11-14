@@ -1,3 +1,24 @@
+# PoliticsFeed · Stand 0.1.25 candidate
+
+**Implementiert, noch in Browser-/APK-Prüfung. Geschätzter Gesamtumfang: 49,4 % (vorher 48,3 %); Gestaltungsnähe weiterhin 78 %.** Dies sind Planungsschätzungen, keine Messung vollständiger Länderabdeckung. Die vorigen Messungen unten beziehen sich weiterhin auf 0.1.24.
+
+| Bereich | Vorher | Aktueller Codebestand |
+| --- | ---: | ---: |
+| Parteien-Namenskandidaten | 134 / 7 Länder | 182 / 12 Länder |
+| RSS-Katalog / aktiviert | 61 / 45 | 66 / 49 |
+| Nationale Quellenländer | 9 / 195 | 11 / 195 |
+| Freie Suchbegriffe | Lokaler Snapshotfilter | Zusätzlich freiwillige GDELT-Live-Recherche |
+| Lokale Prüfungen | 16 JS-Suiten / 59 Python-Tests | 17 JS-Suiten / 63 Python-Tests bestanden |
+| Neue Browser-/APK-Abnahme | – | ausstehend |
+
+Neu: SE, DK, NO, AT, CH als belegte Parteiennamenquellen. Schweiz: datierte Publikationsfassung mit Redaktionsschluss 12.01.2026; keine aktuelle Rechtsstatuszusage. Die weltweite Parteienzahl bleibt unbekannt.
+
+[Live-Recherche mit Funktionsgrenzen](LIVE-SEARCH.md) · [Aktuelle maschinenlesbare Planung](PROGRESS.json). Die Schätzung erhöht Nachrichten/Quellen auf 44 % und Parteien/Regierungen auf 38 %; andere Zielschätzungen bleiben unverändert. Summe Gewicht × Stand / 100 = 49,38 %.
+
+---
+
+## Historischer Auslieferungsstand 0.1.24
+
 # PoliticsFeed · Stand 0.1.24
 
 **0.1.24 veröffentlicht und verifiziert.** [Auslieferungsnachweis](releases/v0.1.24-alpha.md) · [Leistungsmessung](PERFORMANCE.md) · [To-dos](STATUS.md).
@@ -59,3 +80,4 @@ Es wurden in 0.1.24 keine weiteren Länderbestände ergänzt. Der ausgelieferte 
 ## Offen
 
 Weltweite aktuelle Parteien-/Kabinettbestände, weitere amtliche Wahlen/Kalender, Live-Auszählung, Gemeinde-/Wahlkreisgrenzen und OSM, flächendeckende Kommunaldaten, eigene RSS-Abos, vollständige Übersetzung, Produktionssignierung und physische Samsung-/Screenreader-Abnahme. Volle Übereinstimmung mit allen zehn Vorlagen ist ebenfalls noch nicht erreicht.
+

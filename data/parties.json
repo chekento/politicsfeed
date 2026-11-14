@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "version": "0.1.19-alpha",
-  "generated_on": "2026-11-13",
+  "version": "0.1.25-alpha",
+  "generated_on": "2026-11-14",
   "scope": "Partial primary-source party-name candidates in DE, CA, AU, NZ, IE, BR and ZA. South African names are a parliamentary listing snapshot, not the complete legal party register. Global and subnational coverage incomplete.",
   "source_policy": "Party entries remain unverified until checked against country-specific legal authority; public title-only facts with primary source. Social handles MUST be sourced before addition.",
   "parties": [
@@ -5251,6 +5251,1830 @@
       "review": {
         "last_checked_on": "2026-11-13",
         "next_check_on": "2027-02-13",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:se:socialdemokraterna",
+      "country": "SE",
+      "jurisdiction": "national",
+      "official_name": "Socialdemokraterna",
+      "short_name": "S",
+      "aliases": [
+        "Socialdemokraterna",
+        "S",
+        "The Social Democratic Party"
+      ],
+      "search_tags": [
+        {
+          "term": "Socialdemokraterna",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "S",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "The Social Democratic Party",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.riksdagen.se/en/glossary/",
+        "accessed_on": "2026-11-14",
+        "scope_note": "Eight party designations in the Riksdag glossary. Names and bilingual aliases only; not a complete legal register."
+      },
+      "review": {
+        "last_checked_on": "2026-11-14",
+        "next_check_on": "2026-12-14",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:se:moderaterna",
+      "country": "SE",
+      "jurisdiction": "national",
+      "official_name": "Moderaterna",
+      "short_name": "M",
+      "aliases": [
+        "Moderaterna",
+        "M",
+        "The Moderate Party"
+      ],
+      "search_tags": [
+        {
+          "term": "Moderaterna",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "M",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "The Moderate Party",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.riksdagen.se/en/glossary/",
+        "accessed_on": "2026-11-14",
+        "scope_note": "Eight party designations in the Riksdag glossary. Names and bilingual aliases only; not a complete legal register."
+      },
+      "review": {
+        "last_checked_on": "2026-11-14",
+        "next_check_on": "2026-12-14",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:se:sverigedemokraterna",
+      "country": "SE",
+      "jurisdiction": "national",
+      "official_name": "Sverigedemokraterna",
+      "short_name": "SD",
+      "aliases": [
+        "Sverigedemokraterna",
+        "SD",
+        "The Sweden Democrats"
+      ],
+      "search_tags": [
+        {
+          "term": "Sverigedemokraterna",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "SD",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "The Sweden Democrats",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.riksdagen.se/en/glossary/",
+        "accessed_on": "2026-11-14",
+        "scope_note": "Eight party designations in the Riksdag glossary. Names and bilingual aliases only; not a complete legal register."
+      },
+      "review": {
+        "last_checked_on": "2026-11-14",
+        "next_check_on": "2026-12-14",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:se:vansterpartiet",
+      "country": "SE",
+      "jurisdiction": "national",
+      "official_name": "Vänsterpartiet",
+      "short_name": "V",
+      "aliases": [
+        "Vänsterpartiet",
+        "V",
+        "The Left Party"
+      ],
+      "search_tags": [
+        {
+          "term": "Vänsterpartiet",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "V",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "The Left Party",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.riksdagen.se/en/glossary/",
+        "accessed_on": "2026-11-14",
+        "scope_note": "Eight party designations in the Riksdag glossary. Names and bilingual aliases only; not a complete legal register."
+      },
+      "review": {
+        "last_checked_on": "2026-11-14",
+        "next_check_on": "2026-12-14",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:se:centerpartiet",
+      "country": "SE",
+      "jurisdiction": "national",
+      "official_name": "Centerpartiet",
+      "short_name": "C",
+      "aliases": [
+        "Centerpartiet",
+        "C",
+        "The Centre Party"
+      ],
+      "search_tags": [
+        {
+          "term": "Centerpartiet",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "C",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "The Centre Party",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.riksdagen.se/en/glossary/",
+        "accessed_on": "2026-11-14",
+        "scope_note": "Eight party designations in the Riksdag glossary. Names and bilingual aliases only; not a complete legal register."
+      },
+      "review": {
+        "last_checked_on": "2026-11-14",
+        "next_check_on": "2026-12-14",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:se:kristdemokraterna",
+      "country": "SE",
+      "jurisdiction": "national",
+      "official_name": "Kristdemokraterna",
+      "short_name": "KD",
+      "aliases": [
+        "Kristdemokraterna",
+        "KD",
+        "The Christian Democrats"
+      ],
+      "search_tags": [
+        {
+          "term": "Kristdemokraterna",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "KD",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "The Christian Democrats",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.riksdagen.se/en/glossary/",
+        "accessed_on": "2026-11-14",
+        "scope_note": "Eight party designations in the Riksdag glossary. Names and bilingual aliases only; not a complete legal register."
+      },
+      "review": {
+        "last_checked_on": "2026-11-14",
+        "next_check_on": "2026-12-14",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:se:miljopartiet",
+      "country": "SE",
+      "jurisdiction": "national",
+      "official_name": "Miljöpartiet",
+      "short_name": "MP",
+      "aliases": [
+        "Miljöpartiet",
+        "MP",
+        "The Green Party"
+      ],
+      "search_tags": [
+        {
+          "term": "Miljöpartiet",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "MP",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "The Green Party",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.riksdagen.se/en/glossary/",
+        "accessed_on": "2026-11-14",
+        "scope_note": "Eight party designations in the Riksdag glossary. Names and bilingual aliases only; not a complete legal register."
+      },
+      "review": {
+        "last_checked_on": "2026-11-14",
+        "next_check_on": "2026-12-14",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:se:liberalerna",
+      "country": "SE",
+      "jurisdiction": "national",
+      "official_name": "Liberalerna",
+      "short_name": "L",
+      "aliases": [
+        "Liberalerna",
+        "L",
+        "The Liberal Party"
+      ],
+      "search_tags": [
+        {
+          "term": "Liberalerna",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "L",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "The Liberal Party",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.riksdagen.se/en/glossary/",
+        "accessed_on": "2026-11-14",
+        "scope_note": "Eight party designations in the Riksdag glossary. Names and bilingual aliases only; not a complete legal register."
+      },
+      "review": {
+        "last_checked_on": "2026-11-14",
+        "next_check_on": "2026-12-14",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:at:fpo",
+      "country": "AT",
+      "jurisdiction": "national",
+      "official_name": "FPÖ",
+      "short_name": "FPÖ",
+      "aliases": [
+        "FPÖ"
+      ],
+      "search_tags": [
+        {
+          "term": "FPÖ",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.parlament.gv.at/verstehen/glossare/einfach-verstehen",
+        "accessed_on": "2026-11-14",
+        "scope_note": "Five party labels in the Nationalrat club glossary. Parliamentary groups are distinct from legal party entities; no legal status or seat counts imported."
+      },
+      "review": {
+        "last_checked_on": "2026-11-14",
+        "next_check_on": "2026-12-14",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:at:ovp",
+      "country": "AT",
+      "jurisdiction": "national",
+      "official_name": "ÖVP",
+      "short_name": "ÖVP",
+      "aliases": [
+        "ÖVP"
+      ],
+      "search_tags": [
+        {
+          "term": "ÖVP",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.parlament.gv.at/verstehen/glossare/einfach-verstehen",
+        "accessed_on": "2026-11-14",
+        "scope_note": "Five party labels in the Nationalrat club glossary. Parliamentary groups are distinct from legal party entities; no legal status or seat counts imported."
+      },
+      "review": {
+        "last_checked_on": "2026-11-14",
+        "next_check_on": "2026-12-14",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:at:spo",
+      "country": "AT",
+      "jurisdiction": "national",
+      "official_name": "SPÖ",
+      "short_name": "SPÖ",
+      "aliases": [
+        "SPÖ"
+      ],
+      "search_tags": [
+        {
+          "term": "SPÖ",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.parlament.gv.at/verstehen/glossare/einfach-verstehen",
+        "accessed_on": "2026-11-14",
+        "scope_note": "Five party labels in the Nationalrat club glossary. Parliamentary groups are distinct from legal party entities; no legal status or seat counts imported."
+      },
+      "review": {
+        "last_checked_on": "2026-11-14",
+        "next_check_on": "2026-12-14",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:at:neos",
+      "country": "AT",
+      "jurisdiction": "national",
+      "official_name": "NEOS",
+      "short_name": "NEOS",
+      "aliases": [
+        "NEOS"
+      ],
+      "search_tags": [
+        {
+          "term": "NEOS",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.parlament.gv.at/verstehen/glossare/einfach-verstehen",
+        "accessed_on": "2026-11-14",
+        "scope_note": "Five party labels in the Nationalrat club glossary. Parliamentary groups are distinct from legal party entities; no legal status or seat counts imported."
+      },
+      "review": {
+        "last_checked_on": "2026-11-14",
+        "next_check_on": "2026-12-14",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:at:die-grunen",
+      "country": "AT",
+      "jurisdiction": "national",
+      "official_name": "Die Grünen",
+      "short_name": "Die Grünen",
+      "aliases": [
+        "Die Grünen"
+      ],
+      "search_tags": [
+        {
+          "term": "Die Grünen",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.parlament.gv.at/verstehen/glossare/einfach-verstehen",
+        "accessed_on": "2026-11-14",
+        "scope_note": "Five party labels in the Nationalrat club glossary. Parliamentary groups are distinct from legal party entities; no legal status or seat counts imported."
+      },
+      "review": {
+        "last_checked_on": "2026-11-14",
+        "next_check_on": "2026-12-14",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:dk:socialdemokratiet",
+      "country": "DK",
+      "jurisdiction": "national",
+      "official_name": "Socialdemokratiet",
+      "short_name": "",
+      "aliases": [
+        "Socialdemokratiet"
+      ],
+      "search_tags": [
+        {
+          "term": "Socialdemokratiet",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.ft.dk/da/partier/partier-i-folketinget",
+        "accessed_on": "2026-11-14",
+        "scope_note": "Names in the Folketing party directory, including Greenlandic and Faroese parliamentary parties. Does not imply a complete Danish legal register or national eligibility."
+      },
+      "review": {
+        "last_checked_on": "2026-11-14",
+        "next_check_on": "2026-12-14",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:dk:socialistisk-folkeparti",
+      "country": "DK",
+      "jurisdiction": "national",
+      "official_name": "Socialistisk Folkeparti",
+      "short_name": "",
+      "aliases": [
+        "Socialistisk Folkeparti"
+      ],
+      "search_tags": [
+        {
+          "term": "Socialistisk Folkeparti",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.ft.dk/da/partier/partier-i-folketinget",
+        "accessed_on": "2026-11-14",
+        "scope_note": "Names in the Folketing party directory, including Greenlandic and Faroese parliamentary parties. Does not imply a complete Danish legal register or national eligibility."
+      },
+      "review": {
+        "last_checked_on": "2026-11-14",
+        "next_check_on": "2026-12-14",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:dk:venstre",
+      "country": "DK",
+      "jurisdiction": "national",
+      "official_name": "Venstre",
+      "short_name": "",
+      "aliases": [
+        "Venstre"
+      ],
+      "search_tags": [
+        {
+          "term": "Venstre",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.ft.dk/da/partier/partier-i-folketinget",
+        "accessed_on": "2026-11-14",
+        "scope_note": "Names in the Folketing party directory, including Greenlandic and Faroese parliamentary parties. Does not imply a complete Danish legal register or national eligibility."
+      },
+      "review": {
+        "last_checked_on": "2026-11-14",
+        "next_check_on": "2026-12-14",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:dk:dansk-folkeparti",
+      "country": "DK",
+      "jurisdiction": "national",
+      "official_name": "Dansk Folkeparti",
+      "short_name": "",
+      "aliases": [
+        "Dansk Folkeparti"
+      ],
+      "search_tags": [
+        {
+          "term": "Dansk Folkeparti",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.ft.dk/da/partier/partier-i-folketinget",
+        "accessed_on": "2026-11-14",
+        "scope_note": "Names in the Folketing party directory, including Greenlandic and Faroese parliamentary parties. Does not imply a complete Danish legal register or national eligibility."
+      },
+      "review": {
+        "last_checked_on": "2026-11-14",
+        "next_check_on": "2026-12-14",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:dk:liberal-alliance",
+      "country": "DK",
+      "jurisdiction": "national",
+      "official_name": "Liberal Alliance",
+      "short_name": "",
+      "aliases": [
+        "Liberal Alliance"
+      ],
+      "search_tags": [
+        {
+          "term": "Liberal Alliance",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.ft.dk/da/partier/partier-i-folketinget",
+        "accessed_on": "2026-11-14",
+        "scope_note": "Names in the Folketing party directory, including Greenlandic and Faroese parliamentary parties. Does not imply a complete Danish legal register or national eligibility."
+      },
+      "review": {
+        "last_checked_on": "2026-11-14",
+        "next_check_on": "2026-12-14",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:dk:moderaterne",
+      "country": "DK",
+      "jurisdiction": "national",
+      "official_name": "Moderaterne",
+      "short_name": "",
+      "aliases": [
+        "Moderaterne"
+      ],
+      "search_tags": [
+        {
+          "term": "Moderaterne",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.ft.dk/da/partier/partier-i-folketinget",
+        "accessed_on": "2026-11-14",
+        "scope_note": "Names in the Folketing party directory, including Greenlandic and Faroese parliamentary parties. Does not imply a complete Danish legal register or national eligibility."
+      },
+      "review": {
+        "last_checked_on": "2026-11-14",
+        "next_check_on": "2026-12-14",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:dk:det-konservative-folkeparti",
+      "country": "DK",
+      "jurisdiction": "national",
+      "official_name": "Det Konservative Folkeparti",
+      "short_name": "",
+      "aliases": [
+        "Det Konservative Folkeparti"
+      ],
+      "search_tags": [
+        {
+          "term": "Det Konservative Folkeparti",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.ft.dk/da/partier/partier-i-folketinget",
+        "accessed_on": "2026-11-14",
+        "scope_note": "Names in the Folketing party directory, including Greenlandic and Faroese parliamentary parties. Does not imply a complete Danish legal register or national eligibility."
+      },
+      "review": {
+        "last_checked_on": "2026-11-14",
+        "next_check_on": "2026-12-14",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:dk:enhedslisten",
+      "country": "DK",
+      "jurisdiction": "national",
+      "official_name": "Enhedslisten",
+      "short_name": "",
+      "aliases": [
+        "Enhedslisten"
+      ],
+      "search_tags": [
+        {
+          "term": "Enhedslisten",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.ft.dk/da/partier/partier-i-folketinget",
+        "accessed_on": "2026-11-14",
+        "scope_note": "Names in the Folketing party directory, including Greenlandic and Faroese parliamentary parties. Does not imply a complete Danish legal register or national eligibility."
+      },
+      "review": {
+        "last_checked_on": "2026-11-14",
+        "next_check_on": "2026-12-14",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:dk:danmarksdemokraterne",
+      "country": "DK",
+      "jurisdiction": "national",
+      "official_name": "Danmarksdemokraterne",
+      "short_name": "",
+      "aliases": [
+        "Danmarksdemokraterne"
+      ],
+      "search_tags": [
+        {
+          "term": "Danmarksdemokraterne",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.ft.dk/da/partier/partier-i-folketinget",
+        "accessed_on": "2026-11-14",
+        "scope_note": "Names in the Folketing party directory, including Greenlandic and Faroese parliamentary parties. Does not imply a complete Danish legal register or national eligibility."
+      },
+      "review": {
+        "last_checked_on": "2026-11-14",
+        "next_check_on": "2026-12-14",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:dk:radikale-venstre",
+      "country": "DK",
+      "jurisdiction": "national",
+      "official_name": "Radikale Venstre",
+      "short_name": "",
+      "aliases": [
+        "Radikale Venstre"
+      ],
+      "search_tags": [
+        {
+          "term": "Radikale Venstre",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.ft.dk/da/partier/partier-i-folketinget",
+        "accessed_on": "2026-11-14",
+        "scope_note": "Names in the Folketing party directory, including Greenlandic and Faroese parliamentary parties. Does not imply a complete Danish legal register or national eligibility."
+      },
+      "review": {
+        "last_checked_on": "2026-11-14",
+        "next_check_on": "2026-12-14",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:dk:alternativet",
+      "country": "DK",
+      "jurisdiction": "national",
+      "official_name": "Alternativet",
+      "short_name": "",
+      "aliases": [
+        "Alternativet"
+      ],
+      "search_tags": [
+        {
+          "term": "Alternativet",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.ft.dk/da/partier/partier-i-folketinget",
+        "accessed_on": "2026-11-14",
+        "scope_note": "Names in the Folketing party directory, including Greenlandic and Faroese parliamentary parties. Does not imply a complete Danish legal register or national eligibility."
+      },
+      "review": {
+        "last_checked_on": "2026-11-14",
+        "next_check_on": "2026-12-14",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:dk:borgernes-parti",
+      "country": "DK",
+      "jurisdiction": "national",
+      "official_name": "Borgernes Parti",
+      "short_name": "",
+      "aliases": [
+        "Borgernes Parti"
+      ],
+      "search_tags": [
+        {
+          "term": "Borgernes Parti",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.ft.dk/da/partier/partier-i-folketinget",
+        "accessed_on": "2026-11-14",
+        "scope_note": "Names in the Folketing party directory, including Greenlandic and Faroese parliamentary parties. Does not imply a complete Danish legal register or national eligibility."
+      },
+      "review": {
+        "last_checked_on": "2026-11-14",
+        "next_check_on": "2026-12-14",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:dk:inuit-ataqatigiit",
+      "country": "DK",
+      "jurisdiction": "national",
+      "official_name": "Inuit Ataqatigiit",
+      "short_name": "",
+      "aliases": [
+        "Inuit Ataqatigiit"
+      ],
+      "search_tags": [
+        {
+          "term": "Inuit Ataqatigiit",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.ft.dk/da/partier/partier-i-folketinget",
+        "accessed_on": "2026-11-14",
+        "scope_note": "Names in the Folketing party directory, including Greenlandic and Faroese parliamentary parties. Does not imply a complete Danish legal register or national eligibility."
+      },
+      "review": {
+        "last_checked_on": "2026-11-14",
+        "next_check_on": "2026-12-14",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:dk:naleraq",
+      "country": "DK",
+      "jurisdiction": "national",
+      "official_name": "Naleraq",
+      "short_name": "",
+      "aliases": [
+        "Naleraq"
+      ],
+      "search_tags": [
+        {
+          "term": "Naleraq",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.ft.dk/da/partier/partier-i-folketinget",
+        "accessed_on": "2026-11-14",
+        "scope_note": "Names in the Folketing party directory, including Greenlandic and Faroese parliamentary parties. Does not imply a complete Danish legal register or national eligibility."
+      },
+      "review": {
+        "last_checked_on": "2026-11-14",
+        "next_check_on": "2026-12-14",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:dk:javna-arflokkurin",
+      "country": "DK",
+      "jurisdiction": "national",
+      "official_name": "Javnaðarflokkurin",
+      "short_name": "",
+      "aliases": [
+        "Javnaðarflokkurin"
+      ],
+      "search_tags": [
+        {
+          "term": "Javnaðarflokkurin",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.ft.dk/da/partier/partier-i-folketinget",
+        "accessed_on": "2026-11-14",
+        "scope_note": "Names in the Folketing party directory, including Greenlandic and Faroese parliamentary parties. Does not imply a complete Danish legal register or national eligibility."
+      },
+      "review": {
+        "last_checked_on": "2026-11-14",
+        "next_check_on": "2026-12-14",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:dk:sambandsflokkurin",
+      "country": "DK",
+      "jurisdiction": "national",
+      "official_name": "Sambandsflokkurin",
+      "short_name": "",
+      "aliases": [
+        "Sambandsflokkurin"
+      ],
+      "search_tags": [
+        {
+          "term": "Sambandsflokkurin",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.ft.dk/da/partier/partier-i-folketinget",
+        "accessed_on": "2026-11-14",
+        "scope_note": "Names in the Folketing party directory, including Greenlandic and Faroese parliamentary parties. Does not imply a complete Danish legal register or national eligibility."
+      },
+      "review": {
+        "last_checked_on": "2026-11-14",
+        "next_check_on": "2026-12-14",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:no:the-labour-party",
+      "country": "NO",
+      "jurisdiction": "national",
+      "official_name": "The Labour Party",
+      "short_name": "",
+      "aliases": [
+        "The Labour Party"
+      ],
+      "search_tags": [
+        {
+          "term": "The Labour Party",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://stortinget.no/en/in-english/members-of-the-storting/",
+        "accessed_on": "2026-11-14",
+        "scope_note": "English party labels from the Storting member directory for the 2025–2029 term. Names only; no current seat totals, offices or legal status imported."
+      },
+      "review": {
+        "last_checked_on": "2026-11-14",
+        "next_check_on": "2026-12-14",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:no:the-progress-party",
+      "country": "NO",
+      "jurisdiction": "national",
+      "official_name": "The Progress Party",
+      "short_name": "",
+      "aliases": [
+        "The Progress Party"
+      ],
+      "search_tags": [
+        {
+          "term": "The Progress Party",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://stortinget.no/en/in-english/members-of-the-storting/",
+        "accessed_on": "2026-11-14",
+        "scope_note": "English party labels from the Storting member directory for the 2025–2029 term. Names only; no current seat totals, offices or legal status imported."
+      },
+      "review": {
+        "last_checked_on": "2026-11-14",
+        "next_check_on": "2026-12-14",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:no:the-conservative-party",
+      "country": "NO",
+      "jurisdiction": "national",
+      "official_name": "The Conservative Party",
+      "short_name": "",
+      "aliases": [
+        "The Conservative Party"
+      ],
+      "search_tags": [
+        {
+          "term": "The Conservative Party",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://stortinget.no/en/in-english/members-of-the-storting/",
+        "accessed_on": "2026-11-14",
+        "scope_note": "English party labels from the Storting member directory for the 2025–2029 term. Names only; no current seat totals, offices or legal status imported."
+      },
+      "review": {
+        "last_checked_on": "2026-11-14",
+        "next_check_on": "2026-12-14",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:no:the-socialist-left-party",
+      "country": "NO",
+      "jurisdiction": "national",
+      "official_name": "The Socialist Left Party",
+      "short_name": "",
+      "aliases": [
+        "The Socialist Left Party"
+      ],
+      "search_tags": [
+        {
+          "term": "The Socialist Left Party",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://stortinget.no/en/in-english/members-of-the-storting/",
+        "accessed_on": "2026-11-14",
+        "scope_note": "English party labels from the Storting member directory for the 2025–2029 term. Names only; no current seat totals, offices or legal status imported."
+      },
+      "review": {
+        "last_checked_on": "2026-11-14",
+        "next_check_on": "2026-12-14",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:no:the-centre-party",
+      "country": "NO",
+      "jurisdiction": "national",
+      "official_name": "The Centre Party",
+      "short_name": "",
+      "aliases": [
+        "The Centre Party"
+      ],
+      "search_tags": [
+        {
+          "term": "The Centre Party",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://stortinget.no/en/in-english/members-of-the-storting/",
+        "accessed_on": "2026-11-14",
+        "scope_note": "English party labels from the Storting member directory for the 2025–2029 term. Names only; no current seat totals, offices or legal status imported."
+      },
+      "review": {
+        "last_checked_on": "2026-11-14",
+        "next_check_on": "2026-12-14",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:no:the-red-party",
+      "country": "NO",
+      "jurisdiction": "national",
+      "official_name": "The Red Party",
+      "short_name": "",
+      "aliases": [
+        "The Red Party"
+      ],
+      "search_tags": [
+        {
+          "term": "The Red Party",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://stortinget.no/en/in-english/members-of-the-storting/",
+        "accessed_on": "2026-11-14",
+        "scope_note": "English party labels from the Storting member directory for the 2025–2029 term. Names only; no current seat totals, offices or legal status imported."
+      },
+      "review": {
+        "last_checked_on": "2026-11-14",
+        "next_check_on": "2026-12-14",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:no:the-green-party",
+      "country": "NO",
+      "jurisdiction": "national",
+      "official_name": "The Green Party",
+      "short_name": "",
+      "aliases": [
+        "The Green Party"
+      ],
+      "search_tags": [
+        {
+          "term": "The Green Party",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://stortinget.no/en/in-english/members-of-the-storting/",
+        "accessed_on": "2026-11-14",
+        "scope_note": "English party labels from the Storting member directory for the 2025–2029 term. Names only; no current seat totals, offices or legal status imported."
+      },
+      "review": {
+        "last_checked_on": "2026-11-14",
+        "next_check_on": "2026-12-14",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:no:the-christian-democratic-party",
+      "country": "NO",
+      "jurisdiction": "national",
+      "official_name": "The Christian Democratic Party",
+      "short_name": "",
+      "aliases": [
+        "The Christian Democratic Party"
+      ],
+      "search_tags": [
+        {
+          "term": "The Christian Democratic Party",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://stortinget.no/en/in-english/members-of-the-storting/",
+        "accessed_on": "2026-11-14",
+        "scope_note": "English party labels from the Storting member directory for the 2025–2029 term. Names only; no current seat totals, offices or legal status imported."
+      },
+      "review": {
+        "last_checked_on": "2026-11-14",
+        "next_check_on": "2026-12-14",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:no:the-liberal-party",
+      "country": "NO",
+      "jurisdiction": "national",
+      "official_name": "The Liberal Party",
+      "short_name": "",
+      "aliases": [
+        "The Liberal Party"
+      ],
+      "search_tags": [
+        {
+          "term": "The Liberal Party",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://stortinget.no/en/in-english/members-of-the-storting/",
+        "accessed_on": "2026-11-14",
+        "scope_note": "English party labels from the Storting member directory for the 2025–2029 term. Names only; no current seat totals, offices or legal status imported."
+      },
+      "review": {
+        "last_checked_on": "2026-11-14",
+        "next_check_on": "2026-12-14",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:ch:grune-schweiz",
+      "country": "CH",
+      "jurisdiction": "national",
+      "official_name": "GRÜNE Schweiz",
+      "short_name": "",
+      "aliases": [
+        "GRÜNE Schweiz"
+      ],
+      "search_tags": [
+        {
+          "term": "GRÜNE Schweiz",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.efd.admin.ch/dam/de/sd-web/txwWkgSPXcpj/bund-kurz-erklaert-2026-de.pdf",
+        "accessed_on": "2026-11-14",
+        "scope_note": "Ten names in Der Bund kurz erklärt 2026, printed pp. 26–27; editorial cutoff 2026-01-12. Historical source edition, not proof of current party status or a complete legal register."
+      },
+      "review": {
+        "last_checked_on": "2026-11-14",
+        "next_check_on": "2026-12-14",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:ch:grunliberale-partei-schweiz",
+      "country": "CH",
+      "jurisdiction": "national",
+      "official_name": "Grünliberale Partei Schweiz",
+      "short_name": "GLP",
+      "aliases": [
+        "Grünliberale Partei Schweiz",
+        "GLP"
+      ],
+      "search_tags": [
+        {
+          "term": "Grünliberale Partei Schweiz",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "GLP",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.efd.admin.ch/dam/de/sd-web/txwWkgSPXcpj/bund-kurz-erklaert-2026-de.pdf",
+        "accessed_on": "2026-11-14",
+        "scope_note": "Ten names in Der Bund kurz erklärt 2026, printed pp. 26–27; editorial cutoff 2026-01-12. Historical source edition, not proof of current party status or a complete legal register."
+      },
+      "review": {
+        "last_checked_on": "2026-11-14",
+        "next_check_on": "2026-12-14",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:ch:evangelische-volkspartei",
+      "country": "CH",
+      "jurisdiction": "national",
+      "official_name": "Evangelische Volkspartei",
+      "short_name": "EVP",
+      "aliases": [
+        "Evangelische Volkspartei",
+        "EVP"
+      ],
+      "search_tags": [
+        {
+          "term": "Evangelische Volkspartei",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "EVP",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.efd.admin.ch/dam/de/sd-web/txwWkgSPXcpj/bund-kurz-erklaert-2026-de.pdf",
+        "accessed_on": "2026-11-14",
+        "scope_note": "Ten names in Der Bund kurz erklärt 2026, printed pp. 26–27; editorial cutoff 2026-01-12. Historical source edition, not proof of current party status or a complete legal register."
+      },
+      "review": {
+        "last_checked_on": "2026-11-14",
+        "next_check_on": "2026-12-14",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:ch:eidgenossisch-demokratische-union",
+      "country": "CH",
+      "jurisdiction": "national",
+      "official_name": "Eidgenössisch-Demokratische Union",
+      "short_name": "EDU",
+      "aliases": [
+        "Eidgenössisch-Demokratische Union",
+        "EDU"
+      ],
+      "search_tags": [
+        {
+          "term": "Eidgenössisch-Demokratische Union",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "EDU",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.efd.admin.ch/dam/de/sd-web/txwWkgSPXcpj/bund-kurz-erklaert-2026-de.pdf",
+        "accessed_on": "2026-11-14",
+        "scope_note": "Ten names in Der Bund kurz erklärt 2026, printed pp. 26–27; editorial cutoff 2026-01-12. Historical source edition, not proof of current party status or a complete legal register."
+      },
+      "review": {
+        "last_checked_on": "2026-11-14",
+        "next_check_on": "2026-12-14",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:ch:schweizerische-volkspartei",
+      "country": "CH",
+      "jurisdiction": "national",
+      "official_name": "Schweizerische Volkspartei",
+      "short_name": "SVP",
+      "aliases": [
+        "Schweizerische Volkspartei",
+        "SVP"
+      ],
+      "search_tags": [
+        {
+          "term": "Schweizerische Volkspartei",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "SVP",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.efd.admin.ch/dam/de/sd-web/txwWkgSPXcpj/bund-kurz-erklaert-2026-de.pdf",
+        "accessed_on": "2026-11-14",
+        "scope_note": "Ten names in Der Bund kurz erklärt 2026, printed pp. 26–27; editorial cutoff 2026-01-12. Historical source edition, not proof of current party status or a complete legal register."
+      },
+      "review": {
+        "last_checked_on": "2026-11-14",
+        "next_check_on": "2026-12-14",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:ch:sozialdemokratische-partei",
+      "country": "CH",
+      "jurisdiction": "national",
+      "official_name": "Sozialdemokratische Partei",
+      "short_name": "SP",
+      "aliases": [
+        "Sozialdemokratische Partei",
+        "SP"
+      ],
+      "search_tags": [
+        {
+          "term": "Sozialdemokratische Partei",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "SP",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.efd.admin.ch/dam/de/sd-web/txwWkgSPXcpj/bund-kurz-erklaert-2026-de.pdf",
+        "accessed_on": "2026-11-14",
+        "scope_note": "Ten names in Der Bund kurz erklärt 2026, printed pp. 26–27; editorial cutoff 2026-01-12. Historical source edition, not proof of current party status or a complete legal register."
+      },
+      "review": {
+        "last_checked_on": "2026-11-14",
+        "next_check_on": "2026-12-14",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:ch:fdp-die-liberalen",
+      "country": "CH",
+      "jurisdiction": "national",
+      "official_name": "FDP.Die Liberalen",
+      "short_name": "FDP",
+      "aliases": [
+        "FDP.Die Liberalen",
+        "FDP"
+      ],
+      "search_tags": [
+        {
+          "term": "FDP.Die Liberalen",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "FDP",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.efd.admin.ch/dam/de/sd-web/txwWkgSPXcpj/bund-kurz-erklaert-2026-de.pdf",
+        "accessed_on": "2026-11-14",
+        "scope_note": "Ten names in Der Bund kurz erklärt 2026, printed pp. 26–27; editorial cutoff 2026-01-12. Historical source edition, not proof of current party status or a complete legal register."
+      },
+      "review": {
+        "last_checked_on": "2026-11-14",
+        "next_check_on": "2026-12-14",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:ch:die-mitte",
+      "country": "CH",
+      "jurisdiction": "national",
+      "official_name": "Die Mitte",
+      "short_name": "",
+      "aliases": [
+        "Die Mitte"
+      ],
+      "search_tags": [
+        {
+          "term": "Die Mitte",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.efd.admin.ch/dam/de/sd-web/txwWkgSPXcpj/bund-kurz-erklaert-2026-de.pdf",
+        "accessed_on": "2026-11-14",
+        "scope_note": "Ten names in Der Bund kurz erklärt 2026, printed pp. 26–27; editorial cutoff 2026-01-12. Historical source edition, not proof of current party status or a complete legal register."
+      },
+      "review": {
+        "last_checked_on": "2026-11-14",
+        "next_check_on": "2026-12-14",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:ch:lega-dei-ticinesi",
+      "country": "CH",
+      "jurisdiction": "national",
+      "official_name": "Lega dei Ticinesi",
+      "short_name": "LdT",
+      "aliases": [
+        "Lega dei Ticinesi",
+        "LdT"
+      ],
+      "search_tags": [
+        {
+          "term": "Lega dei Ticinesi",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "LdT",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.efd.admin.ch/dam/de/sd-web/txwWkgSPXcpj/bund-kurz-erklaert-2026-de.pdf",
+        "accessed_on": "2026-11-14",
+        "scope_note": "Ten names in Der Bund kurz erklärt 2026, printed pp. 26–27; editorial cutoff 2026-01-12. Historical source edition, not proof of current party status or a complete legal register."
+      },
+      "review": {
+        "last_checked_on": "2026-11-14",
+        "next_check_on": "2026-12-14",
+        "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:ch:mouvement-citoyens-genevois",
+      "country": "CH",
+      "jurisdiction": "national",
+      "official_name": "Mouvement Citoyens Genevois",
+      "short_name": "MCG",
+      "aliases": [
+        "Mouvement Citoyens Genevois",
+        "MCG"
+      ],
+      "search_tags": [
+        {
+          "term": "Mouvement Citoyens Genevois",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        },
+        {
+          "term": "MCG",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_name_or_abbreviation"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_listing",
+        "url": "https://www.efd.admin.ch/dam/de/sd-web/txwWkgSPXcpj/bund-kurz-erklaert-2026-de.pdf",
+        "accessed_on": "2026-11-14",
+        "scope_note": "Ten names in Der Bund kurz erklärt 2026, printed pp. 26–27; editorial cutoff 2026-01-12. Historical source edition, not proof of current party status or a complete legal register."
+      },
+      "review": {
+        "last_checked_on": "2026-11-14",
+        "next_check_on": "2026-12-14",
         "method": "named_parliamentary_party_listing",
         "manual_review_required": true
       }

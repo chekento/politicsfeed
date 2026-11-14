@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "0.1.19-alpha",
-  "generated_on": "2026-11-13",
-  "party_plan_count": 134,
+  "version": "0.1.25-alpha",
+  "generated_on": "2026-11-14",
+  "party_plan_count": 182,
   "discovery_policy": "As new party records are added, generate source-discovery recipes. Sources become active only after URL, rights, public RSS availability, authenticity, and maintenance audit. Searches do not automatically scrape social networks or news sites.",
   "plans": [
     {
@@ -3439,6 +3439,1230 @@
         "official_social_only_after_verification"
       ],
       "provenance_url": "https://www.parliament.gov.za/national-assembly",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:se:socialdemokraterna",
+      "country": "SE",
+      "name": "Socialdemokraterna",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Socialdemokraterna\" Partei Nachrichten",
+        "\"Socialdemokraterna\" Pressemitteilungen offizielle Webseite",
+        "\"Socialdemokraterna\" social media offiziell"
+      ],
+      "search_tags": [
+        "Socialdemokraterna",
+        "S",
+        "The Social Democratic Party"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.riksdagen.se/en/glossary/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:se:moderaterna",
+      "country": "SE",
+      "name": "Moderaterna",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Moderaterna\" Partei Nachrichten",
+        "\"Moderaterna\" Pressemitteilungen offizielle Webseite",
+        "\"Moderaterna\" social media offiziell"
+      ],
+      "search_tags": [
+        "Moderaterna",
+        "M",
+        "The Moderate Party"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.riksdagen.se/en/glossary/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:se:sverigedemokraterna",
+      "country": "SE",
+      "name": "Sverigedemokraterna",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Sverigedemokraterna\" Partei Nachrichten",
+        "\"Sverigedemokraterna\" Pressemitteilungen offizielle Webseite",
+        "\"Sverigedemokraterna\" social media offiziell"
+      ],
+      "search_tags": [
+        "Sverigedemokraterna",
+        "SD",
+        "The Sweden Democrats"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.riksdagen.se/en/glossary/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:se:vansterpartiet",
+      "country": "SE",
+      "name": "Vänsterpartiet",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Vänsterpartiet\" Partei Nachrichten",
+        "\"Vänsterpartiet\" Pressemitteilungen offizielle Webseite",
+        "\"Vänsterpartiet\" social media offiziell"
+      ],
+      "search_tags": [
+        "Vänsterpartiet",
+        "V",
+        "The Left Party"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.riksdagen.se/en/glossary/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:se:centerpartiet",
+      "country": "SE",
+      "name": "Centerpartiet",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Centerpartiet\" Partei Nachrichten",
+        "\"Centerpartiet\" Pressemitteilungen offizielle Webseite",
+        "\"Centerpartiet\" social media offiziell"
+      ],
+      "search_tags": [
+        "Centerpartiet",
+        "C",
+        "The Centre Party"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.riksdagen.se/en/glossary/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:se:kristdemokraterna",
+      "country": "SE",
+      "name": "Kristdemokraterna",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Kristdemokraterna\" Partei Nachrichten",
+        "\"Kristdemokraterna\" Pressemitteilungen offizielle Webseite",
+        "\"Kristdemokraterna\" social media offiziell"
+      ],
+      "search_tags": [
+        "Kristdemokraterna",
+        "KD",
+        "The Christian Democrats"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.riksdagen.se/en/glossary/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:se:miljopartiet",
+      "country": "SE",
+      "name": "Miljöpartiet",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Miljöpartiet\" Partei Nachrichten",
+        "\"Miljöpartiet\" Pressemitteilungen offizielle Webseite",
+        "\"Miljöpartiet\" social media offiziell"
+      ],
+      "search_tags": [
+        "Miljöpartiet",
+        "MP",
+        "The Green Party"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.riksdagen.se/en/glossary/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:se:liberalerna",
+      "country": "SE",
+      "name": "Liberalerna",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Liberalerna\" Partei Nachrichten",
+        "\"Liberalerna\" Pressemitteilungen offizielle Webseite",
+        "\"Liberalerna\" social media offiziell"
+      ],
+      "search_tags": [
+        "Liberalerna",
+        "L",
+        "The Liberal Party"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.riksdagen.se/en/glossary/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:at:fpo",
+      "country": "AT",
+      "name": "FPÖ",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"FPÖ\" Partei Nachrichten",
+        "\"FPÖ\" Pressemitteilungen offizielle Webseite",
+        "\"FPÖ\" social media offiziell"
+      ],
+      "search_tags": [
+        "FPÖ"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.parlament.gv.at/verstehen/glossare/einfach-verstehen",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:at:ovp",
+      "country": "AT",
+      "name": "ÖVP",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"ÖVP\" Partei Nachrichten",
+        "\"ÖVP\" Pressemitteilungen offizielle Webseite",
+        "\"ÖVP\" social media offiziell"
+      ],
+      "search_tags": [
+        "ÖVP"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.parlament.gv.at/verstehen/glossare/einfach-verstehen",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:at:spo",
+      "country": "AT",
+      "name": "SPÖ",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"SPÖ\" Partei Nachrichten",
+        "\"SPÖ\" Pressemitteilungen offizielle Webseite",
+        "\"SPÖ\" social media offiziell"
+      ],
+      "search_tags": [
+        "SPÖ"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.parlament.gv.at/verstehen/glossare/einfach-verstehen",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:at:neos",
+      "country": "AT",
+      "name": "NEOS",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"NEOS\" Partei Nachrichten",
+        "\"NEOS\" Pressemitteilungen offizielle Webseite",
+        "\"NEOS\" social media offiziell"
+      ],
+      "search_tags": [
+        "NEOS"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.parlament.gv.at/verstehen/glossare/einfach-verstehen",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:at:die-grunen",
+      "country": "AT",
+      "name": "Die Grünen",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Die Grünen\" Partei Nachrichten",
+        "\"Die Grünen\" Pressemitteilungen offizielle Webseite",
+        "\"Die Grünen\" social media offiziell"
+      ],
+      "search_tags": [
+        "Die Grünen"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.parlament.gv.at/verstehen/glossare/einfach-verstehen",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:dk:socialdemokratiet",
+      "country": "DK",
+      "name": "Socialdemokratiet",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Socialdemokratiet\" Partei Nachrichten",
+        "\"Socialdemokratiet\" Pressemitteilungen offizielle Webseite",
+        "\"Socialdemokratiet\" social media offiziell"
+      ],
+      "search_tags": [
+        "Socialdemokratiet"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.ft.dk/da/partier/partier-i-folketinget",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:dk:socialistisk-folkeparti",
+      "country": "DK",
+      "name": "Socialistisk Folkeparti",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Socialistisk Folkeparti\" Partei Nachrichten",
+        "\"Socialistisk Folkeparti\" Pressemitteilungen offizielle Webseite",
+        "\"Socialistisk Folkeparti\" social media offiziell"
+      ],
+      "search_tags": [
+        "Socialistisk Folkeparti"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.ft.dk/da/partier/partier-i-folketinget",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:dk:venstre",
+      "country": "DK",
+      "name": "Venstre",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Venstre\" Partei Nachrichten",
+        "\"Venstre\" Pressemitteilungen offizielle Webseite",
+        "\"Venstre\" social media offiziell"
+      ],
+      "search_tags": [
+        "Venstre"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.ft.dk/da/partier/partier-i-folketinget",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:dk:dansk-folkeparti",
+      "country": "DK",
+      "name": "Dansk Folkeparti",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Dansk Folkeparti\" Partei Nachrichten",
+        "\"Dansk Folkeparti\" Pressemitteilungen offizielle Webseite",
+        "\"Dansk Folkeparti\" social media offiziell"
+      ],
+      "search_tags": [
+        "Dansk Folkeparti"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.ft.dk/da/partier/partier-i-folketinget",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:dk:liberal-alliance",
+      "country": "DK",
+      "name": "Liberal Alliance",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Liberal Alliance\" Partei Nachrichten",
+        "\"Liberal Alliance\" Pressemitteilungen offizielle Webseite",
+        "\"Liberal Alliance\" social media offiziell"
+      ],
+      "search_tags": [
+        "Liberal Alliance"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.ft.dk/da/partier/partier-i-folketinget",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:dk:moderaterne",
+      "country": "DK",
+      "name": "Moderaterne",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Moderaterne\" Partei Nachrichten",
+        "\"Moderaterne\" Pressemitteilungen offizielle Webseite",
+        "\"Moderaterne\" social media offiziell"
+      ],
+      "search_tags": [
+        "Moderaterne"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.ft.dk/da/partier/partier-i-folketinget",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:dk:det-konservative-folkeparti",
+      "country": "DK",
+      "name": "Det Konservative Folkeparti",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Det Konservative Folkeparti\" Partei Nachrichten",
+        "\"Det Konservative Folkeparti\" Pressemitteilungen offizielle Webseite",
+        "\"Det Konservative Folkeparti\" social media offiziell"
+      ],
+      "search_tags": [
+        "Det Konservative Folkeparti"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.ft.dk/da/partier/partier-i-folketinget",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:dk:enhedslisten",
+      "country": "DK",
+      "name": "Enhedslisten",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Enhedslisten\" Partei Nachrichten",
+        "\"Enhedslisten\" Pressemitteilungen offizielle Webseite",
+        "\"Enhedslisten\" social media offiziell"
+      ],
+      "search_tags": [
+        "Enhedslisten"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.ft.dk/da/partier/partier-i-folketinget",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:dk:danmarksdemokraterne",
+      "country": "DK",
+      "name": "Danmarksdemokraterne",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Danmarksdemokraterne\" Partei Nachrichten",
+        "\"Danmarksdemokraterne\" Pressemitteilungen offizielle Webseite",
+        "\"Danmarksdemokraterne\" social media offiziell"
+      ],
+      "search_tags": [
+        "Danmarksdemokraterne"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.ft.dk/da/partier/partier-i-folketinget",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:dk:radikale-venstre",
+      "country": "DK",
+      "name": "Radikale Venstre",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Radikale Venstre\" Partei Nachrichten",
+        "\"Radikale Venstre\" Pressemitteilungen offizielle Webseite",
+        "\"Radikale Venstre\" social media offiziell"
+      ],
+      "search_tags": [
+        "Radikale Venstre"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.ft.dk/da/partier/partier-i-folketinget",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:dk:alternativet",
+      "country": "DK",
+      "name": "Alternativet",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Alternativet\" Partei Nachrichten",
+        "\"Alternativet\" Pressemitteilungen offizielle Webseite",
+        "\"Alternativet\" social media offiziell"
+      ],
+      "search_tags": [
+        "Alternativet"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.ft.dk/da/partier/partier-i-folketinget",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:dk:borgernes-parti",
+      "country": "DK",
+      "name": "Borgernes Parti",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Borgernes Parti\" Partei Nachrichten",
+        "\"Borgernes Parti\" Pressemitteilungen offizielle Webseite",
+        "\"Borgernes Parti\" social media offiziell"
+      ],
+      "search_tags": [
+        "Borgernes Parti"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.ft.dk/da/partier/partier-i-folketinget",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:dk:inuit-ataqatigiit",
+      "country": "DK",
+      "name": "Inuit Ataqatigiit",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Inuit Ataqatigiit\" Partei Nachrichten",
+        "\"Inuit Ataqatigiit\" Pressemitteilungen offizielle Webseite",
+        "\"Inuit Ataqatigiit\" social media offiziell"
+      ],
+      "search_tags": [
+        "Inuit Ataqatigiit"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.ft.dk/da/partier/partier-i-folketinget",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:dk:naleraq",
+      "country": "DK",
+      "name": "Naleraq",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Naleraq\" Partei Nachrichten",
+        "\"Naleraq\" Pressemitteilungen offizielle Webseite",
+        "\"Naleraq\" social media offiziell"
+      ],
+      "search_tags": [
+        "Naleraq"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.ft.dk/da/partier/partier-i-folketinget",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:dk:javna-arflokkurin",
+      "country": "DK",
+      "name": "Javnaðarflokkurin",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Javnaðarflokkurin\" Partei Nachrichten",
+        "\"Javnaðarflokkurin\" Pressemitteilungen offizielle Webseite",
+        "\"Javnaðarflokkurin\" social media offiziell"
+      ],
+      "search_tags": [
+        "Javnaðarflokkurin"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.ft.dk/da/partier/partier-i-folketinget",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:dk:sambandsflokkurin",
+      "country": "DK",
+      "name": "Sambandsflokkurin",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Sambandsflokkurin\" Partei Nachrichten",
+        "\"Sambandsflokkurin\" Pressemitteilungen offizielle Webseite",
+        "\"Sambandsflokkurin\" social media offiziell"
+      ],
+      "search_tags": [
+        "Sambandsflokkurin"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.ft.dk/da/partier/partier-i-folketinget",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:no:the-labour-party",
+      "country": "NO",
+      "name": "The Labour Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"The Labour Party\" Partei Nachrichten",
+        "\"The Labour Party\" Pressemitteilungen offizielle Webseite",
+        "\"The Labour Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "The Labour Party"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://stortinget.no/en/in-english/members-of-the-storting/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:no:the-progress-party",
+      "country": "NO",
+      "name": "The Progress Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"The Progress Party\" Partei Nachrichten",
+        "\"The Progress Party\" Pressemitteilungen offizielle Webseite",
+        "\"The Progress Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "The Progress Party"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://stortinget.no/en/in-english/members-of-the-storting/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:no:the-conservative-party",
+      "country": "NO",
+      "name": "The Conservative Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"The Conservative Party\" Partei Nachrichten",
+        "\"The Conservative Party\" Pressemitteilungen offizielle Webseite",
+        "\"The Conservative Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "The Conservative Party"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://stortinget.no/en/in-english/members-of-the-storting/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:no:the-socialist-left-party",
+      "country": "NO",
+      "name": "The Socialist Left Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"The Socialist Left Party\" Partei Nachrichten",
+        "\"The Socialist Left Party\" Pressemitteilungen offizielle Webseite",
+        "\"The Socialist Left Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "The Socialist Left Party"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://stortinget.no/en/in-english/members-of-the-storting/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:no:the-centre-party",
+      "country": "NO",
+      "name": "The Centre Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"The Centre Party\" Partei Nachrichten",
+        "\"The Centre Party\" Pressemitteilungen offizielle Webseite",
+        "\"The Centre Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "The Centre Party"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://stortinget.no/en/in-english/members-of-the-storting/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:no:the-red-party",
+      "country": "NO",
+      "name": "The Red Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"The Red Party\" Partei Nachrichten",
+        "\"The Red Party\" Pressemitteilungen offizielle Webseite",
+        "\"The Red Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "The Red Party"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://stortinget.no/en/in-english/members-of-the-storting/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:no:the-green-party",
+      "country": "NO",
+      "name": "The Green Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"The Green Party\" Partei Nachrichten",
+        "\"The Green Party\" Pressemitteilungen offizielle Webseite",
+        "\"The Green Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "The Green Party"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://stortinget.no/en/in-english/members-of-the-storting/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:no:the-christian-democratic-party",
+      "country": "NO",
+      "name": "The Christian Democratic Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"The Christian Democratic Party\" Partei Nachrichten",
+        "\"The Christian Democratic Party\" Pressemitteilungen offizielle Webseite",
+        "\"The Christian Democratic Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "The Christian Democratic Party"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://stortinget.no/en/in-english/members-of-the-storting/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:no:the-liberal-party",
+      "country": "NO",
+      "name": "The Liberal Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"The Liberal Party\" Partei Nachrichten",
+        "\"The Liberal Party\" Pressemitteilungen offizielle Webseite",
+        "\"The Liberal Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "The Liberal Party"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://stortinget.no/en/in-english/members-of-the-storting/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ch:grune-schweiz",
+      "country": "CH",
+      "name": "GRÜNE Schweiz",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"GRÜNE Schweiz\" Partei Nachrichten",
+        "\"GRÜNE Schweiz\" Pressemitteilungen offizielle Webseite",
+        "\"GRÜNE Schweiz\" social media offiziell"
+      ],
+      "search_tags": [
+        "GRÜNE Schweiz"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.efd.admin.ch/dam/de/sd-web/txwWkgSPXcpj/bund-kurz-erklaert-2026-de.pdf",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ch:grunliberale-partei-schweiz",
+      "country": "CH",
+      "name": "Grünliberale Partei Schweiz",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Grünliberale Partei Schweiz\" Partei Nachrichten",
+        "\"Grünliberale Partei Schweiz\" Pressemitteilungen offizielle Webseite",
+        "\"Grünliberale Partei Schweiz\" social media offiziell"
+      ],
+      "search_tags": [
+        "Grünliberale Partei Schweiz",
+        "GLP"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.efd.admin.ch/dam/de/sd-web/txwWkgSPXcpj/bund-kurz-erklaert-2026-de.pdf",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ch:evangelische-volkspartei",
+      "country": "CH",
+      "name": "Evangelische Volkspartei",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Evangelische Volkspartei\" Partei Nachrichten",
+        "\"Evangelische Volkspartei\" Pressemitteilungen offizielle Webseite",
+        "\"Evangelische Volkspartei\" social media offiziell"
+      ],
+      "search_tags": [
+        "Evangelische Volkspartei",
+        "EVP"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.efd.admin.ch/dam/de/sd-web/txwWkgSPXcpj/bund-kurz-erklaert-2026-de.pdf",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ch:eidgenossisch-demokratische-union",
+      "country": "CH",
+      "name": "Eidgenössisch-Demokratische Union",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Eidgenössisch-Demokratische Union\" Partei Nachrichten",
+        "\"Eidgenössisch-Demokratische Union\" Pressemitteilungen offizielle Webseite",
+        "\"Eidgenössisch-Demokratische Union\" social media offiziell"
+      ],
+      "search_tags": [
+        "Eidgenössisch-Demokratische Union",
+        "EDU"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.efd.admin.ch/dam/de/sd-web/txwWkgSPXcpj/bund-kurz-erklaert-2026-de.pdf",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ch:schweizerische-volkspartei",
+      "country": "CH",
+      "name": "Schweizerische Volkspartei",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Schweizerische Volkspartei\" Partei Nachrichten",
+        "\"Schweizerische Volkspartei\" Pressemitteilungen offizielle Webseite",
+        "\"Schweizerische Volkspartei\" social media offiziell"
+      ],
+      "search_tags": [
+        "Schweizerische Volkspartei",
+        "SVP"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.efd.admin.ch/dam/de/sd-web/txwWkgSPXcpj/bund-kurz-erklaert-2026-de.pdf",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ch:sozialdemokratische-partei",
+      "country": "CH",
+      "name": "Sozialdemokratische Partei",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Sozialdemokratische Partei\" Partei Nachrichten",
+        "\"Sozialdemokratische Partei\" Pressemitteilungen offizielle Webseite",
+        "\"Sozialdemokratische Partei\" social media offiziell"
+      ],
+      "search_tags": [
+        "Sozialdemokratische Partei",
+        "SP"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.efd.admin.ch/dam/de/sd-web/txwWkgSPXcpj/bund-kurz-erklaert-2026-de.pdf",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ch:fdp-die-liberalen",
+      "country": "CH",
+      "name": "FDP.Die Liberalen",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"FDP.Die Liberalen\" Partei Nachrichten",
+        "\"FDP.Die Liberalen\" Pressemitteilungen offizielle Webseite",
+        "\"FDP.Die Liberalen\" social media offiziell"
+      ],
+      "search_tags": [
+        "FDP.Die Liberalen",
+        "FDP"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.efd.admin.ch/dam/de/sd-web/txwWkgSPXcpj/bund-kurz-erklaert-2026-de.pdf",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ch:die-mitte",
+      "country": "CH",
+      "name": "Die Mitte",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Die Mitte\" Partei Nachrichten",
+        "\"Die Mitte\" Pressemitteilungen offizielle Webseite",
+        "\"Die Mitte\" social media offiziell"
+      ],
+      "search_tags": [
+        "Die Mitte"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.efd.admin.ch/dam/de/sd-web/txwWkgSPXcpj/bund-kurz-erklaert-2026-de.pdf",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ch:lega-dei-ticinesi",
+      "country": "CH",
+      "name": "Lega dei Ticinesi",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Lega dei Ticinesi\" Partei Nachrichten",
+        "\"Lega dei Ticinesi\" Pressemitteilungen offizielle Webseite",
+        "\"Lega dei Ticinesi\" social media offiziell"
+      ],
+      "search_tags": [
+        "Lega dei Ticinesi",
+        "LdT"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.efd.admin.ch/dam/de/sd-web/txwWkgSPXcpj/bund-kurz-erklaert-2026-de.pdf",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ch:mouvement-citoyens-genevois",
+      "country": "CH",
+      "name": "Mouvement Citoyens Genevois",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Mouvement Citoyens Genevois\" Partei Nachrichten",
+        "\"Mouvement Citoyens Genevois\" Pressemitteilungen offizielle Webseite",
+        "\"Mouvement Citoyens Genevois\" social media offiziell"
+      ],
+      "search_tags": [
+        "Mouvement Citoyens Genevois",
+        "MCG"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.efd.admin.ch/dam/de/sd-web/txwWkgSPXcpj/bund-kurz-erklaert-2026-de.pdf",
       "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
     }
   ]

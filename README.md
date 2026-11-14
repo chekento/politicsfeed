@@ -1,3 +1,9 @@
+# PoliticsFeed · 0.1.25 candidate
+
+Freiwillige **Live-Recherche zu eigenen Suchbegriffen** mit GDELT, Sitzungscache, Abbruch und Zeitangaben. **182 belegte Parteien-Namenskandidaten in zwölf Ländern**, 66 katalogisierte / 49 aktivierte RSS-Feeds. [Funktionsweise und Grenzen](docs/LIVE-SEARCH.md) · [Aktueller Fortschritt](docs/PROGRESS.md). Browserprüfung und APK-Build für 0.1.25 laufen noch; unten ist der zuletzt verifizierte Download von 0.1.24 erhalten.
+
+---
+
 # PoliticsFeed — Global Political Intelligence
 
 **0.1.24 Alpha · bessere Bildwirkung und deutlich schnellere Nachrichtenansicht.** Neue komprimierte Architekturillustrationen, Kartenzoom und aktivierbares Verschieben, größere mobile Such-/Profilflächen und Nachladen mit erhaltener Leseposition. Wiederholte Themenberechnung stark reduziert; alle 1.097 Schlagzeilen liefern identische Themenzuordnungen. [Messung](docs/PERFORMANCE.md). Weltweite vollständige Daten und Samsung-Abnahme bleiben offen.
@@ -217,5 +223,6 @@ No external JavaScript, cookies, trackers, remote fonts, embedded ads, accounts 
 | Public deployment | Not configured; repository stays private |
 
 This is a substantial initial scaffold, not the completed global coverage goal.
+
 
 

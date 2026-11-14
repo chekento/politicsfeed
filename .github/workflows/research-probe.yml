@@ -1,0 +1,29 @@
+name: PoliticsFeed · Research endpoint evidence
+on:
+  push:
+    branches: [main, "release/**"]
+    paths:
+      - "scripts/probe_research.py"
+      - "scripts/refresh.py"
+      - "config/sources.json"
+      - "live-news.js"
+      - ".github/workflows/research-probe.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Observe live provider and new publisher RSS once
+        run: python scripts/probe_research.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: politicsfeed-research-endpoint-evidence
+          path: artifacts/research-probe.json
+          retention-days: 14
