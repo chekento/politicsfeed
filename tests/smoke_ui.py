@@ -23,7 +23,7 @@ try:
             page.on("pageerror",lambda exc: errors.append(str(exc)))
             page.goto("http://127.0.0.1:8765",wait_until="networkidle",timeout=30000)
             page.locator(".dash-card").first.wait_for(timeout=15000)
-            assert page.locator("#civic-art").get_attribute("src").endswith("header-world.svg"),"Global start must not default to Germany or Ahrensburg"
+            assert page.locator("#civic-art").get_attribute("src").endswith("header-world.webp"),"Global start must not default to Germany or Ahrensburg"
             assert "Ahrensburg" not in page.locator("#civic-country-label").inner_text()
             assert page.locator(".location-card").count()==1
             if device=="phone":
@@ -88,7 +88,7 @@ try:
             assert page.locator(".dash-card").count()==4,"No interactive political dashboard summary"
             assert page.locator(".location-card").count()==1
             assert "freigabe" in page.locator(".location-card").inner_text().lower()
-            assert page.locator("#civic-art").get_attribute("src").endswith("header-world.svg")
+            assert page.locator("#civic-art").get_attribute("src").endswith("header-world.webp")
             assert page.locator(".setup-panel").count()==1,"Missing adaptive dashboard setup wizard"
             assert "SCHRITT 1 VON 3" in page.locator(".setup-panel").inner_text()
             page.locator('select[aria-label="Dashboard-Land auswählen"]').select_option("DE")
@@ -101,7 +101,7 @@ try:
             page.locator(".setup-topic").filter(has_text="Kommunalpolitik").locator("input").check()
             assert not page.locator(".setup-consent input").is_checked()
             page.get_by_role("button",name="Meine Politik-Zentrale übernehmen").click()
-            assert page.locator("#civic-art").get_attribute("src").endswith("header-de.svg")
+            assert page.locator("#civic-art").get_attribute("src").endswith("header-de.webp")
             assert page.locator(".setup-complete").count()==1
             assert "compact" in page.locator(".setup-complete").inner_text().lower()
             assert page.evaluate("localStorage.getItem('politicsfeed-v0.1-local-settings')") is None,"Wizard must not save without opt-in"
@@ -257,7 +257,7 @@ try:
             go("settings")
             page.get_by_role("button",name="Alle lokalen Einstellungen löschen").click()
             assert page.evaluate("localStorage.getItem('politicsfeed-v0.1-local-settings')") is None,"Full deletion must erase personal ranking preferences"
-            assert page.locator("#civic-art").get_attribute("src").endswith("header-world.svg"),"Delete should restore global-first country"
+            assert page.locator("#civic-art").get_attribute("src").endswith("header-world.webp"),"Delete should restore global-first country"
             go("dashboard")
             page.context.grant_permissions(["geolocation"],origin="http://127.0.0.1:8765")
             page.context.set_geolocation({"latitude":48.8566,"longitude":2.3522,"accuracy":5000})
@@ -271,7 +271,7 @@ try:
                 page.locator('select[aria-label="Standort-Land manuell auswählen"]').select_option("ALL")
                 page.locator('input[aria-label="Ort oder Stadt manuell eingeben"]').fill("")
                 page.get_by_role("button",name="Region übernehmen").click()
-                assert page.locator("#civic-art").get_attribute("src").endswith("header-world.svg")
+                assert page.locator("#civic-art").get_attribute("src").endswith("header-world.webp")
                 showcase=[("dashboard","01-dashboard"),("news","02-newsroom"),("world","03-world-atlas"),
                           ("elections","05-elections"),("governments","06-governments"),
                           ("parties","07-parties"),("sources","08-sources"),("settings","09-settings")]
