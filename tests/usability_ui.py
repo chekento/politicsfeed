@@ -81,6 +81,7 @@ try:
             page.screenshot(path=str(OUT/f'usability-{width}-map.png'),animations='disabled')
             assert not errors, errors
             results.append({'width':width,'cpu_throttle':4,'news_render_ms':round(elapsed,1),'pagination_preserves_nodes':True,'map_controls':True})
+            print(json.dumps(results[-1]), flush=True)
             page.close()
         browser.close()
     (OUT/'usability-metrics.json').write_text(json.dumps(results,indent=2)+'\n')

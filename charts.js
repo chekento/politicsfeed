@@ -14,8 +14,9 @@
    {id:"local",name:"Kommunales",terms:["kreistag","stadtrat","gemeinderat","bürgermeister","rathaus","kommunal","stadtrat","city council","county council","municipal","maire","alcalde","ayuntamiento"]}
  ];
  const normalized=str=>String(str||"").toLocaleLowerCase("und").normalize("NFKC");
- function matchesTerm(text,term){
-   const value=normalized(text),word=normalized(term);
+ const topicCache=new WeakMap();
+ const normalizedRules=RULES.map(rule=>({id:rule.id,terms:rule.terms.map(normalized)}));
+ function matchesNormalized(value,word){
    let start=0;
    while((start=value.indexOf(word,start))>=0){
      const before=start===0?" ":value[start-1],after=value[start+word.length]||" ";
@@ -24,9 +25,15 @@
    }
    return false;
  }
+ function matchesTerm(text,term){return matchesNormalized(normalized(text),normalized(term))}
  function matchedTopics(article){
-   const title=article?.title||"";
-   return RULES.filter(r=>r.terms.some(t=>matchesTerm(title,t))).map(r=>r.id);
+   const title=article?.title||"",cacheable=article!==null&&typeof article==="object";
+   const cached=cacheable?topicCache.get(article):null;
+   if(cached&&cached.title===title)return cached.topics.slice();
+   const value=normalized(title);
+   const topics=normalizedRules.filter(rule=>rule.terms.some(term=>matchesNormalized(value,term))).map(rule=>rule.id);
+   if(cacheable)topicCache.set(article,{title,topics});
+   return topics.slice();
  }
  function electionMatches(items){return items.filter(a=>matchedTopics(a).includes("election"))}
  function topicCounts(items){return RULES.map(r=>({id:r.id,name:r.name,count:items.filter(a=>matchedTopics(a).includes(r.id)).length}))}
@@ -132,3 +139,4 @@
  }
  window.PoliticsCharts=Object.freeze({render,sourceCounts,days,metrics,topicCounts,matchedTopics,electionMatches});
 })();
+

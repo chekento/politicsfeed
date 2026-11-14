@@ -18,3 +18,14 @@ assert.equal(c.sourceCounts(rows).find(x=>x[0]==="Press")[1],2);
 assert.equal(c.days(rows).length,2);
 assert.equal(c.topicCounts(rows).find(x=>x.id==="election").count,2);
 console.log("Election keyword, de-duplication assumptions, topical and temporal analytics passed.");
+
+
+// Cached headline classifications must not outlive title edits or leak mutable arrays.
+const changingHeadline={title:"Bundestagswahl"};
+const originalTopics=window.PoliticsCharts.matchedTopics(changingHeadline);
+assert.ok(originalTopics.includes("election"));
+originalTopics.push("poisoned-topic");
+assert.ok(!window.PoliticsCharts.matchedTopics(changingHeadline).includes("poisoned-topic"));
+changingHeadline.title="city council";
+assert.ok(window.PoliticsCharts.matchedTopics(changingHeadline).includes("local"));
+assert.ok(!window.PoliticsCharts.matchedTopics(changingHeadline).includes("election"));
