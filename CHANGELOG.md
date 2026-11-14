@@ -1,3 +1,15 @@
+# v0.1.24-alpha
+
+- Add compressed, bundled AI architecture raster illustrations for global and German scope, with descriptive provenance and SVGs retained for other illustrated countries.
+- Add bounded 1–8× map zoom, explicit touch-drag mode, pointer click suppression after dragging, keyboard pan/zoom and reset.
+- Append additional news in a document fragment without replacing existing cards, open disclosures or page structure; announce count and focus the first added headline.
+- Reuse the filtered article list and source index only within one synchronous render; recompute on every preference/filter change.
+- Cache title-topic matches by article and title, normalize keyword rules once, and return independent result arrays.
+- Enlarge mobile search/profile targets and keep map/news dashboard panels at their natural heights.
+- Add real-browser gesture/pagination regressions and CPU-throttled interaction measurements. Hardware acceptance remains open.
+
+---
+
 # v0.1.23-alpha
 
 - Add nine verified RSS/Atom feeds across eight additional countries: GB, LU, NO, BR, US, CA, ES and IE. National coverage becomes 9/195; global sources stay separate.

@@ -17,6 +17,30 @@
  async function getData(de){const key=de?"de":"world";if(cache.has(key))return cache.get(key);
    const request=fetch(de?"data/geo/germany-states.geojson":"data/geo/world-110m.geojson").then(r=>{if(!r.ok)throw Error("GeoJSON HTTP "+r.status);return r.json()}).then(j=>{if(!Array.isArray(j.features))throw Error("GeoJSON invalid");return j}).catch(e=>{cache.delete(key);throw e});cache.set(key,request);return request}
  function link(label,url){const a=document.createElement("a");a.textContent=label;a.href=url;a.target="_blank";a.rel="noopener noreferrer";return a}
+ function navigation(svg,scroller,header,de){
+   const width=de?750:1000,height=de?790:520;
+   let zoom=1,x=0,y=0,dragging=false,gesture=null,frame=0;
+   const controls=div("geo-controls"),level=div("geo-zoom-level","100 %");
+   controls.setAttribute("role","group");controls.setAttribute("aria-label","Kartenausschnitt steuern");
+   function button(label,text,action){const b=document.createElement("button");b.type="button";b.className="geo-control";b.textContent=text;b.setAttribute("aria-label",label);b.addEventListener("click",action);controls.append(b);return b}
+   function draw(){x=Math.max(0,Math.min(width-width/zoom,x));y=Math.max(0,Math.min(height-height/zoom,y));svg.setAttribute("viewBox",[x,y,width/zoom,height/zoom].join(" "));level.textContent=Math.round(zoom*100)+" %";plus.disabled=zoom>=8;minus.disabled=zoom<=1;}
+   function schedule(){if(!frame)frame=requestAnimationFrame(()=>{frame=0;draw()})}
+   function scale(factor){const next=Math.min(8,Math.max(1,zoom*factor));x+=width/zoom/2-width/next/2;y+=height/zoom/2-height/next/2;zoom=next;draw()}
+   const plus=button("Karte vergrößern","+",()=>scale(1.5));
+   const minus=button("Karte verkleinern","−",()=>scale(1/1.5));
+   button("Kartenausschnitt zurücksetzen","↺",()=>{zoom=1;x=0;y=0;gesture=null;dragging=false;drag.setAttribute("aria-pressed","false");scroller.classList.remove("geo-drag-enabled");draw()});
+   const drag=button("Karte verschieben aktivieren","Verschieben",()=>{dragging=!dragging;drag.setAttribute("aria-pressed",String(dragging));scroller.classList.toggle("geo-drag-enabled",dragging)});drag.setAttribute("aria-pressed","false");
+   level.setAttribute("aria-live","polite");controls.append(level);header.append(controls);
+   scroller.tabIndex=0;scroller.setAttribute("aria-description","Plus und Minus zoomen. Pfeiltasten verschieben bei Vergrößerung. Escape setzt zurück. Verschieben aktiviert das Ziehen auf Touchscreens.");
+   scroller.addEventListener("keydown",event=>{if(event.target!==scroller)return;const steps={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]};if(event.key==='+'||event.key==='='){event.preventDefault();scale(1.5)}else if(event.key==='-'){event.preventDefault();scale(1/1.5)}else if(event.key==='Escape'){event.preventDefault();controls.children[2].click()}else if(steps[event.key]&&zoom>1){event.preventDefault();const [dx,dy]=steps[event.key];x+=dx*width/zoom*.15;y+=dy*height/zoom*.15;draw()}});
+   let suppressClick=false;
+   scroller.addEventListener("pointerdown",event=>{suppressClick=false;if(!dragging||zoom<=1||event.button!==0)return;if(gesture)return;const matrix=svg.getScreenCTM();if(!matrix)return;gesture={id:event.pointerId,clientX:event.clientX,clientY:event.clientY,x,y,matrix:matrix.inverse(),moved:false}});
+   scroller.addEventListener("pointermove",event=>{if(!gesture||gesture.id!==event.pointerId)return;const distance=Math.hypot(event.clientX-gesture.clientX,event.clientY-gesture.clientY);if(distance<6&&!gesture.moved)return;if(!gesture.moved)scroller.setPointerCapture(event.pointerId);gesture.moved=true;const start=new DOMPoint(gesture.clientX,gesture.clientY).matrixTransform(gesture.matrix),now=new DOMPoint(event.clientX,event.clientY).matrixTransform(gesture.matrix);x=gesture.x+start.x-now.x;y=gesture.y+start.y-now.y;schedule()});
+   function end(event){if(!gesture||event.pointerId!==gesture.id)return;suppressClick=gesture.moved;gesture=null;if(scroller.hasPointerCapture(event.pointerId))scroller.releasePointerCapture(event.pointerId);}
+   scroller.addEventListener("pointerup",end);scroller.addEventListener("pointercancel",end);
+   scroller.addEventListener("click",event=>{if(suppressClick){event.stopPropagation();event.preventDefault();suppressClick=false}},true);
+   draw();
+ }
  async function mount(host,opts){
    const de=opts.mode==="germany",election=de&&opts.dataKind==="election";host.classList.add("geo-card");host.replaceChildren();
    const header=div("geo-card-header"),status=div("geo-info","Karte wird geladen …");
@@ -57,7 +81,7 @@
      }
      // Do not mark Ahrensburg (or any other city) as a default "current location".
      // A future municipal geometry layer must resolve consented user locations to verified coordinates.
-     scroller.append(svg);status.textContent=String(count)+(de?" Bundesländer":" Länder-/Gebietsflächen")+" auswählbar";
+     scroller.append(svg);navigation(svg,scroller,header,de);status.textContent=String(count)+(de?" Bundesländer":" Länder-/Gebietsflächen")+" auswählbar";
    }catch(err){status.textContent="Karte nicht verfügbar";scroller.append(div("empty","Lokale GeoJSON-Datei konnte nicht geladen werden. Die Gebietslisten bleiben verfügbar."));console.warn("Map load:",err)}
  }
  window.PoliticsMaps=Object.freeze({mount});

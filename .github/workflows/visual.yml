@@ -16,7 +16,7 @@ on:
       - "location.js"
       - "user-sources.js"
       - "translation.js"
-      - "assets/header-*.svg"
+      - "assets/header-*"
       - "tests/test_location.cjs"
       - "data/governments.json"
       - "data/government-events.json"
@@ -37,6 +37,7 @@ on:
       - "data/elections/**"
       - "tests/election_ui.py"
       - "tests/theme_ui.py"
+      - "tests/usability_ui.py"
       - "regions.js"
       - "config/regions.json"
       - "data/geo/**"
@@ -58,7 +59,7 @@ on:
       - "location.js"
       - "user-sources.js"
       - "translation.js"
-      - "assets/header-*.svg"
+      - "assets/header-*"
       - "tests/test_location.cjs"
       - "data/governments.json"
       - "data/government-events.json"
@@ -79,6 +80,7 @@ on:
       - "data/elections/**"
       - "tests/election_ui.py"
       - "tests/theme_ui.py"
+      - "tests/usability_ui.py"
       - "regions.js"
       - "config/regions.json"
       - "data/geo/**"
@@ -102,6 +104,8 @@ jobs:
           python -m playwright install --with-deps chromium
       - name: Reference views at Desktop Tablet Phone
         run: python tests/design_ui.py
+      - name: Map gestures, incremental news and throttled interaction timings
+        run: python tests/usability_ui.py
       - name: Light-mode contrast and system theme behavior
         run: python tests/theme_ui.py
       - name: Upload focused dashboard and newsroom captures
@@ -132,7 +136,9 @@ jobs:
         if: always()
         with:
           name: politicsfeed-visual-qa
-          path: artifacts/visual/*.png
+          path: |
+            artifacts/visual/*.png
+            artifacts/visual/usability-metrics.json
           if-no-files-found: warn
           retention-days: 30
       - name: Upload compact election and atlas review captures

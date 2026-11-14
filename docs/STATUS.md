@@ -352,3 +352,15 @@ See [YOUTUBE-SHORTCUTS.md](YOUTUBE-SHORTCUTS.md), [PRIORITY.md](PRIORITY.md), [M
 
 0.1.17 added compact directories, untruncated parties, source/chronology filters and confirmed local preference files. An extra signer comparison found that 0.1.16/17 keys were not retained at the actual SDK location. The 0.1.18 correction caches both locations and blocks future main publication on identity drift. Existing old debug installs may reject updates; no automatic uninstall/data erasure. [Current percentages and exact release evidence](PROGRESS.md).
 
+
+
+## 0.1.24 candidate · 14.11.2026
+
+- [x] First realistic global/DE illustration assets, compressed and bundled.
+- [x] Map zoom, reset, keyboard navigation and explicitly enabled pointer/touch dragging.
+- [x] Incremental news pagination preserves DOM nodes, disclosures and reading position.
+- [x] Render-scoped filter/source index and larger mobile search/profile targets.
+- [x] All 16 local JavaScript suites and 59 Python checks.
+- [ ] Four-width browser usability and throttled measurements; complete current visual suites.
+- [ ] Android build and signing/update-continuity check.
+- [ ] Physical Samsung performance, screenreader acceptance and all remaining worldwide data tasks.

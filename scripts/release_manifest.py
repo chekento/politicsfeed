@@ -16,7 +16,7 @@ def manifest(apk: Path, commit: str):
             raise ValueError('Missing asset provenance')
         if any(n.startswith('assets/politicsfeed/docs/screenshots/') for n in archive.namelist()):
             raise ValueError('Documentation screenshots were accidentally packaged')
-    return {'schema': 1, 'version': '0.1.23-alpha', 'source_commit': commit,
+    return {'schema': 1, 'version': '0.1.24-alpha', 'source_commit': commit,
             'apk': apk.name, 'apk_bytes': apk.stat().st_size,
             'apk_sha256': hashlib.sha256(apk.read_bytes()).hexdigest(),
             'asset_manifest_sha256': hashlib.sha256(assets).hexdigest(),
