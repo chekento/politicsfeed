@@ -256,11 +256,12 @@ function allowedSource(sourceId){const s=renderSourceIndex?.get(sourceId)||catal
 function visibleNews(){
   if(renderNewsCache)return renderNewsCache;
   const q=state.search.toLocaleLowerCase("de");
+  const searchMatches=window.PoliticsNewsFilters?.compileSearch(state.search);
   const base=news.articles.filter(a=>{
     if(!allowedSource(a.source_id))return false;
     if(state.country!=="ALL" && a.country!==state.country)return false;
     if(state.country==="DE" && state.region!=="DE" && a.region!==state.region)return false;
-    return !q||(a.title||"").toLocaleLowerCase("de").includes(q)||(a.source_name||"").toLocaleLowerCase("de").includes(q)
+    return searchMatches?searchMatches(a):!q||(a.title||"").toLocaleLowerCase("de").includes(q)||(a.source_name||"").toLocaleLowerCase("de").includes(q)
   });
   if(!window.PoliticsNewsFilters)return renderNewsCache=base;
   return renderNewsCache=window.PoliticsNewsFilters.filter(base,{
@@ -421,18 +422,31 @@ function filters(){
   c.value=state.country;c.addEventListener("change",()=>{state.country=c.value;persist();render()});
   const t=E("select","field");t.setAttribute("aria-label","Quellentyp");t.append(new Option("Alle Quellentypen","all"),new Option("Offizielle Stellen","official"),new Option("Journalistische Medien","media"));t.value=state.sourceType;t.addEventListener("change",()=>{state.sourceType=t.value;persist();render()});
   const form=E("form","inline-form");const search=E("input","search-field");search.placeholder="Schlagwort, Thema oder Quelle …";search.value=state.search;search.type="search";search.setAttribute("aria-label","Feed durchsuchen");
-  form.addEventListener("submit",ev=>{ev.preventDefault();state.search=search.value.trim();render()});
+  search.maxLength=500;search.setAttribute("aria-describedby","news-search-help");
+  form.addEventListener("submit",ev=>{ev.preventDefault();state.search=search.value.trim();state.newsVisibleCount=null;render()});
   const searchButton=E("button","btn","Suchen");searchButton.type="submit";
-  append(form,search,searchButton);append(bar,c,t,form);
+  append(form,search,searchButton);
+  if(state.search)form.append(B("Suche löschen",()=>{state.search="";state.newsVisibleCount=null;render();view.querySelector('input[aria-label="Feed durchsuchen"]')?.focus()},"btn outline"));
+  append(bar,c,t,form);
   if(state.country==="DE"){const r=E("select","field");r.setAttribute("aria-label","Deutsche Gebietsebene");for(const node of regionRegistry.nodes)r.append(new Option(node.name,node.feed_region));r.value=state.region;r.addEventListener("change",()=>{state.region=r.value;persist();render()});bar.append(r)}
-  const suite=E("div","filter-suite");suite.append(bar,newsFilterControls(),priorityControls());return suite;
+  const suite=E("div","filter-suite");
+  suite.append(bar);
+  if(state.search){
+    const status=E("div","news-search-status");status.setAttribute("role","status");
+    status.append(info(visibleNews().length+' passende RSS-Titel für „'+state.search+'“ · durchsuchter Snapshot: '+(news.checked_at?time(news.checked_at):"unbekannter Stand")+'. Länder- und Zusatzfilter gelten zusätzlich.'));
+    status.append(A("Mit diesen Begriffen aktuell im Web recherchieren ↗",searchUrl(state.search),"btn outline"));
+    status.append(info("Die lokale Suche löst keinen neuen Quellenabruf aus. Die Websuche öffnet einen externen Suchdienst; ihre Ergebnisse werden nicht automatisch importiert."));
+    suite.append(status);
+  }
+  suite.append(newsFilterControls(),priorityControls());return suite;
 }
 
 function newsFilterControls(){
   const section=E("details","news-filter-panel");
   section.open=state.newsFiltersOpen;
   section.addEventListener("toggle",()=>{if(section.isConnected)state.newsFiltersOpen=section.open});
-  section.append(E("summary","news-filter-summary","Erweiterte News-Filter · Zeitraum, Feed, Thema und Abrufstatus"));
+  section.append(E("summary","news-filter-summary","Erweiterte News-Filter · Suchhilfe, Zeitraum, Feed, Thema und Abrufstatus"));
+  const help=E("p","muted",'Suche in Titeln und Quellennamen: Wörter kombinieren, "exakte Wortgruppe", OR für Alternativen, -Wort zum Ausschließen. Beispiel: KI Jobs OR "künstliche Intelligenz" Arbeitsmarkt.');help.id="news-search-help";section.append(help);
   const layout=E("div","news-filter-grid");
   const fields=[
     ["Zeitraum nach Veröffentlichungsdatum","news-period",state.newsPeriod,[["any","Alle Veröffentlichungszeiten"],["24h","Letzte 24 Stunden"],["7d","Letzte 7 Tage"],["30d","Letzte 30 Tage"]],value=>{state.newsPeriod=value}],

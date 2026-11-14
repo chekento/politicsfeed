@@ -1,3 +1,11 @@
+# Unreleased · kombinierbare Nachrichtensuche
+
+- Combine headline/publisher terms with AND, uppercase OR or |, quoted phrases and per-group exclusions; normalize Unicode accents and compile once per search.
+- Show query-specific result totals and snapshot timestamps, retain other filters, reset pagination for a new query, and restore search focus on clear.
+- Provide a deliberate external web search using the same terms, with an explicit distinction between local snapshot search and fresh external research.
+- Add deterministic syntax regressions and a phone/desktop browser scenario to visual CI. Local checks: all 59 Python tests and all 16 JavaScript suites passed. Browser execution on this runner is blocked by socket restrictions; CI verification remains pending.
+- Country/party coverage and released APK remain unchanged at 0.1.24.
+
 # v0.1.24-alpha
 
 - Add compressed, bundled AI architecture raster illustrations for global and German scope, with descriptive provenance and SVGs retained for other illustrated countries.

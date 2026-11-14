@@ -22,3 +22,29 @@ assert.equal(filters.filter(articles,{filters:{topic:"election"},nowMs:now}).len
 assert.equal(filters.matches(articles[3],{filters:{period:"24h"},nowMs:now}),false);
 assert.equal(filters.matches(articles[4],{filters:{period:"24h"},nowMs:now}),false);
 console.log("Time, topic, source, stale and missing/future date filters passed.");
+
+const searchRows=[
+ {id:"ki",title:"Künstliche Intelligenz verändert den Arbeitsmarkt",source_name:"Politik Heute"},
+ {id:"jobs",title:"Jobs und KI: Debatte im Parlament",source_name:"Reuters"},
+ {id:"sport",title:"KI im Sport",source_name:"Politik Heute"},
+ {id:"phrase",title:"Der künstliche Markt für Intelligenz",source_name:"Andere Quelle"},
+ {id:"literal",title:"C++ und [KI] im Parlament",source_name:"Andere Quelle"}
+];
+const ids=query=>searchRows.filter(filters.compileSearch(query)).map(a=>a.id);
+assert.deepEqual(ids("KI Jobs"),["jobs"],"Separate words combine with AND regardless of title order");
+assert.deepEqual(ids('"künstliche Intelligenz" Arbeitsmarkt OR KI Jobs'),["ki","jobs"]);
+assert.deepEqual(ids('"kunstliche intelligenz"'),["ki"],"Accents and case are folded");
+assert.deepEqual(ids('KI -Sport'),["jobs","literal"]);
+assert.deepEqual(ids('KI Reuters'),["jobs"],"Terms may match title and publisher separately");
+assert.deepEqual(ids('"Politik Heute" -"künstliche Intelligenz"'),["sport"]);
+assert.deepEqual(ids("C++ [KI]"),["literal"],"Regex metacharacters remain literal");
+assert.deepEqual(ids('Jobs | Arbeitsmarkt'),["ki","jobs"]);
+assert.deepEqual(ids('OR Jobs OR'),["jobs"],"Empty OR branches never match everything");
+assert.deepEqual(ids('"Intelligenz Politik"'),[],"Phrases never cross metadata fields");
+assert.equal(filters.compileSearch('')({}),true);
+assert.equal(filters.compileSearch('-Sport')({title:"Sport"}),false);
+assert.equal(filters.compileSearch('"Jobs')({title:"Jobs"}),true,"An unfinished quote is tolerated");
+assert.equal(filters.compileSearch('KI')({}),false);
+assert.equal(filters.compileSearch('Künstliche')({title:"Ku\u0308nstliche"}),true);
+console.log("Combined search, OR groups, phrases, exclusions, Unicode and literal input passed.");
+
