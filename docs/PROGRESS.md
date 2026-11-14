@@ -1,78 +1,61 @@
-# PoliticsFeed · 0.1.24 in Prüfung
+# PoliticsFeed · Stand 0.1.24
 
-Umgesetzt: erste realistischere KI-Architekturillustrationen, Kartenzoom und explizites Verschieben, inkrementelles Nachladen ohne vollständigen Neuaufbau, Filter-/Quellenindex pro Renderdurchlauf und größere mobile Such-/Profilflächen.
+**0.1.24 veröffentlicht und verifiziert.** [Auslieferungsnachweis](releases/v0.1.24-alpha.md) · [Leistungsmessung](PERFORMANCE.md) · [To-dos](STATUS.md).
 
-- [x] 16 JavaScript-Suiten und 59 Python-Prüfungen lokal bestanden.
-- [ ] Neue Vier-Breiten-Browserprüfung, bestehende Darstellungs-/Kontrast-/Wahl-/Smoke-Prüfungen.
-- [ ] Android-Build, Signaturkontinuität und APK-Prüfsummen.
-- [ ] Physische Samsung-Abnahme und vollständige Screenreader-Abnahme.
+**Gesamtumfang: geschätzt 48,3 % (vorher 47,3 %). Gestaltungsnähe zu den zehn Vorlagen: geschätzt 78 % (vorher 73 %).** Diese Werte sind Planungsschätzungen; sie messen weder vollständige Weltdaten noch Arbeitsstunden oder Testabdeckung.
 
-Die bisherige bestätigte Gesamtschätzung beträgt 47,3 %; die neue Schätzung folgt nach erfolgreicher Abnahme. Es wurden in diesem Ausbau keine zusätzlichen Länderbestände behauptet. Die vollständige To-do-Liste und die zuletzt verifizierte Veröffentlichung stehen nachfolgend.
+## Gewichteter Umfang
 
----
-
-# PoliticsFeed · detaillierter Stand 0.1.23
-
-**Status: 0.1.23 veröffentlicht; Kandidat und Hauptzweig vollständig geprüft, APK verifiziert und zum Testen bereitgestellt.** [Auslieferungsnachweis](releases/v0.1.23-alpha.md).
-
-**Gesamtschätzung der vollständigen Produktvision: 47.3 %, gerundet 47 %. Nähe zu den zehn Gestaltungsvorlagen: ca. 73 %.** Dies sind begründete Planungsschätzungen, keine gemessene Code-, Zeit- oder Testabdeckung. Datenbestände werden separat gezählt.
-
-## Gewichteter Funktionsumfang
-
-| Ziel | Gewicht | Umsetzung, geschätzt | Vorhanden / verbleibend |
+| Ziel | Gewicht | Stand, geschätzt | Vorhanden / verbleibend |
 | --- | ---: | ---: | --- |
 | Nachrichten und weltweite Quellen | 20 % | **40 %** | 61 Katalogeinträge / 45 aktiviert, nationale Feeds in 9 Staaten. Weltweite Vollständigkeit und eigene RSS-Abos fehlen. |
-| Interaktive Karten | 15 % | **50 %** | Welt-/Bundesländerkarte, Länderbrief, neue Wahlvorschlagskarte und sortierbare Landeswerte. Präzise Kreis-/Gemeindelayer fehlen. |
+| Interaktive Karten | 15 % | **55 %** | Welt-/Bundesländerkarten mit Zoom, explizitem Verschieben und Tastatursteuerung; präzise Kreis-/Gemeindelayer fehlen. |
 | Deutschland bis zur Kommune | 12 % | **15 %** | Alle 16 Länder auswählbar; ein Kreis und eine Gemeinde im Pilotregister. Kein flächendeckendes kommunales Register. |
 | Weltweites Wahlzentrum | 12 % | **35 %** | Eine amtliche Wahl mit 316 Gebieten, beiden Stimmenarten und Vergleichen. Weitere Länder, Wahlen, Kalender, Sitze und Live-Ergebnisse fehlen. |
 | Parteien und Regierungsverzeichnisse | 10 % | **35 %** | Suchbare Quellen-/Namensregister. Weltweite aktuelle Parteienstatus und vollständige Kabinette fehlen. |
-| Responsive App und Bedienung | 8 % | **86 %** | Kompaktere mobile Übersicht und Newsroom; Endgerätetest und vollständiger Zugänglichkeitsaudit offen. |
+| Responsive App und Bedienung | 8 % | **88 %** | Realistischere globale/DE-Illustrationen, größere Such-/Profilflächen und Nachladen ohne Neuaufbau; Endgerätetest und vollständiger Zugänglichkeitsaudit offen. |
 | Diagramme und Datenauswertung | 6 % | **88 %** | Reale RSS-/Wahlwerte, Quellenhistorie und neue Landesvergleiche; weitere politische Zeitreihen fehlen. |
 | Betrieb und Quellenfreigaben | 8 % | **25 %** | Technische Datenschutzgrundlage vorhanden; Produktionsbetrieb und vollständige betreiber-/quellenbezogene Freigaben fehlen. |
-| Qualitätssicherung | 4 % | **85 %** | Unit-, Paket-, Browser- und Kontrastprüfungen; vollständige Hardware-/Screenreader-/Performanceabnahme offen. |
+| Qualitätssicherung | 4 % | **87 %** | Zusätzliche Vier-Breiten-Bedienprüfung, gedrosselte Browsermessungen und Klassifikationsvergleich; Hardware-/Screenreader-/vollständige Performanceabnahme offen. |
 | Versionierung und Veröffentlichung | 2 % | **97 %** | Nachvollziehbare Commits, Releases, Signaturkontinuität und Prüfsummen. Dauerhafte Produktionssignierung offen. |
 | Einstellungen und persönlicher Fokus | 3 % | **93 %** | Freiwilliger Standort, Themen, Quellenmanager, Import/Export, Darstellung. Eigene RSS-Abos bleiben Ausbauziel. |
 
-Berechnung: Summe Gewicht × Umsetzungsstand / 100 = 47.29 %. [Maschinenlesbare Daten](PROGRESS.json).
+Summe Gewicht × Stand / 100 = **48,28 %**. [Maschinenlesbarer Stand](PROGRESS.json).
 
-## Fortschritt dieses Ausbaus
+## In diesem Ausbau abgeschlossen
 
-| Teilziel | 0.1.22 | 0.1.23 | Begründung |
-| --- | ---: | ---: | --- |
-| Nachrichten und Quellen | 30 % | **40 %** | Neun abgerufene Feeds für acht zusätzliche Staaten; besser aufbereitete Meldungskarten |
-| Responsive Bedienung | 83 % | **86 %** | Vier Kennzahlen pro Reihe und zwei Übersichtsspalten; Meldungen vor Analyseblöcken |
-| Gestaltungsnähe | 68 % | **73 %** | Kompaktere Referenzstruktur, Kachelillustrationen, Herkunft und Themenchips |
-| Gesamtumfang | ca. 45 % | **ca. 47 %** | Gewichtete Produktvision; globale Datenlücken bleiben berücksichtigt |
+- [x] Lokale, komprimierte KI-Architekturillustrationen für globalen und deutschen Fokus; andere vorhandene Länderillustrationen bleiben SVG.
+- [x] Kartenzoom 100–800 %, Zurücksetzen, Tastatur und ausdrücklich aktivierbares Verschieben.
+- [x] Weitere Meldungen werden angehängt; bisherige Knoten, offene Details, Leseposition und Fokusführung sind geprüft.
+- [x] Scrollsprung im ersten Bedienlauf gefunden und behoben.
+- [x] Quellenindex und gefilterte Meldungen pro Renderdurchlauf wiederverwendet.
+- [x] Themenregeln einmal normalisiert; Ergebnisse pro Meldung und Titel zwischengespeichert. Geänderte Titel werden neu klassifiziert und zurückgegebene Arrays sind unabhängig.
+- [x] Größere mobile Such-/Profilflächen und natürlich hohe Dashboard-Karten.
+- [x] 16 JavaScript-Suiten, 59 Python-Prüfungen und identische Themenklassifikation aller 1.097 Snapshot-Schlagzeilen.
+- [x] Vier-Breiten-Bedienprüfung bei 4× CPU-Drosselung; bestehende Ansichts-, Themen-/Kontrast-, Wahl-/Atlas- und Smoke-Prüfungen.
+- [x] Android-Build, Signaturkontinuität seit 0.1.18 und veröffentlichte APK anhand von fünf Release-Dateien und 85 eingebetteten Datei-Hashes verifiziert.
+- [x] 30 aktuelle echte Galerieaufnahmen.
 
-## Gezählt: tatsächliche Datenabdeckung
+## Gemessene Leistung
 
-| Bestand | Erfasst | Anteil am Umfang |
-| --- | ---: | ---: |
-| Staaten im Auswahlkatalog | 195/195 | 100 % |
-| Staaten mit nationalen aktivierten RSS-Feeds | **9/195** (vorher 1) | **4,6 %** |
-| Katalogquellen / aktiviert | **61 / 45** (vorher 52 / 36) | Kein definierter vollständiger Weltbestand |
-| Regierungsquellen-Staaten | 42/195 | 21,5 % |
-| Staaten mit Parteien-Namenskandidaten | 7/195 · 134 Namen | 3,6 % |
-| Staaten mit amtlichem Wahlimport | 1/195 | 0,5 % |
-| Bundestagswahl 2025: Bund/Länder/Wahlkreise | 316/316 | **100 % dieses Imports** |
-| Deutsche Länder im manuellen Register | 16/16 | **100 % dieser Auswahlebene** |
+Der synchrone Aufbau des Newsrooms im Vier-Breiten-Chromium-Test sank von **16,98–17,15 s auf 1,15–1,73 s bei 4× CPU-Drosselung**. Das sind Messungen einer bestimmten Browser-/Runner-Konfiguration, keine Samsung-, FPS- oder allgemeinen Startzeitgarantien. [Messwerte und Grenzen](PERFORMANCE.md).
 
-Die neun neuen Feeds kamen beim vollständigen Abruf alle durch. Beim letzten erneuten Abruf: 45/45 erfolgreich; 1.092 frisch abgerufene Titel und kein veralteter Cache. Ein vorheriger Lauf erreichte 44/45. Zeitpunkt und Quellenbelege: [SOURCE-EXPANSION.md](SOURCE-EXPANSION.md). Das sind Snapshotwerte, keine dauerhafte Verfügbarkeitsgarantie. Die Quellenländer sind keine Ereignisorte.
+## Gezählt: Datenabdeckung
 
-## Abgeschlossene Teilpakete und Abnahme
+| Bestand | Erfasst |
+| --- | ---: |
+| Staaten im Auswahlkatalog | 195/195 |
+| Nationale aktivierte RSS-Quellländer | 9/195 · 4,6 % |
+| Katalogquellen / aktiviert | 61 / 45 |
+| Regierungsquellenstaaten | 42/195 |
+| Parteien-Namenskandidaten | 134 in 7 Staaten |
+| Amtliche Wahlimporte | 1 in 1 Staat |
+| Bundestagswahl 2025: Bund/Länder/Wahlkreise | 316/316 dieses Imports |
+| Deutsche Länder im manuellen Register | 16/16 |
+| Amtliche Mitteilungen | 7 Einzelbelege |
 
-- [x] Neun zusätzliche Feeds integriert und tatsächlich abgerufen.
-- [x] Protokollrelative amtliche Links sicher aufgelöst; neue Sicherheitsregression bestanden.
-- [x] Newsroom mit Quellenstatus, Herkunftsillustrationen und Themenchips.
-- [x] Kompaktere Dashboard- und mobile Meldungsdarstellung implementiert.
-- [x] Alle 16 JS-Suiten, 59 Python-Tests und Offline-Paketierung lokal bestanden.
-- [x] Drei Bildschirmbreiten, Kontrast-/Interaktionsprüfungen und Sichtprüfung.
-- [x] Android-Build und Veröffentlichung mit Signaturkontinuität.
-- [x] Veröffentlichte APK, Quellcommit und Prüfsummen verifiziert.
-- [x] Installierbare APK bereitgestellt.
+Es wurden in 0.1.24 keine weiteren Länderbestände ergänzt. Der ausgelieferte Offline-Snapshot enthält 1.097 Schlagzeilen; sein Prüfzeitpunkt ist 14.11.2026, 10:11 UTC. Darin sind 43 von 45 aktivierten Feeds erfolgreich, zwei fehlgeschlagen. Das ist ein technischer Snapshot und keine dauerhafte Verfügbarkeitsgarantie; Quellenländer sind keine Ereignisorte.
 
-Die in 0.1.22 aufgetretene sporadische Smoke-Test-Regression beim schnellen Ändern des Dashboard-Lands ist behoben. Für 0.1.23 bestehen sämtliche Kandidaten- und Hauptzweigprüfungen einschließlich umfassendem Smoke-Test, Kontrastprüfung, Wahlarchiv und Android-Build. Die 30 echten Galerieaufnahmen wurden aus dem erfolgreichen Hauptzweiglauf aktualisiert. Physische Samsung-Abnahme ist weiterhin nicht erfolgt.
+## Offen
 
-## Weiter offen
-
-Weltweite heutige Parteien-/Kabinettbestände, weitere amtliche Wahlen/Kalender, echte Live-Auszählung, präzise Gemeinde-/Wahlkreisgrenzen und OSM, flächendeckende Kommunaldaten, eigene RSS-Abos, vollständige Übersetzung, Produktionssignierung, optionaler öffentlicher Snapshot-Endpunkt und physische Samsung-/Screenreader-/Performanceabnahme. Diese Ziele bleiben durch abgeschlossene Teilpakete unberührt.
+Weltweite aktuelle Parteien-/Kabinettbestände, weitere amtliche Wahlen/Kalender, Live-Auszählung, Gemeinde-/Wahlkreisgrenzen und OSM, flächendeckende Kommunaldaten, eigene RSS-Abos, vollständige Übersetzung, Produktionssignierung und physische Samsung-/Screenreader-Abnahme. Volle Übereinstimmung mit allen zehn Vorlagen ist ebenfalls noch nicht erreicht.

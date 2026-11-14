@@ -1,3 +1,11 @@
+# Current 0.1.24 released and verified
+
+Map controls, incremental reading, realistic global/DE illustrations and measured topic-classification performance improvements are delivered. Candidate and main checks, APK hashes, signing continuity and current gallery are verified. [Current progress](PROGRESS.md) · [Exact release proof](releases/v0.1.24-alpha.md) · [Measured performance](PERFORMANCE.md). Full worldwide data, complete ten-reference parity, physical Samsung and screenreader acceptance remain open.
+
+Earlier entries below are historical.
+
+---
+
 # Current 0.1.23 released and verified
 
 All candidate/main application, browser, contrast, election/atlas, smoke, Android and RSS checks pass. The APK is published and separately verified against all five release files, 82 bundled file hashes, the exact source commit and tag. The 30-image responsive gallery is current. Detailed estimates: [PROGRESS.md](PROGRESS.md). Counted source evidence: [SOURCE-EXPANSION.md](SOURCE-EXPANSION.md). Exact release proof: [v0.1.23-alpha](releases/v0.1.23-alpha.md). Physical Samsung acceptance and full worldwide data remain open.
@@ -361,6 +369,6 @@ See [YOUTUBE-SHORTCUTS.md](YOUTUBE-SHORTCUTS.md), [PRIORITY.md](PRIORITY.md), [M
 - [x] Incremental news pagination preserves DOM nodes, disclosures and reading position.
 - [x] Render-scoped filter/source index and larger mobile search/profile targets.
 - [x] All 16 local JavaScript suites and 59 Python checks.
-- [ ] Four-width browser usability and throttled measurements; complete current visual suites.
-- [ ] Android build and signing/update-continuity check.
+- [x] Four-width browser usability and throttled measurements; complete current visual suites.
+- [x] Android build and signing/update-continuity check.
 - [ ] Physical Samsung performance, screenreader acceptance and all remaining worldwide data tasks.

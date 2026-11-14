@@ -1,6 +1,6 @@
 # Design implementation, 2026-11-12
 
-**Released as 0.1.18 Alpha.** [APK and release assets](https://github.com/chekento/politicsfeed/releases/tag/v0.1.18-alpha); exact source and verified hashes: [PROGRESS.md](PROGRESS.md). The b762878 verification section below records the earlier implementation checkpoint; current gallery captures are refreshed by green main CI.
+**Current: 0.1.24 Alpha.** [Exact release proof](releases/v0.1.24-alpha.md), [current progress](PROGRESS.md) and [performance measurements](PERFORMANCE.md). Earlier version evidence below is historical.
 
 The ten user-supplied screenshots are the visual target. Their illustrative figures, percentages, sample headlines, polling, elected seats and alleged live indicators are not production facts.
 
@@ -31,7 +31,7 @@ Verified implementation head: `b762878ea5f38d53d2f4aefd516a8e6aaebb2d76`. [Appli
 
 ## Remaining work
 
-Full visual parity is not complete: architectural raster/header photography and article imagery, further compact list polish and architectural/article imagery, map gestures/layers, a standalone chronology destination, verified election/seat/polling data and complete theme/accessibility review. Worldwide evidence collection remains a substantive ongoing dataset task: current coverage is 26 countries with government institution entries and six countries with party-name candidates, not 195 completed datasets.
+Full visual parity is not complete: architectural raster/header photography and article imagery, remaining country/article imagery and compact-list polish, precise geographic layers, additional verified elections/seat/polling data and a complete accessibility review. Map gestures, a dedicated chronology and the existing theme regressions are implemented. Worldwide evidence collection remains a substantive ongoing dataset task: current coverage is 26 countries with government institution entries and six countries with party-name candidates, not 195 completed datasets.
 
 ## 0.1.17 increment
 
@@ -54,3 +54,5 @@ Two AI-generated architectural illustrations (global, DE) are locally bundled as
 Maps now expose bounded zoom, reset, keyboard controls and an opt-in drag mode for pointer/touch navigation. Default touch scrolling remains page scrolling. Additional news is appended to existing DOM nodes; existing disclosures and the surrounding panels remain intact. Focus moves to the first new headline without forced scrolling and a live region announces the added count. Filtering/source indexing is memoized only within the synchronous render.
 
 The new four-width usability suite measures news render time under Chromium 4× CPU throttling and checks map controls, retained nodes/disclosures/focus/scroll position, filter invalidation and absence of horizontal overflow. These are browser measurements, not Samsung hardware results. Full ten-screen parity and the worldwide dataset goals remain open.
+
+Headline-topic matching now normalizes rule terms once and caches by article object and current title. Mutation-isolation checks and full-snapshot classification comparison pass. Measurements and their limits: [PERFORMANCE.md](PERFORMANCE.md).

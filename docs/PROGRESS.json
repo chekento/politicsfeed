@@ -1,9 +1,9 @@
 {
-  "version": "0.1.23-alpha",
+  "version": "0.1.24-alpha",
   "status": "released_and_verified",
   "method": "Weighted engineering estimates for the full requested scope; not test coverage, data completeness or measured work hours.",
-  "weighted_estimate": 47.29,
-  "design_reference_estimate": 73,
+  "weighted_estimate": 48.28,
+  "design_reference_estimate": 78,
   "targets": [
     {
       "target": "Nachrichten und weltweite Quellen",
@@ -14,8 +14,8 @@
     {
       "target": "Interaktive Karten",
       "weight": 15,
-      "estimate": 50,
-      "remaining": "Welt-/Bundesländerkarte, Länderbrief, neue Wahlvorschlagskarte und sortierbare Landeswerte. Präzise Kreis-/Gemeindelayer fehlen."
+      "estimate": 55,
+      "remaining": "Welt-/Bundesländerkarten mit Zoom, explizitem Verschieben und Tastatursteuerung; präzise Kreis-/Gemeindelayer fehlen."
     },
     {
       "target": "Deutschland bis zur Kommune",
@@ -38,8 +38,8 @@
     {
       "target": "Responsive App und Bedienung",
       "weight": 8,
-      "estimate": 86,
-      "remaining": "Kompaktere mobile Übersicht und Newsroom; Endgerätetest und vollständiger Zugänglichkeitsaudit offen."
+      "estimate": 88,
+      "remaining": "Realistischere globale/DE-Illustrationen, größere Such-/Profilflächen und Nachladen ohne Neuaufbau; Endgerätetest und vollständiger Zugänglichkeitsaudit offen."
     },
     {
       "target": "Diagramme und Datenauswertung",
@@ -56,8 +56,8 @@
     {
       "target": "Qualitätssicherung",
       "weight": 4,
-      "estimate": 85,
-      "remaining": "Unit-, Paket-, Browser- und Kontrastprüfungen; vollständige Hardware-/Screenreader-/Performanceabnahme offen."
+      "estimate": 87,
+      "remaining": "Zusätzliche Vier-Breiten-Bedienprüfung, gedrosselte Browsermessungen und Klassifikationsvergleich; Hardware-/Screenreader-/vollständige Performanceabnahme offen."
     },
     {
       "target": "Versionierung und Veröffentlichung",
@@ -88,8 +88,8 @@
     "party_name_countries": 7,
     "official_election_areas": 316
   },
-  "release_source_commit": "7f32e767a617c5c0c6e17b4a44f1f8a54f40dfc3",
-  "release_apk_sha256": "4e18871254d13d1749dd9aa946f7191ed32950a43c4811f679bcc9302e802b2b",
+  "release_source_commit": "325cebee27802e7d820b427816c6be956d5eb94a",
+  "release_apk_sha256": "88b692466183e604bf1663d262b9022af10788a29e46abc115768eee24693ec1",
   "validation": {
     "javascript_suites": 16,
     "python_tests": 59,
@@ -98,10 +98,51 @@
       834,
       1440
     ],
-    "candidate_run": 43542107722,
-    "main_visual_run": 43542818696,
-    "main_android_run": 43542818618,
+    "usability_widths": [
+      360,
+      390,
+      834,
+      1440
+    ],
+    "candidate_run": 43603184515,
+    "main_visual_run": 43603727120,
+    "main_android_run": 43603727064,
     "all_passed": true,
-    "physical_samsung_acceptance": false
+    "physical_samsung_acceptance": false,
+    "topic_equivalence_headlines": 1097,
+    "cpu_throttled_candidate_measurements": [
+      {
+        "width": 360,
+        "cpu_throttle": 4,
+        "news_render_ms": 1175.4,
+        "pagination_preserves_nodes": true,
+        "map_controls": true,
+        "before_news_render_ms": 17146.2
+      },
+      {
+        "width": 390,
+        "cpu_throttle": 4,
+        "news_render_ms": 1729.2,
+        "pagination_preserves_nodes": true,
+        "map_controls": true,
+        "before_news_render_ms": 17036.8
+      },
+      {
+        "width": 834,
+        "cpu_throttle": 4,
+        "news_render_ms": 1148.3,
+        "pagination_preserves_nodes": true,
+        "map_controls": true,
+        "before_news_render_ms": 16977.7
+      },
+      {
+        "width": 1440,
+        "cpu_throttle": 4,
+        "news_render_ms": 1162.1,
+        "pagination_preserves_nodes": true,
+        "map_controls": true,
+        "before_news_render_ms": 17132.6
+      }
+    ]
   }
 }
