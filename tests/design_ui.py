@@ -61,7 +61,7 @@ try:
      assert page.locator('.party-entry').count()==18
      assert page.locator('.party-entry').filter(has_text='uMkhonto weSizwe').count()==1
      page.get_by_label('Land des Parteienkatalogs',exact=True).select_option('ALL')
-     assert page.locator('.party-entry').count()==134,'Party list must not silently truncate at 70'
+     assert page.locator('.party-entry').count()==page.evaluate('partyRegistry.parties.length'),'Party list must not silently truncate at 70'
      assert not page.locator('.party-entry-details').first.evaluate('(e)=>e.open')
      page.locator('.party-entry-details > summary').first.click()
      assert page.locator('.party-entry-details').first.evaluate('(e)=>e.open')
@@ -160,4 +160,5 @@ try:
  print('Responsive design checks passed at 390px, 834px and 1440px; 30 current screenshots captured.')
 finally:
  server.terminate();server.wait(timeout=5)
+
 
