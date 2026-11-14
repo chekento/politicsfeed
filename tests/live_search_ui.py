@@ -57,6 +57,8 @@ try:
             page.screenshot(path=str(OUT/f'live-search-{width}.png'),full_page=False)
             page.get_by_role('button',name='Live-Recherche leeren',exact=True).click()
             assert page.locator('.live-research-item').count()==0
+            assert not page.locator('.live-research').evaluate('(el)=>el.open')
+            page.locator('.live-research-summary').click()
             assert page.get_by_role('searchbox',name='Live-Suchbegriffe',exact=True).input_value()==''
             assert len(calls)==1
             # Rate-limit response is explicit and never retried automatically.
@@ -67,7 +69,6 @@ try:
                 route.fulfill(status=429,headers={'Access-Control-Allow-Origin':'*','Retry-After':'120'},body='')
             page.route('https://api.gdeltproject.org/api/v2/doc/doc?*',rate_limit)
             page.wait_for_timeout(6100)
-            page.locator('.live-research-summary').click()
             page.get_by_role('searchbox',name='Live-Suchbegriffe',exact=True).fill('elections')
             page.get_by_role('button',name='Live bei GDELT suchen',exact=True).click()
             page.wait_for_function("document.querySelector('.live-research-status').textContent.includes('begrenzt')")

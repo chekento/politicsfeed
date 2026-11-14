@@ -36,6 +36,7 @@
     if(model.result&&model.status!=="loading")actions.append(B("Live-Treffer neu abrufen",()=>{Object.assign(model,{query:model.result.query,country:model.result.country,period:model.result.period});run(true)},"btn outline"));
     if(model.query||model.result)actions.append(B("Live-Recherche leeren",clear,"btn outline"));host.append(actions);
     const status=E("p","live-research-status",model.message||"Bereit für eine freiwillige Live-Recherche.");status.setAttribute("role","status");status.setAttribute("aria-live","polite");host.append(status);
+    if(model.query.trim())host.append(A("Aktuelle Nachrichten bei Google News öffnen ↗","https://news.google.com/search?q="+encodeURIComponent(model.query+(model.country!=="ALL"?" "+countryName(model.country):"")),"btn outline"));
     if(model.history.length){
       const history=E("div","live-research-history");history.append(E("span","muted","Letzte Suchanfragen dieser Sitzung:"));
       for(const entry of model.history)history.append(B(entry.query+" · "+(entry.country==="ALL"?"Weltweit":countryName(entry.country))+" · "+entry.period,()=>{Object.assign(model,entry);paint();host.querySelector('input')?.focus()},"btn small outline"));host.append(history);

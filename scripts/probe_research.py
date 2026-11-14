@@ -17,7 +17,7 @@ def probe_feed(source):
         return {'id':source['id'],'url':source['url'],'state':'ok','accepted_metadata_count':len(articles),'sample_publication_dates':[a['published_at'] for a in articles[:3]]}
     except Exception as exc:
         state,error,_=failure(exc)
-        return {'id':source['id'],'url':source['url'],'state':state,'error':error}
+        return {'id':source['id'],'url':source['url'],'state':state,'error':error,'diagnostic':str(exc)[:200]}
 
 def main():
     checked=dt.datetime.now(dt.timezone.utc).isoformat()
