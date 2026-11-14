@@ -34,14 +34,20 @@
  }
  function turnout(area,previous=false){return area?rate(area.voters[previous?1:0],area.eligible[previous?1:0]):null;}
  function areas(data,parent){return (data?.areas||[]).filter(a=>a.parent_id===parent);}
- function mapValues(data,vote="second",metric="leader"){
+ function stateResults(data,vote="second",party=null,sort="name"){
+  const rows=areas(data,"DE").map(a=>{const list=results(a,vote),result=party!==null?list.find(p=>p.name===party):list.find(p=>p.share!==null);return {id:a.id,name:a.name,party:party??result?.name??null,share:result?.share??null,votes:result?.votes??null,turnout:turnout(a)};});
+  return rows.sort((a,b)=>{const key=sort==="turnout"?"turnout":sort==="share"?"share":null;if(key){if(a[key]===null&&b[key]!==null)return 1;if(b[key]===null&&a[key]!==null)return -1;if(a[key]!==b[key])return (b[key]??0)-(a[key]??0);}return a.name.localeCompare(b.name,"de");});
+ }
+ function partyColor(value){return value===null?"#697c88":value>=30?"#72e9b7":value>=15?"#36bfaa":value>=5?"#1a8d93":"#115d70";}
+ function mapValues(data,vote="second",metric="leader",party=null){
+  if(metric==="party")return Object.fromEntries(stateResults(data,vote,party??"").map(a=>[a.id,{color:partyColor(a.share),label:(party||"Wahlvorschlag")+": "+(a.share===null?"kein Stimmenwert 2025":formatShare(a.share)+" · "+a.votes.toLocaleString("de-DE")+" Stimmen")}]))
   return Object.fromEntries(areas(data,"DE").map(a=>{const lead=results(a,vote).find(p=>p.share!==null),value=metric==="turnout"?turnout(a):lead?.share;
    const color=metric==="turnout"?(value===null?"#204453":value>=85?"#33edbb":value>=80?"#18af9a":value>=75?"#368281":"#486071"):lead?.color||"#204453";
    return [a.id,{color,label:metric==="turnout"?"Wahlbeteiligung: "+formatPercent(value):(vote==="first"?"Stimmenstärkster Wahlvorschlag: ":"Stimmenstärkste Liste: ")+(lead?.name||"unbekannt")+" · "+formatShare(value)}];
   }));
  }
  function formatPercent(value){return value===null||!Number.isFinite(value)?"–":value.toLocaleString("de-DE",{minimumFractionDigits:1,maximumFractionDigits:1})+" %";}
- function formatShare(value){return value===null||!Number.isFinite(value)?"–":value.toLocaleString("de-DE",{minimumFractionDigits:2,maximumFractionDigits:2})+" %";}
+ function formatShare(value){return value===null||!Number.isFinite(value)?"–":value>0&&value<0.01?"<0,01 %":value.toLocaleString("de-DE",{minimumFractionDigits:2,maximumFractionDigits:2})+" %";}
  function formatDelta(value){return value===null||!Number.isFinite(value)?"kein Vergleich":(value>0?"+":"")+value.toLocaleString("de-DE",{minimumFractionDigits:1,maximumFractionDigits:1})+" Pp.";}
  function sourceUrl(area){const base="https://www.bundeswahlleiterin.de/bundestagswahlen/2025/ergebnisse/";
   if(!area||area.level==="country")return base+"bund-99.html";
@@ -49,5 +55,5 @@
   const codes={SH:1,HH:2,NI:3,HB:4,NW:5,HE:6,RP:7,BW:8,BY:9,SL:10,BE:11,BB:12,MV:13,SN:14,ST:15,TH:16};
   return base+"bund-99/land-"+codes[area.parent_id.slice(3)]+"/wahlkreis-"+Number(area.code)+".html";
  }
- window.PoliticsElections=Object.freeze({load,results,turnout,areas,mapValues,formatPercent,formatShare,formatDelta,sourceUrl,COLORS});
+ window.PoliticsElections=Object.freeze({load,results,turnout,areas,stateResults,partyColor,mapValues,formatPercent,formatShare,formatDelta,sourceUrl,COLORS});
 })();

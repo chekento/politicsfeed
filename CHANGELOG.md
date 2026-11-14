@@ -1,3 +1,15 @@
+# v0.1.22-alpha
+
+- Fix unreadable light-mode controls, statistics, dashboard cards, map headings and masthead branding.
+- Add voting-group state share maps with fixed numerical bins and explicit missing-data grey.
+- Add alphabetical, share and turnout sorting across all 16 states, plus exact vote counts.
+- Show positive shares below 0.01% as <0.01% rather than a false displayed zero.
+- Add numerical contrast and system-theme browser regressions; extend official-data comparison checks.
+- Detailed weighted delivery estimate and separate counted source coverage in docs/PROGRESS.md and PROGRESS.json.
+- Worldwide data completeness, production signing and physical Samsung acceptance remain open.
+
+---
+
 # v0.1.21-alpha · 2026-11-13
 
 - New official Bundestag 2025 result archive: 1 federal / 16 state / 299 constituency results, first and second votes, turnout, comparable prior-period changes and complete tables.

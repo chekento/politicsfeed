@@ -1,9 +1,9 @@
-# PoliticsFeed 0.1.21 Alpha · Amtliches Wahlarchiv und verknüpfter Atlas
+# PoliticsFeed 0.1.22 Alpha · Hellmodus und Landesvergleich
 
-Das Wahlzentrum enthält jetzt ein echtes amtliches Ergebnisarchiv zur Bundestagswahl 2025: Bund, alle 16 Länder und alle 299 Wahlkreise. Erst- und Zweitstimmen, Wahlbeteiligung, Vorperiodenvergleich, Wahlkreissuche, zugängliche Ergebnistabellen und Bundesländerkarten sind offline eingebettet. Jede Ansicht nennt historischen Datenstand, Quelle und Lizenz. Keine Live-Auszählung oder Sitzschätzung.
+Formularfelder, Kennzahlen, Dashboard-Karten und Kartenüberschriften sind im Hellmodus wieder lesbar. Zusätzliche Browserprüfungen kontrollieren den Textkontrast der zentralen Felder und Kennzahlen an drei Bildschirmbreiten.
 
-Der Atlas zeigt nach einer Länderauswahl direkt die erfassten Quellen, Parteien, Regierungsquellen und Nachrichten. Schaltflächen öffnen den passenden Bereich. Für Deutschland ist die Bundesländerkarte mit regionalen Nachrichtenfiltern verknüpft. Nachrichten-Ortsnennungen und amtliche Wahlkarten bleiben klar getrennt. Das Dashboard verlinkt die Wahlauswertung.
+Die amtliche Bundesländerkarte zeigt nun auch Anteile einzelner Wahlvorschläge. Die Legende nutzt feste Prozentklassen; fehlende Werte bleiben unbekannt. Alle 16 Landeswerte lassen sich nach Name, Anteil oder Wahlbeteiligung sortieren. Kleine positive Anteile unter 0,01 % werden entsprechend gekennzeichnet.
 
-Datenschutz: kein voreingestellter Wohnort, keine automatische Standortabfrage und keine Speicherung ohne bestehende Einwilligung. Länder ohne Wahlimport zeigen die Datenlücke. Fehlende Vergleichswerte werden nicht zu Nullen.
+Enthalten: Bundestagswahl 2025, Bund + 16 Länder + 299 Wahlkreise, Erst-/Zweitstimmen, Beteiligung und amtliche Vorperiodenwerte. Kein Live-Ticker oder Sitzmodell.
 
-Weiter offen: vollständige weltweite Daten, aktuelle Kabinette, Live-Wahldaten, dauerhafte Produktionssignierung, optionaler öffentlicher Nachrichten-Endpunkt und Samsung-Gerätetest. Der Alpha-Upgradetest kontrolliert weiterhin die Signaturkontinuität zu 0.1.18.
+Weltweite Datensätze, aktuelle Kabinette, öffentliche optionale Synchronisation, Produktionssignierung und Samsung-Gerätetest bleiben offen. Die Alpha-Signatur wird gegen 0.1.18 geprüft.
