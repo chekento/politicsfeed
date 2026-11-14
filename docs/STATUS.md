@@ -1,6 +1,6 @@
 # Current 0.1.25 candidate
 
-Explicit on-demand GDELT search, session-only results/cache, cancellation/rate-limit handling, party-to-live-search handoff, 48 new party-name records and four new publisher-linked RSS feeds are implemented. Local 17 JavaScript suites, 59 Python tests and deterministic Android packaging pass. Browser/Android CI and real provider availability remain pending. See [current scope](PROGRESS.md) and [live search](LIVE-SEARCH.md).
+Explicit on-demand GDELT search, session-only results/cache, cancellation/rate-limit handling, party-to-live-search handoff, 48 new party-name records and four new active publisher-linked RSS feeds plus a disabled archive candidate are implemented. Local 17 JavaScript suites, 63 Python tests and deterministic Android packaging pass. Browser/Android CI and real provider availability remain pending. See [current scope](PROGRESS.md) and [live search](LIVE-SEARCH.md).
 
 Earlier entries below are historical.
 

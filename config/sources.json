@@ -861,11 +861,34 @@
       "country": "DK",
       "url": "https://mobiltv.ft.dk/feed/Salen",
       "site": "ft.dk",
-      "enabled": true,
+      "enabled": false,
       "rights_status": "review_before_publication",
       "evidence": "https://www.ft.dk/podcast",
       "source_checked_on": "2026-11-14",
-      "usage_note": "Publisher-linked public RSS. Title/link/date metadata only; no text, images, audio or video downloaded. Source country describes the publisher, not the event location. Current reachability is recorded by the collector; access restrictions are respected."
+      "usage_note": "Publisher-linked public RSS. Title/link/date metadata only; no text, images, audio or video downloaded. Source country describes the publisher, not the event location. Current reachability is recorded by the collector; access restrictions are respected.",
+      "disabled_reason": "Official audio archive feed exceeds the bounded metadata read budget before enough accepted records. Retained as discovery candidate, not counted as an active news source."
+    },
+    {
+      "id": "fi-government-releases",
+      "name": "Finnish Government · Press releases",
+      "type": "official",
+      "region": "FI",
+      "country": "FI",
+      "url": "https://valtioneuvosto.fi/en/staattiset-feedit-en/-/asset_publisher/00Qguh1GvAiJ/rss",
+      "site": "valtioneuvosto.fi",
+      "feed_hosts": [
+        "valtioneuvosto.fi",
+        "gov.fi"
+      ],
+      "link_hosts": [
+        "valtioneuvosto.fi",
+        "gov.fi"
+      ],
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://valtioneuvosto.fi/en/about-the-site",
+      "source_checked_on": "2026-11-14",
+      "usage_note": "Government press-releases RSS linked in the official About the website page. Title/link/date only, no images or full text. Official terms permit contextual attributed use; commercial reuse requires separate permission. Source country describes the publisher, not event location."
     }
   ]
 }

@@ -9,7 +9,7 @@ import urllib.request
 from refresh import fetch_source, failure, RestrictedRedirect, LIMIT_BYTES, USER_AGENT
 
 ROOT=Path(__file__).resolve().parents[1]
-NEW_IDS={'se-riksdag-bills','se-riksdag-decisions','no-storting-news','dk-folketing-sessions'}
+NEW_IDS={'se-riksdag-bills','se-riksdag-decisions','no-storting-news','dk-folketing-sessions','fi-government-releases'}
 
 def probe_feed(source):
     try:

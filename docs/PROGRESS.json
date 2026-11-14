@@ -9,7 +9,7 @@
       "target": "Nachrichten und weltweite Quellen",
       "weight": 20,
       "estimate": 44,
-      "remaining": "65 Katalogeinträge / 49 aktiviert in 11 nationalen Quellenländern; freiwillige GDELT-Live-Recherche implementiert. Echte aktuelle Erreichbarkeit und vollständige Weltdaten bleiben separat zu prüfen."
+      "remaining": "66 Katalogeinträge / 49 aktiviert in 11 nationalen Quellenländern; freiwillige GDELT-Live-Recherche implementiert. Echte aktuelle Erreichbarkeit und vollständige Weltdaten bleiben separat zu prüfen."
     },
     {
       "target": "Interaktive Karten",
@@ -81,7 +81,7 @@
       "observed": 11,
       "scope": 195
     },
-    "catalog_feeds": 65,
+    "catalog_feeds": 66,
     "enabled_feeds": 49,
     "government_source_countries": 42,
     "party_name_candidates": 182,
@@ -90,7 +90,7 @@
   },
   "validation": {
     "javascript_suites": 17,
-    "python_tests": 59,
+    "python_tests": 63,
     "local_unit_and_packaging_passed": true,
     "browser_ci": "pending",
     "android_build": "pending",

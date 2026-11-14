@@ -5,10 +5,10 @@
 | Bereich | Vorher | Aktueller Codebestand |
 | --- | ---: | ---: |
 | Parteien-Namenskandidaten | 134 / 7 Länder | 182 / 12 Länder |
-| RSS-Katalog / aktiviert | 61 / 45 | 65 / 49 |
+| RSS-Katalog / aktiviert | 61 / 45 | 66 / 49 |
 | Nationale Quellenländer | 9 / 195 | 11 / 195 |
 | Freie Suchbegriffe | Lokaler Snapshotfilter | Zusätzlich freiwillige GDELT-Live-Recherche |
-| Lokale Prüfungen | 16 JS-Suiten / 59 Python-Tests | 17 JS-Suiten / 59 Python-Tests bestanden |
+| Lokale Prüfungen | 16 JS-Suiten / 59 Python-Tests | 17 JS-Suiten / 63 Python-Tests bestanden |
 | Neue Browser-/APK-Abnahme | – | ausstehend |
 
 Neu: SE, DK, NO, AT, CH als belegte Parteiennamenquellen. Schweiz: datierte Publikationsfassung mit Redaktionsschluss 12.01.2026; keine aktuelle Rechtsstatuszusage. Die weltweite Parteienzahl bleibt unbekannt.

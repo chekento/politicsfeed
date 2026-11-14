@@ -99,6 +99,7 @@ jobs:
       - name: Validate and package offline PoliticsFeed PWA snapshot
         run: |
           python3 tests/test_android_packaging.py
+          python3 scripts/refresh.py
           python3 scripts/package_android_assets.py
           test -f android/src/main/assets/politicsfeed/data/news.json
           test -f android/src/main/assets/politicsfeed/data/government-events.json

@@ -1,6 +1,6 @@
 # PoliticsFeed · 0.1.25 candidate
 
-Freiwillige **Live-Recherche zu eigenen Suchbegriffen** mit GDELT, Sitzungscache, Abbruch und Zeitangaben. **182 belegte Parteien-Namenskandidaten in zwölf Ländern**, 65 katalogisierte / 49 aktivierte RSS-Feeds. [Funktionsweise und Grenzen](docs/LIVE-SEARCH.md) · [Aktueller Fortschritt](docs/PROGRESS.md). Browserprüfung und APK-Build für 0.1.25 laufen noch; unten ist der zuletzt verifizierte Download von 0.1.24 erhalten.
+Freiwillige **Live-Recherche zu eigenen Suchbegriffen** mit GDELT, Sitzungscache, Abbruch und Zeitangaben. **182 belegte Parteien-Namenskandidaten in zwölf Ländern**, 66 katalogisierte / 49 aktivierte RSS-Feeds. [Funktionsweise und Grenzen](docs/LIVE-SEARCH.md) · [Aktueller Fortschritt](docs/PROGRESS.md). Browserprüfung und APK-Build für 0.1.25 laufen noch; unten ist der zuletzt verifizierte Download von 0.1.24 erhalten.
 
 ---
 
