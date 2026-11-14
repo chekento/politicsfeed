@@ -12,6 +12,7 @@ class ReleaseManifestTests(unittest.TestCase):
    path=Path(d)/'test.apk'
    with zipfile.ZipFile(path,'w') as z:z.writestr('assets/politicsfeed/snapshot-manifest.json',json.dumps({'files':{'index.html':'example'}}))
    first=module.manifest(path,'a'*40);self.assertEqual(first,module.manifest(path,'a'*40));self.assertEqual(first['apk_bytes'],path.stat().st_size)
+   self.assertEqual(first['version'],'0.1.25-alpha','Release metadata must match the current Android version')
    self.assertEqual(len(first['apk_sha256']),64)
    with self.assertRaises(ValueError):module.manifest(path,'main')
  def test_rejects_bundled_gallery(self):
@@ -22,3 +23,4 @@ class ReleaseManifestTests(unittest.TestCase):
     z.writestr('assets/politicsfeed/docs/screenshots/large.png',b'not needed')
    with self.assertRaises(ValueError):module.manifest(path,'a'*40)
 if __name__=='__main__':unittest.main()
+
