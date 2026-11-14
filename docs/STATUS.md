@@ -1,7 +1,8 @@
-# Current 0.1.23 candidate
+# Current 0.1.23 released and verified
 
-Nine new verified feeds, national coverage 9/195, compact dashboard and headline-first newsroom. Current detailed estimates and measured coverage: [PROGRESS.md](PROGRESS.md). Source evidence: [SOURCE-EXPANSION.md](SOURCE-EXPANSION.md). Candidate browser/Android acceptance and publication pending. Earlier entries are historical.
+All candidate/main application, browser, contrast, election/atlas, smoke, Android and RSS checks pass. The APK is published and separately verified against all five release files, 82 bundled file hashes, the exact source commit and tag. The 30-image responsive gallery is current. Detailed estimates: [PROGRESS.md](PROGRESS.md). Counted source evidence: [SOURCE-EXPANSION.md](SOURCE-EXPANSION.md). Exact release proof: [v0.1.23-alpha](releases/v0.1.23-alpha.md). Physical Samsung acceptance and full worldwide data remain open.
 
+Earlier entries below are historical.
 ---
 
 # Current 0.1.22 candidate

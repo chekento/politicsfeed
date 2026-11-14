@@ -1,6 +1,6 @@
 # PoliticsFeed · detaillierter Stand 0.1.23
 
-**Status: implementierter Kandidat; lokale Prüfungen bestanden, Browser-/Android-Abnahme läuft separat.**
+**Status: 0.1.23 veröffentlicht; Kandidat und Hauptzweig vollständig geprüft, APK verifiziert und zum Testen bereitgestellt.** [Auslieferungsnachweis](releases/v0.1.23-alpha.md).
 
 **Gesamtschätzung der vollständigen Produktvision: 47.3 %, gerundet 47 %. Nähe zu den zehn Gestaltungsvorlagen: ca. 73 %.** Dies sind begründete Planungsschätzungen, keine gemessene Code-, Zeit- oder Testabdeckung. Datenbestände werden separat gezählt.
 
@@ -53,12 +53,12 @@ Die neun neuen Feeds kamen beim vollständigen Abruf alle durch. Beim letzten er
 - [x] Newsroom mit Quellenstatus, Herkunftsillustrationen und Themenchips.
 - [x] Kompaktere Dashboard- und mobile Meldungsdarstellung implementiert.
 - [x] Alle 16 JS-Suiten, 59 Python-Tests und Offline-Paketierung lokal bestanden.
-- [ ] Drei Bildschirmbreiten, Kontrast-/Interaktionsprüfungen und Sichtprüfung.
-- [ ] Android-Build und Veröffentlichung mit Signaturkontinuität.
-- [ ] Veröffentlichte APK, Quellcommit und Prüfsummen verifiziert.
-- [ ] Installierbare APK bereitgestellt.
+- [x] Drei Bildschirmbreiten, Kontrast-/Interaktionsprüfungen und Sichtprüfung.
+- [x] Android-Build und Veröffentlichung mit Signaturkontinuität.
+- [x] Veröffentlichte APK, Quellcommit und Prüfsummen verifiziert.
+- [x] Installierbare APK bereitgestellt.
 
-0.1.22 wurde zusammengeführt und die APK veröffentlicht. Hauptzweig: Anwendungs-, RSS-, Android-, Hellmodus-, Design- und Wahlarchivprüfungen bestanden; ein ergänzender Smoke-Test schlug fehl und wird in diesem Ausbau geprüft. Es wird nicht pauschal „alles grün“ behauptet.
+Die in 0.1.22 aufgetretene sporadische Smoke-Test-Regression beim schnellen Ändern des Dashboard-Lands ist behoben. Für 0.1.23 bestehen sämtliche Kandidaten- und Hauptzweigprüfungen einschließlich umfassendem Smoke-Test, Kontrastprüfung, Wahlarchiv und Android-Build. Die 30 echten Galerieaufnahmen wurden aus dem erfolgreichen Hauptzweiglauf aktualisiert. Physische Samsung-Abnahme ist weiterhin nicht erfolgt.
 
 ## Weiter offen
 

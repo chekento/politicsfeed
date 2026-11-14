@@ -1,6 +1,6 @@
 {
   "version": "0.1.23-alpha",
-  "status": "candidate",
+  "status": "released_and_verified",
   "method": "Weighted engineering estimates for the full requested scope; not test coverage, data completeness or measured work hours.",
   "weighted_estimate": 47.29,
   "design_reference_estimate": 73,
@@ -87,5 +87,21 @@
     "party_name_candidates": 134,
     "party_name_countries": 7,
     "official_election_areas": 316
+  },
+  "release_source_commit": "7f32e767a617c5c0c6e17b4a44f1f8a54f40dfc3",
+  "release_apk_sha256": "4e18871254d13d1749dd9aa946f7191ed32950a43c4811f679bcc9302e802b2b",
+  "validation": {
+    "javascript_suites": 16,
+    "python_tests": 59,
+    "browser_widths": [
+      390,
+      834,
+      1440
+    ],
+    "candidate_run": 43542107722,
+    "main_visual_run": 43542818696,
+    "main_android_run": 43542818618,
+    "all_passed": true,
+    "physical_samsung_acceptance": false
   }
 }

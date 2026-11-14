@@ -1,6 +1,6 @@
-# Current implementation screenshots — 2026-11-12
+# Current implementation screenshots — 2026-11-14
 
-These are genuine Chromium captures, maintained by green [main Visual QA runs](https://github.com/chekento/politicsfeed/actions/workflows/visual.yml). Release 0.1.18 passes [complete main Chromium and 30-image gallery publication #43286746282](https://github.com/chekento/politicsfeed/actions/runs/43286746282), from exact source `c2c3ad12c92ed6f5de44a688b2fbbb63788948c8`. Candidate Chromium #43285752611 also passes. The gallery follows actual implementation progress, not completed parity with the supplied concepts. Region captures follow explicit manual selection; there is no region-specific menu item or default residence.
+All 30 gallery images are genuine Chromium captures from the successful [0.1.23 main Visual QA run](https://github.com/chekento/politicsfeed/actions/runs/43542818696), exact code source `7f32e767a617c5c0c6e17b4a44f1f8a54f40dfc3`. [Candidate browser QA](https://github.com/chekento/politicsfeed/actions/runs/43542107722) also passes. The source includes the compact four-card phone dashboard, headline-first newsroom and nine additional feeds. These are implemented views rather than completed parity with all supplied concepts. Region captures follow explicit manual selection; there is no default residence.
 
 | View | Current phone screenshot |
 | --- | --- |
@@ -40,4 +40,5 @@ Die früheren von KI generierten **Designstudien** sind kein Beleg für aktuelle
 10. YouTube-Kurzwahlsuche / eigene Suchshortcuts
 
 **Hinweise:** Die zehn Bildschirmaufnahmen werden erst nach erfolgreichem GitHub-Main-Browserlauf ins Repository übernommen. Bis dahin sind mögliche Bildlinks in der README noch nicht befüllt. Screenshots sind technische Demoansichten der aktuellen PWA mit ihrem zum Buildzeitpunkt veröffentlichten RSS-Snapshot; sie belegen keine vollständige weltweite Datenabdeckung, keine Live-Ausgabe und keine Rechtsfreigabe.
+
 

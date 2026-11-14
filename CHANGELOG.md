@@ -4,7 +4,7 @@
 - Resolve relative official RSS links under the existing HTTPS host allowlist; decode headline entities as plain text.
 - Prioritize actual headlines in the Newsroom, add measured source-status panels, illustrated source-origin cards and translated topic chips.
 - Show four compact dashboard metrics in one row and two-column overview panels on phones from 380 CSS pixels.
-- Restrict automatic main-branch RSS commits to main pushes; release branches cannot push unreviewed changes through the collector.
+- Restrict push-triggered RSS collection to the main branch; retain scheduled/manual collection.
 - Preserve all source/analysis details and expand three-width browser density checks.
 - Fix queued disclosure-toggle race when rapidly changing dashboard setup or filter selections.
 - Retain 0.1.22 light-mode and official voting-group comparison fixes.
