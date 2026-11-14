@@ -430,8 +430,7 @@ function filters(){
   append(bar,c,t,form);
   if(state.country==="DE"){const r=E("select","field");r.setAttribute("aria-label","Deutsche Gebietsebene");for(const node of regionRegistry.nodes)r.append(new Option(node.name,node.feed_region));r.value=state.region;r.addEventListener("change",()=>{state.region=r.value;persist();render()});bar.append(r)}
   const suite=E("div","filter-suite");
-  const help=E("p","muted",'Suche in Titeln und Quellennamen: Wörter kombinieren, "exakte Wortgruppe", OR für Alternativen, -Wort zum Ausschließen. Beispiel: KI Jobs OR "künstliche Intelligenz" Arbeitsmarkt.');help.id="news-search-help";
-  suite.append(bar,help);
+  suite.append(bar);
   if(state.search){
     const status=E("div","news-search-status");status.setAttribute("role","status");
     status.append(info(visibleNews().length+' passende RSS-Titel für „'+state.search+'“ · durchsuchter Snapshot: '+(news.checked_at?time(news.checked_at):"unbekannter Stand")+'. Länder- und Zusatzfilter gelten zusätzlich.'));
@@ -446,7 +445,8 @@ function newsFilterControls(){
   const section=E("details","news-filter-panel");
   section.open=state.newsFiltersOpen;
   section.addEventListener("toggle",()=>{if(section.isConnected)state.newsFiltersOpen=section.open});
-  section.append(E("summary","news-filter-summary","Erweiterte News-Filter · Zeitraum, Feed, Thema und Abrufstatus"));
+  section.append(E("summary","news-filter-summary","Erweiterte News-Filter · Suchhilfe, Zeitraum, Feed, Thema und Abrufstatus"));
+  const help=E("p","muted",'Suche in Titeln und Quellennamen: Wörter kombinieren, "exakte Wortgruppe", OR für Alternativen, -Wort zum Ausschließen. Beispiel: KI Jobs OR "künstliche Intelligenz" Arbeitsmarkt.');help.id="news-search-help";section.append(help);
   const layout=E("div","news-filter-grid");
   const fields=[
     ["Zeitraum nach Veröffentlichungsdatum","news-period",state.newsPeriod,[["any","Alle Veröffentlichungszeiten"],["24h","Letzte 24 Stunden"],["7d","Letzte 7 Tage"],["30d","Letzte 30 Tage"]],value=>{state.newsPeriod=value}],

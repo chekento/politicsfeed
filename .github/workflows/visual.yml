@@ -107,6 +107,7 @@ jobs:
       - name: Map gestures, incremental news and throttled interaction timings
         run: python tests/usability_ui.py
       - name: Combined newsroom search on phone and desktop
+        if: always()
         run: python tests/search_ui.py
       - name: Light-mode contrast and system theme behavior
         run: python tests/theme_ui.py
