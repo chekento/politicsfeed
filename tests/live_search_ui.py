@@ -33,6 +33,7 @@ try:
             page.locator('.dash-card').first.wait_for()
             page.evaluate("changeView('news')")
             assert not calls,'Navigation must not call GDELT'
+            page.locator('.news-filter-summary').click()
             page.locator('.live-research-summary').click()
             query=page.get_by_role('searchbox',name='Live-Suchbegriffe',exact=True)
             query.fill('"artificial intelligence" jobs')

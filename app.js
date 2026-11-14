@@ -447,7 +447,7 @@ function newsFilterControls(){
   const section=E("details","news-filter-panel");
   section.open=state.newsFiltersOpen;
   section.addEventListener("toggle",()=>{if(section.isConnected)state.newsFiltersOpen=section.open});
-  section.append(E("summary","news-filter-summary","Erweiterte News-Filter · Suchhilfe, Zeitraum, Feed, Thema und Abrufstatus"));
+  section.append(E("summary","news-filter-summary","Erweiterte Suche · Live-Recherche, Zeitraum, Feed und Thema"));
   const help=E("p","muted",'Suche in Titeln und Quellennamen: Wörter kombinieren, "exakte Wortgruppe", OR für Alternativen, -Wort zum Ausschließen. Beispiel: KI Jobs OR "künstliche Intelligenz" Arbeitsmarkt.');help.id="news-search-help";section.append(help);
   const layout=E("div","news-filter-grid");
   const fields=[
@@ -814,7 +814,7 @@ function governmentTimeline(){
 function newsroom(){
   const h=hero("GLOBAL NEWS INTELLIGENCE","Newsroom","Politische Schlagzeilen aus kuratierten, öffentlich angebotenen RSS-Feeds. Quellen und Abrufzeiten bleiben sichtbar. Keine Artikelvolltexte, keine synthetischen Nachrichten und keine vermeintlichen Live-Wahlergebnisse.");
   const actions=E("div","hero-actions");append(actions,B("Mein Dashboard einrichten",()=>changeView("dashboard"),"btn primary"),B("Wahl-Nachrichtenradar",()=>changeView("elections"),"btn outline"),B("Länderkarte",()=>changeView("world"),"btn outline"),B("Quellenstatus",()=>changeView("sources"),"btn outline"));h.append(actions);view.append(h,topStats(),filters());
-  if(window.PoliticsLiveResearch){const live=E("details","live-research");view.append(live);window.PoliticsLiveResearch.mount(live,{E,B,A,info,time,countries:ISO,countryName})}
+  if(window.PoliticsLiveResearch){const live=E("details","live-research");view.querySelector('.news-filter-panel').append(live);window.PoliticsLiveResearch.mount(live,{E,B,A,info,time,countries:ISO,countryName})}
   view.append(countryBrief(),prioritizedTopicOverview(),politicalSignalBoard());
   view.append(headline("Nachrichtenstatistik","Unabhängig von der Prioritätensortierung · nur belegte RSS-Metadaten"));
   if(window.PoliticsCharts)view.append(window.PoliticsCharts.render(visibleNews().filter(a=>!a.stale),{mode:"news"}));
