@@ -3,9 +3,140 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **666**
+Anzahl dokumentierter Commits: **675**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-14T02:25:02+01:00 · `40e45d6ef660`
+
+**Commit:** Merge pull request #38 from chekento/release/0.1.22-state-comparison
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/40e45d6ef660b83151795f6674ae40153ac79c24)
+
+_Keine Dateiliste im Git-Log._
+
+## 2026-11-13T23:20:32Z · `d98c2ff23b9e`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/d98c2ff23b9e9fa38d4c179db19664a6dd625bea)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news-history.json` |
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-14T00:19:32+01:00 · `015e7a8b9da8`
+
+**Commit:** Check OS theme changes with CSP-compatible locator assertions
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/015e7a8b9da8b2fe94ea04b1988ff28adf42b611)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `tests/theme_ui.py` |
+
+## 2026-11-13T23:13:05Z · `1d86d44a62c1`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/1d86d44a62c107c4e496b19c05f77fa6ecaa3329)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news-history.json` |
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-14T00:12:07+01:00 · `72a79526043e`
+
+**Commit:** PoliticsFeed 0.1.22: light contrast, selected vote-share maps and detailed progress
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/72a79526043ead6d5c2454c888ac7be78dac85d5)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `.github/workflows/android-debug.yml` |
+| M | `.github/workflows/visual.yml` |
+| M | `CHANGELOG.md` |
+| M | `README.md` |
+| M | `android/RELEASE-NOTES.md` |
+| M | `android/build.gradle` |
+| M | `design.css` |
+| M | `docs/ELECTION-ARCHIVE.md` |
+| A | `docs/PROGRESS.json` |
+| M | `docs/PROGRESS.md` |
+| M | `docs/STATUS.md` |
+| M | `election-ui.js` |
+| M | `elections.js` |
+| M | `index.html` |
+| M | `scripts/release_manifest.py` |
+| M | `tests/election_ui.py` |
+| M | `tests/test_elections.cjs` |
+| A | `tests/theme_ui.py` |
+
+## 2026-11-13T22:08:27Z · `f479ba9ca683`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/f479ba9ca68346261ea1a5cafc14a33fc376666e)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news-history.json` |
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-13T21:04:03Z · `bc68f4769235`
+
+**Commit:** docs(showcase): capture 30 real responsive PoliticsFeed app screens [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/bc68f4769235fdeb474ca56c118cf96502ff9552)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/screenshots/design-desktop-dashboard.png` |
+| M | `docs/screenshots/design-desktop-elections.png` |
+| M | `docs/screenshots/design-desktop-manual-region.png` |
+| M | `docs/screenshots/design-desktop-news.png` |
+| M | `docs/screenshots/design-desktop-sources.png` |
+| M | `docs/screenshots/design-desktop-world.png` |
+| M | `docs/screenshots/design-phone-chronicle.png` |
+| M | `docs/screenshots/design-phone-dashboard.png` |
+| M | `docs/screenshots/design-phone-elections.png` |
+| M | `docs/screenshots/design-phone-manual-region.png` |
+| M | `docs/screenshots/design-phone-news.png` |
+| M | `docs/screenshots/design-phone-sources.png` |
+| M | `docs/screenshots/design-phone-world.png` |
+| M | `docs/screenshots/design-tablet-dashboard.png` |
+| M | `docs/screenshots/design-tablet-elections.png` |
+| M | `docs/screenshots/design-tablet-manual-region.png` |
+| M | `docs/screenshots/design-tablet-news.png` |
+| M | `docs/screenshots/design-tablet-sources.png` |
+| M | `docs/screenshots/design-tablet-world.png` |
+
+## 2026-11-13T20:58:34Z · `504e83072274`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/504e830722743af3d2eacc8090e3cb64f4c140fa)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news-history.json` |
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-13T20:58:06Z · `a5fc18bd078f`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/a5fc18bd078faf660cfffa3867aab3cacb840353)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-13T21:57:19+01:00 · `745d0b49154a`
 
