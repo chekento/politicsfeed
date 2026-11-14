@@ -810,6 +810,62 @@
       "evidence": "https://www.oireachtas.ie/en/press-centre/press-releases/",
       "verified_at": "2026-11-14",
       "usage_note": "Öffentlich angebotener RSS-/Atom-Feed. Nur Überschrift, Herkunft, Datum und Original-Link; keine Artikeltexte oder Bilder. Amtlicher Quellentyp bedeutet keine unabhängige journalistische Prüfung. Abrufstatus wird separat gemessen."
+    },
+    {
+      "id": "se-riksdag-bills",
+      "name": "Sveriges riksdag · Regierungsvorlagen",
+      "type": "official",
+      "region": "SE",
+      "country": "SE",
+      "url": "https://data.riksdagen.se/dokumentlista/?avd=dokument&doktyp=prop&sort=datum&sortorder=desc&utformat=rss",
+      "site": "riksdagen.se",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.riksdagen.se/sv/aktuellt/folj-och-prenumerera/bevaka-via-rss/",
+      "source_checked_on": "2026-11-14",
+      "usage_note": "Publisher-linked public RSS. Title/link/date metadata only; no text, images, audio or video downloaded. Source country describes the publisher, not the event location. Current reachability is recorded by the collector; access restrictions are respected."
+    },
+    {
+      "id": "se-riksdag-decisions",
+      "name": "Sveriges riksdag · Beschlüsse",
+      "type": "official",
+      "region": "SE",
+      "country": "SE",
+      "url": "https://data.riksdagen.se/dokumentlista/?avd=dokument&doktyp=bet&beslutad=1&sort=beslutsdag&sortorder=desc&utformat=rss",
+      "site": "riksdagen.se",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.riksdagen.se/sv/aktuellt/folj-och-prenumerera/bevaka-via-rss/",
+      "source_checked_on": "2026-11-14",
+      "usage_note": "Publisher-linked public RSS. Title/link/date metadata only; no text, images, audio or video downloaded. Source country describes the publisher, not the event location. Current reachability is recorded by the collector; access restrictions are respected."
+    },
+    {
+      "id": "no-storting-news",
+      "name": "Stortinget · Parliamentary news",
+      "type": "official",
+      "region": "NO",
+      "country": "NO",
+      "url": "https://stortinget.no/en/In-English/Stottemeny/rss/news/",
+      "site": "stortinget.no",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://stortinget.no/en/In-English/Stottemeny/rss/",
+      "source_checked_on": "2026-11-14",
+      "usage_note": "Publisher-linked public RSS. Title/link/date metadata only; no text, images, audio or video downloaded. Source country describes the publisher, not the event location. Current reachability is recorded by the collector; access restrictions are respected."
+    },
+    {
+      "id": "dk-folketing-sessions",
+      "name": "Folketinget · Parlamentssitzungen (Audio-Metadaten)",
+      "type": "official",
+      "region": "DK",
+      "country": "DK",
+      "url": "https://mobiltv.ft.dk/feed/Salen",
+      "site": "ft.dk",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.ft.dk/podcast",
+      "source_checked_on": "2026-11-14",
+      "usage_note": "Publisher-linked public RSS. Title/link/date metadata only; no text, images, audio or video downloaded. Source country describes the publisher, not the event location. Current reachability is recorded by the collector; access restrictions are respected."
     }
   ]
 }

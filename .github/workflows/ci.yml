@@ -42,6 +42,9 @@ jobs:
           node --check setup.js
           node --check governments.js
           node --check news-filter.js
+          node --check live-news.js
+          node --check live-news-ui.js
+          node tests/test_live_news.cjs
           node --check location.js
           node --check user-sources.js
           node --check translation.js
@@ -174,6 +177,7 @@ jobs:
           grep -q 'assets/icon.svg' index.html
           test -s docs/COMPLIANCE.md
           grep -q "Content-Security-Policy" index.html
+
 
 
 

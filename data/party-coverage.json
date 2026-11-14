@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "version": "0.1.19-alpha",
-  "catalog_checked_on": "2026-11-13",
+  "version": "0.1.25-alpha",
+  "catalog_checked_on": "2026-11-14",
   "countries_in_scope": 195,
-  "countries_with_candidate_entries": 7,
-  "countries_without_entries": 188,
-  "candidate_party_entries": 134,
+  "countries_with_candidate_entries": 12,
+  "countries_without_entries": 183,
+  "candidate_party_entries": 182,
   "reviewed_party_entries": 0,
   "fully_covered_countries": 0,
-  "sources_referenced": 7,
+  "sources_referenced": 12,
   "country_rows": [
     {
       "country": "AD",
@@ -92,11 +92,11 @@
     },
     {
       "country": "AT",
-      "candidate_records": 0,
+      "candidate_records": 5,
       "reviewed_records": 0,
       "party_total": null,
-      "coverage_status": "not_started",
-      "source_count": 0,
+      "coverage_status": "seeded_incomplete",
+      "source_count": 1,
       "review_due": 0,
       "note": "Country total unknown; political parties cannot be inferred from news headline counts"
     },
@@ -332,11 +332,11 @@
     },
     {
       "country": "CH",
-      "candidate_records": 0,
+      "candidate_records": 10,
       "reviewed_records": 0,
       "party_total": null,
-      "coverage_status": "not_started",
-      "source_count": 0,
+      "coverage_status": "seeded_incomplete",
+      "source_count": 1,
       "review_due": 0,
       "note": "Country total unknown; political parties cannot be inferred from news headline counts"
     },
@@ -462,11 +462,11 @@
     },
     {
       "country": "DK",
-      "candidate_records": 0,
+      "candidate_records": 16,
       "reviewed_records": 0,
       "party_total": null,
-      "coverage_status": "not_started",
-      "source_count": 0,
+      "coverage_status": "seeded_incomplete",
+      "source_count": 1,
       "review_due": 0,
       "note": "Country total unknown; political parties cannot be inferred from news headline counts"
     },
@@ -1312,11 +1312,11 @@
     },
     {
       "country": "NO",
-      "candidate_records": 0,
+      "candidate_records": 9,
       "reviewed_records": 0,
       "party_total": null,
-      "coverage_status": "not_started",
-      "source_count": 0,
+      "coverage_status": "seeded_incomplete",
+      "source_count": 1,
       "review_due": 0,
       "note": "Country total unknown; political parties cannot be inferred from news headline counts"
     },
@@ -1552,11 +1552,11 @@
     },
     {
       "country": "SE",
-      "candidate_records": 0,
+      "candidate_records": 8,
       "reviewed_records": 0,
       "party_total": null,
-      "coverage_status": "not_started",
-      "source_count": 0,
+      "coverage_status": "seeded_incomplete",
+      "source_count": 1,
       "review_due": 0,
       "note": "Country total unknown; political parties cannot be inferred from news headline counts"
     },

@@ -206,6 +206,7 @@ function sectionCards(data){
   const grid=E("div","cards");for(const x of data){const c=card(x.title,x.desc,x.tag);if(x.url)c.append(A("Offizielle Seite öffnen ↗",x.url));grid.append(c)}return grid;
 }
 function changeView(name){
+  if(name!=="news")window.PoliticsLiveResearch?.cancel();
   state.view=name;
   if(location.hash!=="#"+name)history.pushState({view:name},"","#"+name);
   for(const b of nav.querySelectorAll("button[data-view]"))b.classList.toggle("active",b.dataset.view===(name==="chronicle"?"governments":name));
@@ -435,6 +436,7 @@ function filters(){
     const status=E("div","news-search-status");status.setAttribute("role","status");
     status.append(info(visibleNews().length+' passende RSS-Titel für „'+state.search+'“ · durchsuchter Snapshot: '+(news.checked_at?time(news.checked_at):"unbekannter Stand")+'. Länder- und Zusatzfilter gelten zusätzlich.'));
     status.append(A("Mit diesen Begriffen aktuell im Web recherchieren ↗",searchUrl(state.search),"btn outline"));
+    status.append(B("Begriffe in Live-Recherche übernehmen",()=>window.PoliticsLiveResearch?.prepare(state.search,state.country),"btn outline"));
     status.append(info("Die lokale Suche löst keinen neuen Quellenabruf aus. Die Websuche öffnet einen externen Suchdienst; ihre Ergebnisse werden nicht automatisch importiert."));
     suite.append(status);
   }
@@ -811,7 +813,9 @@ function governmentTimeline(){
 
 function newsroom(){
   const h=hero("GLOBAL NEWS INTELLIGENCE","Newsroom","Politische Schlagzeilen aus kuratierten, öffentlich angebotenen RSS-Feeds. Quellen und Abrufzeiten bleiben sichtbar. Keine Artikelvolltexte, keine synthetischen Nachrichten und keine vermeintlichen Live-Wahlergebnisse.");
-  const actions=E("div","hero-actions");append(actions,B("Mein Dashboard einrichten",()=>changeView("dashboard"),"btn primary"),B("Wahl-Nachrichtenradar",()=>changeView("elections"),"btn outline"),B("Länderkarte",()=>changeView("world"),"btn outline"),B("Quellenstatus",()=>changeView("sources"),"btn outline"));h.append(actions);view.append(h,topStats(),filters());view.append(countryBrief(),prioritizedTopicOverview(),politicalSignalBoard());
+  const actions=E("div","hero-actions");append(actions,B("Mein Dashboard einrichten",()=>changeView("dashboard"),"btn primary"),B("Wahl-Nachrichtenradar",()=>changeView("elections"),"btn outline"),B("Länderkarte",()=>changeView("world"),"btn outline"),B("Quellenstatus",()=>changeView("sources"),"btn outline"));h.append(actions);view.append(h,topStats(),filters());
+  if(window.PoliticsLiveResearch){const live=E("details","live-research");view.append(live);window.PoliticsLiveResearch.mount(live,{E,B,A,info,time,countries:ISO,countryName})}
+  view.append(countryBrief(),prioritizedTopicOverview(),politicalSignalBoard());
   view.append(headline("Nachrichtenstatistik","Unabhängig von der Prioritätensortierung · nur belegte RSS-Metadaten"));
   if(window.PoliticsCharts)view.append(window.PoliticsCharts.render(visibleNews().filter(a=>!a.stale),{mode:"news"}));
   view.append(newsCollectionHistory());
@@ -1165,6 +1169,7 @@ function parties(){
     actions.append(A("Nachrichten recherchieren ↗",searchUrl(window.PoliticsParties?window.PoliticsParties.query(party):party.official_name+" Partei"),"btn small"));
     actions.append(A("Offizielle Social-Kanäle suchen ↗",searchUrl(window.PoliticsParties?window.PoliticsParties.query(party,"social"):party.official_name+" offizielle Social-Kanäle"),"btn small"));
     actions.append(B("RSS-Titel prüfen",()=>{state.partyFocus=state.partyFocus===party.id?null:party.id;render()},"btn small"));
+    actions.append(B("Parteinamen live recherchieren",()=>{changeView("news");window.PoliticsLiveResearch?.prepare('"'+party.official_name.replace(/"/g,"")+'"',party.country)},"btn small"));
     details.append(actions);
     details.append(partyMediaResearch(party));
     details.append(E("p","party-meta","Social-Kanäle: nicht verifiziert · Quelle geprüft am "+party.source.accessed_on+" · Nächste Katalogprüfung: "+(party.review?.next_check_on||"offen")));
@@ -1331,7 +1336,7 @@ function settings(){
   left.append(B("News-Prioritäten einstellen",()=>{state.priorityOpen=true;changeView("news")},"btn outline"));
   left.append(B("Meine YouTube-Shortcuts",()=>{state.partySubtab="shortcuts";changeView("parties")},"btn outline"));
   left.append(B("Persönliche Quellenwerkzeuge",()=>{state.sourceToolsOpen=true;changeView("sources")},"btn outline"));
-  left.append(E("div","divider"));left.append(B("Alle lokalen Einstellungen löschen",()=>{try{localStorage.removeItem(storageKey)}catch{}state.persist=false;state.partyCountry="ALL";state.governmentCountry="ALL";state.partySearch="";state.worldSearch="";state.theme="dark";state.reduceMotion=false;window.PoliticsDesign?.applyTheme();state.disabledSources.clear();state.watch=[];state.countryWatch=[];state.country="ALL";state.search="";state.region="DE";state.land="";state.locationCity="";state.locationMethod="none";state.userSources=[];state.locale="de";state.sourceType="all";state.priorityMode="latest";state.priorityTopics=[];state.priorityKeywords=[];state.priorityCountry="ALL";state.priorityWeights={...window.PoliticsRanking.BASE};state.priorityOpen=false;state.youtubeShortcuts=window.PoliticsShortcuts.defaults();state.partySubtab="catalog";state.shortcutEditing=null;state.newsDensity="research";state.newsVisibleCount=null;state.newsPeriod="any";state.newsFeed="ALL";state.newsTopic="ALL";state.newsFreshness="all";state.newsFiltersOpen=false;state.setupComplete=false;state.setupDraft=null;state.setupStep=0;render()},"btn warn"));
+  left.append(E("div","divider"));left.append(B("Alle lokalen Einstellungen löschen",()=>{window.PoliticsLiveResearch?.clear();try{localStorage.removeItem(storageKey)}catch{}state.persist=false;state.partyCountry="ALL";state.governmentCountry="ALL";state.partySearch="";state.worldSearch="";state.theme="dark";state.reduceMotion=false;window.PoliticsDesign?.applyTheme();state.disabledSources.clear();state.watch=[];state.countryWatch=[];state.country="ALL";state.search="";state.region="DE";state.land="";state.locationCity="";state.locationMethod="none";state.userSources=[];state.locale="de";state.sourceType="all";state.priorityMode="latest";state.priorityTopics=[];state.priorityKeywords=[];state.priorityCountry="ALL";state.priorityWeights={...window.PoliticsRanking.BASE};state.priorityOpen=false;state.youtubeShortcuts=window.PoliticsShortcuts.defaults();state.partySubtab="catalog";state.shortcutEditing=null;state.newsDensity="research";state.newsVisibleCount=null;state.newsPeriod="any";state.newsFeed="ALL";state.newsTopic="ALL";state.newsFreshness="all";state.newsFiltersOpen=false;state.setupComplete=false;state.setupDraft=null;state.setupStep=0;render()},"btn warn"));
   append(right,E("h3","","Rechts- und Transparenzstatus"),info("v0.1.0-alpha ist ein Entwicklungsstand, keine rechtsverbindliche Zertifizierung. Vor öffentlichem Betrieb sind vollständiges Impressum, konkrete Datenschutzhinweise und die Rechteprüfung aller Quellen erforderlich."));
   const tags=E("div","pill-row");append(tags,badge("Keine KI-generierten News"),badge("Kein Tracking"),badge("Launch-Gate offen","warn"));right.append(tags);
   append(layout,left,right);view.append(layout);
@@ -1355,6 +1360,7 @@ function settings(){
   ]));
 }
 function render(){
+  if(state.view!=="news")window.PoliticsLiveResearch?.cancel();
   // Native details toggles are queued: capture before replacing old nodes.
   for(const [selector,key] of [[".dashboard-configuration","dashboardConfigureOpen"],[".news-filter-panel","newsFiltersOpen"],[".source-toolbox","sourceToolsOpen"]]){
     const old=view.querySelector(selector);if(old)state[key]=old.open;
@@ -1437,6 +1443,7 @@ async function boot(){
   changeView(state.view);
 }
 boot();
+
 
 
 

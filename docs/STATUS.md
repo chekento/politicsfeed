@@ -1,3 +1,11 @@
+# Current 0.1.25 candidate
+
+Explicit on-demand GDELT search, session-only results/cache, cancellation/rate-limit handling, party-to-live-search handoff, 48 new party-name records and four new publisher-linked RSS feeds are implemented. Local 17 JavaScript suites, 59 Python tests and deterministic Android packaging pass. Browser/Android CI and real provider availability remain pending. See [current scope](PROGRESS.md) and [live search](LIVE-SEARCH.md).
+
+Earlier entries below are historical.
+
+---
+
 # Current 0.1.24 released and verified
 
 Map controls, incremental reading, realistic global/DE illustrations and measured topic-classification performance improvements are delivered. Candidate and main checks, APK hashes, signing continuity and current gallery are verified. [Current progress](PROGRESS.md) · [Exact release proof](releases/v0.1.24-alpha.md) · [Measured performance](PERFORMANCE.md). Full worldwide data, complete ten-reference parity, physical Samsung and screenreader acceptance remain open.
@@ -372,3 +380,4 @@ See [YOUTUBE-SHORTCUTS.md](YOUTUBE-SHORTCUTS.md), [PRIORITY.md](PRIORITY.md), [M
 - [x] Four-width browser usability and throttled measurements; complete current visual suites.
 - [x] Android build and signing/update-continuity check.
 - [ ] Physical Samsung performance, screenreader acceptance and all remaining worldwide data tasks.
+

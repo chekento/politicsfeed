@@ -6,6 +6,8 @@ on:
     paths:
       - "index.html"
       - "app.js"
+      - "live-news*"
+      - "tests/live_search_ui.py"
       - "charts.js"
       - "parties.js"
       - "media.js"
@@ -49,6 +51,8 @@ on:
     paths:
       - "index.html"
       - "app.js"
+      - "live-news*"
+      - "tests/live_search_ui.py"
       - "charts.js"
       - "parties.js"
       - "media.js"
@@ -109,6 +113,9 @@ jobs:
       - name: Combined newsroom search on phone and desktop
         if: always()
         run: python tests/search_ui.py
+      - name: Explicit live search, session cache, provider limits and responsive layouts
+        if: always()
+        run: python tests/live_search_ui.py
       - name: Light-mode contrast and system theme behavior
         run: python tests/theme_ui.py
       - name: Upload focused dashboard and newsroom captures
@@ -190,6 +197,7 @@ jobs:
             git pull --rebase origin main
             git push origin HEAD:main
           fi
+
 
 
 

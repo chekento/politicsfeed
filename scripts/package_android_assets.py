@@ -7,7 +7,7 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-FILES = ("index.html", "styles.css", "design.css", "manifest.webmanifest")
+FILES = ("index.html", "styles.css", "design.css", "live-news.css", "manifest.webmanifest")
 DIRS = ("assets", "config", "data", "docs")
 REQUIRED = (
     "index.html",
@@ -15,6 +15,9 @@ REQUIRED = (
     "setup.js",
     "governments.js",
     "news-filter.js",
+    "live-news.js",
+    "live-news-ui.js",
+    "live-news.css",
     "elections.js",
     "election-ui.js",
     "data/elections/btw2025.json",
@@ -52,5 +55,6 @@ if __name__ == "__main__":
     parser.add_argument("--output", type=Path, default=ROOT / "android/src/main/assets/politicsfeed")
     args = parser.parse_args()
     package(args.output)
+
 
 

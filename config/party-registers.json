@@ -113,6 +113,61 @@
       "accessed_on": "2026-11-13",
       "status": "reference_verified",
       "intake": "manual_primary_source_name_review"
+    },
+    {
+      "country": "SE",
+      "authority": "Sveriges riksdag",
+      "title": "Parliamentary party names · source edition",
+      "url": "https://www.riksdagen.se/en/glossary/",
+      "record_type": "official_parliamentary_listing_not_general_legal_register",
+      "national_scope": "Eight party designations in the Riksdag glossary. Names and bilingual aliases only; not a complete legal register.",
+      "accessed_on": "2026-11-14",
+      "status": "reference_verified",
+      "intake": "manual_primary_source_name_review"
+    },
+    {
+      "country": "AT",
+      "authority": "Parlament Österreich",
+      "title": "Parliamentary party names · source edition",
+      "url": "https://www.parlament.gv.at/verstehen/glossare/einfach-verstehen",
+      "record_type": "official_parliamentary_listing_not_general_legal_register",
+      "national_scope": "Five party labels in the Nationalrat club glossary. Parliamentary groups are distinct from legal party entities; no legal status or seat counts imported.",
+      "accessed_on": "2026-11-14",
+      "status": "reference_verified",
+      "intake": "manual_primary_source_name_review"
+    },
+    {
+      "country": "DK",
+      "authority": "Folketinget",
+      "title": "Parliamentary party names · source edition",
+      "url": "https://www.ft.dk/da/partier/partier-i-folketinget",
+      "record_type": "official_parliamentary_listing_not_general_legal_register",
+      "national_scope": "Names in the Folketing party directory, including Greenlandic and Faroese parliamentary parties. Does not imply a complete Danish legal register or national eligibility.",
+      "accessed_on": "2026-11-14",
+      "status": "reference_verified",
+      "intake": "manual_primary_source_name_review"
+    },
+    {
+      "country": "NO",
+      "authority": "Stortinget",
+      "title": "Parliamentary party names · source edition",
+      "url": "https://stortinget.no/en/in-english/members-of-the-storting/",
+      "record_type": "official_parliamentary_listing_not_general_legal_register",
+      "national_scope": "English party labels from the Storting member directory for the 2025–2029 term. Names only; no current seat totals, offices or legal status imported.",
+      "accessed_on": "2026-11-14",
+      "status": "reference_verified",
+      "intake": "manual_primary_source_name_review"
+    },
+    {
+      "country": "CH",
+      "authority": "Schweizerische Bundeskanzlei",
+      "title": "Parliamentary party names · source edition",
+      "url": "https://www.efd.admin.ch/dam/de/sd-web/txwWkgSPXcpj/bund-kurz-erklaert-2026-de.pdf",
+      "record_type": "official_parliamentary_listing_not_general_legal_register",
+      "national_scope": "Ten names in Der Bund kurz erklärt 2026, printed pp. 26–27; editorial cutoff 2026-01-12. Historical source edition, not proof of current party status or a complete legal register.",
+      "accessed_on": "2026-11-14",
+      "status": "reference_verified",
+      "intake": "manual_primary_source_name_review"
     }
   ],
   "license_note": "Do not bulk scrape or redistribute document text without rights and terms review. Use metadata and official links with attribution."
