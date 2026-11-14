@@ -33,12 +33,16 @@ try:
             more = page.locator('.more-news button')
             more.scroll_into_view_if_needed()
             scroll_before = page.evaluate('scrollY')
+            page.evaluate('window.paginationScrollStart=scrollY')
             more.click()
             assert page.locator('.news-main .item').count() > count
             assert page.evaluate("document.querySelector('.news-main .item')===window.firstNewsCard")
             assert page.evaluate("document.querySelector('.newsroom-grid')===window.firstNewsMap")
             assert page.locator('.continuity-probe').evaluate('(d)=>d.open')
-            assert abs(page.evaluate('scrollY')-scroll_before) < 80
+            scroll_after=page.evaluate('scrollY')
+            if abs(scroll_after-scroll_before)>=80:
+                page.screenshot(path=str(OUT/f'failure-usability-{width}-scroll.png'))
+            assert abs(scroll_after-scroll_before) < 80, {'width':width,'before':scroll_before,'after':scroll_after}
             assert page.locator('.more-news [role=status]').inner_text()
             assert page.evaluate("document.activeElement===document.querySelectorAll('.news-main .item')["+str(count)+"].querySelector('h3 a')")
             # A changed country must invalidate per-render memoization.

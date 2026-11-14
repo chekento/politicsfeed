@@ -811,6 +811,7 @@ function newsroom(){
   else for(const item of items.slice(0,displayed))list.append(articleItem(item.article,item));
   view.append(list);
   const more=E("div","more-news"),count=info(""),announcement=E("span","sr-only"),moreButton=B("",()=>{
+    const readingY=window.scrollY;
     const start=list.querySelectorAll(".item").length;
     const end=Math.min(start+pageSize,items.length),fragment=document.createDocumentFragment();
     for(const item of items.slice(start,end))fragment.append(articleItem(item.article,item));
@@ -818,6 +819,7 @@ function newsroom(){
     updateMore(end);announcement.textContent=(end-start)+" weitere Meldungen geladen. "+end+" von "+items.length+" angezeigt.";
     // Move focus to the first added headline, preserving the existing list and open details.
     list.querySelectorAll(".item")[start]?.querySelector("h3 a")?.focus({preventScroll:true});
+    window.scrollTo({top:readingY,behavior:"instant"});
   },"btn outline");
   announcement.setAttribute("role","status");announcement.setAttribute("aria-live","polite");
   function updateMore(n){count.textContent=n+" von "+items.length+" passenden RSS-Titeln angezeigt · Darstellungsdichte: "+state.newsDensity+".";moreButton.textContent="Weitere "+Math.min(pageSize,items.length-n)+" Meldungen anzeigen";moreButton.hidden=n>=items.length;}
