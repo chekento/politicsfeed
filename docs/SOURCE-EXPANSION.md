@@ -1,6 +1,6 @@
 # Quellen-Ausbau 0.1.23
 
-Geprüfter Abruf: 2026-11-14T01:29:25.130739Z. Nationale Zuordnung meint den Quellenbereich, nicht den Ereignisort. International ausgerichtete Feeds zählen nicht als nationale Abdeckung.
+Geprüfter Abruf: 2026-11-14T01:38:32.572343Z. Nationale Zuordnung meint den Quellenbereich, nicht den Ereignisort. International ausgerichtete Feeds zählen nicht als nationale Abdeckung.
 
 | Land | Quelle | Feed / Nachweis | Abgerufene Titel |
 | --- | --- | --- | ---: |
@@ -14,7 +14,7 @@ Geprüfter Abruf: 2026-11-14T01:29:25.130739Z. Nationale Zuordnung meint den Que
 | ES | Spanien · La Moncloa Ministerrat | [Feed](https://www.lamoncloa.gob.es/Paginas/rss.aspx?tipo=15) · [Herausgeber](https://www.lamoncloa.gob.es/Paginas/varios/rss.aspx) | 4 |
 | IE | Irland · Oireachtas Pressemitteilungen | [Feed](https://www.oireachtas.ie/en/rss/press-releases.xml) · [Herausgeber](https://www.oireachtas.ie/en/press-centre/press-releases/) | 30 |
 
-Alle neun neuen Feeds lieferten gültige RSS-/Atom-Metadaten mit sicheren Original-Links. Importiert werden maximal 35 Titel je Feed. Insgesamt: 61 Quellen im Katalog, 45 aktiviert, 9 nationale Quellländer. Der geprüfte vollständige Lauf: 44/45 Abrufe erfolgreich, 1.062 frische und 30 ausdrücklich veraltete Titel. Der fehlerhafte vorhandene UN-Feed liefert weiter nur seinen markierten Cache. Diese Werte beschreiben diesen Abruf, keine dauerhafte Erreichbarkeitsgarantie.
+Alle neun neuen Feeds lieferten gültige RSS-/Atom-Metadaten mit sicheren Original-Links. Importiert werden maximal 35 Titel je Feed. Insgesamt: 61 Quellen im Katalog, 45 aktiviert, 9 nationale Quellländer. Der geprüfte vollständige Lauf: 45/45 Abrufe erfolgreich, 1.092 frisch abgerufene und keine veralteten Titel. Beim vorangegangenen Lauf waren 44/45 erfolgreich; der UN-Feed erholte sich beim erneuten Abruf. Diese Werte beschreiben diesen Abruf, keine dauerhafte Erreichbarkeitsgarantie.
 
 Gegenüber 0.1.22: 52 → 61 Katalogeinträge, 36 → 45 aktivierte Feeds, 1 → 9 nationale Quellländer (9/195 = 4,6 %). Regierungsverzeichnis (42 Staaten) und Parteienkatalog (134 Namen in 7 Staaten) werden davon getrennt gezählt.
 

@@ -42,7 +42,7 @@ try:
     assert page.locator('#view').get_attribute('data-page')==route
     if route=='news':
      assert page.locator('.newsroom-feed-status').count()==1
-     assert page.locator('.news-main .articles .item').first.bounding_box()['y']<1000,'Headlines must precede long analysis blocks'
+     assert page.locator('.news-main .articles .item').first.bounding_box()['y']<(650 if device=='phone' else 1000),'Headlines must be visible before long analysis blocks'
      assert page.locator('.news-origin-art img').first.evaluate('(e)=>e.complete && e.naturalWidth>0')
      assert page.locator('.news-main .articles .item').first.locator('.meta').inner_text()
     if route=='dashboard' and width>=380:

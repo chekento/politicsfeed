@@ -44,7 +44,7 @@ Berechnung: Summe Gewicht × Umsetzungsstand / 100 = 47.29 %. [Maschinenlesbare 
 | Bundestagswahl 2025: Bund/Länder/Wahlkreise | 316/316 | **100 % dieses Imports** |
 | Deutsche Länder im manuellen Register | 16/16 | **100 % dieser Auswahlebene** |
 
-Die neun neuen Feeds kamen beim vollständigen Abruf alle durch. Insgesamt 44/45 Abrufe erfolgreich; 1.062 frisch abgerufene Titel und 30 als veraltet markierte Cache-Titel. Zeitpunkt und Quellenbelege: [SOURCE-EXPANSION.md](SOURCE-EXPANSION.md). Das sind Snapshotwerte, keine dauerhafte Verfügbarkeitsgarantie. Die Quellenländer sind keine Ereignisorte.
+Die neun neuen Feeds kamen beim vollständigen Abruf alle durch. Beim letzten erneuten Abruf: 45/45 erfolgreich; 1.092 frisch abgerufene Titel und kein veralteter Cache. Ein vorheriger Lauf erreichte 44/45. Zeitpunkt und Quellenbelege: [SOURCE-EXPANSION.md](SOURCE-EXPANSION.md). Das sind Snapshotwerte, keine dauerhafte Verfügbarkeitsgarantie. Die Quellenländer sind keine Ereignisorte.
 
 ## Abgeschlossene Teilpakete und Abnahme
 

@@ -2093,6 +2093,7 @@
     },
     "2026-11-14": {
       "article_ids": [
+        "b917d765bb2f44ebb1d2937e",
         "b3024ca83c1d71d1bd6d27de",
         "e3752b6e9ce9a77da1e6725a",
         "426806a06a50e9762b60d012",
@@ -2133,7 +2134,6 @@
         "60db7789601492cf53bc70ad",
         "df3105df427e4b3359501ec5",
         "4e172e791c171f7ec306e9ad",
-        "aa2b895df773c838196362bc",
         "2fdd6b16724cf18cf9c31d6d",
         "8c06050c6bf2911931322f37",
         "2fc91cc95e1a7ee174233fde",
@@ -2383,7 +2383,7 @@
         "13b32761ea756808fbfeb3d8",
         "b44be0e4979c2d4c11175c27"
       ],
-      "collector_runs": 2,
+      "collector_runs": 3,
       "media_titles": 10,
       "new_titles_by_country": {
         "BR": 10,
@@ -2411,7 +2411,7 @@
       },
       "new_titles_by_topic": {
         "climate": 7,
-        "economy": 24,
+        "economy": 23,
         "employment_ai": 2,
         "parliament": 3
       },
@@ -2423,9 +2423,9 @@
   "dedup_window_days": 180,
   "first_observed_date": "2026-11-10",
   "last_run_new_titles": 289,
-  "last_run_stale_skipped": 30,
+  "last_run_stale_skipped": 0,
   "notice": "Counts distinct new RSS URL hashes FIRST OBSERVED BY THIS COLLECTOR on each UTC date, not real-world event dates, election results, topic popularity, readers or total news output. Reappearing links after dedup window may be re-counted. Older days have aggregates but no individual URL hashes. Incomplete global RSS coverage.",
   "observed_unique_title_count_in_retained_period": 2179,
   "schema": 1,
-  "updated_at": "2026-11-14T01:29:25.130739Z"
+  "updated_at": "2026-11-14T01:38:32.572343Z"
 }

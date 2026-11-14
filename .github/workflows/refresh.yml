@@ -4,6 +4,7 @@ on:
   schedule:
     - cron: "7,37 * * * *"
   push:
+    branches: [main]
     paths:
       - "scripts/**"
       - "tests/**"
@@ -50,3 +51,4 @@ jobs:
           done
           echo "Could not push refreshed feed snapshot after 3 attempts" >&2
           exit 1
+

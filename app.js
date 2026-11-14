@@ -598,7 +598,10 @@ function dashboard(){
     ["Parteien",partyRegistry.parties.length,"Quellenbelegte Namenskandidaten","parties"],
     ["Wahlarchiv",electionRegistry.valid?1:0,electionRegistry.valid?"Amtliche Wahl · 316 Gebiete":"Kein Ergebnisimport geladen","elections"]];
   for(const [label,value,detail,dest] of rows){const c=B("",()=>changeView(dest),"dash-card");c.setAttribute("aria-label",label+" öffnen");
-    append(c,E("span","dash-card-icon",{news:"▤",governments:"♜",parties:"♧",elections:"☑"}[dest]),E("span","dash-card-label",label),E("strong","dash-card-value",value.toLocaleString("de-DE")),E("span","dash-card-detail",detail));cards.append(c)}
+    c.title=label+" · "+detail;
+    const shortLabel={news:"Newsquellen",governments:"Reg.-Quellen",parties:"Parteien",elections:"Wahlarchiv"}[dest];
+    const shortDetail={news:"Aktivierte RSS-Feeds",governments:"Belegte Institutionen",parties:"Erfasste Namen",elections:electionRegistry.valid?"316 Gebiete · BTW 2025":"Kein Import"}[dest];
+    append(c,E("span","dash-card-icon",{news:"▤",governments:"♜",parties:"♧",elections:"☑"}[dest]),E("span","dash-card-label",shortLabel),E("strong","dash-card-value",value.toLocaleString("de-DE")),E("span","dash-card-detail",shortDetail));cards.append(c)}
   view.append(cards);
   const grid=E("div","overview-grid"),map=E("section","panel overview-map"),host=E("div","geo-host");
   map.append(headline("Politische Lage weltweit"),host,B("Karte öffnen",()=>changeView("world"),"btn outline"));grid.append(map);
@@ -612,7 +615,10 @@ function dashboard(){
   if(latest){append(chronicle,badge(countryName(latest.country_iso2)),E("h3","",latest.original_title),info(latest.scope_note),info(latest.effective_on),A("Originalquelle öffnen ↗",latest.source_url,"btn outline"))}
   else chronicle.append(info("Keine amtlich belegten Mitteilungen geladen."));
   chronicle.append(B("Alle Mitteilungen",()=>changeView("chronicle"),"btn outline"));grid.append(chronicle);view.append(grid);
-  window.PoliticsMaps.mount(host,{mode:"world",codes:ISO,selected:state.country,onSelect:code=>{state.country=code;persist();changeView("news")}});
+  window.PoliticsMaps.mount(host,{mode:"world",codes:ISO,selected:state.country,onSelect:code=>{state.country=code;persist();changeView("news")}}).then(()=>{
+    const footer=host.querySelector('.geo-footer');if(!footer)return;
+    const details=E('details','map-source-details');details.append(E('summary','','Kartenquelle & Grenzen'));footer.before(details);details.append(footer);
+  });
   if(electionRegistry.valid&&(state.country==="ALL"||state.country==="DE"))view.append(electionPreview());
   const quick=E("div","quick-filters");quick.append(E("strong","","Schnellfilter"));for(const [code,label] of [["ALL","Alle"],["DE","🇩🇪 Deutschland"],["FR","🇫🇷 Frankreich"],["US","🇺🇸 USA"]])quick.append(B(label,()=>{state.country=code;persist();render()},"pill"+(state.country===code?" selected":"")));view.append(quick);
   const configuration=E("details","dashboard-configuration");configuration.open=Boolean(state.dashboardConfigureOpen);configuration.addEventListener("toggle",()=>{if(configuration.isConnected)state.dashboardConfigureOpen=configuration.open});configuration.append(E("summary","","Standort & Dashboard einrichten"),locationPanel());
