@@ -47,7 +47,7 @@ try:
             assert page.locator("link[rel='icon']").count()==1
             filter_panel=page.locator(".news-filter-panel")
             assert filter_panel.count()==1,"Advanced metadata filters absent"
-            filter_panel.locator("summary").click()
+            filter_panel.locator(":scope > summary").click()
             page.locator('select[aria-label="Zeitraum nach Veröffentlichungsdatum"]').select_option("7d")
             assert page.locator('select[aria-label="Zeitraum nach Veröffentlichungsdatum"]').input_value()=="7d"
             page.locator('select[aria-label="Quellen-Feed"]').select_option("bt-topics")
@@ -290,5 +290,6 @@ try:
 finally:
     process.terminate()
     process.wait(timeout=5)
+
 
 
