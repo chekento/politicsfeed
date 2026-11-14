@@ -1,6 +1,6 @@
 {
   "version": "0.1.25-alpha",
-  "status": "candidate_validation_pending",
+  "status": "released_and_verified",
   "method": "Weighted engineering estimates for the full requested scope; not test coverage, data completeness or measured work hours.",
   "weighted_estimate": 49.38,
   "design_reference_estimate": 78,
@@ -92,10 +92,33 @@
     "javascript_suites": 17,
     "python_tests": 63,
     "local_unit_and_packaging_passed": true,
-    "browser_ci": "pending",
-    "android_build": "pending",
-    "gdelt_live_probe": "local request failed with HTTP 503; provider availability not verified",
-    "physical_samsung_acceptance": false
+    "browser_ci": "candidate and main passed",
+    "android_build": "final main APK published and independently hash-verified",
+    "gdelt_live_probe": "HTTP 429 followed by a non-article-list response; live provider availability not confirmed",
+    "physical_samsung_acceptance": false,
+    "candidate_acceptance_commit": "2a146e489ef5b900d130dd31ef334a9d898ea6ab",
+    "candidate_application_run": 43633408865,
+    "candidate_browser_run": 43633408895,
+    "candidate_android_run": 43633408908,
+    "new_active_feed_probe": "Four new feeds successful: 20+20+35+20 metadata records",
+    "research_probe_run": 43633017898,
+    "main_application_run": 43633938650,
+    "main_visual_run": 43633938603,
+    "main_android_run": 43633938593,
+    "all_passed": true,
+    "published_release_files_verified": 5,
+    "embedded_asset_hashes_verified": 91,
+    "signing_continuity_verified": true
   },
-  "previous_release": "0.1.24-alpha"
+  "previous_release": "0.1.24-alpha",
+  "release_source_commit": "788d2adfe7d7c736924c2e8a076867b8a180feb4",
+  "release_apk_sha256": "6cdf289a26b6f7c56aeeb1d19844a4490956c616e0109a19e90ac9736cb66dff",
+  "release_snapshot": {
+    "checked_at": "2026-11-14T19:47:41.851827Z",
+    "articles": 1192,
+    "fresh_fetch_titles": 1108,
+    "stale_cache_titles": 84,
+    "successful_feeds": 45,
+    "failed_feeds": 4
+  }
 }

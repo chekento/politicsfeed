@@ -1,83 +1,53 @@
-# PoliticsFeed · Stand 0.1.25 candidate
+# PoliticsFeed · Stand 0.1.25
 
-**Implementiert, noch in Browser-/APK-Prüfung. Geschätzter Gesamtumfang: 49,4 % (vorher 48,3 %); Gestaltungsnähe weiterhin 78 %.** Dies sind Planungsschätzungen, keine Messung vollständiger Länderabdeckung. Die vorigen Messungen unten beziehen sich weiterhin auf 0.1.24.
+**0.1.25 veröffentlicht und verifiziert.** [Auslieferungsnachweis](releases/v0.1.25-alpha.md) · [Live-Recherche](LIVE-SEARCH.md) · [Offene Aufgaben](STATUS.md).
 
-| Bereich | Vorher | Aktueller Codebestand |
-| --- | ---: | ---: |
-| Parteien-Namenskandidaten | 134 / 7 Länder | 182 / 12 Länder |
-| RSS-Katalog / aktiviert | 61 / 45 | 66 / 49 |
-| Nationale Quellenländer | 9 / 195 | 11 / 195 |
-| Freie Suchbegriffe | Lokaler Snapshotfilter | Zusätzlich freiwillige GDELT-Live-Recherche |
-| Lokale Prüfungen | 16 JS-Suiten / 59 Python-Tests | 17 JS-Suiten / 63 Python-Tests bestanden |
-| Neue Browser-/APK-Abnahme | – | ausstehend |
+**Geschätzter Gesamtumfang: 49,4 % (vorher 48,3 %). Gestaltungsnähe zu den zehn Vorlagen: weiterhin geschätzt 78 %.** Dies sind gewichtete Planungsschätzungen zur gesamten Produktvision, keine Messung vollständiger Weltdaten oder Testabdeckung.
 
-Neu: SE, DK, NO, AT, CH als belegte Parteiennamenquellen. Schweiz: datierte Publikationsfassung mit Redaktionsschluss 12.01.2026; keine aktuelle Rechtsstatuszusage. Die weltweite Parteienzahl bleibt unbekannt.
-
-[Live-Recherche mit Funktionsgrenzen](LIVE-SEARCH.md) · [Aktuelle maschinenlesbare Planung](PROGRESS.json). Die Schätzung erhöht Nachrichten/Quellen auf 44 % und Parteien/Regierungen auf 38 %; andere Zielschätzungen bleiben unverändert. Summe Gewicht × Stand / 100 = 49,38 %.
-
----
-
-## Historischer Auslieferungsstand 0.1.24
-
-# PoliticsFeed · Stand 0.1.24
-
-**0.1.24 veröffentlicht und verifiziert.** [Auslieferungsnachweis](releases/v0.1.24-alpha.md) · [Leistungsmessung](PERFORMANCE.md) · [To-dos](STATUS.md).
-
-**Gesamtumfang: geschätzt 48,3 % (vorher 47,3 %). Gestaltungsnähe zu den zehn Vorlagen: geschätzt 78 % (vorher 73 %).** Diese Werte sind Planungsschätzungen; sie messen weder vollständige Weltdaten noch Arbeitsstunden oder Testabdeckung.
-
-## Gewichteter Umfang
-
-| Ziel | Gewicht | Stand, geschätzt | Vorhanden / verbleibend |
+| Ziel | Gewicht | Geschätzt | Vorhanden / verbleibend |
 | --- | ---: | ---: | --- |
-| Nachrichten und weltweite Quellen | 20 % | **40 %** | 61 Katalogeinträge / 45 aktiviert, nationale Feeds in 9 Staaten. Weltweite Vollständigkeit und eigene RSS-Abos fehlen. |
-| Interaktive Karten | 15 % | **55 %** | Welt-/Bundesländerkarten mit Zoom, explizitem Verschieben und Tastatursteuerung; präzise Kreis-/Gemeindelayer fehlen. |
-| Deutschland bis zur Kommune | 12 % | **15 %** | Alle 16 Länder auswählbar; ein Kreis und eine Gemeinde im Pilotregister. Kein flächendeckendes kommunales Register. |
-| Weltweites Wahlzentrum | 12 % | **35 %** | Eine amtliche Wahl mit 316 Gebieten, beiden Stimmenarten und Vergleichen. Weitere Länder, Wahlen, Kalender, Sitze und Live-Ergebnisse fehlen. |
-| Parteien und Regierungsverzeichnisse | 10 % | **35 %** | Suchbare Quellen-/Namensregister. Weltweite aktuelle Parteienstatus und vollständige Kabinette fehlen. |
-| Responsive App und Bedienung | 8 % | **88 %** | Realistischere globale/DE-Illustrationen, größere Such-/Profilflächen und Nachladen ohne Neuaufbau; Endgerätetest und vollständiger Zugänglichkeitsaudit offen. |
-| Diagramme und Datenauswertung | 6 % | **88 %** | Reale RSS-/Wahlwerte, Quellenhistorie und neue Landesvergleiche; weitere politische Zeitreihen fehlen. |
-| Betrieb und Quellenfreigaben | 8 % | **25 %** | Technische Datenschutzgrundlage vorhanden; Produktionsbetrieb und vollständige betreiber-/quellenbezogene Freigaben fehlen. |
-| Qualitätssicherung | 4 % | **87 %** | Zusätzliche Vier-Breiten-Bedienprüfung, gedrosselte Browsermessungen und Klassifikationsvergleich; Hardware-/Screenreader-/vollständige Performanceabnahme offen. |
-| Versionierung und Veröffentlichung | 2 % | **97 %** | Nachvollziehbare Commits, Releases, Signaturkontinuität und Prüfsummen. Dauerhafte Produktionssignierung offen. |
-| Einstellungen und persönlicher Fokus | 3 % | **93 %** | Freiwilliger Standort, Themen, Quellenmanager, Import/Export, Darstellung. Eigene RSS-Abos bleiben Ausbauziel. |
+| Nachrichten und weltweite Quellen | 20 % | 44 % | 66 Katalogeinträge / 49 aktiviert in 11 nationalen Quellenländern; freiwillige GDELT-Live-Recherche implementiert. Echte aktuelle Erreichbarkeit und vollständige Weltdaten bleiben separat zu prüfen. |
+| Interaktive Karten | 15 % | 55 % | Welt-/Bundesländerkarten mit Zoom, explizitem Verschieben und Tastatursteuerung; präzise Kreis-/Gemeindelayer fehlen. |
+| Deutschland bis zur Kommune | 12 % | 15 % | Alle 16 Länder auswählbar; ein Kreis und eine Gemeinde im Pilotregister. Kein flächendeckendes kommunales Register. |
+| Weltweites Wahlzentrum | 12 % | 35 % | Eine amtliche Wahl mit 316 Gebieten, beiden Stimmenarten und Vergleichen. Weitere Länder, Wahlen, Kalender, Sitze und Live-Ergebnisse fehlen. |
+| Parteien und Regierungsverzeichnisse | 10 % | 38 % | 182 belegte Namenskandidaten in 12 Staaten; Rechtsstatus und vollständige Kabinette bleiben offen. |
+| Responsive App und Bedienung | 8 % | 88 % | Realistischere globale/DE-Illustrationen, größere Such-/Profilflächen und Nachladen ohne Neuaufbau; Endgerätetest und vollständiger Zugänglichkeitsaudit offen. |
+| Diagramme und Datenauswertung | 6 % | 88 % | Reale RSS-/Wahlwerte, Quellenhistorie und neue Landesvergleiche; weitere politische Zeitreihen fehlen. |
+| Betrieb und Quellenfreigaben | 8 % | 25 % | Technische Datenschutzgrundlage vorhanden; Produktionsbetrieb und vollständige betreiber-/quellenbezogene Freigaben fehlen. |
+| Qualitätssicherung | 4 % | 87 % | Zusätzliche Vier-Breiten-Bedienprüfung, gedrosselte Browsermessungen und Klassifikationsvergleich; Hardware-/Screenreader-/vollständige Performanceabnahme offen. |
+| Versionierung und Veröffentlichung | 2 % | 97 % | Nachvollziehbare Commits, Releases, Signaturkontinuität und Prüfsummen. Dauerhafte Produktionssignierung offen. |
+| Einstellungen und persönlicher Fokus | 3 % | 93 % | Freiwilliger Standort, Themen, Quellenmanager, Import/Export, Darstellung. Eigene RSS-Abos bleiben Ausbauziel. |
 
-Summe Gewicht × Stand / 100 = **48,28 %**. [Maschinenlesbarer Stand](PROGRESS.json).
+Summe Gewicht × Stand / 100 = **49,38 %**. [Maschinenlesbare Planung und Nachweise](PROGRESS.json).
 
-## In diesem Ausbau abgeschlossen
+## In diesem Ausbau geliefert
 
-- [x] Lokale, komprimierte KI-Architekturillustrationen für globalen und deutschen Fokus; andere vorhandene Länderillustrationen bleiben SVG.
-- [x] Kartenzoom 100–800 %, Zurücksetzen, Tastatur und ausdrücklich aktivierbares Verschieben.
-- [x] Weitere Meldungen werden angehängt; bisherige Knoten, offene Details, Leseposition und Fokusführung sind geprüft.
-- [x] Scrollsprung im ersten Bedienlauf gefunden und behoben.
-- [x] Quellenindex und gefilterte Meldungen pro Renderdurchlauf wiederverwendet.
-- [x] Themenregeln einmal normalisiert; Ergebnisse pro Meldung und Titel zwischengespeichert. Geänderte Titel werden neu klassifiziert und zurückgegebene Arrays sind unabhängig.
-- [x] Größere mobile Such-/Profilflächen und natürlich hohe Dashboard-Karten.
-- [x] 16 JavaScript-Suiten, 59 Python-Prüfungen und identische Themenklassifikation aller 1.097 Snapshot-Schlagzeilen.
-- [x] Vier-Breiten-Bedienprüfung bei 4× CPU-Drosselung; bestehende Ansichts-, Themen-/Kontrast-, Wahl-/Atlas- und Smoke-Prüfungen.
-- [x] Android-Build, Signaturkontinuität seit 0.1.18 und veröffentlichte APK anhand von fünf Release-Dateien und 85 eingebetteten Datei-Hashes verifiziert.
-- [x] 30 aktuelle echte Galerieaufnahmen.
+- Freiwillige GDELT-Live-Recherche mit eigenen Suchbegriffen, Landbezug im Suchtext, 24h/7d/30d, Abbruch, kurzem Sitzungscache und acht nur im Arbeitsspeicher geführten Anfragen.
+- Direkte Übernahme aus lokaler Suche und belegten Parteinamen. Externe Google-News-Suche als ausdrücklich beschriftete Alternative. Keine Live-Treffer in RSS-/Wahlstatistiken.
+- Begrenzte Antworten, sichere Links, Quellen-/Erfassungszeiten, Timeout und Rate-Limit-Behandlung. Keine automatische Anfrage beim Start, Schreiben oder Auswählen.
+- Große RSS/Atom/RDF-Archive werden in begrenzten Blöcken gelesen; nach 35 gültigen Metadaten stoppt der Abruf. Host- und Größenbeschränkungen bleiben erhalten.
+- Vier aktive, amtlich verlinkte Feeds: Schweden ×2, Norwegen und Finnland. Der übergroße dänische Audiofeed bleibt als deaktivierter Recherchekandidat erfasst.
+- 48 weitere belegte Parteiennamen aus SE/DK/NO/AT/CH; insgesamt 182 Kandidaten in zwölf Staaten. Keine verifizierten Rechtsstatus oder vollständigen nationalen Parteienregister. Schweizer Quelle: datierte Ausgabe mit Redaktionsschluss 12.01.2026.
+- APK-Build mit neuem Quellenabruf; Versionsangabe im Auslieferungsmanifest stammt aus der Android-Konfiguration.
 
-## Gemessene Leistung
-
-Der synchrone Aufbau des Newsrooms im Vier-Breiten-Chromium-Test sank von **16,98–17,15 s auf 1,15–1,73 s bei 4× CPU-Drosselung**. Das sind Messungen einer bestimmten Browser-/Runner-Konfiguration, keine Samsung-, FPS- oder allgemeinen Startzeitgarantien. [Messwerte und Grenzen](PERFORMANCE.md).
-
-## Gezählt: Datenabdeckung
+## Gezählt: Datenbestand
 
 | Bestand | Erfasst |
 | --- | ---: |
-| Staaten im Auswahlkatalog | 195/195 |
-| Nationale aktivierte RSS-Quellländer | 9/195 · 4,6 % |
-| Katalogquellen / aktiviert | 61 / 45 |
-| Regierungsquellenstaaten | 42/195 |
-| Parteien-Namenskandidaten | 134 in 7 Staaten |
+| Staaten im Auswahlkatalog | 195 / 195 |
+| RSS-Katalog / aktiviert | 66 / 49 |
+| Nationale aktivierte Quellenländer | 11 / 195 |
+| Regierungsquellenstaaten | 42 / 195 |
+| Parteien-Namenskandidaten | 182 in 12 Staaten |
 | Amtliche Wahlimporte | 1 in 1 Staat |
-| Bundestagswahl 2025: Bund/Länder/Wahlkreise | 316/316 dieses Imports |
-| Deutsche Länder im manuellen Register | 16/16 |
-| Amtliche Mitteilungen | 7 Einzelbelege |
+| Bundestagswahl 2025: Bund/Länder/Wahlkreise | 316 / 316 dieses Imports |
 
-Es wurden in 0.1.24 keine weiteren Länderbestände ergänzt. Der ausgelieferte Offline-Snapshot enthält 1.097 Schlagzeilen; sein Prüfzeitpunkt ist 14.11.2026, 10:11 UTC. Darin sind 43 von 45 aktivierten Feeds erfolgreich, zwei fehlgeschlagen. Das ist ein technischer Snapshot und keine dauerhafte Verfügbarkeitsgarantie; Quellenländer sind keine Ereignisorte.
+Der ausgelieferte Snapshot wurde am **14.11.2026 um 20:47 MEZ** geprüft: **1.192 Schlagzeilen**, davon 1.108 aus erfolgreichen Abrufen und 84 ausdrücklich ältere Cache-Titel. 45 von 49 aktivierten Feeds waren erfolgreich; vier fehlgeschlagen. Alle vier neu aktivierten Feeds lieferten zusammen 95 Metadatensätze. Quellenländer sind Herkunftsangaben der Herausgeber, keine bestätigten Ereignisorte.
 
-## Offen
+## Prüfungen und Grenzen
 
-Weltweite aktuelle Parteien-/Kabinettbestände, weitere amtliche Wahlen/Kalender, Live-Auszählung, Gemeinde-/Wahlkreisgrenzen und OSM, flächendeckende Kommunaldaten, eigene RSS-Abos, vollständige Übersetzung, Produktionssignierung und physische Samsung-/Screenreader-Abnahme. Volle Übereinstimmung mit allen zehn Vorlagen ist ebenfalls noch nicht erreicht.
+17 JavaScript-Suiten, 63 Python-Tests, deterministische Paketierung, vollständige Browser-/Bedien-/Kontrast-/Wahl-/Atlas-Prüfungen sowie Android-Build und Signaturkontinuität bestanden. Die zusätzliche Live-Bedienprüfung umfasst 360/390/834/1440 Pixel mit kontrollierten Providerantworten. Alle fünf Release-Dateien und 91 eingebetteten Datei-Hashes wurden unabhängig abgeglichen. 30 aktuelle echte Galerieaufnahmen sind veröffentlicht.
 
+**GDELT-Verfügbarkeit bleibt eingeschränkt:** Echte Prüfungen erhielten Rate-Limit- bzw. ungültige Listen-Antworten. Erfolgreiche kontrollierte Browserprüfungen sind kein Verfügbarkeitsnachweis des externen Dienstes. Die externe Nachrichtensuche bleibt nutzbar.
+
+Offen bleiben vollständige aktuelle Parteien-/Kabinettbestände für alle 195 Staaten, weitere amtliche Wahlen/Kalender, Live-Auszählung, kommunale Grenzen/OSM, flächendeckende Kommunaldaten, eigene RSS-Abos, vollständige Übersetzung, Produktionssignierung sowie physische Samsung-/Screenreader-Abnahme.

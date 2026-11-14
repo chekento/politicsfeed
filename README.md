@@ -1,16 +1,10 @@
-# PoliticsFeed · 0.1.25 candidate
-
-Freiwillige **Live-Recherche zu eigenen Suchbegriffen** mit GDELT, Sitzungscache, Abbruch und Zeitangaben. **182 belegte Parteien-Namenskandidaten in zwölf Ländern**, 66 katalogisierte / 49 aktivierte RSS-Feeds. [Funktionsweise und Grenzen](docs/LIVE-SEARCH.md) · [Aktueller Fortschritt](docs/PROGRESS.md). Browserprüfung und APK-Build für 0.1.25 laufen noch; unten ist der zuletzt verifizierte Download von 0.1.24 erhalten.
-
----
-
 # PoliticsFeed — Global Political Intelligence
 
-**0.1.24 Alpha · bessere Bildwirkung und deutlich schnellere Nachrichtenansicht.** Neue komprimierte Architekturillustrationen, Kartenzoom und aktivierbares Verschieben, größere mobile Such-/Profilflächen und Nachladen mit erhaltener Leseposition. Wiederholte Themenberechnung stark reduziert; alle 1.097 Schlagzeilen liefern identische Themenzuordnungen. [Messung](docs/PERFORMANCE.md). Weltweite vollständige Daten und Samsung-Abnahme bleiben offen.
+**0.1.25 Alpha · Live-Recherche, mehr belegte Parteien und frische APK-Snapshots.** Freiwillige Suche mit GDELT, Sitzungscache, Abbruch und externer News-Alternative; 182 belegte Parteien-Namenskandidaten in zwölf Ländern, vier weitere aktive amtliche Feeds und begrenztes RSS-Streaming. [Funktionsweise und Grenzen](docs/LIVE-SEARCH.md) · [Prüfnachweis](docs/releases/v0.1.25-alpha.md). Vollständige Weltdaten und physische Samsung-Abnahme bleiben offen.
 
-[**Download Android APK 0.1.24 Alpha**](https://github.com/chekento/politicsfeed/releases/download/v0.1.24-alpha/PoliticsFeed-0.1.24-alpha-debug.apk) · [Release and checksums](https://github.com/chekento/politicsfeed/releases/tag/v0.1.24-alpha) · [Target progress](docs/PROGRESS.md)
+[**Download Android APK 0.1.25 Alpha**](https://github.com/chekento/politicsfeed/releases/download/v0.1.25-alpha/PoliticsFeed-0.1.25-alpha-debug.apk) · [Release and checksums](https://github.com/chekento/politicsfeed/releases/tag/v0.1.25-alpha) · [Target progress](docs/PROGRESS.md)
 
-[Quellen-Ausbau und Nachweise](docs/SOURCE-EXPANSION.md) · [Prüfnachweis 0.1.24](docs/releases/v0.1.24-alpha.md) · [Amtliches Wahlarchiv 2025](docs/ELECTION-ARCHIVE.md) · [Historische Nachrichten-Zeitreihe](docs/NEWS-HISTORY.md) · [Meine YouTube-Shortcuts](docs/YOUTUBE-SHORTCUTS.md) · [News-Prioritäten](docs/PRIORITY.md) · [Quellenzuverlässigkeit](docs/RELIABILITY.md) · [YouTube-/Wikipedia-Quellen](docs/MEDIA.md) · [Globaler Parteienkatalog](docs/PARTIES.md) · [195-Länder-Erfassungsstand](docs/PARTY-COVERAGE.md) · [Nachrichten-Geografie & Quellengruppen](docs/SIGNALS.md) · [Erklärbare News-/Wahlanalytik](docs/ANALYTICS.md) · [Fortschritt & TODO mit Prozenten](docs/STATUS.md) · [Versions-Changelog](CHANGELOG.md) · [Vollständiges Commit-Protokoll](docs/COMMIT-LOG.md) · [Offene Karten-/Geodatenlizenzen](docs/MAPS.md) · [Rechtliche Freigabeliste](docs/COMPLIANCE.md) · [Roadmap](docs/ROADMAP.md)
+[Quellen-Ausbau und Nachweise](docs/SOURCE-EXPANSION.md) · [Prüfnachweis 0.1.25](docs/releases/v0.1.25-alpha.md) · [Amtliches Wahlarchiv 2025](docs/ELECTION-ARCHIVE.md) · [Historische Nachrichten-Zeitreihe](docs/NEWS-HISTORY.md) · [Meine YouTube-Shortcuts](docs/YOUTUBE-SHORTCUTS.md) · [News-Prioritäten](docs/PRIORITY.md) · [Quellenzuverlässigkeit](docs/RELIABILITY.md) · [YouTube-/Wikipedia-Quellen](docs/MEDIA.md) · [Globaler Parteienkatalog](docs/PARTIES.md) · [195-Länder-Erfassungsstand](docs/PARTY-COVERAGE.md) · [Nachrichten-Geografie & Quellengruppen](docs/SIGNALS.md) · [Erklärbare News-/Wahlanalytik](docs/ANALYTICS.md) · [Fortschritt & TODO mit Prozenten](docs/STATUS.md) · [Versions-Changelog](CHANGELOG.md) · [Vollständiges Commit-Protokoll](docs/COMMIT-LOG.md) · [Offene Karten-/Geodatenlizenzen](docs/MAPS.md) · [Rechtliche Freigabeliste](docs/COMPLIANCE.md) · [Roadmap](docs/ROADMAP.md)
 
 ![PoliticsFeed App-Icon](assets/icon.svg)
 
@@ -25,15 +19,15 @@ Freiwillige **Live-Recherche zu eigenen Suchbegriffen** mit GDELT, Sitzungscache
 [Gestaltungs- und Screenshot-Methode](docs/SHOWCASE.md) · [Standort und Länderheader](docs/LOCATION-PRIVACY.md) · [Eigene Quellen](docs/USER-SOURCES.md) · [Übersetzungsstrategie](docs/TRANSLATION.md)
 
 
-## Android-Test-APK · v0.1.24-alpha
+## Android-Test-APK · v0.1.25-alpha
 
-**Release-Nachweise:** [Exakte APK-Herkunft, Hashes und Prüfungen](docs/releases/v0.1.24-alpha.md). Alle fünf Dateien werden gegen die veröffentlichten SHA-256-Digests geprüft.
+**Release-Nachweise:** [Exakte APK-Herkunft, Hashes und Prüfungen](docs/releases/v0.1.25-alpha.md). Alle fünf Dateien werden gegen die veröffentlichten SHA-256-Digests geprüft.
 
-**Signaturhinweis:** 0.1.24 verwendet die seit 0.1.18 festgelegte Alpha-Signatur. Die verlorenen Debug-Schlüssel der 0.1.16/17 erlauben kein zugesichertes direktes Update. Es wird nichts automatisch deinstalliert oder gelöscht. Künftige Main-Releases stoppen bei einer abweichenden Signatur.
+**Signaturhinweis:** 0.1.25 verwendet die seit 0.1.18 festgelegte Alpha-Signatur. Die verlorenen Debug-Schlüssel der 0.1.16/17 erlauben kein zugesichertes direktes Update. Es wird nichts automatisch deinstalliert oder gelöscht. Künftige Main-Releases stoppen bei einer abweichenden Signatur.
 
-Die installierbare, signierte Debug-APK enthält die gemeinsame Weboberfläche und einen lokalen Datenbestand. In den Einstellungen lassen sich neue Nachrichten-Snapshots als JSON-Datei importieren. Optionaler HTTPS-Abgleich erfolgt nur nach Nutzerfreigabe und benötigt einen ausdrücklich konfigurierten Endpunkt; für das private Repository wird kein öffentlicher Endpunkt angenommen. Die INTERNET-Berechtigung dient diesem nativen Abruf; es gibt keine Hintergrundsynchronisierung oder Standortübermittlung.
+Die installierbare, signierte Debug-APK enthält die gemeinsame Weboberfläche und einen lokalen Datenbestand. In den Einstellungen lassen sich neue Nachrichten-Snapshots als JSON-Datei importieren. Optionaler HTTPS-Abgleich erfolgt nur nach Nutzerfreigabe und benötigt einen ausdrücklich konfigurierten Endpunkt; für das private Repository wird kein öffentlicher Endpunkt angenommen. Die INTERNET-Berechtigung dient diesem nativen Abruf und der ausdrücklich gestarteten GDELT-Live-Recherche; es gibt keine Hintergrundsynchronisierung oder Standortübermittlung.
 
-[APK herunterladen](https://github.com/chekento/politicsfeed/releases/download/v0.1.24-alpha/PoliticsFeed-0.1.24-alpha-debug.apk) · [Importierbarer Nachrichten-Snapshot](https://github.com/chekento/politicsfeed/releases/download/v0.1.24-alpha/PoliticsFeed-news-snapshot.json) · [Release mit SHA-256 und Herkunftsnachweisen](https://github.com/chekento/politicsfeed/releases/tag/v0.1.24-alpha).
+[APK herunterladen](https://github.com/chekento/politicsfeed/releases/download/v0.1.25-alpha/PoliticsFeed-0.1.25-alpha-debug.apk) · [Importierbarer Nachrichten-Snapshot](https://github.com/chekento/politicsfeed/releases/download/v0.1.25-alpha/PoliticsFeed-news-snapshot.json) · [Release mit SHA-256 und Herkunftsnachweisen](https://github.com/chekento/politicsfeed/releases/tag/v0.1.25-alpha).
 
 Private GitHub-Downloads erfordern eine berechtigte Anmeldung. Details zu Version, exakter Quellcode-Revision, Paketgröße, APK- und Asset-Prüfsummen stehen in `RELEASE-MANIFEST.json`, `ASSET-MANIFEST.json` und `SHA256SUMS.txt` beim Release. Alpha-Debug-Signierung ist keine dauerhafte Produktionssignierung; ältere Debug-Zertifikate können abweichen. [Bauen, installieren und bekannte Grenzen](android/README.md).
 

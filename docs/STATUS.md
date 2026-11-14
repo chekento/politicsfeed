@@ -1,3 +1,11 @@
+# Current 0.1.25 released and verified
+
+Explicit live research, bounded RSS streaming, 182 party-name candidates in 12 countries and 66 catalogued / 49 active sources are delivered. Candidate and main unit/browser/contrast/election/atlas/smoke/Android checks passed. The signed APK, all five published files and 91 embedded asset hashes are independently verified; the 30-image responsive gallery is current. GDELT returned live rate-limit/invalid-list responses; external news search remains available. Complete worldwide data and physical Samsung acceptance remain open. [Current progress](PROGRESS.md) · [Release proof](releases/v0.1.25-alpha.md).
+
+Earlier entries below are historical.
+
+---
+
 # Current 0.1.25 candidate
 
 Explicit on-demand GDELT search, session-only results/cache, cancellation/rate-limit handling, party-to-live-search handoff, 48 new party-name records and four new active publisher-linked RSS feeds plus a disabled archive candidate are implemented. Local 17 JavaScript suites, 63 Python tests and deterministic Android packaging pass. Browser/Android CI and real provider availability remain pending. See [current scope](PROGRESS.md) and [live search](LIVE-SEARCH.md).

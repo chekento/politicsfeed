@@ -1,4 +1,4 @@
-# 0.1.25-alpha · 2026-11-14 · candidate
+# 0.1.25-alpha · 2026-11-14 · released and verified
 
 - Add explicit GDELT live query in the newsroom with country-text context and 24h/7d/30d scope. No request on navigation, typing or country changes.
 - Add abort/timeout, bounded streamed metadata, safe HTTPS links, deduplication, five-minute cache, eight-query session history, six-second request spacing and Retry-After handling.
@@ -8,7 +8,7 @@
 - Add 48 primary-source-backed party names in SE/DK/NO/AT/CH: 182 candidates across 12 countries; no legal-status or seat-count claims.
 - Add four active official RSS feeds in SE/NO/FI; retain the oversized DK audio feed as a disabled discovery candidate and deduplicate the existing Norwegian-government source. Catalog 66 / enabled 49 / national source countries 11.
 - Stream RSS/Atom/RDF metadata in bounded chunks and stop after 35 valid records, so large parliamentary archive feeds no longer require a full download. Existing host checks and the 1.5 MB byte cap remain.
-- Local validation: 17 JavaScript suites, 63 Python tests, deterministic Android packaging and clean diff. Four-width live browser regression added; remote CI and APK pending.
+- Local validation: 17 JavaScript suites, 63 Python tests, deterministic Android packaging and clean diff. Four-width live browser checks, complete candidate/main QA and the final Android release passed. Five published files and 91 bundled hashes independently verified. [Release evidence](docs/releases/v0.1.25-alpha.md).
 
 # Unreleased · kombinierbare Nachrichtensuche
 
