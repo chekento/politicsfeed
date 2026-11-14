@@ -1,66 +1,65 @@
-# PoliticsFeed · detaillierter Stand 0.1.22
+# PoliticsFeed · detaillierter Stand 0.1.23
 
-**Status: Kandidat, Abschlussprüfungen und Veröffentlichung noch offen.**
+**Status: implementierter Kandidat; lokale Prüfungen bestanden, Browser-/Android-Abnahme läuft separat.**
 
-**Gesamtschätzung der vollständigen Produktvision: rund 45 %. Gestaltungsnähe zu den zehn Referenzen: ca. 68 %.** Die Werte bewerten unterschiedliche Ziele. Alle Angaben zur Umsetzung sind begründete Planungsschätzungen, keine gemessenen Code-, Zeit- oder Testabdeckungsquoten. Gezählt werden die Datensätze separat.
+**Gesamtschätzung der vollständigen Produktvision: 47.3 %, gerundet 47 %. Nähe zu den zehn Gestaltungsvorlagen: ca. 73 %.** Dies sind begründete Planungsschätzungen, keine gemessene Code-, Zeit- oder Testabdeckung. Datenbestände werden separat gezählt.
 
 ## Gewichteter Funktionsumfang
 
 | Ziel | Gewicht | Umsetzung, geschätzt | Vorhanden / verbleibend |
 | --- | ---: | ---: | --- |
-| Nachrichten und weltweite Quellen | 20 % | **30 %** | 52 Katalogeinträge; nationale Quellenabdeckung noch sehr begrenzt. |
+| Nachrichten und weltweite Quellen | 20 % | **40 %** | 61 Katalogeinträge / 45 aktiviert, nationale Feeds in 9 Staaten. Weltweite Vollständigkeit und eigene RSS-Abos fehlen. |
 | Interaktive Karten | 15 % | **50 %** | Welt-/Bundesländerkarte, Länderbrief, neue Wahlvorschlagskarte und sortierbare Landeswerte. Präzise Kreis-/Gemeindelayer fehlen. |
 | Deutschland bis zur Kommune | 12 % | **15 %** | Alle 16 Länder auswählbar; ein Kreis und eine Gemeinde im Pilotregister. Kein flächendeckendes kommunales Register. |
 | Weltweites Wahlzentrum | 12 % | **35 %** | Eine amtliche Wahl mit 316 Gebieten, beiden Stimmenarten und Vergleichen. Weitere Länder, Wahlen, Kalender, Sitze und Live-Ergebnisse fehlen. |
 | Parteien und Regierungsverzeichnisse | 10 % | **35 %** | Suchbare Quellen-/Namensregister. Weltweite aktuelle Parteienstatus und vollständige Kabinette fehlen. |
-| Responsive App und Bedienung | 8 % | **83 %** | Web/Android-Oberfläche und neue Hellmoduskorrekturen; aktueller Endgerätetest und vollständiger Zugänglichkeitsaudit offen. |
+| Responsive App und Bedienung | 8 % | **86 %** | Kompaktere mobile Übersicht und Newsroom; Endgerätetest und vollständiger Zugänglichkeitsaudit offen. |
 | Diagramme und Datenauswertung | 6 % | **88 %** | Reale RSS-/Wahlwerte, Quellenhistorie und neue Landesvergleiche; weitere politische Zeitreihen fehlen. |
 | Betrieb und Quellenfreigaben | 8 % | **25 %** | Technische Datenschutzgrundlage vorhanden; Produktionsbetrieb und vollständige betreiber-/quellenbezogene Freigaben fehlen. |
 | Qualitätssicherung | 4 % | **85 %** | Unit-, Paket-, Browser- und Kontrastprüfungen; vollständige Hardware-/Screenreader-/Performanceabnahme offen. |
 | Versionierung und Veröffentlichung | 2 % | **97 %** | Nachvollziehbare Commits, Releases, Signaturkontinuität und Prüfsummen. Dauerhafte Produktionssignierung offen. |
 | Einstellungen und persönlicher Fokus | 3 % | **93 %** | Freiwilliger Standort, Themen, Quellenmanager, Import/Export, Darstellung. Eigene RSS-Abos bleiben Ausbauziel. |
 
-Berechnung: Summe aus Gewicht × Umsetzungsstand / 100 = 45.05 %, gerundet. Der Gewichtung liegt die komplette gewünschte weltweite App einschließlich deutscher Regionaltiefe zugrunde. [Maschinenlesbare Berechnung](PROGRESS.json).
+Berechnung: Summe Gewicht × Umsetzungsstand / 100 = 47.29 %. [Maschinenlesbare Daten](PROGRESS.json).
 
-## Veränderungen gegenüber dem zuletzt berichteten Stand
+## Fortschritt dieses Ausbaus
 
-| Teilziel | 0.1.21 | 0.1.22, vor Endprüfung | Grund |
+| Teilziel | 0.1.22 | 0.1.23 | Begründung |
 | --- | ---: | ---: | --- |
-| Nähe zu den Designreferenzen | 65 % | **68 %** | Lesbarer Hellmodus, einheitliche Formular-/Kartenwerte und neue Datendarstellung |
-| Interaktive Karten | 45 % | **50 %** | Wahlvorschlags-Anteile und geordneter Landesvergleich |
-| Weltweites Wahlzentrum | 30 % | **35 %** | Zusätzliche Vergleichs- und Sortierfunktionen; keine neuen Länder behauptet |
-| Responsive Oberfläche | 80 % | **83 %** | Konkrete Kontrastregressionen werden zusätzlich an drei Breiten geprüft |
+| Nachrichten und Quellen | 30 % | **40 %** | Neun abgerufene Feeds für acht zusätzliche Staaten; besser aufbereitete Meldungskarten |
+| Responsive Bedienung | 83 % | **86 %** | Vier Kennzahlen pro Reihe und zwei Übersichtsspalten; Meldungen vor Analyseblöcken |
+| Gestaltungsnähe | 68 % | **73 %** | Kompaktere Referenzstruktur, Kachelillustrationen, Herkunft und Themenchips |
+| Gesamtumfang | ca. 45 % | **ca. 47 %** | Gewichtete Produktvision; globale Datenlücken bleiben berücksichtigt |
 
 ## Gezählt: tatsächliche Datenabdeckung
 
-| Datenbereich | Erfasst | Anteil am genannten Umfang | Bedeutung |
-| --- | ---: | ---: | --- |
-| Staaten im Auswahlkatalog | 195/195 | 100 % | Auswahlkatalog; kein Nachweis vollständiger Daten |
-| Staaten mit institutionellen Regierungsquellen | 42/195 | 21.5 % | Quellen-Einstiege; keine vollständigen Kabinette |
-| Staaten mit erfassten Parteiennamen | 7/195 | 3.6 % | 134 Namenskandidaten; kein vollständiger heutiger Parteienstatus |
-| Staaten mit mindestens einem amtlichen Wahlimport | 1/195 | 0,5 % | Eine Wahl in Deutschland, keine vollständige Wahlhistorie Deutschlands |
-| Bundestagswahl 2025: Gebiete | 316/316 | **100 %** | Bund 1/1, Länder 16/16, Wahlkreise 299/299 |
-| Deutsche Bundesländer im manuellen Register | 16/16 | **100 %** | Auswählbare Länderebene mit Quellenbeleg |
-| Staaten mit eigenen aktivierten nationalen RSS-Feeds | 1/195 | 0.5 % | Globale Feeds zählen nicht als nationale Länderabdeckung |
+| Bestand | Erfasst | Anteil am Umfang |
+| --- | ---: | ---: |
+| Staaten im Auswahlkatalog | 195/195 | 100 % |
+| Staaten mit nationalen aktivierten RSS-Feeds | **9/195** (vorher 1) | **4,6 %** |
+| Katalogquellen / aktiviert | **61 / 45** (vorher 52 / 36) | Kein definierter vollständiger Weltbestand |
+| Regierungsquellen-Staaten | 42/195 | 21,5 % |
+| Staaten mit Parteien-Namenskandidaten | 7/195 · 134 Namen | 3,6 % |
+| Staaten mit amtlichem Wahlimport | 1/195 | 0,5 % |
+| Bundestagswahl 2025: Bund/Länder/Wahlkreise | 316/316 | **100 % dieses Imports** |
+| Deutsche Länder im manuellen Register | 16/16 | **100 % dieser Auswahlebene** |
 
-## Abgeschlossene Teilpakete und Grenzen
+Die neun neuen Feeds kamen beim vollständigen Abruf alle durch. Insgesamt 44/45 Abrufe erfolgreich; 1.062 frisch abgerufene Titel und 30 als veraltet markierte Cache-Titel. Zeitpunkt und Quellenbelege: [SOURCE-EXPANSION.md](SOURCE-EXPANSION.md). Das sind Snapshotwerte, keine dauerhafte Verfügbarkeitsgarantie. Die Quellenländer sind keine Ereignisorte.
 
-- Der Datenimport der Bundestagswahl 2025 einschließlich beider Stimmenarten, amtlicher Vergleichswerte, Quellen-/Lizenzangabe und rechnerischem Gebiets-/Parteienabgleich ist für die 316 Gebiete vollständig.
-- Länder starten weiterhin ohne voreingestellten persönlichen Wohnort. Alle 16 deutschen Länder sind manuell auswählbar.
-- Die Auswertung umfasst fehlende Werte ausdrücklich als unbekannt; kleine positive Anteile unter 0,01 % werden nicht als null angezeigt.
-- 0.1.21 hat die Kandidaten- und Hauptzweigprüfungen sowie Veröffentlichung bestanden. Der zusätzliche Hellmodus-/Landesvergleichsausbau in 0.1.22 ist implementiert und lokal geprüft; Browser-/Android-Endprüfung läuft separat.
-- Vollständige Welt-Datensätze, aktuelle Kabinette, Live-Auszählungen und physische Samsung-Abnahme bleiben offen.
+## Abgeschlossene Teilpakete und Abnahme
 
-## 0.1.22 Abnahme
-
-- [x] Hellmoduskorrekturen an Formularen, Kennzahlen, Kartenköpfen und Dashboard.
-- [x] Wahlvorschlagskarte, feste Legende, unbekannte Werte und drei Landes-Sortierungen.
-- [x] Rechen-/Nullwert-/Präzisionsregressionen lokal bestanden; insgesamt 16 JS-Suiten und 58 Python-Tests.
-- [ ] Drei Bildschirmbreiten: echte Kontrast-/Funktions-/Kartenprüfungen und Sichtprüfung.
-- [ ] Android-Kandidatenbuild, Hauptzweigprüfung und Signaturkontinuität.
-- [ ] Veröffentlichte APK und alle Dateien anhand ihrer Prüfsummen verifiziert.
+- [x] Neun zusätzliche Feeds integriert und tatsächlich abgerufen.
+- [x] Protokollrelative amtliche Links sicher aufgelöst; neue Sicherheitsregression bestanden.
+- [x] Newsroom mit Quellenstatus, Herkunftsillustrationen und Themenchips.
+- [x] Kompaktere Dashboard- und mobile Meldungsdarstellung implementiert.
+- [x] Alle 16 JS-Suiten, 59 Python-Tests und Offline-Paketierung lokal bestanden.
+- [ ] Drei Bildschirmbreiten, Kontrast-/Interaktionsprüfungen und Sichtprüfung.
+- [ ] Android-Build und Veröffentlichung mit Signaturkontinuität.
+- [ ] Veröffentlichte APK, Quellcommit und Prüfsummen verifiziert.
 - [ ] Installierbare APK bereitgestellt.
 
-## Offen für die vollständige Produktvision
+0.1.22 wurde zusammengeführt und die APK veröffentlicht. Hauptzweig: Anwendungs-, RSS-, Android-, Hellmodus-, Design- und Wahlarchivprüfungen bestanden; ein ergänzender Smoke-Test schlug fehl und wird in diesem Ausbau geprüft. Es wird nicht pauschal „alles grün“ behauptet.
 
-Weitere Länder/Wahlen und aktuelle politische Personen; eigene RSS-Abos; präzise Gemeinde-/Wahlkreisgrenzen und OSM; vollständige Übersetzung; Produktionssignierung und optionaler öffentlicher Snapshot-Endpunkt; Samsung-/Screenreader-/Performanceabnahme. Diese offenen Ziele werden durch abgeschlossene Teilpakete nicht automatisch zu 100 % erklärt.
+## Weiter offen
+
+Weltweite heutige Parteien-/Kabinettbestände, weitere amtliche Wahlen/Kalender, echte Live-Auszählung, präzise Gemeinde-/Wahlkreisgrenzen und OSM, flächendeckende Kommunaldaten, eigene RSS-Abos, vollständige Übersetzung, Produktionssignierung, optionaler öffentlicher Snapshot-Endpunkt und physische Samsung-/Screenreader-/Performanceabnahme. Diese Ziele bleiben durch abgeschlossene Teilpakete unberührt.

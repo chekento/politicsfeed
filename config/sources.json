@@ -678,6 +678,138 @@
       "rights_status": "publisher_offers_public_rss_title_syndication",
       "evidence": "https://www.ungeneva.org/en/news-media/rss",
       "usage_note": "UN Geneva explicitly offers this public RSS for headlines; store title and outbound article link only, attribution required; no article body or images. Independent of un-world endpoint."
+    },
+    {
+      "id": "uk-government-news",
+      "name": "Vereinigtes Königreich · GOV.UK Nachrichten",
+      "type": "official",
+      "country": "GB",
+      "region": "GB",
+      "site": "gov.uk",
+      "url": "https://www.gov.uk/search/news-and-communications.atom",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.gov.uk/search/news-and-communications",
+      "verified_at": "2026-11-14",
+      "usage_note": "Öffentlich angebotener RSS-/Atom-Feed. Nur Überschrift, Herkunft, Datum und Original-Link; keine Artikeltexte oder Bilder. Amtlicher Quellentyp bedeutet keine unabhängige journalistische Prüfung. Abrufstatus wird separat gemessen."
+    },
+    {
+      "id": "lu-government-news",
+      "name": "Luxemburg · Regierung Aktuelles",
+      "type": "official",
+      "country": "LU",
+      "region": "LU",
+      "site": "gouvernement.lu",
+      "url": "https://gouvernement.lu/fr/actualites/toutes_actualites.rss",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://gouvernement.lu/fr/actualites/toutes_actualites.html",
+      "verified_at": "2026-11-14",
+      "usage_note": "Öffentlich angebotener RSS-/Atom-Feed. Nur Überschrift, Herkunft, Datum und Original-Link; keine Artikeltexte oder Bilder. Amtlicher Quellentyp bedeutet keine unabhängige journalistische Prüfung. Abrufstatus wird separat gemessen."
+    },
+    {
+      "id": "no-government-news",
+      "name": "Norwegen · Regierung Nachrichten",
+      "type": "official",
+      "country": "NO",
+      "region": "NO",
+      "site": "regjeringen.no",
+      "url": "https://www.regjeringen.no/en/rss/Rss/2581966/?",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.regjeringen.no/no/om-nettstedet/hjelp/rss/id476715/",
+      "verified_at": "2026-11-14",
+      "usage_note": "Öffentlich angebotener RSS-/Atom-Feed. Nur Überschrift, Herkunft, Datum und Original-Link; keine Artikeltexte oder Bilder. Amtlicher Quellentyp bedeutet keine unabhängige journalistische Prüfung. Abrufstatus wird separat gemessen."
+    },
+    {
+      "id": "br-agencia-politica",
+      "name": "Brasilien · Agência Brasil Politik",
+      "type": "media",
+      "country": "BR",
+      "region": "BR",
+      "site": "agenciabrasil.ebc.com.br",
+      "url": "https://agenciabrasil.ebc.com.br/rss/politica/feed.xml",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://agenciabrasil.ebc.com.br/politica",
+      "verified_at": "2026-11-14",
+      "usage_note": "Öffentlich angebotener RSS-/Atom-Feed. Nur Überschrift, Herkunft, Datum und Original-Link; keine Artikeltexte oder Bilder. Amtlicher Quellentyp bedeutet keine unabhängige journalistische Prüfung. Abrufstatus wird separat gemessen."
+    },
+    {
+      "id": "us-govinfo-bills",
+      "name": "USA · GovInfo Kongressvorlagen",
+      "type": "official",
+      "country": "US",
+      "region": "US",
+      "site": "govinfo.gov",
+      "url": "https://www.govinfo.gov/rss/bills.xml",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.govinfo.gov/feeds",
+      "verified_at": "2026-11-14",
+      "usage_note": "Öffentlich angebotener RSS-/Atom-Feed. Nur Überschrift, Herkunft, Datum und Original-Link; keine Artikeltexte oder Bilder. Amtlicher Quellentyp bedeutet keine unabhängige journalistische Prüfung. Abrufstatus wird separat gemessen."
+    },
+    {
+      "id": "us-govinfo-presidential",
+      "name": "USA · GovInfo Präsidentendokumente",
+      "type": "official",
+      "country": "US",
+      "region": "US",
+      "site": "govinfo.gov",
+      "url": "https://www.govinfo.gov/rss/dcpd.xml",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.govinfo.gov/feeds",
+      "verified_at": "2026-11-14",
+      "usage_note": "Öffentlich angebotener RSS-/Atom-Feed. Nur Überschrift, Herkunft, Datum und Original-Link; keine Artikeltexte oder Bilder. Amtlicher Quellentyp bedeutet keine unabhängige journalistische Prüfung. Abrufstatus wird separat gemessen."
+    },
+    {
+      "id": "ca-government-news",
+      "name": "Kanada · Regierung Nationale Nachrichten",
+      "type": "official",
+      "country": "CA",
+      "region": "CA",
+      "site": "canada.ca",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?sort=publishedDate&orderBy=desc&publishedDate%3E=2021-10-25&pick=100&format=atom&atomtitle=National%20News",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.canada.ca/en/news/subscribe-emails.html",
+      "verified_at": "2026-11-14",
+      "usage_note": "Öffentlich angebotener RSS-/Atom-Feed. Nur Überschrift, Herkunft, Datum und Original-Link; keine Artikeltexte oder Bilder. Amtlicher Quellentyp bedeutet keine unabhängige journalistische Prüfung. Abrufstatus wird separat gemessen.",
+      "feed_hosts": [
+        "api.io.canada.ca"
+      ],
+      "link_hosts": [
+        "canada.ca"
+      ]
+    },
+    {
+      "id": "es-cabinet-news",
+      "name": "Spanien · La Moncloa Ministerrat",
+      "type": "official",
+      "country": "ES",
+      "region": "ES",
+      "site": "lamoncloa.gob.es",
+      "url": "https://www.lamoncloa.gob.es/Paginas/rss.aspx?tipo=15",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.lamoncloa.gob.es/Paginas/varios/rss.aspx",
+      "verified_at": "2026-11-14",
+      "usage_note": "Öffentlich angebotener RSS-/Atom-Feed. Nur Überschrift, Herkunft, Datum und Original-Link; keine Artikeltexte oder Bilder. Amtlicher Quellentyp bedeutet keine unabhängige journalistische Prüfung. Abrufstatus wird separat gemessen."
+    },
+    {
+      "id": "ie-parliament-press",
+      "name": "Irland · Oireachtas Pressemitteilungen",
+      "type": "official",
+      "country": "IE",
+      "region": "IE",
+      "site": "oireachtas.ie",
+      "url": "https://www.oireachtas.ie/en/rss/press-releases.xml",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.oireachtas.ie/en/press-centre/press-releases/",
+      "verified_at": "2026-11-14",
+      "usage_note": "Öffentlich angebotener RSS-/Atom-Feed. Nur Überschrift, Herkunft, Datum und Original-Link; keine Artikeltexte oder Bilder. Amtlicher Quellentyp bedeutet keine unabhängige journalistische Prüfung. Abrufstatus wird separat gemessen."
     }
   ]
 }

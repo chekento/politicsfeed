@@ -1,15 +1,15 @@
 {
-  "version": "0.1.22-alpha",
+  "version": "0.1.23-alpha",
   "status": "candidate",
   "method": "Weighted engineering estimates for the full requested scope; not test coverage, data completeness or measured work hours.",
-  "weighted_estimate": 45.0,
-  "design_reference_estimate": 68,
+  "weighted_estimate": 47.29,
+  "design_reference_estimate": 73,
   "targets": [
     {
       "target": "Nachrichten und weltweite Quellen",
       "weight": 20,
-      "estimate": 30,
-      "remaining": "52 Katalogeinträge; nationale Quellenabdeckung noch sehr begrenzt."
+      "estimate": 40,
+      "remaining": "61 Katalogeinträge / 45 aktiviert, nationale Feeds in 9 Staaten. Weltweite Vollständigkeit und eigene RSS-Abos fehlen."
     },
     {
       "target": "Interaktive Karten",
@@ -38,8 +38,8 @@
     {
       "target": "Responsive App und Bedienung",
       "weight": 8,
-      "estimate": 83,
-      "remaining": "Web/Android-Oberfläche und neue Hellmoduskorrekturen; aktueller Endgerätetest und vollständiger Zugänglichkeitsaudit offen."
+      "estimate": 86,
+      "remaining": "Kompaktere mobile Übersicht und Newsroom; Endgerätetest und vollständiger Zugänglichkeitsaudit offen."
     },
     {
       "target": "Diagramme und Datenauswertung",
@@ -71,5 +71,21 @@
       "estimate": 93,
       "remaining": "Freiwilliger Standort, Themen, Quellenmanager, Import/Export, Darstellung. Eigene RSS-Abos bleiben Ausbauziel."
     }
-  ]
+  ],
+  "measured_coverage": {
+    "country_picker": {
+      "observed": 195,
+      "scope": 195
+    },
+    "national_feed_countries": {
+      "observed": 9,
+      "scope": 195
+    },
+    "catalog_feeds": 61,
+    "enabled_feeds": 45,
+    "government_source_countries": 42,
+    "party_name_candidates": 134,
+    "party_name_countries": 7,
+    "official_election_areas": 316
+  }
 }

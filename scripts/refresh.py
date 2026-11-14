@@ -10,6 +10,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 import datetime as dt
 import email.utils
 import hashlib
+import html
 import json
 import pathlib
 import urllib.error
@@ -141,8 +142,12 @@ def fetch_source(source, opener=None):
         raise ValueError("Source exceeds maximum RSS size")
     records = []
     for item in parse_feed(payload):
-        title = " ".join(item["title"].split())[:240]
-        url = item["link"]
+        title = " ".join(html.unescape(item["title"]).split())[:240]
+        # Official feeds also publish root-relative/protocol-relative links.
+        # Resolve against the registered HTTPS feed, then enforce the SAME
+        # host/scheme restrictions. Missing links must not become feed URLs.
+        raw_link = item["link"].strip()
+        url = urllib.parse.urljoin(source["url"], raw_link) if raw_link else ""
         if not title or not allowed_link(url, link_hosts):
             continue
         records.append({
@@ -291,3 +296,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

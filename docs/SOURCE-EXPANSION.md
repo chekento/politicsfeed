@@ -1,0 +1,25 @@
+# Quellen-Ausbau 0.1.23
+
+Geprüfter Abruf: 2026-11-14T01:29:25.130739Z. Nationale Zuordnung meint den Quellenbereich, nicht den Ereignisort. International ausgerichtete Feeds zählen nicht als nationale Abdeckung.
+
+| Land | Quelle | Feed / Nachweis | Abgerufene Titel |
+| --- | --- | --- | ---: |
+| GB | Vereinigtes Königreich · GOV.UK Nachrichten | [Feed](https://www.gov.uk/search/news-and-communications.atom) · [Herausgeber](https://www.gov.uk/search/news-and-communications) | 20 |
+| LU | Luxemburg · Regierung Aktuelles | [Feed](https://gouvernement.lu/fr/actualites/toutes_actualites.rss) · [Herausgeber](https://gouvernement.lu/fr/actualites/toutes_actualites.html) | 35 |
+| NO | Norwegen · Regierung Nachrichten | [Feed](https://www.regjeringen.no/en/rss/Rss/2581966/?) · [Herausgeber](https://www.regjeringen.no/no/om-nettstedet/hjelp/rss/id476715/) | 35 |
+| BR | Brasilien · Agência Brasil Politik | [Feed](https://agenciabrasil.ebc.com.br/rss/politica/feed.xml) · [Herausgeber](https://agenciabrasil.ebc.com.br/politica) | 10 |
+| US | USA · GovInfo Kongressvorlagen | [Feed](https://www.govinfo.gov/rss/bills.xml) · [Herausgeber](https://www.govinfo.gov/feeds) | 35 |
+| US | USA · GovInfo Präsidentendokumente | [Feed](https://www.govinfo.gov/rss/dcpd.xml) · [Herausgeber](https://www.govinfo.gov/feeds) | 35 |
+| CA | Kanada · Regierung Nationale Nachrichten | [Feed](https://api.io.canada.ca/io-server/gc/news/en/v2?sort=publishedDate&orderBy=desc&publishedDate%3E=2021-10-25&pick=100&format=atom&atomtitle=National%20News) · [Herausgeber](https://www.canada.ca/en/news/subscribe-emails.html) | 35 |
+| ES | Spanien · La Moncloa Ministerrat | [Feed](https://www.lamoncloa.gob.es/Paginas/rss.aspx?tipo=15) · [Herausgeber](https://www.lamoncloa.gob.es/Paginas/varios/rss.aspx) | 4 |
+| IE | Irland · Oireachtas Pressemitteilungen | [Feed](https://www.oireachtas.ie/en/rss/press-releases.xml) · [Herausgeber](https://www.oireachtas.ie/en/press-centre/press-releases/) | 30 |
+
+Alle neun neuen Feeds lieferten gültige RSS-/Atom-Metadaten mit sicheren Original-Links. Importiert werden maximal 35 Titel je Feed. Insgesamt: 61 Quellen im Katalog, 45 aktiviert, 9 nationale Quellländer. Der geprüfte vollständige Lauf: 44/45 Abrufe erfolgreich, 1.062 frische und 30 ausdrücklich veraltete Titel. Der fehlerhafte vorhandene UN-Feed liefert weiter nur seinen markierten Cache. Diese Werte beschreiben diesen Abruf, keine dauerhafte Erreichbarkeitsgarantie.
+
+Gegenüber 0.1.22: 52 → 61 Katalogeinträge, 36 → 45 aktivierte Feeds, 1 → 9 nationale Quellländer (9/195 = 4,6 %). Regierungsverzeichnis (42 Staaten) und Parteienkatalog (134 Namen in 7 Staaten) werden davon getrennt gezählt.
+
+Nicht aktiviert: Italien/Schweden/Finnland wegen HTTP 403; niederländischer Feed wegen 503; White-House-/australischer Beispielpfad wegen 404; indischer PM-Feed nur Testeintrag und PIB ohne verwertbare RSS-Einträge; Schweizer Kandidatenpfad fehlerhaft. Keine Zugangssperre wird umgangen. Irlands öffentlicher RSS-Endpunkt ist erreichbar, auch wenn die HTML-Übersicht automatisierte Seitenabrufe sperrt.
+
+Luxemburgs protokollrelative Links werden jetzt gegen die registrierte HTTPS-Feedadresse aufgelöst. Erst danach gelten weiterhin dieselben Host-, Schema- und Zugangsdatenprüfungen. Fehlende Links, fremde Hosts, HTTP und Skript-URLs bleiben ausgeschlossen. HTML-Entitäten in Titeln werden als reiner Text dekodiert.
+
+Die Kachelbilder sind vorhandene eigene SVG-Illustrationen zum Quellengebiet, keine Ereignisfotos. Es werden weder Publisher-Bilder noch Artikelvolltexte übernommen. Öffentlich angebotene RSS-Feeds ersetzen keine pauschale Wiederveröffentlichungslizenz; Quellenstatus und bisherige Freigabekennzeichnung bleiben einzeln sichtbar.

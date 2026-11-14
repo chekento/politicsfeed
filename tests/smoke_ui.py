@@ -92,6 +92,7 @@ try:
             assert page.locator(".setup-panel").count()==1,"Missing adaptive dashboard setup wizard"
             assert "SCHRITT 1 VON 3" in page.locator(".setup-panel").inner_text()
             page.locator('select[aria-label="Dashboard-Land auswählen"]').select_option("DE")
+            assert page.locator('.dashboard-configuration').evaluate('(e)=>e.open'),"Country selection must preserve the open setup disclosure"
             assert "direkt dem Staat" in page.locator(".setup-panel").inner_text()
             page.get_by_role("button",name="Weiter").click()
             page.locator('select[aria-label="Dashboard-Quellentyp"]').select_option("all")
