@@ -3,9 +3,54 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **697**
+Anzahl dokumentierter Commits: **701**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-14T16:17:38+01:00 · `f98260c564ed`
+
+**Commit:** Merge pull request #42 from chekento/codex/combined-news-search
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/f98260c564ed02dd0787e61622fb76ead6a59ac5)
+
+_Keine Dateiliste im Git-Log._
+
+## 2026-11-14T16:11:19+01:00 · `b6300aaf890c`
+
+**Commit:** Keep search help inside existing filter disclosure to preserve mobile headline visibility
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/b6300aaf890cc117f44f1c295da2ea11c890c104)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `.github/workflows/visual.yml` |
+| M | `app.js` |
+
+## 2026-11-14T16:07:54+01:00 · `de0dcf6ee136`
+
+**Commit:** Add combined newsroom queries, snapshot result context and browser regressions
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/de0dcf6ee136e7250955e15e36c8a4321d974e71)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `.github/workflows/visual.yml` |
+| M | `CHANGELOG.md` |
+| M | `app.js` |
+| M | `docs/NEWS-FILTERS.md` |
+| M | `news-filter.js` |
+| A | `tests/search_ui.py` |
+| M | `tests/test_news_filter.cjs` |
+
+## 2026-11-14T14:19:26Z · `07133a65b345`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/07133a65b345c1ab6e138c72177ac2242774d6fa)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-14T15:19:13+01:00 · `478340dbd61a`
 
