@@ -3,9 +3,114 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **685**
+Anzahl dokumentierter Commits: **693**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-14T15:13:15+01:00 · `325cebee2780`
+
+**Commit:** Merge pull request #40 from chekento/codex/politicsfeed-0.1.24-usability
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/325cebee27802e7d820b427816c6be956d5eb94a)
+
+_Keine Dateiliste im Git-Log._
+
+## 2026-11-14T15:07:07+01:00 · `188fef887fd5`
+
+**Commit:** Remove measured repeated topic-classification work without stale title results
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/188fef887fd53a850336bf052d6486895b5665f8)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `.github/workflows/visual.yml` |
+| M | `CHANGELOG.md` |
+| M | `charts.js` |
+| M | `tests/test_charts.cjs` |
+| M | `tests/usability_ui.py` |
+
+## 2026-11-14T15:00:06+01:00 · `e4bce12b7567`
+
+**Commit:** Fix measured pagination scroll jump and avoid estimated offscreen heights
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/e4bce12b7567f3e377829c46da94be78285035e3)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `android/RELEASE-NOTES.md` |
+| M | `app.js` |
+| M | `design.css` |
+| M | `maps.js` |
+| M | `tests/usability_ui.py` |
+
+## 2026-11-14T14:56:55+01:00 · `01108176bc27`
+
+**Commit:** Update header smoke assertions for bundled WebP illustrations
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/01108176bc27bd6a4a87218f2ff29a6b5d03bafb)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `tests/smoke_ui.py` |
+
+## 2026-11-14T14:55:51+01:00 · `77adf3e499d3`
+
+**Commit:** Improve map navigation, incremental news and reference imagery for 0.1.24
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/77adf3e499d3ded530dc2f50bdcece213e42a814)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `.github/workflows/android-debug.yml` |
+| M | `.github/workflows/visual.yml` |
+| M | `CHANGELOG.md` |
+| M | `android/RELEASE-NOTES.md` |
+| M | `android/build.gradle` |
+| M | `app.js` |
+| A | `assets/header-de.webp` |
+| A | `assets/header-world.webp` |
+| M | `design.css` |
+| M | `docs/DESIGN-IMPLEMENTATION.md` |
+| M | `docs/PROGRESS.md` |
+| M | `docs/STATUS.md` |
+| M | `index.html` |
+| M | `maps.js` |
+| M | `scripts/release_manifest.py` |
+| A | `tests/usability_ui.py` |
+
+## 2026-11-14T10:11:43Z · `6fa00fee438e`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/6fa00fee438e978601c3603c8757e8c4f950e09a)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news-history.json` |
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-14T02:40:15Z · `5edcb648aa28`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/5edcb648aa281db8da4dfad1a5fab6eac4428cd8)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news-history.json` |
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-14T01:58:52Z · `b62d3e86028d`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/b62d3e86028da0018bdee56be65ff85a6cd3dfe8)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-14T02:58:37+01:00 · `f26c28cdddd3`
 
