@@ -22,6 +22,8 @@ jobs:
           python-version: "3.12"
       - name: JavaScript syntax
         run: |
+          python scripts/build_ui_catalog.py --check
+          node --check ui-strings.js
           node --check app.js
           node --check design.js
           node --check profiles.js
@@ -186,6 +188,7 @@ jobs:
           grep -q 'assets/icon.svg' index.html
           test -s docs/COMPLIANCE.md
           grep -q "Content-Security-Policy" index.html
+
 
 
 

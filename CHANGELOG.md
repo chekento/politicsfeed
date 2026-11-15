@@ -1,5 +1,8 @@
 # 0.1.26-alpha · Kandidat 2026-11-15 · noch NICHT als APK veröffentlicht
 
+- Offline-Lokalisierung von 11 auf 166 app-eigene Textschlüssel je Sprache (DE/EN/FR/ES) ausgebaut: zentrale RSS-Suche und Filter, gesamte GDELT-Bedienung einschließlich Status-/Fehleranzeigen, ausgewählte Einstellungen, Abschnittsnavigation und Beschriftungen für Hilfstechnologien. Weitere Detailbereiche bleiben deutsch; kein neuer Google-Produktivdienst.
+- Ländernamen, Datum-/Zahlformatierung und Singular/Plural der Suchtreffer folgen der gewählten Sprache. Suchfokus verwendet stabile IDs; Sprachwechsel fokussiert die Auswahl und erhält Live-Treffer ohne neue Anfrage.
+- Deterministisch erzeugtes UI-Bundle, Schlüssel-/Platzhalterprüfung, erweiterte Offline-Pakete mit abwärtskompatibler Navigation und zusätzliche Sprach-/Browserregressionen. Originaltitel, Quellen- und Parteinamen bleiben unverändert.
 - Verifizierte integrative Web-/Android-CI von PR #48; `main` enthält sichere Google-v3-Zielsprachenerkennung, geprüfte Offline-Navigationspakete und RTL-Grundlage, noch **keine** vollständige UI-Übersetzung und kein Google-Produktivdeployment.
 - Länder- und Newsdaten: `schema:3`-RSS-Import auf Android inklusive GLOBAL-Belegen, Ablehnung ungültiger/älterer Snapshots, manueller Web-Abgleich und freiwilliger zeitbegrenzter Vordergrund-HTTPS-Check.
 - Internationale Evidenz: 22 neue amtliche Regierungssystem-Quellenlinks (64/195 insgesamt), 195-Länder-Reviewplan und sechs neue Parteibehörden-Registereinstiege (21 Links / 20 Länder); keine vollständigen Kabinette oder als aktiv verifizierten Parteistatus erfunden.
@@ -666,6 +669,7 @@ Published private engineering alpha from source `4aecd8ed7f7b57f11e8f949a255395e
 
 ### Next
 See [Roadmap](docs/ROADMAP.md) and [Compliance gate](docs/COMPLIANCE.md).
+
 
 
 

@@ -18,6 +18,8 @@ REQUIRED = (
     "live-news.js",
     "live-news-ui.js",
     "snapshot-sync.js",
+    "ui-strings.js",
+    "translation.js",
     "live-news.css",
     "elections.js",
     "election-ui.js",
@@ -58,6 +60,7 @@ if __name__ == "__main__":
     parser.add_argument("--output", type=Path, default=ROOT / "android/src/main/assets/politicsfeed")
     args = parser.parse_args()
     package(args.output)
+
 
 
 

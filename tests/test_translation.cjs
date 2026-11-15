@@ -1,6 +1,17 @@
 "use strict";
 const assert=require("node:assert/strict");
 const t=require("../translation.js");
+const fs=require("node:fs");
+const source=JSON.parse(fs.readFileSync(require.resolve("../locales/source.de.json"),"utf8")).strings;
+const builtins=require("../ui-strings.js");
+for(const [locale,strings] of Object.entries(builtins)){
+  assert.deepEqual(Object.keys(strings).sort(),Object.keys(source).sort());
+  for(const key of Object.keys(source))assert.equal(t.label(key,locale),strings[key]);
+}
+assert.equal(t.label("liveSuccess","en",{count:3,origin:"session",time:"12:00"}),"3 results · session · fetched 12:00");
+assert.equal(t.countLabel("liveSuccess",1,"en",{origin:"session",time:"12:00"}),"1 result · session · fetched 12:00");
+assert.equal(t.countLabel("liveSuccess",0,"es",{origin:"sesión",time:"12:00"}),"0 resultados · sesión · obtenidos 12:00");
+assert.equal(t.label("liveResultHeading","es",{query:'$& <b>IA</b>',country:"España",period:"7d"}),'Resultados de «$& <b>IA</b>» · España · 7d');
 assert.equal(t.normalizeLocale("en-US"),"en");
 assert.equal(t.normalizeLocale("fr-CA"),"fr");
 assert.equal(t.normalizeLocale("ar"),"de","Unsupported locale must never falsely promise translation");
@@ -55,5 +66,12 @@ console.log("Offline language labels and strict translation copyright/consent po
   assert.equal(await t.loadLocale("pt",async()=>response({...itPack,locale:"pt",reviewed:false})),false);
   assert.equal(t.label("news","pt"),"Nachrichten");
   assert.equal(t.canonicalCode("../private"),null);
+  // Expanded packs cannot omit keys or change interpolation contracts.
+  const full={schema:1,locale:"pt",scope:"app_ui_partial",reviewed:true,direction:"ltr",strings:{...source}};
+  assert.equal(await t.loadLocale("pt",async()=>response({...full,strings:{...source,liveSuccess:"{wrong}"}})),false);
+  assert.equal(await t.loadLocale("pt",async()=>response({...full,strings:{news:"Notícias"}})),false);
+  assert.equal(await t.loadLocale("pt",async()=>response(full)),true);
+  assert.equal(t.label("liveTerms","pt"),source.liveTerms);
   console.log("Reviewed offline locale manifests, RTL, fallbacks and fail-closed tests passed.");
 })().catch(error=>{console.error(error);process.exitCode=1});
+

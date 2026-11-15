@@ -1,21 +1,33 @@
 # PoliticsFeed – Google Cloud Translation und Offline-Lokalisierung
 
-**Stand 15. November 2026 · Issue #29 · Implementierung im Review-Branch.**
+**Stand 15. November 2026 · Issue #29 · Ausbau im Entwicklungsbranch, noch kein APK-Release.**
 
 ## Tatsächliche Ausgangslage
 
-Vier eingebaute Navigationssprachen (Deutsch, Englisch, Französisch, Spanisch) übersetzen bislang nur elf Navigations-/Hinweisbegriffe. Viele übrige UI-Texte sind deutsch. Google Cloud Translation ist **nicht produktiv angebunden**. Die Android-PWA benötigt keinen Google-API-Key und führt keine automatische Übersetzung von Nachrichtentexten aus.
+Vier eingebaute Offline-Sprachen (Deutsch, Englisch, Französisch, Spanisch) enthalten jetzt jeweils **166 app-eigene Textschlüssel statt elf**. Navigation, zentrale RSS-Suchfilter, GDELT-Bedienung samt Status/Fehlern, Abschnittsnavigation und ausgewählte Einstellungen sind angebunden. Viele weitere Detailtexte, Diagramme, Wahlansichten und Dialoge bleiben deutsch. Google Cloud Translation ist **nicht produktiv angebunden**. Die Android-PWA benötigt keinen Google-API-Key und führt keine automatische Übersetzung von Nachrichtentexten aus.
 
 Google Cloud Translation unterstützt sehr viele Sprachen, aber nicht buchstäblich alle Sprachen der Welt. Die jeweils aktuell tatsächlich als Zielsprachen unterstützten Codes liefert Googles API v3 /supportedLanguages, mit languageCode, displayName und supportTarget.
 
 ## Neu umgesetzt: sicheres Übersetzungssystem
 
 1. Der serverseitige Baustein `services/google_translation.py` kann `get_supported_languages` authentifiziert über Google Cloud Translation v3 abfragen, mit Google Application Default Credentials. Die Antwort wird gegen Format, Zielsprach-Unterstützung, Dubletten und unzulässige Werte validiert. Keine Provider-Kennzeichnung wird mit einer bereits lokalisierten UI gleichgesetzt.
-2. In `locales/source.de.json` stehen die elf vorhandenen, app-eigenen deutschen Navigationstexte als stabile Schlüssel. Das ist der **erste** Katalog, noch keine Extraktion aller UI-Texte.
-3. `scripts/build_ui_locales.py` übersetzt nur diese eigenen App-Texte in ausdrücklich gewählte, laut aktuellem Provider unterstützte Zielsprachen. Der kostenpflichtige Schritt erfordert einen expliziten Kommandozeilen-Schalter und eine separat eingerichtete Google-Cloud-Identität.
+2. In `locales/source.de.json` stehen 166 app-eigene deutsche Texte als stabile Schlüssel. `locales/ui.en.json`, `ui.fr.json` und `ui.es.json` enthalten dieselben Schlüssel. `python scripts/build_ui_catalog.py` prüft Schlüssel, nichtleere Texte und identische benannte Platzhalter und erzeugt `ui-strings.js`; `--check` prüft die Synchronität ohne Änderungen oder Netzaufrufe. Das ist noch keine Extraktion aller UI-Texte.
+3. `scripts/build_ui_locales.py` übersetzt nur diese 166 eigenen App-Texte in ausdrücklich gewählte, laut aktuellem Provider unterstützte Zielsprachen. Der kostenpflichtige Schritt erfordert einen expliziten Kommandozeilen-Schalter und eine separat eingerichtete Google-Cloud-Identität.
 4. Der Generator schreibt ausschließlich nach `locales/review/<code>.json` und markiert die Texte als `reviewed=false`. Dieses Verzeichnis wird aus dem Android-Paket ausgeschlossen. Es erfolgt keine automatische Veröffentlichung.
-5. `translation.js` unterstützt jetzt manifestbasierte, **zuvor geprüfte** zusätzliche Offline-Sprachpakete. `locales/manifest.json` listet ausschließlich freigegebene Pakete; die App lädt sie nur auf Auswahl und ausschließlich aus gleichen-origin lokalen Dateien nach. Ungültige, unvollständige, nicht freigegebene oder externe Pfade werden verworfen. Ein Fallback verhindert leere Navigationslabels. Nach dem tatsächlichen Laden stellt die App die dokumentierte Schreibrichtung `ltr` oder `rtl` ein.
-6. Die App zeigt nur tatsächlich installierte und verifizierte Sprachen im Sprachmenü. Der Google-Providerkatalog ist **nicht** die Auswahl installierter App-Sprachen. Ohne zusätzliche Pakete sind weiterhin genau die vier eingebauten Navigationssprachen verfügbar.
+5. `translation.js` unterstützt manifestbasierte, **zuvor geprüfte** zusätzliche Offline-Sprachpakete. Neue Pakete mit `scope="app_ui_partial"` müssen alle aktuellen Schlüssel und unveränderte Platzhalter enthalten. Alte `navigation_only`-Pakete mit den ursprünglichen elf Schlüsseln bleiben kompatibel; zusätzliche Texte fallen auf Deutsch zurück. `locales/manifest.json` listet ausschließlich freigegebene Pakete; die App lädt sie nur auf Auswahl und ausschließlich aus gleichen-origin lokalen Dateien nach. Ungültige, unvollständige, nicht freigegebene oder externe Pfade werden verworfen. Ein Fallback verhindert leere Navigationslabels. Nach dem tatsächlichen Laden stellt die App die dokumentierte Schreibrichtung `ltr` oder `rtl` ein.
+6. Die App zeigt nur tatsächlich installierte und verifizierte Sprachen im Sprachmenü. Der Google-Providerkatalog ist **nicht** die Auswahl installierter App-Sprachen. Ohne zusätzliche Pakete sind weiterhin genau die vier eingebauten Offline-Sprachen mit Teilabdeckung verfügbar.
+
+### Anbindung und Verhalten
+
+UI-Aufrufe verwenden explizite Schlüssel statt nachträglicher DOM-Übersetzung. RSS-Titel, GDELT-Titel, ursprüngliche Partei-/Institutionsnamen, Quellenangaben und Nutzereingaben werden nicht automatisch übersetzt. Benannte Platzhalter werden vor dem Rendern in Textwerte eingesetzt; die Anzeige erfolgt weiterhin über Textknoten. Die Google-Staging-Antwort wird ebenfalls auf unveränderte Platzhalter geprüft.
+
+Ländernamen werden mit `Intl.DisplayNames` je aktiver Sprache erzeugt; zentrale Datum-/Zahlformatierung und Treffer-Singular/Plural verwenden `Intl`. Die GDELT-Anfrage ergänzt weiterhin den dokumentierten englischen Ländernamen, unabhängig von der UI-Sprache. Sprache und Suchbegriffe werden durch einen Sprachwechsel nicht an einen Übersetzungsdienst übermittelt.
+
+Die lokale Suche verwendet `#news-search` als feste Fokusadresse statt einer sprachabhängigen ARIA-Beschriftung. Nach Sprachwahl bleibt der Fokus auf der Sprachauswahl. Bereits gespeicherte Live-Treffer und deren Abrufzeit bleiben bei Sprachwechsel erhalten; ihre Bedienelemente und Statusmeldungen werden ohne neuen Providerabruf neu beschriftet. Speichern bleibt an die vorhandene lokale Einwilligung gebunden.
+
+### Prüfstand dieses Ausbaus
+
+20 JavaScript-Suiten, 63 Python-Unit-Tests und deterministische Android-Paketierung bestehen lokal. Der lokale Chromium-Start scheitert an der Socket-Beschränkung der Ausführungsumgebung; dies ist kein bestandener Browsertest. `tests/i18n_ui.py` ergänzt die bisherigen RTL-Paketfixtures um EN/FR/ES bei 360/390/834/1440 Pixeln: Sprachwechsel, Suchfokus, lokalisierte Filter/Ländernamen, originale RSS-Titel, sichere GDELT-Titel, Treffererhalt und keine Persistenz ohne Einwilligung. Diese echten Browserprüfungen laufen zusätzlich im GitHub-Workflow. Physische Android- und vollständige sprachliche Abnahme bleiben offen.
 
 ### Bedienbarer Build-Prozess
 
@@ -52,3 +64,4 @@ Google: https://docs.cloud.google.com/translate/docs/samples/translate-v3-get-su
 Offline-Regressionen: `tests/test_translation.cjs` und `tests/test_google_translation.py`. Weitere Android-Paketprüfung: `tests/test_android_packaging.py`.
 
 **Nicht behaupten:** vollständige App-Übersetzung, alle Sprachen der Welt oder aktive Cloud-Integration. Diese drei Ziele sind mit dem vorliegenden Teilpaket noch nicht erreicht.
+

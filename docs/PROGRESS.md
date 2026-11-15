@@ -1,3 +1,7 @@
+# Sprachausbau 15.11.2026 · Entwicklungsbranch, kein neuer APK-Release
+
+Vier Offline-Sprachen mit **166 statt 11 app-eigenen Schlüsseln je Sprache**. Navigation, zentrale RSS-Suchfilter, vollständige Live-Recherche-Bedienung, ausgewählte Einstellungen, Ländernamen und Datums-/Zahlformatierung wurden erweitert. Weitere App-Bereiche bleiben teilweise deutsch; sämtliche Google-Zielsprachen und Produktivbetrieb sind weiterhin offen. Die unten genannten 49,4 % wurden nicht neu geschätzt. [Umfang und Prüfungen](TRANSLATION.md).
+
 # Datenimport 15.11.2026 · Entwicklungsbranch, kein neuer APK-Release
 
 Aus amtlich publizierten Partei-/Wahlregistern und getrennt gekennzeichneten parlamentarischen Partei- bzw. Wahllisten wurden **122 zusätzliche Namenskandidaten** für elf bislang leere Länder übernommen. Der vorläufige Katalog enthält damit **304 Einträge in 23/195 Ländern**; alle Rechtsstatus bleiben ungeprüft, kein Land gilt als vollständig auditiert. Die amtlichen Parteiregister-/Behörden-Einstiegspunkte steigen auf **25 Länder**. Dies erhöht *nicht* automatisch den bisherigen gewichteten Gesamtfortschritt von 49,4 %. Der neueste veröffentlichte Build ist weiterhin 0.1.25; 0.1.26 ist in Vorbereitung. [Länderliste](PARTY-COVERAGE.md).
@@ -63,3 +67,4 @@ Der ausgelieferte Snapshot wurde am **14.11.2026 um 20:47 MEZ** geprüft: **1.19
 **GDELT-Verfügbarkeit bleibt eingeschränkt:** Echte Prüfungen erhielten Rate-Limit- bzw. ungültige Listen-Antworten. Erfolgreiche kontrollierte Browserprüfungen sind kein Verfügbarkeitsnachweis des externen Dienstes. Die externe Nachrichtensuche bleibt nutzbar.
 
 Offen bleiben vollständige aktuelle Parteien-/Kabinettbestände für alle 195 Staaten, weitere amtliche Wahlen/Kalender, Live-Auszählung, kommunale Grenzen/OSM, flächendeckende Kommunaldaten, eigene RSS-Abos, vollständige Übersetzung, Produktionssignierung sowie physische Samsung-/Screenreader-Abnahme.
+
