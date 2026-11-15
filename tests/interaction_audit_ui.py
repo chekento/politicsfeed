@@ -81,7 +81,7 @@ try:
             cdu = page.evaluate("partyRegistry.parties.find(p=>p.short_name==='CDU').id")
             entry = page.locator(f'[data-party-id="{cdu}"]')
             assert entry.count() == 1
-            entry.locator("summary").click()
+            entry.locator(".party-entry-details > summary").click()
             entry.locator(".party-newsroom-link").click()
             assert page.locator(".news-main .item").count() == 2
             assert page.locator('[data-filter="party"]').count() == 1
