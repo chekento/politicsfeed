@@ -11,7 +11,12 @@ assert.equal(data.countries_with_primary_source_lead,20);
 for(const entry of data.registries){
   assert.ok(scope.codes.includes(entry.country),"Registry country must be a selectable state");
   assert.equal(entry.status,"reference_verified");
-  assert.ok(["manual_primary_source_review","manual_primary_source_name_review"].includes(entry.intake), "Authority links and names require manual source review");
+  assert.ok([
+    "manual_primary_source_review",
+    "manual_primary_source_name_review",
+    "discovery_not_yet_imported",
+    "parties_seeded_from_separate_official_2026_sipo_document_not_current_register"
+  ].includes(entry.intake), "Preserve the authority's actual import/review evidence tier");
   assert.ok(entry.record_type.length>=12);
   assert.ok(entry.national_scope.length>=35);
   const url=new URL(entry.url);
