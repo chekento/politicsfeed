@@ -35,8 +35,11 @@ class PartyCatalogTests(unittest.TestCase):
         self.assertEqual(rows["NO"]["candidate_records"],9)
         self.assertEqual(rows["CH"]["candidate_records"],10)
         self.assertEqual(rows["DE"]["coverage_status"],"seeded_incomplete")
-        self.assertEqual(rows["FR"]["coverage_status"],"not_started")
+        self.assertEqual(rows["FR"]["coverage_status"],"seeded_incomplete")
         self.assertIsNone(rows["FR"]["party_total"])
+        for code, minimum in {"NL":37,"PT":24,"GB":15,"IN":16,"FI":9,"MX":6,"HU":4,"US":2,"FR":2,"PL":3,"ES":4}.items():
+            self.assertGreaterEqual(rows[code]["candidate_records"],minimum)
+            self.assertEqual(rows[code]["coverage_status"],"seeded_incomplete")
         self.assertIsNone(rows["DE"]["party_total"])
 
     def test_duplicate_identifiers_are_invalid(self):
@@ -54,10 +57,10 @@ class PartyCatalogTests(unittest.TestCase):
     def test_coverage_summary_is_honest(self):
         data,_=report(self.countries,self.data)
         self.assertEqual(data["countries_in_scope"],195)
-        self.assertEqual(data["countries_with_candidate_entries"],12)
+        self.assertGreaterEqual(data["countries_with_candidate_entries"],23)
         self.assertEqual(data["reviewed_party_entries"],0)
         self.assertEqual(data["fully_covered_countries"],0)
-        self.assertEqual(data["candidate_party_entries"],182)
+        self.assertGreaterEqual(data["candidate_party_entries"],300)
 
     def test_bulk_import_stages_without_assuming_active_party(self):
         with tempfile.TemporaryDirectory() as td:
