@@ -19,11 +19,14 @@ example=next(a for a in original["articles"] if a["source_id"] in {
     s["id"] for s in original["sources"] if s["state"]=="ok"
 })
 updated=copy.deepcopy(original)
-updated["checked_at"]="2026-11-16T06:05:00.000000Z"
-updated["last_success_at"]="2026-11-16T06:05:00.000000Z"
+from datetime import datetime, timedelta
+checked=datetime.fromisoformat(original["checked_at"].replace("Z","+00:00"))
+new_checked=checked+timedelta(minutes=5)
+updated["checked_at"]=new_checked.isoformat().replace("+00:00","Z")
+updated["last_success_at"]=updated["checked_at"]
 updated["articles"].insert(0,{**example,"id":"browser-sync-case-1",
     "title":"Neue überprüfte Testmeldung zur Politik",
-    "published_at":"2026-11-16T06:04:00Z","stale":False})
+    "published_at":(new_checked-timedelta(seconds=10)).isoformat().replace("+00:00","Z"),"stale":False})
 assert updated["checked_at"]>original["checked_at"]
 
 server=subprocess.Popen(["python3","-m","http.server","8775","--bind","127.0.0.1"],
@@ -52,7 +55,7 @@ try:
             expect(page.get_by_text("Neue überprüfte Testmeldung zur Politik",exact=True)).to_be_visible()
             assert page.evaluate("news.checked_at")==updated["checked_at"]
             assert page.evaluate("document.documentElement.scrollWidth")<=width+2
-            current["body"]={**updated,"checked_at":"2026-11-17T06:05:00Z","status":"stale"}
+            current["body"]={**updated,"checked_at":(new_checked+timedelta(minutes=10)).isoformat().replace("+00:00","Z"),"status":"stale"}
             page.get_by_role("button",name="RSS-Datenstand prüfen").click()
             expect(page.locator("#sync")).to_have_attribute("title",__import__("re").compile("Abgleich fehlgeschlagen"))
             assert page.evaluate("news.checked_at")==updated["checked_at"],"Failed update erased the valid data"
