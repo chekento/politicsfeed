@@ -7,6 +7,13 @@ const response=(payload,status=200,headers={})=>new Response(typeof payload==='s
 (async()=>{
   const u=new URL(live.url(query));assert.equal(u.origin,'https://api.gdeltproject.org');assert.equal(u.searchParams.get('query'),'("artificial intelligence" jobs) "Germany"');assert.equal(u.searchParams.get('timespan'),'7d');
   assert.equal(new URL(live.url({...query,country:'ALL'})).searchParams.get('query'),query.query);
+  // Code-review regression: avoid nesting pre-grouped OR blocks, which GDELT rejects.
+  assert.equal(new URL(live.url({query:'(clinton OR sanders)',country:'DE'})).searchParams.get('query'),
+    '(clinton OR sanders) "Germany"');
+  assert.equal(new URL(live.url({query:'clinton OR sanders',country:'DE'})).searchParams.get('query'),
+    '(clinton OR sanders) "Germany"');
+  assert.equal(new URL(live.url({query:'(jobs) AND (AI)',country:'DE'})).searchParams.get('query'),
+    '((jobs) AND (AI)) "Germany"');
   assert.throws(()=>live.options({query:'x'}),e=>e.code==='query');assert.throws(()=>live.options({query:'x'.repeat(251)}),e=>e.code==='query');
   const rows=live.normalize({articles:[row,row,{...row,url:'javascript:alert(1)'},{...row,url:'https://127.0.0.1/admin'},{...row,url:'https://user:pass@example.org'},null]});
   assert.equal(rows.length,1);assert.equal(rows[0].url,'https://news.example.org/ai');assert.equal(rows[0].seen_at,'2026-11-14T12:00:00Z');assert.equal(rows[0].published_at,undefined);
