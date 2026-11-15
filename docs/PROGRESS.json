@@ -33,7 +33,7 @@
       "target": "Parteien und Regierungsverzeichnisse",
       "weight": 10,
       "estimate": 38,
-      "remaining": "182 belegte Namenskandidaten in 12 Staaten; Rechtsstatus und vollständige Kabinette bleiben offen."
+      "remaining": "304 belegte Namenskandidaten in 23 Staaten und amtliche Regierungseinstiege für 64 Staaten; Rechtsstatus und vollständige Kabinette bleiben offen."
     },
     {
       "target": "Responsive App und Bedienung",
@@ -83,9 +83,9 @@
     },
     "catalog_feeds": 66,
     "enabled_feeds": 49,
-    "government_source_countries": 42,
-    "party_name_candidates": 182,
-    "party_name_countries": 12,
+    "government_source_countries": 64,
+    "party_name_candidates": 304,
+    "party_name_countries": 23,
     "official_election_areas": 316
   },
   "validation": {
@@ -120,5 +120,17 @@
     "stale_cache_titles": 84,
     "successful_feeds": 45,
     "failed_feeds": 4
+  },
+  "measured_coverage_scope": "Current development tree; release_snapshot below remains the archived 0.1.25 release proof.",
+  "development": {
+    "candidate": "0.1.26-alpha",
+    "published": false,
+    "source_base": "2474689cea1238e6e39acf2c2b17316755f97645",
+    "ui_keys_per_builtin_language": 191,
+    "verification_matrix": "FEATURE-VERIFICATION.md",
+    "current_snapshot_checked_at": "2026-11-15T18:33:06.854854Z",
+    "current_snapshot_titles": 1202,
+    "weighted_estimate_recalculated": false,
+    "original_reference_images_available_for_exact_comparison": false
   }
 }

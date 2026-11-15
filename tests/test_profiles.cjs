@@ -14,4 +14,8 @@ for(const raw of ['[]','{}','not json',JSON.stringify({format:P.FORMAT,schema:'1
 const unsafe=P.decode(JSON.stringify({format:P.FORMAT,schema:1,preferences:{...input,userSources:[{name:'Local',url:'https://127.0.0.1/rss'}],theme:'unrecognized',country:'XX'}}),ctx);
 assert.equal(unsafe.country,'ALL');assert.equal(unsafe.theme,'dark');assert.deepEqual(unsafe.userSources,[]);
 assert.equal(P.normalize({...input,country:'DE',region:'SH'},ctx).region,'SH');
+const customLayout=[{id:'chronicle',visible:true},{id:'map',visible:false},{id:'news',visible:true},{id:'activity',visible:false}];
+assert.deepEqual(P.decode(P.encode({...input,dashboardLayout:customLayout},ctx),ctx).dashboardLayout,customLayout);
+assert.deepEqual(out.dashboardLayout.map(x=>x.id),['map','news','activity','chronicle']);
 console.log('Preference file round-trip, version/size checks, geographic validation, no imported consent/coordinates and source safety passed.');
+

@@ -37,19 +37,61 @@
       results.push({
         id:p.id,name:p.official_name,country:p.country,
         matched_terms:hit,basis:"explicit_party_name_or_acronym_in_headline",
-        event_verified:false,party_status_verified:p.party_status!=="not_verified",
+        event_verified:false,party_status_verified:["active_verified","inactive_verified","dissolved_verified","banned_verified"].includes(p.party_status),
       });
     }
     return results.slice(0,options.limit??40);
   }
   function counts(articles,parties){
+    return createMatcher(parties).counts(articles);
+  }
+  // Explicit immutable registry snapshot: compile once per loaded registry,
+  // normalize each title once, and keep only a bounded session cache.
+  function createMatcher(parties){
+    const owners=aliasOwners(parties),compiled=[];
+    const normalize=value=>fold(value).replace(/\s+/gu," ");
+    for(const p of parties){
+      const terms=aliases(p).filter(term=>term.length>=3&&!isGeneric(term)&&owners.get(term)?.size===1)
+        .map(term=>({term,value:normalize(term),pattern:new RegExp("(?<![\\p{L}\\p{N}_-])"+normalize(term).split(" ").map(escaped).join("\\s+")+"(?![\\p{L}\\p{N}_-])","u")}));
+      if(terms.length)compiled.push({id:p.id,name:p.official_name,country:p.country,
+        party_status_verified:["active_verified","inactive_verified","dissolved_verified","banned_verified"].includes(p.party_status),terms});
+    }
+    const cache=new Map();
+    function match(title,options={}){
+      const key=normalize(title);
+      let rows=cache.get(key);
+      if(!rows){
+        rows=[];
+        for(const p of compiled){
+          const hits=p.terms.filter(t=>key.includes(t.value)&&t.pattern.test(key)).map(t=>t.term);
+          if(hits.length)rows.push({id:p.id,name:p.name,country:p.country,matched_terms:hits,
+            basis:"explicit_party_name_or_acronym_in_headline",event_verified:false,
+            party_status_verified:p.party_status_verified});
+        }
+        cache.set(key,rows);if(cache.size>512)cache.delete(cache.keys().next().value);
+      }
+      const limit=Number.isInteger(options.limit)?Math.max(0,Math.min(200,options.limit)):40;
+      return rows.slice(0,limit).map(row=>({...row,matched_terms:[...row.matched_terms]}));
+    }
+    function tally(articles){
     const tally=new Map();
     for(const article of articles){
       if(article.stale)continue;
-      for(const hit of find(article.title,parties))
+      for(const hit of match(article.title))
         tally.set(hit.id,(tally.get(hit.id)||0)+1);
     }
     return [...tally.entries()].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]));
+    }
+    return Object.freeze({find:match,counts:tally});
+  }
+  function search(parties,query="",country="ALL",countryName=code=>code){
+    const normalize=value=>String(value??"").normalize("NFKD").replace(/\p{M}/gu,"").toLocaleLowerCase("de").trim();
+    const terms=normalize(query).slice(0,500).split(/\s+/u).filter(Boolean);
+    return parties.filter(p=>{
+      if(country!=="ALL"&&p.country!==country)return false;
+      const fields=[p.official_name,p.short_name,...(p.aliases||[]),...(p.search_tags||[]).map(x=>x.term),p.country,countryName(p.country)].map(normalize);
+      return terms.every(term=>fields.some(value=>value.includes(term)));
+    });
   }
   function query(party,focus="news"){
     const name=party.official_name;
@@ -57,5 +99,6 @@
     const tail=focus==="social"?" (offizielle Social Media Kanäle OR official account)":" (Partei OR Wahl OR Parlament OR party OR election)";
     return '"'+name+'"'+short+tail+" "+(party.country==="DE"?"Deutschland":party.country);
   }
-  window.PoliticsParties=Object.freeze({find,counts,aliases,query,exact});
+  window.PoliticsParties=Object.freeze({find,counts,aliases,query,exact,createMatcher,search});
 })();
+

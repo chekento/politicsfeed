@@ -110,6 +110,20 @@ on:
 permissions:
   contents: read
 jobs:
+  interaction-audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install browser automation
+        run: |
+          python -m pip install playwright==1.56.0
+          python -m playwright install --with-deps chromium
+      - name: Cross-feature workflow audit with actual app previews
+        run: python tests/interaction_audit_ui.py
   live-search:
     runs-on: ubuntu-24.04
     timeout-minutes: 5
@@ -236,6 +250,7 @@ jobs:
             git pull --rebase origin main
             git push origin HEAD:main
           fi
+
 
 
 

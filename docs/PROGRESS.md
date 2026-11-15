@@ -1,3 +1,9 @@
+# Breiter Bedienungs- und Zuverlässigkeitslauf · 15.11.2026
+
+Sichtbare Nachrichtenfilter mit Einzelentfernung und Reset, direkte Partei→RSS-Übergabe, kombinierbare akzenttolerante Registersuche, kompilierte Namenserkennung, Tastaturfokus, transaktionaler Sprachimport und bewusstes Übernehmen neuer RSS-Daten während der Lektüre. Bestehender Gestaltungsrahmen mit lesbareren Platzhaltern/Metadaten und größeren Touch-Zielen. **191 eigene Schlüssel je DE/EN/FR/ES.** Kein neuer APK-Release und keine pauschale Prozent-Erhöhung. [Funktionsmatrix und Grenzen](FEATURE-VERIFICATION.md).
+
+---
+
 # Sprachausbau 15.11.2026 · Entwicklungsbranch, kein neuer APK-Release
 
 Vier Offline-Sprachen mit **166 statt 11 app-eigenen Schlüsseln je Sprache**. Navigation, zentrale RSS-Suchfilter, vollständige Live-Recherche-Bedienung, ausgewählte Einstellungen, Ländernamen und Datums-/Zahlformatierung wurden erweitert. Weitere App-Bereiche bleiben teilweise deutsch; sämtliche Google-Zielsprachen und Produktivbetrieb sind weiterhin offen. Die unten genannten 49,4 % wurden nicht neu geschätzt. [Umfang und Prüfungen](TRANSLATION.md).

@@ -1,3 +1,9 @@
+# Ergänzung 15.11.2026 · Parteien-Namenserkennung
+
+Der neue Matcher kompiliert die unveränderliche geladene Registeransicht einmal, normalisiert jeden Titel einmal und begrenzt den Ergebniscache auf 512 Titel. Der Vergleich gegen die bisherige Implementierung ergab bei **1.202 Schlagzeilen und 304 Parteieinträgen identische Treffer**. Eine lokale Einzelmessung für den gesamten Snapshot einschließlich Aufbau des neuen Matchers benötigte rund **1.756 ms vorher und 51 ms nachher**; ein weiterer Lauf lag bei 1.693/53 ms. Das sind Komponentenbeobachtungen, keine Aussage über die gesamte App oder Samsung-Hardware. `scripts/benchmark_party_matcher.cjs` gibt Umfang, Parität und Messzeiten in CI erneut aus.
+
+Die zusätzliche UI-Prüfung verwendet für Grunddarstellung echte Repository-Daten; spätere gesteuerte Such-/Import-/RSS-Fälle sind Testfixtures. Touch-Ziele, Tastaturfokus, Lesekontinuität und vier Breiten werden separat geprüft.
+
 # PoliticsFeed 0.1.24 · Bedienung und Leistung
 
 Messung: `tests/usability_ui.py`, Chromium auf GitHub Ubuntu 24.04, 4× CPU-Drosselung, 1.097 Schlagzeilen. Gemessen wird der synchrone Aufruf von `changeView('news')` bis zur Rückkehr; vollständige Bildausgabe, LCP, Scroll-FPS, App-Kaltstart und Samsung-Hardwareleistung sind damit nicht gemessen.
@@ -16,3 +22,4 @@ Die Themenberechnung normalisiert Regeln einmal und nutzt einen WeakMap-Zwischen
 Zusätzliche Browserprüfungen bestätigen bei 360/390/834/1440 px: bestehende Meldungsknoten und offene Details bleiben beim Nachladen erhalten, Fokus und Leseposition stimmen, Länderfilter invalidieren die Auswahl, Zoom/Pan/Reset arbeiten ohne horizontalen Seitenüberlauf und ohne Browserfehler.
 
 Die erste Prüfung fand einen Scrollsprung durch geschätzte Offscreen-Höhen. Diese Darstellung wurde entfernt; neue Meldungen werden in einem Fragment angehängt und die Leseposition bleibt erhalten. Physische Samsung- und Screenreader-Abnahme bleiben offen.
+

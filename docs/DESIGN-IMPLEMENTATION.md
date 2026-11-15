@@ -1,3 +1,7 @@
+# Aktualisierung 15.11.2026 · 0.1.26-Entwicklung
+
+Der aktuelle breite Funktions-/Gestaltungslauf ist in [FEATURE-VERIFICATION.md](FEATURE-VERIFICATION.md) dokumentiert. Die ursprünglichen zehn Vorlagen liegen in dieser Arbeitsumgebung nicht als eindeutige Referenzdateien vor; dokumentierte Anforderungen und bestehende App-Aufnahmen dienen der Weiterentwicklung. Keine neue Schätzung pixelgenauer Vorlagentreue. Die folgenden Versionsberichte sind historisch.
+
 # Design implementation, 2026-11-12
 
 **Current: 0.1.24 Alpha.** [Exact release proof](releases/v0.1.24-alpha.md), [current progress](PROGRESS.md) and [performance measurements](PERFORMANCE.md). Earlier version evidence below is historical.
@@ -56,3 +60,4 @@ Maps now expose bounded zoom, reset, keyboard controls and an opt-in drag mode f
 The new four-width usability suite measures news render time under Chromium 4× CPU throttling and checks map controls, retained nodes/disclosures/focus/scroll position, filter invalidation and absence of horizontal overflow. These are browser measurements, not Samsung hardware results. Full ten-screen parity and the worldwide dataset goals remain open.
 
 Headline-topic matching now normalizes rule terms once and caches by article object and current title. Mutation-isolation checks and full-snapshot classification comparison pass. Measurements and their limits: [PERFORMANCE.md](PERFORMANCE.md).
+
