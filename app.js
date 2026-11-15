@@ -470,6 +470,8 @@ function newsFilterControls(){
   section.append(layout);
   const bottom=E("div","news-filter-bottom");
   bottom.append(info("Der Zeitraum gilt für das Veröffentlichungsdatum relativ zur aktuellen Gerätezeit; Meldungen ohne gültiges Datum werden bei einem aktiven Zeitraum ausgeschlossen. Titelthemen sind nur wörtliche Schlüsselwortregeln, keine bestätigten Ereignisse. Alle Filter sind ausdrücklich manuell und jederzeit umkehrbar."));
+  if(location.hostname!=="appassets.androidplatform.net")
+    bottom.append(B("RSS-Datenstand prüfen",()=>refreshNewsSnapshot(),"btn outline"));
   bottom.append(B("Zusatzfilter zurücksetzen",()=>{
     state.newsPeriod="any";state.newsFeed="ALL";state.newsTopic="ALL";state.newsFreshness="all";state.newsVisibleCount=null;
     state.newsFiltersOpen=true;persist();render();
@@ -816,7 +818,6 @@ function governmentTimeline(){
 function newsroom(){
   const h=hero("GLOBAL NEWS INTELLIGENCE","Newsroom","Politische Schlagzeilen aus kuratierten, öffentlich angebotenen RSS-Feeds. Quellen und Abrufzeiten bleiben sichtbar. Keine Artikelvolltexte, keine synthetischen Nachrichten und keine vermeintlichen Live-Wahlergebnisse.");
   const actions=E("div","hero-actions");append(actions,B("Mein Dashboard einrichten",()=>changeView("dashboard"),"btn primary"),B("Wahl-Nachrichtenradar",()=>changeView("elections"),"btn outline"),B("Länderkarte",()=>changeView("world"),"btn outline"),B("Quellenstatus",()=>changeView("sources"),"btn outline"));
-  if(location.hostname!=="appassets.androidplatform.net")actions.append(B("RSS-Datenstand prüfen",()=>refreshNewsSnapshot(),"btn outline"));
   h.append(actions);view.append(h,topStats(),filters());
   if(window.PoliticsLiveResearch){const live=E("details","live-research");view.querySelector('.news-filter-panel').append(live);window.PoliticsLiveResearch.mount(live,{E,B,A,info,time,countries:ISO,countryName})}
   view.append(countryBrief(),prioritizedTopicOverview(),politicalSignalBoard());
