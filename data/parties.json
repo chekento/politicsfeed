@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "version": "0.1.25-alpha",
-  "generated_on": "2026-11-14",
-  "scope": "Partial primary-source party-name candidates in DE, CA, AU, NZ, IE, BR and ZA. South African names are a parliamentary listing snapshot, not the complete legal party register. Global and subnational coverage incomplete.",
+  "version": "0.1.26-alpha",
+  "generated_on": "2026-11-15",
+  "scope": "Incomplete primary-source party-name candidates across 195-country scope. Electoral designations, registered parties and parliamentary group labels are different evidence types; no current legal status or complete country registry certified.",
   "source_policy": "Party entries remain unverified until checked against country-specific legal authority; public title-only facts with primary source. Social handles MUST be sourced before addition.",
   "parties": [
     {
@@ -7076,6 +7076,4605 @@
         "last_checked_on": "2026-11-14",
         "next_check_on": "2026-12-14",
         "method": "named_parliamentary_party_listing",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nl:vvd",
+      "country": "NL",
+      "jurisdiction": "national",
+      "official_name": "VVD",
+      "short_name": "VVD",
+      "aliases": [
+        "VVD"
+      ],
+      "search_tags": [
+        {
+          "term": "VVD",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_designation_register",
+        "url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Registered Tweede Kamer election designation on the reviewed Kiesraad page, not proof of legal status, current activity or completeness of all Dutch political organisations."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nl:cda",
+      "country": "NL",
+      "jurisdiction": "national",
+      "official_name": "CDA",
+      "short_name": "CDA",
+      "aliases": [
+        "CDA"
+      ],
+      "search_tags": [
+        {
+          "term": "CDA",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_designation_register",
+        "url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Registered Tweede Kamer election designation on the reviewed Kiesraad page, not proof of legal status, current activity or completeness of all Dutch political organisations."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nl:d66",
+      "country": "NL",
+      "jurisdiction": "national",
+      "official_name": "D66",
+      "short_name": "D66",
+      "aliases": [
+        "D66"
+      ],
+      "search_tags": [
+        {
+          "term": "D66",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_designation_register",
+        "url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Registered Tweede Kamer election designation on the reviewed Kiesraad page, not proof of legal status, current activity or completeness of all Dutch political organisations."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nl:staatkundig-gereformeerde-partij-sgp",
+      "country": "NL",
+      "jurisdiction": "national",
+      "official_name": "Staatkundig Gereformeerde Partij (SGP)",
+      "short_name": "SGP",
+      "aliases": [
+        "Staatkundig Gereformeerde Partij (SGP)",
+        "SGP"
+      ],
+      "search_tags": [
+        {
+          "term": "Staatkundig Gereformeerde Partij (SGP)",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "SGP",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_designation_register",
+        "url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Registered Tweede Kamer election designation on the reviewed Kiesraad page, not proof of legal status, current activity or completeness of all Dutch political organisations."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nl:sp-socialistische-partij",
+      "country": "NL",
+      "jurisdiction": "national",
+      "official_name": "SP (Socialistische Partij)",
+      "short_name": "SP",
+      "aliases": [
+        "SP (Socialistische Partij)",
+        "SP"
+      ],
+      "search_tags": [
+        {
+          "term": "SP (Socialistische Partij)",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_designation_register",
+        "url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Registered Tweede Kamer election designation on the reviewed Kiesraad page, not proof of legal status, current activity or completeness of all Dutch political organisations."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nl:christenunie",
+      "country": "NL",
+      "jurisdiction": "national",
+      "official_name": "ChristenUnie",
+      "short_name": null,
+      "aliases": [
+        "ChristenUnie"
+      ],
+      "search_tags": [
+        {
+          "term": "ChristenUnie",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_designation_register",
+        "url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Registered Tweede Kamer election designation on the reviewed Kiesraad page, not proof of legal status, current activity or completeness of all Dutch political organisations."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nl:partij-voor-de-dieren",
+      "country": "NL",
+      "jurisdiction": "national",
+      "official_name": "Partij voor de Dieren",
+      "short_name": null,
+      "aliases": [
+        "Partij voor de Dieren"
+      ],
+      "search_tags": [
+        {
+          "term": "Partij voor de Dieren",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_designation_register",
+        "url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Registered Tweede Kamer election designation on the reviewed Kiesraad page, not proof of legal status, current activity or completeness of all Dutch political organisations."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nl:pvv-partij-voor-de-vrijheid",
+      "country": "NL",
+      "jurisdiction": "national",
+      "official_name": "PVV (Partij voor de Vrijheid)",
+      "short_name": "PVV",
+      "aliases": [
+        "PVV (Partij voor de Vrijheid)",
+        "PVV"
+      ],
+      "search_tags": [
+        {
+          "term": "PVV (Partij voor de Vrijheid)",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "PVV",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_designation_register",
+        "url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Registered Tweede Kamer election designation on the reviewed Kiesraad page, not proof of legal status, current activity or completeness of all Dutch political organisations."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nl:piratenpartij",
+      "country": "NL",
+      "jurisdiction": "national",
+      "official_name": "Piratenpartij",
+      "short_name": null,
+      "aliases": [
+        "Piratenpartij"
+      ],
+      "search_tags": [
+        {
+          "term": "Piratenpartij",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_designation_register",
+        "url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Registered Tweede Kamer election designation on the reviewed Kiesraad page, not proof of legal status, current activity or completeness of all Dutch political organisations."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nl:50plus",
+      "country": "NL",
+      "jurisdiction": "national",
+      "official_name": "50PLUS",
+      "short_name": null,
+      "aliases": [
+        "50PLUS"
+      ],
+      "search_tags": [
+        {
+          "term": "50PLUS",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_designation_register",
+        "url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Registered Tweede Kamer election designation on the reviewed Kiesraad page, not proof of legal status, current activity or completeness of all Dutch political organisations."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nl:lp-libertaire-partij",
+      "country": "NL",
+      "jurisdiction": "national",
+      "official_name": "LP (Libertaire Partij)",
+      "short_name": "LP",
+      "aliases": [
+        "LP (Libertaire Partij)",
+        "LP"
+      ],
+      "search_tags": [
+        {
+          "term": "LP (Libertaire Partij)",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_designation_register",
+        "url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Registered Tweede Kamer election designation on the reviewed Kiesraad page, not proof of legal status, current activity or completeness of all Dutch political organisations."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nl:denk",
+      "country": "NL",
+      "jurisdiction": "national",
+      "official_name": "DENK",
+      "short_name": null,
+      "aliases": [
+        "DENK"
+      ],
+      "search_tags": [
+        {
+          "term": "DENK",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_designation_register",
+        "url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Registered Tweede Kamer election designation on the reviewed Kiesraad page, not proof of legal status, current activity or completeness of all Dutch political organisations."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nl:forum-voor-democratie",
+      "country": "NL",
+      "jurisdiction": "national",
+      "official_name": "Forum voor Democratie",
+      "short_name": "FvD",
+      "aliases": [
+        "Forum voor Democratie",
+        "FvD"
+      ],
+      "search_tags": [
+        {
+          "term": "Forum voor Democratie",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "FvD",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_designation_register",
+        "url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Registered Tweede Kamer election designation on the reviewed Kiesraad page, not proof of legal status, current activity or completeness of all Dutch political organisations."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nl:bij1",
+      "country": "NL",
+      "jurisdiction": "national",
+      "official_name": "BIJ1",
+      "short_name": null,
+      "aliases": [
+        "BIJ1"
+      ],
+      "search_tags": [
+        {
+          "term": "BIJ1",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_designation_register",
+        "url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Registered Tweede Kamer election designation on the reviewed Kiesraad page, not proof of legal status, current activity or completeness of all Dutch political organisations."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nl:bbb",
+      "country": "NL",
+      "jurisdiction": "national",
+      "official_name": "BBB",
+      "short_name": null,
+      "aliases": [
+        "BBB"
+      ],
+      "search_tags": [
+        {
+          "term": "BBB",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_designation_register",
+        "url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Registered Tweede Kamer election designation on the reviewed Kiesraad page, not proof of legal status, current activity or completeness of all Dutch political organisations."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nl:volt",
+      "country": "NL",
+      "jurisdiction": "national",
+      "official_name": "Volt",
+      "short_name": null,
+      "aliases": [
+        "Volt"
+      ],
+      "search_tags": [
+        {
+          "term": "Volt",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_designation_register",
+        "url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Registered Tweede Kamer election designation on the reviewed Kiesraad page, not proof of legal status, current activity or completeness of all Dutch political organisations."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nl:ja21",
+      "country": "NL",
+      "jurisdiction": "national",
+      "official_name": "JA21",
+      "short_name": null,
+      "aliases": [
+        "JA21"
+      ],
+      "search_tags": [
+        {
+          "term": "JA21",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_designation_register",
+        "url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Registered Tweede Kamer election designation on the reviewed Kiesraad page, not proof of legal status, current activity or completeness of all Dutch political organisations."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nl:belang-van-nederland-bvnl",
+      "country": "NL",
+      "jurisdiction": "national",
+      "official_name": "Belang Van Nederland (BVNL)",
+      "short_name": "BVNL",
+      "aliases": [
+        "Belang Van Nederland (BVNL)",
+        "BVNL"
+      ],
+      "search_tags": [
+        {
+          "term": "Belang Van Nederland (BVNL)",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "BVNL",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_designation_register",
+        "url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Registered Tweede Kamer election designation on the reviewed Kiesraad page, not proof of legal status, current activity or completeness of all Dutch political organisations."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nl:nieuw-sociaal-contract-nsc",
+      "country": "NL",
+      "jurisdiction": "national",
+      "official_name": "Nieuw Sociaal Contract (NSC)",
+      "short_name": "NSC",
+      "aliases": [
+        "Nieuw Sociaal Contract (NSC)",
+        "NSC"
+      ],
+      "search_tags": [
+        {
+          "term": "Nieuw Sociaal Contract (NSC)",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "NSC",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_designation_register",
+        "url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Registered Tweede Kamer election designation on the reviewed Kiesraad page, not proof of legal status, current activity or completeness of all Dutch political organisations."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nl:nl-plan",
+      "country": "NL",
+      "jurisdiction": "national",
+      "official_name": "NL PLAN",
+      "short_name": null,
+      "aliases": [
+        "NL PLAN"
+      ],
+      "search_tags": [
+        {
+          "term": "NL PLAN",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_designation_register",
+        "url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Registered Tweede Kamer election designation on the reviewed Kiesraad page, not proof of legal status, current activity or completeness of all Dutch political organisations."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nl:ellect",
+      "country": "NL",
+      "jurisdiction": "national",
+      "official_name": "ELLECT",
+      "short_name": null,
+      "aliases": [
+        "ELLECT"
+      ],
+      "search_tags": [
+        {
+          "term": "ELLECT",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_designation_register",
+        "url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Registered Tweede Kamer election designation on the reviewed Kiesraad page, not proof of legal status, current activity or completeness of all Dutch political organisations."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nl:vrij-verbond",
+      "country": "NL",
+      "jurisdiction": "national",
+      "official_name": "Vrij Verbond",
+      "short_name": null,
+      "aliases": [
+        "Vrij Verbond"
+      ],
+      "search_tags": [
+        {
+          "term": "Vrij Verbond",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_designation_register",
+        "url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Registered Tweede Kamer election designation on the reviewed Kiesraad page, not proof of legal status, current activity or completeness of all Dutch political organisations."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nl:de-linie",
+      "country": "NL",
+      "jurisdiction": "national",
+      "official_name": "DE LINIE",
+      "short_name": null,
+      "aliases": [
+        "DE LINIE"
+      ],
+      "search_tags": [
+        {
+          "term": "DE LINIE",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_designation_register",
+        "url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Registered Tweede Kamer election designation on the reviewed Kiesraad page, not proof of legal status, current activity or completeness of all Dutch political organisations."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nl:vrede-voor-dieren",
+      "country": "NL",
+      "jurisdiction": "national",
+      "official_name": "Vrede voor Dieren",
+      "short_name": null,
+      "aliases": [
+        "Vrede voor Dieren"
+      ],
+      "search_tags": [
+        {
+          "term": "Vrede voor Dieren",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_designation_register",
+        "url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Registered Tweede Kamer election designation on the reviewed Kiesraad page, not proof of legal status, current activity or completeness of all Dutch political organisations."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nl:partij-voor-de-rechtsstaat",
+      "country": "NL",
+      "jurisdiction": "national",
+      "official_name": "Partij voor de Rechtsstaat",
+      "short_name": null,
+      "aliases": [
+        "Partij voor de Rechtsstaat"
+      ],
+      "search_tags": [
+        {
+          "term": "Partij voor de Rechtsstaat",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_designation_register",
+        "url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Registered Tweede Kamer election designation on the reviewed Kiesraad page, not proof of legal status, current activity or completeness of all Dutch political organisations."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nl:fnp",
+      "country": "NL",
+      "jurisdiction": "national",
+      "official_name": "FNP",
+      "short_name": null,
+      "aliases": [
+        "FNP"
+      ],
+      "search_tags": [
+        {
+          "term": "FNP",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_designation_register",
+        "url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Registered Tweede Kamer election designation on the reviewed Kiesraad page, not proof of legal status, current activity or completeness of all Dutch political organisations."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nl:lef-voor-de-nieuwe-generatie",
+      "country": "NL",
+      "jurisdiction": "national",
+      "official_name": "LEF - Voor de Nieuwe Generatie",
+      "short_name": "LEF",
+      "aliases": [
+        "LEF - Voor de Nieuwe Generatie",
+        "LEF"
+      ],
+      "search_tags": [
+        {
+          "term": "LEF - Voor de Nieuwe Generatie",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "LEF",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_designation_register",
+        "url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Registered Tweede Kamer election designation on the reviewed Kiesraad page, not proof of legal status, current activity or completeness of all Dutch political organisations."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nl:liberale-partij",
+      "country": "NL",
+      "jurisdiction": "national",
+      "official_name": "Liberale Partij",
+      "short_name": null,
+      "aliases": [
+        "Liberale Partij"
+      ],
+      "search_tags": [
+        {
+          "term": "Liberale Partij",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_designation_register",
+        "url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Registered Tweede Kamer election designation on the reviewed Kiesraad page, not proof of legal status, current activity or completeness of all Dutch political organisations."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nl:1-wereld-1-toekomst-1w1t",
+      "country": "NL",
+      "jurisdiction": "national",
+      "official_name": "1 WERELD 1 TOEKOMST (1W1T)",
+      "short_name": "1W1T",
+      "aliases": [
+        "1 WERELD 1 TOEKOMST (1W1T)",
+        "1W1T"
+      ],
+      "search_tags": [
+        {
+          "term": "1 WERELD 1 TOEKOMST (1W1T)",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "1W1T",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_designation_register",
+        "url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Registered Tweede Kamer election designation on the reviewed Kiesraad page, not proof of legal status, current activity or completeness of all Dutch political organisations."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nl:hart-voor-vrijheid",
+      "country": "NL",
+      "jurisdiction": "national",
+      "official_name": "Hart voor Vrijheid",
+      "short_name": null,
+      "aliases": [
+        "Hart voor Vrijheid"
+      ],
+      "search_tags": [
+        {
+          "term": "Hart voor Vrijheid",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_designation_register",
+        "url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Registered Tweede Kamer election designation on the reviewed Kiesraad page, not proof of legal status, current activity or completeness of all Dutch political organisations."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nl:orda-orp",
+      "country": "NL",
+      "jurisdiction": "national",
+      "official_name": "ORDA / ORP",
+      "short_name": "ORDA",
+      "aliases": [
+        "ORDA / ORP",
+        "ORDA"
+      ],
+      "search_tags": [
+        {
+          "term": "ORDA / ORP",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "ORDA",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_designation_register",
+        "url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Registered Tweede Kamer election designation on the reviewed Kiesraad page, not proof of legal status, current activity or completeness of all Dutch political organisations."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nl:pdib-partij-voor-democratie-in-balans",
+      "country": "NL",
+      "jurisdiction": "national",
+      "official_name": "PDIB (Partij voor Democratie in Balans)",
+      "short_name": "PDIB",
+      "aliases": [
+        "PDIB (Partij voor Democratie in Balans)",
+        "PDIB"
+      ],
+      "search_tags": [
+        {
+          "term": "PDIB (Partij voor Democratie in Balans)",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "PDIB",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_designation_register",
+        "url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Registered Tweede Kamer election designation on the reviewed Kiesraad page, not proof of legal status, current activity or completeness of all Dutch political organisations."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nl:resoluut",
+      "country": "NL",
+      "jurisdiction": "national",
+      "official_name": "RESOLUUT",
+      "short_name": null,
+      "aliases": [
+        "RESOLUUT"
+      ],
+      "search_tags": [
+        {
+          "term": "RESOLUUT",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_designation_register",
+        "url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Registered Tweede Kamer election designation on the reviewed Kiesraad page, not proof of legal status, current activity or completeness of all Dutch political organisations."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nl:de-nederlandse-alliantie-dna",
+      "country": "NL",
+      "jurisdiction": "national",
+      "official_name": "De Nederlandse Alliantie (DNA)",
+      "short_name": "DNA",
+      "aliases": [
+        "De Nederlandse Alliantie (DNA)",
+        "DNA"
+      ],
+      "search_tags": [
+        {
+          "term": "De Nederlandse Alliantie (DNA)",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "DNA",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_designation_register",
+        "url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Registered Tweede Kamer election designation on the reviewed Kiesraad page, not proof of legal status, current activity or completeness of all Dutch political organisations."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nl:mijn-stem-telt-het-burgerinitiatief-mst",
+      "country": "NL",
+      "jurisdiction": "national",
+      "official_name": "Mijn Stem Telt! Het Burgerinitiatief (MST)",
+      "short_name": "MST",
+      "aliases": [
+        "Mijn Stem Telt! Het Burgerinitiatief (MST)",
+        "MST"
+      ],
+      "search_tags": [
+        {
+          "term": "Mijn Stem Telt! Het Burgerinitiatief (MST)",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "MST",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_designation_register",
+        "url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Registered Tweede Kamer election designation on the reviewed Kiesraad page, not proof of legal status, current activity or completeness of all Dutch political organisations."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nl:herstel-nederland",
+      "country": "NL",
+      "jurisdiction": "national",
+      "official_name": "Herstel Nederland",
+      "short_name": null,
+      "aliases": [
+        "Herstel Nederland"
+      ],
+      "search_tags": [
+        {
+          "term": "Herstel Nederland",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_designation_register",
+        "url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Registered Tweede Kamer election designation on the reviewed Kiesraad page, not proof of legal status, current activity or completeness of all Dutch political organisations."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:nl:progressief-nederland-pro",
+      "country": "NL",
+      "jurisdiction": "national",
+      "official_name": "Progressief Nederland (PRO)",
+      "short_name": "PRO",
+      "aliases": [
+        "Progressief Nederland (PRO)",
+        "PRO"
+      ],
+      "search_tags": [
+        {
+          "term": "Progressief Nederland (PRO)",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "PRO",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_designation_register",
+        "url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Registered Tweede Kamer election designation on the reviewed Kiesraad page, not proof of legal status, current activity or completeness of all Dutch political organisations."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:pt:partido-comunista-portugues",
+      "country": "PT",
+      "jurisdiction": "national",
+      "official_name": "Partido Comunista Português",
+      "short_name": "PCP",
+      "aliases": [
+        "Partido Comunista Português",
+        "PCP"
+      ],
+      "search_tags": [
+        {
+          "term": "Partido Comunista Português",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "PCP",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_constitutional_party_register_listing",
+        "url": "https://www.cne.pt/content/partidos-politicos-1",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Named on the Portuguese national election commission's reproduction of the constitutional parties register; dated validity and party legal status must be independently reviewed."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:pt:cds-partido-popular",
+      "country": "PT",
+      "jurisdiction": "national",
+      "official_name": "CDS - Partido Popular",
+      "short_name": "CDS-PP",
+      "aliases": [
+        "CDS - Partido Popular",
+        "CDS-PP"
+      ],
+      "search_tags": [
+        {
+          "term": "CDS - Partido Popular",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "CDS-PP",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_constitutional_party_register_listing",
+        "url": "https://www.cne.pt/content/partidos-politicos-1",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Named on the Portuguese national election commission's reproduction of the constitutional parties register; dated validity and party legal status must be independently reviewed."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:pt:partido-social-democrata",
+      "country": "PT",
+      "jurisdiction": "national",
+      "official_name": "Partido Social Democrata",
+      "short_name": "PPD/PSD",
+      "aliases": [
+        "Partido Social Democrata",
+        "PPD/PSD"
+      ],
+      "search_tags": [
+        {
+          "term": "Partido Social Democrata",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "PPD/PSD",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_constitutional_party_register_listing",
+        "url": "https://www.cne.pt/content/partidos-politicos-1",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Named on the Portuguese national election commission's reproduction of the constitutional parties register; dated validity and party legal status must be independently reviewed."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:pt:partido-socialista",
+      "country": "PT",
+      "jurisdiction": "national",
+      "official_name": "Partido Socialista",
+      "short_name": "PS",
+      "aliases": [
+        "Partido Socialista",
+        "PS"
+      ],
+      "search_tags": [
+        {
+          "term": "Partido Socialista",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_constitutional_party_register_listing",
+        "url": "https://www.cne.pt/content/partidos-politicos-1",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Named on the Portuguese national election commission's reproduction of the constitutional parties register; dated validity and party legal status must be independently reviewed."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:pt:partido-comunista-dos-trabalhadores-portugueses",
+      "country": "PT",
+      "jurisdiction": "national",
+      "official_name": "Partido Comunista dos Trabalhadores Portugueses",
+      "short_name": "PCTP/MRPP",
+      "aliases": [
+        "Partido Comunista dos Trabalhadores Portugueses",
+        "PCTP/MRPP"
+      ],
+      "search_tags": [
+        {
+          "term": "Partido Comunista dos Trabalhadores Portugueses",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "PCTP/MRPP",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_constitutional_party_register_listing",
+        "url": "https://www.cne.pt/content/partidos-politicos-1",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Named on the Portuguese national election commission's reproduction of the constitutional parties register; dated validity and party legal status must be independently reviewed."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:pt:partido-popular-monarquico",
+      "country": "PT",
+      "jurisdiction": "national",
+      "official_name": "Partido Popular Monárquico",
+      "short_name": "PPM",
+      "aliases": [
+        "Partido Popular Monárquico",
+        "PPM"
+      ],
+      "search_tags": [
+        {
+          "term": "Partido Popular Monárquico",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "PPM",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_constitutional_party_register_listing",
+        "url": "https://www.cne.pt/content/partidos-politicos-1",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Named on the Portuguese national election commission's reproduction of the constitutional parties register; dated validity and party legal status must be independently reviewed."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:pt:partido-ecologista-os-verdes",
+      "country": "PT",
+      "jurisdiction": "national",
+      "official_name": "Partido Ecologista Os Verdes",
+      "short_name": "PEV",
+      "aliases": [
+        "Partido Ecologista Os Verdes",
+        "PEV"
+      ],
+      "search_tags": [
+        {
+          "term": "Partido Ecologista Os Verdes",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "PEV",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_constitutional_party_register_listing",
+        "url": "https://www.cne.pt/content/partidos-politicos-1",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Named on the Portuguese national election commission's reproduction of the constitutional parties register; dated validity and party legal status must be independently reviewed."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:pt:partido-da-terra",
+      "country": "PT",
+      "jurisdiction": "national",
+      "official_name": "Partido da Terra",
+      "short_name": "MPT",
+      "aliases": [
+        "Partido da Terra",
+        "MPT"
+      ],
+      "search_tags": [
+        {
+          "term": "Partido da Terra",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "MPT",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_constitutional_party_register_listing",
+        "url": "https://www.cne.pt/content/partidos-politicos-1",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Named on the Portuguese national election commission's reproduction of the constitutional parties register; dated validity and party legal status must be independently reviewed."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:pt:bloco-de-esquerda",
+      "country": "PT",
+      "jurisdiction": "national",
+      "official_name": "Bloco de Esquerda",
+      "short_name": "BE",
+      "aliases": [
+        "Bloco de Esquerda",
+        "BE"
+      ],
+      "search_tags": [
+        {
+          "term": "Bloco de Esquerda",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_constitutional_party_register_listing",
+        "url": "https://www.cne.pt/content/partidos-politicos-1",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Named on the Portuguese national election commission's reproduction of the constitutional parties register; dated validity and party legal status must be independently reviewed."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:pt:partido-trabalhista-portugues",
+      "country": "PT",
+      "jurisdiction": "national",
+      "official_name": "Partido Trabalhista Português",
+      "short_name": "PTP",
+      "aliases": [
+        "Partido Trabalhista Português",
+        "PTP"
+      ],
+      "search_tags": [
+        {
+          "term": "Partido Trabalhista Português",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "PTP",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_constitutional_party_register_listing",
+        "url": "https://www.cne.pt/content/partidos-politicos-1",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Named on the Portuguese national election commission's reproduction of the constitutional parties register; dated validity and party legal status must be independently reviewed."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:pt:pessoas-animais-natureza",
+      "country": "PT",
+      "jurisdiction": "national",
+      "official_name": "PESSOAS-ANIMAIS-NATUREZA",
+      "short_name": "PAN",
+      "aliases": [
+        "PESSOAS-ANIMAIS-NATUREZA",
+        "PAN"
+      ],
+      "search_tags": [
+        {
+          "term": "PESSOAS-ANIMAIS-NATUREZA",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "PAN",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_constitutional_party_register_listing",
+        "url": "https://www.cne.pt/content/partidos-politicos-1",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Named on the Portuguese national election commission's reproduction of the constitutional parties register; dated validity and party legal status must be independently reviewed."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:pt:movimento-alternativa-socialista",
+      "country": "PT",
+      "jurisdiction": "national",
+      "official_name": "Movimento Alternativa Socialista",
+      "short_name": "MAS",
+      "aliases": [
+        "Movimento Alternativa Socialista",
+        "MAS"
+      ],
+      "search_tags": [
+        {
+          "term": "Movimento Alternativa Socialista",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "MAS",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_constitutional_party_register_listing",
+        "url": "https://www.cne.pt/content/partidos-politicos-1",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Named on the Portuguese national election commission's reproduction of the constitutional parties register; dated validity and party legal status must be independently reviewed."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:pt:livre",
+      "country": "PT",
+      "jurisdiction": "national",
+      "official_name": "LIVRE",
+      "short_name": null,
+      "aliases": [
+        "LIVRE"
+      ],
+      "search_tags": [
+        {
+          "term": "LIVRE",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_constitutional_party_register_listing",
+        "url": "https://www.cne.pt/content/partidos-politicos-1",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Named on the Portuguese national election commission's reproduction of the constitutional parties register; dated validity and party legal status must be independently reviewed."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:pt:juntos-pelo-povo",
+      "country": "PT",
+      "jurisdiction": "national",
+      "official_name": "Juntos pelo Povo",
+      "short_name": "JPP",
+      "aliases": [
+        "Juntos pelo Povo",
+        "JPP"
+      ],
+      "search_tags": [
+        {
+          "term": "Juntos pelo Povo",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "JPP",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_constitutional_party_register_listing",
+        "url": "https://www.cne.pt/content/partidos-politicos-1",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Named on the Portuguese national election commission's reproduction of the constitutional parties register; dated validity and party legal status must be independently reviewed."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:pt:alternativa-democratica-nacional",
+      "country": "PT",
+      "jurisdiction": "national",
+      "official_name": "ALTERNATIVA DEMOCRÁTICA NACIONAL",
+      "short_name": "ADN",
+      "aliases": [
+        "ALTERNATIVA DEMOCRÁTICA NACIONAL",
+        "ADN"
+      ],
+      "search_tags": [
+        {
+          "term": "ALTERNATIVA DEMOCRÁTICA NACIONAL",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "ADN",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_constitutional_party_register_listing",
+        "url": "https://www.cne.pt/content/partidos-politicos-1",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Named on the Portuguese national election commission's reproduction of the constitutional parties register; dated validity and party legal status must be independently reviewed."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:pt:nos-cidadaos",
+      "country": "PT",
+      "jurisdiction": "national",
+      "official_name": "Nós, Cidadãos!",
+      "short_name": "NC",
+      "aliases": [
+        "Nós, Cidadãos!",
+        "NC"
+      ],
+      "search_tags": [
+        {
+          "term": "Nós, Cidadãos!",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_constitutional_party_register_listing",
+        "url": "https://www.cne.pt/content/partidos-politicos-1",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Named on the Portuguese national election commission's reproduction of the constitutional parties register; dated validity and party legal status must be independently reviewed."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:pt:a-tua",
+      "country": "PT",
+      "jurisdiction": "national",
+      "official_name": "(A)TUA",
+      "short_name": null,
+      "aliases": [
+        "(A)TUA"
+      ],
+      "search_tags": [
+        {
+          "term": "(A)TUA",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_constitutional_party_register_listing",
+        "url": "https://www.cne.pt/content/partidos-politicos-1",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Named on the Portuguese national election commission's reproduction of the constitutional parties register; dated validity and party legal status must be independently reviewed."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:pt:iniciativa-liberal",
+      "country": "PT",
+      "jurisdiction": "national",
+      "official_name": "Iniciativa Liberal",
+      "short_name": "IL",
+      "aliases": [
+        "Iniciativa Liberal",
+        "IL"
+      ],
+      "search_tags": [
+        {
+          "term": "Iniciativa Liberal",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_constitutional_party_register_listing",
+        "url": "https://www.cne.pt/content/partidos-politicos-1",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Named on the Portuguese national election commission's reproduction of the constitutional parties register; dated validity and party legal status must be independently reviewed."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:pt:chega",
+      "country": "PT",
+      "jurisdiction": "national",
+      "official_name": "CHEGA",
+      "short_name": null,
+      "aliases": [
+        "CHEGA"
+      ],
+      "search_tags": [
+        {
+          "term": "CHEGA",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_constitutional_party_register_listing",
+        "url": "https://www.cne.pt/content/partidos-politicos-1",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Named on the Portuguese national election commission's reproduction of the constitutional parties register; dated validity and party legal status must be independently reviewed."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:pt:reagir-incluir-reciclar",
+      "country": "PT",
+      "jurisdiction": "national",
+      "official_name": "Reagir Incluir Reciclar",
+      "short_name": "RIR",
+      "aliases": [
+        "Reagir Incluir Reciclar",
+        "RIR"
+      ],
+      "search_tags": [
+        {
+          "term": "Reagir Incluir Reciclar",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "RIR",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_constitutional_party_register_listing",
+        "url": "https://www.cne.pt/content/partidos-politicos-1",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Named on the Portuguese national election commission's reproduction of the constitutional parties register; dated validity and party legal status must be independently reviewed."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:pt:volt-portugal",
+      "country": "PT",
+      "jurisdiction": "national",
+      "official_name": "Volt Portugal",
+      "short_name": "VP",
+      "aliases": [
+        "Volt Portugal",
+        "VP"
+      ],
+      "search_tags": [
+        {
+          "term": "Volt Portugal",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_constitutional_party_register_listing",
+        "url": "https://www.cne.pt/content/partidos-politicos-1",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Named on the Portuguese national election commission's reproduction of the constitutional parties register; dated validity and party legal status must be independently reviewed."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:pt:nova-direita",
+      "country": "PT",
+      "jurisdiction": "national",
+      "official_name": "NOVA DIREITA",
+      "short_name": "ND",
+      "aliases": [
+        "NOVA DIREITA",
+        "ND"
+      ],
+      "search_tags": [
+        {
+          "term": "NOVA DIREITA",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_constitutional_party_register_listing",
+        "url": "https://www.cne.pt/content/partidos-politicos-1",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Named on the Portuguese national election commission's reproduction of the constitutional parties register; dated validity and party legal status must be independently reviewed."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:pt:partido-liberal-social",
+      "country": "PT",
+      "jurisdiction": "national",
+      "official_name": "Partido Liberal Social",
+      "short_name": "PLS",
+      "aliases": [
+        "Partido Liberal Social",
+        "PLS"
+      ],
+      "search_tags": [
+        {
+          "term": "Partido Liberal Social",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "PLS",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_constitutional_party_register_listing",
+        "url": "https://www.cne.pt/content/partidos-politicos-1",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Named on the Portuguese national election commission's reproduction of the constitutional parties register; dated validity and party legal status must be independently reviewed."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:pt:trabalhadores-unidos",
+      "country": "PT",
+      "jurisdiction": "national",
+      "official_name": "Trabalhadores Unidos",
+      "short_name": "TU",
+      "aliases": [
+        "Trabalhadores Unidos",
+        "TU"
+      ],
+      "search_tags": [
+        {
+          "term": "Trabalhadores Unidos",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_constitutional_party_register_listing",
+        "url": "https://www.cne.pt/content/partidos-politicos-1",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Named on the Portuguese national election commission's reproduction of the constitutional parties register; dated validity and party legal status must be independently reviewed."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:gb:labour-party",
+      "country": "GB",
+      "jurisdiction": "unknown",
+      "official_name": "Labour Party",
+      "short_name": "Labour",
+      "aliases": [
+        "Labour Party",
+        "Labour"
+      ],
+      "search_tags": [
+        {
+          "term": "Labour Party",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "Labour",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_affiliation_listing",
+        "url": "https://members.parliament.uk/parties/Commons/",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Party name as displayed for current Commons representatives; parliamentary representation is distinct from universal legal registration or all UK parties."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:gb:conservative-and-unionist-party",
+      "country": "GB",
+      "jurisdiction": "unknown",
+      "official_name": "Conservative and Unionist Party",
+      "short_name": "Conservative",
+      "aliases": [
+        "Conservative and Unionist Party",
+        "Conservative"
+      ],
+      "search_tags": [
+        {
+          "term": "Conservative and Unionist Party",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "Conservative",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_affiliation_listing",
+        "url": "https://members.parliament.uk/parties/Commons/",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Party name as displayed for current Commons representatives; parliamentary representation is distinct from universal legal registration or all UK parties."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:gb:liberal-democrats",
+      "country": "GB",
+      "jurisdiction": "unknown",
+      "official_name": "Liberal Democrats",
+      "short_name": "Liberal Democrat",
+      "aliases": [
+        "Liberal Democrats",
+        "Liberal Democrat"
+      ],
+      "search_tags": [
+        {
+          "term": "Liberal Democrats",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "Liberal Democrat",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_affiliation_listing",
+        "url": "https://members.parliament.uk/parties/Commons/",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Party name as displayed for current Commons representatives; parliamentary representation is distinct from universal legal registration or all UK parties."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:gb:reform-uk",
+      "country": "GB",
+      "jurisdiction": "unknown",
+      "official_name": "Reform UK",
+      "short_name": null,
+      "aliases": [
+        "Reform UK"
+      ],
+      "search_tags": [
+        {
+          "term": "Reform UK",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_affiliation_listing",
+        "url": "https://members.parliament.uk/parties/Commons/",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Party name as displayed for current Commons representatives; parliamentary representation is distinct from universal legal registration or all UK parties."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:gb:scottish-national-party",
+      "country": "GB",
+      "jurisdiction": "unknown",
+      "official_name": "Scottish National Party",
+      "short_name": "SNP",
+      "aliases": [
+        "Scottish National Party",
+        "SNP"
+      ],
+      "search_tags": [
+        {
+          "term": "Scottish National Party",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "SNP",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_affiliation_listing",
+        "url": "https://members.parliament.uk/parties/Commons/",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Party name as displayed for current Commons representatives; parliamentary representation is distinct from universal legal registration or all UK parties."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:gb:sinn-fein",
+      "country": "GB",
+      "jurisdiction": "unknown",
+      "official_name": "Sinn Féin",
+      "short_name": null,
+      "aliases": [
+        "Sinn Féin"
+      ],
+      "search_tags": [
+        {
+          "term": "Sinn Féin",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_affiliation_listing",
+        "url": "https://members.parliament.uk/parties/Commons/",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Party name as displayed for current Commons representatives; parliamentary representation is distinct from universal legal registration or all UK parties."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:gb:green-party",
+      "country": "GB",
+      "jurisdiction": "unknown",
+      "official_name": "Green Party",
+      "short_name": null,
+      "aliases": [
+        "Green Party"
+      ],
+      "search_tags": [
+        {
+          "term": "Green Party",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_affiliation_listing",
+        "url": "https://members.parliament.uk/parties/Commons/",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Party name as displayed for current Commons representatives; parliamentary representation is distinct from universal legal registration or all UK parties."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:gb:democratic-unionist-party",
+      "country": "GB",
+      "jurisdiction": "unknown",
+      "official_name": "Democratic Unionist Party",
+      "short_name": "DUP",
+      "aliases": [
+        "Democratic Unionist Party",
+        "DUP"
+      ],
+      "search_tags": [
+        {
+          "term": "Democratic Unionist Party",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "DUP",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_affiliation_listing",
+        "url": "https://members.parliament.uk/parties/Commons/",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Party name as displayed for current Commons representatives; parliamentary representation is distinct from universal legal registration or all UK parties."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:gb:plaid-cymru",
+      "country": "GB",
+      "jurisdiction": "unknown",
+      "official_name": "Plaid Cymru",
+      "short_name": null,
+      "aliases": [
+        "Plaid Cymru"
+      ],
+      "search_tags": [
+        {
+          "term": "Plaid Cymru",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_affiliation_listing",
+        "url": "https://members.parliament.uk/parties/Commons/",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Party name as displayed for current Commons representatives; parliamentary representation is distinct from universal legal registration or all UK parties."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:gb:social-democratic-and-labour-party",
+      "country": "GB",
+      "jurisdiction": "unknown",
+      "official_name": "Social Democratic and Labour Party",
+      "short_name": "SDLP",
+      "aliases": [
+        "Social Democratic and Labour Party",
+        "SDLP"
+      ],
+      "search_tags": [
+        {
+          "term": "Social Democratic and Labour Party",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "SDLP",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_affiliation_listing",
+        "url": "https://members.parliament.uk/parties/Commons/",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Party name as displayed for current Commons representatives; parliamentary representation is distinct from universal legal registration or all UK parties."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:gb:your-party",
+      "country": "GB",
+      "jurisdiction": "unknown",
+      "official_name": "Your Party",
+      "short_name": null,
+      "aliases": [
+        "Your Party"
+      ],
+      "search_tags": [
+        {
+          "term": "Your Party",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_affiliation_listing",
+        "url": "https://members.parliament.uk/parties/Commons/",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Party name as displayed for current Commons representatives; parliamentary representation is distinct from universal legal registration or all UK parties."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:gb:alliance",
+      "country": "GB",
+      "jurisdiction": "unknown",
+      "official_name": "Alliance",
+      "short_name": null,
+      "aliases": [
+        "Alliance"
+      ],
+      "search_tags": [
+        {
+          "term": "Alliance",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_affiliation_listing",
+        "url": "https://members.parliament.uk/parties/Commons/",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Party name as displayed for current Commons representatives; parliamentary representation is distinct from universal legal registration or all UK parties."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:gb:restore-britain",
+      "country": "GB",
+      "jurisdiction": "unknown",
+      "official_name": "Restore Britain",
+      "short_name": null,
+      "aliases": [
+        "Restore Britain"
+      ],
+      "search_tags": [
+        {
+          "term": "Restore Britain",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_affiliation_listing",
+        "url": "https://members.parliament.uk/parties/Commons/",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Party name as displayed for current Commons representatives; parliamentary representation is distinct from universal legal registration or all UK parties."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:gb:traditional-unionist-voice",
+      "country": "GB",
+      "jurisdiction": "unknown",
+      "official_name": "Traditional Unionist Voice",
+      "short_name": "TUV",
+      "aliases": [
+        "Traditional Unionist Voice",
+        "TUV"
+      ],
+      "search_tags": [
+        {
+          "term": "Traditional Unionist Voice",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "TUV",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_affiliation_listing",
+        "url": "https://members.parliament.uk/parties/Commons/",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Party name as displayed for current Commons representatives; parliamentary representation is distinct from universal legal registration or all UK parties."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:gb:ulster-unionist-party",
+      "country": "GB",
+      "jurisdiction": "unknown",
+      "official_name": "Ulster Unionist Party",
+      "short_name": "UUP",
+      "aliases": [
+        "Ulster Unionist Party",
+        "UUP"
+      ],
+      "search_tags": [
+        {
+          "term": "Ulster Unionist Party",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "UUP",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_affiliation_listing",
+        "url": "https://members.parliament.uk/parties/Commons/",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Party name as displayed for current Commons representatives; parliamentary representation is distinct from universal legal registration or all UK parties."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:fi:national-coalition-party",
+      "country": "FI",
+      "jurisdiction": "unknown",
+      "official_name": "National Coalition Party",
+      "short_name": null,
+      "aliases": [
+        "National Coalition Party"
+      ],
+      "search_tags": [
+        {
+          "term": "National Coalition Party",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_group_listing",
+        "url": "https://www.eduskunta.fi/en/members-and-parliamentary-bodies/parliamentary-groups",
+        "accessed_on": "2026-11-15",
+        "scope_note": "English party labels in the Finnish Parliament's parliamentary-groups overview; individual parliamentary groups are not themselves evidence of a complete legal party register."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:fi:finns-party",
+      "country": "FI",
+      "jurisdiction": "unknown",
+      "official_name": "Finns Party",
+      "short_name": null,
+      "aliases": [
+        "Finns Party"
+      ],
+      "search_tags": [
+        {
+          "term": "Finns Party",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_group_listing",
+        "url": "https://www.eduskunta.fi/en/members-and-parliamentary-bodies/parliamentary-groups",
+        "accessed_on": "2026-11-15",
+        "scope_note": "English party labels in the Finnish Parliament's parliamentary-groups overview; individual parliamentary groups are not themselves evidence of a complete legal party register."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:fi:social-democratic-party-of-finland",
+      "country": "FI",
+      "jurisdiction": "unknown",
+      "official_name": "Social Democratic Party of Finland",
+      "short_name": null,
+      "aliases": [
+        "Social Democratic Party of Finland"
+      ],
+      "search_tags": [
+        {
+          "term": "Social Democratic Party of Finland",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_group_listing",
+        "url": "https://www.eduskunta.fi/en/members-and-parliamentary-bodies/parliamentary-groups",
+        "accessed_on": "2026-11-15",
+        "scope_note": "English party labels in the Finnish Parliament's parliamentary-groups overview; individual parliamentary groups are not themselves evidence of a complete legal party register."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:fi:centre-party",
+      "country": "FI",
+      "jurisdiction": "unknown",
+      "official_name": "Centre Party",
+      "short_name": null,
+      "aliases": [
+        "Centre Party"
+      ],
+      "search_tags": [
+        {
+          "term": "Centre Party",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_group_listing",
+        "url": "https://www.eduskunta.fi/en/members-and-parliamentary-bodies/parliamentary-groups",
+        "accessed_on": "2026-11-15",
+        "scope_note": "English party labels in the Finnish Parliament's parliamentary-groups overview; individual parliamentary groups are not themselves evidence of a complete legal party register."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:fi:greens",
+      "country": "FI",
+      "jurisdiction": "unknown",
+      "official_name": "Greens",
+      "short_name": null,
+      "aliases": [
+        "Greens"
+      ],
+      "search_tags": [
+        {
+          "term": "Greens",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_group_listing",
+        "url": "https://www.eduskunta.fi/en/members-and-parliamentary-bodies/parliamentary-groups",
+        "accessed_on": "2026-11-15",
+        "scope_note": "English party labels in the Finnish Parliament's parliamentary-groups overview; individual parliamentary groups are not themselves evidence of a complete legal party register."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:fi:left-alliance",
+      "country": "FI",
+      "jurisdiction": "unknown",
+      "official_name": "Left Alliance",
+      "short_name": null,
+      "aliases": [
+        "Left Alliance"
+      ],
+      "search_tags": [
+        {
+          "term": "Left Alliance",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_group_listing",
+        "url": "https://www.eduskunta.fi/en/members-and-parliamentary-bodies/parliamentary-groups",
+        "accessed_on": "2026-11-15",
+        "scope_note": "English party labels in the Finnish Parliament's parliamentary-groups overview; individual parliamentary groups are not themselves evidence of a complete legal party register."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:fi:party-sfp-rkp",
+      "country": "FI",
+      "jurisdiction": "unknown",
+      "official_name": "Party SFP - RKP",
+      "short_name": "SFP-RKP",
+      "aliases": [
+        "Party SFP - RKP",
+        "SFP-RKP"
+      ],
+      "search_tags": [
+        {
+          "term": "Party SFP - RKP",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "SFP-RKP",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_group_listing",
+        "url": "https://www.eduskunta.fi/en/members-and-parliamentary-bodies/parliamentary-groups",
+        "accessed_on": "2026-11-15",
+        "scope_note": "English party labels in the Finnish Parliament's parliamentary-groups overview; individual parliamentary groups are not themselves evidence of a complete legal party register."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:fi:christian-democrats",
+      "country": "FI",
+      "jurisdiction": "unknown",
+      "official_name": "Christian Democrats",
+      "short_name": null,
+      "aliases": [
+        "Christian Democrats"
+      ],
+      "search_tags": [
+        {
+          "term": "Christian Democrats",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_group_listing",
+        "url": "https://www.eduskunta.fi/en/members-and-parliamentary-bodies/parliamentary-groups",
+        "accessed_on": "2026-11-15",
+        "scope_note": "English party labels in the Finnish Parliament's parliamentary-groups overview; individual parliamentary groups are not themselves evidence of a complete legal party register."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:fi:liike-nyt-movement",
+      "country": "FI",
+      "jurisdiction": "unknown",
+      "official_name": "Liike Nyt Movement",
+      "short_name": "Liike Nyt",
+      "aliases": [
+        "Liike Nyt Movement",
+        "Liike Nyt"
+      ],
+      "search_tags": [
+        {
+          "term": "Liike Nyt Movement",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "Liike Nyt",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_group_listing",
+        "url": "https://www.eduskunta.fi/en/members-and-parliamentary-bodies/parliamentary-groups",
+        "accessed_on": "2026-11-15",
+        "scope_note": "English party labels in the Finnish Parliament's parliamentary-groups overview; individual parliamentary groups are not themselves evidence of a complete legal party register."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:in:aam-aadmi-party",
+      "country": "IN",
+      "jurisdiction": "national",
+      "official_name": "Aam Aadmi Party",
+      "short_name": "AAP",
+      "aliases": [
+        "Aam Aadmi Party",
+        "AAP"
+      ],
+      "search_tags": [
+        {
+          "term": "Aam Aadmi Party",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "AAP",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_commission_party_list_2025_edition",
+        "url": "https://www.eci.gov.in/list-of-political-parties/",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Party names taken from the Election Commission's 2025 recognised national/state party annexure; statuses may have changed and require a fresh edition-specific legal audit."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:in:bahujan-samaj-party",
+      "country": "IN",
+      "jurisdiction": "national",
+      "official_name": "Bahujan Samaj Party",
+      "short_name": "BSP",
+      "aliases": [
+        "Bahujan Samaj Party",
+        "BSP"
+      ],
+      "search_tags": [
+        {
+          "term": "Bahujan Samaj Party",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "BSP",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_commission_party_list_2025_edition",
+        "url": "https://www.eci.gov.in/list-of-political-parties/",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Party names taken from the Election Commission's 2025 recognised national/state party annexure; statuses may have changed and require a fresh edition-specific legal audit."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:in:bharatiya-janata-party",
+      "country": "IN",
+      "jurisdiction": "national",
+      "official_name": "Bharatiya Janata Party",
+      "short_name": "BJP",
+      "aliases": [
+        "Bharatiya Janata Party",
+        "BJP"
+      ],
+      "search_tags": [
+        {
+          "term": "Bharatiya Janata Party",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "BJP",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_commission_party_list_2025_edition",
+        "url": "https://www.eci.gov.in/list-of-political-parties/",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Party names taken from the Election Commission's 2025 recognised national/state party annexure; statuses may have changed and require a fresh edition-specific legal audit."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:in:communist-party-of-india-marxist",
+      "country": "IN",
+      "jurisdiction": "national",
+      "official_name": "Communist Party of India (Marxist)",
+      "short_name": "CPI(M)",
+      "aliases": [
+        "Communist Party of India (Marxist)",
+        "CPI(M)"
+      ],
+      "search_tags": [
+        {
+          "term": "Communist Party of India (Marxist)",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "CPI(M)",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_commission_party_list_2025_edition",
+        "url": "https://www.eci.gov.in/list-of-political-parties/",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Party names taken from the Election Commission's 2025 recognised national/state party annexure; statuses may have changed and require a fresh edition-specific legal audit."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:in:indian-national-congress",
+      "country": "IN",
+      "jurisdiction": "national",
+      "official_name": "Indian National Congress",
+      "short_name": "INC",
+      "aliases": [
+        "Indian National Congress",
+        "INC"
+      ],
+      "search_tags": [
+        {
+          "term": "Indian National Congress",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "INC",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_commission_party_list_2025_edition",
+        "url": "https://www.eci.gov.in/list-of-political-parties/",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Party names taken from the Election Commission's 2025 recognised national/state party annexure; statuses may have changed and require a fresh edition-specific legal audit."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:in:national-people-s-party",
+      "country": "IN",
+      "jurisdiction": "national",
+      "official_name": "National People's Party",
+      "short_name": "NPP",
+      "aliases": [
+        "National People's Party",
+        "NPP"
+      ],
+      "search_tags": [
+        {
+          "term": "National People's Party",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "NPP",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_commission_party_list_2025_edition",
+        "url": "https://www.eci.gov.in/list-of-political-parties/",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Party names taken from the Election Commission's 2025 recognised national/state party annexure; statuses may have changed and require a fresh edition-specific legal audit."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:in:ajsu-party",
+      "country": "IN",
+      "jurisdiction": "regional",
+      "official_name": "AJSU Party",
+      "short_name": null,
+      "aliases": [
+        "AJSU Party"
+      ],
+      "search_tags": [
+        {
+          "term": "AJSU Party",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_commission_party_list_2025_edition",
+        "url": "https://www.eci.gov.in/list-of-political-parties/",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Party names taken from the Election Commission's 2025 recognised national/state party annexure; statuses may have changed and require a fresh edition-specific legal audit."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:in:all-india-anna-dravida-munnetra-kazhagam",
+      "country": "IN",
+      "jurisdiction": "regional",
+      "official_name": "All India Anna Dravida Munnetra Kazhagam",
+      "short_name": "AIADMK",
+      "aliases": [
+        "All India Anna Dravida Munnetra Kazhagam",
+        "AIADMK"
+      ],
+      "search_tags": [
+        {
+          "term": "All India Anna Dravida Munnetra Kazhagam",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "AIADMK",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_commission_party_list_2025_edition",
+        "url": "https://www.eci.gov.in/list-of-political-parties/",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Party names taken from the Election Commission's 2025 recognised national/state party annexure; statuses may have changed and require a fresh edition-specific legal audit."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:in:all-india-forward-bloc",
+      "country": "IN",
+      "jurisdiction": "regional",
+      "official_name": "All India Forward Bloc",
+      "short_name": null,
+      "aliases": [
+        "All India Forward Bloc"
+      ],
+      "search_tags": [
+        {
+          "term": "All India Forward Bloc",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_commission_party_list_2025_edition",
+        "url": "https://www.eci.gov.in/list-of-political-parties/",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Party names taken from the Election Commission's 2025 recognised national/state party annexure; statuses may have changed and require a fresh edition-specific legal audit."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:in:all-india-majlis-e-ittehadul-muslimeen",
+      "country": "IN",
+      "jurisdiction": "regional",
+      "official_name": "All India Majlis-E-Ittehadul Muslimeen",
+      "short_name": "AIMIM",
+      "aliases": [
+        "All India Majlis-E-Ittehadul Muslimeen",
+        "AIMIM"
+      ],
+      "search_tags": [
+        {
+          "term": "All India Majlis-E-Ittehadul Muslimeen",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "AIMIM",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_commission_party_list_2025_edition",
+        "url": "https://www.eci.gov.in/list-of-political-parties/",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Party names taken from the Election Commission's 2025 recognised national/state party annexure; statuses may have changed and require a fresh edition-specific legal audit."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:in:all-india-n-r-congress",
+      "country": "IN",
+      "jurisdiction": "regional",
+      "official_name": "All India N.R. Congress",
+      "short_name": null,
+      "aliases": [
+        "All India N.R. Congress"
+      ],
+      "search_tags": [
+        {
+          "term": "All India N.R. Congress",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_commission_party_list_2025_edition",
+        "url": "https://www.eci.gov.in/list-of-political-parties/",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Party names taken from the Election Commission's 2025 recognised national/state party annexure; statuses may have changed and require a fresh edition-specific legal audit."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:in:all-india-trinamool-congress",
+      "country": "IN",
+      "jurisdiction": "regional",
+      "official_name": "All India Trinamool Congress",
+      "short_name": "AITC",
+      "aliases": [
+        "All India Trinamool Congress",
+        "AITC"
+      ],
+      "search_tags": [
+        {
+          "term": "All India Trinamool Congress",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "AITC",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_commission_party_list_2025_edition",
+        "url": "https://www.eci.gov.in/list-of-political-parties/",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Party names taken from the Election Commission's 2025 recognised national/state party annexure; statuses may have changed and require a fresh edition-specific legal audit."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:in:apna-dal-soneylal",
+      "country": "IN",
+      "jurisdiction": "regional",
+      "official_name": "Apna Dal (Soneylal)",
+      "short_name": null,
+      "aliases": [
+        "Apna Dal (Soneylal)"
+      ],
+      "search_tags": [
+        {
+          "term": "Apna Dal (Soneylal)",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_commission_party_list_2025_edition",
+        "url": "https://www.eci.gov.in/list-of-political-parties/",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Party names taken from the Election Commission's 2025 recognised national/state party annexure; statuses may have changed and require a fresh edition-specific legal audit."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:in:all-india-united-democratic-front",
+      "country": "IN",
+      "jurisdiction": "regional",
+      "official_name": "All India United Democratic Front",
+      "short_name": "AIUDF",
+      "aliases": [
+        "All India United Democratic Front",
+        "AIUDF"
+      ],
+      "search_tags": [
+        {
+          "term": "All India United Democratic Front",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "AIUDF",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_commission_party_list_2025_edition",
+        "url": "https://www.eci.gov.in/list-of-political-parties/",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Party names taken from the Election Commission's 2025 recognised national/state party annexure; statuses may have changed and require a fresh edition-specific legal audit."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:in:asom-gana-parishad",
+      "country": "IN",
+      "jurisdiction": "regional",
+      "official_name": "Asom Gana Parishad",
+      "short_name": "AGP",
+      "aliases": [
+        "Asom Gana Parishad",
+        "AGP"
+      ],
+      "search_tags": [
+        {
+          "term": "Asom Gana Parishad",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "AGP",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_commission_party_list_2025_edition",
+        "url": "https://www.eci.gov.in/list-of-political-parties/",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Party names taken from the Election Commission's 2025 recognised national/state party annexure; statuses may have changed and require a fresh edition-specific legal audit."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:in:bharat-adivasi-party",
+      "country": "IN",
+      "jurisdiction": "regional",
+      "official_name": "Bharat Adivasi Party",
+      "short_name": null,
+      "aliases": [
+        "Bharat Adivasi Party"
+      ],
+      "search_tags": [
+        {
+          "term": "Bharat Adivasi Party",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_commission_party_list_2025_edition",
+        "url": "https://www.eci.gov.in/list-of-political-parties/",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Party names taken from the Election Commission's 2025 recognised national/state party annexure; statuses may have changed and require a fresh edition-specific legal audit."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:mx:partido-accion-nacional",
+      "country": "MX",
+      "jurisdiction": "national",
+      "official_name": "Partido Acción Nacional",
+      "short_name": "PAN",
+      "aliases": [
+        "Partido Acción Nacional",
+        "PAN"
+      ],
+      "search_tags": [
+        {
+          "term": "Partido Acción Nacional",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "PAN",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_national_electoral_party_directory",
+        "url": "https://portal.ine.mx/actores-politicos/partidos-politicos-nacionales/",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Names shown in the Mexican INE national party directory and August 2026 national membership verification; does not cover local-only parties."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:mx:partido-revolucionario-institucional",
+      "country": "MX",
+      "jurisdiction": "national",
+      "official_name": "Partido Revolucionario Institucional",
+      "short_name": "PRI",
+      "aliases": [
+        "Partido Revolucionario Institucional",
+        "PRI"
+      ],
+      "search_tags": [
+        {
+          "term": "Partido Revolucionario Institucional",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "PRI",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_national_electoral_party_directory",
+        "url": "https://portal.ine.mx/actores-politicos/partidos-politicos-nacionales/",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Names shown in the Mexican INE national party directory and August 2026 national membership verification; does not cover local-only parties."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:mx:partido-del-trabajo",
+      "country": "MX",
+      "jurisdiction": "national",
+      "official_name": "Partido del Trabajo",
+      "short_name": "PT",
+      "aliases": [
+        "Partido del Trabajo",
+        "PT"
+      ],
+      "search_tags": [
+        {
+          "term": "Partido del Trabajo",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_national_electoral_party_directory",
+        "url": "https://portal.ine.mx/actores-politicos/partidos-politicos-nacionales/",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Names shown in the Mexican INE national party directory and August 2026 national membership verification; does not cover local-only parties."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:mx:partido-verde-ecologista-de-mexico",
+      "country": "MX",
+      "jurisdiction": "national",
+      "official_name": "Partido Verde Ecologista de México",
+      "short_name": "PVEM",
+      "aliases": [
+        "Partido Verde Ecologista de México",
+        "PVEM"
+      ],
+      "search_tags": [
+        {
+          "term": "Partido Verde Ecologista de México",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "PVEM",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_national_electoral_party_directory",
+        "url": "https://portal.ine.mx/actores-politicos/partidos-politicos-nacionales/",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Names shown in the Mexican INE national party directory and August 2026 national membership verification; does not cover local-only parties."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:mx:movimiento-ciudadano",
+      "country": "MX",
+      "jurisdiction": "national",
+      "official_name": "Movimiento Ciudadano",
+      "short_name": "MC",
+      "aliases": [
+        "Movimiento Ciudadano",
+        "MC"
+      ],
+      "search_tags": [
+        {
+          "term": "Movimiento Ciudadano",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_national_electoral_party_directory",
+        "url": "https://portal.ine.mx/actores-politicos/partidos-politicos-nacionales/",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Names shown in the Mexican INE national party directory and August 2026 national membership verification; does not cover local-only parties."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:mx:morena",
+      "country": "MX",
+      "jurisdiction": "national",
+      "official_name": "morena",
+      "short_name": "MORENA",
+      "aliases": [
+        "morena"
+      ],
+      "search_tags": [
+        {
+          "term": "morena",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_national_electoral_party_directory",
+        "url": "https://portal.ine.mx/actores-politicos/partidos-politicos-nacionales/",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Names shown in the Mexican INE national party directory and August 2026 national membership verification; does not cover local-only parties."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:hu:tisza",
+      "country": "HU",
+      "jurisdiction": "unknown",
+      "official_name": "TISZA",
+      "short_name": null,
+      "aliases": [
+        "TISZA"
+      ],
+      "search_tags": [
+        {
+          "term": "TISZA",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_party_list_labels",
+        "url": "https://vtr.valasztas.hu/ogy2026/orszagos-listak?tab=partlistak",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Published Hungarian national election list ballot labels for April 2026, not a verified set of legal political party names. Joint lists must not be counted as a party."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:hu:mi-hazank",
+      "country": "HU",
+      "jurisdiction": "unknown",
+      "official_name": "Mi Hazánk",
+      "short_name": null,
+      "aliases": [
+        "Mi Hazánk"
+      ],
+      "search_tags": [
+        {
+          "term": "Mi Hazánk",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_party_list_labels",
+        "url": "https://vtr.valasztas.hu/ogy2026/orszagos-listak?tab=partlistak",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Published Hungarian national election list ballot labels for April 2026, not a verified set of legal political party names. Joint lists must not be counted as a party."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:hu:dk",
+      "country": "HU",
+      "jurisdiction": "unknown",
+      "official_name": "DK",
+      "short_name": null,
+      "aliases": [
+        "DK"
+      ],
+      "search_tags": [
+        {
+          "term": "DK",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_party_list_labels",
+        "url": "https://vtr.valasztas.hu/ogy2026/orszagos-listak?tab=partlistak",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Published Hungarian national election list ballot labels for April 2026, not a verified set of legal political party names. Joint lists must not be counted as a party."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:hu:mkkp",
+      "country": "HU",
+      "jurisdiction": "unknown",
+      "official_name": "MKKP",
+      "short_name": null,
+      "aliases": [
+        "MKKP"
+      ],
+      "search_tags": [
+        {
+          "term": "MKKP",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_election_party_list_labels",
+        "url": "https://vtr.valasztas.hu/ogy2026/orszagos-listak?tab=partlistak",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Published Hungarian national election list ballot labels for April 2026, not a verified set of legal political party names. Joint lists must not be counted as a party."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:us:democratic-party",
+      "country": "US",
+      "jurisdiction": "unknown",
+      "official_name": "Democratic Party",
+      "short_name": "Democratic",
+      "aliases": [
+        "Democratic Party",
+        "Democratic"
+      ],
+      "search_tags": [
+        {
+          "term": "Democratic Party",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "Democratic",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_affiliation_listing",
+        "url": "https://www.senate.gov/senators/",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Democratic/Republican party affiliations listed by the US Senate; no claim to the complete set of all national/state/local parties."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:us:republican-party",
+      "country": "US",
+      "jurisdiction": "unknown",
+      "official_name": "Republican Party",
+      "short_name": "Republican",
+      "aliases": [
+        "Republican Party",
+        "Republican"
+      ],
+      "search_tags": [
+        {
+          "term": "Republican Party",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "Republican",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_party_affiliation_listing",
+        "url": "https://www.senate.gov/senators/",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Democratic/Republican party affiliations listed by the US Senate; no claim to the complete set of all national/state/local parties."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:fr:rassemblement-national",
+      "country": "FR",
+      "jurisdiction": "unknown",
+      "official_name": "Rassemblement National",
+      "short_name": null,
+      "aliases": [
+        "Rassemblement National"
+      ],
+      "search_tags": [
+        {
+          "term": "Rassemblement National",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_group_name_candidate",
+        "url": "https://www.assemblee-nationale.fr/dyn/les-groupes-politiques",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Distinct party-name candidate appearing in a National Assembly parliamentary-group title, not independently verified as a legal party registration."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:fr:la-france-insoumise",
+      "country": "FR",
+      "jurisdiction": "unknown",
+      "official_name": "La France insoumise",
+      "short_name": null,
+      "aliases": [
+        "La France insoumise"
+      ],
+      "search_tags": [
+        {
+          "term": "La France insoumise",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_group_name_candidate",
+        "url": "https://www.assemblee-nationale.fr/dyn/les-groupes-politiques",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Distinct party-name candidate appearing in a National Assembly parliamentary-group title, not independently verified as a legal party registration."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:pl:prawo-i-sprawiedliwosc",
+      "country": "PL",
+      "jurisdiction": "unknown",
+      "official_name": "Prawo i Sprawiedliwość",
+      "short_name": "PiS",
+      "aliases": [
+        "Prawo i Sprawiedliwość",
+        "PiS"
+      ],
+      "search_tags": [
+        {
+          "term": "Prawo i Sprawiedliwość",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        },
+        {
+          "term": "PiS",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_group_name_candidate",
+        "url": "https://www.sejm.gov.pl/sejm10.nsf/page.xsp/kluby_stat",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Party-name candidate directly present in Sejm club names; coalition and parliamentary club structures must not be equated to standalone legal parties."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:pl:polska-2050",
+      "country": "PL",
+      "jurisdiction": "unknown",
+      "official_name": "Polska 2050",
+      "short_name": null,
+      "aliases": [
+        "Polska 2050"
+      ],
+      "search_tags": [
+        {
+          "term": "Polska 2050",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_group_name_candidate",
+        "url": "https://www.sejm.gov.pl/sejm10.nsf/page.xsp/kluby_stat",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Party-name candidate directly present in Sejm club names; coalition and parliamentary club structures must not be equated to standalone legal parties."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:pl:razem",
+      "country": "PL",
+      "jurisdiction": "unknown",
+      "official_name": "Razem",
+      "short_name": null,
+      "aliases": [
+        "Razem"
+      ],
+      "search_tags": [
+        {
+          "term": "Razem",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_group_name_candidate",
+        "url": "https://www.sejm.gov.pl/sejm10.nsf/page.xsp/kluby_stat",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Party-name candidate directly present in Sejm club names; coalition and parliamentary club structures must not be equated to standalone legal parties."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:es:vox",
+      "country": "ES",
+      "jurisdiction": "unknown",
+      "official_name": "VOX",
+      "short_name": null,
+      "aliases": [
+        "VOX"
+      ],
+      "search_tags": [
+        {
+          "term": "VOX",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_group_name_candidate",
+        "url": "https://www.congreso.es/en/web/guest/cem/funcsgral",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Label taken from Spanish Congressional parliamentary-group names, not a comprehensive verified legal party registry."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:es:junts-per-catalunya",
+      "country": "ES",
+      "jurisdiction": "unknown",
+      "official_name": "Junts per Catalunya",
+      "short_name": null,
+      "aliases": [
+        "Junts per Catalunya"
+      ],
+      "search_tags": [
+        {
+          "term": "Junts per Catalunya",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_group_name_candidate",
+        "url": "https://www.congreso.es/en/web/guest/cem/funcsgral",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Label taken from Spanish Congressional parliamentary-group names, not a comprehensive verified legal party registry."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:es:euskal-herria-bildu",
+      "country": "ES",
+      "jurisdiction": "unknown",
+      "official_name": "Euskal Herria Bildu",
+      "short_name": null,
+      "aliases": [
+        "Euskal Herria Bildu"
+      ],
+      "search_tags": [
+        {
+          "term": "Euskal Herria Bildu",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_group_name_candidate",
+        "url": "https://www.congreso.es/en/web/guest/cem/funcsgral",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Label taken from Spanish Congressional parliamentary-group names, not a comprehensive verified legal party registry."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "pf:es:eaj-pnv",
+      "country": "ES",
+      "jurisdiction": "unknown",
+      "official_name": "EAJ-PNV",
+      "short_name": null,
+      "aliases": [
+        "EAJ-PNV"
+      ],
+      "search_tags": [
+        {
+          "term": "EAJ-PNV",
+          "match_mode": "exact_phrase",
+          "origin": "official_party_or_parliamentary_label_unverified"
+        }
+      ],
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "party_status": "not_verified",
+      "record_status": "seeded_from_primary_source",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "type": "official_parliamentary_group_name_candidate",
+        "url": "https://www.congreso.es/en/web/guest/cem/funcsgral",
+        "accessed_on": "2026-11-15",
+        "scope_note": "Label taken from Spanish Congressional parliamentary-group names, not a comprehensive verified legal party registry."
+      },
+      "review": {
+        "last_checked_on": "2026-11-15",
+        "next_check_on": "2027-02-15",
+        "method": "name_read_from_official_public_primary_source",
         "manual_review_required": true
       }
     }
