@@ -19,6 +19,7 @@ with TemporaryDirectory() as directory:
         assert (output / file).is_file(), file
     index = (output / "index.html").read_text()
     assert 'src="app.js"' in index
+    assert 'src="snapshot-sync.js"' in index
     assert 'src="governments.js"' in index
     assert 'src="news-filter.js"' in index
     assert 'href="styles.css"' in index
@@ -44,6 +45,10 @@ activity = (ROOT / "android/src/main/java/cloud/kosch/politicsfeed/MainActivity.
 assert 'android.permission.INTERNET' in manifest
 assert 'setInstanceFollowRedirects(false)' in activity
 assert 'SnapshotValidator.validate(bytes)' in activity
+assert 'SnapshotValidator.isNewer(candidate' in activity
+assert 'checkAutoSyncDue()' in activity
+assert 'snapshot-opt-out' in activity
+assert 'FOREGROUND_REFRESH_MS' in activity
 assert 'AtomicFile' in activity
 assert 'request.hasGesture()' in activity
 assert 'android.permission.ACCESS_FINE_LOCATION' not in manifest
