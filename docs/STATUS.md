@@ -1,3 +1,9 @@
+# Breiter Bedienungs- und Zuverlässigkeitslauf · 15.11.2026
+
+Sichtbare Nachrichtenfilter mit Einzelentfernung und Reset, direkte Partei→RSS-Übergabe, kombinierbare akzenttolerante Registersuche, kompilierte Namenserkennung, Tastaturfokus, transaktionaler Sprachimport und bewusstes Übernehmen neuer RSS-Daten während der Lektüre. Bestehender Gestaltungsrahmen mit lesbareren Platzhaltern/Metadaten und größeren Touch-Zielen. **181 eigene Schlüssel je DE/EN/FR/ES.** Kein neuer APK-Release und keine pauschale Prozent-Erhöhung. [Funktionsmatrix und Grenzen](FEATURE-VERIFICATION.md).
+
+---
+
 # Sprachausbau · Entwicklungsbranch 15.11.2026
 
 166 statt 11 app-eigene Schlüssel je DE/EN/FR/ES: Navigation, zentrale RSS-Suchfilter, GDELT-Bedienung und ausgewählte Einstellungen. Ländernamen, Zahlen, Zeiten und Trefferplural folgen der Sprache; Quelltitel und Originalnamen bleiben erhalten. Vollständige Übersetzung aller Bereiche und produktiver Google-Cloud-Dienst bleiben offen. Lokale JS-/Python-/Paketprüfungen bestanden; erweiterte Browserprüfung läuft separat über CI. Kein neuer APK-Release und keine rechnerische Erhöhung der bisherigen 49,4-%-Planung. [Details](TRANSLATION.md).

@@ -25,3 +25,21 @@ assert(!catalog.query(cdu,"social").includes("https://"),"Social queries cannot 
 const duplicates=[{id:"1",search_tags:[{term:"ABC",origin:"x",match_mode:"exact_phrase"}]},{id:"2",search_tags:[{term:"ABC",origin:"x",match_mode:"exact_phrase"}]}];
 assert.equal(catalog.find("ABC diskutiert",duplicates).length,0,"ambiguous tag cannot allocate news to a unique party");
 console.log("Party alias/entity tests passed:",list.length,"seeded entries");
+
+// Compare the compiled path against the original conservative matcher over the
+// entire real snapshot; optimization must not invent new party assignments.
+const articles=JSON.parse(fs.readFileSync('data/news.json','utf8')).articles;
+const matcher=catalog.createMatcher(list);
+for(const a of articles)assert.deepEqual(matcher.find(a.title),catalog.find(a.title,list),a.title);
+const first=matcher.find('CDU und SPD beraten');
+first[0].matched_terms.push('caller mutation');first[0].name='changed';
+assert(!matcher.find('CDU und SPD beraten')[0].matched_terms.includes('caller mutation'));
+assert.notEqual(matcher.find('CDU und SPD beraten')[0].name,'changed');
+assert.deepEqual(matcher.find('CDU und SPD beraten',{limit:0}),[]);
+assert.deepEqual(catalog.createMatcher(duplicates).find('ABC diskutiert'),[]);
+assert(catalog.search(list,'grunen DE').some(p=>p.short_name==='GRÜNE'));
+assert(catalog.search(list,'Christlich Deutschland','DE',()=> 'Deutschland').some(p=>p.id===cdu.id));
+assert.equal(catalog.search(list,'SPD','FR').some(p=>p.id===cdu.id),false);
+assert.equal(catalog.createMatcher([{id:'missing',official_name:'Example',search_tags:[{term:'Example',origin:'test',match_mode:'exact_phrase'}]}]).find('Example')[0].party_status_verified,false);
+console.log('Compiled matcher parity, isolated results and multilingual registry search passed:',articles.length,'titles');
+

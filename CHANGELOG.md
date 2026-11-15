@@ -1,5 +1,9 @@
 # 0.1.26-alpha · Kandidat 2026-11-15 · noch NICHT als APK veröffentlicht
 
+- Breiter UX-/Zuverlässigkeitsausbau: sichtbare aktive Nachrichtenfilter mit Einzelentfernung/Reset und Leerzustand-Aktionen; direkte Parteien-Übergabe in den RSS-Newsroom, kombinierte akzenttolerante Registersuche und kompilierter Namenmatcher mit vollständigem Snapshot-Paritätsvergleich.
+- Automatisch eintreffende RSS-Daten werden während längerer Lektüre vorgemerkt und erst nach Klick gemeinsam mit der Liste übernommen; alte Leseknoten bleiben erhalten. Zusätzliche Sprachpakete werden vor Profilübernahme geladen; Ablehnung und Abbruch verändern keine Einstellungen.
+- Tastaturfokus bei Navigation/Browserhistorie, lesbare dunkle Platzhalter, größere mobile Ziele und Quellenmetadaten. Erweiterte Vier-Breiten-Funktionsprüfung, lokale Asset-Integrität und aktuelle [Prüfmatrix](docs/FEATURE-VERIFICATION.md); 181 UI-Schlüssel je eingebauter Sprache.
+
 - Offline-Lokalisierung von 11 auf 166 app-eigene Textschlüssel je Sprache (DE/EN/FR/ES) ausgebaut: zentrale RSS-Suche und Filter, gesamte GDELT-Bedienung einschließlich Status-/Fehleranzeigen, ausgewählte Einstellungen, Abschnittsnavigation und Beschriftungen für Hilfstechnologien. Weitere Detailbereiche bleiben deutsch; kein neuer Google-Produktivdienst.
 - Ländernamen, Datum-/Zahlformatierung und Singular/Plural der Suchtreffer folgen der gewählten Sprache. Suchfokus verwendet stabile IDs; Sprachwechsel fokussiert die Auswahl und erhält Live-Treffer ohne neue Anfrage.
 - Deterministisch erzeugtes UI-Bundle, Schlüssel-/Platzhalterprüfung, erweiterte Offline-Pakete mit abwärtskompatibler Navigation und zusätzliche Sprach-/Browserregressionen. Originaltitel, Quellen- und Parteinamen bleiben unverändert.

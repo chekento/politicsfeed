@@ -121,6 +121,7 @@ jobs:
       - name: Worldwide party search integrity and no fabricated social accounts
         run: |
           node tests/test_parties.cjs
+          node scripts/benchmark_party_matcher.cjs
           node tests/test_party_authority_leads.cjs
       - name: Worldwide country and party evidence validation
         run: |
@@ -156,6 +157,7 @@ jobs:
         run: python -m unittest discover -s tests -v
       - name: Check static critical files
         run: |
+          python scripts/verify_app_assets.py
           test -s index.html
           test -s styles.css
           test -s app.js

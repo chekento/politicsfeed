@@ -168,6 +168,21 @@
     "topicClimate": "Climat et énergie",
     "topicLocal": "Politique locale",
     "liveSuccessOne": "{count} résultat · {origin} · récupéré le {time}",
-    "searchResultStatusOne": "{count} titre RSS pour « {query} » · instantané parcouru : {time}. Les filtres de pays et les filtres supplémentaires s’appliquent aussi."
+    "searchResultStatusOne": "{count} titre RSS pour « {query} » · instantané parcouru : {time}. Les filtres de pays et les filtres supplémentaires s’appliquent aussi.",
+    "partySearchHint": "Nom de parti, alias, pays ou sigle…",
+    "importFailed": "Impossible d’importer les paramètres. Vos choix actuels sont conservés.",
+    "activeFilters": "Filtres actifs",
+    "hiddenSources": "Flux masqués : {count}",
+    "removeFilter": "Supprimer le filtre : {filter}",
+    "resetNewsSelection": "Réinitialiser les filtres d’actualités",
+    "filteredResult": "{count} titres RSS correspondants",
+    "filteredResultOne": "{count} titre RSS correspondant",
+    "emptyNewsTitle": "Aucun titre RSS correspondant",
+    "emptyNewsHelp": "Cette sélection ne donne aucun résultat dans l’instantané chargé. Vérifiez les filtres ou utilisez les termes en recherche en direct. Cela ne signifie pas qu’il n’y a pas d’actualités ; de nombreux pays et régions n’ont pas encore de flux propre.",
+    "pendingRssTitle": "Nouvelles données RSS disponibles",
+    "pendingRssHelp": "Votre liste de lecture actuelle est conservée. Appliquez le nouvel instantané quand vous le souhaitez.",
+    "showNewRss": "Afficher les nouveaux titres",
+    "later": "Plus tard",
+    "partyInNewsroom": "Filtrer les titres RSS dans les actualités"
   }
 }

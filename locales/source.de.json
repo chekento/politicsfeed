@@ -168,6 +168,21 @@
     "topicClimate": "Klima & Energie",
     "topicLocal": "Kommunalpolitik",
     "liveSuccessOne": "{count} Treffer · {origin} · abgerufen {time}",
-    "searchResultStatusOne": "{count} passender RSS-Titel für „{query}“ · durchsuchter Snapshot: {time}. Länder- und Zusatzfilter gelten zusätzlich."
+    "searchResultStatusOne": "{count} passender RSS-Titel für „{query}“ · durchsuchter Snapshot: {time}. Länder- und Zusatzfilter gelten zusätzlich.",
+    "partySearchHint": "Parteiname, Alias, Land oder Kürzel …",
+    "importFailed": "Die Einstellungen konnten nicht übernommen werden. Die bisherige Auswahl bleibt bestehen.",
+    "activeFilters": "Aktive Filter",
+    "hiddenSources": "Ausgeblendete Feeds: {count}",
+    "removeFilter": "Filter entfernen: {filter}",
+    "resetNewsSelection": "Nachrichtenfilter zurücksetzen",
+    "filteredResult": "{count} passende RSS-Titel",
+    "filteredResultOne": "{count} passender RSS-Titel",
+    "emptyNewsTitle": "Keine passenden RSS-Titel",
+    "emptyNewsHelp": "Diese Auswahl liefert im geladenen Snapshot keine Treffer. Prüfe aktive Filter oder übernimm die Begriffe in die Live-Recherche. Fehlende Treffer belegen keine fehlenden Nachrichten; viele Länder und Regionen haben noch keinen eigenen Feed.",
+    "pendingRssTitle": "Neue RSS-Daten bereit",
+    "pendingRssHelp": "Deine aktuelle Leseliste bleibt erhalten. Übernimm den neuen Datenstand, wenn du bereit bist.",
+    "showNewRss": "Neue Meldungen anzeigen",
+    "later": "Später",
+    "partyInNewsroom": "RSS-Titel im Newsroom filtern"
   }
 }
