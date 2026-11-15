@@ -1,0 +1,29 @@
+"use strict";
+const fs=require("node:fs");
+const assert=require("node:assert/strict");
+const scope=JSON.parse(fs.readFileSync("config/countries.json","utf8"));
+const data=JSON.parse(fs.readFileSync("config/party-registers.json","utf8"));
+assert.equal(data.schema,1);
+assert.equal(data.updated_on,"2026-11-15");
+assert.equal(data.registries.length,21);
+assert.equal(new Set(data.registries.map(r=>r.country)).size,20);
+assert.equal(data.countries_with_primary_source_lead,20);
+for(const entry of data.registries){
+  assert.ok(scope.codes.includes(entry.country),"Registry country must be a selectable state");
+  assert.equal(entry.status,"reference_verified");
+  assert.equal(entry.intake,"manual_primary_source_review");
+  assert.ok(entry.record_type.length>=12);
+  assert.ok(entry.national_scope.length>=35);
+  const url=new URL(entry.url);
+  assert.equal(url.protocol,"https:");
+  assert.equal(url.username,"");
+  assert.equal(url.password,"");
+  assert.match(entry.accessed_on,/^\d{4}-\d{2}-\d{2}$/);
+}
+for(const code of ["AR","CR","FR","MX","NL","PT"]){
+  const entry=data.registries.find(x=>x.country===code);
+  assert.equal(entry.accessed_on,"2026-11-15");
+}
+// A verified authority *page* is not automatically a verified party registration.
+assert.ok(data.license_note.includes("Do not bulk scrape"));
+console.log("21 evidence-based electoral authority leads across 20 countries; no unreviewed party imports.");
