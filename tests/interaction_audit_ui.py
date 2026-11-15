@@ -125,7 +125,7 @@ try:
             expect(page.locator('.hero h1')).to_be_focused()
             # An automatic refresh must not swap the data under an old reading list.
             page.evaluate("news=window.auditOriginal;state.autoNewsRefresh=true;rssLastAttempt=0;render();window.oldAuditCard=document.querySelector('.news-main .item');document.body.tabIndex=-1;document.body.focus({preventScroll:true});window.scrollTo({top:550,behavior:'instant'})")
-            page.wait_for_function("window.scrollY >= 250")
+            page.wait_for_function("() => window.scrollY >= 250")
             body["news"] = updated
             page.evaluate("refreshNewsSnapshot({automatic:true})")
             assert page.evaluate("news.checked_at") == original["checked_at"]
@@ -152,7 +152,7 @@ try:
             city_input.fill("Noch nicht gespeicherter Ort")
             body["holdNews"] = False
             held_news.pop().fulfill(status=200, content_type="application/json", body=json.dumps(newer))
-            page.wait_for_function("!rssRefreshBusy")
+            page.wait_for_function("() => !rssRefreshBusy")
             assert city_input.input_value() == "Noch nicht gespeicherter Ort"
             assert page.evaluate("news.checked_at") == updated["checked_at"]
             assert page.evaluate("pendingNewsSnapshot.checked_at") == newer["checked_at"]
@@ -171,7 +171,7 @@ try:
             assert len(held) == 1
             page.locator(".profile-confirm").get_by_role("button", name="Abbrechen", exact=True).click()
             held.pop().fulfill(status=200, content_type="application/json", body=json.dumps(arabic))
-            page.wait_for_function("window.PoliticsTranslation.direction('ar') === 'rtl'")
+            page.wait_for_function("() => window.PoliticsTranslation.direction('ar') === 'rtl'")
             assert page.evaluate("state.country") == "ALL" and page.evaluate("state.locale") == "de"
             page.get_by_label("Einstellungsdatei auswählen", exact=True).set_input_files(upload)
             page.locator(".profile-confirm").get_by_role("button", name="Datei übernehmen", exact=True).click()

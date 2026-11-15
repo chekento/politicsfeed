@@ -239,11 +239,11 @@ try:
             go("settings")
             assert page.locator(".language-panel").count()==1
             page.locator('.language-panel select').select_option("en")
-            page.wait_for_function("document.documentElement.lang === 'en'")
+            page.wait_for_function("() => document.documentElement.lang === 'en'")
             assert page.locator("#global-search-label").inner_text().startswith("Politics")
             assert page.locator('.language-panel select').get_attribute('aria-label') == "Choose app language"
             page.locator('.language-panel select').select_option("de")
-            page.wait_for_function("document.documentElement.lang === 'de'")
+            page.wait_for_function("() => document.documentElement.lang === 'de'")
             assert page.locator('.language-panel select').get_attribute('aria-label') == "Sprache der App wählen"
             page.locator('select[aria-label="Standort-Land manuell auswählen"]').select_option("US")
             page.locator('input[aria-label="Ort oder Stadt manuell eingeben"]').fill("  New York  ")
