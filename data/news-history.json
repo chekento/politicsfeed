@@ -2865,13 +2865,23 @@
         "0695624eb476760f4c45cb51",
         "db93b18ba515300fbb3adc07",
         "5ca24578ed79b62ec88e4fbb",
-        "dffa506f8f4b0631ea870bef"
+        "dffa506f8f4b0631ea870bef",
+        "ad774a81816b9417001f11da",
+        "fb97a04497206b135f57669c",
+        "9215fcc68143b730561991a9",
+        "cb9f5bb7ce838cbdeb198b40",
+        "5fedaf6110d0348ea18bdf5e",
+        "01e19632cc85dd3059a1aa24",
+        "5491f8fc1a775bea1e5ebcbd",
+        "19f04b647ac52bb3139cdf3e",
+        "673a80236f1b20a381b6df44",
+        "2a5419f260125c51b4713a89"
       ],
-      "collector_runs": 7,
-      "media_titles": 126,
+      "collector_runs": 8,
+      "media_titles": 135,
       "new_titles_by_country": {
-        "DE": 113,
-        "GB": 2,
+        "DE": 122,
+        "GB": 3,
         "GLOBAL": 15
       },
       "new_titles_by_source": {
@@ -2881,36 +2891,36 @@
         "ts-sh": 5,
         "ts-state-bb": 3,
         "ts-state-be": 6,
-        "ts-state-bw": 11,
+        "ts-state-bw": 12,
         "ts-state-hb": 1,
-        "ts-state-he": 11,
+        "ts-state-he": 15,
         "ts-state-hh": 7,
-        "ts-state-mv": 13,
+        "ts-state-mv": 14,
         "ts-state-ni": 4,
-        "ts-state-nw": 16,
+        "ts-state-nw": 18,
         "ts-state-rp": 6,
-        "ts-state-sl": 8,
+        "ts-state-sl": 9,
         "ts-state-sn": 5,
         "ts-state-st": 8,
         "ts-state-th": 2,
         "ts-world": 7,
-        "uk-government-news": 2,
+        "uk-government-news": 3,
         "un-world": 2
       },
       "new_titles_by_topic": {
         "parliament": 1
       },
-      "observed_new_titles": 130,
-      "official_titles": 4,
+      "observed_new_titles": 140,
+      "official_titles": 5,
       "without_publication_date": 0
     }
   },
   "dedup_window_days": 180,
   "first_observed_date": "2026-11-10",
-  "last_run_new_titles": 7,
-  "last_run_stale_skipped": 50,
+  "last_run_new_titles": 10,
+  "last_run_stale_skipped": 80,
   "notice": "Counts distinct new RSS URL hashes FIRST OBSERVED BY THIS COLLECTOR on each UTC date, not real-world event dates, election results, topic popularity, readers or total news output. Reappearing links after dedup window may be re-counted. Older days have aggregates but no individual URL hashes. Incomplete global RSS coverage.",
-  "observed_unique_title_count_in_retained_period": 2596,
+  "observed_unique_title_count_in_retained_period": 2606,
   "schema": 1,
-  "updated_at": "2026-11-15T18:33:06.854854Z"
+  "updated_at": "2026-11-15T20:11:33.669717Z"
 }
