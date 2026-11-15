@@ -9,8 +9,8 @@ const ISO=isoMatch[1].split(" ");
 assert.equal(ISO.length,195);
 const loaded=gov.load(source,ISO);
 assert.equal(loaded.valid,true);
-assert.equal(loaded.entities.length,57);
-assert.equal(new Set(loaded.entities.map(e=>e.country_iso2)).size,57);
+assert.equal(loaded.entities.length,64);
+assert.equal(new Set(loaded.entities.map(e=>e.country_iso2)).size,64);
 assert.ok(loaded.entities.every(e=>e.source_kind==="official_institutional_overview"));
 assert.ok(loaded.entities.every(e=>e.scope_note.length>=40));
 assert.ok(loaded.entities.every(e=>["2026-11-11","2026-11-12","2026-11-13","2026-11-15"].includes(e.source_checked_on)));
@@ -49,3 +49,12 @@ for(const code of ["CL","CO","CY","EE","GR","ID","IL","IS","LU","MT","MX","PA","
   assert.ok(row.scope_note.length>=40);
 }
 assert.equal(loaded.entities.filter(e=>e.country_iso2==="DE").length,1);
+
+// Added MENA official cabinet portals: source linkage, not proof of officeholder completeness.
+for(const code of ["AE","JO","KW","LB","OM","QA","SA"]){
+  assert.equal(gov.coverage(loaded.entities,code).verified,1);
+  const row=loaded.entities.find(entry=>entry.country_iso2===code);
+  assert.equal(row.source_kind,"official_institutional_overview");
+  assert.equal(row.source_checked_on,"2026-11-15");
+  assert.ok(row.scope_note.length>=40);
+}
