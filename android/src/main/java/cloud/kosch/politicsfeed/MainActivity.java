@@ -242,6 +242,70 @@ public final class MainActivity extends Activity {
             .setPositiveButton("Jetzt abrufen",(d,w)->refreshSnapshot()).setNegativeButton("Abbrechen",null).show();
     }
 
+    private SharedPreferences syncPreferences() {
+        return getSharedPreferences(SYNC_PREFS, MODE_PRIVATE);
+    }
+
+    private void disableAutoSync() {
+        syncPreferences().edit().clear().apply();
+        Toast.makeText(this, "Automatischer Nachrichten-Abgleich deaktiviert", Toast.LENGTH_SHORT).show();
+    }
+
+    private void confirmAutoSync() {
+        if (BuildConfig.SNAPSHOT_URL.isEmpty()) {
+            new AlertDialog.Builder(this).setTitle("Automatischer Abgleich nicht verfügbar")
+                .setMessage("In dieser privaten Test-APK wurde noch kein genehmigter HTTPS-Snapshot-Endpunkt hinterlegt. Es wird nichts im Hintergrund abgerufen.")
+                .setPositiveButton("OK", null).show();
+            return;
+        }
+        if (syncPreferences().getBoolean("enabled", false)) {
+            new AlertDialog.Builder(this).setTitle("Automatischer Abgleich ist aktiviert")
+                .setMessage("Alle frühestens 30 Minuten erfolgt bei geöffneter App oder beim Zurückwechseln ein Abgleich. Kein Android-Hintergrunddienst.")
+                .setPositiveButton("Deaktivieren", (dialog, which) -> disableAutoSync())
+                .setNegativeButton("Beibehalten", null).show();
+            return;
+        }
+        new AlertDialog.Builder(this).setTitle("Nachrichten im Vordergrund aktualisieren?")
+            .setMessage("Du aktivierst den optionalen HTTPS-Abruf von " + BuildConfig.SNAPSHOT_URL
+                + ". Der Server sieht dabei deine IP-Adresse und Zeitpunkt des Abrufs. Keine Standortdaten, Suchbegriffe oder politischen Einstellungen werden übertragen. "
+                + "Die App prüft bei Verwendung frühestens alle 30 Minuten; bei geschlossener App erfolgt kein regelmäßiger Hintergrundabruf. "
+                + "Dies kann mobiles Datenvolumen verwenden. Jederzeit hier deaktivierbar.")
+            .setPositiveButton("Aktivieren", (dialog, which) -> {
+                syncPreferences().edit().putBoolean("enabled", true).remove("last_attempt").apply();
+                checkAutoSyncDue();
+            })
+            .setNegativeButton("Abbrechen", null).show();
+    }
+
+    private void checkAutoSyncDue() {
+        if (!foreground || snapshotBusy || BuildConfig.SNAPSHOT_URL.isEmpty()) return;
+        SharedPreferences preferences = syncPreferences();
+        if (!preferences.getBoolean("enabled", false)) return;
+        long now = System.currentTimeMillis();
+        long last = preferences.getLong("last_attempt", 0);
+        // Never hammer a provider after errors, clock resets, resume or rotation.
+        if (last > 0 && (last >= now || now - last < FOREGROUND_REFRESH_MS)) return;
+        refreshSnapshot(false);
+    }
+
+    @Override protected void onResume() {
+        super.onResume();
+        foreground = true;
+        if (reloadOnResume && webView != null) {
+            reloadOnResume = false;
+            webView.reload();
+        }
+        mainHandler.removeCallbacks(foregroundRefreshCheck);
+        mainHandler.postDelayed(foregroundRefreshCheck, FOREGROUND_REFRESH_MS);
+        checkAutoSyncDue();
+    }
+
+    @Override protected void onPause() {
+        foreground = false;
+        mainHandler.removeCallbacks(foregroundRefreshCheck);
+        super.onPause();
+    }
+
     private byte[] readSnapshot(InputStream stream) throws IOException {
         ByteArrayOutputStream out=new ByteArrayOutputStream();byte[] buffer=new byte[8192];int n;
         while((n=stream.read(buffer))!=-1){if(out.size()+n>SnapshotValidator.MAX_BYTES)throw new IOException("Snapshot zu groß");out.write(buffer,0,n);}return out.toByteArray();
