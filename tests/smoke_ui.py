@@ -180,7 +180,9 @@ try:
             assert page.locator(".party-entry").count()==17,"Missing the 17 documented 2026 New Zealand election party list entries"
             assert page.locator(".registry-panel a").count()==1,"Official NZ Electoral Commission register must be visible"
             page.locator('select[aria-label="Land des Parteienkatalogs"]').select_option("FR")
-            assert page.locator(".party-entry").count()==0,"Countries without reviewed party inventory must not fabricate entries"
+            assert page.locator(".party-entry").count()==2,"French parliamentary-source name candidates must be displayed without implying party-status verification"
+            page.locator('select[aria-label="Land des Parteienkatalogs"]').select_option("VA")
+            assert page.locator(".party-entry").count()==0,"Countries without source-backed party inventory must not fabricate entries"
             assert "noch keine Parteieinträge" in page.locator("#view").inner_text()
             page.get_by_role("button",name="YouTube-Shortcuts").click()
             assert page.locator(".shortcut-card").count()==3,"YouTube subtab must provide exactly three example queries"
