@@ -65,7 +65,7 @@ public final class SnapshotValidator {
             if (state.equals("ok")) successful = true;
             timestamp(source, "last_success_at", false);
         }
-        if (!successful || timestamp(root, "last_success_at", false) == null)
+        if (!successful || (schema == 3.0 && timestamp(root, "last_success_at", false) == null))
             throw new IllegalArgumentException("No confirmed recent source success");
 
         for (int i = 0; i < articles.length(); i++) {
