@@ -9,6 +9,12 @@ on:
       - "live-news.js"
       - ".github/workflows/research-probe.yml"
   workflow_dispatch:
+    inputs:
+      upload_evidence:
+        description: "Upload JSON probe evidence (uses limited artifact storage)"
+        type: boolean
+        required: true
+        default: false
 permissions:
   contents: read
 jobs:
@@ -23,6 +29,7 @@ jobs:
       - name: Observe live provider and new publisher RSS once
         run: python scripts/probe_research.py
       - uses: actions/upload-artifact@v4
+        if: github.event_name == 'workflow_dispatch' && inputs.upload_evidence == true
         with:
           name: politicsfeed-research-endpoint-evidence
           path: artifacts/research-probe.json
