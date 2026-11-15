@@ -1,3 +1,9 @@
+# Development candidate · PR #45 (15.11.2026)
+
+RSS-v3 compatibility and optional same-origin Web/native foreground synchronization are implemented in a separate review branch. **Not a released APK, not merged into main, no public snapshot hosting.** Actual all-green CI and Android hardware acceptance are separate release gates. See [snapshot sync specification](SNAPSHOT-SYNC.md) and [PR #45](https://github.com/chekento/politicsfeed/pull/45). Current published stable engineering alpha remains v0.1.25; the weighted full-product estimate remains 49.4% until a verified release/reassessment.
+
+---
+
 # Current 0.1.25 released and verified
 
 Explicit live research, bounded RSS streaming, 182 party-name candidates in 12 countries and 66 catalogued / 49 active sources are delivered. Candidate and main unit/browser/contrast/election/atlas/smoke/Android checks passed. The signed APK, all five published files and 91 embedded asset hashes are independently verified; the 30-image responsive gallery is current. GDELT returned live rate-limit/invalid-list responses; external news search remains available. Complete worldwide data and physical Samsung acceptance remain open. [Current progress](PROGRESS.md) · [Release proof](releases/v0.1.25-alpha.md).
