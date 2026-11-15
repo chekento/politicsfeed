@@ -104,7 +104,10 @@ jobs:
           node tests/test_translation.cjs
           PYTHONPATH=. python tests/test_google_translation.py
       - name: Government provenance registry validation
-        run: node tests/test_governments.cjs
+        run: |
+          node tests/test_governments.cjs
+          node scripts/government_source_plan.cjs --check
+          node tests/test_government_source_plan.cjs
       - name: Government dated official notice provenance and chronology
         run: node tests/test_government_events.cjs
       - name: Explicit news filtering regression tests
