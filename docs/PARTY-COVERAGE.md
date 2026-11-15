@@ -1,16 +1,30 @@
 # PoliticsFeed – World Party Coverage
 
-**Version:** v0.1.25-alpha · **State:** Incomplete global parties registry
+**Version:** v0.1.26-alpha · **State:** Incomplete global parties registry
 
-Countries in scope: **195** · countries with candidate records: **12** · remaining countries: **183**.
+Countries in scope: **195** · countries with candidate records: **23** · remaining countries: **172**.
 
-Candidate party entries: **182** · manually reviewed: **0** · fully audited countries: **0**.
+Candidate party entries: **304** · manually reviewed: **0** · fully audited countries: **0**.
 
-**Do not confuse a listed party with an active party.** A German entry from the Bundeswahlleiterin documents collection is not a legally definitive party recognition, and local electoral lists may be absent.
+**A sourced party name is not verification of its current legal or electoral status.** Parliamentary groups, registered electoral designations and political parties differ. A blank country means **NOT YET RESEARCHED**, not 'there are no parties'.
 
-Every blank country means **NOT YET RESEARCHED**, not 'there are no parties'.
+## New verified primary-source name extracts (15 November 2026)
 
-For each country the registry will later add current official register/party sources, regional parties, historical records, names and aliases, social URLs, source timestamps and periodic validity review.
+| Country | New candidate labels | Official source type |
+|:---|---:|:---|
+| NL | 37 | official_election_designation_register |
+| PT | 24 | official_constitutional_party_register_listing |
+| GB | 15 | official_parliamentary_party_affiliation_listing |
+| FI | 9 | official_parliamentary_party_group_listing |
+| IN | 16 | official_election_commission_party_list_2025_edition |
+| MX | 6 | official_national_electoral_party_directory |
+| HU | 4 | official_election_party_list_labels |
+| US | 2 | official_parliamentary_party_affiliation_listing |
+| FR | 2 | official_parliamentary_group_name_candidate |
+| PL | 3 | official_parliamentary_group_name_candidate |
+| ES | 4 | official_parliamentary_group_name_candidate |
+
+Every entry carries its original HTTPS primary source, checking date, distinct evidence tier and a future manual-review requirement. This publication is a **partial extract of names**, not a complete audited national register. News feeds, social handles, coalition memberships and election results have not been inferred.
 
 ## Coverage by country (ISO 3166-1 alpha-2)
 
@@ -69,14 +83,14 @@ For each country the registry will later add current official register/party sou
 | EE | 0 | 0 | not_started |
 | EG | 0 | 0 | not_started |
 | ER | 0 | 0 | not_started |
-| ES | 0 | 0 | not_started |
+| ES | 4 | 0 | seeded_incomplete |
 | ET | 0 | 0 | not_started |
-| FI | 0 | 0 | not_started |
+| FI | 9 | 0 | seeded_incomplete |
 | FJ | 0 | 0 | not_started |
 | FM | 0 | 0 | not_started |
-| FR | 0 | 0 | not_started |
+| FR | 2 | 0 | seeded_incomplete |
 | GA | 0 | 0 | not_started |
-| GB | 0 | 0 | not_started |
+| GB | 15 | 0 | seeded_incomplete |
 | GD | 0 | 0 | not_started |
 | GE | 0 | 0 | not_started |
 | GH | 0 | 0 | not_started |
@@ -90,11 +104,11 @@ For each country the registry will later add current official register/party sou
 | HN | 0 | 0 | not_started |
 | HR | 0 | 0 | not_started |
 | HT | 0 | 0 | not_started |
-| HU | 0 | 0 | not_started |
+| HU | 4 | 0 | seeded_incomplete |
 | ID | 0 | 0 | not_started |
 | IE | 27 | 0 | seeded_incomplete |
 | IL | 0 | 0 | not_started |
-| IN | 0 | 0 | not_started |
+| IN | 16 | 0 | seeded_incomplete |
 | IQ | 0 | 0 | not_started |
 | IR | 0 | 0 | not_started |
 | IS | 0 | 0 | not_started |
@@ -138,14 +152,14 @@ For each country the registry will later add current official register/party sou
 | MU | 0 | 0 | not_started |
 | MV | 0 | 0 | not_started |
 | MW | 0 | 0 | not_started |
-| MX | 0 | 0 | not_started |
+| MX | 6 | 0 | seeded_incomplete |
 | MY | 0 | 0 | not_started |
 | MZ | 0 | 0 | not_started |
 | NA | 0 | 0 | not_started |
 | NE | 0 | 0 | not_started |
 | NG | 0 | 0 | not_started |
 | NI | 0 | 0 | not_started |
-| NL | 0 | 0 | not_started |
+| NL | 37 | 0 | seeded_incomplete |
 | NO | 9 | 0 | seeded_incomplete |
 | NP | 0 | 0 | not_started |
 | NR | 0 | 0 | not_started |
@@ -156,9 +170,9 @@ For each country the registry will later add current official register/party sou
 | PG | 0 | 0 | not_started |
 | PH | 0 | 0 | not_started |
 | PK | 0 | 0 | not_started |
-| PL | 0 | 0 | not_started |
+| PL | 3 | 0 | seeded_incomplete |
 | PS | 0 | 0 | not_started |
-| PT | 0 | 0 | not_started |
+| PT | 24 | 0 | seeded_incomplete |
 | PW | 0 | 0 | not_started |
 | PY | 0 | 0 | not_started |
 | QA | 0 | 0 | not_started |
@@ -198,7 +212,7 @@ For each country the registry will later add current official register/party sou
 | TZ | 0 | 0 | not_started |
 | UA | 0 | 0 | not_started |
 | UG | 0 | 0 | not_started |
-| US | 0 | 0 | not_started |
+| US | 2 | 0 | seeded_incomplete |
 | UY | 0 | 0 | not_started |
 | UZ | 0 | 0 | not_started |
 | VA | 0 | 0 | not_started |
@@ -214,9 +228,7 @@ For each country the registry will later add current official register/party sou
 
 ## Integration and rights
 
-This seed is sourced from the German Federal Returning Officer's party document collection, cited per record. The collection does NOT establish universal party status.
-The Party Facts bulk CSV and ParlGov data are reference candidates only until per-dataset redistribution/licence terms are verified. Wikidata CC0 structured dumps can provide additional candidate metadata but are not official status sources.
-International import is offline and staged, never automatically merged, never inferred from a single acronym.
+Only short party-name facts and source URLs were transcribed from the named official sources; no logos, images, personal information or third-party news article text was copied. Party Facts / ParlGov remain offline staging candidates until dataset redistribution licences are confirmed. Source-discovery plans are **not** active RSS feeds. All 195 national registries, subnational party systems and historical changes still need country-by-country auditing.
 
 - [Party model and audits](PARTIES.md)
 - [News/official data separation](ANALYTICS.md)
