@@ -115,7 +115,7 @@ jobs:
       - name: Explicit live search at four widths
         run: python tests/live_search_ui.py
       - uses: actions/upload-artifact@v4
-        if: always()
+        if: ${{ always() && github.event_name != 'pull_request' }}
         with:
           name: politicsfeed-live-search-views
           path: artifacts/visual/live-search-*.png
@@ -145,7 +145,7 @@ jobs:
       - name: Light-mode contrast and system theme behavior
         run: python tests/theme_ui.py
       - name: Upload focused dashboard and newsroom captures
-        if: always()
+        if: ${{ always() && github.event_name != 'pull_request' }}
         uses: actions/upload-artifact@v4
         with:
           name: politicsfeed-overview-views
@@ -155,7 +155,7 @@ jobs:
           if-no-files-found: warn
           retention-days: 30
       - name: Upload focused theme review captures
-        if: always()
+        if: ${{ always() && github.event_name != 'pull_request' }}
         uses: actions/upload-artifact@v4
         with:
           name: politicsfeed-theme-views
@@ -169,7 +169,7 @@ jobs:
         if: always()
         run: python tests/smoke_ui.py
       - uses: actions/upload-artifact@v4
-        if: always()
+        if: ${{ always() && github.event_name != 'pull_request' }}
         with:
           name: politicsfeed-visual-qa
           path: |
@@ -178,7 +178,7 @@ jobs:
           if-no-files-found: warn
           retention-days: 30
       - name: Upload compact election and atlas review captures
-        if: always()
+        if: ${{ always() && github.event_name != 'pull_request' }}
         uses: actions/upload-artifact@v4
         with:
           name: politicsfeed-election-views
