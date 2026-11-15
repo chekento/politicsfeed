@@ -17,7 +17,7 @@
 .geo-card-header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:17px 21px;border-bottom:1px solid #25435b;flex-wrap:wrap}
 .geo-heading{font-weight:750;font-size:15px;color:#dffcf9;letter-spacing:-.01em}.geo-info{color:#a6bcc9;font-size:11px}
 .geo-scroller{display:flex;align-items:center;justify-content:center;max-height:540px;min-height:220px;overflow:auto;padding:16px}
-.geo-map{width:100%;max-width:1120px;max-height:505px;display:block;overflow:visible}
+.geo-map{width:100%;max-width:1120px;max-height:505px;display:block;overflow:hidden}
 .geo-grid line{stroke:#386078;stroke-width:.55;stroke-opacity:.45;stroke-dasharray:3 6}
 .geo-region{fill:#1a4356;stroke:#689ab0;stroke-width:.85;stroke-opacity:.66;vector-effect:non-scaling-stroke;transition:fill .15s,stroke .15s}
 .geo-region.interactive{cursor:pointer;fill:#1b4b5a}
