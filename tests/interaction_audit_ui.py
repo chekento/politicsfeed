@@ -38,11 +38,16 @@ try:
         browser = p.chromium.launch(**({"executable_path": os.environ["CHROMIUM_PATH"]} if os.environ.get("CHROMIUM_PATH") else {}))
         for width in (360, 390, 834, 1440):
             page = browser.new_page(viewport={"width": width, "height": 900})
-            errors, external, held = [], [], []
-            body = {"news": original, "packMode": "reject"}
+            errors, external, held, held_news = [], [], [], []
+            body = {"news": original, "packMode": "reject", "holdNews": False}
             page.on("pageerror", lambda err: errors.append(str(err)))
             page.on("request", lambda req: external.append(req.url) if "gdeltproject.org" in req.url or "translation.googleapis.com" in req.url else None)
-            page.route("**/data/news.json", lambda route: route.fulfill(status=200, content_type="application/json", body=json.dumps(body["news"])))
+            def news_response(route):
+                if body["holdNews"]:
+                    held_news.append(route)
+                else:
+                    route.fulfill(status=200, content_type="application/json", body=json.dumps(body["news"]))
+            page.route("**/data/news.json", news_response)
             page.route("**/locales/manifest.json", lambda route: route.fulfill(status=200, content_type="application/json", body=json.dumps(manifest)))
             def locale_response(route):
                 if body["packMode"] == "hold":
@@ -119,7 +124,8 @@ try:
             expect(page.locator('#view')).to_have_attribute("data-page", "news")
             expect(page.locator('.hero h1')).to_be_focused()
             # An automatic refresh must not swap the data under an old reading list.
-            page.evaluate("news=window.auditOriginal;state.autoNewsRefresh=true;rssLastAttempt=0;render();window.oldAuditCard=document.querySelector('.news-main .item');document.body.tabIndex=-1;document.body.focus();window.scrollTo(0,550)")
+            page.evaluate("news=window.auditOriginal;state.autoNewsRefresh=true;rssLastAttempt=0;render();window.oldAuditCard=document.querySelector('.news-main .item');document.body.tabIndex=-1;document.body.focus({preventScroll:true});window.scrollTo({top:550,behavior:'instant'})")
+            page.wait_for_function("window.scrollY >= 250")
             body["news"] = updated
             page.evaluate("refreshNewsSnapshot({automatic:true})")
             assert page.evaluate("news.checked_at") == original["checked_at"]
@@ -132,6 +138,25 @@ try:
             page.evaluate("state.autoNewsRefresh=false")
             # Imported locale is loaded before *any* profile state changes.
             page.locator('.sidebar [data-view="settings"]').click()
+            # A user starts typing after an automatic request has already started.
+            newer = copy.deepcopy(updated)
+            newer["checked_at"] = newer["last_success_at"] = (stamp + timedelta(minutes=5)).isoformat().replace("+00:00", "Z")
+            body["holdNews"] = True
+            page.evaluate("state.autoNewsRefresh=true;rssLastAttempt=0;void refreshNewsSnapshot({automatic:true})")
+            for _ in range(20):
+                if held_news:
+                    break
+                page.wait_for_timeout(50)
+            assert len(held_news) == 1
+            city_input = page.get_by_label("Ort oder Stadt manuell eingeben", exact=True)
+            city_input.fill("Noch nicht gespeicherter Ort")
+            body["holdNews"] = False
+            held_news.pop().fulfill(status=200, content_type="application/json", body=json.dumps(newer))
+            page.wait_for_function("!rssRefreshBusy")
+            assert city_input.input_value() == "Noch nicht gespeicherter Ort"
+            assert page.evaluate("news.checked_at") == updated["checked_at"]
+            assert page.evaluate("pendingNewsSnapshot.checked_at") == newer["checked_at"]
+            page.evaluate("state.autoNewsRefresh=false")
             profile = {"format": "politicsfeed-settings", "schema": 1, "preferences": {"country": "US", "locale": "ar", "consent": True}}
             upload = {"name": "profile.json", "mimeType": "application/json", "buffer": json.dumps(profile).encode()}
             page.get_by_label("Einstellungsdatei auswählen", exact=True).set_input_files(upload)

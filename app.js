@@ -1415,7 +1415,8 @@ async function refreshNewsSnapshot({automatic=false}={}) {
   try{
     const result=await window.PoliticsSnapshotSync.refresh({fetcher:fetch,prior:pendingNewsSnapshot||news});
     if(result.status==="updated"){
-      if(automatic&&state.view==="news"&&window.scrollY>=250){
+      const editing=document.activeElement?.matches("input,select,textarea,[contenteditable]");
+      if(automatic&&((state.view==="news"&&window.scrollY>=250)||editing)){
         pendingNewsSnapshot=result.snapshot;rssRefreshMessage=L("pendingRssTitle");paintPendingRss();
       }else{
         news=result.snapshot;pendingNewsSnapshot=null;rssRefreshMessage="Neuer geprüfter Daten-Snapshot übernommen.";
