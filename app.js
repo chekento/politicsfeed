@@ -49,7 +49,7 @@ try{
       state.locationCity=saved.city;state.locationMethod=saved.method;
     }
     if(window.PoliticsUserSources)state.userSources=window.PoliticsUserSources.normalize(prior.userSources);
-    if(window.PoliticsTranslation)state.locale=window.PoliticsTranslation.normalizeLocale(prior.locale);
+    if(window.PoliticsTranslation)state.locale=window.PoliticsTranslation.canonicalCode(prior.locale)||"de";
     if(["all","official","media"].includes(prior.sourceType))state.sourceType=prior.sourceType;
     if(Array.isArray(prior.disabledSources))state.disabledSources=new Set(prior.disabledSources.filter(x=>typeof x==="string"));
     if(Array.isArray(prior.watch))state.watch=prior.watch.filter(x=>typeof x==="string").slice(0,30);
@@ -243,6 +243,7 @@ function updateCivicHeader(){
     (code==="ALL"?"Globaler Fokus · KI-generierte Illustration":countryName(code)+" · globale KI-Illustration"):
     countryName(code)+" · "+(code==="DE"?"KI-generierte Architekturillustration":"Architekturillustration")+", keine amtliche Fotografie";
   document.documentElement.lang=window.PoliticsTranslation?.normalizeLocale(state.locale)||"de";
+  document.documentElement.dir=window.PoliticsTranslation?.direction(state.locale)||"ltr";
   const translations={dashboard:"dashboard",news:"news",world:"map",governments:"governments",settings:"settings",parties:"parties",sources:"sources",elections:"elections"};
   for(const [key,token] of Object.entries(translations)){
     const button=nav.querySelector('button[data-view="'+key+'"]');
@@ -1343,12 +1344,23 @@ function settings(){
   const language=E("section","language-panel panel");
   append(language,E("span","eyebrow","SPRACHE · FREIWILLIG"),
     E("h2","","Sprache und Übersetzung"),
-    info("Die Navigation unterstützt derzeit Deutsch, Englisch, Französisch und Spanisch mit einer lokal eingebauten Wortliste. Tiefere Oberflächentexte bleiben vorerst teilweise deutsch. Weitere Sprachen sollen später über eine abgesicherte serverseitige Google Cloud Translation-Anbindung möglich werden."));
+    info("Derzeit sind vier geprüfte Navigationssprachen eingebaut. Weitere Sprachen erscheinen nur nach serverseitiger Google-Übersetzung, redaktioneller Prüfung und Installation eines lokalen Sprachpakets. Die übrigen App-Texte sind noch nicht vollständig lokalisiert."));
   const select=E("select","field");select.setAttribute("aria-label","Sprache der App wählen");
-  for(const [code,name] of [["de","Deutsch"],["en","English"],["fr","Français"],["es","Español"]])select.append(new Option(name,code));
+  for(const {code,name} of window.PoliticsTranslation.localeOptions())select.append(new Option(name,code));
   select.value=state.locale;
-  select.addEventListener("change",()=>{state.locale=window.PoliticsTranslation.normalizeLocale(select.value);persist();render()});
-  language.append(select);
+  const localeError=E("p","note");localeError.setAttribute("role","status");
+  select.addEventListener("change",async()=>{
+    select.disabled=true;
+    const next=select.value;
+    const ok=await window.PoliticsTranslation.loadLocale(next,fetch);
+    if(!ok){
+      localeError.textContent="Dieses Sprachpaket ist momentan nicht verfügbar. Die bisherige Sprache bleibt aktiv.";
+      select.value=state.locale;select.disabled=false;return;
+    }
+    state.locale=window.PoliticsTranslation.normalizeLocale(next);
+    persist();render();
+  });
+  language.append(select,localeError);
   language.append(info("Maschinelle Übersetzung: derzeit NICHT aktiviert. Es wird kein API-Schlüssel im Browser hinterlegt und kein Artikeltext versendet. Später: serverseitige Authentifizierung, Nutzerfreigabe, Kostenkontrolle und Quellenrechte vor jeder übersetzten Veröffentlichung."));
   language.append(A("Google Cloud Translation – unterstützte Sprachen prüfen ↗","https://cloud.google.com/translate/docs/languages"));
   view.append(language);
@@ -1438,6 +1450,11 @@ async function boot(){
   }catch(err){governmentEvents={events:[],loaded:false,issues:["Government notices could not be loaded"]};console.warn("PoliticsFeed government notices:",err)}
   try{const r=await fetch("config/regions.json");if(r.ok){regionRegistry=window.PoliticsRegions.load(await r.json());REGIONS.splice(0,REGIONS.length,...regionRegistry.nodes.map(n=>[n.feed_region,n.name,n.level]));if(state.region!=="DE"&&!regionRegistry.nodes.some(n=>n.country===state.country&&n.feed_region===state.region))state.region="DE"}}catch(err){console.warn("Region registry unavailable",err)}
   try{const r=await fetch("data/elections/btw2025.json");if(!r.ok)throw Error("Election data missing");electionRegistry=window.PoliticsElections.load(await r.json());if(!electionRegistry.valid)console.warn("Election data invalid",electionRegistry.issues)}catch(err){console.warn("Election results unavailable",err)}
+  if(window.PoliticsTranslation){
+    await window.PoliticsTranslation.loadManifest(fetch);
+    if(!(await window.PoliticsTranslation.loadLocale(state.locale,fetch)))state.locale="de";
+    state.locale=window.PoliticsTranslation.normalizeLocale(state.locale);
+  }
   const hash=location.hash.replace("#","");
   if(["dashboard","news","world","germany","elections","parties","governments","chronicle","sources","settings"].includes(hash))state.view=hash;
   changeView(state.view);
