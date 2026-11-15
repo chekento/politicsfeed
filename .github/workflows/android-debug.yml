@@ -158,6 +158,7 @@ jobs:
           echo "PoliticsFeed 0.1.25-alpha · Offline WebView mit verpacktem RSS-Snapshot. Freiwillige Live-Recherche via GDELT; kein Live-Wahlticker." >> "$GITHUB_STEP_SUMMARY"
           cat dist/SHA256SUMS.txt >> "$GITHUB_STEP_SUMMARY"
       - name: Upload actual debug APK artifact
+        if: github.event_name != 'pull_request'
         uses: actions/upload-artifact@v4
         with:
           name: PoliticsFeed-0.1.25-alpha-Android-APK
