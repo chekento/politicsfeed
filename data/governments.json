@@ -3,6 +3,17 @@
   "countries_in_scope": 195,
   "entities": [
     {
+      "id": "gov-ae-institution-overview",
+      "country_iso2": "AE",
+      "original_name": "United Arab Emirates — UAE Cabinet",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://uaecabinet.ae/en/cabinet-members",
+      "source_checked_on": "2026-11-15",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliche Kabinettsübersicht der Vereinigten Arabischen Emirate; aktuelle Kabinettsmitgliedschaft und Ernennungsdaten werden nicht automatisch übernommen."
+    },
+    {
       "id": "gov-ar-institution-overview",
       "country_iso2": "AR",
       "original_name": "Jefatura de Gabinete de Ministros",
@@ -314,6 +325,17 @@
       "scope_note": "Amtliche Seite zu politischen Regierungsämtern mit zeitgebundener Regierungshistorie; keine aktuelle Vollständigkeit der Personen geprüft."
     },
     {
+      "id": "gov-jo-institution-overview",
+      "country_iso2": "JO",
+      "original_name": "رئاسة الوزراء الأردنية — Cabinet Formation Notices",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://pm.gov.jo/AR/CustomPages/GovChanges?GovSerial=1",
+      "source_checked_on": "2026-11-15",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliches jordanisches Regierungs- und Änderungsverzeichnis; keine als aktuell geprüften Personen oder Amtszeiten importiert."
+    },
+    {
       "id": "gov-jp-executive-overview",
       "country_iso2": "JP",
       "original_name": "第２次高市改造内閣",
@@ -346,6 +368,28 @@
       "source_checked_on": "2026-11-13",
       "source_kind": "official_institutional_overview",
       "scope_note": "Amtliches Portal von Regierungskoordination und Premierministersekretariat; keine Minister- oder Amtszeitliste importiert."
+    },
+    {
+      "id": "gov-kw-institution-overview",
+      "country_iso2": "KW",
+      "original_name": "Kuwait Government Online — Council of Ministers",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.e.gov.kw/sites/kgoenglish/Pages/OtherTopics/Ministers.aspx",
+      "source_checked_on": "2026-11-15",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliches kuwaitisches Kabinettsverzeichnis mit Hinweisen auf Umbildungen; noch keine eigene historisierte Amtsinhaberdatenbank."
+    },
+    {
+      "id": "gov-lb-institution-overview",
+      "country_iso2": "LB",
+      "original_name": "رئاسة مجلس الوزراء اللبناني — Cabinet Composition",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.pcm.gov.lb/arabic/subpg.aspx?pageid=13587",
+      "source_checked_on": "2026-11-15",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Offizielle libanesische Ministerratsseite mit datierter Regierungsbildung; Quelle ist kein Beleg für ungeprüfte spätere Personalwechsel."
     },
     {
       "id": "gov-lt-executive-overview",
@@ -470,6 +514,17 @@
       "scope_note": "DPMC-Ministerial List (Stand 13.08.2026) dokumentiert die Mitgliederstruktur des Executive Council; keine Prüfung der aktuellen Amtsinhaber zum Abfragezeitpunkt."
     },
     {
+      "id": "gov-om-institution-overview",
+      "country_iso2": "OM",
+      "original_name": "Sultanate of Oman — Council of Ministers",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.fm.gov.om/en/about-oman/government/council-of-ministers/",
+      "source_checked_on": "2026-11-15",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Offizielle omanische Ministerratsübersicht samt Verweis auf 2026er Umstrukturierung; keine eigenständige vollständige Personenkopie."
+    },
+    {
       "id": "gov-pa-institution-overview",
       "country_iso2": "PA",
       "original_name": "Presidencia de Panamá — Ministros",
@@ -534,6 +589,28 @@
       "source_checked_on": "2026-11-11",
       "source_kind": "official_institutional_overview",
       "scope_note": "Amtliche Zusammensetzung der portugiesischen Regierung mit individuellen Amtszeiten; hier nur institutioneller Einstieg."
+    },
+    {
+      "id": "gov-qa-institution-overview",
+      "country_iso2": "QA",
+      "original_name": "Government of Qatar — Cabinet Members",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.gco.gov.qa/en/state-of-qatar/state-institutions/council-of-ministers/members-of-the-cabinet/",
+      "source_checked_on": "2026-11-15",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliche Kabinettsübersicht Katars; individuelles Amtsdatum und Vollständigkeit bedürfen weiter separater Prüfung."
+    },
+    {
+      "id": "gov-sa-institution-overview",
+      "country_iso2": "SA",
+      "original_name": "Saudi National Portal — Government Work Mechanism",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://my.gov.sa/en/content/govmechanism",
+      "source_checked_on": "2026-11-15",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliches saudi-arabisches Regierungsportal zu Ministerrat und Ministerien; kein vollständiger Kabinetts-/Amtszeitendatensatz übernommen."
     },
     {
       "id": "gov-se-executive-overview",
@@ -637,5 +714,5 @@
     }
   ],
   "last_review_at": "2026-11-15",
-  "notice": "57/195 Länder mit einzeln identifizierten amtlichen Regierungs-/Ministerienquellen. Dies sind institutionelle Einstiegspunkte, KEINE vollständigen oder tagesaktuellen Kabinette. 138 Länder ohne verzeichnete Quelle benötigen noch Primärquellenprüfung. Unbekannt bedeutet nicht, dass es dort keine Regierung gibt. Keine Personen, Ernennungen oder Koalitionen werden daraus abgeleitet."
+  "notice": "64/195 Länder mit einzeln identifizierten amtlichen Regierungs-/Ministerienquellen. Dies sind institutionelle Einstiegspunkte, KEINE vollständigen oder tagesaktuellen Kabinette. 131 Länder ohne verzeichnete Quelle benötigen noch Primärquellenprüfung. Unbekannt bedeutet nicht, dass es dort keine Regierung gibt. Keine Personen, Ernennungen oder Koalitionen werden daraus abgeleitet."
 }
