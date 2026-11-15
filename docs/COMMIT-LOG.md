@@ -3,9 +3,64 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **722**
+Anzahl dokumentierter Commits: **726**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-15T18:52:26+01:00 · `494ef6ab0b79`
+
+**Commit:** data: expand PoliticsFeed party catalog to 304 official-source labels in 23 countries (#50)
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/494ef6ab0b790cae38b303c980e73a96d21c5737)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `.github/workflows/android-debug.yml` |
+| M | `config/party-registers.json` |
+| M | `data/parties.json` |
+| M | `data/party-coverage.json` |
+| M | `data/party-source-plan.json` |
+| M | `docs/PARTY-COVERAGE.md` |
+| M | `docs/PROGRESS.md` |
+| M | `docs/STATUS.md` |
+| M | `tests/smoke_ui.py` |
+| M | `tests/test_media.cjs` |
+| M | `tests/test_party_authority_leads.cjs` |
+| M | `tests/test_party_catalog.py` |
+
+## 2026-11-15T15:51:12Z · `389c33b8bbef`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/389c33b8bbef317c93afc4a5347092fb923534ad)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news-history.json` |
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-15T14:15:39Z · `dbe8fbe8b2f2`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/dbe8fbe8b2f2852a7fa1435633f1518ce06cd8ea)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news-history.json` |
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-15T14:15:17Z · `bb97df278880`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/bb97df27888031c11beaa0f0c54e67d570fd7e5b)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-15T15:15:06+01:00 · `98b26dcd1ac6`
 
