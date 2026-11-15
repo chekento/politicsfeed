@@ -3,9 +3,72 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **726**
+Anzahl dokumentierter Commits: **730**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-15T19:32:39+01:00 · `981c7483104f`
+
+**Commit:** feat(i18n): expand offline newsroom localization to 166 keys per language (#51)
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/981c7483104f3e222af815dccf65447596168290)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `.github/workflows/ci.yml` |
+| M | `CHANGELOG.md` |
+| M | `app.js` |
+| M | `design.js` |
+| M | `docs/PROGRESS.md` |
+| M | `docs/STATUS.md` |
+| M | `docs/TRANSLATION.md` |
+| M | `index.html` |
+| M | `live-news-ui.js` |
+| M | `locales/source.de.json` |
+| A | `locales/ui.en.json` |
+| A | `locales/ui.es.json` |
+| A | `locales/ui.fr.json` |
+| A | `scripts/build_ui_catalog.py` |
+| M | `scripts/package_android_assets.py` |
+| M | `services/google_translation.py` |
+| M | `tests/i18n_ui.py` |
+| M | `tests/smoke_ui.py` |
+| M | `tests/test_google_translation.py` |
+| M | `tests/test_translation.cjs` |
+| M | `translation.js` |
+| A | `ui-strings.js` |
+
+## 2026-11-15T17:53:00Z · `091c573787d7`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/091c573787d77e4894f902ced434131bbf0ec82c)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news-history.json` |
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-11-15T17:52:37Z · `da1e25ac873d`
+
+**Commit:** data(parties): refresh transparent source-coverage and review queue
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/da1e25ac873d572fae298680a0c0e29a7010eb31)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/PARTY-COVERAGE.md` |
+
+## 2026-11-15T17:52:36Z · `c01e7c3a194c`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/c01e7c3a194c705c8424cb5e063cf75afdf480de)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-15T18:52:26+01:00 · `494ef6ab0b79`
 
