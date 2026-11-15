@@ -1326,8 +1326,74 @@ function sources(){
   view.append(sourceToolbox());
   view.append(createResearch("site:bundestag.de Politik Parlament Pressemitteilung"));
 }
+const RSS_AUTO_INTERVAL_MS = 30 * 60 * 1000;
+let rssRefreshBusy=false, rssLastAttempt=0, rssRefreshMessage="";
+
+function showRssStatus() {
+  if(rssRefreshBusy){sync.textContent="RSS-Datenstand wird geprüft …";return}
+  const fresh=news.last_success_at?Date.parse(news.last_success_at):NaN;
+  const age=Date.now()-fresh;
+  if(!Number.isFinite(fresh))sync.textContent="RSS-Snapshot: kein bestätigter Abruf";
+  else if(age>=0&&age<90*60*1000)sync.textContent="RSS-Snapshot · "+time(news.last_success_at);
+  else sync.textContent="RSS-Daten älter · "+time(news.last_success_at);
+  // "Aktuell" refers to the collection timestamp, NEVER to factual truth.
+  sync.title="Veröffentlichte RSS-Titelmetadaten; keine verifizierte Live-Berichterstattung. "+rssRefreshMessage;
+}
+
+async function refreshNewsSnapshot({automatic=false}={}) {
+  if(location.hostname==="appassets.androidplatform.net"||!window.PoliticsSnapshotSync||rssRefreshBusy)return;
+  if(automatic) {
+    if(!state.autoNewsRefresh||document.hidden||navigator.onLine===false)return;
+    if(document.activeElement?.matches("input,select,textarea,[contenteditable]"))return;
+    if(rssLastAttempt&&Date.now()-rssLastAttempt<RSS_AUTO_INTERVAL_MS)return;
+  }
+  rssRefreshBusy=true;rssLastAttempt=Date.now();showRssStatus();
+  try{
+    const result=await window.PoliticsSnapshotSync.refresh({fetcher:fetch,prior:news});
+    if(result.status==="updated"){
+      news=result.snapshot;
+      rssRefreshMessage="Neuer geprüfter Daten-Snapshot übernommen.";
+      showRssStatus();
+      // Do not tear away the article list while somebody is reading far down.
+      if(!automatic||state.view!=="news"||window.scrollY<250)render();
+    }else{
+      rssRefreshMessage="Quellenstand unverändert; bisheriger Snapshot bleibt sichtbar.";
+      showRssStatus();
+    }
+  }catch(error){
+    rssRefreshMessage="Abgleich fehlgeschlagen; bisherige Nachrichten bleiben verfügbar.";
+    showRssStatus();
+    console.warn("PoliticsFeed RSS refresh blocked:",error?.message||"Ungültiger Snapshot");
+  }finally{
+    rssRefreshBusy=false;
+    showRssStatus();
+  }
+}
+
+function newsSyncSettings(){
+  const section=E("section","panel rss-sync-settings");
+  section.append(headline("Web · Aktualität der RSS-Nachrichten"),
+    info("Die App prüft die gleichnamige JSON-Datei auf diesem Web-Host. Keine beliebigen Nachrichtenseiten oder Google-API-Aufrufe. Neue Daten stehen nur bereit, wenn der Betreiber seinen Snapshot tatsächlich aktualisiert hat."));
+  section.append(B("Jetzt RSS-Datenstand prüfen",()=>refreshNewsSnapshot(),"btn outline"));
+  const control=E("label","switch"),check=E("input");
+  check.type="checkbox";check.checked=state.autoNewsRefresh;
+  check.setAttribute("aria-label","RSS-Aktualisierung bei geöffneter Web-App aktivieren");
+  check.addEventListener("change",()=>{
+    state.autoNewsRefresh=check.checked;persist();
+    if(state.autoNewsRefresh)refreshNewsSnapshot({automatic:true});
+    render();
+  });
+  control.append(check,E("span","","Freiwillig: bei sichtbarer App frühestens alle 30 Minuten prüfen"));
+  section.append(control);
+  section.append(info(state.persist
+    ?"Bei bestehender Speichereinwilligung gilt die Wahl auch bei späteren Starts. Abschaltbar und durch Zurücksetzen löschbar."
+    :"Ohne zusätzliche lokale Speichereinwilligung gilt die Auswahl nur in dieser Sitzung."));
+  section.append(info("Der Betreiber dieses Hosts erhält bei einem Abruf deine IP-Adresse. Standort, Suchbegriffe und ausgewählte Parteien werden nicht übermittelt. Neue Ergebnisse sind Quellenmetadaten, kein Faktencheck und kein Live-Wahlticker."));
+  if(rssRefreshMessage)section.append(info(rssRefreshMessage));
+  return section;
+}
+
 function settings(){
-  if(location.hostname!=="appassets.androidplatform.net")view.append(newsSyncSettings());
   if(location.hostname==="appassets.androidplatform.net"){
     const p=E("section","panel android-sync");
     p.append(headline("Android · Nachrichten-Abgleich"),
@@ -1344,6 +1410,7 @@ function settings(){
     view.append(p);
   }
   view.append(hero("PRIVACY BY DESIGN","Einstellungen / Personalisierung","Kein Konto, keine Werbetracker, keine Remote-Schriftarten, keine KI-Stimmenanalyse und keine politische Nutzerbewertung. Es werden nur lokale Einstellungen für den freiwilligen Fokus angeboten."));
+  if(location.hostname!=="appassets.androidplatform.net")view.append(newsSyncSettings());
   view.append(profileTransfer(),locationPanel());
   const layout=E("div","split"),left=E("div","panel"),right=E("div","panel");
   append(left,E("h3","","Lokale Speicherung"),info("Ohne Einwilligung bleiben Filter, YouTube-Suchshortcuts, bevorzugte Themen, Prioritätsgewichte und selbst eingetragene Schlagwörter nur im Arbeitsspeicher dieser Browsersitzung. Erst nach ausdrücklicher Zustimmung speichert der Browser sie lokal. Die App übermittelt daraus kein politisches Nutzerprofil an einen Server."));
