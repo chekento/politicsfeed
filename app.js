@@ -1463,7 +1463,7 @@ async function boot(){
     const nextNews=await responses[1].json();
     if(!Array.isArray(nextCatalog.sources)||!window.PoliticsSnapshotSync)throw Error("Ungültiger Quellkatalog");
     // Same schema-3 contract for Web boot and future in-place updates.
-    window.PoliticsSnapshotSync.validate(nextNews);
+    window.PoliticsSnapshotSync.validate(nextNews,{allowStale:true});
     catalog=nextCatalog;news=nextNews;
     if(state.newsFeed!=="ALL"&&!catalog.sources.some(s=>s.enabled&&s.id===state.newsFeed))state.newsFeed="ALL";
     showRssStatus();
