@@ -2733,14 +2733,43 @@
       "observed_new_titles": 576,
       "official_titles": 428,
       "without_publication_date": 51
+    },
+    "2026-11-15": {
+      "article_ids": [
+        "8602a1dd2908f25405a7b1b5",
+        "3834f89b27ab55356bed4ea6",
+        "a880490ed1b4ed688dd863db",
+        "6e3bb3b9f5487ce91598e844",
+        "4d7713cf0cf3272390b067c6",
+        "656f256a2710e5368b866664"
+      ],
+      "collector_runs": 1,
+      "media_titles": 4,
+      "new_titles_by_country": {
+        "DE": 3,
+        "GB": 1,
+        "GLOBAL": 2
+      },
+      "new_titles_by_source": {
+        "ts-state-be": 1,
+        "ts-state-nw": 1,
+        "ts-state-th": 1,
+        "ts-world": 1,
+        "uk-government-news": 1,
+        "un-world": 1
+      },
+      "new_titles_by_topic": {},
+      "observed_new_titles": 6,
+      "official_titles": 2,
+      "without_publication_date": 0
     }
   },
   "dedup_window_days": 180,
   "first_observed_date": "2026-11-10",
-  "last_run_new_titles": 5,
-  "last_run_stale_skipped": 80,
+  "last_run_new_titles": 6,
+  "last_run_stale_skipped": 50,
   "notice": "Counts distinct new RSS URL hashes FIRST OBSERVED BY THIS COLLECTOR on each UTC date, not real-world event dates, election results, topic popularity, readers or total news output. Reappearing links after dedup window may be re-counted. Older days have aggregates but no individual URL hashes. Incomplete global RSS coverage.",
-  "observed_unique_title_count_in_retained_period": 2466,
+  "observed_unique_title_count_in_retained_period": 2472,
   "schema": 1,
-  "updated_at": "2026-11-14T21:24:03.026722Z"
+  "updated_at": "2026-11-15T01:16:49.678889Z"
 }
