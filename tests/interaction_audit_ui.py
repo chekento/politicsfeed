@@ -19,9 +19,9 @@ OUT.mkdir(parents=True, exist_ok=True)
 original = json.loads((ROOT / "data/news.json").read_text())
 updated = copy.deepcopy(original)
 stamp = datetime.fromisoformat(original["checked_at"].replace("Z", "+00:00")) + timedelta(minutes=5)
-updated["checked_at"] = updated["last_success_at"] = stamp.isoformat()
+updated["checked_at"] = updated["last_success_at"] = stamp.isoformat().replace("+00:00", "Z")
 sample = original["articles"][0]
-updated["articles"].insert(0, dict(sample, id="interaction-rss-new", title="Neue RSS-Testmeldung zur Politik", published_at=stamp.isoformat(), stale=False))
+updated["articles"].insert(0, dict(sample, id="interaction-rss-new", title="Neue RSS-Testmeldung zur Politik", published_at=updated["checked_at"], stale=False))
 manifest = {"schema": 1, "scope": "navigation_only", "packs": [
     {"locale": "ar", "name": "العربية", "path": "locales/ar.json", "reviewed": True}
 ]}
@@ -30,6 +30,8 @@ arabic = {"schema": 1, "scope": "navigation_only", "locale": "ar", "direction": 
 server = subprocess.Popen(["python3", "-m", "http.server", "8776", "--bind", "127.0.0.1"], cwd=ROOT,
                           stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 previews = []
+def emit_preview(path):
+    print("REVIEW_IMAGE_JSON " + json.dumps({"name": path.name, "base64": base64.b64encode(path.read_bytes()).decode()}), flush=True)
 try:
     time.sleep(.5)
     with sync_playwright() as p:
@@ -50,16 +52,17 @@ try:
             page.route("**/locales/ar.json", locale_response)
             page.goto("http://127.0.0.1:8776/#dashboard", wait_until="networkidle")
             page.locator(".dash-card").first.wait_for()
+            page.evaluate("payload => window.PoliticsSnapshotSync.validate(payload)", updated)
             if width == 1440:
                 path = OUT / "desktop-dashboard.jpg"
                 page.screenshot(path=str(path), type="jpeg", quality=68, animations="disabled")
-                previews.append(path)
+                emit_preview(path)
             page.locator('.sidebar [data-view="news"]').click()
             expect(page.locator('.hero h1')).to_be_focused()
-            if width == 390:
-                path = OUT / "phone-news.jpg"
+            if width in (360, 390):
+                path = OUT / f"phone-news-{width}.jpg"
                 page.screenshot(path=str(path), type="jpeg", quality=68, animations="disabled")
-                previews.append(path)
+                emit_preview(path)
             if width <= 600:
                 assert page.locator("#news-search").bounding_box()["height"] >= 44
                 assert page.locator(".section-link").first.bounding_box()["height"] >= 44
@@ -97,6 +100,11 @@ try:
             assert page.locator(".news-empty").count() == 1
             page.locator('[data-filter="country"]').click()
             assert page.locator(".news-main .item").count() == 3
+            page.evaluate("state.country='DE';state.region='SH';state.land='Schleswig-Holstein';render()")
+            page.get_by_label("Land auswählen", exact=True).select_option("FR")
+            page.get_by_label("Land auswählen", exact=True).select_option("DE")
+            assert page.evaluate("state.region") == "DE" and page.evaluate("state.land") == ""
+            page.locator('[data-filter="country"]').click()
             page.locator(".news-filter-summary").click()
             page.locator(".news-period").select_option("7d")
             page.locator(".news-topic").select_option("economy")
@@ -115,7 +123,7 @@ try:
             body["news"] = updated
             page.evaluate("refreshNewsSnapshot({automatic:true})")
             assert page.evaluate("news.checked_at") == original["checked_at"]
-            assert page.evaluate("pendingNewsSnapshot.checked_at") == updated["checked_at"]
+            assert page.evaluate("pendingNewsSnapshot?.checked_at") == updated["checked_at"], page.locator('#sync').get_attribute('title')
             assert page.evaluate("document.querySelector('.news-main .item')===window.oldAuditCard")
             page.locator(".rss-update-notice .btn.primary").click()
             assert page.evaluate("news.checked_at") == updated["checked_at"]
@@ -151,9 +159,6 @@ try:
             print(f"Cross-feature audit {width}px: party handoff, chips, empty recovery, focus/history, deferred RSS, transactional locale import/cancel and no implicit network/storage passed", flush=True)
             page.close()
         browser.close()
-    # Small private CI-log previews avoid the exhausted Actions artifact quota.
-    for path in previews:
-        print("REVIEW_IMAGE_JSON " + json.dumps({"name": path.name, "base64": base64.b64encode(path.read_bytes()).decode()}), flush=True)
 finally:
     server.terminate()
     server.wait(timeout=5)

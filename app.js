@@ -444,7 +444,7 @@ function filters(){
   const bar=E("div","toolbar");
   const c=E("select","field");c.setAttribute("aria-label",L("chooseCountry"));c.append(new Option(L("allCountries"),"ALL"));
   for(const code of [...ISO].sort((a,b)=>countryName(a).localeCompare(countryName(b),uiLocale())))c.append(new Option(countryName(code),code));
-  c.value=state.country;c.addEventListener("change",()=>{state.country=c.value;persist();render()});
+  c.value=state.country;c.addEventListener("change",()=>{if(state.country!==c.value){state.region="DE";state.land=""}state.country=c.value;persist();render()});
   const t=E("select","field");t.setAttribute("aria-label",L("sourceType"));t.append(new Option(L("allSourceTypes"),"all"),new Option(L("officialSources"),"official"),new Option(L("mediaSources"),"media"));t.value=state.sourceType;t.addEventListener("change",()=>{state.sourceType=t.value;persist();render()});
   const form=E("form","inline-form");const search=E("input","search-field");search.id="news-search";search.placeholder=L("searchPlaceholder");search.value=state.search;search.type="search";search.setAttribute("aria-label",L("feedSearch"));
   search.maxLength=500;search.setAttribute("aria-describedby","news-search-help");
