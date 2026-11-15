@@ -183,6 +183,16 @@
     "pendingRssHelp": "Your current reading list is preserved. Apply the new snapshot when you are ready.",
     "showNewRss": "Show new headlines",
     "later": "Later",
-    "partyInNewsroom": "Filter RSS headlines in newsroom"
+    "partyInNewsroom": "Filter RSS headlines in newsroom",
+    "dashboardModules": "Dashboard modules",
+    "dashboardModulesHelp": "Show, hide and reorder the map, headlines, activity and chronology with the arrow buttons. The preview updates immediately. Core metrics and navigation stay accessible; saving requires your local consent.",
+    "layoutPreview": "Layout preview",
+    "moduleActivity": "Feed activity",
+    "moduleChronicle": "Government chronology",
+    "moveModuleUp": "Move {module} up",
+    "moveModuleDown": "Move {module} down",
+    "resetLayout": "Restore default layout",
+    "modulesEmpty": "All four modules are hidden. Show them again in settings.",
+    "layoutUpdated": "Dashboard layout updated."
   }
 }

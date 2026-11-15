@@ -183,7 +183,17 @@
     "pendingRssHelp": "Deine aktuelle Leseliste bleibt erhalten. Übernimm den neuen Datenstand, wenn du bereit bist.",
     "showNewRss": "Neue Meldungen anzeigen",
     "later": "Später",
-    "partyInNewsroom": "RSS-Titel im Newsroom filtern"
+    "partyInNewsroom": "RSS-Titel im Newsroom filtern",
+    "dashboardModules": "Dashboard-Module",
+    "dashboardModulesHelp": "Karte, Meldungen, Aktivität und Chronik einblenden, ausblenden und mit den Pfeilen umsortieren. Die Vorschau folgt sofort. Grundkennzahlen und Navigation bleiben zugänglich; gespeichert wird nur mit deiner lokalen Einwilligung.",
+    "layoutPreview": "Anordnung · Vorschau",
+    "moduleActivity": "Feed-Aktivität",
+    "moduleChronicle": "Regierungs-Chronik",
+    "moveModuleUp": "{module} nach oben verschieben",
+    "moveModuleDown": "{module} nach unten verschieben",
+    "resetLayout": "Standardanordnung wiederherstellen",
+    "modulesEmpty": "Alle vier Module sind ausgeblendet. Du kannst sie in den Einstellungen wieder einblenden.",
+    "layoutUpdated": "Dashboard-Anordnung aktualisiert."
   },
   "en": {
     "dashboard": "Dashboard",
@@ -366,7 +376,17 @@
     "pendingRssHelp": "Your current reading list is preserved. Apply the new snapshot when you are ready.",
     "showNewRss": "Show new headlines",
     "later": "Later",
-    "partyInNewsroom": "Filter RSS headlines in newsroom"
+    "partyInNewsroom": "Filter RSS headlines in newsroom",
+    "dashboardModules": "Dashboard modules",
+    "dashboardModulesHelp": "Show, hide and reorder the map, headlines, activity and chronology with the arrow buttons. The preview updates immediately. Core metrics and navigation stay accessible; saving requires your local consent.",
+    "layoutPreview": "Layout preview",
+    "moduleActivity": "Feed activity",
+    "moduleChronicle": "Government chronology",
+    "moveModuleUp": "Move {module} up",
+    "moveModuleDown": "Move {module} down",
+    "resetLayout": "Restore default layout",
+    "modulesEmpty": "All four modules are hidden. Show them again in settings.",
+    "layoutUpdated": "Dashboard layout updated."
   },
   "fr": {
     "dashboard": "Tableau de bord",
@@ -549,7 +569,17 @@
     "pendingRssHelp": "Votre liste de lecture actuelle est conservée. Appliquez le nouvel instantané quand vous le souhaitez.",
     "showNewRss": "Afficher les nouveaux titres",
     "later": "Plus tard",
-    "partyInNewsroom": "Filtrer les titres RSS dans les actualités"
+    "partyInNewsroom": "Filtrer les titres RSS dans les actualités",
+    "dashboardModules": "Modules du tableau de bord",
+    "dashboardModulesHelp": "Affichez, masquez et réorganisez carte, titres, activité et chronologie avec les flèches. L’aperçu est immédiat. Les indicateurs et la navigation restent accessibles ; l’enregistrement nécessite votre accord local.",
+    "layoutPreview": "Aperçu de la disposition",
+    "moduleActivity": "Activité des flux",
+    "moduleChronicle": "Chronologie gouvernementale",
+    "moveModuleUp": "Déplacer {module} vers le haut",
+    "moveModuleDown": "Déplacer {module} vers le bas",
+    "resetLayout": "Rétablir la disposition par défaut",
+    "modulesEmpty": "Les quatre modules sont masqués. Réactivez-les dans les paramètres.",
+    "layoutUpdated": "Disposition du tableau de bord mise à jour."
   },
   "es": {
     "dashboard": "Panel",
@@ -732,7 +762,17 @@
     "pendingRssHelp": "Se conserva su lista de lectura actual. Aplique la nueva instantánea cuando lo desee.",
     "showNewRss": "Mostrar nuevos titulares",
     "later": "Más tarde",
-    "partyInNewsroom": "Filtrar titulares RSS en noticias"
+    "partyInNewsroom": "Filtrar titulares RSS en noticias",
+    "dashboardModules": "Módulos del panel",
+    "dashboardModulesHelp": "Muestre, oculte y reordene mapa, titulares, actividad y cronología con las flechas. La vista previa se actualiza al instante. Las métricas y navegación siguen accesibles; guardar requiere consentimiento local.",
+    "layoutPreview": "Vista previa de la distribución",
+    "moduleActivity": "Actividad de canales",
+    "moduleChronicle": "Cronología gubernamental",
+    "moveModuleUp": "Subir {module}",
+    "moveModuleDown": "Bajar {module}",
+    "resetLayout": "Restaurar distribución predeterminada",
+    "modulesEmpty": "Los cuatro módulos están ocultos. Vuelva a mostrarlos en ajustes.",
+    "layoutUpdated": "Distribución del panel actualizada."
   }
 };
  for(const value of Object.values(strings))Object.freeze(value);

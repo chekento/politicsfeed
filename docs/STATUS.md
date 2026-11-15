@@ -1,6 +1,6 @@
 # Breiter Bedienungs- und Zuverlässigkeitslauf · 15.11.2026
 
-Sichtbare Nachrichtenfilter mit Einzelentfernung und Reset, direkte Partei→RSS-Übergabe, kombinierbare akzenttolerante Registersuche, kompilierte Namenserkennung, Tastaturfokus, transaktionaler Sprachimport und bewusstes Übernehmen neuer RSS-Daten während der Lektüre. Bestehender Gestaltungsrahmen mit lesbareren Platzhaltern/Metadaten und größeren Touch-Zielen. **181 eigene Schlüssel je DE/EN/FR/ES.** Kein neuer APK-Release und keine pauschale Prozent-Erhöhung. [Funktionsmatrix und Grenzen](FEATURE-VERIFICATION.md).
+Sichtbare Nachrichtenfilter mit Einzelentfernung und Reset, direkte Partei→RSS-Übergabe, kombinierbare akzenttolerante Registersuche, kompilierte Namenserkennung, Tastaturfokus, transaktionaler Sprachimport und bewusstes Übernehmen neuer RSS-Daten während der Lektüre. Bestehender Gestaltungsrahmen mit lesbareren Platzhaltern/Metadaten und größeren Touch-Zielen. **191 eigene Schlüssel je DE/EN/FR/ES.** Kein neuer APK-Release und keine pauschale Prozent-Erhöhung. [Funktionsmatrix und Grenzen](FEATURE-VERIFICATION.md).
 
 ---
 

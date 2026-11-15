@@ -183,6 +183,16 @@
     "pendingRssHelp": "Deine aktuelle Leseliste bleibt erhalten. Übernimm den neuen Datenstand, wenn du bereit bist.",
     "showNewRss": "Neue Meldungen anzeigen",
     "later": "Später",
-    "partyInNewsroom": "RSS-Titel im Newsroom filtern"
+    "partyInNewsroom": "RSS-Titel im Newsroom filtern",
+    "dashboardModules": "Dashboard-Module",
+    "dashboardModulesHelp": "Karte, Meldungen, Aktivität und Chronik einblenden, ausblenden und mit den Pfeilen umsortieren. Die Vorschau folgt sofort. Grundkennzahlen und Navigation bleiben zugänglich; gespeichert wird nur mit deiner lokalen Einwilligung.",
+    "layoutPreview": "Anordnung · Vorschau",
+    "moduleActivity": "Feed-Aktivität",
+    "moduleChronicle": "Regierungs-Chronik",
+    "moveModuleUp": "{module} nach oben verschieben",
+    "moveModuleDown": "{module} nach unten verschieben",
+    "resetLayout": "Standardanordnung wiederherstellen",
+    "modulesEmpty": "Alle vier Module sind ausgeblendet. Du kannst sie in den Einstellungen wieder einblenden.",
+    "layoutUpdated": "Dashboard-Anordnung aktualisiert."
   }
 }

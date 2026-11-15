@@ -172,3 +172,13 @@ input::placeholder,textarea::placeholder{color:#aac5d3;opacity:1}
 .field::placeholder,.search-field::placeholder,textarea::placeholder{color:#aac5d3;opacity:1}
 :root[data-theme=light] .field::placeholder,:root[data-theme=light] .search-field::placeholder,:root[data-theme=light] textarea::placeholder{color:#365d6c}
 @media(max-width:600px){.section-nav .section-link{min-height:44px}.newsroom-grid .item .meta{font-size:12px;line-height:1.5}.newsroom-grid .arrow-link{min-width:44px;min-height:44px}}
+
+/* User-chosen dashboard modules with touch/keyboard controls and layout preview. */
+.dashboard-layout-list{list-style:none;padding:0;margin:16px 0;display:grid;gap:8px}
+.dashboard-layout-row{display:grid;grid-template-columns:minmax(0,1fr) 44px 44px;gap:8px;align-items:center;border:1px solid #355d72;border-radius:12px;padding:9px}
+.dashboard-layout-row .switch{min-height:44px;margin:0;font-size:14px}.dashboard-layout-row .switch span{overflow-wrap:anywhere}
+.dashboard-layout-row .module-move{width:44px;min-height:44px;padding:6px;font-size:20px}.module-move:disabled{opacity:.4;cursor:default}
+.dashboard-layout-preview{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0 16px;padding:12px;border:1px solid #355d72;border-radius:12px}
+.dashboard-preview-tile{display:flex;align-items:center;justify-content:center;min-height:65px;background:#123d4b;color:#ddfff5;border:1px solid #408793;border-radius:8px;padding:10px;font-size:13px;text-align:center;overflow-wrap:anywhere}
+.overview-grid[data-module-count="0"],.overview-grid[data-module-count="1"]{grid-template-columns:minmax(0,1fr)}
+:root[data-theme=light] .dashboard-preview-tile{background:#d6ece8;color:#073d35;border-color:#547d8c}

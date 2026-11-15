@@ -72,6 +72,32 @@ try:
                 assert page.locator("#news-search").bounding_box()["height"] >= 44
                 assert page.locator(".section-link").first.bounding_box()["height"] >= 44
                 assert page.locator(".news-main .arrow-link").first.bounding_box()["width"] >= 44
+            # Dashboard modules: native checkbox/arrow actions, preview and reset.
+            page.locator('.sidebar [data-view="settings"]').click()
+            editor = page.locator(".dashboard-layout-settings")
+            editor.locator('[data-module="activity"] input').uncheck()
+            editor.locator('[data-module="chronicle"] [data-action="up"]').click()
+            editor.locator('[data-module="chronicle"] [data-action="up"]').click()
+            assert editor.locator('.dashboard-layout-preview [data-module]').evaluate_all("nodes=>nodes.map(n=>n.dataset.module)") == ['map','chronicle','news']
+            if width == 390:
+                editor.evaluate("el=>el.scrollIntoView({block:'start',behavior:'instant'})")
+                path = OUT / "phone-dashboard-modules.jpg"
+                page.screenshot(path=str(path), type="jpeg", quality=68, animations="disabled")
+                emit_preview(path)
+            page.locator('.sidebar [data-view="dashboard"]').click()
+            assert page.locator('.overview-grid>[data-dashboard-module]').evaluate_all("nodes=>nodes.map(n=>n.dataset.dashboardModule)") == ['map','chronicle','news']
+            page.locator('.sidebar [data-view="settings"]').click()
+            for module_id in ['map','news','activity','chronicle']:
+                page.locator(f'.dashboard-layout-row[data-module="{module_id}"] input').uncheck()
+            page.locator('.sidebar [data-view="dashboard"]').click()
+            assert page.locator('.overview-grid>[data-dashboard-module]').count() == 0
+            assert page.locator('.dash-card').count() == 4
+            page.locator('.overview-grid .btn').click()
+            page.locator('.reset-dashboard-layout').click()
+            page.locator('.sidebar [data-view="dashboard"]').click()
+            assert page.locator('.overview-grid>[data-dashboard-module]').evaluate_all("nodes=>nodes.map(n=>n.dataset.dashboardModule)") == ['map','news','activity','chronicle']
+            assert page.evaluate("localStorage.getItem('politicsfeed-v0.1-local-settings')") is None
+            page.locator('.sidebar [data-view="news"]').click()
             # Controlled headlines exercise the same real filtering and renderer.
             page.evaluate("""() => {
                 window.auditOriginal = news;
@@ -157,7 +183,7 @@ try:
             assert page.evaluate("news.checked_at") == updated["checked_at"]
             assert page.evaluate("pendingNewsSnapshot.checked_at") == newer["checked_at"]
             page.evaluate("state.autoNewsRefresh=false")
-            profile = {"format": "politicsfeed-settings", "schema": 1, "preferences": {"country": "US", "locale": "ar", "consent": True}}
+            profile = {"format": "politicsfeed-settings", "schema": 1, "preferences": {"country": "US", "locale": "ar", "dashboardLayout": [{"id": "news", "visible": True}, {"id": "map", "visible": False}], "consent": True}}
             upload = {"name": "profile.json", "mimeType": "application/json", "buffer": json.dumps(profile).encode()}
             page.get_by_label("Einstellungsdatei auswählen", exact=True).set_input_files(upload)
             page.locator(".profile-confirm").get_by_role("button", name="Datei übernehmen", exact=True).click()
@@ -178,6 +204,8 @@ try:
             expect(page.locator("html")).to_have_attribute("lang", "ar")
             expect(page.locator("html")).to_have_attribute("dir", "rtl")
             assert page.evaluate("state.country") == "US"
+            assert page.evaluate("state.dashboardLayout[0].id") == "news"
+            assert page.evaluate("state.dashboardLayout.find(x=>x.id==='map').visible") is False
             assert page.evaluate("localStorage.getItem('politicsfeed-v0.1-local-settings')") is None
             assert page.evaluate("document.documentElement.scrollWidth") <= width + 2
             assert not errors and not external, (width, errors, external)

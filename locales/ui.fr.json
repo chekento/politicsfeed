@@ -183,6 +183,16 @@
     "pendingRssHelp": "Votre liste de lecture actuelle est conservée. Appliquez le nouvel instantané quand vous le souhaitez.",
     "showNewRss": "Afficher les nouveaux titres",
     "later": "Plus tard",
-    "partyInNewsroom": "Filtrer les titres RSS dans les actualités"
+    "partyInNewsroom": "Filtrer les titres RSS dans les actualités",
+    "dashboardModules": "Modules du tableau de bord",
+    "dashboardModulesHelp": "Affichez, masquez et réorganisez carte, titres, activité et chronologie avec les flèches. L’aperçu est immédiat. Les indicateurs et la navigation restent accessibles ; l’enregistrement nécessite votre accord local.",
+    "layoutPreview": "Aperçu de la disposition",
+    "moduleActivity": "Activité des flux",
+    "moduleChronicle": "Chronologie gouvernementale",
+    "moveModuleUp": "Déplacer {module} vers le haut",
+    "moveModuleDown": "Déplacer {module} vers le bas",
+    "resetLayout": "Rétablir la disposition par défaut",
+    "modulesEmpty": "Les quatre modules sont masqués. Réactivez-les dans les paramètres.",
+    "layoutUpdated": "Disposition du tableau de bord mise à jour."
   }
 }
