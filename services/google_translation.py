@@ -180,6 +180,10 @@ def translate_owned_ui_bundle(strings: dict[str, str], target: str,
         value = item.get("translatedText") if isinstance(item, dict) else None
         if not isinstance(value, str) or not value.strip() or len(value) > 1200:
             raise RuntimeError("Invalid UI translation; nothing will be published")
+        placeholders = r"\{([a-zA-Z][a-zA-Z0-9_]*)\}"
+        if sorted(re.findall(placeholders, value)) != sorted(re.findall(placeholders, strings[key])):
+            raise RuntimeError("Changed UI placeholders; nothing will be published")
         translated[key] = value
-    return {"schema": 1, "locale": target, "scope": "navigation_only",
+    return {"schema": 1, "locale": target, "scope": "app_ui_partial",
             "reviewed": False, "strings": translated}
+

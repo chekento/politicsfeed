@@ -2,12 +2,8 @@
 /* Offline-first app-owned UI localization. NO browser Google credentials or live
    translation of third-party text. Generated packs require editorial review. */
 (function(){
-  const UI={
-    de:{dashboard:"Dashboard",news:"Nachrichten",map:"Karte",governments:"Regierungen",settings:"Einstellungen",parties:"Parteien",sources:"Quellen",elections:"Wahlen",search:"Politik, Länder, Parteien und Themen",locale:"Sprache",translateDisclaimer:"Maschinelle Übersetzung nur nach Rechteprüfung"},
-    en:{dashboard:"Dashboard",news:"Newsroom",map:"World Map",governments:"Governments",settings:"Settings",parties:"Parties",sources:"Sources",elections:"Elections",search:"Politics, countries, parties and topics",locale:"Language",translateDisclaimer:"Machine translation requires rights clearance"},
-    fr:{dashboard:"Tableau de bord",news:"Actualités",map:"Carte",governments:"Gouvernements",settings:"Paramètres",parties:"Partis",sources:"Sources",elections:"Élections",search:"Politique, pays, partis et sujets",locale:"Langue",translateDisclaimer:"Traduction sous réserve des droits"},
-    es:{dashboard:"Panel",news:"Noticias",map:"Mapa",governments:"Gobiernos",settings:"Ajustes",parties:"Partidos",sources:"Fuentes",elections:"Elecciones",search:"Política, países, partidos y temas",locale:"Idioma",translateDisclaimer:"La traducción requiere permiso"}
-  };
+  const UI=typeof module!=="undefined"&&module.exports?require("./ui-strings.js"):window.PoliticsUIStrings;
+  const navigationKeys="dashboard news map governments settings parties sources elections search locale translateDisclaimer".split(" ");
   const BUILTIN={de:"Deutsch",en:"English",fr:"Français",es:"Español"};
   const requiredKeys=Object.keys(UI.de);
   const catalog=new Map(); // Only explicitly reviewed, locally bundled packs.
@@ -24,13 +20,21 @@
     const primary=code.split("-")[0];
     return Object.hasOwn(UI,primary)?primary:"de";
   }
-  function label(key,lang="de"){
+  const tokens=value=>[...value.matchAll(/\{([a-zA-Z][a-zA-Z0-9_]*)\}/g)].map(x=>x[1]).sort().join(",");
+  function label(key,lang="de",values={}){
     const code=normalizeLocale(lang);
-    return loaded.get(code)?.strings[key]||UI[code]?.[key]||UI.de[key]||key;
+    const text=loaded.get(code)?.strings[key]||UI[code]?.[key]||UI.de[key]||key;
+    return text.replace(/\{([a-zA-Z][a-zA-Z0-9_]*)\}/g,(whole,name)=>
+      Object.hasOwn(values,name)?String(values[name]):whole);
   }
   function direction(lang="de"){
     const code=normalizeLocale(lang);
     return loaded.get(code)?.direction==="rtl"?"rtl":"ltr";
+  }
+  function countLabel(key,count,lang="de",values={}){
+    const code=normalizeLocale(lang);
+    const suffix=new Intl.PluralRules(code).select(count)==="one"?"One":"";
+    return label(key+suffix,code,{...values,count:new Intl.NumberFormat(code).format(count)});
   }
   function localeOptions(){
     const names=new Map(Object.entries(BUILTIN));
@@ -39,13 +43,15 @@
       .sort((a,b)=>a.name.localeCompare(b.name,"en"));
   }
   function validPack(pack,expected){
-    if(!pack||pack.schema!==1||pack.reviewed!==true||pack.scope!=="navigation_only"||
+    if(!pack||pack.schema!==1||pack.reviewed!==true||!["navigation_only","app_ui_partial"].includes(pack.scope)||
        canonicalCode(pack.locale)!==expected||!["ltr","rtl"].includes(pack.direction)||
        !pack.strings||typeof pack.strings!=="object"||Array.isArray(pack.strings))return false;
     const keys=Object.keys(pack.strings);
-    return keys.length===requiredKeys.length&&requiredKeys.every(key=>
+    const expectedKeys=pack.scope==="navigation_only"?navigationKeys:requiredKeys;
+    return keys.length===expectedKeys.length&&expectedKeys.every(key=>
       Object.hasOwn(pack.strings,key)&&typeof pack.strings[key]==="string"&&
-      pack.strings[key].trim().length>0&&pack.strings[key].length<=1200);
+      pack.strings[key].trim().length>0&&pack.strings[key].length<=1200&&
+      tokens(pack.strings[key])===tokens(UI.de[key]));
   }
   async function loadManifest(fetcher){
     // A local static manifest lists only reviewed packs. Do not expose the
@@ -55,7 +61,7 @@
       const response=await fetcher("locales/manifest.json",{cache:"no-store"});
       if(!response.ok)return 0;
       const body=await response.json();
-      if(body?.schema!==1||body.scope!=="navigation_only"||
+      if(body?.schema!==1||!["navigation_only","app_ui_partial"].includes(body.scope)||
          !Array.isArray(body.packs)||body.packs.length>300)return 0;
       const next=new Map();
       for(const pack of body.packs){
@@ -96,8 +102,9 @@
   }
   const api=Object.freeze({
     SUPPORTED:Object.freeze(Object.keys(UI)),canonicalCode,normalizeLocale,label,
-    direction,localeOptions,loadManifest,loadLocale,requestPolicy
+    direction,localeOptions,loadManifest,loadLocale,requestPolicy,countLabel
   });
   if(typeof window!=="undefined")window.PoliticsTranslation=api;
   if(typeof module!=="undefined"&&module.exports)module.exports=api;
 })();
+

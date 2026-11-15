@@ -73,7 +73,66 @@ try:
                 print(f"Reviewed/offline RTL language selection {width}px, "
                       f"approved={approved}: passed")
                 page.close()
+        # Built-in UI strings, safe source content and language changes in real flows.
+        for width in [360, 390, 834, 1440]:
+            for locale in ["en", "fr", "es"]:
+                page = browser.new_page(viewport={"width": width, "height": 920})
+                errors, calls, cloud = [], [], []
+                page.on("pageerror", lambda err: errors.append(str(err)))
+                page.on("request", lambda req: cloud.append(req.url)
+                        if "translation.googleapis.com" in req.url else None)
+                def provider(route):
+                    calls.append(route.request.url)
+                    route.fulfill(status=200, content_type="application/json",
+                                  headers={"Access-Control-Allow-Origin": "*"},
+                                  body=json.dumps({"articles": [{
+                                      "title": '<b>Original RSS title</b> $&',
+                                      "url": "https://news.example.org/i18n",
+                                      "seendate": "20261114T120000Z",
+                                      "sourcecountry": "Germany", "language": "English"
+                                  }]}))
+                page.route("https://api.gdeltproject.org/api/v2/doc/doc?*", provider)
+                page.goto("http://127.0.0.1:8774/#settings", wait_until="networkidle")
+                page.locator(".language-panel select").select_option(locale)
+                expect(page.locator("html")).to_have_attribute("lang", locale)
+                assert page.locator(".language-panel select").evaluate("el => el === document.activeElement")
+                assert page.locator("#profile-settings").get_attribute("aria-label") == page.evaluate("L('openSettings')")
+                page.locator("#global-search-trigger").click()
+                expect(page.locator("#news-search")).to_be_focused()
+                assert page.locator("#news-search").get_attribute("placeholder") == page.evaluate("L('searchPlaceholder')")
+                assert page.locator(".toolbar select").first.locator("option[value=DE]").inner_text() == page.evaluate("new Intl.DisplayNames([state.locale], {type:'region'}).of('DE')")
+                page.locator("#news-search").fill("Bundestag")
+                page.locator("#news-search").press("Enter")
+                assert "Bundestag" in page.locator(".news-search-status").inner_text()
+                # Static translations never change publisher titles.
+                expected = page.evaluate("rankedNews(visibleNews())[0]?.article.title")
+                if expected:
+                    assert expected in page.locator(".articles").inner_text()
+                page.get_by_role("button", name=page.evaluate("L('clearSearch')"), exact=True).click()
+                expect(page.locator("#news-search")).to_be_focused()
+                page.locator(".news-filter-summary").click()
+                assert page.locator(".news-period option[value='7d']").inner_text() == page.evaluate("L('last7d')")
+                page.locator(".news-topic").select_option("economy")
+                assert page.locator(".news-topic option:checked").inner_text() == page.evaluate("L('topicEconomy')")
+                page.locator(".live-research-summary").click()
+                page.locator(".live-research-query input").fill('"artificial intelligence" jobs')
+                assert not calls and not cloud
+                page.locator(".live-research-form button[type=submit]").click()
+                page.locator(".live-research-item").wait_for()
+                assert len(calls) == 1
+                assert page.locator(".live-research-item a").inner_text() == '<b>Original RSS title</b> $&'
+                assert page.locator(".live-research-item b").count() == 0
+                assert page.locator(".live-research-status").inner_text().startswith("1 ")
+                page.evaluate("state.locale='en';render()")
+                assert "1 result ·" in page.locator(".live-research-status").inner_text()
+                assert len(calls) == 1, "Changing language must not fetch again"
+                assert page.evaluate("document.documentElement.scrollWidth") <= width + 2
+                assert page.evaluate("localStorage.getItem('politicsfeed-v0.1-local-settings')") is None
+                assert not errors and not cloud, (width, locale, errors, cloud)
+                print(f"Built-in localization {locale}, {width}px: search, filters, safe live results, locale refresh and no persistence passed")
+                page.close()
         browser.close()
 finally:
     server.terminate()
     server.wait(timeout=5)
+

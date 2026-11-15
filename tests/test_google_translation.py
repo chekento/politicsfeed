@@ -73,3 +73,24 @@ try:
 except TranslationDenied:
     pass
 print("Google v3 supported target-language discovery and staging gates passed.")
+
+# A translated template must preserve its named substitutions before staging.
+from unittest.mock import patch
+import io
+import json
+
+with patch("services.google_translation._cloud_token_and_project", return_value=("test-token", "test-project")):
+    good = {"translations": [{"translatedText": "{count} résultats pour {query}"}]}
+    with patch("services.google_translation.urllib.request.urlopen", return_value=io.BytesIO(json.dumps(good).encode())):
+        staged = translate_owned_ui_bundle({"searchResult": "{count} Treffer für {query}"}, "fr", catalog)
+        assert staged["scope"] == "app_ui_partial" and staged["reviewed"] is False
+        assert staged["strings"]["searchResult"] == good["translations"][0]["translatedText"]
+    bad = {"translations": [{"translatedText": "résultats pour {changed}"}]}
+    with patch("services.google_translation.urllib.request.urlopen", return_value=io.BytesIO(json.dumps(bad).encode())):
+        try:
+            translate_owned_ui_bundle({"searchResult": "{count} Treffer für {query}"}, "fr", catalog)
+            raise AssertionError("Changed placeholders were staged")
+        except RuntimeError as error:
+            assert "placeholders" in str(error)
+print("Expanded Google UI staging preserves placeholders; no real provider call made.")
+

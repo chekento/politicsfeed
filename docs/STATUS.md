@@ -1,3 +1,7 @@
+# Sprachausbau · Entwicklungsbranch 15.11.2026
+
+166 statt 11 app-eigene Schlüssel je DE/EN/FR/ES: Navigation, zentrale RSS-Suchfilter, GDELT-Bedienung und ausgewählte Einstellungen. Ländernamen, Zahlen, Zeiten und Trefferplural folgen der Sprache; Quelltitel und Originalnamen bleiben erhalten. Vollständige Übersetzung aller Bereiche und produktiver Google-Cloud-Dienst bleiben offen. Lokale JS-/Python-/Paketprüfungen bestanden; erweiterte Browserprüfung läuft separat über CI. Kein neuer APK-Release und keine rechnerische Erhöhung der bisherigen 49,4-%-Planung. [Details](TRANSLATION.md).
+
 # Parteiverzeichnis · neue Primärquellenextrakte 15.11.2026
 
 Dieser Datenbranch ergänzt 122 überprüfbar gelistete Namen aus elf Ländern (Register, Wahl- und Parlamentsquellen). 304 Kandidateneinträge in 23/195 Ländern, 0 vollständig auditiert. Amtliche Behörden-/Register-Quelleneinstiege: 25/195 Länder. Status einzelner Parteien, regionale Systeme, Historie und neue RSS-Feeds bleiben offen. 0.1.26 ist weiterhin unveröffentlicht. [Parteiabdeckung](PARTY-COVERAGE.md).
@@ -398,4 +402,5 @@ See [YOUTUBE-SHORTCUTS.md](YOUTUBE-SHORTCUTS.md), [PRIORITY.md](PRIORITY.md), [M
 - [x] Four-width browser usability and throttled measurements; complete current visual suites.
 - [x] Android build and signing/update-continuity check.
 - [ ] Physical Samsung performance, screenreader acceptance and all remaining worldwide data tasks.
+
 
