@@ -1,3 +1,14 @@
+# Unreleased candidate · 15.11.2026 · schema-3 RSS update path (PR #45)
+
+- Correct Android NewsSnapshot validation from historic schema 1 to actual publisher schema 3; accept verified source-scope `GLOBAL` while retaining schema-1 import compatibility.
+- Keep existing offline data across invalid, duplicate, older or all-source-failed network results; compare against both bundled and cached checked timestamps, write atomically.
+- Add optional user-confirmed native foreground refresh (at most once every 30 minutes, no background worker), with clear opt-out and no network when a public HTTPS endpoint is absent.
+- Add opt-in same-origin web RSS updates, 2 MB response cap, fail-closed input checks, timestamp comparison and no forced rerender during long newsroom reading.
+- Cover behavior with Node, Android JUnit, browser viewport tests and Android packaging checks. Disclose that real endpoint deployment, public APK publication and device acceptance are still outstanding.
+- GitHub Actions PR builds no longer upload quota-blocked debug/screenshot artifacts; main release publication remains a separate delivery gate.
+
+---
+
 # 0.1.25-alpha · 2026-11-14 · released and verified
 
 - Add explicit GDELT live query in the newsroom with country-text context and 24h/7d/30d scope. No request on navigation, typing or country changes.
