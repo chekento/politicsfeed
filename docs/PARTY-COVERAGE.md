@@ -6,25 +6,11 @@ Countries in scope: **195** · countries with candidate records: **23** · remai
 
 Candidate party entries: **304** · manually reviewed: **0** · fully audited countries: **0**.
 
-**A sourced party name is not verification of its current legal or electoral status.** Parliamentary groups, registered electoral designations and political parties differ. A blank country means **NOT YET RESEARCHED**, not 'there are no parties'.
+**Do not confuse a listed party with an active party.** A German entry from the Bundeswahlleiterin documents collection is not a legally definitive party recognition, and local electoral lists may be absent.
 
-## New verified primary-source name extracts (15 November 2026)
+Every blank country means **NOT YET RESEARCHED**, not 'there are no parties'.
 
-| Country | New candidate labels | Official source type |
-|:---|---:|:---|
-| NL | 37 | official_election_designation_register |
-| PT | 24 | official_constitutional_party_register_listing |
-| GB | 15 | official_parliamentary_party_affiliation_listing |
-| FI | 9 | official_parliamentary_party_group_listing |
-| IN | 16 | official_election_commission_party_list_2025_edition |
-| MX | 6 | official_national_electoral_party_directory |
-| HU | 4 | official_election_party_list_labels |
-| US | 2 | official_parliamentary_party_affiliation_listing |
-| FR | 2 | official_parliamentary_group_name_candidate |
-| PL | 3 | official_parliamentary_group_name_candidate |
-| ES | 4 | official_parliamentary_group_name_candidate |
-
-Every entry carries its original HTTPS primary source, checking date, distinct evidence tier and a future manual-review requirement. This publication is a **partial extract of names**, not a complete audited national register. News feeds, social handles, coalition memberships and election results have not been inferred.
+For each country the registry will later add current official register/party sources, regional parties, historical records, names and aliases, social URLs, source timestamps and periodic validity review.
 
 ## Coverage by country (ISO 3166-1 alpha-2)
 
@@ -228,7 +214,9 @@ Every entry carries its original HTTPS primary source, checking date, distinct e
 
 ## Integration and rights
 
-Only short party-name facts and source URLs were transcribed from the named official sources; no logos, images, personal information or third-party news article text was copied. Party Facts / ParlGov remain offline staging candidates until dataset redistribution licences are confirmed. Source-discovery plans are **not** active RSS feeds. All 195 national registries, subnational party systems and historical changes still need country-by-country auditing.
+This seed is sourced from the German Federal Returning Officer's party document collection, cited per record. The collection does NOT establish universal party status.
+The Party Facts bulk CSV and ParlGov data are reference candidates only until per-dataset redistribution/licence terms are verified. Wikidata CC0 structured dumps can provide additional candidate metadata but are not official status sources.
+International import is offline and staged, never automatically merged, never inferred from a single acronym.
 
 - [Party model and audits](PARTIES.md)
 - [News/official data separation](ANALYTICS.md)
