@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 FILES = ("index.html", "styles.css", "design.css", "live-news.css", "manifest.webmanifest")
-DIRS = ("assets", "config", "data", "docs")
+DIRS = ("assets", "config", "data", "docs", "locales")
 REQUIRED = (
     "index.html",
     "app.js",
@@ -27,6 +27,7 @@ REQUIRED = (
     "data/government-events.json",
     "data/geo/world-110m.geojson",
     "assets/icon.svg",
+    "locales/manifest.json",
 )
 
 def package(output: Path):
@@ -41,8 +42,9 @@ def package(output: Path):
     for js in ROOT.glob("*.js"):
         shutil.copy2(js, output / js.name)
     for directory in DIRS:
-        shutil.copytree(ROOT / directory, output / directory,
-                        ignore=shutil.ignore_patterns("screenshots", "__pycache__") if directory == "docs" else None)
+        ignore = (shutil.ignore_patterns("screenshots", "__pycache__") if directory == "docs"
+                  else shutil.ignore_patterns("review") if directory == "locales" else None)
+        shutil.copytree(ROOT / directory, output / directory, ignore=ignore)
     for needed in REQUIRED:
         assert (output / needed).is_file(), f"Missing Android-embedded PWA resource: {needed}"
     manifest = {"schema": 1, "files": {str(p.relative_to(output)): hashlib.sha256(p.read_bytes()).hexdigest()
