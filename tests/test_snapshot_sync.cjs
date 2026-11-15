@@ -20,6 +20,7 @@ assert.equal(S.compare(old,good),"unchanged");
 fails({...good,schema:4},"Unknown schema");
 fails({...good,schema:"3"},"String schema");
 fails({...good,status:"stale"},"All failed status");
+assert.equal(S.validate({...good,status:"stale",sources:[{id:"src-1",state:"failed"},{id:"src-2",state:"failed"}]},{allowStale:true}).status,"stale","Bundled offline fallback stays readable");
 fails({...good,last_success_at:null},"Missing success time");
 fails({...good,sources:[{id:"src-1",state:"failed"}]},"Failed sources");
 fails({...good,articles:[{...article,id:"id-2",source_id:"absent"}]},"Unattributed article");
@@ -46,7 +47,6 @@ function response(json,headers={},ok=true){
   };
   const updated=await S.refresh({fetcher,prior:old});
   assert.equal(updated.status,"updated");
-  assert.equal(updated.snapshot,good.schema===3?updated.snapshot:undefined);
   assert.equal(updated.snapshot.checked_at,ts);
   const same=await S.refresh({fetcher,prior:good});
   assert.equal(same.status,"unchanged");
