@@ -133,7 +133,9 @@ public final class MainActivity extends Activity {
                     return true;
                 }
                 if (isPackagedAppUrl(uri) && (ASSET_ROOT + "snapshot-opt-out").equals(uri.getPath())) {
-                    if (request.hasGesture()) disableAutoSync();
+                    // Revoking consent must also work from "delete all local settings",
+                    // which navigates here programmatically from a real button click.
+                    disableAutoSync();
                     return true;
                 }
                 if (isPackagedAppUrl(uri)) return false;
