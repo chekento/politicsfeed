@@ -17,6 +17,7 @@ REQUIRED = (
     "news-filter.js",
     "live-news.js",
     "live-news-ui.js",
+    "snapshot-sync.js",
     "live-news.css",
     "elections.js",
     "election-ui.js",
