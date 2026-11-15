@@ -8,7 +8,7 @@ import os
 from pathlib import Path
 import subprocess
 import time
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import sync_playwright, expect
 
 ROOT = Path(__file__).resolve().parents[1]
 server = subprocess.Popen(
@@ -56,7 +56,7 @@ try:
                 assert page.locator("html").get_attribute("lang") == "de"
                 select.select_option("ar")
                 if approved:
-                    page.wait_for_function("document.documentElement.lang==='ar'")
+                    expect(page.locator("html")).to_have_attribute("lang", "ar")
                     assert page.locator("html").get_attribute("dir") == "rtl"
                     assert "الأخبار" in page.locator('nav#nav [data-view="news"]').inner_text()
                     assert page.evaluate("state.locale") == "ar"
