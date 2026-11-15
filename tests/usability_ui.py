@@ -58,6 +58,9 @@ try:
             initial = svg.get_attribute('viewBox')
             controls.get_by_role('button', name='Karte vergrößern', exact=True).click()
             assert svg.get_attribute('viewBox') != initial
+            # Review regression: clipped SVG geometry must not create an
+            # unintended scrolling canvas outside the bounded viewBox.
+            assert svg.evaluate('(element) => getComputedStyle(element).overflow') == 'hidden'
             scroller = page.locator('.geo-host .geo-scroller').first
             scroller.focus()
             scroller.press('ArrowRight')
