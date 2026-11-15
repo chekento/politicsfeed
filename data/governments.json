@@ -80,6 +80,39 @@
       "scope_note": "Schweizer Bundesrat als siebenköpfiges Kollegialorgan; keine Behauptung über aktuelle einzelne Personenstatus."
     },
     {
+      "id": "gov-cl-institution-overview",
+      "country_iso2": "CL",
+      "original_name": "Gobierno de Chile — Instituciones del Estado",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.gob.cl/instituciones/",
+      "source_checked_on": "2026-11-15",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Offizielle Übersicht der chilenischen Ministerien und Exekutivbehörden; daraus werden noch keine Personen oder Amtszeiten importiert."
+    },
+    {
+      "id": "gov-co-institution-overview",
+      "country_iso2": "CO",
+      "original_name": "Presidencia de la República de Colombia — Gabinete ministerial",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.presidencia.gov.co/contenidoVinculado/pre26-gabinete-mesa.html",
+      "source_checked_on": "2026-11-15",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliche Kabinettsübersicht der kolumbianischen Präsidentschaft; keine dauerhafte Personen- oder Amtszeitendatenbank übernommen."
+    },
+    {
+      "id": "gov-cy-institution-overview",
+      "country_iso2": "CY",
+      "original_name": "Κυβέρνηση της Κυπριακής Δημοκρατίας — Government Composition",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.gov.cy/presidency/en/about/government-composition/",
+      "source_checked_on": "2026-11-15",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliche Zusammensetzung der Exekutive der Republik Zypern; institutionelle Quelle ohne eigenständige Aktualitätsprüfung aller Personalien."
+    },
+    {
       "id": "gov-cz-executive-overview",
       "country_iso2": "CZ",
       "original_name": "Vláda České republiky",
@@ -112,6 +145,17 @@
       "source_document_date": "2026-06-03",
       "source_kind": "official_institutional_overview",
       "scope_note": "Amtlich dokumentierte Regierungsperiode ab 03.06.2026; keine Garantie, dass jede dargestellte Person weiterhin amtierend ist."
+    },
+    {
+      "id": "gov-ee-institution-overview",
+      "country_iso2": "EE",
+      "original_name": "Eesti Vabariigi Valitsus",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.valitsus.ee/en",
+      "source_checked_on": "2026-11-15",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Offizielle Übersicht der estnischen Regierung und Ministerien; die angezeigten Namen werden nicht ohne gesonderte Laufzeitprüfung als aktuelle Amtsbesetzung publiziert."
     },
     {
       "id": "gov-eg-institution-overview",
@@ -181,6 +225,17 @@
       "scope_note": "Amtliche Präsidentschaft mit Kabinettsverweisen; keine Namen oder Amtszeiten als aktuell übernommen."
     },
     {
+      "id": "gov-gr-institution-overview",
+      "country_iso2": "GR",
+      "original_name": "Ελληνική Κυβέρνηση — Σύνθεση της Κυβέρνησης",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.government.gov.gr/kivernisi/",
+      "source_checked_on": "2026-11-15",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliches Verzeichnis der griechischen Regierungszusammensetzung; noch kein vollständiger versionierter Minister- oder Ernennungsdatensatz."
+    },
+    {
       "id": "gov-hr-executive-overview",
       "country_iso2": "HR",
       "original_name": "Vlada Republike Hrvatske",
@@ -190,6 +245,17 @@
       "source_checked_on": "2026-11-13",
       "source_kind": "official_institutional_overview",
       "scope_note": "Amtliche Regierungsübersicht Kroatiens mit Verweisen auf Regierungsmitglieder; keine aktuelle Personenliste oder Amtszeiten importiert."
+    },
+    {
+      "id": "gov-id-institution-overview",
+      "country_iso2": "ID",
+      "original_name": "Sekretariat Kabinet Republik Indonesia — Cabinet Profile",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://setkab.go.id/en/cabinet-profile/",
+      "source_checked_on": "2026-11-15",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliches indonesisches Kabinettsregister mit historischen Amtszeilen; nur institutioneller Einstieg, keine ungesicherte Übernahme von Personen."
     },
     {
       "id": "gov-ie-government",
@@ -204,6 +270,17 @@
       "scope_note": "Amtliche Regierungsminister-Übersicht der irischen Regierung (Seitenstand 02.06.2026); keine unabhängige aktuelle Personen-/Amtszeitprüfung."
     },
     {
+      "id": "gov-il-institution-overview",
+      "country_iso2": "IL",
+      "original_name": "Government of Israel — Government Ministries",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.gov.il/en/departments/govil-landing-page",
+      "source_checked_on": "2026-11-15",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Offizielles Ministerienverzeichnis Israels; Behördenverzeichnis ist keine verifizierte vollständige Kabinettsbesetzung."
+    },
+    {
       "id": "gov-in-institution-overview",
       "country_iso2": "IN",
       "original_name": "Prime Minister’s Office, Government of India",
@@ -213,6 +290,17 @@
       "source_checked_on": "2026-11-13",
       "source_kind": "official_institutional_overview",
       "scope_note": "Amtlicher Einstieg des Premierministeramts mit Verweis auf Ministerportfolios; keine aktuelle Personenliste importiert."
+    },
+    {
+      "id": "gov-is-institution-overview",
+      "country_iso2": "IS",
+      "original_name": "Stjórnarráð Íslands — Skipan ríkisstjórnar",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.stjornarradid.is/rikisstjorn/skipan-rikisstjornar/",
+      "source_checked_on": "2026-11-15",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliche Übersicht der isländischen Regierung und Ministerien; keine automatisierte Übernahme von Namen oder Amtszeitänderungen."
     },
     {
       "id": "gov-it-executive-overview",
@@ -271,6 +359,17 @@
       "scope_note": "Amtliches litauisches Regierungsportal mit Ministerienverzeichnis; keine aktuelle Kabinettsbesetzung oder Amtszeiten importiert."
     },
     {
+      "id": "gov-lu-institution-overview",
+      "country_iso2": "LU",
+      "original_name": "Gouvernement du Grand-Duché de Luxembourg",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://gouvernement.lu/en.html",
+      "source_checked_on": "2026-11-15",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliches Portal mit Regierungszusammensetzung; hier ausschließlich ein nachgewiesener Einstiegspunkt, keine komplette Ämterhistorie."
+    },
+    {
       "id": "gov-lv-executive-overview",
       "country_iso2": "LV",
       "original_name": "Ministru kabinets",
@@ -291,6 +390,28 @@
       "source_checked_on": "2026-11-13",
       "source_kind": "official_institutional_overview",
       "scope_note": "Amtlicher Regierungschefsitz mit Regierungsaufgaben und Zusammensetzungsverweisen; keine aktuelle Kabinettsbesetzung importiert."
+    },
+    {
+      "id": "gov-mt-institution-overview",
+      "country_iso2": "MT",
+      "original_name": "Office of the Prime Minister Malta — Cabinet",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://primeminister.gov.mt/cabinet/",
+      "source_checked_on": "2026-11-15",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliche Kabinettsübersicht Maltas; vorläufig nur institutionsbezogener Quellenverweis ohne vollständige Personenhistorie."
+    },
+    {
+      "id": "gov-mx-institution-overview",
+      "country_iso2": "MX",
+      "original_name": "Gobierno de México — Administración Pública Federal",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.gob.mx/gobierno/",
+      "source_checked_on": "2026-11-15",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliches Behörden- und Ministerienregister der föderalen Exekutive; keine automatische Personen- oder Amtszeitenzuordnung."
     },
     {
       "id": "gov-my-institution-overview",
@@ -347,6 +468,28 @@
       "source_document_date": "2026-08-13",
       "source_kind": "official_institutional_overview",
       "scope_note": "DPMC-Ministerial List (Stand 13.08.2026) dokumentiert die Mitgliederstruktur des Executive Council; keine Prüfung der aktuellen Amtsinhaber zum Abfragezeitpunkt."
+    },
+    {
+      "id": "gov-pa-institution-overview",
+      "country_iso2": "PA",
+      "original_name": "Presidencia de Panamá — Ministros",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.presidencia.gob.pa/pagina/ministros",
+      "source_checked_on": "2026-11-15",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliche Ministeriums- und Ministerliste Panamas; Namen und Veränderungen werden noch nicht separat versioniert oder als vollständig ausgewiesen."
+    },
+    {
+      "id": "gov-pe-institution-overview",
+      "country_iso2": "PE",
+      "original_name": "Presidencia del Consejo de Ministros del Perú",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.gob.pe/es/pcm",
+      "source_checked_on": "2026-11-15",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliches Portal des peruanischen Ministerrats mit Ernennungsdokumenten; keine automatische aktuelle Kabinettsrekonstruktion aus historischen Meldungen."
     },
     {
       "id": "gov-ph-institution-overview",
@@ -438,6 +581,17 @@
       "scope_note": "Amtliches Regierungspersonenverzeichnis; dort erscheinende historische Namen werden nicht als heute amtierend übernommen."
     },
     {
+      "id": "gov-tr-institution-overview",
+      "country_iso2": "TR",
+      "original_name": "Türkiye Cumhuriyeti Cumhurbaşkanlığı — Kabine",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.tccb.gov.tr/en/cabinet/",
+      "source_checked_on": "2026-11-15",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliche Kabinettsübersicht der türkischen Präsidentschaft; noch keine historisierte und laufend verifizierte Personendatei."
+    },
+    {
       "id": "gov-ua-executive-overview",
       "country_iso2": "UA",
       "original_name": "Cabinet of Ministers of Ukraine",
@@ -460,6 +614,17 @@
       "scope_note": "Amtliche US-Cabinet-Übersicht; keine geprüften Einzelpersonen oder laufende Updates importiert."
     },
     {
+      "id": "gov-uy-institution-overview",
+      "country_iso2": "UY",
+      "original_name": "Gobierno de Uruguay — Ministerios",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.gub.uy/ministerios",
+      "source_checked_on": "2026-11-15",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliches Verzeichnis uruguayischer Ministerien; dokumentiert Behörden, nicht sämtliche personellen Kabinettswechsel."
+    },
+    {
       "id": "gov-za-executive-overview",
       "country_iso2": "ZA",
       "original_name": "Government of South Africa",
@@ -471,6 +636,6 @@
       "scope_note": "Amtlicher institutioneller Quelleneinstieg. Kein vollständiges Kabinett; aktuelle Personenbesetzungen werden daraus nicht automatisch abgeleitet."
     }
   ],
-  "last_review_at": "2026-11-11",
-  "notice": "24/195 countries with individually located primary government institutional overview pages. These are entry points, NOT 24 complete current cabinets/administrations. 171 countries have no such recorded source; missing means not researched, never no government. No named officeholder, appointment term or coalition is inferred."
+  "last_review_at": "2026-11-15",
+  "notice": "57/195 Länder mit einzeln identifizierten amtlichen Regierungs-/Ministerienquellen. Dies sind institutionelle Einstiegspunkte, KEINE vollständigen oder tagesaktuellen Kabinette. 138 Länder ohne verzeichnete Quelle benötigen noch Primärquellenprüfung. Unbekannt bedeutet nicht, dass es dort keine Regierung gibt. Keine Personen, Ernennungen oder Koalitionen werden daraus abgeleitet."
 }
