@@ -11,7 +11,7 @@ assert.equal(data.countries_with_primary_source_lead,20);
 for(const entry of data.registries){
   assert.ok(scope.codes.includes(entry.country),"Registry country must be a selectable state");
   assert.equal(entry.status,"reference_verified");
-  assert.equal(entry.intake,"manual_primary_source_review");
+  assert.ok(["manual_primary_source_review","manual_primary_source_name_review"].includes(entry.intake), "Authority links and names require manual source review");
   assert.ok(entry.record_type.length>=12);
   assert.ok(entry.national_scope.length>=35);
   const url=new URL(entry.url);
