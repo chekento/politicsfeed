@@ -321,12 +321,15 @@ public final class MainActivity extends Activity {
         try(InputStream embedded = getAssets().open("politicsfeed/data/news.json")) {
             JSONObject bundled = SnapshotValidator.validate(readSnapshot(embedded));
             if(!SnapshotValidator.isNewer(candidate, bundled)) return false;
+        } catch(Exception invalidEmbedded) {
+            // An offline bundle made during an all-source outage must not
+            // permanently block recovery with a newer, valid online snapshot.
         }
         if (cached.exists()) {
             try(InputStream prior = file.openRead()) {
                 JSONObject previous = SnapshotValidator.validate(readSnapshot(prior));
                 if(!SnapshotValidator.isNewer(candidate, previous)) return false;
-            } catch (IOException | org.json.JSONException | IllegalArgumentException ignored) {
+            } catch(Exception invalidCache) {
                 // Corrupt former cache is recoverable; the new data is validated.
             }
         }
