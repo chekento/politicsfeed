@@ -2,7 +2,7 @@
   "schema": 1,
   "version": "0.1.26-alpha",
   "generated_on": "2026-11-15",
-  "party_plan_count": 304,
+  "party_plan_count": 427,
   "discovery_policy": "As new party records are added, generate source-discovery recipes. Sources become active only after URL, rights, public RSS availability, authenticity, and maintenance audit. Searches do not automatically scrape social networks or news sites.",
   "plans": [
     {
@@ -7766,6 +7766,3121 @@
         "official_social_only_after_verification"
       ],
       "provenance_url": "https://www.congreso.es/en/web/guest/cem/funcsgral",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:it:alleanza-verdi-e-sinistra",
+      "country": "IT",
+      "name": "ALLEANZA VERDI E SINISTRA",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"ALLEANZA VERDI E SINISTRA\" Partei Nachrichten",
+        "\"ALLEANZA VERDI E SINISTRA\" Pressemitteilungen offizielle Webseite",
+        "\"ALLEANZA VERDI E SINISTRA\" social media offiziell"
+      ],
+      "search_tags": [
+        "ALLEANZA VERDI E SINISTRA"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.camera.it/Leg19/46",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:it:azione-popolari-europeisti-riformatori-renew-europe",
+      "country": "IT",
+      "name": "AZIONE-POPOLARI EUROPEISTI RIFORMATORI-RENEW EUROPE",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"AZIONE-POPOLARI EUROPEISTI RIFORMATORI-RENEW EUROPE\" Partei Nachrichten",
+        "\"AZIONE-POPOLARI EUROPEISTI RIFORMATORI-RENEW EUROPE\" Pressemitteilungen offizielle Webseite",
+        "\"AZIONE-POPOLARI EUROPEISTI RIFORMATORI-RENEW EUROPE\" social media offiziell"
+      ],
+      "search_tags": [
+        "AZIONE-POPOLARI EUROPEISTI RIFORMATORI-RENEW EUROPE"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.camera.it/Leg19/46",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:it:forza-italia-berlusconi-presidente-ppe",
+      "country": "IT",
+      "name": "FORZA ITALIA - BERLUSCONI PRESIDENTE - PPE",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"FORZA ITALIA - BERLUSCONI PRESIDENTE - PPE\" Partei Nachrichten",
+        "\"FORZA ITALIA - BERLUSCONI PRESIDENTE - PPE\" Pressemitteilungen offizielle Webseite",
+        "\"FORZA ITALIA - BERLUSCONI PRESIDENTE - PPE\" social media offiziell"
+      ],
+      "search_tags": [
+        "FORZA ITALIA - BERLUSCONI PRESIDENTE - PPE"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.camera.it/Leg19/46",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:it:fratelli-d-italia",
+      "country": "IT",
+      "name": "FRATELLI D'ITALIA",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"FRATELLI D'ITALIA\" Partei Nachrichten",
+        "\"FRATELLI D'ITALIA\" Pressemitteilungen offizielle Webseite",
+        "\"FRATELLI D'ITALIA\" social media offiziell"
+      ],
+      "search_tags": [
+        "FRATELLI D'ITALIA"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.camera.it/Leg19/46",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:it:italia-viva-casa-riformista",
+      "country": "IT",
+      "name": "ITALIA VIVA-CASA RIFORMISTA",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"ITALIA VIVA-CASA RIFORMISTA\" Partei Nachrichten",
+        "\"ITALIA VIVA-CASA RIFORMISTA\" Pressemitteilungen offizielle Webseite",
+        "\"ITALIA VIVA-CASA RIFORMISTA\" social media offiziell"
+      ],
+      "search_tags": [
+        "ITALIA VIVA-CASA RIFORMISTA"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.camera.it/Leg19/46",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:it:lega-salvini-premier",
+      "country": "IT",
+      "name": "LEGA - SALVINI PREMIER",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"LEGA - SALVINI PREMIER\" Partei Nachrichten",
+        "\"LEGA - SALVINI PREMIER\" Pressemitteilungen offizielle Webseite",
+        "\"LEGA - SALVINI PREMIER\" social media offiziell"
+      ],
+      "search_tags": [
+        "LEGA - SALVINI PREMIER"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.camera.it/Leg19/46",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:it:movimento-5-stelle",
+      "country": "IT",
+      "name": "MOVIMENTO 5 STELLE",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"MOVIMENTO 5 STELLE\" Partei Nachrichten",
+        "\"MOVIMENTO 5 STELLE\" Pressemitteilungen offizielle Webseite",
+        "\"MOVIMENTO 5 STELLE\" social media offiziell"
+      ],
+      "search_tags": [
+        "MOVIMENTO 5 STELLE"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.camera.it/Leg19/46",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:it:noi-moderati-noi-con-l-italia-coraggio-italia-udc-e-italia-al-",
+      "country": "IT",
+      "name": "NOI MODERATI (NOI CON L'ITALIA, CORAGGIO ITALIA, UDC E ITALIA AL CENTRO)-MAIE-CENTRO POPOLARE",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"NOI MODERATI (NOI CON L'ITALIA, CORAGGIO ITALIA, UDC E ITALIA AL CENTRO)-MAIE-CENTRO POPOLARE\" Partei Nachrichten",
+        "\"NOI MODERATI (NOI CON L'ITALIA, CORAGGIO ITALIA, UDC E ITALIA AL CENTRO)-MAIE-CENTRO POPOLARE\" Pressemitteilungen offizielle Webseite",
+        "\"NOI MODERATI (NOI CON L'ITALIA, CORAGGIO ITALIA, UDC E ITALIA AL CENTRO)-MAIE-CENTRO POPOLARE\" social media offiziell"
+      ],
+      "search_tags": [
+        "NOI MODERATI (NOI CON L'ITALIA, CORAGGIO ITALIA, UDC E ITALIA AL CENTRO)-MAIE-CENTRO POPOLARE"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.camera.it/Leg19/46",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:it:partito-democratico-italia-democratica-e-progressista",
+      "country": "IT",
+      "name": "PARTITO DEMOCRATICO - ITALIA DEMOCRATICA E PROGRESSISTA",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"PARTITO DEMOCRATICO - ITALIA DEMOCRATICA E PROGRESSISTA\" Partei Nachrichten",
+        "\"PARTITO DEMOCRATICO - ITALIA DEMOCRATICA E PROGRESSISTA\" Pressemitteilungen offizielle Webseite",
+        "\"PARTITO DEMOCRATICO - ITALIA DEMOCRATICA E PROGRESSISTA\" social media offiziell"
+      ],
+      "search_tags": [
+        "PARTITO DEMOCRATICO - ITALIA DEMOCRATICA E PROGRESSISTA"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.camera.it/Leg19/46",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:it:misto-europa-stati-uniti-d-europa",
+      "country": "IT",
+      "name": "MISTO-+EUROPA - STATI UNITI D'EUROPA",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"MISTO-+EUROPA - STATI UNITI D'EUROPA\" Partei Nachrichten",
+        "\"MISTO-+EUROPA - STATI UNITI D'EUROPA\" Pressemitteilungen offizielle Webseite",
+        "\"MISTO-+EUROPA - STATI UNITI D'EUROPA\" social media offiziell"
+      ],
+      "search_tags": [
+        "MISTO-+EUROPA - STATI UNITI D'EUROPA"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.camera.it/Leg19/46",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:it:misto-futuro-nazionale-vannacci-free",
+      "country": "IT",
+      "name": "MISTO-FUTURO NAZIONALE VANNACCI - FREE",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"MISTO-FUTURO NAZIONALE VANNACCI - FREE\" Partei Nachrichten",
+        "\"MISTO-FUTURO NAZIONALE VANNACCI - FREE\" Pressemitteilungen offizielle Webseite",
+        "\"MISTO-FUTURO NAZIONALE VANNACCI - FREE\" social media offiziell"
+      ],
+      "search_tags": [
+        "MISTO-FUTURO NAZIONALE VANNACCI - FREE"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.camera.it/Leg19/46",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:it:misto-sud-chiama-nord",
+      "country": "IT",
+      "name": "MISTO-SUD CHIAMA NORD",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"MISTO-SUD CHIAMA NORD\" Partei Nachrichten",
+        "\"MISTO-SUD CHIAMA NORD\" Pressemitteilungen offizielle Webseite",
+        "\"MISTO-SUD CHIAMA NORD\" social media offiziell"
+      ],
+      "search_tags": [
+        "MISTO-SUD CHIAMA NORD"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.camera.it/Leg19/46",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:cz:ano-2011",
+      "country": "CZ",
+      "name": "ANO 2011",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"ANO 2011\" Partei Nachrichten",
+        "\"ANO 2011\" Pressemitteilungen offizielle Webseite",
+        "\"ANO 2011\" social media offiziell"
+      ],
+      "search_tags": [
+        "ANO 2011"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.psp.cz/cgi-bin/win/sqw/organy2.sqw?k=1",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:cz:ods",
+      "country": "CZ",
+      "name": "ODS",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"ODS\" Partei Nachrichten",
+        "\"ODS\" Pressemitteilungen offizielle Webseite",
+        "\"ODS\" social media offiziell"
+      ],
+      "search_tags": [
+        "ODS"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.psp.cz/cgi-bin/win/sqw/organy2.sqw?k=1",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:cz:starostove-a-nezavisli",
+      "country": "CZ",
+      "name": "Starostové a nezávislí",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Starostové a nezávislí\" Partei Nachrichten",
+        "\"Starostové a nezávislí\" Pressemitteilungen offizielle Webseite",
+        "\"Starostové a nezávislí\" social media offiziell"
+      ],
+      "search_tags": [
+        "Starostové a nezávislí"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.psp.cz/cgi-bin/win/sqw/organy2.sqw?k=1",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:cz:pirati",
+      "country": "CZ",
+      "name": "Piráti",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Piráti\" Partei Nachrichten",
+        "\"Piráti\" Pressemitteilungen offizielle Webseite",
+        "\"Piráti\" social media offiziell"
+      ],
+      "search_tags": [
+        "Piráti"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.psp.cz/cgi-bin/win/sqw/organy2.sqw?k=1",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:cz:kdu-csl",
+      "country": "CZ",
+      "name": "KDU-ČSL",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"KDU-ČSL\" Partei Nachrichten",
+        "\"KDU-ČSL\" Pressemitteilungen offizielle Webseite",
+        "\"KDU-ČSL\" social media offiziell"
+      ],
+      "search_tags": [
+        "KDU-ČSL"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.psp.cz/cgi-bin/win/sqw/organy2.sqw?k=1",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:cz:svoboda-a-prima-demokracie",
+      "country": "CZ",
+      "name": "Svoboda a přímá demokracie",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Svoboda a přímá demokracie\" Partei Nachrichten",
+        "\"Svoboda a přímá demokracie\" Pressemitteilungen offizielle Webseite",
+        "\"Svoboda a přímá demokracie\" social media offiziell"
+      ],
+      "search_tags": [
+        "Svoboda a přímá demokracie"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.psp.cz/cgi-bin/win/sqw/organy2.sqw?k=1",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:cz:motoriste-sobe",
+      "country": "CZ",
+      "name": "Motoristé sobě",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Motoristé sobě\" Partei Nachrichten",
+        "\"Motoristé sobě\" Pressemitteilungen offizielle Webseite",
+        "\"Motoristé sobě\" social media offiziell"
+      ],
+      "search_tags": [
+        "Motoristé sobě"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.psp.cz/cgi-bin/win/sqw/organy2.sqw?k=1",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:cz:top-09",
+      "country": "CZ",
+      "name": "TOP 09",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"TOP 09\" Partei Nachrichten",
+        "\"TOP 09\" Pressemitteilungen offizielle Webseite",
+        "\"TOP 09\" social media offiziell"
+      ],
+      "search_tags": [
+        "TOP 09"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.psp.cz/cgi-bin/win/sqw/organy2.sqw?k=1",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:sk:smer-socialna-demokracia",
+      "country": "SK",
+      "name": "SMER - sociálna demokracia",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"SMER - sociálna demokracia\" Partei Nachrichten",
+        "\"SMER - sociálna demokracia\" Pressemitteilungen offizielle Webseite",
+        "\"SMER - sociálna demokracia\" social media offiziell"
+      ],
+      "search_tags": [
+        "SMER - sociálna demokracia"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.nrsr.sk/web/default.aspx?SectionId=69",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:sk:sloboda-a-solidarita",
+      "country": "SK",
+      "name": "Sloboda a Solidarita",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Sloboda a Solidarita\" Partei Nachrichten",
+        "\"Sloboda a Solidarita\" Pressemitteilungen offizielle Webseite",
+        "\"Sloboda a Solidarita\" social media offiziell"
+      ],
+      "search_tags": [
+        "Sloboda a Solidarita"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.nrsr.sk/web/default.aspx?SectionId=69",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:sk:slovenska-narodna-strana",
+      "country": "SK",
+      "name": "Slovenská národná strana",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Slovenská národná strana\" Partei Nachrichten",
+        "\"Slovenská národná strana\" Pressemitteilungen offizielle Webseite",
+        "\"Slovenská národná strana\" social media offiziell"
+      ],
+      "search_tags": [
+        "Slovenská národná strana"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.nrsr.sk/web/default.aspx?SectionId=69",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:sk:kdh",
+      "country": "SK",
+      "name": "KDH",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"KDH\" Partei Nachrichten",
+        "\"KDH\" Pressemitteilungen offizielle Webseite",
+        "\"KDH\" social media offiziell"
+      ],
+      "search_tags": [
+        "KDH"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.nrsr.sk/web/default.aspx?SectionId=69",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:sk:hlas-socialna-demokracia",
+      "country": "SK",
+      "name": "HLAS - sociálna demokracia",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"HLAS - sociálna demokracia\" Partei Nachrichten",
+        "\"HLAS - sociálna demokracia\" Pressemitteilungen offizielle Webseite",
+        "\"HLAS - sociálna demokracia\" social media offiziell"
+      ],
+      "search_tags": [
+        "HLAS - sociálna demokracia"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.nrsr.sk/web/default.aspx?SectionId=69",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:sk:progresivne-slovensko",
+      "country": "SK",
+      "name": "Progresívne Slovensko",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Progresívne Slovensko\" Partei Nachrichten",
+        "\"Progresívne Slovensko\" Pressemitteilungen offizielle Webseite",
+        "\"Progresívne Slovensko\" social media offiziell"
+      ],
+      "search_tags": [
+        "Progresívne Slovensko"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.nrsr.sk/web/default.aspx?SectionId=69",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:sk:slovensko-za-ludi",
+      "country": "SK",
+      "name": "SLOVENSKO - ZA ĽUDÍ",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"SLOVENSKO - ZA ĽUDÍ\" Partei Nachrichten",
+        "\"SLOVENSKO - ZA ĽUDÍ\" Pressemitteilungen offizielle Webseite",
+        "\"SLOVENSKO - ZA ĽUDÍ\" social media offiziell"
+      ],
+      "search_tags": [
+        "SLOVENSKO - ZA ĽUDÍ"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.nrsr.sk/web/default.aspx?SectionId=69",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ro:partidului-social-democrat",
+      "country": "RO",
+      "name": "Partidului Social Democrat",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Partidului Social Democrat\" Partei Nachrichten",
+        "\"Partidului Social Democrat\" Pressemitteilungen offizielle Webseite",
+        "\"Partidului Social Democrat\" social media offiziell"
+      ],
+      "search_tags": [
+        "Partidului Social Democrat",
+        "PSD"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.cdep.ro/ords/pls/parlam/structura.gp",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ro:aliantei-pentru-unirea-romanilor",
+      "country": "RO",
+      "name": "Alianţei pentru Unirea Românilor",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Alianţei pentru Unirea Românilor\" Partei Nachrichten",
+        "\"Alianţei pentru Unirea Românilor\" Pressemitteilungen offizielle Webseite",
+        "\"Alianţei pentru Unirea Românilor\" social media offiziell"
+      ],
+      "search_tags": [
+        "Alianţei pentru Unirea Românilor",
+        "AUR"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.cdep.ro/ords/pls/parlam/structura.gp",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ro:partidului-national-liberal",
+      "country": "RO",
+      "name": "Partidului Naţional Liberal",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Partidului Naţional Liberal\" Partei Nachrichten",
+        "\"Partidului Naţional Liberal\" Pressemitteilungen offizielle Webseite",
+        "\"Partidului Naţional Liberal\" social media offiziell"
+      ],
+      "search_tags": [
+        "Partidului Naţional Liberal",
+        "PNL"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.cdep.ro/ords/pls/parlam/structura.gp",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ro:uniunii-salvati-romania",
+      "country": "RO",
+      "name": "Uniunii Salvaţi România",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Uniunii Salvaţi România\" Partei Nachrichten",
+        "\"Uniunii Salvaţi România\" Pressemitteilungen offizielle Webseite",
+        "\"Uniunii Salvaţi România\" social media offiziell"
+      ],
+      "search_tags": [
+        "Uniunii Salvaţi România",
+        "USR"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.cdep.ro/ords/pls/parlam/structura.gp",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ro:uniunii-democrate-maghiare-din-romania",
+      "country": "RO",
+      "name": "Uniunii Democrate Maghiare din România",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Uniunii Democrate Maghiare din România\" Partei Nachrichten",
+        "\"Uniunii Democrate Maghiare din România\" Pressemitteilungen offizielle Webseite",
+        "\"Uniunii Democrate Maghiare din România\" social media offiziell"
+      ],
+      "search_tags": [
+        "Uniunii Democrate Maghiare din România",
+        "UDMR"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.cdep.ro/ords/pls/parlam/structura.gp",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ro:uniti-pentru-romania",
+      "country": "RO",
+      "name": "Uniţi pentru România",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Uniţi pentru România\" Partei Nachrichten",
+        "\"Uniţi pentru România\" Pressemitteilungen offizielle Webseite",
+        "\"Uniţi pentru România\" social media offiziell"
+      ],
+      "search_tags": [
+        "Uniţi pentru România",
+        "UPR"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.cdep.ro/ords/pls/parlam/structura.gp",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ro:sos-romania",
+      "country": "RO",
+      "name": "SOS România",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"SOS România\" Partei Nachrichten",
+        "\"SOS România\" Pressemitteilungen offizielle Webseite",
+        "\"SOS România\" social media offiziell"
+      ],
+      "search_tags": [
+        "SOS România",
+        "SOS RO"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.cdep.ro/ords/pls/parlam/structura.gp",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:bg:name-b1d6f45d4daaef89",
+      "country": "BG",
+      "name": "Прогресивна България",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Прогресивна България\" Partei Nachrichten",
+        "\"Прогресивна България\" Pressemitteilungen offizielle Webseite",
+        "\"Прогресивна България\" social media offiziell"
+      ],
+      "search_tags": [
+        "Прогресивна България"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.parliament.bg/bg/parliamentarygroups",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:bg:name-e66c51fb84e4c26c",
+      "country": "BG",
+      "name": "ГЕРБ – СДС",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"ГЕРБ – СДС\" Partei Nachrichten",
+        "\"ГЕРБ – СДС\" Pressemitteilungen offizielle Webseite",
+        "\"ГЕРБ – СДС\" social media offiziell"
+      ],
+      "search_tags": [
+        "ГЕРБ – СДС"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.parliament.bg/bg/parliamentarygroups",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:bg:name-3c9e4706faa36814",
+      "country": "BG",
+      "name": "Движение за права и свободи – ДПС",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Движение за права и свободи – ДПС\" Partei Nachrichten",
+        "\"Движение за права и свободи – ДПС\" Pressemitteilungen offizielle Webseite",
+        "\"Движение за права и свободи – ДПС\" social media offiziell"
+      ],
+      "search_tags": [
+        "Движение за права и свободи – ДПС"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.parliament.bg/bg/parliamentarygroups",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:bg:name-8b22614be9dd6303",
+      "country": "BG",
+      "name": "Демократична България",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Демократична България\" Partei Nachrichten",
+        "\"Демократична България\" Pressemitteilungen offizielle Webseite",
+        "\"Демократична България\" social media offiziell"
+      ],
+      "search_tags": [
+        "Демократична България"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.parliament.bg/bg/parliamentarygroups",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:bg:name-c8ac63959cc2ae19",
+      "country": "BG",
+      "name": "Продължаваме Промяната",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Продължаваме Промяната\" Partei Nachrichten",
+        "\"Продължаваме Промяната\" Pressemitteilungen offizielle Webseite",
+        "\"Продължаваме Промяната\" social media offiziell"
+      ],
+      "search_tags": [
+        "Продължаваме Промяната"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.parliament.bg/bg/parliamentarygroups",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:bg:name-d0d1595a3fbea3ef",
+      "country": "BG",
+      "name": "ВЪЗРАЖДАНЕ",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"ВЪЗРАЖДАНЕ\" Partei Nachrichten",
+        "\"ВЪЗРАЖДАНЕ\" Pressemitteilungen offizielle Webseite",
+        "\"ВЪЗРАЖДАНЕ\" social media offiziell"
+      ],
+      "search_tags": [
+        "ВЪЗРАЖДАНЕ"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.parliament.bg/bg/parliamentarygroups",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ee:estonia-200",
+      "country": "EE",
+      "name": "Estonia 200",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Estonia 200\" Partei Nachrichten",
+        "\"Estonia 200\" Pressemitteilungen offizielle Webseite",
+        "\"Estonia 200\" social media offiziell"
+      ],
+      "search_tags": [
+        "Estonia 200"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.riigikogu.ee/en/parliament-of-estonia/parliamentary-groups/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ee:estonian-centre-party",
+      "country": "EE",
+      "name": "Estonian Centre Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Estonian Centre Party\" Partei Nachrichten",
+        "\"Estonian Centre Party\" Pressemitteilungen offizielle Webseite",
+        "\"Estonian Centre Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "Estonian Centre Party"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.riigikogu.ee/en/parliament-of-estonia/parliamentary-groups/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ee:estonian-conservative-people-s-party",
+      "country": "EE",
+      "name": "Estonian Conservative People’s Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Estonian Conservative People’s Party\" Partei Nachrichten",
+        "\"Estonian Conservative People’s Party\" Pressemitteilungen offizielle Webseite",
+        "\"Estonian Conservative People’s Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "Estonian Conservative People’s Party"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.riigikogu.ee/en/parliament-of-estonia/parliamentary-groups/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ee:estonian-reform-party",
+      "country": "EE",
+      "name": "Estonian Reform Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Estonian Reform Party\" Partei Nachrichten",
+        "\"Estonian Reform Party\" Pressemitteilungen offizielle Webseite",
+        "\"Estonian Reform Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "Estonian Reform Party"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.riigikogu.ee/en/parliament-of-estonia/parliamentary-groups/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ee:isamaa",
+      "country": "EE",
+      "name": "Isamaa",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Isamaa\" Partei Nachrichten",
+        "\"Isamaa\" Pressemitteilungen offizielle Webseite",
+        "\"Isamaa\" social media offiziell"
+      ],
+      "search_tags": [
+        "Isamaa"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.riigikogu.ee/en/parliament-of-estonia/parliamentary-groups/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ee:social-democratic-party",
+      "country": "EE",
+      "name": "Social Democratic Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Social Democratic Party\" Partei Nachrichten",
+        "\"Social Democratic Party\" Pressemitteilungen offizielle Webseite",
+        "\"Social Democratic Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "Social Democratic Party"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.riigikogu.ee/en/parliament-of-estonia/parliamentary-groups/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:lv:apvienotais-saraksts",
+      "country": "LV",
+      "name": "APVIENOTAIS SARAKSTS",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"APVIENOTAIS SARAKSTS\" Partei Nachrichten",
+        "\"APVIENOTAIS SARAKSTS\" Pressemitteilungen offizielle Webseite",
+        "\"APVIENOTAIS SARAKSTS\" social media offiziell"
+      ],
+      "search_tags": [
+        "APVIENOTAIS SARAKSTS"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.saeima.lv/lv/sasaukumi/15-saeima/frakcijas/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:lv:latvija-pirmaja-vieta",
+      "country": "LV",
+      "name": "LATVIJA PIRMAJĀ VIETĀ",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"LATVIJA PIRMAJĀ VIETĀ\" Partei Nachrichten",
+        "\"LATVIJA PIRMAJĀ VIETĀ\" Pressemitteilungen offizielle Webseite",
+        "\"LATVIJA PIRMAJĀ VIETĀ\" social media offiziell"
+      ],
+      "search_tags": [
+        "LATVIJA PIRMAJĀ VIETĀ"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.saeima.lv/lv/sasaukumi/15-saeima/frakcijas/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:lv:suverena-vara-apvieniba-jaunlatviesi",
+      "country": "LV",
+      "name": "SUVERĒNĀ VARA / APVIENĪBA JAUNLATVIEŠI",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"SUVERĒNĀ VARA / APVIENĪBA JAUNLATVIEŠI\" Partei Nachrichten",
+        "\"SUVERĒNĀ VARA / APVIENĪBA JAUNLATVIEŠI\" Pressemitteilungen offizielle Webseite",
+        "\"SUVERĒNĀ VARA / APVIENĪBA JAUNLATVIEŠI\" social media offiziell"
+      ],
+      "search_tags": [
+        "SUVERĒNĀ VARA / APVIENĪBA JAUNLATVIEŠI"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.saeima.lv/lv/sasaukumi/15-saeima/frakcijas/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:lv:nacionala-apvieniba",
+      "country": "LV",
+      "name": "Nacionālā apvienība",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Nacionālā apvienība\" Partei Nachrichten",
+        "\"Nacionālā apvienība\" Pressemitteilungen offizielle Webseite",
+        "\"Nacionālā apvienība\" social media offiziell"
+      ],
+      "search_tags": [
+        "Nacionālā apvienība"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.saeima.lv/lv/sasaukumi/15-saeima/frakcijas/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:lv:progresivie",
+      "country": "LV",
+      "name": "PROGRESĪVIE",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"PROGRESĪVIE\" Partei Nachrichten",
+        "\"PROGRESĪVIE\" Pressemitteilungen offizielle Webseite",
+        "\"PROGRESĪVIE\" social media offiziell"
+      ],
+      "search_tags": [
+        "PROGRESĪVIE"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.saeima.lv/lv/sasaukumi/15-saeima/frakcijas/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:lv:jauna-vienotiba",
+      "country": "LV",
+      "name": "Jaunā Vienotība",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Jaunā Vienotība\" Partei Nachrichten",
+        "\"Jaunā Vienotība\" Pressemitteilungen offizielle Webseite",
+        "\"Jaunā Vienotība\" social media offiziell"
+      ],
+      "search_tags": [
+        "Jaunā Vienotība"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.saeima.lv/lv/sasaukumi/15-saeima/frakcijas/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:jp:liberal-democratic-party",
+      "country": "JP",
+      "name": "Liberal Democratic Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Liberal Democratic Party\" Partei Nachrichten",
+        "\"Liberal Democratic Party\" Pressemitteilungen offizielle Webseite",
+        "\"Liberal Democratic Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "Liberal Democratic Party"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.shugiin.go.jp/internet/itdb_english.nsf/html/statics/english/strength.htm",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:jp:centrists",
+      "country": "JP",
+      "name": "Centrists",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Centrists\" Partei Nachrichten",
+        "\"Centrists\" Pressemitteilungen offizielle Webseite",
+        "\"Centrists\" social media offiziell"
+      ],
+      "search_tags": [
+        "Centrists"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.shugiin.go.jp/internet/itdb_english.nsf/html/statics/english/strength.htm",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:jp:nippon-ishin-japan-innovation-party",
+      "country": "JP",
+      "name": "Nippon Ishin (Japan Innovation Party)",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Nippon Ishin (Japan Innovation Party)\" Partei Nachrichten",
+        "\"Nippon Ishin (Japan Innovation Party)\" Pressemitteilungen offizielle Webseite",
+        "\"Nippon Ishin (Japan Innovation Party)\" social media offiziell"
+      ],
+      "search_tags": [
+        "Nippon Ishin (Japan Innovation Party)"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.shugiin.go.jp/internet/itdb_english.nsf/html/statics/english/strength.htm",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:jp:democratic-party-for-the-people",
+      "country": "JP",
+      "name": "Democratic Party For the People",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Democratic Party For the People\" Partei Nachrichten",
+        "\"Democratic Party For the People\" Pressemitteilungen offizielle Webseite",
+        "\"Democratic Party For the People\" social media offiziell"
+      ],
+      "search_tags": [
+        "Democratic Party For the People"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.shugiin.go.jp/internet/itdb_english.nsf/html/statics/english/strength.htm",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:jp:sanseito",
+      "country": "JP",
+      "name": "SANSEITO",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"SANSEITO\" Partei Nachrichten",
+        "\"SANSEITO\" Pressemitteilungen offizielle Webseite",
+        "\"SANSEITO\" social media offiziell"
+      ],
+      "search_tags": [
+        "SANSEITO"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.shugiin.go.jp/internet/itdb_english.nsf/html/statics/english/strength.htm",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:jp:team-mirai",
+      "country": "JP",
+      "name": "Team Mirai",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Team Mirai\" Partei Nachrichten",
+        "\"Team Mirai\" Pressemitteilungen offizielle Webseite",
+        "\"Team Mirai\" social media offiziell"
+      ],
+      "search_tags": [
+        "Team Mirai"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.shugiin.go.jp/internet/itdb_english.nsf/html/statics/english/strength.htm",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:jp:japanese-communist-party",
+      "country": "JP",
+      "name": "Japanese Communist Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Japanese Communist Party\" Partei Nachrichten",
+        "\"Japanese Communist Party\" Pressemitteilungen offizielle Webseite",
+        "\"Japanese Communist Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "Japanese Communist Party"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.shugiin.go.jp/internet/itdb_english.nsf/html/statics/english/strength.htm",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:gh:great-consolidated-popular-party",
+      "country": "GH",
+      "name": "Great Consolidated Popular Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Great Consolidated Popular Party\" Partei Nachrichten",
+        "\"Great Consolidated Popular Party\" Pressemitteilungen offizielle Webseite",
+        "\"Great Consolidated Popular Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "Great Consolidated Popular Party",
+        "GCPP"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://ndpc.gov.gh/resource_and_publications/political_parties",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:gh:new-patriotic-party",
+      "country": "GH",
+      "name": "New Patriotic Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"New Patriotic Party\" Partei Nachrichten",
+        "\"New Patriotic Party\" Pressemitteilungen offizielle Webseite",
+        "\"New Patriotic Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "New Patriotic Party",
+        "NPP"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://ndpc.gov.gh/resource_and_publications/political_parties",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:gh:national-democratic-congress",
+      "country": "GH",
+      "name": "National Democratic Congress",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"National Democratic Congress\" Partei Nachrichten",
+        "\"National Democratic Congress\" Pressemitteilungen offizielle Webseite",
+        "\"National Democratic Congress\" social media offiziell"
+      ],
+      "search_tags": [
+        "National Democratic Congress",
+        "NDC"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://ndpc.gov.gh/resource_and_publications/political_parties",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:gh:convention-people-party",
+      "country": "GH",
+      "name": "Convention People Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Convention People Party\" Partei Nachrichten",
+        "\"Convention People Party\" Pressemitteilungen offizielle Webseite",
+        "\"Convention People Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "Convention People Party",
+        "CPP"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://ndpc.gov.gh/resource_and_publications/political_parties",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:cr:accesibilidad-sin-exclusion",
+      "country": "CR",
+      "name": "Accesibilidad sin Exclusión",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Accesibilidad sin Exclusión\" Partei Nachrichten",
+        "\"Accesibilidad sin Exclusión\" Pressemitteilungen offizielle Webseite",
+        "\"Accesibilidad sin Exclusión\" social media offiziell"
+      ],
+      "search_tags": [
+        "Accesibilidad sin Exclusión"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.tse.go.cr/partidos_inscritos.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:cr:accion-ciudadana",
+      "country": "CR",
+      "name": "Acción Ciudadana",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Acción Ciudadana\" Partei Nachrichten",
+        "\"Acción Ciudadana\" Pressemitteilungen offizielle Webseite",
+        "\"Acción Ciudadana\" social media offiziell"
+      ],
+      "search_tags": [
+        "Acción Ciudadana"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.tse.go.cr/partidos_inscritos.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:cr:agenda-democratica-nacional",
+      "country": "CR",
+      "name": "Agenda Democrática Nacional",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Agenda Democrática Nacional\" Partei Nachrichten",
+        "\"Agenda Democrática Nacional\" Pressemitteilungen offizielle Webseite",
+        "\"Agenda Democrática Nacional\" social media offiziell"
+      ],
+      "search_tags": [
+        "Agenda Democrática Nacional"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.tse.go.cr/partidos_inscritos.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:cr:alianza-costa-rica-primero",
+      "country": "CR",
+      "name": "Alianza Costa Rica Primero",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Alianza Costa Rica Primero\" Partei Nachrichten",
+        "\"Alianza Costa Rica Primero\" Pressemitteilungen offizielle Webseite",
+        "\"Alianza Costa Rica Primero\" social media offiziell"
+      ],
+      "search_tags": [
+        "Alianza Costa Rica Primero"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.tse.go.cr/partidos_inscritos.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:cr:aqui-costa-rica-manda",
+      "country": "CR",
+      "name": "Aquí Costa Rica Manda",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Aquí Costa Rica Manda\" Partei Nachrichten",
+        "\"Aquí Costa Rica Manda\" Pressemitteilungen offizielle Webseite",
+        "\"Aquí Costa Rica Manda\" social media offiziell"
+      ],
+      "search_tags": [
+        "Aquí Costa Rica Manda"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.tse.go.cr/partidos_inscritos.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:cr:avanza",
+      "country": "CR",
+      "name": "Avanza",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Avanza\" Partei Nachrichten",
+        "\"Avanza\" Pressemitteilungen offizielle Webseite",
+        "\"Avanza\" social media offiziell"
+      ],
+      "search_tags": [
+        "Avanza"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.tse.go.cr/partidos_inscritos.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:cr:centro-democratico-y-social",
+      "country": "CR",
+      "name": "Centro Democrático y Social",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Centro Democrático y Social\" Partei Nachrichten",
+        "\"Centro Democrático y Social\" Pressemitteilungen offizielle Webseite",
+        "\"Centro Democrático y Social\" social media offiziell"
+      ],
+      "search_tags": [
+        "Centro Democrático y Social"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.tse.go.cr/partidos_inscritos.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:cr:de-la-clase-trabajadora",
+      "country": "CR",
+      "name": "De La Clase Trabajadora",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"De La Clase Trabajadora\" Partei Nachrichten",
+        "\"De La Clase Trabajadora\" Pressemitteilungen offizielle Webseite",
+        "\"De La Clase Trabajadora\" social media offiziell"
+      ],
+      "search_tags": [
+        "De La Clase Trabajadora"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.tse.go.cr/partidos_inscritos.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:cr:esperanza-y-libertad",
+      "country": "CR",
+      "name": "Esperanza y Libertad",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Esperanza y Libertad\" Partei Nachrichten",
+        "\"Esperanza y Libertad\" Pressemitteilungen offizielle Webseite",
+        "\"Esperanza y Libertad\" social media offiziell"
+      ],
+      "search_tags": [
+        "Esperanza y Libertad"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.tse.go.cr/partidos_inscritos.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:cr:esperanza-nacional",
+      "country": "CR",
+      "name": "Esperanza Nacional",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Esperanza Nacional\" Partei Nachrichten",
+        "\"Esperanza Nacional\" Pressemitteilungen offizielle Webseite",
+        "\"Esperanza Nacional\" social media offiziell"
+      ],
+      "search_tags": [
+        "Esperanza Nacional"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.tse.go.cr/partidos_inscritos.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:cr:frente-amplio",
+      "country": "CR",
+      "name": "Frente Amplio",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Frente Amplio\" Partei Nachrichten",
+        "\"Frente Amplio\" Pressemitteilungen offizielle Webseite",
+        "\"Frente Amplio\" social media offiziell"
+      ],
+      "search_tags": [
+        "Frente Amplio"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.tse.go.cr/partidos_inscritos.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:cr:integracion-nacional",
+      "country": "CR",
+      "name": "Integración Nacional",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Integración Nacional\" Partei Nachrichten",
+        "\"Integración Nacional\" Pressemitteilungen offizielle Webseite",
+        "\"Integración Nacional\" social media offiziell"
+      ],
+      "search_tags": [
+        "Integración Nacional"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.tse.go.cr/partidos_inscritos.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:cr:justicia-social-costarricense",
+      "country": "CR",
+      "name": "Justicia Social Costarricense",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Justicia Social Costarricense\" Partei Nachrichten",
+        "\"Justicia Social Costarricense\" Pressemitteilungen offizielle Webseite",
+        "\"Justicia Social Costarricense\" social media offiziell"
+      ],
+      "search_tags": [
+        "Justicia Social Costarricense"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.tse.go.cr/partidos_inscritos.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:cr:liberacion-nacional",
+      "country": "CR",
+      "name": "Liberación Nacional",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Liberación Nacional\" Partei Nachrichten",
+        "\"Liberación Nacional\" Pressemitteilungen offizielle Webseite",
+        "\"Liberación Nacional\" social media offiziell"
+      ],
+      "search_tags": [
+        "Liberación Nacional"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.tse.go.cr/partidos_inscritos.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:cr:liberal-progresista",
+      "country": "CR",
+      "name": "Liberal Progresista",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Liberal Progresista\" Partei Nachrichten",
+        "\"Liberal Progresista\" Pressemitteilungen offizielle Webseite",
+        "\"Liberal Progresista\" social media offiziell"
+      ],
+      "search_tags": [
+        "Liberal Progresista"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.tse.go.cr/partidos_inscritos.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:cr:movimiento-libertario",
+      "country": "CR",
+      "name": "Movimiento Libertario",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Movimiento Libertario\" Partei Nachrichten",
+        "\"Movimiento Libertario\" Pressemitteilungen offizielle Webseite",
+        "\"Movimiento Libertario\" social media offiziell"
+      ],
+      "search_tags": [
+        "Movimiento Libertario"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.tse.go.cr/partidos_inscritos.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:cr:movimiento-tiempo-de-valientes",
+      "country": "CR",
+      "name": "Movimiento Tiempo de Valientes",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Movimiento Tiempo de Valientes\" Partei Nachrichten",
+        "\"Movimiento Tiempo de Valientes\" Pressemitteilungen offizielle Webseite",
+        "\"Movimiento Tiempo de Valientes\" social media offiziell"
+      ],
+      "search_tags": [
+        "Movimiento Tiempo de Valientes"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.tse.go.cr/partidos_inscritos.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:cr:nuestro-pueblo",
+      "country": "CR",
+      "name": "Nuestro Pueblo",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Nuestro Pueblo\" Partei Nachrichten",
+        "\"Nuestro Pueblo\" Pressemitteilungen offizielle Webseite",
+        "\"Nuestro Pueblo\" social media offiziell"
+      ],
+      "search_tags": [
+        "Nuestro Pueblo"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.tse.go.cr/partidos_inscritos.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:cr:nueva-generacion",
+      "country": "CR",
+      "name": "Nueva Generación",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Nueva Generación\" Partei Nachrichten",
+        "\"Nueva Generación\" Pressemitteilungen offizielle Webseite",
+        "\"Nueva Generación\" social media offiziell"
+      ],
+      "search_tags": [
+        "Nueva Generación"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.tse.go.cr/partidos_inscritos.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:cr:nueva-republica",
+      "country": "CR",
+      "name": "Nueva República",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Nueva República\" Partei Nachrichten",
+        "\"Nueva República\" Pressemitteilungen offizielle Webseite",
+        "\"Nueva República\" social media offiziell"
+      ],
+      "search_tags": [
+        "Nueva República"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.tse.go.cr/partidos_inscritos.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:cr:progreso-social-democratico",
+      "country": "CR",
+      "name": "Progreso Social Democrático",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Progreso Social Democrático\" Partei Nachrichten",
+        "\"Progreso Social Democrático\" Pressemitteilungen offizielle Webseite",
+        "\"Progreso Social Democrático\" social media offiziell"
+      ],
+      "search_tags": [
+        "Progreso Social Democrático"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.tse.go.cr/partidos_inscritos.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:cr:pueblo-unido",
+      "country": "CR",
+      "name": "Pueblo Unido",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Pueblo Unido\" Partei Nachrichten",
+        "\"Pueblo Unido\" Pressemitteilungen offizielle Webseite",
+        "\"Pueblo Unido\" social media offiziell"
+      ],
+      "search_tags": [
+        "Pueblo Unido"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.tse.go.cr/partidos_inscritos.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:cr:pueblo-soberano",
+      "country": "CR",
+      "name": "Pueblo Soberano",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Pueblo Soberano\" Partei Nachrichten",
+        "\"Pueblo Soberano\" Pressemitteilungen offizielle Webseite",
+        "\"Pueblo Soberano\" social media offiziell"
+      ],
+      "search_tags": [
+        "Pueblo Soberano"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.tse.go.cr/partidos_inscritos.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:cr:republicano-social-cristiano",
+      "country": "CR",
+      "name": "Republicano Social Cristiano",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Republicano Social Cristiano\" Partei Nachrichten",
+        "\"Republicano Social Cristiano\" Pressemitteilungen offizielle Webseite",
+        "\"Republicano Social Cristiano\" social media offiziell"
+      ],
+      "search_tags": [
+        "Republicano Social Cristiano"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.tse.go.cr/partidos_inscritos.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:cr:unidad-social-cristiana",
+      "country": "CR",
+      "name": "Unidad Social Cristiana",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Unidad Social Cristiana\" Partei Nachrichten",
+        "\"Unidad Social Cristiana\" Pressemitteilungen offizielle Webseite",
+        "\"Unidad Social Cristiana\" social media offiziell"
+      ],
+      "search_tags": [
+        "Unidad Social Cristiana"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.tse.go.cr/partidos_inscritos.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:cr:unidos-podemos",
+      "country": "CR",
+      "name": "Unidos Podemos",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Unidos Podemos\" Partei Nachrichten",
+        "\"Unidos Podemos\" Pressemitteilungen offizielle Webseite",
+        "\"Unidos Podemos\" social media offiziell"
+      ],
+      "search_tags": [
+        "Unidos Podemos"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.tse.go.cr/partidos_inscritos.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:cr:union-costarricense-democratica",
+      "country": "CR",
+      "name": "Unión Costarricense Democrática",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Unión Costarricense Democrática\" Partei Nachrichten",
+        "\"Unión Costarricense Democrática\" Pressemitteilungen offizielle Webseite",
+        "\"Unión Costarricense Democrática\" social media offiziell"
+      ],
+      "search_tags": [
+        "Unión Costarricense Democrática"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.tse.go.cr/partidos_inscritos.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:cr:union-liberal",
+      "country": "CR",
+      "name": "Unión Liberal",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Unión Liberal\" Partei Nachrichten",
+        "\"Unión Liberal\" Pressemitteilungen offizielle Webseite",
+        "\"Unión Liberal\" social media offiziell"
+      ],
+      "search_tags": [
+        "Unión Liberal"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.tse.go.cr/partidos_inscritos.html",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:be:nieuw-vlaamse-alliantie",
+      "country": "BE",
+      "name": "Nieuw-Vlaamse Alliantie",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Nieuw-Vlaamse Alliantie\" Partei Nachrichten",
+        "\"Nieuw-Vlaamse Alliantie\" Pressemitteilungen offizielle Webseite",
+        "\"Nieuw-Vlaamse Alliantie\" social media offiziell"
+      ],
+      "search_tags": [
+        "Nieuw-Vlaamse Alliantie",
+        "N-VA"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.dekamer.be/flwb/pdf/56/1784/56K1784002.pdf",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:be:vlaams-belang",
+      "country": "BE",
+      "name": "Vlaams Belang",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Vlaams Belang\" Partei Nachrichten",
+        "\"Vlaams Belang\" Pressemitteilungen offizielle Webseite",
+        "\"Vlaams Belang\" social media offiziell"
+      ],
+      "search_tags": [
+        "Vlaams Belang",
+        "VB"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.dekamer.be/flwb/pdf/56/1784/56K1784002.pdf",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:be:mouvement-reformateur",
+      "country": "BE",
+      "name": "Mouvement Réformateur",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Mouvement Réformateur\" Partei Nachrichten",
+        "\"Mouvement Réformateur\" Pressemitteilungen offizielle Webseite",
+        "\"Mouvement Réformateur\" social media offiziell"
+      ],
+      "search_tags": [
+        "Mouvement Réformateur",
+        "MR"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.dekamer.be/flwb/pdf/56/1784/56K1784002.pdf",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:be:parti-socialiste",
+      "country": "BE",
+      "name": "Parti Socialiste",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Parti Socialiste\" Partei Nachrichten",
+        "\"Parti Socialiste\" Pressemitteilungen offizielle Webseite",
+        "\"Parti Socialiste\" social media offiziell"
+      ],
+      "search_tags": [
+        "Parti Socialiste",
+        "PS"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.dekamer.be/flwb/pdf/56/1784/56K1784002.pdf",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:be:partij-van-de-arbeid-van-belgie-parti-du-travail-de-belgique",
+      "country": "BE",
+      "name": "Partij van de Arbeid van België – Parti du Travail de Belgique",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Partij van de Arbeid van België – Parti du Travail de Belgique\" Partei Nachrichten",
+        "\"Partij van de Arbeid van België – Parti du Travail de Belgique\" Pressemitteilungen offizielle Webseite",
+        "\"Partij van de Arbeid van België – Parti du Travail de Belgique\" social media offiziell"
+      ],
+      "search_tags": [
+        "Partij van de Arbeid van België – Parti du Travail de Belgique",
+        "PVDA-PTB"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.dekamer.be/flwb/pdf/56/1784/56K1784002.pdf",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:be:les-engages",
+      "country": "BE",
+      "name": "Les Engagés",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Les Engagés\" Partei Nachrichten",
+        "\"Les Engagés\" Pressemitteilungen offizielle Webseite",
+        "\"Les Engagés\" social media offiziell"
+      ],
+      "search_tags": [
+        "Les Engagés"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.dekamer.be/flwb/pdf/56/1784/56K1784002.pdf",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:be:vooruit",
+      "country": "BE",
+      "name": "Vooruit",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Vooruit\" Partei Nachrichten",
+        "\"Vooruit\" Pressemitteilungen offizielle Webseite",
+        "\"Vooruit\" social media offiziell"
+      ],
+      "search_tags": [
+        "Vooruit"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.dekamer.be/flwb/pdf/56/1784/56K1784002.pdf",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:be:christen-democratisch-en-vlaams",
+      "country": "BE",
+      "name": "Christen-Democratisch en Vlaams",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Christen-Democratisch en Vlaams\" Partei Nachrichten",
+        "\"Christen-Democratisch en Vlaams\" Pressemitteilungen offizielle Webseite",
+        "\"Christen-Democratisch en Vlaams\" social media offiziell"
+      ],
+      "search_tags": [
+        "Christen-Democratisch en Vlaams",
+        "cd&v"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.dekamer.be/flwb/pdf/56/1784/56K1784002.pdf",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:be:ecologistes-confederes-pour-l-organisation-de-luttes-originale",
+      "country": "BE",
+      "name": "Ecologistes Confédérés pour l’organisation de luttes originales – Groen",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Ecologistes Confédérés pour l’organisation de luttes originales – Groen\" Partei Nachrichten",
+        "\"Ecologistes Confédérés pour l’organisation de luttes originales – Groen\" Pressemitteilungen offizielle Webseite",
+        "\"Ecologistes Confédérés pour l’organisation de luttes originales – Groen\" social media offiziell"
+      ],
+      "search_tags": [
+        "Ecologistes Confédérés pour l’organisation de luttes originales – Groen",
+        "Ecolo-Groen"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.dekamer.be/flwb/pdf/56/1784/56K1784002.pdf",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:be:anders",
+      "country": "BE",
+      "name": "Anders.",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Anders.\" Partei Nachrichten",
+        "\"Anders.\" Pressemitteilungen offizielle Webseite",
+        "\"Anders.\" social media offiziell"
+      ],
+      "search_tags": [
+        "Anders."
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.dekamer.be/flwb/pdf/56/1784/56K1784002.pdf",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:be:democrate-federaliste-independant",
+      "country": "BE",
+      "name": "Démocrate Fédéraliste Indépendant",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Démocrate Fédéraliste Indépendant\" Partei Nachrichten",
+        "\"Démocrate Fédéraliste Indépendant\" Pressemitteilungen offizielle Webseite",
+        "\"Démocrate Fédéraliste Indépendant\" social media offiziell"
+      ],
+      "search_tags": [
+        "Démocrate Fédéraliste Indépendant",
+        "DéFI"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.dekamer.be/flwb/pdf/56/1784/56K1784002.pdf",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ke:amani-national-congress",
+      "country": "KE",
+      "name": "Amani National Congress",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Amani National Congress\" Partei Nachrichten",
+        "\"Amani National Congress\" Pressemitteilungen offizielle Webseite",
+        "\"Amani National Congress\" social media offiziell"
+      ],
+      "search_tags": [
+        "Amani National Congress",
+        "ANC"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://parliament.go.ke/sites/default/files/2025-02/List%20of%20Members%20by%20Parties%2013th%20Parliament%20as%20at%2024022025_0.pdf",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ke:chama-cha-mashinani",
+      "country": "KE",
+      "name": "Chama Cha Mashinani",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Chama Cha Mashinani\" Partei Nachrichten",
+        "\"Chama Cha Mashinani\" Pressemitteilungen offizielle Webseite",
+        "\"Chama Cha Mashinani\" social media offiziell"
+      ],
+      "search_tags": [
+        "Chama Cha Mashinani",
+        "CCM"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://parliament.go.ke/sites/default/files/2025-02/List%20of%20Members%20by%20Parties%2013th%20Parliament%20as%20at%2024022025_0.pdf",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ke:democratic-action-party-kenya",
+      "country": "KE",
+      "name": "Democratic Action Party (Kenya)",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Democratic Action Party (Kenya)\" Partei Nachrichten",
+        "\"Democratic Action Party (Kenya)\" Pressemitteilungen offizielle Webseite",
+        "\"Democratic Action Party (Kenya)\" social media offiziell"
+      ],
+      "search_tags": [
+        "Democratic Action Party (Kenya)",
+        "DAP-K"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://parliament.go.ke/sites/default/files/2025-02/List%20of%20Members%20by%20Parties%2013th%20Parliament%20as%20at%2024022025_0.pdf",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ke:democratic-party-of-kenya",
+      "country": "KE",
+      "name": "Democratic Party of Kenya",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Democratic Party of Kenya\" Partei Nachrichten",
+        "\"Democratic Party of Kenya\" Pressemitteilungen offizielle Webseite",
+        "\"Democratic Party of Kenya\" social media offiziell"
+      ],
+      "search_tags": [
+        "Democratic Party of Kenya",
+        "DP"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://parliament.go.ke/sites/default/files/2025-02/List%20of%20Members%20by%20Parties%2013th%20Parliament%20as%20at%2024022025_0.pdf",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ke:forum-for-the-restoration-of-democracy-kenya",
+      "country": "KE",
+      "name": "Forum for the Restoration of Democracy – Kenya",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Forum for the Restoration of Democracy – Kenya\" Partei Nachrichten",
+        "\"Forum for the Restoration of Democracy – Kenya\" Pressemitteilungen offizielle Webseite",
+        "\"Forum for the Restoration of Democracy – Kenya\" social media offiziell"
+      ],
+      "search_tags": [
+        "Forum for the Restoration of Democracy – Kenya",
+        "FORD-Kenya"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://parliament.go.ke/sites/default/files/2025-02/List%20of%20Members%20by%20Parties%2013th%20Parliament%20as%20at%2024022025_0.pdf",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ke:grand-dream-development-party",
+      "country": "KE",
+      "name": "Grand Dream Development Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Grand Dream Development Party\" Partei Nachrichten",
+        "\"Grand Dream Development Party\" Pressemitteilungen offizielle Webseite",
+        "\"Grand Dream Development Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "Grand Dream Development Party",
+        "GDDP"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://parliament.go.ke/sites/default/files/2025-02/List%20of%20Members%20by%20Parties%2013th%20Parliament%20as%20at%2024022025_0.pdf",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ke:jubilee-party",
+      "country": "KE",
+      "name": "Jubilee Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Jubilee Party\" Partei Nachrichten",
+        "\"Jubilee Party\" Pressemitteilungen offizielle Webseite",
+        "\"Jubilee Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "Jubilee Party",
+        "JP"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://parliament.go.ke/sites/default/files/2025-02/List%20of%20Members%20by%20Parties%2013th%20Parliament%20as%20at%2024022025_0.pdf",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ke:kenya-african-national-union",
+      "country": "KE",
+      "name": "Kenya African National Union",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Kenya African National Union\" Partei Nachrichten",
+        "\"Kenya African National Union\" Pressemitteilungen offizielle Webseite",
+        "\"Kenya African National Union\" social media offiziell"
+      ],
+      "search_tags": [
+        "Kenya African National Union",
+        "KANU"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://parliament.go.ke/sites/default/files/2025-02/List%20of%20Members%20by%20Parties%2013th%20Parliament%20as%20at%2024022025_0.pdf",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ke:kenya-union-party",
+      "country": "KE",
+      "name": "Kenya Union Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Kenya Union Party\" Partei Nachrichten",
+        "\"Kenya Union Party\" Pressemitteilungen offizielle Webseite",
+        "\"Kenya Union Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "Kenya Union Party",
+        "KUP"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://parliament.go.ke/sites/default/files/2025-02/List%20of%20Members%20by%20Parties%2013th%20Parliament%20as%20at%2024022025_0.pdf",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ke:maendeleo-chap-chap-party",
+      "country": "KE",
+      "name": "Maendeleo Chap Chap Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Maendeleo Chap Chap Party\" Partei Nachrichten",
+        "\"Maendeleo Chap Chap Party\" Pressemitteilungen offizielle Webseite",
+        "\"Maendeleo Chap Chap Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "Maendeleo Chap Chap Party",
+        "MCCP"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://parliament.go.ke/sites/default/files/2025-02/List%20of%20Members%20by%20Parties%2013th%20Parliament%20as%20at%2024022025_0.pdf",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ke:movement-for-democracy-and-growth",
+      "country": "KE",
+      "name": "Movement for Democracy and Growth",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Movement for Democracy and Growth\" Partei Nachrichten",
+        "\"Movement for Democracy and Growth\" Pressemitteilungen offizielle Webseite",
+        "\"Movement for Democracy and Growth\" social media offiziell"
+      ],
+      "search_tags": [
+        "Movement for Democracy and Growth",
+        "MDG"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://parliament.go.ke/sites/default/files/2025-02/List%20of%20Members%20by%20Parties%2013th%20Parliament%20as%20at%2024022025_0.pdf",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ke:national-alliance-party-of-kenya",
+      "country": "KE",
+      "name": "National Alliance Party of Kenya",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"National Alliance Party of Kenya\" Partei Nachrichten",
+        "\"National Alliance Party of Kenya\" Pressemitteilungen offizielle Webseite",
+        "\"National Alliance Party of Kenya\" social media offiziell"
+      ],
+      "search_tags": [
+        "National Alliance Party of Kenya",
+        "NAP-K"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://parliament.go.ke/sites/default/files/2025-02/List%20of%20Members%20by%20Parties%2013th%20Parliament%20as%20at%2024022025_0.pdf",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ke:national-ordinary-people-empowerment-union",
+      "country": "KE",
+      "name": "National Ordinary People Empowerment Union",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"National Ordinary People Empowerment Union\" Partei Nachrichten",
+        "\"National Ordinary People Empowerment Union\" Pressemitteilungen offizielle Webseite",
+        "\"National Ordinary People Empowerment Union\" social media offiziell"
+      ],
+      "search_tags": [
+        "National Ordinary People Empowerment Union",
+        "NOPEU"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://parliament.go.ke/sites/default/files/2025-02/List%20of%20Members%20by%20Parties%2013th%20Parliament%20as%20at%2024022025_0.pdf",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ke:orange-democratic-movement",
+      "country": "KE",
+      "name": "Orange Democratic Movement",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Orange Democratic Movement\" Partei Nachrichten",
+        "\"Orange Democratic Movement\" Pressemitteilungen offizielle Webseite",
+        "\"Orange Democratic Movement\" social media offiziell"
+      ],
+      "search_tags": [
+        "Orange Democratic Movement",
+        "ODM"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://parliament.go.ke/sites/default/files/2025-02/List%20of%20Members%20by%20Parties%2013th%20Parliament%20as%20at%2024022025_0.pdf",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ke:pamoja-african-alliance",
+      "country": "KE",
+      "name": "Pamoja African Alliance",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Pamoja African Alliance\" Partei Nachrichten",
+        "\"Pamoja African Alliance\" Pressemitteilungen offizielle Webseite",
+        "\"Pamoja African Alliance\" social media offiziell"
+      ],
+      "search_tags": [
+        "Pamoja African Alliance",
+        "PAA"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://parliament.go.ke/sites/default/files/2025-02/List%20of%20Members%20by%20Parties%2013th%20Parliament%20as%20at%2024022025_0.pdf",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ke:the-service-party",
+      "country": "KE",
+      "name": "The Service Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"The Service Party\" Partei Nachrichten",
+        "\"The Service Party\" Pressemitteilungen offizielle Webseite",
+        "\"The Service Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "The Service Party",
+        "TSP"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://parliament.go.ke/sites/default/files/2025-02/List%20of%20Members%20by%20Parties%2013th%20Parliament%20as%20at%2024022025_0.pdf",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ke:united-democratic-alliance",
+      "country": "KE",
+      "name": "United Democratic Alliance",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"United Democratic Alliance\" Partei Nachrichten",
+        "\"United Democratic Alliance\" Pressemitteilungen offizielle Webseite",
+        "\"United Democratic Alliance\" social media offiziell"
+      ],
+      "search_tags": [
+        "United Democratic Alliance",
+        "UDA"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://parliament.go.ke/sites/default/files/2025-02/List%20of%20Members%20by%20Parties%2013th%20Parliament%20as%20at%2024022025_0.pdf",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ke:united-democratic-movement",
+      "country": "KE",
+      "name": "United Democratic Movement",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"United Democratic Movement\" Partei Nachrichten",
+        "\"United Democratic Movement\" Pressemitteilungen offizielle Webseite",
+        "\"United Democratic Movement\" social media offiziell"
+      ],
+      "search_tags": [
+        "United Democratic Movement",
+        "UDM"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://parliament.go.ke/sites/default/files/2025-02/List%20of%20Members%20by%20Parties%2013th%20Parliament%20as%20at%2024022025_0.pdf",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ke:united-progressive-alliance",
+      "country": "KE",
+      "name": "United Progressive Alliance",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"United Progressive Alliance\" Partei Nachrichten",
+        "\"United Progressive Alliance\" Pressemitteilungen offizielle Webseite",
+        "\"United Progressive Alliance\" social media offiziell"
+      ],
+      "search_tags": [
+        "United Progressive Alliance",
+        "UPA"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://parliament.go.ke/sites/default/files/2025-02/List%20of%20Members%20by%20Parties%2013th%20Parliament%20as%20at%2024022025_0.pdf",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ke:united-party-of-independent-alliance",
+      "country": "KE",
+      "name": "United Party of Independent Alliance",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"United Party of Independent Alliance\" Partei Nachrichten",
+        "\"United Party of Independent Alliance\" Pressemitteilungen offizielle Webseite",
+        "\"United Party of Independent Alliance\" social media offiziell"
+      ],
+      "search_tags": [
+        "United Party of Independent Alliance",
+        "UPIA"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://parliament.go.ke/sites/default/files/2025-02/List%20of%20Members%20by%20Parties%2013th%20Parliament%20as%20at%2024022025_0.pdf",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:ke:wiper-democratic-movement-kenya",
+      "country": "KE",
+      "name": "Wiper Democratic Movement – Kenya",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Wiper Democratic Movement – Kenya\" Partei Nachrichten",
+        "\"Wiper Democratic Movement – Kenya\" Pressemitteilungen offizielle Webseite",
+        "\"Wiper Democratic Movement – Kenya\" social media offiziell"
+      ],
+      "search_tags": [
+        "Wiper Democratic Movement – Kenya",
+        "WDM-K"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://parliament.go.ke/sites/default/files/2025-02/List%20of%20Members%20by%20Parties%2013th%20Parliament%20as%20at%2024022025_0.pdf",
       "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
     }
   ]

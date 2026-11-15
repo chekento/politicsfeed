@@ -1,6 +1,6 @@
 # PoliticsFeed — Global Political Intelligence
 
-**0.1.26 Alpha – Release-Kandidat in Prüfung, noch keine veröffentlichte APK.** Der aktuelle `main`-Stand enthält 64 amtliche Regierungs-Institutionslinks, 21 amtliche Parteien-/Wahlbehörden-Quellenverweise, 195 differenzierte Regierungsländer-Prüfslots, sichere Web-/Android-RSS-Synchronisierung und die vorbereitete Google-v3-Offline-Sprachpaketarchitektur. [Quellenaudit](docs/GOVERNMENT-AUDIT-2026-11-15.md) · [Regierungs-Quellenplan](data/government-source-plan.json) · [Integrationsnachweis](https://github.com/chekento/politicsfeed/pull/48). **Keine** vollständigen 195 Kabinette, keine automatisch übersetzten weltweiten News und kein produktiver HTTPS-Snapshot-Endpunkt. Die nachstehende Download-Schaltfläche verweist bis zur tatsächlichen Veröffentlichung weiterhin auf die **letzte geprüfte 0.1.25 APK**.
+**0.1.26 Alpha – Release-Kandidat in Prüfung, noch keine veröffentlichte APK.** Der Entwicklungsstand enthält 64 amtliche Regierungs-Institutionslinks, 427 quellenbelegte Namen/Parlamentsbezeichnungen in 35 Ländern, 37 amtliche Quellenverweise in 36 Ländern, 195 differenzierte Regierungsländer-Prüfslots, sichere Web-/Android-RSS-Synchronisierung und die vorbereitete Google-v3-Offline-Sprachpaketarchitektur. [Aktueller Parteien-Quellenumfang](docs/PARTY-INTAKE-2026-11-15.md) · [Regierungs-Quellenplan](data/government-source-plan.json) · [Funktionsprüfung](docs/FEATURE-VERIFICATION.md). **Keine** vollständigen 195 Kabinette, keine automatisch übersetzten weltweiten News und kein produktiver HTTPS-Snapshot-Endpunkt. Die nachstehende Download-Schaltfläche verweist bis zur tatsächlichen Veröffentlichung weiterhin auf die **letzte geprüfte 0.1.25 APK**.
 
 **0.1.25 Alpha · Live-Recherche, mehr belegte Parteien und frische APK-Snapshots.** Freiwillige Suche mit GDELT, Sitzungscache, Abbruch und externer News-Alternative; 182 belegte Parteien-Namenskandidaten in zwölf Ländern, vier weitere aktive amtliche Feeds und begrenztes RSS-Streaming. [Funktionsweise und Grenzen](docs/LIVE-SEARCH.md) · [Prüfnachweis](docs/releases/v0.1.25-alpha.md). Vollständige Weltdaten und physische Samsung-Abnahme bleiben offen.
 
@@ -219,6 +219,7 @@ No external JavaScript, cookies, trackers, remote fonts, embedded ads, accounts 
 | Public deployment | Not configured; repository stays private |
 
 This is a substantial initial scaffold, not the completed global coverage goal.
+
 
 
 

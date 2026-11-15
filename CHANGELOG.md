@@ -1,5 +1,8 @@
 # 0.1.26-alpha · Kandidat 2026-11-15 · noch NICHT als APK veröffentlicht
 
+- Internationale Namensbasis von 304 auf 427 Einträge in 35 Ländern (+123 / +12 Länder) erweitert: IT, CZ, SK, RO, BG, EE, LV, JP, GH, CR, BE und KE. 37 amtliche Quellenverweise in 36 Ländern. Parlaments-/Bündnisbezeichnungen bleiben unaufgeteilte Quellenlabels, kenianische Namen ausdrücklich historischer Stand 25.02.2025; keine neuen bestätigten Rechtsstatus, Sitzzahlen oder RSS-Feeds. [Quellen und Umfang](docs/PARTY-INTAKE-2026-11-15.md).
+- Quellenart, Quellenumfang und datierte Quellenausgaben auf den Namenskarten sichtbar; unbekannter Geltungsbereich wird als unbekannt statt national bezeichnet. Globale Behördenliste eingeklappt, bei Länderauswahl geöffnet. Elf neue UI-Texte in DE/EN/FR/ES (202 insgesamt), zusätzliche Quellen-, Unicode-, Namenskollisions- und Browserprüfungen.
+
 - Dashboard-Inhaltsmodule Karte, Meldungen, Aktivität und Chronik frei ein-/ausblendbar und mit barrierearmen Pfeilbuttons umsortierbar; unmittelbare Anordnungsvorschau in den Einstellungen. Rücksetzen, JSON-Übertragung und ausschließlich einwilligungsbasierte Persistenz integriert.
 
 - Breiter UX-/Zuverlässigkeitsausbau: sichtbare aktive Nachrichtenfilter mit Einzelentfernung/Reset und Leerzustand-Aktionen; direkte Parteien-Übergabe in den RSS-Newsroom, kombinierte akzenttolerante Registersuche und kompilierter Namenmatcher mit vollständigem Snapshot-Paritätsvergleich.
@@ -675,6 +678,7 @@ Published private engineering alpha from source `4aecd8ed7f7b57f11e8f949a255395e
 
 ### Next
 See [Roadmap](docs/ROADMAP.md) and [Compliance gate](docs/COMPLIANCE.md).
+
 
 
 

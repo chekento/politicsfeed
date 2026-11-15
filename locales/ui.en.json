@@ -193,6 +193,17 @@
     "moveModuleDown": "Move {module} down",
     "resetLayout": "Restore default layout",
     "modulesEmpty": "All four modules are hidden. Show them again in settings.",
-    "layoutUpdated": "Dashboard layout updated."
+    "layoutUpdated": "Dashboard layout updated.",
+    "partyAuthorities": "Official sources and directories ({count})",
+    "partyNamesHeading": "Sourced names and parliamentary labels",
+    "partyJurisdictionNational": "National jurisdiction",
+    "partyJurisdictionRegional": "Regional jurisdiction",
+    "partyJurisdictionUnknown": "Jurisdiction not verified",
+    "partyParliamentLabel": "Parliamentary label",
+    "partyRegisteredLabel": "Name from a register",
+    "partyManifestoLabel": "Name from a manifesto directory",
+    "partyNameCandidate": "Source-backed name candidate",
+    "partySourceScope": "Scope of the source evidence",
+    "partySourceEdition": "Dated source edition: {date} · does not confirm current activity"
   }
 }

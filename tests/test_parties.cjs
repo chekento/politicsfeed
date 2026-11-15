@@ -43,3 +43,15 @@ assert.equal(catalog.search(list,'SPD','FR').some(p=>p.id===cdu.id),false);
 assert.equal(catalog.createMatcher([{id:'missing',official_name:'Example',search_tags:[{term:'Example',origin:'test',match_mode:'exact_phrase'}]}]).find('Example')[0].party_status_verified,false);
 console.log('Compiled matcher parity, isolated results and multilingual registry search passed:',articles.length,'titles');
 
+// Keep multilingual lookup usable as country inventories grow; ambiguous
+// abbreviations across countries must not become unique news assignments.
+assert(catalog.search(list,'reformateur BE').some(p=>p.official_name==='Mouvement Réformateur'));
+assert(catalog.search(list,'mashinani','KE').some(p=>p.short_name==='CCM'));
+assert(catalog.search(list,'Промяната','BG').some(p=>p.official_name==='Продължаваме Промяната'));
+assert(catalog.search(list,'Mirai JP').some(p=>p.official_name==='Team Mirai'));
+assert(catalog.search(list,'prvni','CZ').length===0);
+assert(!matcher.find('ANC announces policy').some(p=>['KE','ZA'].includes(p.country)), 'Shared ANC abbreviation needs separate evidence');
+assert(matcher.find('Продължаваме Промяната представя предложение').some(p=>p.country==='BG'));
+assert(matcher.find('Chama Cha Mashinani announces policy').some(p=>p.country==='KE'));
+
+

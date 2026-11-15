@@ -193,6 +193,17 @@
     "moveModuleDown": "Déplacer {module} vers le bas",
     "resetLayout": "Rétablir la disposition par défaut",
     "modulesEmpty": "Les quatre modules sont masqués. Réactivez-les dans les paramètres.",
-    "layoutUpdated": "Disposition du tableau de bord mise à jour."
+    "layoutUpdated": "Disposition du tableau de bord mise à jour.",
+    "partyAuthorities": "Sources et répertoires officiels ({count})",
+    "partyNamesHeading": "Noms sourcés et désignations parlementaires",
+    "partyJurisdictionNational": "Compétence nationale",
+    "partyJurisdictionRegional": "Compétence régionale",
+    "partyJurisdictionUnknown": "Compétence non vérifiée",
+    "partyParliamentLabel": "Désignation parlementaire",
+    "partyRegisteredLabel": "Nom issu d’un registre",
+    "partyManifestoLabel": "Nom issu d’un répertoire de programmes",
+    "partyNameCandidate": "Nom candidat appuyé par une source",
+    "partySourceScope": "Portée de la source",
+    "partySourceEdition": "Édition datée de la source : {date} · ne confirme pas l’activité actuelle"
   }
 }

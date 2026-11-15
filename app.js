@@ -1195,10 +1195,9 @@ function parties(){
   coverage.append(facts);
   coverage.append(info(state.partyCountry!=="ALL"&&row?.coverage_status==="not_started"?"Für dieses Land wurde noch kein Parteienverzeichnis importiert. Das bedeutet NICHT, dass dort keine Parteien existieren.":"Der Quellenstand ist unvollständig. Die Anzahl ist kein amtlich bestätigter nationaler Gesamtbestand."));
   view.append(coverage);
-  const primary=E("section","registry-panel");
+  const primary=E("details","registry-panel");primary.open=state.partyCountry!=="ALL";
   const relevantRegisters=partyRegisters.registries.filter(x=>state.partyCountry==="ALL"||x.country===state.partyCountry);
-  append(primary,E("div","eyebrow","PRIMÄRQUELLEN · OFFIZIELLE INSTITUTIONEN"),
-    E("h3","","Wahlbehörden und Parteienverzeichnisse ("+relevantRegisters.length+")"));
+  primary.append(E("summary","registry-summary",L("partyAuthorities",{count:relevantRegisters.length})));
   if(!relevantRegisters.length)primary.append(info("Noch keine verifizierte nationale Registerquelle in unserer Quellenliste. Das bedeutet nicht, dass keine Behörde oder kein Register existiert."));
   else for(const entry of relevantRegisters){
     const row=E("div","registry-row");
@@ -1209,16 +1208,20 @@ function parties(){
   primary.append(E("p","media-note","Ein Behördenlink ist noch kein Import aller dort verzeichneten Parteien. Nationale und kommunale Register müssen getrennt bewertet werden."));
   view.append(primary);
   const relevant=window.PoliticsParties.search(partyRegistry.parties,state.partySearch,state.partyCountry,countryName);
-  view.append(headline("Belegte Parteinamen",relevant.length+" Datensätze · "+new Set(wikipediaLinks.direct_article_links.map(x=>x.party_id)).size+" Parteien mit geprüften Wikipedia-Artikeln"));
+  view.append(headline(L("partyNamesHeading"),relevant.length+" Datensätze · "+new Set(wikipediaLinks.direct_article_links.map(x=>x.party_id)).size+" Parteien mit geprüften Wikipedia-Artikeln"));
   const records=E("div","party-catalog");
   if(!relevant.length)records.append(E("div","empty","Für diese Kombination liegen noch keine Parteieinträge vor. Bitte den Quellenaufbau später ergänzen; dies ist kein Beleg für Parteilosigkeit."));
   for(const party of relevant){
     const box=E("article","party-entry compact-party-entry");box.dataset.partyId=party.id;
     const top=E("div","party-entry-head");
     const body=E("div");
-    append(body,E("h3","",party.official_name),info((party.short_name||"–")+" · "+countryName(party.country)+" · "+(party.jurisdiction==="regional"?"Regionaler Katalogeintrag":"Nationaler Katalogeintrag")));
+    const jurisdiction={national:"partyJurisdictionNational",regional:"partyJurisdictionRegional"}[party.jurisdiction]||"partyJurisdictionUnknown";
+    const evidence={parliamentary_label:"partyParliamentLabel",registered_name:"partyRegisteredLabel",manifesto_directory_name:"partyManifestoLabel"}[party.entity_kind]||"partyNameCandidate";
+    append(body,E("h3","",party.official_name),info((party.short_name||"–")+" · "+countryName(party.country)+" · "+L(jurisdiction)),E("p","note party-evidence-kind",L(evidence)));
     const mark=E("span","party-monogram",party.short_name||flag(party.country));mark.setAttribute("aria-hidden","true");append(top,mark,body,badge(flag(party.country)+" "+countryName(party.country),"muted"),badge("Status nicht verifiziert","warn"));box.append(top);
     const details=E("details","party-entry-details");details.open=state.partyFocus===party.id;details.append(E("summary","","Quellen und Recherche öffnen"));box.append(details);
+    if(party.source.scope_note)details.append(E("p","note party-source-scope",L("partySourceScope")+": "+party.source.scope_note));
+    if(party.source.edition_on)details.append(E("p","note party-source-edition",L("partySourceEdition",{date:party.source.edition_on})));
     const tags=E("div","party-tags");
     for(const term of party.search_tags.slice(0,7)){
       const chip=E("span","party-term",term.term);chip.title="Wörtlicher Suchbegriff, aus Quellennamen; kein Hashtag- oder Social-Nachweis";
@@ -1655,6 +1658,7 @@ async function boot(){
   }
 }
 boot();
+
 
 
 

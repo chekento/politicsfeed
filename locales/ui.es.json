@@ -193,6 +193,17 @@
     "moveModuleDown": "Bajar {module}",
     "resetLayout": "Restaurar distribución predeterminada",
     "modulesEmpty": "Los cuatro módulos están ocultos. Vuelva a mostrarlos en ajustes.",
-    "layoutUpdated": "Distribución del panel actualizada."
+    "layoutUpdated": "Distribución del panel actualizada.",
+    "partyAuthorities": "Fuentes y directorios oficiales ({count})",
+    "partyNamesHeading": "Nombres documentados y denominaciones parlamentarias",
+    "partyJurisdictionNational": "Ámbito nacional",
+    "partyJurisdictionRegional": "Ámbito regional",
+    "partyJurisdictionUnknown": "Ámbito no verificado",
+    "partyParliamentLabel": "Denominación parlamentaria",
+    "partyRegisteredLabel": "Nombre de un registro",
+    "partyManifestoLabel": "Nombre de un directorio de programas",
+    "partyNameCandidate": "Nombre candidato respaldado por una fuente",
+    "partySourceScope": "Alcance de la fuente",
+    "partySourceEdition": "Edición fechada de la fuente: {date} · no confirma la actividad actual"
   }
 }

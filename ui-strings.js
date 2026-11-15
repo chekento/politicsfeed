@@ -193,7 +193,18 @@
     "moveModuleDown": "{module} nach unten verschieben",
     "resetLayout": "Standardanordnung wiederherstellen",
     "modulesEmpty": "Alle vier Module sind ausgeblendet. Du kannst sie in den Einstellungen wieder einblenden.",
-    "layoutUpdated": "Dashboard-Anordnung aktualisiert."
+    "layoutUpdated": "Dashboard-Anordnung aktualisiert.",
+    "partyAuthorities": "Amtliche Quellen und Verzeichnisse ({count})",
+    "partyNamesHeading": "Belegte Namen und Parlamentsbezeichnungen",
+    "partyJurisdictionNational": "Nationaler Geltungsbereich",
+    "partyJurisdictionRegional": "Regionaler Geltungsbereich",
+    "partyJurisdictionUnknown": "Geltungsbereich nicht verifiziert",
+    "partyParliamentLabel": "Parlamentarische Bezeichnung",
+    "partyRegisteredLabel": "Name aus einem Register",
+    "partyManifestoLabel": "Name aus einem Programmverzeichnis",
+    "partyNameCandidate": "Quellenbelegter Namenskandidat",
+    "partySourceScope": "Umfang des Quellenbelegs",
+    "partySourceEdition": "Datierte Quellenausgabe: {date} · bestätigt keine heutige Aktivität"
   },
   "en": {
     "dashboard": "Dashboard",
@@ -386,7 +397,18 @@
     "moveModuleDown": "Move {module} down",
     "resetLayout": "Restore default layout",
     "modulesEmpty": "All four modules are hidden. Show them again in settings.",
-    "layoutUpdated": "Dashboard layout updated."
+    "layoutUpdated": "Dashboard layout updated.",
+    "partyAuthorities": "Official sources and directories ({count})",
+    "partyNamesHeading": "Sourced names and parliamentary labels",
+    "partyJurisdictionNational": "National jurisdiction",
+    "partyJurisdictionRegional": "Regional jurisdiction",
+    "partyJurisdictionUnknown": "Jurisdiction not verified",
+    "partyParliamentLabel": "Parliamentary label",
+    "partyRegisteredLabel": "Name from a register",
+    "partyManifestoLabel": "Name from a manifesto directory",
+    "partyNameCandidate": "Source-backed name candidate",
+    "partySourceScope": "Scope of the source evidence",
+    "partySourceEdition": "Dated source edition: {date} · does not confirm current activity"
   },
   "fr": {
     "dashboard": "Tableau de bord",
@@ -579,7 +601,18 @@
     "moveModuleDown": "Déplacer {module} vers le bas",
     "resetLayout": "Rétablir la disposition par défaut",
     "modulesEmpty": "Les quatre modules sont masqués. Réactivez-les dans les paramètres.",
-    "layoutUpdated": "Disposition du tableau de bord mise à jour."
+    "layoutUpdated": "Disposition du tableau de bord mise à jour.",
+    "partyAuthorities": "Sources et répertoires officiels ({count})",
+    "partyNamesHeading": "Noms sourcés et désignations parlementaires",
+    "partyJurisdictionNational": "Compétence nationale",
+    "partyJurisdictionRegional": "Compétence régionale",
+    "partyJurisdictionUnknown": "Compétence non vérifiée",
+    "partyParliamentLabel": "Désignation parlementaire",
+    "partyRegisteredLabel": "Nom issu d’un registre",
+    "partyManifestoLabel": "Nom issu d’un répertoire de programmes",
+    "partyNameCandidate": "Nom candidat appuyé par une source",
+    "partySourceScope": "Portée de la source",
+    "partySourceEdition": "Édition datée de la source : {date} · ne confirme pas l’activité actuelle"
   },
   "es": {
     "dashboard": "Panel",
@@ -772,7 +805,18 @@
     "moveModuleDown": "Bajar {module}",
     "resetLayout": "Restaurar distribución predeterminada",
     "modulesEmpty": "Los cuatro módulos están ocultos. Vuelva a mostrarlos en ajustes.",
-    "layoutUpdated": "Distribución del panel actualizada."
+    "layoutUpdated": "Distribución del panel actualizada.",
+    "partyAuthorities": "Fuentes y directorios oficiales ({count})",
+    "partyNamesHeading": "Nombres documentados y denominaciones parlamentarias",
+    "partyJurisdictionNational": "Ámbito nacional",
+    "partyJurisdictionRegional": "Ámbito regional",
+    "partyJurisdictionUnknown": "Ámbito no verificado",
+    "partyParliamentLabel": "Denominación parlamentaria",
+    "partyRegisteredLabel": "Nombre de un registro",
+    "partyManifestoLabel": "Nombre de un directorio de programas",
+    "partyNameCandidate": "Nombre candidato respaldado por una fuente",
+    "partySourceScope": "Alcance de la fuente",
+    "partySourceEdition": "Edición fechada de la fuente: {date} · no confirma la actividad actual"
   }
 };
  for(const value of Object.values(strings))Object.freeze(value);

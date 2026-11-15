@@ -61,10 +61,32 @@ try:
      assert page.locator('.party-entry').count()==18
      assert page.locator('.party-entry').filter(has_text='uMkhonto weSizwe').count()==1
      page.get_by_label('Land des Parteienkatalogs',exact=True).select_option('ALL')
+     assert not page.locator('.registry-panel').evaluate('(e)=>e.open'),'Global authority list should not push the party names down the page'
      assert page.locator('.party-entry').count()==page.evaluate('partyRegistry.parties.length'),'Party list must not silently truncate at 70'
      assert not page.locator('.party-entry-details').first.evaluate('(e)=>e.open')
      page.locator('.party-entry-details > summary').first.click()
      assert page.locator('.party-entry-details').first.evaluate('(e)=>e.open')
+     page.get_by_label('Land des Parteienkatalogs',exact=True).select_option('KE')
+     assert page.locator('.party-entry').count()==21
+     kenya=page.locator('.party-entry').filter(has_text='Chama Cha Mashinani')
+     assert 'Geltungsbereich nicht verifiziert' in kenya.inner_text()
+     kenya.locator('.party-entry-details > summary').click()
+     assert '2025-02-25' in kenya.locator('.party-source-edition').inner_text()
+     assert 'Historical list' in kenya.locator('.party-source-scope').inner_text()
+     page.get_by_label('Land des Parteienkatalogs',exact=True).select_option('BG')
+     search=page.get_by_label('Parteienverzeichnis durchsuchen',exact=True)
+     search.fill('Промяната');search.press('Enter')
+     assert page.locator('.party-entry').count()==1
+     assert 'Парламентарна' not in page.locator('.party-entry h3').inner_text()
+     assert 'Продължаваме Промяната' in page.locator('.party-entry h3').inner_text()
+     search=page.get_by_label('Parteienverzeichnis durchsuchen',exact=True)
+     search.fill('');search.press('Enter')
+     page.get_by_label('Land des Parteienkatalogs',exact=True).select_option('IT')
+     assert page.locator('.party-entry').count()==12
+     long_label=page.locator('.party-entry').filter(has_text='NOI MODERATI')
+     long_label.locator('.party-entry-details > summary').click()
+     assert long_label.locator('.party-evidence-kind').inner_text()=='Parlamentarische Bezeichnung'
+     assert page.evaluate('document.documentElement.scrollWidth')<=width+2,'Long coalition names/source URLs must wrap on mobile'
     if route=='sources':
      assert page.locator('.source-metrics>.stat').count()==5
      assert page.locator('.source-analytics-grid>.panel').count()==4
@@ -160,5 +182,6 @@ try:
  print('Responsive design checks passed at 390px, 834px and 1440px; 30 current screenshots captured.')
 finally:
  server.terminate();server.wait(timeout=5)
+
 
 

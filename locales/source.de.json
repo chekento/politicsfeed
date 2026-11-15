@@ -193,6 +193,17 @@
     "moveModuleDown": "{module} nach unten verschieben",
     "resetLayout": "Standardanordnung wiederherstellen",
     "modulesEmpty": "Alle vier Module sind ausgeblendet. Du kannst sie in den Einstellungen wieder einblenden.",
-    "layoutUpdated": "Dashboard-Anordnung aktualisiert."
+    "layoutUpdated": "Dashboard-Anordnung aktualisiert.",
+    "partyAuthorities": "Amtliche Quellen und Verzeichnisse ({count})",
+    "partyNamesHeading": "Belegte Namen und Parlamentsbezeichnungen",
+    "partyJurisdictionNational": "Nationaler Geltungsbereich",
+    "partyJurisdictionRegional": "Regionaler Geltungsbereich",
+    "partyJurisdictionUnknown": "Geltungsbereich nicht verifiziert",
+    "partyParliamentLabel": "Parlamentarische Bezeichnung",
+    "partyRegisteredLabel": "Name aus einem Register",
+    "partyManifestoLabel": "Name aus einem Programmverzeichnis",
+    "partyNameCandidate": "Quellenbelegter Namenskandidat",
+    "partySourceScope": "Umfang des Quellenbelegs",
+    "partySourceEdition": "Datierte Quellenausgabe: {date} · bestätigt keine heutige Aktivität"
   }
 }

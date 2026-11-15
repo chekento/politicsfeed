@@ -183,6 +183,8 @@
 .wiki-language .field{width:auto;max-width:165px;min-width:118px}
 .registry-panel{background:linear-gradient(115deg,#132c3d,#0b2233);border:1px solid #345567;border-radius:14px;padding:18px;margin:17px 0 21px}
 .registry-panel h3{font-size:15px;margin:8px 0 10px}
+.registry-summary{cursor:pointer;font-size:15px;font-weight:700;min-height:44px;padding:10px 0;overflow-wrap:anywhere}
+.party-source-scope,.party-source-edition{overflow-wrap:anywhere}
 .registry-row{display:grid;gap:5px;padding:10px 0;border-bottom:1px solid #2a4557}
 .registry-row a{color:#8debd8;font-size:12px;font-weight:650;overflow-wrap:anywhere}
 .registry-row .note{font-size:10px;margin:0;line-height:1.5;color:#acc0ce}
@@ -530,3 +532,4 @@ body{background:radial-gradient(circle at 80% 0,#143f5b44,transparent 43%),linea
   .sidebar .nav-link,.btn,.dash-card{transition:none!important}
   .sidebar .nav-link:hover,.btn:hover,.dash-card:hover{transform:none}
 }
+
