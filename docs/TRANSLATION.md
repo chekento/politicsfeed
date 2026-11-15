@@ -1,15 +1,54 @@
-# PoliticsFeed · Weltweite Lokalisierung und erlaubte Nachrichten-Übersetzung
+# PoliticsFeed – Google Cloud Translation und Offline-Lokalisierung
 
-Stand v0.1.15-alpha (2026-11-11): **kein Google-Cloud-Übersetzungsdienst ist produktiv verbunden**. Es existiert ein lokaler UI-Sprachwähler für die Navigation in Deutsch, Englisch, Französisch und Spanisch, der explizit **nicht** als vollständige Seitenübersetzung bezeichnet wird. Die übrigen Inhaltsmodule sind vorerst überwiegend deutsch.
+**Stand 15. November 2026 · Issue #29 · Implementierung im Review-Branch.**
 
-## Geplante Google Cloud Translation v3 Architektur
+## Tatsächliche Ausgangslage
 
-1. Eigene App-Oberflächentexte bekommen stabile `i18n`-Schlüssel. Die vollständigen lokal geprüften Referenztexte liegen in Deutsch/Englisch vor; weitere Sprachen werden bei einem autorisierten **Build-/Lokalisierungsschritt** maschinell übersetzt, von einem Editor prüfbar versioniert und als Offline-JSON ausgeliefert. Keine massenhafte clientseitige Seiten-Nachübersetzung ohne Quellkontext.
-2. Aktuelle Zielsprachen werden über den offiziellen `getSupportedLanguages`-Endpunkt **dynamisch** geprüft. „Jede Sprache der Welt“ kann nicht versprochen werden: Der Provider deckt viele Sprachen ab, nicht notwendigerweise jede gesprochene Sprache oder jede Sprachvariante. RTL-, UI-Platz-, Schriftsatz- und Gebietsformat-Tests sind Pflicht.
-3. Der separate nicht deployte Code `services/google_translation.py` verwendet serverseitige Google-Cloud-Authentifizierung (Application Default Credentials / Service Account), `projects.translateText`, HTTP-Autorisierung und `text/plain`; **keine API-Schlüssel in der PWA oder APK**. Ohne freigeschaltetes Backend gibt es keinen Übersetzungs-Request und keine Nutzungskosten.
-4. Ein künftiger Backend-Endpunkt benötigt Benutzer-Authentifizierung, Herkunftsprüfung, Rate Limits, Budget/Quotas, DPA/DSGVO-Prüfung und Fehler-/Auditprotokoll ohne unnötige Inhaltsretention. Das ist derzeit offen.
-5. **Urheberrecht:** Fremde Nachrichtentexte werden nur übersetzt, wenn eine geprüfte serverseitige Quelle-/Rechte-Registry `licensed`, `explicit_permission` oder `public_domain` ausweist. Dass ein Text als RSS-Titel öffentlich lesbar ist, erlaubt nicht pauschal die Übersetzung, Vervielfältigung oder Veröffentlichung vollständiger Artikel. Auch amtliche Quellen sind abhängig von ihrer konkreten Nutzungsregel gesondert zu prüfen.
-6. Fremde RSS-Artikel werden grundsätzlich **nicht volltextgescrapt**. Übersetzte lizenzierte Ausschnitte müssen als **maschinelle Übersetzung** ausgewiesen werden, zusammen mit Originaltext, Original-URL, Publisher und Version/Zeitstand.
-7. In der Rechteprüfung gilt **Fail-Closed**: Kein Nutzerklick allein kann unbekannte Dritttexte freigeben. `translation.js` und der serverseitige Gateway verlangen expliziten Übersetzungswunsch, erlaubten Inhaltstyp und bereits **serverseitig überprüfte** Rechte. Ungeprüfte Titel und Volltexte werden abgewiesen.
+Vier eingebaute Navigationssprachen (Deutsch, Englisch, Französisch, Spanisch) übersetzen bislang nur elf Navigations-/Hinweisbegriffe. Viele übrige UI-Texte sind deutsch. Google Cloud Translation ist **nicht produktiv angebunden**. Die Android-PWA benötigt keinen Google-API-Key und führt keine automatische Übersetzung von Nachrichtentexten aus.
 
-Offizielle Dokumentation: [Google Cloud Translation API v3](https://docs.cloud.google.com/translate/docs/reference/rest) und [unterstützte Sprachen](https://cloud.google.com/translate/docs/languages). Offener Ausbau: [Issue #29](https://github.com/chekento/politicsfeed/issues/29).
+Google Cloud Translation unterstützt sehr viele Sprachen, aber nicht buchstäblich alle Sprachen der Welt. Die jeweils aktuell tatsächlich als Zielsprachen unterstützten Codes liefert Googles API v3 /supportedLanguages, mit languageCode, displayName und supportTarget.
+
+## Neu umgesetzt: sicheres Übersetzungssystem
+
+1. Der serverseitige Baustein `services/google_translation.py` kann `get_supported_languages` authentifiziert über Google Cloud Translation v3 abfragen, mit Google Application Default Credentials. Die Antwort wird gegen Format, Zielsprach-Unterstützung, Dubletten und unzulässige Werte validiert. Keine Provider-Kennzeichnung wird mit einer bereits lokalisierten UI gleichgesetzt.
+2. In `locales/source.de.json` stehen die elf vorhandenen, app-eigenen deutschen Navigationstexte als stabile Schlüssel. Das ist der **erste** Katalog, noch keine Extraktion aller UI-Texte.
+3. `scripts/build_ui_locales.py` übersetzt nur diese eigenen App-Texte in ausdrücklich gewählte, laut aktuellem Provider unterstützte Zielsprachen. Der kostenpflichtige Schritt erfordert einen expliziten Kommandozeilen-Schalter und eine separat eingerichtete Google-Cloud-Identität.
+4. Der Generator schreibt ausschließlich nach `locales/review/<code>.json` und markiert die Texte als `reviewed=false`. Dieses Verzeichnis wird aus dem Android-Paket ausgeschlossen. Es erfolgt keine automatische Veröffentlichung.
+5. `translation.js` unterstützt jetzt manifestbasierte, **zuvor geprüfte** zusätzliche Offline-Sprachpakete. `locales/manifest.json` listet ausschließlich freigegebene Pakete; die App lädt sie nur auf Auswahl und ausschließlich aus gleichen-origin lokalen Dateien nach. Ungültige, unvollständige, nicht freigegebene oder externe Pfade werden verworfen. Ein Fallback verhindert leere Navigationslabels. Nach dem tatsächlichen Laden stellt die App die dokumentierte Schreibrichtung `ltr` oder `rtl` ein.
+6. Die App zeigt nur tatsächlich installierte und verifizierte Sprachen im Sprachmenü. Der Google-Providerkatalog ist **nicht** die Auswahl installierter App-Sprachen. Ohne zusätzliche Pakete sind weiterhin genau die vier eingebauten Navigationssprachen verfügbar.
+
+### Bedienbarer Build-Prozess
+
+Nur nach Einrichtung eines Google-Cloud-Projekts mit freigeschalteter Translation API, Quotas und Budgetbegrenzung sowie einem eingeschränkt berechtigten serverseitigen Service Account oder Workload Identity:
+
+```bash
+export GOOGLE_CLOUD_PROJECT="your-project"
+python scripts/build_ui_locales.py --list
+python scripts/build_ui_locales.py --language it --authorize-billable
+```
+
+Das zweite Kommando ist **kostenpflichtig** und erzeugt nur eine Staging-Datei, keine sofort veröffentlichte UI. Danach Terminologie, politische Begriffe, Trunkierung, Zeilenumbruch, Zeichen, Fokus und TalkBack prüfen. Für die Freigabe das Paket redaktionell kontrollieren, `reviewed=true` und `direction="ltr"` bzw. `direction="rtl"` setzen, nach `locales/<kleingeschriebener-code>.json` übernehmen und in `locales/manifest.json` als geprüft registrieren. Für Sprachvarianten wie pt-BR ist der lokal verwendete Dateiname `pt-br.json`.
+
+CI und Standard-Android-Build nutzen **keinen** Cloud-Schlüssel, stellen **keine** kostenpflichtigen Google-Anfragen und packen den Staging-Ordner nicht in eine APK.
+
+## Inhalt und Rechte konsequent trennen
+
+App-eigene Beschriftungen dürfen nicht mit Drittanbieter-Nachrichten verwechselt werden. Die vorhandene `validate_translation`-Prüfung und der UI-Policy-Hinweis sind keine pauschale Rechtefreigabe. Fremde RSS-Titel, Artikel oder amtliche Texte dürfen nur nach serverseitiger, pro Quelle dokumentierter Lizenz-/Rechteprüfung und ausdrücklichem Nutzerwunsch übermittelt werden. Ein späterer Produktivdienst braucht Authentifizierung, Schutz vor Missbrauch, Rate-Limiting, Billing-Budget, DSGVO/DPA-Prüfung, Datenminimierung und nachvollziehbare Korrekturen. Kein automatischer Volltext-Scraper, keine Übersetzung durch clientseitig behauptete Lizenzen. Maschinelle Übersetzungen sind als solche mit Quelle, Original, Datum und gegebenenfalls Korrekturen zu kennzeichnen.
+
+## Noch offene Aufgaben für die ganze App
+
+- Alle verbleibenden sichtbaren UI-Texte aus Dashboard, Newsroom, Karten, Parteien, Regierungen, Wahlen, Quellen, Medien, Einstellungen, Dialogen, Fehlern und Hilfe in stabile, kontextreiche i18n-Schlüssel extrahieren.
+- Formatierung/Plurale, Datums-, Uhrzeit- und Zahlenschreibweisen, automatische Regionen-, Parteien- und Institutionennamen prüfen.
+- Lokalisierungspakete für sämtliche jeweils von Google unterstützten Zielsprachen **schrittweise** erzeugen, redaktionell freigeben und mobile RTL-/Schriftsatz-/Accessibility-Tests je Sprachfamilie durchführen.
+- Produktiven sicheren Cloud-Dienst deployen, Nutzer-Authentifizierung, Budget, Nutzungsrechte und Betreiber-Dokumentation freigeben.
+- Lizenzierte News-Übersetzung mit tatsächlichem Nutzer-Opt-in, Originalanzeige und sicherer Korrekturmöglichkeit separat realisieren.
+
+## Offizielle Dokumentation und Prüfbarkeit
+
+Google: https://docs.cloud.google.com/translate/docs/reference/rest/v3/SupportedLanguages
+
+Google: https://docs.cloud.google.com/translate/docs/samples/translate-v3-get-supported-languages
+
+Offline-Regressionen: `tests/test_translation.cjs` und `tests/test_google_translation.py`. Weitere Android-Paketprüfung: `tests/test_android_packaging.py`.
+
+**Nicht behaupten:** vollständige App-Übersetzung, alle Sprachen der Welt oder aktive Cloud-Integration. Diese drei Ziele sind mit dem vorliegenden Teilpaket noch nicht erreicht.

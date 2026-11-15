@@ -33,3 +33,43 @@ try:
 except RuntimeError as error:
     assert "not configured" in str(error)
 print("Google Cloud Translation gateway fail-closed authorization, inputs and offline tests passed.")
+
+
+from services.google_translation import (
+    parse_supported_languages, get_supported_languages, translate_owned_ui_bundle
+)
+
+catalog = parse_supported_languages({"languages": [
+    {"languageCode": "fr", "displayName": "French", "supportSource": True, "supportTarget": True},
+    {"languageCode": "yi", "displayName": "Yiddish", "supportSource": True, "supportTarget": False},
+    {"languageCode": "ar", "displayName": "Arabic", "supportSource": True, "supportTarget": True},
+]})
+assert [row["languageCode"] for row in catalog] == ["ar", "fr"]
+for response in [
+    {"languages": []},
+    {"languages": [{"languageCode": "../unsafe", "displayName": "bad", "supportTarget": True}]},
+    {"languages": [{"languageCode": "de", "displayName": "<a>" * 60, "supportTarget": True}]},
+    {"languages": [{"languageCode": "de", "displayName": "German", "supportTarget": True}] * 2},
+    {"other": []},
+]:
+    try:
+        parse_supported_languages(response)
+        raise AssertionError("Unsafe provider catalog accepted")
+    except RuntimeError:
+        pass
+try:
+    get_supported_languages("../fr")
+    raise AssertionError("Unsafe display language reached cloud auth")
+except TranslationDenied:
+    pass
+try:
+    translate_owned_ui_bundle({"news": "Nachrichten"}, "xx", catalog)
+    raise AssertionError("Unknown target accepted")
+except TranslationDenied:
+    pass
+try:
+    translate_owned_ui_bundle({"third_party_title": "title"}, "fr", [])
+    raise AssertionError("Unlisted target accepted")
+except TranslationDenied:
+    pass
+print("Google v3 supported target-language discovery and staging gates passed.")

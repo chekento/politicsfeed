@@ -44,6 +44,8 @@ jobs:
           node --check news-filter.js
           node --check live-news.js
           node --check live-news-ui.js
+          node --check snapshot-sync.js
+          node tests/test_snapshot_sync.cjs
           node tests/test_live_news.cjs
           node --check location.js
           node --check user-sources.js
@@ -102,7 +104,10 @@ jobs:
           node tests/test_translation.cjs
           PYTHONPATH=. python tests/test_google_translation.py
       - name: Government provenance registry validation
-        run: node tests/test_governments.cjs
+        run: |
+          node tests/test_governments.cjs
+          node scripts/government_source_plan.cjs --check
+          node tests/test_government_source_plan.cjs
       - name: Government dated official notice provenance and chronology
         run: node tests/test_government_events.cjs
       - name: Explicit news filtering regression tests
@@ -110,7 +115,9 @@ jobs:
       - name: User-declared adaptive dashboard settings validation
         run: node tests/test_setup.cjs
       - name: Worldwide party search integrity and no fabricated social accounts
-        run: node tests/test_parties.cjs
+        run: |
+          node tests/test_parties.cjs
+          node tests/test_party_authority_leads.cjs
       - name: Worldwide country and party evidence validation
         run: |
           python scripts/party_catalog.py validate

@@ -25,7 +25,7 @@ let governmentRegistry={entities:[],loaded:false,issues:[]};
 let governmentEvents={events:[],loaded:false,issues:[]};
 let electionRegistry={data:null,valid:false,issues:[]};
 const electionSelection={country:"ALL",state:"DE",constituency:"",search:"",vote:"second",compare:true,metric:"leader"};
-const state={view:"dashboard",country:"ALL",region:"DE",land:"",locationCity:"",locationMethod:"none",userSources:[],locale:"de",search:"",sourceType:"all",disabledSources:new Set(),watch:[],countryWatch:[],persist:false,worldSearch:"",partySearch:"",partyCountry:"ALL",partyFocus:null,priorityMode:"latest",
+const state={autoNewsRefresh:false,view:"dashboard",country:"ALL",region:"DE",land:"",locationCity:"",locationMethod:"none",userSources:[],locale:"de",search:"",sourceType:"all",disabledSources:new Set(),watch:[],countryWatch:[],persist:false,worldSearch:"",partySearch:"",partyCountry:"ALL",partyFocus:null,priorityMode:"latest",
  priorityTopics:[],priorityKeywords:[],priorityCountry:"ALL",
  priorityWeights:{freshness:4,breadth:2,official:1,topics:4,locality:2},
  priorityOpen:false,partySubtab:"catalog",youtubeShortcuts:window.PoliticsShortcuts?.defaults()||[],shortcutEditing:null,
@@ -41,6 +41,7 @@ try{
   const prior=JSON.parse(localStorage.getItem(storageKey)||"null");
   if(prior && prior.consent===true){
     state.persist=true;
+    if(location.hostname!=="appassets.androidplatform.net")state.autoNewsRefresh=prior.autoNewsRefresh===true;
     if(ISO.includes(prior.country)||prior.country==="ALL")state.country=prior.country;
     if(typeof prior.region==="string"&&/^[A-Z0-9_-]{2,30}$/.test(prior.region))state.region=prior.region;
     if(STATES.includes(prior.land))state.land=prior.land;
@@ -49,7 +50,7 @@ try{
       state.locationCity=saved.city;state.locationMethod=saved.method;
     }
     if(window.PoliticsUserSources)state.userSources=window.PoliticsUserSources.normalize(prior.userSources);
-    if(window.PoliticsTranslation)state.locale=window.PoliticsTranslation.normalizeLocale(prior.locale);
+    if(window.PoliticsTranslation)state.locale=window.PoliticsTranslation.canonicalCode(prior.locale)||"de";
     if(["all","official","media"].includes(prior.sourceType))state.sourceType=prior.sourceType;
     if(Array.isArray(prior.disabledSources))state.disabledSources=new Set(prior.disabledSources.filter(x=>typeof x==="string"));
     if(Array.isArray(prior.watch))state.watch=prior.watch.filter(x=>typeof x==="string").slice(0,30);
@@ -80,7 +81,7 @@ try{
     }
   }
 }catch{ /* corrupt preferences are ignored */ }
-function preferenceSnapshot(){return {consent:true,theme:state.theme||"dark",reduceMotion:Boolean(state.reduceMotion),country:state.country,region:state.region,land:state.land,sourceType:state.sourceType,disabledSources:[...state.disabledSources],watch:state.watch,countryWatch:state.countryWatch,priorityMode:state.priorityMode,priorityTopics:state.priorityTopics,priorityKeywords:state.priorityKeywords,priorityWeights:state.priorityWeights,priorityCountry:state.priorityCountry,youtubeShortcuts:state.youtubeShortcuts,newsDensity:state.newsDensity,setupComplete:state.setupComplete,newsFilters:{source:state.newsFeed,period:state.newsPeriod,topic:state.newsTopic,freshness:state.newsFreshness},location:{country:state.country,city:state.locationCity,method:state.locationMethod},userSources:state.userSources,locale:state.locale}}
+function preferenceSnapshot(){return {consent:true,theme:state.theme||"dark",reduceMotion:Boolean(state.reduceMotion),country:state.country,region:state.region,land:state.land,sourceType:state.sourceType,disabledSources:[...state.disabledSources],watch:state.watch,countryWatch:state.countryWatch,priorityMode:state.priorityMode,priorityTopics:state.priorityTopics,priorityKeywords:state.priorityKeywords,priorityWeights:state.priorityWeights,priorityCountry:state.priorityCountry,youtubeShortcuts:state.youtubeShortcuts,newsDensity:state.newsDensity,setupComplete:state.setupComplete,newsFilters:{source:state.newsFeed,period:state.newsPeriod,topic:state.newsTopic,freshness:state.newsFreshness},location:{country:state.country,city:state.locationCity,method:state.locationMethod},userSources:state.userSources,locale:state.locale,autoNewsRefresh:state.autoNewsRefresh}}
 function persist(){
   if(!state.persist)return;
   try{localStorage.setItem(storageKey,JSON.stringify(preferenceSnapshot()))}catch{}
@@ -93,6 +94,7 @@ function applyProfile(p){
  priorityMode:p.priorityMode,priorityTopics:p.priorityTopics,priorityKeywords:p.priorityKeywords,priorityWeights:p.priorityWeights,priorityCountry:p.priorityCountry,youtubeShortcuts:p.youtubeShortcuts,
  newsDensity:p.newsDensity,setupComplete:p.setupComplete,newsPeriod:p.newsFilters.period,newsFeed:p.newsFilters.source,newsTopic:p.newsFilters.topic,newsFreshness:p.newsFilters.freshness,
  locationCity:p.location.city,locationMethod:p.location.method,userSources:p.userSources,locale:p.locale,partyCountry:"ALL",governmentCountry:"ALL",search:"",land:"",setupDraft:null,setupStep:0,newsVisibleCount:null,persist:storageConsent});
+ state.autoNewsRefresh=false; // Imported profiles never authorize automated network requests.
  persist();render();
 }
 function confirmPreferenceImport(p){
@@ -243,6 +245,7 @@ function updateCivicHeader(){
     (code==="ALL"?"Globaler Fokus · KI-generierte Illustration":countryName(code)+" · globale KI-Illustration"):
     countryName(code)+" · "+(code==="DE"?"KI-generierte Architekturillustration":"Architekturillustration")+", keine amtliche Fotografie";
   document.documentElement.lang=window.PoliticsTranslation?.normalizeLocale(state.locale)||"de";
+  document.documentElement.dir=window.PoliticsTranslation?.direction(state.locale)||"ltr";
   const translations={dashboard:"dashboard",news:"news",world:"map",governments:"governments",settings:"settings",parties:"parties",sources:"sources",elections:"elections"};
   for(const [key,token] of Object.entries(translations)){
     const button=nav.querySelector('button[data-view="'+key+'"]');
@@ -468,6 +471,8 @@ function newsFilterControls(){
   section.append(layout);
   const bottom=E("div","news-filter-bottom");
   bottom.append(info("Der Zeitraum gilt für das Veröffentlichungsdatum relativ zur aktuellen Gerätezeit; Meldungen ohne gültiges Datum werden bei einem aktiven Zeitraum ausgeschlossen. Titelthemen sind nur wörtliche Schlüsselwortregeln, keine bestätigten Ereignisse. Alle Filter sind ausdrücklich manuell und jederzeit umkehrbar."));
+  if(location.hostname!=="appassets.androidplatform.net")
+    bottom.append(B("RSS-Datenstand prüfen",()=>refreshNewsSnapshot(),"btn outline"));
   bottom.append(B("Zusatzfilter zurücksetzen",()=>{
     state.newsPeriod="any";state.newsFeed="ALL";state.newsTopic="ALL";state.newsFreshness="all";state.newsVisibleCount=null;
     state.newsFiltersOpen=true;persist();render();
@@ -813,7 +818,8 @@ function governmentTimeline(){
 
 function newsroom(){
   const h=hero("GLOBAL NEWS INTELLIGENCE","Newsroom","Politische Schlagzeilen aus kuratierten, öffentlich angebotenen RSS-Feeds. Quellen und Abrufzeiten bleiben sichtbar. Keine Artikelvolltexte, keine synthetischen Nachrichten und keine vermeintlichen Live-Wahlergebnisse.");
-  const actions=E("div","hero-actions");append(actions,B("Mein Dashboard einrichten",()=>changeView("dashboard"),"btn primary"),B("Wahl-Nachrichtenradar",()=>changeView("elections"),"btn outline"),B("Länderkarte",()=>changeView("world"),"btn outline"),B("Quellenstatus",()=>changeView("sources"),"btn outline"));h.append(actions);view.append(h,topStats(),filters());
+  const actions=E("div","hero-actions");append(actions,B("Mein Dashboard einrichten",()=>changeView("dashboard"),"btn primary"),B("Wahl-Nachrichtenradar",()=>changeView("elections"),"btn outline"),B("Länderkarte",()=>changeView("world"),"btn outline"),B("Quellenstatus",()=>changeView("sources"),"btn outline"));
+  h.append(actions);view.append(h,topStats(),filters());
   if(window.PoliticsLiveResearch){const live=E("details","live-research");view.querySelector('.news-filter-panel').append(live);window.PoliticsLiveResearch.mount(live,{E,B,A,info,time,countries:ISO,countryName})}
   view.append(countryBrief(),prioritizedTopicOverview(),politicalSignalBoard());
   view.append(headline("Nachrichtenstatistik","Unabhängig von der Prioritätensortierung · nur belegte RSS-Metadaten"));
@@ -1322,12 +1328,91 @@ function sources(){
   view.append(sourceToolbox());
   view.append(createResearch("site:bundestag.de Politik Parlament Pressemitteilung"));
 }
+const RSS_AUTO_INTERVAL_MS = 30 * 60 * 1000;
+let rssRefreshBusy=false, rssLastAttempt=0, rssRefreshMessage="";
+
+function showRssStatus() {
+  if(rssRefreshBusy){sync.textContent="RSS-Datenstand wird geprüft …";return}
+  const fresh=news.last_success_at?Date.parse(news.last_success_at):NaN;
+  const age=Date.now()-fresh;
+  if(!Number.isFinite(fresh))sync.textContent="RSS-Snapshot: kein bestätigter Abruf";
+  else if(age>=0&&age<90*60*1000)sync.textContent="RSS-Snapshot · "+time(news.last_success_at);
+  else sync.textContent="RSS-Daten älter · "+time(news.last_success_at);
+  // "Aktuell" refers to the collection timestamp, NEVER to factual truth.
+  sync.title="Veröffentlichte RSS-Titelmetadaten; keine verifizierte Live-Berichterstattung. "+rssRefreshMessage;
+}
+
+async function refreshNewsSnapshot({automatic=false}={}) {
+  if(location.hostname==="appassets.androidplatform.net"||!window.PoliticsSnapshotSync||rssRefreshBusy)return;
+  if(automatic) {
+    if(!state.autoNewsRefresh||document.hidden||navigator.onLine===false)return;
+    if(document.activeElement?.matches("input,select,textarea,[contenteditable]"))return;
+    if(rssLastAttempt&&Date.now()-rssLastAttempt<RSS_AUTO_INTERVAL_MS)return;
+  }
+  rssRefreshBusy=true;rssLastAttempt=Date.now();showRssStatus();
+  try{
+    const result=await window.PoliticsSnapshotSync.refresh({fetcher:fetch,prior:news});
+    if(result.status==="updated"){
+      news=result.snapshot;
+      rssRefreshMessage="Neuer geprüfter Daten-Snapshot übernommen.";
+      showRssStatus();
+      // Do not tear away the article list while somebody is reading far down.
+      if(!automatic||state.view!=="news"||window.scrollY<250)render();
+    }else{
+      rssRefreshMessage="Quellenstand unverändert; bisheriger Snapshot bleibt sichtbar.";
+      showRssStatus();
+    }
+  }catch(error){
+    rssRefreshMessage="Abgleich fehlgeschlagen; bisherige Nachrichten bleiben verfügbar.";
+    showRssStatus();
+    console.warn("PoliticsFeed RSS refresh blocked:",error?.message||"Ungültiger Snapshot");
+  }finally{
+    rssRefreshBusy=false;
+    showRssStatus();
+  }
+}
+
+function newsSyncSettings(){
+  const section=E("section","panel rss-sync-settings");
+  section.append(headline("Web · Aktualität der RSS-Nachrichten"),
+    info("Die App prüft die gleichnamige JSON-Datei auf diesem Web-Host. Keine beliebigen Nachrichtenseiten oder Google-API-Aufrufe. Neue Daten stehen nur bereit, wenn der Betreiber seinen Snapshot tatsächlich aktualisiert hat."));
+  section.append(B("Jetzt RSS-Datenstand prüfen",()=>refreshNewsSnapshot(),"btn outline"));
+  const control=E("label","switch"),check=E("input");
+  check.type="checkbox";check.checked=state.autoNewsRefresh;
+  check.setAttribute("aria-label","RSS-Aktualisierung bei geöffneter Web-App aktivieren");
+  check.addEventListener("change",()=>{
+    state.autoNewsRefresh=check.checked;persist();
+    if(state.autoNewsRefresh)refreshNewsSnapshot({automatic:true});
+    render();
+  });
+  control.append(check,E("span","","Freiwillig: bei sichtbarer App frühestens alle 30 Minuten prüfen"));
+  section.append(control);
+  section.append(info(state.persist
+    ?"Bei bestehender Speichereinwilligung gilt die Wahl auch bei späteren Starts. Abschaltbar und durch Zurücksetzen löschbar."
+    :"Ohne zusätzliche lokale Speichereinwilligung gilt die Auswahl nur in dieser Sitzung."));
+  section.append(info("Der Betreiber dieses Hosts erhält bei einem Abruf deine IP-Adresse. Standort, Suchbegriffe und ausgewählte Parteien werden nicht übermittelt. Neue Ergebnisse sind Quellenmetadaten, kein Faktencheck und kein Live-Wahlticker."));
+  if(rssRefreshMessage)section.append(info(rssRefreshMessage));
+  return section;
+}
+
 function settings(){
   if(location.hostname==="appassets.androidplatform.net"){
-    const p=E("section","panel android-sync");p.append(headline("Android · Nachrichten-Abgleich"),info("Gemeinsames Nachrichtenformat mit Web. Einmaliger Abgleich nach Freigabe; kein Hintergrundabruf."));
-    for(const [path,label] of [["snapshot-sync","Online-Snapshot abgleichen"],["snapshot-import","Snapshot-Datei importieren"]]){const a=E("a","btn outline",label);a.href=path;p.append(a)}view.append(p);
+    const p=E("section","panel android-sync");
+    p.append(headline("Android · Nachrichten-Abgleich"),
+      info("Aktuelle RSS-Metadaten ohne neues APK. Der manuelle HTTPS-Abruf verlangt vor jedem Zugriff eine Bestätigung. Ein optionaler automatischer Abgleich läuft nur bei geöffneter App, nach deiner ausdrücklichen Zustimmung und frühestens alle 30 Minuten. Ohne konfigurierten Endpunkt bleibt die Funktion offline."));
+    for(const [path,label] of [
+      ["snapshot-sync","Jetzt online abgleichen"],
+      ["snapshot-auto","Automatischen Abgleich aktivieren / einstellen"],
+      ["snapshot-opt-out","Automatischen Abgleich deaktivieren"],
+      ["snapshot-import","Snapshot-Datei importieren"]
+    ]){
+      const a=E("a","btn outline",label);a.href=path;p.append(a);
+    }
+    p.append(info("Quellenprüfung und tatsächlicher Abruf sind nicht mit einer verifizierten politischen Aussage gleichzusetzen. Bei Abbruch, Fehler oder älteren Daten bleibt der letzte gültige Snapshot erhalten."));
+    view.append(p);
   }
   view.append(hero("PRIVACY BY DESIGN","Einstellungen / Personalisierung","Kein Konto, keine Werbetracker, keine Remote-Schriftarten, keine KI-Stimmenanalyse und keine politische Nutzerbewertung. Es werden nur lokale Einstellungen für den freiwilligen Fokus angeboten."));
+  if(location.hostname!=="appassets.androidplatform.net")view.append(newsSyncSettings());
   view.append(profileTransfer(),locationPanel());
   const layout=E("div","split"),left=E("div","panel"),right=E("div","panel");
   append(left,E("h3","","Lokale Speicherung"),info("Ohne Einwilligung bleiben Filter, YouTube-Suchshortcuts, bevorzugte Themen, Prioritätsgewichte und selbst eingetragene Schlagwörter nur im Arbeitsspeicher dieser Browsersitzung. Erst nach ausdrücklicher Zustimmung speichert der Browser sie lokal. Die App übermittelt daraus kein politisches Nutzerprofil an einen Server."));
@@ -1336,19 +1421,30 @@ function settings(){
   left.append(B("News-Prioritäten einstellen",()=>{state.priorityOpen=true;changeView("news")},"btn outline"));
   left.append(B("Meine YouTube-Shortcuts",()=>{state.partySubtab="shortcuts";changeView("parties")},"btn outline"));
   left.append(B("Persönliche Quellenwerkzeuge",()=>{state.sourceToolsOpen=true;changeView("sources")},"btn outline"));
-  left.append(E("div","divider"));left.append(B("Alle lokalen Einstellungen löschen",()=>{window.PoliticsLiveResearch?.clear();try{localStorage.removeItem(storageKey)}catch{}state.persist=false;state.partyCountry="ALL";state.governmentCountry="ALL";state.partySearch="";state.worldSearch="";state.theme="dark";state.reduceMotion=false;window.PoliticsDesign?.applyTheme();state.disabledSources.clear();state.watch=[];state.countryWatch=[];state.country="ALL";state.search="";state.region="DE";state.land="";state.locationCity="";state.locationMethod="none";state.userSources=[];state.locale="de";state.sourceType="all";state.priorityMode="latest";state.priorityTopics=[];state.priorityKeywords=[];state.priorityCountry="ALL";state.priorityWeights={...window.PoliticsRanking.BASE};state.priorityOpen=false;state.youtubeShortcuts=window.PoliticsShortcuts.defaults();state.partySubtab="catalog";state.shortcutEditing=null;state.newsDensity="research";state.newsVisibleCount=null;state.newsPeriod="any";state.newsFeed="ALL";state.newsTopic="ALL";state.newsFreshness="all";state.newsFiltersOpen=false;state.setupComplete=false;state.setupDraft=null;state.setupStep=0;render()},"btn warn"));
+  left.append(E("div","divider"));left.append(B("Alle lokalen Einstellungen löschen",()=>{window.PoliticsLiveResearch?.clear();try{localStorage.removeItem(storageKey)}catch{}state.persist=false;state.partyCountry="ALL";state.governmentCountry="ALL";state.partySearch="";state.worldSearch="";state.theme="dark";state.reduceMotion=false;window.PoliticsDesign?.applyTheme();state.disabledSources.clear();state.watch=[];state.countryWatch=[];state.country="ALL";state.search="";state.region="DE";state.land="";state.locationCity="";state.locationMethod="none";state.userSources=[];state.locale="de";state.sourceType="all";state.priorityMode="latest";state.priorityTopics=[];state.priorityKeywords=[];state.priorityCountry="ALL";state.priorityWeights={...window.PoliticsRanking.BASE};state.priorityOpen=false;state.youtubeShortcuts=window.PoliticsShortcuts.defaults();state.partySubtab="catalog";state.shortcutEditing=null;state.newsDensity="research";state.newsVisibleCount=null;state.newsPeriod="any";state.newsFeed="ALL";state.newsTopic="ALL";state.newsFreshness="all";state.newsFiltersOpen=false;state.setupComplete=false;state.setupDraft=null;state.setupStep=0;state.autoNewsRefresh=false;if(location.hostname==="appassets.androidplatform.net")location.assign("snapshot-opt-out");render()},"btn warn"));
   append(right,E("h3","","Rechts- und Transparenzstatus"),info("v0.1.0-alpha ist ein Entwicklungsstand, keine rechtsverbindliche Zertifizierung. Vor öffentlichem Betrieb sind vollständiges Impressum, konkrete Datenschutzhinweise und die Rechteprüfung aller Quellen erforderlich."));
   const tags=E("div","pill-row");append(tags,badge("Keine KI-generierten News"),badge("Kein Tracking"),badge("Launch-Gate offen","warn"));right.append(tags);
   append(layout,left,right);view.append(layout);
   const language=E("section","language-panel panel");
   append(language,E("span","eyebrow","SPRACHE · FREIWILLIG"),
     E("h2","","Sprache und Übersetzung"),
-    info("Die Navigation unterstützt derzeit Deutsch, Englisch, Französisch und Spanisch mit einer lokal eingebauten Wortliste. Tiefere Oberflächentexte bleiben vorerst teilweise deutsch. Weitere Sprachen sollen später über eine abgesicherte serverseitige Google Cloud Translation-Anbindung möglich werden."));
+    info("Derzeit sind vier geprüfte Navigationssprachen eingebaut. Weitere Sprachen erscheinen nur nach serverseitiger Google-Übersetzung, redaktioneller Prüfung und Installation eines lokalen Sprachpakets. Die übrigen App-Texte sind noch nicht vollständig lokalisiert."));
   const select=E("select","field");select.setAttribute("aria-label","Sprache der App wählen");
-  for(const [code,name] of [["de","Deutsch"],["en","English"],["fr","Français"],["es","Español"]])select.append(new Option(name,code));
+  for(const {code,name} of window.PoliticsTranslation.localeOptions())select.append(new Option(name,code));
   select.value=state.locale;
-  select.addEventListener("change",()=>{state.locale=window.PoliticsTranslation.normalizeLocale(select.value);persist();render()});
-  language.append(select);
+  const localeError=E("p","note");localeError.setAttribute("role","status");
+  select.addEventListener("change",async()=>{
+    select.disabled=true;
+    const next=select.value;
+    const ok=await window.PoliticsTranslation.loadLocale(next,fetch);
+    if(!ok){
+      localeError.textContent="Dieses Sprachpaket ist momentan nicht verfügbar. Die bisherige Sprache bleibt aktiv.";
+      select.value=state.locale;select.disabled=false;return;
+    }
+    state.locale=window.PoliticsTranslation.normalizeLocale(next);
+    persist();render();
+  });
+  language.append(select,localeError);
   language.append(info("Maschinelle Übersetzung: derzeit NICHT aktiviert. Es wird kein API-Schlüssel im Browser hinterlegt und kein Artikeltext versendet. Später: serverseitige Authentifizierung, Nutzerfreigabe, Kostenkontrolle und Quellenrechte vor jeder übersetzten Veröffentlichung."));
   language.append(A("Google Cloud Translation – unterstützte Sprachen prüfen ↗","https://cloud.google.com/translate/docs/languages"));
   view.append(language);
@@ -1376,14 +1472,14 @@ async function boot(){
   try{
     const responses=await Promise.all([fetch("config/sources.json",{cache:"no-store"}),fetch("data/news.json",{cache:"no-store"})]);
     if(responses.some(r=>!r.ok))throw new Error("Snapshot oder Quellenliste konnte nicht geladen werden");
-    catalog=await responses[0].json();
-    news=await responses[1].json();
-    if(!Array.isArray(catalog.sources)||!Array.isArray(news.articles)||!Array.isArray(news.sources))throw new Error("Ungültiges Datenformat");
+    const nextCatalog=await responses[0].json();
+    const nextNews=await responses[1].json();
+    if(!Array.isArray(nextCatalog.sources)||!window.PoliticsSnapshotSync)throw Error("Ungültiger Quellkatalog");
+    // Same schema-3 contract for Web boot and future in-place updates.
+    window.PoliticsSnapshotSync.validate(nextNews,{allowStale:true});
+    catalog=nextCatalog;news=nextNews;
     if(state.newsFeed!=="ALL"&&!catalog.sources.some(s=>s.enabled&&s.id===state.newsFeed))state.newsFeed="ALL";
-    const date=new Date(news.last_success_at||0),age=Date.now()-date.getTime();
-    if(news.last_success_at && age>=0 && age<1000*60*90)sync.textContent="Feed-Snapshot · "+time(news.last_success_at);
-    else if(news.last_success_at)sync.textContent="Datenstand veraltet · "+time(news.last_success_at);
-    else sync.textContent="Noch kein Feed-Abruf";
+    showRssStatus();
   }catch(err){
     console.warn("PoliticsFeed data load:",err);
     sync.textContent="Daten nicht geladen";
@@ -1438,9 +1534,21 @@ async function boot(){
   }catch(err){governmentEvents={events:[],loaded:false,issues:["Government notices could not be loaded"]};console.warn("PoliticsFeed government notices:",err)}
   try{const r=await fetch("config/regions.json");if(r.ok){regionRegistry=window.PoliticsRegions.load(await r.json());REGIONS.splice(0,REGIONS.length,...regionRegistry.nodes.map(n=>[n.feed_region,n.name,n.level]));if(state.region!=="DE"&&!regionRegistry.nodes.some(n=>n.country===state.country&&n.feed_region===state.region))state.region="DE"}}catch(err){console.warn("Region registry unavailable",err)}
   try{const r=await fetch("data/elections/btw2025.json");if(!r.ok)throw Error("Election data missing");electionRegistry=window.PoliticsElections.load(await r.json());if(!electionRegistry.valid)console.warn("Election data invalid",electionRegistry.issues)}catch(err){console.warn("Election results unavailable",err)}
+  if(window.PoliticsTranslation){
+    await window.PoliticsTranslation.loadManifest(fetch);
+    if(!(await window.PoliticsTranslation.loadLocale(state.locale,fetch)))state.locale="de";
+    state.locale=window.PoliticsTranslation.normalizeLocale(state.locale);
+  }
   const hash=location.hash.replace("#","");
   if(["dashboard","news","world","germany","elections","parties","governments","chronicle","sources","settings"].includes(hash))state.view=hash;
   changeView(state.view);
+  if(location.hostname!=="appassets.androidplatform.net"){
+    document.addEventListener("visibilitychange",()=>{
+      if(!document.hidden)refreshNewsSnapshot({automatic:true});
+    });
+    window.setInterval(()=>refreshNewsSnapshot({automatic:true}),5*60*1000);
+    if(state.autoNewsRefresh)refreshNewsSnapshot({automatic:true});
+  }
 }
 boot();
 
