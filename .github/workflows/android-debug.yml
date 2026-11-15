@@ -2,6 +2,12 @@ name: PoliticsFeed · Android debug APK
 
 on:
   workflow_dispatch:
+    inputs:
+      publish_release:
+        description: "Explicitly publish the versioned, signed APK prerelease"
+        type: boolean
+        required: true
+        default: false
   pull_request:
     branches: [main]
     paths:
@@ -158,6 +164,9 @@ jobs:
           echo "PoliticsFeed 0.1.25-alpha · Offline WebView mit verpacktem RSS-Snapshot. Freiwillige Live-Recherche via GDELT; kein Live-Wahlticker." >> "$GITHUB_STEP_SUMMARY"
           cat dist/SHA256SUMS.txt >> "$GITHUB_STEP_SUMMARY"
       - name: Upload actual debug APK artifact
+        # CI still assembles/verifies the APK; only an intentional release
+        # consumes artifact storage or triggers publication.
+        if: github.event_name == 'workflow_dispatch' && inputs.publish_release == true
         uses: actions/upload-artifact@v4
         with:
           name: PoliticsFeed-0.1.25-alpha-Android-APK
@@ -171,7 +180,7 @@ jobs:
           retention-days: 30
 
   prerelease:
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    if: github.event_name == 'workflow_dispatch' && inputs.publish_release == true && github.ref == 'refs/heads/main'
     needs: build
     runs-on: ubuntu-24.04
     permissions:
