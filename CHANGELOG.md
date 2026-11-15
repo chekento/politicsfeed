@@ -1,3 +1,12 @@
+# 0.1.26-alpha · Kandidat 2026-11-15 · noch NICHT als APK veröffentlicht
+
+- Verifizierte integrative Web-/Android-CI von PR #48; `main` enthält sichere Google-v3-Zielsprachenerkennung, geprüfte Offline-Navigationspakete und RTL-Grundlage, noch **keine** vollständige UI-Übersetzung und kein Google-Produktivdeployment.
+- Länder- und Newsdaten: `schema:3`-RSS-Import auf Android inklusive GLOBAL-Belegen, Ablehnung ungültiger/älterer Snapshots, manueller Web-Abgleich und freiwilliger zeitbegrenzter Vordergrund-HTTPS-Check.
+- Internationale Evidenz: 22 neue amtliche Regierungssystem-Quellenlinks (64/195 insgesamt), 195-Länder-Reviewplan und sechs neue Parteibehörden-Registereinstiege (21 Links / 20 Länder); keine vollständigen Kabinette oder als aktiv verifizierten Parteistatus erfunden.
+- GDELT OR-Länderfilter und SVG-Kartenbegrenzung korrigiert. Mobile/Desktop-Browserprüfungen inklusive Kontrast, Quellen-, Wahldaten-, RTL- und Sync-Funktionen bestanden.
+- Release- und Screenshot-Galerie-Publikation nur durch bewussten manuellen Workflow; unveröffentlichtes 0.1.26 wird **nicht** als Download verlinkt. GitHub Actions Artefaktspeicher bleibt begrenzt; Routine-Rechercheupload deaktiviert.
+- Vor Freigabe noch offen: APK-Asset-/Signaturprüfung, private GitHub-Berechtigung beim Download, Realgeräteabnahme und produktiver HTTPS-Endpunkt. `0.1.25-alpha` bleibt die letzte veröffentlichte private Alpha.
+
 # 0.1.25-alpha · 2026-11-14 · released and verified
 
 - Add explicit GDELT live query in the newsroom with country-text context and 24h/7d/30d scope. No request on navigation, typing or country changes.

@@ -1,3 +1,9 @@
+# PoliticsFeed · zuletzt veröffentlichte 0.1.25; integrierter 0.1.26-Kandidat
+
+**Unverändert:** 0.1.25 ist die letzte veröffentlichte und separat hash-verifizierte APK. `0.1.26-alpha` wird erst nach tatsächlichem APK-Release als veröffentlicht bezeichnet. Im `main`-Code wurden inzwischen die Quellen für 64/195 nationale Regierungssysteme (+22), 21 Wahlbehörden-/Parteien-Registerlinks für 20 Länder, die 195-Slot-Nachweisplanung, optionale RSS-Aktualisierung und Google-UI-Sprachpaketvorbereitung integriert. Das sind Behörden-Einstiegspunkte, **keine** vollständigen Regierungen/amtierenden Personen oder 195 vollständigen Parteienregister. [Quellenaudit](GOVERNMENT-AUDIT-2026-11-15.md) · [Integration #48](https://github.com/chekento/politicsfeed/pull/48).
+
+Die untenstehenden **49,4 %** sind weiterhin die bisherige gewichtete Produktplanung auf Basis 0.1.25, keine neu gemessene Gesamtfertigstellung.
+
 # PoliticsFeed · Stand 0.1.25
 
 **0.1.25 veröffentlicht und verifiziert.** [Auslieferungsnachweis](releases/v0.1.25-alpha.md) · [Live-Recherche](LIVE-SEARCH.md) · [Offene Aufgaben](STATUS.md).

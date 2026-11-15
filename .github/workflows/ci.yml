@@ -96,7 +96,9 @@ jobs:
       - name: Explainable chronological, general and personal priority sorting
         run: node tests/test_ranking.cjs
       - name: Android offline asset packaging and manifest safety
-        run: python3 tests/test_android_packaging.py
+        run: |
+          python3 tests/test_android_packaging.py
+          python3 tests/test_release_workflow_guard.py
       - name: Consent-based location, user-provided sources, language and copyright tests
         run: |
           node tests/test_location.cjs
