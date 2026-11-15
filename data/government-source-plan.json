@@ -2,8 +2,8 @@
   "schema": 1,
   "source_date": "2026-11-15",
   "country_scope": 195,
-  "countries_with_primary_institutional_link": 57,
-  "countries_needing_link": 138,
+  "countries_with_primary_institutional_link": 64,
+  "countries_needing_link": 131,
   "policy": "A linked official institution is not a verified current cabinet, party list, completed rights audit or 195-country political dataset. Unknown country coverage is not zero political activity.",
   "plans": [
     {
@@ -24,17 +24,14 @@
     {
       "country_iso2": "AE",
       "country_name_for_discovery": "United Arab Emirates",
-      "institutional_link_status": "needs_primary_source",
-      "verified_institutional_source_id": null,
-      "official_source_url": null,
-      "official_link_checked_on": null,
+      "institutional_link_status": "source_linked",
+      "verified_institutional_source_id": "gov-ae-institution-overview",
+      "official_source_url": "https://uaecabinet.ae/en/cabinet-members",
+      "official_link_checked_on": "2026-11-15",
       "cabinet_people_status": "not_imported_or_verified",
       "party_registry_status": "independent_country_level_review_required",
       "source_reuse_rights": "not_cleared",
-      "research_queries": [
-        "\"United Arab Emirates\" national government cabinet official members",
-        "\"United Arab Emirates\" ministry of government official site"
-      ]
+      "research_queries": []
     },
     {
       "country_iso2": "AF",
@@ -1185,17 +1182,14 @@
     {
       "country_iso2": "JO",
       "country_name_for_discovery": "Jordan",
-      "institutional_link_status": "needs_primary_source",
-      "verified_institutional_source_id": null,
-      "official_source_url": null,
-      "official_link_checked_on": null,
+      "institutional_link_status": "source_linked",
+      "verified_institutional_source_id": "gov-jo-institution-overview",
+      "official_source_url": "https://pm.gov.jo/AR/CustomPages/GovChanges?GovSerial=1",
+      "official_link_checked_on": "2026-11-15",
       "cabinet_people_status": "not_imported_or_verified",
       "party_registry_status": "independent_country_level_review_required",
       "source_reuse_rights": "not_cleared",
-      "research_queries": [
-        "\"Jordan\" national government cabinet official members",
-        "\"Jordan\" ministry of government official site"
-      ]
+      "research_queries": []
     },
     {
       "country_iso2": "JP",
@@ -1326,17 +1320,14 @@
     {
       "country_iso2": "KW",
       "country_name_for_discovery": "Kuwait",
-      "institutional_link_status": "needs_primary_source",
-      "verified_institutional_source_id": null,
-      "official_source_url": null,
-      "official_link_checked_on": null,
+      "institutional_link_status": "source_linked",
+      "verified_institutional_source_id": "gov-kw-institution-overview",
+      "official_source_url": "https://www.e.gov.kw/sites/kgoenglish/Pages/OtherTopics/Ministers.aspx",
+      "official_link_checked_on": "2026-11-15",
       "cabinet_people_status": "not_imported_or_verified",
       "party_registry_status": "independent_country_level_review_required",
       "source_reuse_rights": "not_cleared",
-      "research_queries": [
-        "\"Kuwait\" national government cabinet official members",
-        "\"Kuwait\" ministry of government official site"
-      ]
+      "research_queries": []
     },
     {
       "country_iso2": "KZ",
@@ -1371,17 +1362,14 @@
     {
       "country_iso2": "LB",
       "country_name_for_discovery": "Lebanon",
-      "institutional_link_status": "needs_primary_source",
-      "verified_institutional_source_id": null,
-      "official_source_url": null,
-      "official_link_checked_on": null,
+      "institutional_link_status": "source_linked",
+      "verified_institutional_source_id": "gov-lb-institution-overview",
+      "official_source_url": "https://www.pcm.gov.lb/arabic/subpg.aspx?pageid=13587",
+      "official_link_checked_on": "2026-11-15",
       "cabinet_people_status": "not_imported_or_verified",
       "party_registry_status": "independent_country_level_review_required",
       "source_reuse_rights": "not_cleared",
-      "research_queries": [
-        "\"Lebanon\" national government cabinet official members",
-        "\"Lebanon\" ministry of government official site"
-      ]
+      "research_queries": []
     },
     {
       "country_iso2": "LC",
@@ -1893,17 +1881,14 @@
     {
       "country_iso2": "OM",
       "country_name_for_discovery": "Oman",
-      "institutional_link_status": "needs_primary_source",
-      "verified_institutional_source_id": null,
-      "official_source_url": null,
-      "official_link_checked_on": null,
+      "institutional_link_status": "source_linked",
+      "verified_institutional_source_id": "gov-om-institution-overview",
+      "official_source_url": "https://www.fm.gov.om/en/about-oman/government/council-of-ministers/",
+      "official_link_checked_on": "2026-11-15",
       "cabinet_people_status": "not_imported_or_verified",
       "party_registry_status": "independent_country_level_review_required",
       "source_reuse_rights": "not_cleared",
-      "research_queries": [
-        "\"Oman\" national government cabinet official members",
-        "\"Oman\" ministry of government official site"
-      ]
+      "research_queries": []
     },
     {
       "country_iso2": "PA",
@@ -2040,17 +2025,14 @@
     {
       "country_iso2": "QA",
       "country_name_for_discovery": "Qatar",
-      "institutional_link_status": "needs_primary_source",
-      "verified_institutional_source_id": null,
-      "official_source_url": null,
-      "official_link_checked_on": null,
+      "institutional_link_status": "source_linked",
+      "verified_institutional_source_id": "gov-qa-institution-overview",
+      "official_source_url": "https://www.gco.gov.qa/en/state-of-qatar/state-institutions/council-of-ministers/members-of-the-cabinet/",
+      "official_link_checked_on": "2026-11-15",
       "cabinet_people_status": "not_imported_or_verified",
       "party_registry_status": "independent_country_level_review_required",
       "source_reuse_rights": "not_cleared",
-      "research_queries": [
-        "\"Qatar\" national government cabinet official members",
-        "\"Qatar\" ministry of government official site"
-      ]
+      "research_queries": []
     },
     {
       "country_iso2": "RO",
@@ -2115,17 +2097,14 @@
     {
       "country_iso2": "SA",
       "country_name_for_discovery": "Saudi Arabia",
-      "institutional_link_status": "needs_primary_source",
-      "verified_institutional_source_id": null,
-      "official_source_url": null,
-      "official_link_checked_on": null,
+      "institutional_link_status": "source_linked",
+      "verified_institutional_source_id": "gov-sa-institution-overview",
+      "official_source_url": "https://my.gov.sa/en/content/govmechanism",
+      "official_link_checked_on": "2026-11-15",
       "cabinet_people_status": "not_imported_or_verified",
       "party_registry_status": "independent_country_level_review_required",
       "source_reuse_rights": "not_cleared",
-      "research_queries": [
-        "\"Saudi Arabia\" national government cabinet official members",
-        "\"Saudi Arabia\" ministry of government official site"
-      ]
+      "research_queries": []
     },
     {
       "country_iso2": "SB",
