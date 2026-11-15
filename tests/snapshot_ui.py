@@ -47,6 +47,7 @@ try:
                               body=json.dumps(current["body"],ensure_ascii=False))
             page.route("**/data/news.json",intercept)
             page.goto("http://127.0.0.1:8775/#news",wait_until="networkidle")
+            page.locator(".news-filter-summary").click()
             page.get_by_role("button",name="RSS-Datenstand prüfen").wait_for()
             assert page.evaluate("news.schema")==3
             assert page.evaluate("state.country")=="ALL"
