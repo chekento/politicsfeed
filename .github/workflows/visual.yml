@@ -10,6 +10,7 @@ on:
       - "snapshot-sync.js"
       - "tests/test_snapshot_sync.cjs"
       - "tests/live_search_ui.py"
+      - "tests/snapshot_ui.py"
       - "charts.js"
       - "parties.js"
       - "media.js"
@@ -57,6 +58,7 @@ on:
       - "snapshot-sync.js"
       - "tests/test_snapshot_sync.cjs"
       - "tests/live_search_ui.py"
+      - "tests/snapshot_ui.py"
       - "charts.js"
       - "parties.js"
       - "media.js"
@@ -137,6 +139,9 @@ jobs:
       - name: Combined newsroom search on phone and desktop
         if: always()
         run: python tests/search_ui.py
+      - name: Same-origin RSS refresh, retention and opt-in at phone/desktop widths
+        if: always()
+        run: python tests/snapshot_ui.py
       - name: Light-mode contrast and system theme behavior
         run: python tests/theme_ui.py
       - name: Upload focused dashboard and newsroom captures
