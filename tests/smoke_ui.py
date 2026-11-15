@@ -238,9 +238,13 @@ try:
             page.screenshot(animations="disabled",path=str(OUT/(device+"-sources.png")),full_page=True)
             go("settings")
             assert page.locator(".language-panel").count()==1
-            page.locator('select[aria-label="Sprache der App wählen"]').select_option("en")
+            page.locator('.language-panel select').select_option("en")
+            page.wait_for_function("document.documentElement.lang === 'en'")
             assert page.locator("#global-search-label").inner_text().startswith("Politics")
-            page.locator('select[aria-label="Sprache der App wählen"]').select_option("de")
+            assert page.locator('.language-panel select').get_attribute('aria-label') == "Choose app language"
+            page.locator('.language-panel select').select_option("de")
+            page.wait_for_function("document.documentElement.lang === 'de'")
+            assert page.locator('.language-panel select').get_attribute('aria-label') == "Sprache der App wählen"
             page.locator('select[aria-label="Standort-Land manuell auswählen"]').select_option("US")
             page.locator('input[aria-label="Ort oder Stadt manuell eingeben"]').fill("  New York  ")
             page.get_by_role("button",name="Region übernehmen").click()
@@ -292,6 +296,7 @@ try:
 finally:
     process.terminate()
     process.wait(timeout=5)
+
 
 
 
