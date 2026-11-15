@@ -44,6 +44,8 @@ jobs:
           node --check news-filter.js
           node --check live-news.js
           node --check live-news-ui.js
+          node --check snapshot-sync.js
+          node tests/test_snapshot_sync.cjs
           node tests/test_live_news.cjs
           node --check location.js
           node --check user-sources.js
