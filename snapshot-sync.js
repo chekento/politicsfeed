@@ -13,13 +13,14 @@
     if(typeof value!=="string"||!(/^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d(?:\.\d+)?Z$/.test(value)))return null;
     const d=Date.parse(value);return Number.isFinite(d)?d:null;
   }
-  function validate(data){
-    if(!plainObject(data)||![1,3].includes(data.schema)||!["ok","partial"].includes(data.status)||
+  function validate(data,{allowStale=false}={}){
+    if(!plainObject(data)||![1,3].includes(data.schema)||
+       !["ok","partial",...(allowStale?["stale"]:[])].includes(data.status)||
        !Array.isArray(data.sources)||data.sources.length<1||data.sources.length>1000||
        !Array.isArray(data.articles)||data.articles.length>10000||
        !Array.isArray(data.errors)||stamp(data.checked_at)===null)
       throw Error("Ungültiger Nachrichten-Datensatz");
-    if(data.schema===3&&stamp(data.last_success_at)===null)
+    if(data.schema===3&&data.status!=="stale"&&stamp(data.last_success_at)===null)
       throw Error("Kein erfolgreicher Nachrichten-Abruf belegt");
     const sourceIds=new Set(),articleIds=new Set();
     let healthy=0;
@@ -32,7 +33,8 @@
         throw Error("Ungültige Quellenzeit");
       sourceIds.add(source.id);
     }
-    if(!healthy)throw Error("Kein erfolgreicher RSS-Quellenabruf");
+    if(!healthy&&!(allowStale&&data.status==="stale"))
+      throw Error("Kein erfolgreicher RSS-Quellenabruf");
     for(const article of data.articles){
       if(!plainObject(article)||typeof article.id!=="string"||!article.id||article.id.length>120||
          articleIds.has(article.id)||!sourceIds.has(article.source_id)||
