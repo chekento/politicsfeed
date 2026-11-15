@@ -1324,8 +1324,19 @@ function sources(){
 }
 function settings(){
   if(location.hostname==="appassets.androidplatform.net"){
-    const p=E("section","panel android-sync");p.append(headline("Android · Nachrichten-Abgleich"),info("Gemeinsames Nachrichtenformat mit Web. Einmaliger Abgleich nach Freigabe; kein Hintergrundabruf."));
-    for(const [path,label] of [["snapshot-sync","Online-Snapshot abgleichen"],["snapshot-import","Snapshot-Datei importieren"]]){const a=E("a","btn outline",label);a.href=path;p.append(a)}view.append(p);
+    const p=E("section","panel android-sync");
+    p.append(headline("Android · Nachrichten-Abgleich"),
+      info("Aktuelle RSS-Metadaten ohne neues APK. Der manuelle HTTPS-Abruf verlangt vor jedem Zugriff eine Bestätigung. Ein optionaler automatischer Abgleich läuft nur bei geöffneter App, nach deiner ausdrücklichen Zustimmung und frühestens alle 30 Minuten. Ohne konfigurierten Endpunkt bleibt die Funktion offline."));
+    for(const [path,label] of [
+      ["snapshot-sync","Jetzt online abgleichen"],
+      ["snapshot-auto","Automatischen Abgleich aktivieren / einstellen"],
+      ["snapshot-opt-out","Automatischen Abgleich deaktivieren"],
+      ["snapshot-import","Snapshot-Datei importieren"]
+    ]){
+      const a=E("a","btn outline",label);a.href=path;p.append(a);
+    }
+    p.append(info("Quellenprüfung und tatsächlicher Abruf sind nicht mit einer verifizierten politischen Aussage gleichzusetzen. Bei Abbruch, Fehler oder älteren Daten bleibt der letzte gültige Snapshot erhalten."));
+    view.append(p);
   }
   view.append(hero("PRIVACY BY DESIGN","Einstellungen / Personalisierung","Kein Konto, keine Werbetracker, keine Remote-Schriftarten, keine KI-Stimmenanalyse und keine politische Nutzerbewertung. Es werden nur lokale Einstellungen für den freiwilligen Fokus angeboten."));
   view.append(profileTransfer(),locationPanel());
@@ -1336,7 +1347,7 @@ function settings(){
   left.append(B("News-Prioritäten einstellen",()=>{state.priorityOpen=true;changeView("news")},"btn outline"));
   left.append(B("Meine YouTube-Shortcuts",()=>{state.partySubtab="shortcuts";changeView("parties")},"btn outline"));
   left.append(B("Persönliche Quellenwerkzeuge",()=>{state.sourceToolsOpen=true;changeView("sources")},"btn outline"));
-  left.append(E("div","divider"));left.append(B("Alle lokalen Einstellungen löschen",()=>{window.PoliticsLiveResearch?.clear();try{localStorage.removeItem(storageKey)}catch{}state.persist=false;state.partyCountry="ALL";state.governmentCountry="ALL";state.partySearch="";state.worldSearch="";state.theme="dark";state.reduceMotion=false;window.PoliticsDesign?.applyTheme();state.disabledSources.clear();state.watch=[];state.countryWatch=[];state.country="ALL";state.search="";state.region="DE";state.land="";state.locationCity="";state.locationMethod="none";state.userSources=[];state.locale="de";state.sourceType="all";state.priorityMode="latest";state.priorityTopics=[];state.priorityKeywords=[];state.priorityCountry="ALL";state.priorityWeights={...window.PoliticsRanking.BASE};state.priorityOpen=false;state.youtubeShortcuts=window.PoliticsShortcuts.defaults();state.partySubtab="catalog";state.shortcutEditing=null;state.newsDensity="research";state.newsVisibleCount=null;state.newsPeriod="any";state.newsFeed="ALL";state.newsTopic="ALL";state.newsFreshness="all";state.newsFiltersOpen=false;state.setupComplete=false;state.setupDraft=null;state.setupStep=0;render()},"btn warn"));
+  left.append(E("div","divider"));left.append(B("Alle lokalen Einstellungen löschen",()=>{window.PoliticsLiveResearch?.clear();try{localStorage.removeItem(storageKey)}catch{}state.persist=false;state.partyCountry="ALL";state.governmentCountry="ALL";state.partySearch="";state.worldSearch="";state.theme="dark";state.reduceMotion=false;window.PoliticsDesign?.applyTheme();state.disabledSources.clear();state.watch=[];state.countryWatch=[];state.country="ALL";state.search="";state.region="DE";state.land="";state.locationCity="";state.locationMethod="none";state.userSources=[];state.locale="de";state.sourceType="all";state.priorityMode="latest";state.priorityTopics=[];state.priorityKeywords=[];state.priorityCountry="ALL";state.priorityWeights={...window.PoliticsRanking.BASE};state.priorityOpen=false;state.youtubeShortcuts=window.PoliticsShortcuts.defaults();state.partySubtab="catalog";state.shortcutEditing=null;state.newsDensity="research";state.newsVisibleCount=null;state.newsPeriod="any";state.newsFeed="ALL";state.newsTopic="ALL";state.newsFreshness="all";state.newsFiltersOpen=false;state.setupComplete=false;state.setupDraft=null;state.setupStep=0;if(location.hostname==="appassets.androidplatform.net")location.assign("snapshot-opt-out");render()},"btn warn"));
   append(right,E("h3","","Rechts- und Transparenzstatus"),info("v0.1.0-alpha ist ein Entwicklungsstand, keine rechtsverbindliche Zertifizierung. Vor öffentlichem Betrieb sind vollständiges Impressum, konkrete Datenschutzhinweise und die Rechteprüfung aller Quellen erforderlich."));
   const tags=E("div","pill-row");append(tags,badge("Keine KI-generierten News"),badge("Kein Tracking"),badge("Launch-Gate offen","warn"));right.append(tags);
   append(layout,left,right);view.append(layout);
