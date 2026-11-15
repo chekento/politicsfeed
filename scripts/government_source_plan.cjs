@@ -58,11 +58,34 @@ if(process.argv.includes("--write")){
   fs.writeFileSync(OUTPUT,data,"utf8");
   console.log("Updated institutional-source discovery queue:",OUTPUT);
 }else if(process.argv.includes("--check")){
-  if(!fs.existsSync(OUTPUT)||fs.readFileSync(OUTPUT,"utf8")!==data){
-    console.error("Government source plan is stale: node scripts/government_source_plan.cjs --write");
-    process.exit(1);
+  // Intl country display names depend on the installed ICU/CLDR version.
+  // Verify authoritative IDs, URLs, dates, scope and review states exactly,
+  // but do not fail CI solely due to translated country display-name changes.
+  if(!fs.existsSync(OUTPUT))throw Error("Missing government source plan");
+  const recorded=JSON.parse(fs.readFileSync(OUTPUT,"utf8"));
+  const generated=generate();
+  for(const key of ["schema","source_date","country_scope","countries_with_primary_institutional_link","countries_needing_link","policy"]){
+    if(recorded[key]!==generated[key])throw Error("Stale source-plan metadata: "+key);
   }
-  console.log("Government source plan covers 195 country slots without invented cabinet data");
+  if(!Array.isArray(recorded.plans)||recorded.plans.length!==195)throw Error("Country plan length mismatch");
+  for(let i=0;i<generated.plans.length;i++){
+    const known=generated.plans[i],saved=recorded.plans[i];
+    for(const key of ["country_iso2","institutional_link_status","verified_institutional_source_id",
+      "official_source_url","official_link_checked_on","cabinet_people_status",
+      "party_registry_status","source_reuse_rights"]){
+      if(saved?.[key]!==known[key])throw Error("Stale source-plan slot "+known.country_iso2+" "+key);
+    }
+    if(typeof saved.country_name_for_discovery!=="string"||saved.country_name_for_discovery.length<2)
+      throw Error("Missing human-readable country name: "+known.country_iso2);
+    if(known.institutional_link_status==="source_linked"){
+      if(!Array.isArray(saved.research_queries)||saved.research_queries.length)
+        throw Error("Linked authority must not be queued for rediscovery");
+    }else if(!Array.isArray(saved.research_queries)||saved.research_queries.length!==2||
+             saved.research_queries.some(q=>typeof q!=="string"||q.length<12)){
+      throw Error("Missing research recipe for "+known.country_iso2);
+    }
+  }
+  console.log("Government source plan validated: 195 slots, source/date/rights fields consistent (locale names may vary by ICU).");
 }else{
   console.log(data);
 }
