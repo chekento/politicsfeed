@@ -9,11 +9,11 @@ const ISO=isoMatch[1].split(" ");
 assert.equal(ISO.length,195);
 const loaded=gov.load(source,ISO);
 assert.equal(loaded.valid,true);
-assert.equal(loaded.entities.length,42);
-assert.equal(new Set(loaded.entities.map(e=>e.country_iso2)).size,42);
+assert.equal(loaded.entities.length,57);
+assert.equal(new Set(loaded.entities.map(e=>e.country_iso2)).size,57);
 assert.ok(loaded.entities.every(e=>e.source_kind==="official_institutional_overview"));
 assert.ok(loaded.entities.every(e=>e.scope_note.length>=40));
-assert.ok(loaded.entities.every(e=>["2026-11-11","2026-11-12","2026-11-13"].includes(e.source_checked_on)));
+assert.ok(loaded.entities.every(e=>["2026-11-11","2026-11-12","2026-11-13","2026-11-15"].includes(e.source_checked_on)));
 assert.equal(gov.coverage(loaded.entities,"DE").uncovered,false);
 assert.equal(gov.coverage(loaded.entities,"FR").uncovered,false);
 assert.equal(gov.coverage(loaded.entities,"AD").uncovered,true);
@@ -39,3 +39,13 @@ for(const c of ["AR","EG","GH","IN","KE","KR","MA","MY","NG","PH","PK","SG"])ass
 
 
 for(const c of ["HR","LT","LV","UA"])assert.equal(gov.coverage(loaded.entities,c).verified,1);
+
+// 15 additional governments have verified authority links, NOT cabinet/person coverage.
+for(const code of ["CL","CO","CY","EE","GR","ID","IL","IS","LU","MT","MX","PA","PE","TR","UY"]){
+  assert.equal(gov.coverage(loaded.entities,code).verified,1,code);
+  const row=loaded.entities.find(item=>item.country_iso2===code);
+  assert.equal(row.source_checked_on,"2026-11-15");
+  assert.equal(row.source_kind,"official_institutional_overview");
+  assert.ok(row.scope_note.length>=40);
+}
+assert.equal(loaded.entities.filter(e=>e.country_iso2==="DE").length,1);
