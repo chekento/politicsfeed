@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "0.1.25-alpha",
-  "generated_on": "2026-11-14",
-  "party_plan_count": 182,
+  "version": "0.1.26-alpha",
+  "generated_on": "2026-11-15",
+  "party_plan_count": 304,
   "discovery_policy": "As new party records are added, generate source-discovery recipes. Sources become active only after URL, rights, public RSS availability, authenticity, and maintenance audit. Searches do not automatically scrape social networks or news sites.",
   "plans": [
     {
@@ -4663,6 +4663,3109 @@
         "official_social_only_after_verification"
       ],
       "provenance_url": "https://www.efd.admin.ch/dam/de/sd-web/txwWkgSPXcpj/bund-kurz-erklaert-2026-de.pdf",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nl:vvd",
+      "country": "NL",
+      "name": "VVD",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"VVD\" Partei Nachrichten",
+        "\"VVD\" Pressemitteilungen offizielle Webseite",
+        "\"VVD\" social media offiziell"
+      ],
+      "search_tags": [
+        "VVD"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nl:cda",
+      "country": "NL",
+      "name": "CDA",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"CDA\" Partei Nachrichten",
+        "\"CDA\" Pressemitteilungen offizielle Webseite",
+        "\"CDA\" social media offiziell"
+      ],
+      "search_tags": [
+        "CDA"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nl:d66",
+      "country": "NL",
+      "name": "D66",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"D66\" Partei Nachrichten",
+        "\"D66\" Pressemitteilungen offizielle Webseite",
+        "\"D66\" social media offiziell"
+      ],
+      "search_tags": [
+        "D66"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nl:staatkundig-gereformeerde-partij-sgp",
+      "country": "NL",
+      "name": "Staatkundig Gereformeerde Partij (SGP)",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Staatkundig Gereformeerde Partij (SGP)\" Partei Nachrichten",
+        "\"Staatkundig Gereformeerde Partij (SGP)\" Pressemitteilungen offizielle Webseite",
+        "\"Staatkundig Gereformeerde Partij (SGP)\" social media offiziell"
+      ],
+      "search_tags": [
+        "Staatkundig Gereformeerde Partij (SGP)",
+        "SGP"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nl:sp-socialistische-partij",
+      "country": "NL",
+      "name": "SP (Socialistische Partij)",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"SP (Socialistische Partij)\" Partei Nachrichten",
+        "\"SP (Socialistische Partij)\" Pressemitteilungen offizielle Webseite",
+        "\"SP (Socialistische Partij)\" social media offiziell"
+      ],
+      "search_tags": [
+        "SP (Socialistische Partij)"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nl:christenunie",
+      "country": "NL",
+      "name": "ChristenUnie",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"ChristenUnie\" Partei Nachrichten",
+        "\"ChristenUnie\" Pressemitteilungen offizielle Webseite",
+        "\"ChristenUnie\" social media offiziell"
+      ],
+      "search_tags": [
+        "ChristenUnie"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nl:partij-voor-de-dieren",
+      "country": "NL",
+      "name": "Partij voor de Dieren",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Partij voor de Dieren\" Partei Nachrichten",
+        "\"Partij voor de Dieren\" Pressemitteilungen offizielle Webseite",
+        "\"Partij voor de Dieren\" social media offiziell"
+      ],
+      "search_tags": [
+        "Partij voor de Dieren"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nl:pvv-partij-voor-de-vrijheid",
+      "country": "NL",
+      "name": "PVV (Partij voor de Vrijheid)",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"PVV (Partij voor de Vrijheid)\" Partei Nachrichten",
+        "\"PVV (Partij voor de Vrijheid)\" Pressemitteilungen offizielle Webseite",
+        "\"PVV (Partij voor de Vrijheid)\" social media offiziell"
+      ],
+      "search_tags": [
+        "PVV (Partij voor de Vrijheid)",
+        "PVV"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nl:piratenpartij",
+      "country": "NL",
+      "name": "Piratenpartij",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Piratenpartij\" Partei Nachrichten",
+        "\"Piratenpartij\" Pressemitteilungen offizielle Webseite",
+        "\"Piratenpartij\" social media offiziell"
+      ],
+      "search_tags": [
+        "Piratenpartij"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nl:50plus",
+      "country": "NL",
+      "name": "50PLUS",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"50PLUS\" Partei Nachrichten",
+        "\"50PLUS\" Pressemitteilungen offizielle Webseite",
+        "\"50PLUS\" social media offiziell"
+      ],
+      "search_tags": [
+        "50PLUS"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nl:lp-libertaire-partij",
+      "country": "NL",
+      "name": "LP (Libertaire Partij)",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"LP (Libertaire Partij)\" Partei Nachrichten",
+        "\"LP (Libertaire Partij)\" Pressemitteilungen offizielle Webseite",
+        "\"LP (Libertaire Partij)\" social media offiziell"
+      ],
+      "search_tags": [
+        "LP (Libertaire Partij)"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nl:denk",
+      "country": "NL",
+      "name": "DENK",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"DENK\" Partei Nachrichten",
+        "\"DENK\" Pressemitteilungen offizielle Webseite",
+        "\"DENK\" social media offiziell"
+      ],
+      "search_tags": [
+        "DENK"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nl:forum-voor-democratie",
+      "country": "NL",
+      "name": "Forum voor Democratie",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Forum voor Democratie\" Partei Nachrichten",
+        "\"Forum voor Democratie\" Pressemitteilungen offizielle Webseite",
+        "\"Forum voor Democratie\" social media offiziell"
+      ],
+      "search_tags": [
+        "Forum voor Democratie",
+        "FvD"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nl:bij1",
+      "country": "NL",
+      "name": "BIJ1",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"BIJ1\" Partei Nachrichten",
+        "\"BIJ1\" Pressemitteilungen offizielle Webseite",
+        "\"BIJ1\" social media offiziell"
+      ],
+      "search_tags": [
+        "BIJ1"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nl:bbb",
+      "country": "NL",
+      "name": "BBB",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"BBB\" Partei Nachrichten",
+        "\"BBB\" Pressemitteilungen offizielle Webseite",
+        "\"BBB\" social media offiziell"
+      ],
+      "search_tags": [
+        "BBB"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nl:volt",
+      "country": "NL",
+      "name": "Volt",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Volt\" Partei Nachrichten",
+        "\"Volt\" Pressemitteilungen offizielle Webseite",
+        "\"Volt\" social media offiziell"
+      ],
+      "search_tags": [
+        "Volt"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nl:ja21",
+      "country": "NL",
+      "name": "JA21",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"JA21\" Partei Nachrichten",
+        "\"JA21\" Pressemitteilungen offizielle Webseite",
+        "\"JA21\" social media offiziell"
+      ],
+      "search_tags": [
+        "JA21"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nl:belang-van-nederland-bvnl",
+      "country": "NL",
+      "name": "Belang Van Nederland (BVNL)",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Belang Van Nederland (BVNL)\" Partei Nachrichten",
+        "\"Belang Van Nederland (BVNL)\" Pressemitteilungen offizielle Webseite",
+        "\"Belang Van Nederland (BVNL)\" social media offiziell"
+      ],
+      "search_tags": [
+        "Belang Van Nederland (BVNL)",
+        "BVNL"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nl:nieuw-sociaal-contract-nsc",
+      "country": "NL",
+      "name": "Nieuw Sociaal Contract (NSC)",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Nieuw Sociaal Contract (NSC)\" Partei Nachrichten",
+        "\"Nieuw Sociaal Contract (NSC)\" Pressemitteilungen offizielle Webseite",
+        "\"Nieuw Sociaal Contract (NSC)\" social media offiziell"
+      ],
+      "search_tags": [
+        "Nieuw Sociaal Contract (NSC)",
+        "NSC"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nl:nl-plan",
+      "country": "NL",
+      "name": "NL PLAN",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"NL PLAN\" Partei Nachrichten",
+        "\"NL PLAN\" Pressemitteilungen offizielle Webseite",
+        "\"NL PLAN\" social media offiziell"
+      ],
+      "search_tags": [
+        "NL PLAN"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nl:ellect",
+      "country": "NL",
+      "name": "ELLECT",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"ELLECT\" Partei Nachrichten",
+        "\"ELLECT\" Pressemitteilungen offizielle Webseite",
+        "\"ELLECT\" social media offiziell"
+      ],
+      "search_tags": [
+        "ELLECT"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nl:vrij-verbond",
+      "country": "NL",
+      "name": "Vrij Verbond",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Vrij Verbond\" Partei Nachrichten",
+        "\"Vrij Verbond\" Pressemitteilungen offizielle Webseite",
+        "\"Vrij Verbond\" social media offiziell"
+      ],
+      "search_tags": [
+        "Vrij Verbond"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nl:de-linie",
+      "country": "NL",
+      "name": "DE LINIE",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"DE LINIE\" Partei Nachrichten",
+        "\"DE LINIE\" Pressemitteilungen offizielle Webseite",
+        "\"DE LINIE\" social media offiziell"
+      ],
+      "search_tags": [
+        "DE LINIE"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nl:vrede-voor-dieren",
+      "country": "NL",
+      "name": "Vrede voor Dieren",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Vrede voor Dieren\" Partei Nachrichten",
+        "\"Vrede voor Dieren\" Pressemitteilungen offizielle Webseite",
+        "\"Vrede voor Dieren\" social media offiziell"
+      ],
+      "search_tags": [
+        "Vrede voor Dieren"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nl:partij-voor-de-rechtsstaat",
+      "country": "NL",
+      "name": "Partij voor de Rechtsstaat",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Partij voor de Rechtsstaat\" Partei Nachrichten",
+        "\"Partij voor de Rechtsstaat\" Pressemitteilungen offizielle Webseite",
+        "\"Partij voor de Rechtsstaat\" social media offiziell"
+      ],
+      "search_tags": [
+        "Partij voor de Rechtsstaat"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nl:fnp",
+      "country": "NL",
+      "name": "FNP",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"FNP\" Partei Nachrichten",
+        "\"FNP\" Pressemitteilungen offizielle Webseite",
+        "\"FNP\" social media offiziell"
+      ],
+      "search_tags": [
+        "FNP"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nl:lef-voor-de-nieuwe-generatie",
+      "country": "NL",
+      "name": "LEF - Voor de Nieuwe Generatie",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"LEF - Voor de Nieuwe Generatie\" Partei Nachrichten",
+        "\"LEF - Voor de Nieuwe Generatie\" Pressemitteilungen offizielle Webseite",
+        "\"LEF - Voor de Nieuwe Generatie\" social media offiziell"
+      ],
+      "search_tags": [
+        "LEF - Voor de Nieuwe Generatie",
+        "LEF"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nl:liberale-partij",
+      "country": "NL",
+      "name": "Liberale Partij",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Liberale Partij\" Partei Nachrichten",
+        "\"Liberale Partij\" Pressemitteilungen offizielle Webseite",
+        "\"Liberale Partij\" social media offiziell"
+      ],
+      "search_tags": [
+        "Liberale Partij"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nl:1-wereld-1-toekomst-1w1t",
+      "country": "NL",
+      "name": "1 WERELD 1 TOEKOMST (1W1T)",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"1 WERELD 1 TOEKOMST (1W1T)\" Partei Nachrichten",
+        "\"1 WERELD 1 TOEKOMST (1W1T)\" Pressemitteilungen offizielle Webseite",
+        "\"1 WERELD 1 TOEKOMST (1W1T)\" social media offiziell"
+      ],
+      "search_tags": [
+        "1 WERELD 1 TOEKOMST (1W1T)",
+        "1W1T"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nl:hart-voor-vrijheid",
+      "country": "NL",
+      "name": "Hart voor Vrijheid",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Hart voor Vrijheid\" Partei Nachrichten",
+        "\"Hart voor Vrijheid\" Pressemitteilungen offizielle Webseite",
+        "\"Hart voor Vrijheid\" social media offiziell"
+      ],
+      "search_tags": [
+        "Hart voor Vrijheid"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nl:orda-orp",
+      "country": "NL",
+      "name": "ORDA / ORP",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"ORDA / ORP\" Partei Nachrichten",
+        "\"ORDA / ORP\" Pressemitteilungen offizielle Webseite",
+        "\"ORDA / ORP\" social media offiziell"
+      ],
+      "search_tags": [
+        "ORDA / ORP",
+        "ORDA"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nl:pdib-partij-voor-democratie-in-balans",
+      "country": "NL",
+      "name": "PDIB (Partij voor Democratie in Balans)",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"PDIB (Partij voor Democratie in Balans)\" Partei Nachrichten",
+        "\"PDIB (Partij voor Democratie in Balans)\" Pressemitteilungen offizielle Webseite",
+        "\"PDIB (Partij voor Democratie in Balans)\" social media offiziell"
+      ],
+      "search_tags": [
+        "PDIB (Partij voor Democratie in Balans)",
+        "PDIB"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nl:resoluut",
+      "country": "NL",
+      "name": "RESOLUUT",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"RESOLUUT\" Partei Nachrichten",
+        "\"RESOLUUT\" Pressemitteilungen offizielle Webseite",
+        "\"RESOLUUT\" social media offiziell"
+      ],
+      "search_tags": [
+        "RESOLUUT"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nl:de-nederlandse-alliantie-dna",
+      "country": "NL",
+      "name": "De Nederlandse Alliantie (DNA)",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"De Nederlandse Alliantie (DNA)\" Partei Nachrichten",
+        "\"De Nederlandse Alliantie (DNA)\" Pressemitteilungen offizielle Webseite",
+        "\"De Nederlandse Alliantie (DNA)\" social media offiziell"
+      ],
+      "search_tags": [
+        "De Nederlandse Alliantie (DNA)",
+        "DNA"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nl:mijn-stem-telt-het-burgerinitiatief-mst",
+      "country": "NL",
+      "name": "Mijn Stem Telt! Het Burgerinitiatief (MST)",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Mijn Stem Telt! Het Burgerinitiatief (MST)\" Partei Nachrichten",
+        "\"Mijn Stem Telt! Het Burgerinitiatief (MST)\" Pressemitteilungen offizielle Webseite",
+        "\"Mijn Stem Telt! Het Burgerinitiatief (MST)\" social media offiziell"
+      ],
+      "search_tags": [
+        "Mijn Stem Telt! Het Burgerinitiatief (MST)",
+        "MST"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nl:herstel-nederland",
+      "country": "NL",
+      "name": "Herstel Nederland",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Herstel Nederland\" Partei Nachrichten",
+        "\"Herstel Nederland\" Pressemitteilungen offizielle Webseite",
+        "\"Herstel Nederland\" social media offiziell"
+      ],
+      "search_tags": [
+        "Herstel Nederland"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:nl:progressief-nederland-pro",
+      "country": "NL",
+      "name": "Progressief Nederland (PRO)",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Progressief Nederland (PRO)\" Partei Nachrichten",
+        "\"Progressief Nederland (PRO)\" Pressemitteilungen offizielle Webseite",
+        "\"Progressief Nederland (PRO)\" social media offiziell"
+      ],
+      "search_tags": [
+        "Progressief Nederland (PRO)",
+        "PRO"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.kiesraad.nl/verkiezingen/tweede-kamer/partijnamen-en-logos/register",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:pt:partido-comunista-portugues",
+      "country": "PT",
+      "name": "Partido Comunista Português",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Partido Comunista Português\" Partei Nachrichten",
+        "\"Partido Comunista Português\" Pressemitteilungen offizielle Webseite",
+        "\"Partido Comunista Português\" social media offiziell"
+      ],
+      "search_tags": [
+        "Partido Comunista Português",
+        "PCP"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.cne.pt/content/partidos-politicos-1",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:pt:cds-partido-popular",
+      "country": "PT",
+      "name": "CDS - Partido Popular",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"CDS - Partido Popular\" Partei Nachrichten",
+        "\"CDS - Partido Popular\" Pressemitteilungen offizielle Webseite",
+        "\"CDS - Partido Popular\" social media offiziell"
+      ],
+      "search_tags": [
+        "CDS - Partido Popular",
+        "CDS-PP"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.cne.pt/content/partidos-politicos-1",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:pt:partido-social-democrata",
+      "country": "PT",
+      "name": "Partido Social Democrata",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Partido Social Democrata\" Partei Nachrichten",
+        "\"Partido Social Democrata\" Pressemitteilungen offizielle Webseite",
+        "\"Partido Social Democrata\" social media offiziell"
+      ],
+      "search_tags": [
+        "Partido Social Democrata",
+        "PPD/PSD"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.cne.pt/content/partidos-politicos-1",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:pt:partido-socialista",
+      "country": "PT",
+      "name": "Partido Socialista",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Partido Socialista\" Partei Nachrichten",
+        "\"Partido Socialista\" Pressemitteilungen offizielle Webseite",
+        "\"Partido Socialista\" social media offiziell"
+      ],
+      "search_tags": [
+        "Partido Socialista"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.cne.pt/content/partidos-politicos-1",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:pt:partido-comunista-dos-trabalhadores-portugueses",
+      "country": "PT",
+      "name": "Partido Comunista dos Trabalhadores Portugueses",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Partido Comunista dos Trabalhadores Portugueses\" Partei Nachrichten",
+        "\"Partido Comunista dos Trabalhadores Portugueses\" Pressemitteilungen offizielle Webseite",
+        "\"Partido Comunista dos Trabalhadores Portugueses\" social media offiziell"
+      ],
+      "search_tags": [
+        "Partido Comunista dos Trabalhadores Portugueses",
+        "PCTP/MRPP"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.cne.pt/content/partidos-politicos-1",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:pt:partido-popular-monarquico",
+      "country": "PT",
+      "name": "Partido Popular Monárquico",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Partido Popular Monárquico\" Partei Nachrichten",
+        "\"Partido Popular Monárquico\" Pressemitteilungen offizielle Webseite",
+        "\"Partido Popular Monárquico\" social media offiziell"
+      ],
+      "search_tags": [
+        "Partido Popular Monárquico",
+        "PPM"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.cne.pt/content/partidos-politicos-1",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:pt:partido-ecologista-os-verdes",
+      "country": "PT",
+      "name": "Partido Ecologista Os Verdes",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Partido Ecologista Os Verdes\" Partei Nachrichten",
+        "\"Partido Ecologista Os Verdes\" Pressemitteilungen offizielle Webseite",
+        "\"Partido Ecologista Os Verdes\" social media offiziell"
+      ],
+      "search_tags": [
+        "Partido Ecologista Os Verdes",
+        "PEV"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.cne.pt/content/partidos-politicos-1",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:pt:partido-da-terra",
+      "country": "PT",
+      "name": "Partido da Terra",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Partido da Terra\" Partei Nachrichten",
+        "\"Partido da Terra\" Pressemitteilungen offizielle Webseite",
+        "\"Partido da Terra\" social media offiziell"
+      ],
+      "search_tags": [
+        "Partido da Terra",
+        "MPT"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.cne.pt/content/partidos-politicos-1",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:pt:bloco-de-esquerda",
+      "country": "PT",
+      "name": "Bloco de Esquerda",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Bloco de Esquerda\" Partei Nachrichten",
+        "\"Bloco de Esquerda\" Pressemitteilungen offizielle Webseite",
+        "\"Bloco de Esquerda\" social media offiziell"
+      ],
+      "search_tags": [
+        "Bloco de Esquerda"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.cne.pt/content/partidos-politicos-1",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:pt:partido-trabalhista-portugues",
+      "country": "PT",
+      "name": "Partido Trabalhista Português",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Partido Trabalhista Português\" Partei Nachrichten",
+        "\"Partido Trabalhista Português\" Pressemitteilungen offizielle Webseite",
+        "\"Partido Trabalhista Português\" social media offiziell"
+      ],
+      "search_tags": [
+        "Partido Trabalhista Português",
+        "PTP"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.cne.pt/content/partidos-politicos-1",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:pt:pessoas-animais-natureza",
+      "country": "PT",
+      "name": "PESSOAS-ANIMAIS-NATUREZA",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"PESSOAS-ANIMAIS-NATUREZA\" Partei Nachrichten",
+        "\"PESSOAS-ANIMAIS-NATUREZA\" Pressemitteilungen offizielle Webseite",
+        "\"PESSOAS-ANIMAIS-NATUREZA\" social media offiziell"
+      ],
+      "search_tags": [
+        "PESSOAS-ANIMAIS-NATUREZA",
+        "PAN"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.cne.pt/content/partidos-politicos-1",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:pt:movimento-alternativa-socialista",
+      "country": "PT",
+      "name": "Movimento Alternativa Socialista",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Movimento Alternativa Socialista\" Partei Nachrichten",
+        "\"Movimento Alternativa Socialista\" Pressemitteilungen offizielle Webseite",
+        "\"Movimento Alternativa Socialista\" social media offiziell"
+      ],
+      "search_tags": [
+        "Movimento Alternativa Socialista",
+        "MAS"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.cne.pt/content/partidos-politicos-1",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:pt:livre",
+      "country": "PT",
+      "name": "LIVRE",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"LIVRE\" Partei Nachrichten",
+        "\"LIVRE\" Pressemitteilungen offizielle Webseite",
+        "\"LIVRE\" social media offiziell"
+      ],
+      "search_tags": [
+        "LIVRE"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.cne.pt/content/partidos-politicos-1",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:pt:juntos-pelo-povo",
+      "country": "PT",
+      "name": "Juntos pelo Povo",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Juntos pelo Povo\" Partei Nachrichten",
+        "\"Juntos pelo Povo\" Pressemitteilungen offizielle Webseite",
+        "\"Juntos pelo Povo\" social media offiziell"
+      ],
+      "search_tags": [
+        "Juntos pelo Povo",
+        "JPP"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.cne.pt/content/partidos-politicos-1",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:pt:alternativa-democratica-nacional",
+      "country": "PT",
+      "name": "ALTERNATIVA DEMOCRÁTICA NACIONAL",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"ALTERNATIVA DEMOCRÁTICA NACIONAL\" Partei Nachrichten",
+        "\"ALTERNATIVA DEMOCRÁTICA NACIONAL\" Pressemitteilungen offizielle Webseite",
+        "\"ALTERNATIVA DEMOCRÁTICA NACIONAL\" social media offiziell"
+      ],
+      "search_tags": [
+        "ALTERNATIVA DEMOCRÁTICA NACIONAL",
+        "ADN"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.cne.pt/content/partidos-politicos-1",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:pt:nos-cidadaos",
+      "country": "PT",
+      "name": "Nós, Cidadãos!",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Nós, Cidadãos!\" Partei Nachrichten",
+        "\"Nós, Cidadãos!\" Pressemitteilungen offizielle Webseite",
+        "\"Nós, Cidadãos!\" social media offiziell"
+      ],
+      "search_tags": [
+        "Nós, Cidadãos!"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.cne.pt/content/partidos-politicos-1",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:pt:a-tua",
+      "country": "PT",
+      "name": "(A)TUA",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"(A)TUA\" Partei Nachrichten",
+        "\"(A)TUA\" Pressemitteilungen offizielle Webseite",
+        "\"(A)TUA\" social media offiziell"
+      ],
+      "search_tags": [
+        "(A)TUA"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.cne.pt/content/partidos-politicos-1",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:pt:iniciativa-liberal",
+      "country": "PT",
+      "name": "Iniciativa Liberal",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Iniciativa Liberal\" Partei Nachrichten",
+        "\"Iniciativa Liberal\" Pressemitteilungen offizielle Webseite",
+        "\"Iniciativa Liberal\" social media offiziell"
+      ],
+      "search_tags": [
+        "Iniciativa Liberal"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.cne.pt/content/partidos-politicos-1",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:pt:chega",
+      "country": "PT",
+      "name": "CHEGA",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"CHEGA\" Partei Nachrichten",
+        "\"CHEGA\" Pressemitteilungen offizielle Webseite",
+        "\"CHEGA\" social media offiziell"
+      ],
+      "search_tags": [
+        "CHEGA"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.cne.pt/content/partidos-politicos-1",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:pt:reagir-incluir-reciclar",
+      "country": "PT",
+      "name": "Reagir Incluir Reciclar",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Reagir Incluir Reciclar\" Partei Nachrichten",
+        "\"Reagir Incluir Reciclar\" Pressemitteilungen offizielle Webseite",
+        "\"Reagir Incluir Reciclar\" social media offiziell"
+      ],
+      "search_tags": [
+        "Reagir Incluir Reciclar",
+        "RIR"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.cne.pt/content/partidos-politicos-1",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:pt:volt-portugal",
+      "country": "PT",
+      "name": "Volt Portugal",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Volt Portugal\" Partei Nachrichten",
+        "\"Volt Portugal\" Pressemitteilungen offizielle Webseite",
+        "\"Volt Portugal\" social media offiziell"
+      ],
+      "search_tags": [
+        "Volt Portugal"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.cne.pt/content/partidos-politicos-1",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:pt:nova-direita",
+      "country": "PT",
+      "name": "NOVA DIREITA",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"NOVA DIREITA\" Partei Nachrichten",
+        "\"NOVA DIREITA\" Pressemitteilungen offizielle Webseite",
+        "\"NOVA DIREITA\" social media offiziell"
+      ],
+      "search_tags": [
+        "NOVA DIREITA"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.cne.pt/content/partidos-politicos-1",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:pt:partido-liberal-social",
+      "country": "PT",
+      "name": "Partido Liberal Social",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Partido Liberal Social\" Partei Nachrichten",
+        "\"Partido Liberal Social\" Pressemitteilungen offizielle Webseite",
+        "\"Partido Liberal Social\" social media offiziell"
+      ],
+      "search_tags": [
+        "Partido Liberal Social",
+        "PLS"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.cne.pt/content/partidos-politicos-1",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:pt:trabalhadores-unidos",
+      "country": "PT",
+      "name": "Trabalhadores Unidos",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Trabalhadores Unidos\" Partei Nachrichten",
+        "\"Trabalhadores Unidos\" Pressemitteilungen offizielle Webseite",
+        "\"Trabalhadores Unidos\" social media offiziell"
+      ],
+      "search_tags": [
+        "Trabalhadores Unidos"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.cne.pt/content/partidos-politicos-1",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:gb:labour-party",
+      "country": "GB",
+      "name": "Labour Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Labour Party\" Partei Nachrichten",
+        "\"Labour Party\" Pressemitteilungen offizielle Webseite",
+        "\"Labour Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "Labour Party",
+        "Labour"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://members.parliament.uk/parties/Commons/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:gb:conservative-and-unionist-party",
+      "country": "GB",
+      "name": "Conservative and Unionist Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Conservative and Unionist Party\" Partei Nachrichten",
+        "\"Conservative and Unionist Party\" Pressemitteilungen offizielle Webseite",
+        "\"Conservative and Unionist Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "Conservative and Unionist Party",
+        "Conservative"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://members.parliament.uk/parties/Commons/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:gb:liberal-democrats",
+      "country": "GB",
+      "name": "Liberal Democrats",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Liberal Democrats\" Partei Nachrichten",
+        "\"Liberal Democrats\" Pressemitteilungen offizielle Webseite",
+        "\"Liberal Democrats\" social media offiziell"
+      ],
+      "search_tags": [
+        "Liberal Democrats",
+        "Liberal Democrat"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://members.parliament.uk/parties/Commons/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:gb:reform-uk",
+      "country": "GB",
+      "name": "Reform UK",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Reform UK\" Partei Nachrichten",
+        "\"Reform UK\" Pressemitteilungen offizielle Webseite",
+        "\"Reform UK\" social media offiziell"
+      ],
+      "search_tags": [
+        "Reform UK"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://members.parliament.uk/parties/Commons/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:gb:scottish-national-party",
+      "country": "GB",
+      "name": "Scottish National Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Scottish National Party\" Partei Nachrichten",
+        "\"Scottish National Party\" Pressemitteilungen offizielle Webseite",
+        "\"Scottish National Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "Scottish National Party",
+        "SNP"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://members.parliament.uk/parties/Commons/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:gb:sinn-fein",
+      "country": "GB",
+      "name": "Sinn Féin",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Sinn Féin\" Partei Nachrichten",
+        "\"Sinn Féin\" Pressemitteilungen offizielle Webseite",
+        "\"Sinn Féin\" social media offiziell"
+      ],
+      "search_tags": [
+        "Sinn Féin"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://members.parliament.uk/parties/Commons/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:gb:green-party",
+      "country": "GB",
+      "name": "Green Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Green Party\" Partei Nachrichten",
+        "\"Green Party\" Pressemitteilungen offizielle Webseite",
+        "\"Green Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "Green Party"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://members.parliament.uk/parties/Commons/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:gb:democratic-unionist-party",
+      "country": "GB",
+      "name": "Democratic Unionist Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Democratic Unionist Party\" Partei Nachrichten",
+        "\"Democratic Unionist Party\" Pressemitteilungen offizielle Webseite",
+        "\"Democratic Unionist Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "Democratic Unionist Party",
+        "DUP"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://members.parliament.uk/parties/Commons/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:gb:plaid-cymru",
+      "country": "GB",
+      "name": "Plaid Cymru",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Plaid Cymru\" Partei Nachrichten",
+        "\"Plaid Cymru\" Pressemitteilungen offizielle Webseite",
+        "\"Plaid Cymru\" social media offiziell"
+      ],
+      "search_tags": [
+        "Plaid Cymru"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://members.parliament.uk/parties/Commons/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:gb:social-democratic-and-labour-party",
+      "country": "GB",
+      "name": "Social Democratic and Labour Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Social Democratic and Labour Party\" Partei Nachrichten",
+        "\"Social Democratic and Labour Party\" Pressemitteilungen offizielle Webseite",
+        "\"Social Democratic and Labour Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "Social Democratic and Labour Party",
+        "SDLP"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://members.parliament.uk/parties/Commons/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:gb:your-party",
+      "country": "GB",
+      "name": "Your Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Your Party\" Partei Nachrichten",
+        "\"Your Party\" Pressemitteilungen offizielle Webseite",
+        "\"Your Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "Your Party"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://members.parliament.uk/parties/Commons/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:gb:alliance",
+      "country": "GB",
+      "name": "Alliance",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Alliance\" Partei Nachrichten",
+        "\"Alliance\" Pressemitteilungen offizielle Webseite",
+        "\"Alliance\" social media offiziell"
+      ],
+      "search_tags": [
+        "Alliance"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://members.parliament.uk/parties/Commons/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:gb:restore-britain",
+      "country": "GB",
+      "name": "Restore Britain",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Restore Britain\" Partei Nachrichten",
+        "\"Restore Britain\" Pressemitteilungen offizielle Webseite",
+        "\"Restore Britain\" social media offiziell"
+      ],
+      "search_tags": [
+        "Restore Britain"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://members.parliament.uk/parties/Commons/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:gb:traditional-unionist-voice",
+      "country": "GB",
+      "name": "Traditional Unionist Voice",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Traditional Unionist Voice\" Partei Nachrichten",
+        "\"Traditional Unionist Voice\" Pressemitteilungen offizielle Webseite",
+        "\"Traditional Unionist Voice\" social media offiziell"
+      ],
+      "search_tags": [
+        "Traditional Unionist Voice",
+        "TUV"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://members.parliament.uk/parties/Commons/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:gb:ulster-unionist-party",
+      "country": "GB",
+      "name": "Ulster Unionist Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Ulster Unionist Party\" Partei Nachrichten",
+        "\"Ulster Unionist Party\" Pressemitteilungen offizielle Webseite",
+        "\"Ulster Unionist Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "Ulster Unionist Party",
+        "UUP"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://members.parliament.uk/parties/Commons/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:fi:national-coalition-party",
+      "country": "FI",
+      "name": "National Coalition Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"National Coalition Party\" Partei Nachrichten",
+        "\"National Coalition Party\" Pressemitteilungen offizielle Webseite",
+        "\"National Coalition Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "National Coalition Party"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.eduskunta.fi/en/members-and-parliamentary-bodies/parliamentary-groups",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:fi:finns-party",
+      "country": "FI",
+      "name": "Finns Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Finns Party\" Partei Nachrichten",
+        "\"Finns Party\" Pressemitteilungen offizielle Webseite",
+        "\"Finns Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "Finns Party"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.eduskunta.fi/en/members-and-parliamentary-bodies/parliamentary-groups",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:fi:social-democratic-party-of-finland",
+      "country": "FI",
+      "name": "Social Democratic Party of Finland",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Social Democratic Party of Finland\" Partei Nachrichten",
+        "\"Social Democratic Party of Finland\" Pressemitteilungen offizielle Webseite",
+        "\"Social Democratic Party of Finland\" social media offiziell"
+      ],
+      "search_tags": [
+        "Social Democratic Party of Finland"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.eduskunta.fi/en/members-and-parliamentary-bodies/parliamentary-groups",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:fi:centre-party",
+      "country": "FI",
+      "name": "Centre Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Centre Party\" Partei Nachrichten",
+        "\"Centre Party\" Pressemitteilungen offizielle Webseite",
+        "\"Centre Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "Centre Party"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.eduskunta.fi/en/members-and-parliamentary-bodies/parliamentary-groups",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:fi:greens",
+      "country": "FI",
+      "name": "Greens",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Greens\" Partei Nachrichten",
+        "\"Greens\" Pressemitteilungen offizielle Webseite",
+        "\"Greens\" social media offiziell"
+      ],
+      "search_tags": [
+        "Greens"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.eduskunta.fi/en/members-and-parliamentary-bodies/parliamentary-groups",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:fi:left-alliance",
+      "country": "FI",
+      "name": "Left Alliance",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Left Alliance\" Partei Nachrichten",
+        "\"Left Alliance\" Pressemitteilungen offizielle Webseite",
+        "\"Left Alliance\" social media offiziell"
+      ],
+      "search_tags": [
+        "Left Alliance"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.eduskunta.fi/en/members-and-parliamentary-bodies/parliamentary-groups",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:fi:party-sfp-rkp",
+      "country": "FI",
+      "name": "Party SFP - RKP",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Party SFP - RKP\" Partei Nachrichten",
+        "\"Party SFP - RKP\" Pressemitteilungen offizielle Webseite",
+        "\"Party SFP - RKP\" social media offiziell"
+      ],
+      "search_tags": [
+        "Party SFP - RKP",
+        "SFP-RKP"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.eduskunta.fi/en/members-and-parliamentary-bodies/parliamentary-groups",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:fi:christian-democrats",
+      "country": "FI",
+      "name": "Christian Democrats",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Christian Democrats\" Partei Nachrichten",
+        "\"Christian Democrats\" Pressemitteilungen offizielle Webseite",
+        "\"Christian Democrats\" social media offiziell"
+      ],
+      "search_tags": [
+        "Christian Democrats"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.eduskunta.fi/en/members-and-parliamentary-bodies/parliamentary-groups",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:fi:liike-nyt-movement",
+      "country": "FI",
+      "name": "Liike Nyt Movement",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Liike Nyt Movement\" Partei Nachrichten",
+        "\"Liike Nyt Movement\" Pressemitteilungen offizielle Webseite",
+        "\"Liike Nyt Movement\" social media offiziell"
+      ],
+      "search_tags": [
+        "Liike Nyt Movement",
+        "Liike Nyt"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.eduskunta.fi/en/members-and-parliamentary-bodies/parliamentary-groups",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:in:aam-aadmi-party",
+      "country": "IN",
+      "name": "Aam Aadmi Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Aam Aadmi Party\" Partei Nachrichten",
+        "\"Aam Aadmi Party\" Pressemitteilungen offizielle Webseite",
+        "\"Aam Aadmi Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "Aam Aadmi Party",
+        "AAP"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.eci.gov.in/list-of-political-parties/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:in:bahujan-samaj-party",
+      "country": "IN",
+      "name": "Bahujan Samaj Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Bahujan Samaj Party\" Partei Nachrichten",
+        "\"Bahujan Samaj Party\" Pressemitteilungen offizielle Webseite",
+        "\"Bahujan Samaj Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "Bahujan Samaj Party",
+        "BSP"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.eci.gov.in/list-of-political-parties/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:in:bharatiya-janata-party",
+      "country": "IN",
+      "name": "Bharatiya Janata Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Bharatiya Janata Party\" Partei Nachrichten",
+        "\"Bharatiya Janata Party\" Pressemitteilungen offizielle Webseite",
+        "\"Bharatiya Janata Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "Bharatiya Janata Party",
+        "BJP"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.eci.gov.in/list-of-political-parties/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:in:communist-party-of-india-marxist",
+      "country": "IN",
+      "name": "Communist Party of India (Marxist)",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Communist Party of India (Marxist)\" Partei Nachrichten",
+        "\"Communist Party of India (Marxist)\" Pressemitteilungen offizielle Webseite",
+        "\"Communist Party of India (Marxist)\" social media offiziell"
+      ],
+      "search_tags": [
+        "Communist Party of India (Marxist)",
+        "CPI(M)"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.eci.gov.in/list-of-political-parties/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:in:indian-national-congress",
+      "country": "IN",
+      "name": "Indian National Congress",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Indian National Congress\" Partei Nachrichten",
+        "\"Indian National Congress\" Pressemitteilungen offizielle Webseite",
+        "\"Indian National Congress\" social media offiziell"
+      ],
+      "search_tags": [
+        "Indian National Congress",
+        "INC"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.eci.gov.in/list-of-political-parties/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:in:national-people-s-party",
+      "country": "IN",
+      "name": "National People's Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"National People's Party\" Partei Nachrichten",
+        "\"National People's Party\" Pressemitteilungen offizielle Webseite",
+        "\"National People's Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "National People's Party",
+        "NPP"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.eci.gov.in/list-of-political-parties/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:in:ajsu-party",
+      "country": "IN",
+      "name": "AJSU Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"AJSU Party\" Partei Nachrichten",
+        "\"AJSU Party\" Pressemitteilungen offizielle Webseite",
+        "\"AJSU Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "AJSU Party"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.eci.gov.in/list-of-political-parties/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:in:all-india-anna-dravida-munnetra-kazhagam",
+      "country": "IN",
+      "name": "All India Anna Dravida Munnetra Kazhagam",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"All India Anna Dravida Munnetra Kazhagam\" Partei Nachrichten",
+        "\"All India Anna Dravida Munnetra Kazhagam\" Pressemitteilungen offizielle Webseite",
+        "\"All India Anna Dravida Munnetra Kazhagam\" social media offiziell"
+      ],
+      "search_tags": [
+        "All India Anna Dravida Munnetra Kazhagam",
+        "AIADMK"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.eci.gov.in/list-of-political-parties/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:in:all-india-forward-bloc",
+      "country": "IN",
+      "name": "All India Forward Bloc",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"All India Forward Bloc\" Partei Nachrichten",
+        "\"All India Forward Bloc\" Pressemitteilungen offizielle Webseite",
+        "\"All India Forward Bloc\" social media offiziell"
+      ],
+      "search_tags": [
+        "All India Forward Bloc"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.eci.gov.in/list-of-political-parties/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:in:all-india-majlis-e-ittehadul-muslimeen",
+      "country": "IN",
+      "name": "All India Majlis-E-Ittehadul Muslimeen",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"All India Majlis-E-Ittehadul Muslimeen\" Partei Nachrichten",
+        "\"All India Majlis-E-Ittehadul Muslimeen\" Pressemitteilungen offizielle Webseite",
+        "\"All India Majlis-E-Ittehadul Muslimeen\" social media offiziell"
+      ],
+      "search_tags": [
+        "All India Majlis-E-Ittehadul Muslimeen",
+        "AIMIM"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.eci.gov.in/list-of-political-parties/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:in:all-india-n-r-congress",
+      "country": "IN",
+      "name": "All India N.R. Congress",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"All India N.R. Congress\" Partei Nachrichten",
+        "\"All India N.R. Congress\" Pressemitteilungen offizielle Webseite",
+        "\"All India N.R. Congress\" social media offiziell"
+      ],
+      "search_tags": [
+        "All India N.R. Congress"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.eci.gov.in/list-of-political-parties/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:in:all-india-trinamool-congress",
+      "country": "IN",
+      "name": "All India Trinamool Congress",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"All India Trinamool Congress\" Partei Nachrichten",
+        "\"All India Trinamool Congress\" Pressemitteilungen offizielle Webseite",
+        "\"All India Trinamool Congress\" social media offiziell"
+      ],
+      "search_tags": [
+        "All India Trinamool Congress",
+        "AITC"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.eci.gov.in/list-of-political-parties/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:in:apna-dal-soneylal",
+      "country": "IN",
+      "name": "Apna Dal (Soneylal)",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Apna Dal (Soneylal)\" Partei Nachrichten",
+        "\"Apna Dal (Soneylal)\" Pressemitteilungen offizielle Webseite",
+        "\"Apna Dal (Soneylal)\" social media offiziell"
+      ],
+      "search_tags": [
+        "Apna Dal (Soneylal)"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.eci.gov.in/list-of-political-parties/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:in:all-india-united-democratic-front",
+      "country": "IN",
+      "name": "All India United Democratic Front",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"All India United Democratic Front\" Partei Nachrichten",
+        "\"All India United Democratic Front\" Pressemitteilungen offizielle Webseite",
+        "\"All India United Democratic Front\" social media offiziell"
+      ],
+      "search_tags": [
+        "All India United Democratic Front",
+        "AIUDF"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.eci.gov.in/list-of-political-parties/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:in:asom-gana-parishad",
+      "country": "IN",
+      "name": "Asom Gana Parishad",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Asom Gana Parishad\" Partei Nachrichten",
+        "\"Asom Gana Parishad\" Pressemitteilungen offizielle Webseite",
+        "\"Asom Gana Parishad\" social media offiziell"
+      ],
+      "search_tags": [
+        "Asom Gana Parishad",
+        "AGP"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.eci.gov.in/list-of-political-parties/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:in:bharat-adivasi-party",
+      "country": "IN",
+      "name": "Bharat Adivasi Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Bharat Adivasi Party\" Partei Nachrichten",
+        "\"Bharat Adivasi Party\" Pressemitteilungen offizielle Webseite",
+        "\"Bharat Adivasi Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "Bharat Adivasi Party"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.eci.gov.in/list-of-political-parties/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:mx:partido-accion-nacional",
+      "country": "MX",
+      "name": "Partido Acción Nacional",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Partido Acción Nacional\" Partei Nachrichten",
+        "\"Partido Acción Nacional\" Pressemitteilungen offizielle Webseite",
+        "\"Partido Acción Nacional\" social media offiziell"
+      ],
+      "search_tags": [
+        "Partido Acción Nacional",
+        "PAN"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://portal.ine.mx/actores-politicos/partidos-politicos-nacionales/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:mx:partido-revolucionario-institucional",
+      "country": "MX",
+      "name": "Partido Revolucionario Institucional",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Partido Revolucionario Institucional\" Partei Nachrichten",
+        "\"Partido Revolucionario Institucional\" Pressemitteilungen offizielle Webseite",
+        "\"Partido Revolucionario Institucional\" social media offiziell"
+      ],
+      "search_tags": [
+        "Partido Revolucionario Institucional",
+        "PRI"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://portal.ine.mx/actores-politicos/partidos-politicos-nacionales/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:mx:partido-del-trabajo",
+      "country": "MX",
+      "name": "Partido del Trabajo",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Partido del Trabajo\" Partei Nachrichten",
+        "\"Partido del Trabajo\" Pressemitteilungen offizielle Webseite",
+        "\"Partido del Trabajo\" social media offiziell"
+      ],
+      "search_tags": [
+        "Partido del Trabajo"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://portal.ine.mx/actores-politicos/partidos-politicos-nacionales/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:mx:partido-verde-ecologista-de-mexico",
+      "country": "MX",
+      "name": "Partido Verde Ecologista de México",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Partido Verde Ecologista de México\" Partei Nachrichten",
+        "\"Partido Verde Ecologista de México\" Pressemitteilungen offizielle Webseite",
+        "\"Partido Verde Ecologista de México\" social media offiziell"
+      ],
+      "search_tags": [
+        "Partido Verde Ecologista de México",
+        "PVEM"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://portal.ine.mx/actores-politicos/partidos-politicos-nacionales/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:mx:movimiento-ciudadano",
+      "country": "MX",
+      "name": "Movimiento Ciudadano",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Movimiento Ciudadano\" Partei Nachrichten",
+        "\"Movimiento Ciudadano\" Pressemitteilungen offizielle Webseite",
+        "\"Movimiento Ciudadano\" social media offiziell"
+      ],
+      "search_tags": [
+        "Movimiento Ciudadano"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://portal.ine.mx/actores-politicos/partidos-politicos-nacionales/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:mx:morena",
+      "country": "MX",
+      "name": "morena",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"morena\" Partei Nachrichten",
+        "\"morena\" Pressemitteilungen offizielle Webseite",
+        "\"morena\" social media offiziell"
+      ],
+      "search_tags": [
+        "morena"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://portal.ine.mx/actores-politicos/partidos-politicos-nacionales/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:hu:tisza",
+      "country": "HU",
+      "name": "TISZA",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"TISZA\" Partei Nachrichten",
+        "\"TISZA\" Pressemitteilungen offizielle Webseite",
+        "\"TISZA\" social media offiziell"
+      ],
+      "search_tags": [
+        "TISZA"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://vtr.valasztas.hu/ogy2026/orszagos-listak?tab=partlistak",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:hu:mi-hazank",
+      "country": "HU",
+      "name": "Mi Hazánk",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Mi Hazánk\" Partei Nachrichten",
+        "\"Mi Hazánk\" Pressemitteilungen offizielle Webseite",
+        "\"Mi Hazánk\" social media offiziell"
+      ],
+      "search_tags": [
+        "Mi Hazánk"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://vtr.valasztas.hu/ogy2026/orszagos-listak?tab=partlistak",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:hu:dk",
+      "country": "HU",
+      "name": "DK",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"DK\" Partei Nachrichten",
+        "\"DK\" Pressemitteilungen offizielle Webseite",
+        "\"DK\" social media offiziell"
+      ],
+      "search_tags": [
+        "DK"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://vtr.valasztas.hu/ogy2026/orszagos-listak?tab=partlistak",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:hu:mkkp",
+      "country": "HU",
+      "name": "MKKP",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"MKKP\" Partei Nachrichten",
+        "\"MKKP\" Pressemitteilungen offizielle Webseite",
+        "\"MKKP\" social media offiziell"
+      ],
+      "search_tags": [
+        "MKKP"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://vtr.valasztas.hu/ogy2026/orszagos-listak?tab=partlistak",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:us:democratic-party",
+      "country": "US",
+      "name": "Democratic Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Democratic Party\" Partei Nachrichten",
+        "\"Democratic Party\" Pressemitteilungen offizielle Webseite",
+        "\"Democratic Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "Democratic Party",
+        "Democratic"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.senate.gov/senators/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:us:republican-party",
+      "country": "US",
+      "name": "Republican Party",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Republican Party\" Partei Nachrichten",
+        "\"Republican Party\" Pressemitteilungen offizielle Webseite",
+        "\"Republican Party\" social media offiziell"
+      ],
+      "search_tags": [
+        "Republican Party",
+        "Republican"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.senate.gov/senators/",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:fr:rassemblement-national",
+      "country": "FR",
+      "name": "Rassemblement National",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Rassemblement National\" Partei Nachrichten",
+        "\"Rassemblement National\" Pressemitteilungen offizielle Webseite",
+        "\"Rassemblement National\" social media offiziell"
+      ],
+      "search_tags": [
+        "Rassemblement National"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.assemblee-nationale.fr/dyn/les-groupes-politiques",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:fr:la-france-insoumise",
+      "country": "FR",
+      "name": "La France insoumise",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"La France insoumise\" Partei Nachrichten",
+        "\"La France insoumise\" Pressemitteilungen offizielle Webseite",
+        "\"La France insoumise\" social media offiziell"
+      ],
+      "search_tags": [
+        "La France insoumise"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.assemblee-nationale.fr/dyn/les-groupes-politiques",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:pl:prawo-i-sprawiedliwosc",
+      "country": "PL",
+      "name": "Prawo i Sprawiedliwość",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Prawo i Sprawiedliwość\" Partei Nachrichten",
+        "\"Prawo i Sprawiedliwość\" Pressemitteilungen offizielle Webseite",
+        "\"Prawo i Sprawiedliwość\" social media offiziell"
+      ],
+      "search_tags": [
+        "Prawo i Sprawiedliwość",
+        "PiS"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.sejm.gov.pl/sejm10.nsf/page.xsp/kluby_stat",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:pl:polska-2050",
+      "country": "PL",
+      "name": "Polska 2050",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Polska 2050\" Partei Nachrichten",
+        "\"Polska 2050\" Pressemitteilungen offizielle Webseite",
+        "\"Polska 2050\" social media offiziell"
+      ],
+      "search_tags": [
+        "Polska 2050"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.sejm.gov.pl/sejm10.nsf/page.xsp/kluby_stat",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:pl:razem",
+      "country": "PL",
+      "name": "Razem",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Razem\" Partei Nachrichten",
+        "\"Razem\" Pressemitteilungen offizielle Webseite",
+        "\"Razem\" social media offiziell"
+      ],
+      "search_tags": [
+        "Razem"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.sejm.gov.pl/sejm10.nsf/page.xsp/kluby_stat",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:es:vox",
+      "country": "ES",
+      "name": "VOX",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"VOX\" Partei Nachrichten",
+        "\"VOX\" Pressemitteilungen offizielle Webseite",
+        "\"VOX\" social media offiziell"
+      ],
+      "search_tags": [
+        "VOX"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.congreso.es/en/web/guest/cem/funcsgral",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:es:junts-per-catalunya",
+      "country": "ES",
+      "name": "Junts per Catalunya",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Junts per Catalunya\" Partei Nachrichten",
+        "\"Junts per Catalunya\" Pressemitteilungen offizielle Webseite",
+        "\"Junts per Catalunya\" social media offiziell"
+      ],
+      "search_tags": [
+        "Junts per Catalunya"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.congreso.es/en/web/guest/cem/funcsgral",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:es:euskal-herria-bildu",
+      "country": "ES",
+      "name": "Euskal Herria Bildu",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"Euskal Herria Bildu\" Partei Nachrichten",
+        "\"Euskal Herria Bildu\" Pressemitteilungen offizielle Webseite",
+        "\"Euskal Herria Bildu\" social media offiziell"
+      ],
+      "search_tags": [
+        "Euskal Herria Bildu"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.congreso.es/en/web/guest/cem/funcsgral",
+      "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
+    },
+    {
+      "party_id": "pf:es:eaj-pnv",
+      "country": "ES",
+      "name": "EAJ-PNV",
+      "source_discovery_status": "needs_review",
+      "verified_party_feeds": 0,
+      "verified_social_accounts": 0,
+      "search_queries": [
+        "\"EAJ-PNV\" Partei Nachrichten",
+        "\"EAJ-PNV\" Pressemitteilungen offizielle Webseite",
+        "\"EAJ-PNV\" social media offiziell"
+      ],
+      "search_tags": [
+        "EAJ-PNV"
+      ],
+      "source_categories_required": [
+        "official_party_website",
+        "electoral_authority",
+        "parliamentary_documents",
+        "independent_reporting",
+        "official_social_only_after_verification"
+      ],
+      "provenance_url": "https://www.congreso.es/en/web/guest/cem/funcsgral",
       "note": "Discovery recipe, not an already verified publisher/feed. No automated scraping or platform access."
     }
   ]

@@ -2,7 +2,7 @@
   "schema": 1,
   "updated_on": "2026-11-15",
   "scope": "Official candidate national party-register source directory; entries do not constitute a party data import, a licensing approval or complete global coverage.",
-  "countries_with_primary_source_lead": 20,
+  "countries_with_primary_source_lead": 25,
   "registries": [
     {
       "country": "AR",
@@ -104,6 +104,28 @@
       "intake": "manual_primary_source_name_review"
     },
     {
+      "country": "ES",
+      "authority": "Congreso de los Diputados",
+      "title": "Parliamentary groups · official list",
+      "url": "https://www.congreso.es/en/web/guest/cem/funcsgral",
+      "record_type": "parliamentary_group_not_legal_party_register",
+      "national_scope": "Spanische Parlamentsgruppen und Parteien-Kennzeichnungen; keine vollständige rechtliche Parteiregistrierung, keine unbesehenen Koalitionsparteien.",
+      "accessed_on": "2026-11-15",
+      "status": "reference_verified",
+      "intake": "manual_primary_source_name_review"
+    },
+    {
+      "country": "FI",
+      "authority": "Eduskunta · Parliament of Finland",
+      "title": "Parliamentary groups",
+      "url": "https://www.eduskunta.fi/en/members-and-parliamentary-bodies/parliamentary-groups",
+      "record_type": "parliamentary_party_names_not_legal_register",
+      "national_scope": "Neun Parlamentspartei-Bezeichnungen aus der offiziellen Eduskunta-Übersicht, keine vollständige Liste registrierter oder historischer finnischer Parteien.",
+      "accessed_on": "2026-11-15",
+      "status": "reference_verified",
+      "intake": "manual_primary_source_name_review"
+    },
+    {
       "country": "FR",
       "authority": "Commission nationale des comptes de campagne et des financements politiques",
       "title": "Liste des partis politiques enregistrés à la CNCCFP",
@@ -124,6 +146,17 @@
       "accessed_on": "2026-11-10",
       "status": "reference_verified",
       "intake": "discovery_not_yet_imported"
+    },
+    {
+      "country": "HU",
+      "authority": "Nemzeti Választási Iroda",
+      "title": "2026 parliamentary election national party lists",
+      "url": "https://vtr.valasztas.hu/ogy2026/orszagos-listak?tab=partlistak",
+      "record_type": "official_election_lists_not_legal_party_register",
+      "national_scope": "Fünf nationale Wahllisten 2026, darunter eine gemeinsame Liste; ausschließlich vier eindeutig separat benannte Kandidatenlabels übernommen.",
+      "accessed_on": "2026-11-15",
+      "status": "reference_verified",
+      "intake": "manual_primary_source_name_review"
     },
     {
       "country": "IE",
@@ -192,6 +225,17 @@
       "intake": "manual_primary_source_review"
     },
     {
+      "country": "PL",
+      "authority": "Sejm Rzeczypospolitej Polskiej",
+      "title": "Aktualne kluby i koła",
+      "url": "https://www.sejm.gov.pl/sejm10.nsf/page.xsp/kluby_stat",
+      "record_type": "parliamentary_club_names_not_legal_party_register",
+      "national_scope": "Bezeichnete Parteien und parlamentarische Clubs getrennt betrachten; nur ausdrücklich im Clubnamen vorkommende Einzelparteien als ungeprüfte Namenskandidaten.",
+      "accessed_on": "2026-11-15",
+      "status": "reference_verified",
+      "intake": "manual_primary_source_name_review"
+    },
+    {
       "country": "PT",
       "authority": "Tribunal Constitucional",
       "title": "Partidos Políticos – Lista de Partidos",
@@ -221,6 +265,17 @@
       "record_type": "official_parliamentary_listing_not_general_legal_register",
       "national_scope": "Eight party designations in the Riksdag glossary. Names and bilingual aliases only; not a complete legal register.",
       "accessed_on": "2026-11-14",
+      "status": "reference_verified",
+      "intake": "manual_primary_source_name_review"
+    },
+    {
+      "country": "US",
+      "authority": "U.S. Senate",
+      "title": "Senators by party affiliation",
+      "url": "https://www.senate.gov/senators/",
+      "record_type": "senate_party_affiliations_not_full_register",
+      "national_scope": "Democratic und Republican sind amtlich sichtbare Fraktions-/Parteinamen; keine Aussage über vollständige Parteienlandschaft der Bundesstaaten.",
+      "accessed_on": "2026-11-15",
       "status": "reference_verified",
       "intake": "manual_primary_source_name_review"
     },

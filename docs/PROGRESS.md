@@ -1,3 +1,9 @@
+# Datenimport 15.11.2026 · Entwicklungsbranch, kein neuer APK-Release
+
+Aus amtlich publizierten Partei-/Wahlregistern und getrennt gekennzeichneten parlamentarischen Partei- bzw. Wahllisten wurden **122 zusätzliche Namenskandidaten** für elf bislang leere Länder übernommen. Der vorläufige Katalog enthält damit **304 Einträge in 23/195 Ländern**; alle Rechtsstatus bleiben ungeprüft, kein Land gilt als vollständig auditiert. Die amtlichen Parteiregister-/Behörden-Einstiegspunkte steigen auf **25 Länder**. Dies erhöht *nicht* automatisch den bisherigen gewichteten Gesamtfortschritt von 49,4 %. Der neueste veröffentlichte Build ist weiterhin 0.1.25; 0.1.26 ist in Vorbereitung. [Länderliste](PARTY-COVERAGE.md).
+
+---
+
 # PoliticsFeed · zuletzt veröffentlichte 0.1.25; integrierter 0.1.26-Kandidat
 
 **Unverändert:** 0.1.25 ist die letzte veröffentlichte und separat hash-verifizierte APK. `0.1.26-alpha` wird erst nach tatsächlichem APK-Release als veröffentlicht bezeichnet. Im `main`-Code wurden inzwischen die Quellen für 64/195 nationale Regierungssysteme (+22), 21 Wahlbehörden-/Parteien-Registerlinks für 20 Länder, die 195-Slot-Nachweisplanung, optionale RSS-Aktualisierung und Google-UI-Sprachpaketvorbereitung integriert. Das sind Behörden-Einstiegspunkte, **keine** vollständigen Regierungen/amtierenden Personen oder 195 vollständigen Parteienregister. [Quellenaudit](GOVERNMENT-AUDIT-2026-11-15.md) · [Integration #48](https://github.com/chekento/politicsfeed/pull/48).

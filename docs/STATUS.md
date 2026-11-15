@@ -1,3 +1,9 @@
+# Parteiverzeichnis · neue Primärquellenextrakte 15.11.2026
+
+Dieser Datenbranch ergänzt 122 überprüfbar gelistete Namen aus elf Ländern (Register, Wahl- und Parlamentsquellen). 304 Kandidateneinträge in 23/195 Ländern, 0 vollständig auditiert. Amtliche Behörden-/Register-Quelleneinstiege: 25/195 Länder. Status einzelner Parteien, regionale Systeme, Historie und neue RSS-Feeds bleiben offen. 0.1.26 ist weiterhin unveröffentlicht. [Parteiabdeckung](PARTY-COVERAGE.md).
+
+---
+
 # Integration 0.1.26 in Vorbereitung · 15.11.2026
 
 Die Entwicklerarbeit von [PR #48](https://github.com/chekento/politicsfeed/pull/48) wurde nach grüner JS/Python-, Browser- und Android-CI in `main` integriert; **das ist keine APK-Veröffentlichung**. 64/195 Länder mit nachgewiesenem amtlichem nationalen Institutionseinstieg, 131 verbleibende unbekannte Länder; 21 Wahlbehörden-/Parteienregister-Quellenlinks in 20 Ländern, weiterhin 182 Parteien-Namenskandidaten mit unbestätigtem Rechtsstatus. Google Cloud Translation Zielsprachenerkennung und nur redaktionell freizugebende UI-Pakete sind vorbereitet; vollständig übersetzte Welt-App und produktiver Google-Dienst bleiben offen. Web- und Android-Snapshot-Abgleich ist technisch implementiert; Android benötigt einen freigegebenen HTTPS-Endpunkt, ohne den die Funktion offline bleibt. Version 0.1.26 wird als signierte APK erst nach neuem separatem Abnahme-/Freigabelauf bereitgestellt. [Amtlicher Quellenaudit](GOVERNMENT-AUDIT-2026-11-15.md) · [Snapshot-Dokumentation](SNAPSHOT-SYNC.md).
