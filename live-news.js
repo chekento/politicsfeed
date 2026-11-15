@@ -12,9 +12,30 @@
     const countryName=country!=="ALL"?new Intl.DisplayNames(["en"],{type:"region"}).of(country):"";
     return {query,country,period:PERIODS.includes(input.period)?input.period:"24h",countryName};
   }
+  function fullyGrouped(query){
+    // GDELT cannot nest Boolean OR groups. Only preserve an outer pair
+    // when it already wraps the *entire* expression, not "(a) AND (b)".
+    if(!query.startsWith("(")||!query.endsWith(")"))return false;
+    let depth=0,quoted=false;
+    for(let i=0;i<query.length;i++){
+      const ch=query[i];
+      if(ch==='"'&&(i===0||query[i-1]!=="\\") ){quoted=!quoted;continue}
+      if(quoted)continue;
+      if(ch==="(")depth++;
+      else if(ch===")"){
+        depth--;
+        if(depth<0||(depth===0&&i<query.length-1))return false;
+      }
+    }
+    return depth===0&&!quoted;
+  }
   function url(input){
     const opts=options(input),u=new URL(ENDPOINT);
-    u.search=new URLSearchParams({query:opts.countryName?'('+opts.query+') "'+opts.countryName+'"':opts.query,mode:"artlist",format:"json",sort:"datedesc",maxrecords:String(LIMIT),timespan:opts.period});
+    const grouped=fullyGrouped(opts.query)?opts.query:"("+opts.query+")";
+    // Append the country as an AND condition; do not double-nest an
+    // existing (term OR term) group from the user's query.
+    const terms=opts.countryName?grouped+' "'+opts.countryName+'"':opts.query;
+    u.search=new URLSearchParams({query:terms,mode:"artlist",format:"json",sort:"datedesc",maxrecords:String(LIMIT),timespan:opts.period});
     return u.href;
   }
   function safeUrl(value){
