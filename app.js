@@ -1459,14 +1459,14 @@ async function boot(){
   try{
     const responses=await Promise.all([fetch("config/sources.json",{cache:"no-store"}),fetch("data/news.json",{cache:"no-store"})]);
     if(responses.some(r=>!r.ok))throw new Error("Snapshot oder Quellenliste konnte nicht geladen werden");
-    catalog=await responses[0].json();
-    news=await responses[1].json();
-    if(!Array.isArray(catalog.sources)||!Array.isArray(news.articles)||!Array.isArray(news.sources))throw new Error("Ungültiges Datenformat");
+    const nextCatalog=await responses[0].json();
+    const nextNews=await responses[1].json();
+    if(!Array.isArray(nextCatalog.sources)||!window.PoliticsSnapshotSync)throw Error("Ungültiger Quellkatalog");
+    // Same schema-3 contract for Web boot and future in-place updates.
+    window.PoliticsSnapshotSync.validate(nextNews);
+    catalog=nextCatalog;news=nextNews;
     if(state.newsFeed!=="ALL"&&!catalog.sources.some(s=>s.enabled&&s.id===state.newsFeed))state.newsFeed="ALL";
-    const date=new Date(news.last_success_at||0),age=Date.now()-date.getTime();
-    if(news.last_success_at && age>=0 && age<1000*60*90)sync.textContent="Feed-Snapshot · "+time(news.last_success_at);
-    else if(news.last_success_at)sync.textContent="Datenstand veraltet · "+time(news.last_success_at);
-    else sync.textContent="Noch kein Feed-Abruf";
+    showRssStatus();
   }catch(err){
     console.warn("PoliticsFeed data load:",err);
     sync.textContent="Daten nicht geladen";
@@ -1524,6 +1524,13 @@ async function boot(){
   const hash=location.hash.replace("#","");
   if(["dashboard","news","world","germany","elections","parties","governments","chronicle","sources","settings"].includes(hash))state.view=hash;
   changeView(state.view);
+  if(location.hostname!=="appassets.androidplatform.net"){
+    document.addEventListener("visibilitychange",()=>{
+      if(!document.hidden)refreshNewsSnapshot({automatic:true});
+    });
+    window.setInterval(()=>refreshNewsSnapshot({automatic:true}),5*60*1000);
+    if(state.autoNewsRefresh)refreshNewsSnapshot({automatic:true});
+  }
 }
 boot();
 
