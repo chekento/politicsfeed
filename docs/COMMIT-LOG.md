@@ -3,9 +3,65 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **717**
+Anzahl dokumentierter Commits: **719**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-11-15T15:01:02+01:00 · `7294e7be9320`
+
+**Commit:** feat: integrate safe i18n, RSS live sync, search/maps fixes and 64 verified government source links
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/7294e7be9320c7151206250e1bee0c1ccae4efdc)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `.github/workflows/android-debug.yml` |
+| M | `.github/workflows/ci.yml` |
+| M | `.github/workflows/visual.yml` |
+| M | `android/src/main/java/cloud/kosch/politicsfeed/MainActivity.java` |
+| M | `android/src/main/java/cloud/kosch/politicsfeed/SnapshotValidator.java` |
+| M | `android/src/test/java/cloud/kosch/politicsfeed/SnapshotValidatorTest.java` |
+| M | `app.js` |
+| M | `config/party-registers.json` |
+| A | `data/government-source-plan.json` |
+| M | `data/governments.json` |
+| A | `docs/GOVERNMENT-AUDIT-2026-11-15.md` |
+| A | `docs/SNAPSHOT-SYNC.md` |
+| M | `docs/TRANSLATION.md` |
+| M | `index.html` |
+| M | `live-news.js` |
+| A | `locales/manifest.json` |
+| A | `locales/source.de.json` |
+| A | `scripts/build_ui_locales.py` |
+| A | `scripts/government_source_plan.cjs` |
+| M | `scripts/package_android_assets.py` |
+| M | `services/google_translation.py` |
+| A | `snapshot-sync.js` |
+| M | `styles.css` |
+| M | `tests/design_ui.py` |
+| A | `tests/i18n_ui.py` |
+| M | `tests/smoke_ui.py` |
+| A | `tests/snapshot_ui.py` |
+| M | `tests/test_android_packaging.py` |
+| M | `tests/test_google_translation.py` |
+| A | `tests/test_government_source_plan.cjs` |
+| M | `tests/test_governments.cjs` |
+| M | `tests/test_live_news.cjs` |
+| A | `tests/test_party_authority_leads.cjs` |
+| A | `tests/test_snapshot_sync.cjs` |
+| M | `tests/test_translation.cjs` |
+| M | `tests/usability_ui.py` |
+| M | `translation.js` |
+
+## 2026-11-15T13:21:50Z · `ca9b1210e49f`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/ca9b1210e49ffe94b31f69b8ecb28b07dfe0abe9)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-11-15T14:21:39+01:00 · `7c8c2a995ad1`
 
