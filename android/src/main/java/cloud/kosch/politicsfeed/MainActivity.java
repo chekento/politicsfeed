@@ -6,6 +6,9 @@ import android.app.AlertDialog;
 import android.widget.Toast;
 import java.io.*;
 import java.net.*;
+import android.os.Handler;
+import android.os.Looper;
+import android.content.SharedPreferences;
 import java.nio.charset.StandardCharsets;
 import android.util.AtomicFile;
 import android.content.ActivityNotFoundException;
@@ -45,6 +48,18 @@ public final class MainActivity extends Activity {
     private static final String HOME = "https://" + ASSET_HOST + ASSET_ROOT + "index.html";
     private WebView webView;
     private boolean snapshotBusy;
+    private boolean foreground;
+    private boolean reloadOnResume;
+    private static final long FOREGROUND_REFRESH_MS = 30L * 60L * 1000L;
+    private static final String SYNC_PREFS = "politicsfeed_native_snapshot";
+    private final Handler mainHandler = new Handler(Looper.getMainLooper());
+    private final Runnable foregroundRefreshCheck = new Runnable() {
+        @Override public void run() {
+            if (!foreground) return;
+            checkAutoSyncDue();
+            mainHandler.postDelayed(this, FOREGROUND_REFRESH_MS);
+        }
+    };
     private static final int IMPORT_SNAPSHOT = 18;
     private static final int CHOOSE_WEB_FILE = 19;
     private static final int EXPORT_SETTINGS = 20;
@@ -111,6 +126,14 @@ public final class MainActivity extends Activity {
                 }
                 if (isPackagedAppUrl(uri) && (ASSET_ROOT + "snapshot-sync").equals(uri.getPath())) {
                     if (request.hasGesture()) confirmSync();
+                    return true;
+                }
+                if (isPackagedAppUrl(uri) && (ASSET_ROOT + "snapshot-auto").equals(uri.getPath())) {
+                    if (request.hasGesture()) confirmAutoSync();
+                    return true;
+                }
+                if (isPackagedAppUrl(uri) && (ASSET_ROOT + "snapshot-opt-out").equals(uri.getPath())) {
+                    if (request.hasGesture()) disableAutoSync();
                     return true;
                 }
                 if (isPackagedAppUrl(uri)) return false;
@@ -224,31 +247,77 @@ public final class MainActivity extends Activity {
         while((n=stream.read(buffer))!=-1){if(out.size()+n>SnapshotValidator.MAX_BYTES)throw new IOException("Snapshot zu groß");out.write(buffer,0,n);}return out.toByteArray();
     }
 
-    private void storeSnapshot(byte[] bytes) throws Exception {
-        SnapshotValidator.validate(bytes);
-        AtomicFile file=new AtomicFile(new File(getFilesDir(),"news-snapshot.json"));
-        FileOutputStream out=null;
-        try{out=file.startWrite();out.write(bytes);file.finishWrite(out);}
-        catch(IOException e){if(out!=null)file.failWrite(out);throw e;}
+    private boolean storeSnapshot(byte[] bytes) throws Exception {
+        JSONObject candidate = SnapshotValidator.validate(bytes);
+        File cached = new File(getFilesDir(), "news-snapshot.json");
+        AtomicFile file = new AtomicFile(cached);
+
+        // A downloaded old/duplicate snapshot cannot overwrite a newer bundled
+        // or already cached one; the user's last-good snapshot stays intact.
+        try(InputStream embedded = getAssets().open("politicsfeed/data/news.json")) {
+            JSONObject bundled = SnapshotValidator.validate(readSnapshot(embedded));
+            if(!SnapshotValidator.isNewer(candidate, bundled)) return false;
+        }
+        if (cached.exists()) {
+            try(InputStream prior = file.openRead()) {
+                JSONObject previous = SnapshotValidator.validate(readSnapshot(prior));
+                if(!SnapshotValidator.isNewer(candidate, previous)) return false;
+            } catch (IOException | org.json.JSONException | IllegalArgumentException ignored) {
+                // Corrupt former cache is recoverable; the new data is validated.
+            }
+        }
+
+        FileOutputStream out = null;
+        try {out = file.startWrite();out.write(bytes);file.finishWrite(out);}
+        catch(IOException error) {if(out != null)file.failWrite(out);throw error;}
+        return true;
     }
 
-    private void finishSnapshot(boolean success) {
-        runOnUiThread(()->{snapshotBusy=false;if(isFinishing()||isDestroyed())return;
-            Toast.makeText(this,success?"Nachrichten-Snapshot aktualisiert":"Abgleich fehlgeschlagen. Der bisherige Snapshot bleibt verfügbar.",Toast.LENGTH_LONG).show();
-            if(success&&webView!=null)webView.reload();});
+    private void finishSnapshot(boolean success, boolean changed, boolean showToast) {
+        runOnUiThread(() -> {
+            snapshotBusy = false;
+            if(isFinishing() || isDestroyed())return;
+            if(showToast)Toast.makeText(this,
+                success ? (changed ? "Nachrichten-Snapshot aktualisiert" : "Snapshot bereits aktuell oder neuer vorhanden")
+                        : "Abgleich fehlgeschlagen. Der bisherige Snapshot bleibt verfügbar.",
+                Toast.LENGTH_LONG).show();
+            if (success && changed && webView != null) {
+                if (foreground) webView.reload();
+                else reloadOnResume = true;
+            }
+        });
     }
 
-    private void refreshSnapshot() {
-        if(snapshotBusy)return;snapshotBusy=true;
-        new Thread(()->{boolean success=false;HttpURLConnection connection=null;
-            try{URL url=new URL(BuildConfig.SNAPSHOT_URL);
-                if(!"https".equals(url.getProtocol())||url.getUserInfo()!=null)throw new IOException("HTTPS erforderlich");
-                connection=(HttpURLConnection)url.openConnection();connection.setInstanceFollowRedirects(false);
-                connection.setConnectTimeout(12000);connection.setReadTimeout(15000);connection.setRequestProperty("Accept","application/json");
-                if(connection.getResponseCode()!=200)throw new IOException("Snapshot nicht verfügbar");
-                try(InputStream in=connection.getInputStream()){storeSnapshot(readSnapshot(in));}success=true;
-            }catch(Exception ignored){/* Preserve known-good cache. */}
-            finally{if(connection!=null)connection.disconnect();finishSnapshot(success);}
+    private void refreshSnapshot() {refreshSnapshot(true);}
+
+    private void refreshSnapshot(boolean showToast) {
+        if(snapshotBusy || BuildConfig.SNAPSHOT_URL.isEmpty())return;
+        snapshotBusy=true;
+        getSharedPreferences(SYNC_PREFS, MODE_PRIVATE).edit()
+            .putLong("last_attempt", System.currentTimeMillis()).apply();
+        new Thread(() -> {
+            boolean success=false, changed=false;
+            HttpURLConnection connection=null;
+            try {
+                URL url=new URL(BuildConfig.SNAPSHOT_URL);
+                if(!"https".equals(url.getProtocol()) || url.getUserInfo()!=null)
+                    throw new IOException("HTTPS required");
+                connection=(HttpURLConnection)url.openConnection();
+                connection.setInstanceFollowRedirects(false);
+                connection.setConnectTimeout(12000);
+                connection.setReadTimeout(15000);
+                connection.setRequestProperty("Accept","application/json");
+                if(connection.getResponseCode()!=200)throw new IOException("No valid snapshot response");
+                // The downloader has a hard byte limit; 3xx never follows to a new host.
+                try(InputStream in=connection.getInputStream()) {
+                    changed=storeSnapshot(readSnapshot(in));
+                }
+                success=true;
+            }catch(Exception ignored){/* last-good cache always retained */}
+            finally {
+                if(connection!=null)connection.disconnect();
+                finishSnapshot(success,changed,showToast);
+            }
         },"politicsfeed-snapshot").start();
     }
 
@@ -269,9 +338,12 @@ public final class MainActivity extends Activity {
         }
         if(requestCode!=IMPORT_SNAPSHOT||resultCode!=RESULT_OK||data==null||data.getData()==null||snapshotBusy)return;
         final Uri uri=data.getData();snapshotBusy=true;
-        new Thread(()->{boolean success=false;try(InputStream in=getContentResolver().openInputStream(uri)){
-            if(in==null)throw new IOException("Keine Datei");storeSnapshot(readSnapshot(in));success=true;
-        }catch(Exception ignored){}finally{finishSnapshot(success);}},"politicsfeed-import").start();
+        new Thread(()->{boolean success=false, changed=false;
+            try(InputStream in=getContentResolver().openInputStream(uri)){
+                if(in==null)throw new IOException("Keine Datei");
+                changed=storeSnapshot(readSnapshot(in));success=true;
+            }catch(Exception ignored){}finally{finishSnapshot(success,changed,true);}
+        },"politicsfeed-import").start();
     }
 
     private static boolean isPackagedAppUrl(Uri uri) {
@@ -314,6 +386,7 @@ public final class MainActivity extends Activity {
     }
 
     @Override protected void onDestroy() {
+        mainHandler.removeCallbacks(foregroundRefreshCheck);
         if(pendingFileCallback!=null){pendingFileCallback.onReceiveValue(null);pendingFileCallback=null;}
         pendingSettingsExport=null;
         if (webView != null) {
