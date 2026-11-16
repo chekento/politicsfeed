@@ -255,6 +255,19 @@
     "partyWatchTerms": "Manage manual research terms ({count})",
     "partyNamesByCountry": "Documented names by country",
     "partyCountryChartNote": "Partial catalog; not party strength or complete coverage.",
-    "partyMethod": "Sources, country coverage and methodology"
+    "partyMethod": "Sources, country coverage and methodology",
+    "regionChoose": "Choose a region",
+    "regionUnavailable": "The official directory could not be loaded.",
+    "regionState": "Federal state",
+    "regionDistrict": "District / independent city",
+    "regionMunicipality": "Municipality / town",
+    "regionWhole": "Entire area: {name}",
+    "regionSearch": "Search municipality or official code",
+    "regionSearchHint": "At least 3 characters; place name, district, state or 8-digit municipality code.",
+    "regionSearchCount": "Showing {shown} of {total} matches. Narrow your search for other places.",
+    "regionNoResults": "No municipality found in this directory. Check the name or official code.",
+    "regionEdition": "Official directory dated {date}. Later boundary changes may be missing.",
+    "regionCoverageNote": "Directory coverage and news coverage are separate. Selecting a municipality does not guarantee local RSS news.",
+    "regionOfficialSource": "Source: Federal and State Statistical Offices ↗"
   }
 }

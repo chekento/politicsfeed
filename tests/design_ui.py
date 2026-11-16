@@ -168,7 +168,9 @@ try:
    page.locator('.sidebar [data-view="settings"]').click()
    page.locator('select[aria-label="Standort-Land manuell auswählen"]').select_option('DE')
    page.get_by_role('button',name='Region übernehmen',exact=True).click()
-   page.locator('select[aria-label="Amtlich bestätigte Region manuell auswählen"]').select_option('AHRENSBURG')
+   page.get_by_label("Bundesland",exact=True).select_option("SH")
+   page.get_by_label("Kreis / kreisfreie Stadt",exact=True).select_option("STORMARN")
+   page.get_by_label("Gemeinde / Stadt",exact=True).select_option("AHRENSBURG")
    page.locator('.sidebar [data-view="world"]').click()
    assert page.locator('.verified-region-panel').count()==1
    assert '01062001' in page.locator('.verified-region-panel').inner_text()
