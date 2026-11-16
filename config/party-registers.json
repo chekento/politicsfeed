@@ -1,9 +1,20 @@
 {
   "schema": 1,
   "updated_on": "2026-11-16",
-  "scope": "Official candidate national party-register source directory; entries do not constitute a party data import, a licensing approval or complete global coverage.",
-  "countries_with_primary_source_lead": 46,
+  "scope": "Primary electoral, parliamentary, institutional and official observer source directory; entries are not a full national legal party register, a bulk data import, a reuse-rights approval or complete global coverage.",
+  "countries_with_primary_source_lead": 57,
   "registries": [
+    {
+      "country": "AM",
+      "authority": "Parliamentary Assembly of the Council of Europe",
+      "title": "Political names · source-scoped listing",
+      "url": "https://pace.coe.int/en/files/36276/html",
+      "record_type": "official_electoral_label_listing_not_full_legal_register",
+      "national_scope": "Eight named electoral forces in the official Council of Europe observation report on the 7 June 2026 Armenian election. International first-party observation report, not an Armenian domestic party register. No leader, vote, seat, current activity or legal-status fields imported.",
+      "accessed_on": "2026-11-16",
+      "status": "reference_verified",
+      "intake": "manual_primary_source_name_review"
+    },
     {
       "country": "AR",
       "authority": "Cámara Nacional Electoral",
@@ -36,6 +47,17 @@
       "accessed_on": "2026-11-10",
       "status": "reference_verified",
       "intake": "manual_primary_source_review"
+    },
+    {
+      "country": "BA",
+      "authority": "Parliamentary Assembly of Bosnia and Herzegovina",
+      "title": "Political names · source-scoped listing",
+      "url": "https://parlament.ba/Content/Read/64?lang=en",
+      "record_type": "official_parliamentary_label_listing_not_full_legal_register",
+      "national_scope": "Eight named caucus labels from the 2022–2026 section only. Joint caucuses remain single labels; earlier legislative sections, generic Serbian/Mixed caucuses and personal/contact details excluded. No countrywide party register or current mandate status inferred.",
+      "accessed_on": "2026-11-16",
+      "status": "reference_verified",
+      "intake": "manual_primary_source_name_review"
     },
     {
       "country": "BE",
@@ -126,6 +148,17 @@
       "intake": "manual_primary_source_name_review"
     },
     {
+      "country": "CY",
+      "authority": "House of Representatives of Cyprus",
+      "title": "Political names · source-scoped listing",
+      "url": "https://www.parliament.cy/easyconsole.cfm/id/34034",
+      "record_type": "official_electoral_label_listing_not_full_legal_register",
+      "national_scope": "Nineteen party/movement/combination labels in the official account of the 24 May 2026 parliamentary election. Labels remain whole; individual candidates, vote totals, seat counts and present legal status are not imported.",
+      "accessed_on": "2026-11-16",
+      "status": "reference_verified",
+      "intake": "manual_primary_source_name_review"
+    },
+    {
       "country": "CZ",
       "authority": "Poslanecká sněmovna Parlamentu České republiky",
       "title": "Official source names · bounded intake",
@@ -155,6 +188,17 @@
       "record_type": "official_parliamentary_listing_not_general_legal_register",
       "national_scope": "Names in the Folketing party directory, including Greenlandic and Faroese parliamentary parties. Does not imply a complete Danish legal register or national eligibility.",
       "accessed_on": "2026-11-14",
+      "status": "reference_verified",
+      "intake": "manual_primary_source_name_review"
+    },
+    {
+      "country": "DO",
+      "authority": "Junta Central Electoral de la República Dominicana",
+      "title": "Organizaciones políticas · edition 21.09.2026",
+      "url": "https://jce.gob.do/portaltransparencia/Repositorio/Vista-Escritorio?Command=Core_Download&EntryId=32053&Method=attachment",
+      "record_type": "official_party_directory_partial_name_intake",
+      "national_scope": "Partial intake of eleven national party-name headings from pages 1–6 of the JCE directory updated 21 September 2026. The rest of the directory is not imported. Names/acronyms only; addresses, contacts, officials, present activity and independently verified legal status excluded.",
+      "accessed_on": "2026-11-16",
       "status": "reference_verified",
       "intake": "manual_primary_source_name_review"
     },
@@ -232,6 +276,17 @@
       "record_type": "official_manifesto_directory_name_not_complete_legal_status_audit",
       "national_scope": "Four names and abbreviations in the government commission’s manifesto directory. This is not an electoral registration or current parliamentary membership list. Source spelling retained.",
       "accessed_on": "2026-11-15",
+      "status": "reference_verified",
+      "intake": "manual_primary_source_name_review"
+    },
+    {
+      "country": "GR",
+      "authority": "Hellenic Parliament",
+      "title": "Political names · source-scoped listing",
+      "url": "https://www.hellenicparliament.gr/en/Vouleftes/Ana-Koinovouleftiki-Omada/",
+      "record_type": "official_parliamentary_label_listing_not_full_legal_register",
+      "national_scope": "Seven named group labels in the retrieved parliamentary table. Generic INDEPENDENT row excluded. No membership counts, current legal registration or nationwide party total inferred.",
+      "accessed_on": "2026-11-16",
       "status": "reference_verified",
       "intake": "manual_primary_source_name_review"
     },
@@ -335,6 +390,17 @@
       "intake": "manual_primary_source_name_review"
     },
     {
+      "country": "LT",
+      "authority": "Seimas of the Republic of Lithuania",
+      "title": "Political names · source-scoped listing",
+      "url": "https://www.lrs.lt/sip/portal.show?p_k=2&p_r=35342",
+      "record_type": "official_parliamentary_label_listing_not_full_legal_register",
+      "national_scope": "Six named political groups from the official indexed table only. The explanatory majority/opposition text mixes older groups, so it is not imported. Direct retrieval returned 403; non-attached members, counts and present legal status excluded.",
+      "accessed_on": "2026-11-16",
+      "status": "reference_verified",
+      "intake": "manual_primary_source_name_review"
+    },
+    {
       "country": "LU",
       "authority": "Chambre des Députés du Grand-Duché de Luxembourg",
       "title": "Official source names · bounded intake",
@@ -366,6 +432,17 @@
       "accessed_on": "2026-11-15",
       "status": "reference_verified",
       "intake": "manual_primary_source_review"
+    },
+    {
+      "country": "NA",
+      "authority": "Electoral Commission of Namibia",
+      "title": "Political names · source-scoped listing",
+      "url": "https://www.ecn.na/political-parties/",
+      "record_type": "official_registered_name_listing_not_full_legal_register",
+      "national_scope": "Twenty-five accordion name headings in the retrieved ECN directory. Original directory names/abbreviations preserved, including wording differences from the 2024 election report. No personal contacts, addresses, officeholders or independently confirmed legal status imported.",
+      "accessed_on": "2026-11-16",
+      "status": "reference_verified",
+      "intake": "manual_primary_source_name_review"
     },
     {
       "country": "NG",
@@ -434,6 +511,17 @@
       "intake": "manual_primary_source_review"
     },
     {
+      "country": "PY",
+      "authority": "Tribunal Superior de Justicia Electoral del Paraguay",
+      "title": "Political names · source-scoped listing",
+      "url": "https://tsje.gov.py/participantes",
+      "record_type": "official_electoral_label_listing_not_full_legal_register",
+      "national_scope": "Party section of the official indexed 2026 municipal-election participant table. Movements and alliances are separate sections and excluded. Direct HTML had no readable table. No legal-status, candidate, seat or vote claims inferred.",
+      "accessed_on": "2026-11-16",
+      "status": "reference_verified",
+      "intake": "manual_primary_source_name_review"
+    },
+    {
       "country": "RO",
       "authority": "Camera Deputaților",
       "title": "Official source names · bounded intake",
@@ -441,6 +529,28 @@
       "record_type": "official_parliamentary_label_not_complete_legal_status_audit",
       "national_scope": "2024-present parliamentary group labels. Generic group prefix/grammatical connector removed, source spelling retained. Minority and unattached categories excluded; former POT group not imported as current UPR identity.",
       "accessed_on": "2026-11-15",
+      "status": "reference_verified",
+      "intake": "manual_primary_source_name_review"
+    },
+    {
+      "country": "RS",
+      "authority": "National Assembly of the Republic of Serbia",
+      "title": "Political names · source-scoped listing",
+      "url": "https://www.parlament.gov.rs/national-assembly/organisation-and-support-service/parliamentary-groups.513.html",
+      "record_type": "official_parliamentary_label_listing_not_full_legal_register",
+      "national_scope": "Eighteen named parliamentary groups of the 14th legislature. Group and alliance labels are not split into presumed constituent parties. Names of politicians within official group labels are retained, not imported as officeholders; no legal status or membership counts inferred.",
+      "accessed_on": "2026-11-16",
+      "status": "reference_verified",
+      "intake": "manual_primary_source_name_review"
+    },
+    {
+      "country": "SE",
+      "authority": "Sveriges riksdag",
+      "title": "Parliamentary party names · source edition",
+      "url": "https://www.riksdagen.se/en/glossary/",
+      "record_type": "official_parliamentary_listing_not_general_legal_register",
+      "national_scope": "Eight party designations in the Riksdag glossary. Names and bilingual aliases only; not a complete legal register.",
+      "accessed_on": "2026-11-14",
       "status": "reference_verified",
       "intake": "manual_primary_source_name_review"
     },
@@ -456,13 +566,13 @@
       "intake": "discovery_not_yet_imported"
     },
     {
-      "country": "SE",
-      "authority": "Sveriges riksdag",
-      "title": "Parliamentary party names · source edition",
-      "url": "https://www.riksdagen.se/en/glossary/",
-      "record_type": "official_parliamentary_listing_not_general_legal_register",
-      "national_scope": "Eight party designations in the Riksdag glossary. Names and bilingual aliases only; not a complete legal register.",
-      "accessed_on": "2026-11-14",
+      "country": "SG",
+      "authority": "Elections Department Singapore",
+      "title": "Political names · source-scoped listing",
+      "url": "https://www.eld.gov.sg/partyabbrev.html",
+      "record_type": "official_electoral_label_listing_not_full_legal_register",
+      "national_scope": "Historical electoral name/abbreviation directory, last updated 23 April 2025. Includes past and dormant election participants; not a current legal party register. Independent Candidate excluded.",
+      "accessed_on": "2026-11-16",
       "status": "reference_verified",
       "intake": "manual_primary_source_name_review"
     },
@@ -507,6 +617,17 @@
       "record_type": "senate_party_affiliations_not_full_register",
       "national_scope": "Democratic und Republican sind amtlich sichtbare Fraktions-/Parteinamen; keine Aussage über vollständige Parteienlandschaft der Bundesstaaten.",
       "accessed_on": "2026-11-15",
+      "status": "reference_verified",
+      "intake": "manual_primary_source_name_review"
+    },
+    {
+      "country": "UY",
+      "authority": "Corte Electoral del Uruguay",
+      "title": "Political names · source-scoped listing",
+      "url": "https://www.gub.uy/corte-electoral/comunicacion/publicaciones/programas-gobierno-nacional",
+      "record_type": "official_manifesto_directory_name_listing_not_full_legal_register",
+      "national_scope": "Eleven named manifesto download labels in the official 2024 election directory for the 2025–2030 programme period. No manifesto content, current legal eligibility or full party registry copied.",
+      "accessed_on": "2026-11-16",
       "status": "reference_verified",
       "intake": "manual_primary_source_name_review"
     },

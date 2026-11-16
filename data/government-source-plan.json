@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "source_date": "2026-11-15",
+  "source_date": "2026-11-16",
   "country_scope": 195,
-  "countries_with_primary_institutional_link": 64,
-  "countries_needing_link": 131,
+  "countries_with_primary_institutional_link": 80,
+  "countries_needing_link": 115,
   "policy": "A linked official institution is not a verified current cabinet, party list, completed rights audit or 195-country political dataset. Unknown country coverage is not zero political activity.",
   "plans": [
     {
@@ -66,32 +66,26 @@
     {
       "country_iso2": "AL",
       "country_name_for_discovery": "Albania",
-      "institutional_link_status": "needs_primary_source",
-      "verified_institutional_source_id": null,
-      "official_source_url": null,
-      "official_link_checked_on": null,
+      "institutional_link_status": "source_linked",
+      "verified_institutional_source_id": "gov-al-executive-overview",
+      "official_source_url": "https://www.kryeministria.al/en/menu-qeveria/",
+      "official_link_checked_on": "2026-11-16",
       "cabinet_people_status": "not_imported_or_verified",
       "party_registry_status": "independent_country_level_review_required",
       "source_reuse_rights": "not_cleared",
-      "research_queries": [
-        "\"Albania\" national government cabinet official members",
-        "\"Albania\" ministry of government official site"
-      ]
+      "research_queries": []
     },
     {
       "country_iso2": "AM",
       "country_name_for_discovery": "Armenia",
-      "institutional_link_status": "needs_primary_source",
-      "verified_institutional_source_id": null,
-      "official_source_url": null,
-      "official_link_checked_on": null,
+      "institutional_link_status": "source_linked",
+      "verified_institutional_source_id": "gov-am-executive-overview",
+      "official_source_url": "https://gov.am/en",
+      "official_link_checked_on": "2026-11-16",
       "cabinet_people_status": "not_imported_or_verified",
       "party_registry_status": "independent_country_level_review_required",
       "source_reuse_rights": "not_cleared",
-      "research_queries": [
-        "\"Armenia\" national government cabinet official members",
-        "\"Armenia\" ministry of government official site"
-      ]
+      "research_queries": []
     },
     {
       "country_iso2": "AO",
@@ -162,17 +156,14 @@
     {
       "country_iso2": "BA",
       "country_name_for_discovery": "Bosnia & Herzegovina",
-      "institutional_link_status": "needs_primary_source",
-      "verified_institutional_source_id": null,
-      "official_source_url": null,
-      "official_link_checked_on": null,
+      "institutional_link_status": "source_linked",
+      "verified_institutional_source_id": "gov-ba-executive-overview",
+      "official_source_url": "https://www.vijeceministara.gov.ba/en/about-council-of-ministers",
+      "official_link_checked_on": "2026-11-16",
       "cabinet_people_status": "not_imported_or_verified",
       "party_registry_status": "independent_country_level_review_required",
       "source_reuse_rights": "not_cleared",
-      "research_queries": [
-        "\"Bosnia & Herzegovina\" national government cabinet official members",
-        "\"Bosnia & Herzegovina\" ministry of government official site"
-      ]
+      "research_queries": []
     },
     {
       "country_iso2": "BB",
@@ -234,17 +225,14 @@
     {
       "country_iso2": "BG",
       "country_name_for_discovery": "Bulgaria",
-      "institutional_link_status": "needs_primary_source",
-      "verified_institutional_source_id": null,
-      "official_source_url": null,
-      "official_link_checked_on": null,
+      "institutional_link_status": "source_linked",
+      "verified_institutional_source_id": "gov-bg-executive-overview",
+      "official_source_url": "https://www.gov.bg/en",
+      "official_link_checked_on": "2026-11-16",
       "cabinet_people_status": "not_imported_or_verified",
       "party_registry_status": "independent_country_level_review_required",
       "source_reuse_rights": "not_cleared",
-      "research_queries": [
-        "\"Bulgaria\" national government cabinet official members",
-        "\"Bulgaria\" ministry of government official site"
-      ]
+      "research_queries": []
     },
     {
       "country_iso2": "BH",
@@ -1050,17 +1038,14 @@
     {
       "country_iso2": "HU",
       "country_name_for_discovery": "Hungary",
-      "institutional_link_status": "needs_primary_source",
-      "verified_institutional_source_id": null,
-      "official_source_url": null,
-      "official_link_checked_on": null,
+      "institutional_link_status": "source_linked",
+      "verified_institutional_source_id": "gov-hu-executive-overview",
+      "official_source_url": "https://kormany.hu/kormanyzat",
+      "official_link_checked_on": "2026-11-16",
       "cabinet_people_status": "not_imported_or_verified",
       "party_registry_status": "independent_country_level_review_required",
       "source_reuse_rights": "not_cleared",
-      "research_queries": [
-        "\"Hungary\" national government cabinet official members",
-        "\"Hungary\" ministry of government official site"
-      ]
+      "research_queries": []
     },
     {
       "country_iso2": "ID",
@@ -1332,17 +1317,14 @@
     {
       "country_iso2": "KZ",
       "country_name_for_discovery": "Kazakhstan",
-      "institutional_link_status": "needs_primary_source",
-      "verified_institutional_source_id": null,
-      "official_source_url": null,
-      "official_link_checked_on": null,
+      "institutional_link_status": "source_linked",
+      "verified_institutional_source_id": "gov-kz-executive-overview",
+      "official_source_url": "https://primeminister.kz/en/government/composition/",
+      "official_link_checked_on": "2026-11-16",
       "cabinet_people_status": "not_imported_or_verified",
       "party_registry_status": "independent_country_level_review_required",
       "source_reuse_rights": "not_cleared",
-      "research_queries": [
-        "\"Kazakhstan\" national government cabinet official members",
-        "\"Kazakhstan\" ministry of government official site"
-      ]
+      "research_queries": []
     },
     {
       "country_iso2": "LA",
@@ -1404,17 +1386,14 @@
     {
       "country_iso2": "LK",
       "country_name_for_discovery": "Sri Lanka",
-      "institutional_link_status": "needs_primary_source",
-      "verified_institutional_source_id": null,
-      "official_source_url": null,
-      "official_link_checked_on": null,
+      "institutional_link_status": "source_linked",
+      "verified_institutional_source_id": "gov-lk-executive-overview",
+      "official_source_url": "https://www.cabinetoffice.gov.lk/cab/index.php?id=12&lang=en&option=com_content",
+      "official_link_checked_on": "2026-11-16",
       "cabinet_people_status": "not_imported_or_verified",
       "party_registry_status": "independent_country_level_review_required",
       "source_reuse_rights": "not_cleared",
-      "research_queries": [
-        "\"Sri Lanka\" national government cabinet official members",
-        "\"Sri Lanka\" ministry of government official site"
-      ]
+      "research_queries": []
     },
     {
       "country_iso2": "LR",
@@ -1527,17 +1506,14 @@
     {
       "country_iso2": "MD",
       "country_name_for_discovery": "Moldova",
-      "institutional_link_status": "needs_primary_source",
-      "verified_institutional_source_id": null,
-      "official_source_url": null,
-      "official_link_checked_on": null,
+      "institutional_link_status": "source_linked",
+      "verified_institutional_source_id": "gov-md-executive-overview",
+      "official_source_url": "https://gov.md/en/structure",
+      "official_link_checked_on": "2026-11-16",
       "cabinet_people_status": "not_imported_or_verified",
       "party_registry_status": "independent_country_level_review_required",
       "source_reuse_rights": "not_cleared",
-      "research_queries": [
-        "\"Moldova\" national government cabinet official members",
-        "\"Moldova\" ministry of government official site"
-      ]
+      "research_queries": []
     },
     {
       "country_iso2": "ME",
@@ -1587,17 +1563,14 @@
     {
       "country_iso2": "MK",
       "country_name_for_discovery": "North Macedonia",
-      "institutional_link_status": "needs_primary_source",
-      "verified_institutional_source_id": null,
-      "official_source_url": null,
-      "official_link_checked_on": null,
+      "institutional_link_status": "source_linked",
+      "verified_institutional_source_id": "gov-mk-executive-overview",
+      "official_source_url": "https://vlada.mk/en-GB/vlada/sostav-na-vlada",
+      "official_link_checked_on": "2026-11-16",
       "cabinet_people_status": "not_imported_or_verified",
       "party_registry_status": "independent_country_level_review_required",
       "source_reuse_rights": "not_cleared",
-      "research_queries": [
-        "\"North Macedonia\" national government cabinet official members",
-        "\"North Macedonia\" ministry of government official site"
-      ]
+      "research_queries": []
     },
     {
       "country_iso2": "ML",
@@ -1674,17 +1647,14 @@
     {
       "country_iso2": "MU",
       "country_name_for_discovery": "Mauritius",
-      "institutional_link_status": "needs_primary_source",
-      "verified_institutional_source_id": null,
-      "official_source_url": null,
-      "official_link_checked_on": null,
+      "institutional_link_status": "source_linked",
+      "verified_institutional_source_id": "gov-mu-executive-overview",
+      "official_source_url": "https://pmo.govmu.org/Pages/My_Cabinet.aspx",
+      "official_link_checked_on": "2026-11-16",
       "cabinet_people_status": "not_imported_or_verified",
       "party_registry_status": "independent_country_level_review_required",
       "source_reuse_rights": "not_cleared",
-      "research_queries": [
-        "\"Mauritius\" national government cabinet official members",
-        "\"Mauritius\" ministry of government official site"
-      ]
+      "research_queries": []
     },
     {
       "country_iso2": "MV",
@@ -1967,7 +1937,7 @@
     },
     {
       "country_iso2": "PS",
-      "country_name_for_discovery": "Palestine",
+      "country_name_for_discovery": "Palestinian Territories",
       "institutional_link_status": "needs_primary_source",
       "verified_institutional_source_id": null,
       "official_source_url": null,
@@ -1976,8 +1946,8 @@
       "party_registry_status": "independent_country_level_review_required",
       "source_reuse_rights": "not_cleared",
       "research_queries": [
-        "\"Palestine\" national government cabinet official members",
-        "\"Palestine\" ministry of government official site"
+        "\"Palestinian Territories\" national government cabinet official members",
+        "\"Palestinian Territories\" ministry of government official site"
       ]
     },
     {
@@ -2010,17 +1980,14 @@
     {
       "country_iso2": "PY",
       "country_name_for_discovery": "Paraguay",
-      "institutional_link_status": "needs_primary_source",
-      "verified_institutional_source_id": null,
-      "official_source_url": null,
-      "official_link_checked_on": null,
+      "institutional_link_status": "source_linked",
+      "verified_institutional_source_id": "gov-py-executive-overview",
+      "official_source_url": "https://gabinetesocial.gov.py/gabinete-socia/",
+      "official_link_checked_on": "2026-11-16",
       "cabinet_people_status": "not_imported_or_verified",
       "party_registry_status": "independent_country_level_review_required",
       "source_reuse_rights": "not_cleared",
-      "research_queries": [
-        "\"Paraguay\" national government cabinet official members",
-        "\"Paraguay\" ministry of government official site"
-      ]
+      "research_queries": []
     },
     {
       "country_iso2": "QA",
@@ -2037,32 +2004,26 @@
     {
       "country_iso2": "RO",
       "country_name_for_discovery": "Romania",
-      "institutional_link_status": "needs_primary_source",
-      "verified_institutional_source_id": null,
-      "official_source_url": null,
-      "official_link_checked_on": null,
+      "institutional_link_status": "source_linked",
+      "verified_institutional_source_id": "gov-ro-executive-overview",
+      "official_source_url": "https://english.mapn.ro/internal_link/",
+      "official_link_checked_on": "2026-11-16",
       "cabinet_people_status": "not_imported_or_verified",
       "party_registry_status": "independent_country_level_review_required",
       "source_reuse_rights": "not_cleared",
-      "research_queries": [
-        "\"Romania\" national government cabinet official members",
-        "\"Romania\" ministry of government official site"
-      ]
+      "research_queries": []
     },
     {
       "country_iso2": "RS",
       "country_name_for_discovery": "Serbia",
-      "institutional_link_status": "needs_primary_source",
-      "verified_institutional_source_id": null,
-      "official_source_url": null,
-      "official_link_checked_on": null,
+      "institutional_link_status": "source_linked",
+      "verified_institutional_source_id": "gov-rs-executive-overview",
+      "official_source_url": "https://www.srbija.gov.rs/sastav/en/10",
+      "official_link_checked_on": "2026-11-16",
       "cabinet_people_status": "not_imported_or_verified",
       "party_registry_status": "independent_country_level_review_required",
       "source_reuse_rights": "not_cleared",
-      "research_queries": [
-        "\"Serbia\" national government cabinet official members",
-        "\"Serbia\" ministry of government official site"
-      ]
+      "research_queries": []
     },
     {
       "country_iso2": "RU",
@@ -2082,17 +2043,14 @@
     {
       "country_iso2": "RW",
       "country_name_for_discovery": "Rwanda",
-      "institutional_link_status": "needs_primary_source",
-      "verified_institutional_source_id": null,
-      "official_source_url": null,
-      "official_link_checked_on": null,
+      "institutional_link_status": "source_linked",
+      "verified_institutional_source_id": "gov-rw-executive-overview",
+      "official_source_url": "https://www.gov.rw/cabinet/",
+      "official_link_checked_on": "2026-11-16",
       "cabinet_people_status": "not_imported_or_verified",
       "party_registry_status": "independent_country_level_review_required",
       "source_reuse_rights": "not_cleared",
-      "research_queries": [
-        "\"Rwanda\" national government cabinet official members",
-        "\"Rwanda\" ministry of government official site"
-      ]
+      "research_queries": []
     },
     {
       "country_iso2": "SA",
@@ -2382,17 +2340,14 @@
     {
       "country_iso2": "TH",
       "country_name_for_discovery": "Thailand",
-      "institutional_link_status": "needs_primary_source",
-      "verified_institutional_source_id": null,
-      "official_source_url": null,
-      "official_link_checked_on": null,
+      "institutional_link_status": "source_linked",
+      "verified_institutional_source_id": "gov-th-executive-overview",
+      "official_source_url": "https://www.thaigov.go.th/en/cabinet/minister",
+      "official_link_checked_on": "2026-11-16",
       "cabinet_people_status": "not_imported_or_verified",
       "party_registry_status": "independent_country_level_review_required",
       "source_reuse_rights": "not_cleared",
-      "research_queries": [
-        "\"Thailand\" national government cabinet official members",
-        "\"Thailand\" ministry of government official site"
-      ]
+      "research_queries": []
     },
     {
       "country_iso2": "TJ",
@@ -2514,17 +2469,14 @@
     {
       "country_iso2": "TZ",
       "country_name_for_discovery": "Tanzania",
-      "institutional_link_status": "needs_primary_source",
-      "verified_institutional_source_id": null,
-      "official_source_url": null,
-      "official_link_checked_on": null,
+      "institutional_link_status": "source_linked",
+      "verified_institutional_source_id": "gov-tz-executive-overview",
+      "official_source_url": "https://www.ikulu.go.tz/cabinet",
+      "official_link_checked_on": "2026-11-16",
       "cabinet_people_status": "not_imported_or_verified",
       "party_registry_status": "independent_country_level_review_required",
       "source_reuse_rights": "not_cleared",
-      "research_queries": [
-        "\"Tanzania\" national government cabinet official members",
-        "\"Tanzania\" ministry of government official site"
-      ]
+      "research_queries": []
     },
     {
       "country_iso2": "UA",

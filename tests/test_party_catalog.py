@@ -76,6 +76,21 @@ class PartyCatalogTests(unittest.TestCase):
         candidate["parties"]=[first]
         self.assertTrue(any("Social links" in e for e in validate(self.countries,candidate)))
 
+    def test_second_international_intake_preserves_source_kinds(self):
+        rows = {code: [p for p in self.data['parties'] if p['country'] == code]
+                for code in ('SG','CY','GR','UY','BA','RS','LT','PY','NA','AM','DO')}
+        self.assertEqual({c: len(v) for c,v in rows.items()},
+                         dict(SG=41,CY=19,GR=7,UY=11,BA=8,RS=18,LT=6,PY=32,NA=25,AM=8,DO=11))
+        self.assertEqual({p['source']['edition_on'] for p in rows['SG']}, {'2025-04-23'})
+        self.assertEqual({p['source']['edition_on'] for p in rows['DO']}, {'2026-09-21'})
+        self.assertEqual({p['source']['edition_on'] for p in rows['UY']}, {'2024-09-16'})
+        self.assertTrue(all(p['entity_kind']=='electoral_label' for c in ('SG','CY','PY','AM') for p in rows[c]))
+        self.assertTrue(all(p['record_status']=='candidate_unverified' and p['source']['retrieval']=='indexed_primary_source' for c in ('LT','PY') for p in rows[c]))
+        self.assertTrue(all(p['party_status']=='not_verified' and p['valid_from'] is None and not p['social_accounts'] for v in rows.values() for p in v))
+        self.assertFalse(any(p['official_name'] in ('Independent Candidate','INDEPENDENT','Non-attached Members','SDS','PDP') for v in rows.values() for p in v))
+        self.assertTrue(any('SDS - PDP - FOR JUSTICE' in p['official_name'] for p in rows['BA']))
+        self.assertTrue(all('Council of Europe' in p['source']['scope_note'] for p in rows['AM']))
+
     def test_coverage_summary_is_honest(self):
         data,_=report(self.countries,self.data)
         self.assertEqual(data["countries_in_scope"],195)

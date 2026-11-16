@@ -8,7 +8,13 @@
   const ROLES=new Set(["national_executive","subnational_executive","ministry","legislature","head_of_state","other_public_institution"]);
   const STATUS=new Set(["source_verified","historical"]);
   function date(value){if(typeof value!=="string"||!ISO_DATE.test(value))return false;const d=new Date(value+"T00:00:00Z");return !Number.isNaN(d.getTime())&&d.toISOString().slice(0,10)===value;}
-  function safeUrl(value){try{const u=new URL(value);return u.protocol==="https:"&&!!u.hostname}catch{return false}}
+  function safeUrl(value){try{const u=new URL(value);return u.protocol==="https:"&&!!u.hostname&&!u.username&&!u.password&&(!u.port||u.port==="443")}catch{return false}}
+  const fold=value=>String(value??"").normalize("NFKD").replace(/(\p{Script=Latin})\p{M}+/gu,"$1").toLocaleLowerCase("de").replace(/ß/g,"ss").trim();
+  function search(entities,query="",country="ALL",countryName=code=>code){
+    const terms=fold(query).slice(0,500).split(/\s+/u).filter(Boolean);
+    return entities.filter(e=>(country==="ALL"||e.country_iso2===country)&&terms.every(term=>
+      [e.country_iso2,countryName(e.country_iso2),e.original_name,e.source_url].some(value=>fold(value).includes(term))));
+  }
   function valid(entity,countries){
     if(!entity||typeof entity!=="object"||Array.isArray(entity))return false;
     const validCountry=Array.isArray(countries)?countries.includes(entity.country_iso2):/^[A-Z]{2}$/.test(entity.country_iso2||"");
@@ -66,7 +72,8 @@
     return (events||[]).filter(e=>!country||e.country_iso2===country)
       .slice().sort((a,b)=>b.effective_on.localeCompare(a.effective_on)||a.id.localeCompare(b.id));
   }
-  const api=Object.freeze({valid,load,coverage,validEvent,loadEvents,timeline});
+  const api=Object.freeze({valid,load,coverage,search,validEvent,loadEvents,timeline});
   if(typeof window!=="undefined")window.PoliticsGovernments=api;
   if(typeof module!=="undefined"&&module.exports)module.exports=api;
 })();
+

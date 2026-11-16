@@ -828,35 +828,49 @@ function setupWizard(){
   actions.append(B("Ohne Einrichtung fortfahren",()=>{state.setupComplete=true;state.setupDraft=null;state.setupStep=0;render()},"btn outline"));
   panel.append(actions);return panel;
 }
+let governmentPageKey="",governmentVisibleCount=20;
 function governments(){
-  view.append(hero("GLOBAL GOVERNMENT REGISTRY","Regierungsquellen",L("governmentLead")));
+  view.append(hero("GLOBAL GOVERNMENT REGISTRY",L("governmentTitle"),L("governmentLead")));
   const covered=new Set(governmentRegistry.entities.map(e=>e.country_iso2)).size;
   const stats=E("div","stats government-summary");
-  append(stats,stat("Amtliche Quellenstaaten",covered,"von "+ISO.length+" Staaten"),stat("Noch offen",ISO.length-covered,"Institutions-Einstiege"),stat("Chronik-Einträge",governmentEvents.events.length,"Datierte Mitteilungen"));view.append(stats);
-  if(!governmentRegistry.loaded)view.append(E("p","warning","Regierungsregister konnte nicht vollständig geladen werden."));
+  append(stats,stat(L("governmentSourceCountries"),covered,L("governmentScopeCount",{count:ISO.length})),stat(L("governmentMissing"),ISO.length-covered,L("governmentInstitutionLinks")),stat(L("governmentEventCount"),governmentEvents.events.length,L("governmentDatedNotices")));view.append(stats);
+  if(!governmentRegistry.loaded)view.append(E("p","warning",L("governmentLoadError")));
+  const focus=selector=>view.querySelector(selector)?.focus();
   const shortcuts=E("div","gov-country-quicklinks");
   for(const code of ["ALL","DE","FR","US","JP","CH","GB","UA","LV"]){
-    const btn=B((code==="ALL"?"🌐 Alle ("+covered+")":flag(code)+" "+countryName(code)),()=>{state.governmentCountry=code;render()},"gov-country-chip"+(state.governmentCountry===code?" active":""));btn.setAttribute("aria-pressed",String(state.governmentCountry===code));shortcuts.append(btn);
+    const btn=B((code==="ALL"?"🌐 "+L("governmentAll",{count:covered}):flag(code)+" "+countryName(code)),()=>{state.governmentCountry=code;render();focus('.gov-country-chip[aria-pressed="true"]')},"gov-country-chip"+(state.governmentCountry===code?" active":""));btn.setAttribute("aria-pressed",String(state.governmentCountry===code));shortcuts.append(btn);
   }view.append(shortcuts);
-  const notice=E("div","government-notice");notice.append(E("span","government-info-icon","ⓘ"),E("div"));notice.lastChild.append(E("strong","","Amtliche Einstiege, keine vollständigen Kabinette"),info("Institutionen und Originalquellen sind belegt. Ministerlisten und aktuelle Amtsinhaber sind noch nicht vollständig erfasst."));view.append(notice);
+  const notice=E("div","government-notice");notice.append(E("span","government-info-icon","ⓘ"),E("div"));notice.lastChild.append(E("strong","",L("governmentScopeTitle")),info(L("governmentScopeNote")));view.append(notice);
   const country=E("section","panel government-register");
-  const toolbar=E("div","government-toolbar"),form=E("form","inline-form"),search=E("input","field");search.type="search";search.placeholder=L("governmentPlaceholder");search.setAttribute("aria-label",L("governmentSearch"));search.value=state.governmentSearch;const submit=E("button","btn outline",L("searchAction"));submit.type="submit";form.append(search,submit);form.addEventListener("submit",event=>{event.preventDefault();state.governmentSearch=search.value.trim();render()});toolbar.append(form);
-  const select=E("select","field");select.setAttribute("aria-label",L("chooseGovernmentCountry"));select.append(new Option(L("all195"),"ALL"));for(const code of [...ISO].sort((a,b)=>countryName(a).localeCompare(countryName(b),uiLocale())))select.append(new Option(countryName(code),code));select.value=state.governmentCountry;select.addEventListener("change",()=>{state.governmentCountry=select.value;render()});toolbar.append(select);
-  const sort=E("select","field");sort.setAttribute("aria-label","Regierungsquellen sortieren");for(const [key,label] of [["country","Land A–Z"],["checked","Zuletzt geprüft"],["events","Mit Chronik zuerst"]])sort.append(new Option(label,key));sort.value=state.governmentSort;sort.addEventListener("change",()=>{state.governmentSort=sort.value;render()});toolbar.append(sort);country.append(toolbar);
-  const countEvents=code=>governmentEvents.events.filter(e=>e.country_iso2===code).length;
-  const query=state.governmentSearch.toLocaleLowerCase("de");
-  const found=governmentRegistry.entities.filter(g=>(state.governmentCountry==="ALL"||g.country_iso2===state.governmentCountry)&&(!query||[countryName(g.country_iso2),g.country_iso2,g.original_name,g.source_url].some(x=>x.toLocaleLowerCase("de").includes(query)))).sort((a,b)=>(state.governmentSort==="checked"?b.source_checked_on.localeCompare(a.source_checked_on):state.governmentSort==="events"?countEvents(b.country_iso2)-countEvents(a.country_iso2):0)||countryName(a.country_iso2).localeCompare(countryName(b.country_iso2),"de"));
-  country.append(headline("Amtliche Regierungsquellen ("+found.length+")",covered+" Quellenstaaten"));
-  if(!found.length){country.append(E("p","empty",state.governmentCountry!=="ALL"&&!governmentRegistry.entities.some(g=>g.country_iso2===state.governmentCountry)?"Für "+countryName(state.governmentCountry)+" sind noch keine geprüften Regierungsdatensätze eingepflegt. Das bedeutet nicht, dass dieses Land keine Regierung hat.":"Keine Quellen für diese Suche. Filter zurücksetzen oder Suchbegriff ändern."));country.append(B(L("resetFilters"),()=>{state.governmentCountry="ALL";state.governmentSearch="";render()},"btn outline"));}
+  const reset=()=>{state.governmentCountry="ALL";state.governmentSearch="";render();focus('#government-search')};
+  const toolbar=E("div","government-toolbar"),form=E("form","inline-form"),search=E("input","field");search.id="government-search";search.type="search";search.maxLength=500;search.placeholder=L("governmentPlaceholder");search.setAttribute("aria-label",L("governmentSearch"));search.value=state.governmentSearch;
+  const submit=E("button","btn outline",L("searchAction"));submit.type="submit";form.append(search,submit);form.addEventListener("submit",event=>{event.preventDefault();state.governmentSearch=search.value.trim();render();focus('#government-search')});toolbar.append(form);
+  const select=E("select","field");select.setAttribute("aria-label",L("chooseGovernmentCountry"));select.dataset.governmentControl="country";select.append(new Option(L("all195"),"ALL"));for(const code of [...ISO].sort((a,b)=>countryName(a).localeCompare(countryName(b),uiLocale())))select.append(new Option(countryName(code),code));select.value=state.governmentCountry;select.addEventListener("change",()=>{state.governmentCountry=select.value;render();focus('[data-government-control="country"]')});toolbar.append(select);
+  const sort=E("select","field");sort.dataset.governmentControl="sort";sort.setAttribute("aria-label",L("governmentSort"));for(const [key,label] of [["country","governmentSortCountry"],["checked","governmentSortChecked"],["events","governmentSortEvents"]])sort.append(new Option(L(label),key));sort.value=state.governmentSort;sort.addEventListener("change",()=>{state.governmentSort=sort.value;render();focus('[data-government-control="sort"]')});toolbar.append(sort);
+  if(state.governmentSearch||state.governmentCountry!=="ALL")toolbar.append(B(L("resetFilters"),reset,"btn outline government-reset"));country.append(toolbar);
+  const eventCounts=new Map();for(const e of governmentEvents.events)eventCounts.set(e.country_iso2,(eventCounts.get(e.country_iso2)||0)+1);
+  const countEvents=code=>eventCounts.get(code)||0;
+  const found=window.PoliticsGovernments.search(governmentRegistry.entities,state.governmentSearch,state.governmentCountry,countryName).sort((a,b)=>(state.governmentSort==="checked"?b.source_checked_on.localeCompare(a.source_checked_on):state.governmentSort==="events"?countEvents(b.country_iso2)-countEvents(a.country_iso2):0)||countryName(a.country_iso2).localeCompare(countryName(b.country_iso2),uiLocale())||a.id.localeCompare(b.id));
+  const pageKey=JSON.stringify([state.governmentCountry,state.governmentSearch,state.governmentSort,uiLocale()]);
+  if(pageKey!==governmentPageKey){governmentPageKey=pageKey;governmentVisibleCount=20}
+  country.append(headline(L("governmentResults",{count:found.length}),L("governmentSourceCount",{count:covered})));
+  if(!found.length){country.append(E("p","empty",state.governmentCountry!=="ALL"&&!governmentRegistry.entities.some(g=>g.country_iso2===state.governmentCountry)?L("governmentUnknownCountry",{country:countryName(state.governmentCountry)}):L("governmentNoResults")));}
   const list=E("div","government-list");
-  for(const entity of found){
-    const card=E("article","gov-entry compact-gov-entry"),picture=E("div","gov-source-picture"),image=E("img"),code=entity.country_iso2;
-    image.src=civicImage(code);image.decoding="async";image.width=144;image.height=112;picture.title="Architektur-/KI-Illustration zum Quellengebiet; keine Fotografie der Institution";image.alt="";image.loading="lazy";picture.append(image,E("span","",flag(code)));card.append(picture);
-    const content=E("div","gov-source-content"),heading=E("div","gov-row-heading");heading.append(E("h3","",countryName(code)),badge("Primärquelle"));content.append(heading,E("p","gov-institution",entity.original_name),E("span","gov-source-host",new URL(entity.source_url).hostname),info("Geprüft: "+entity.source_checked_on));
-    const details=E("details","gov-scope-details");details.append(E("summary","","Umfang und Grenzen"),info(entity.scope_note||"Amtlicher institutioneller Quellenbeleg."));content.append(details);card.append(content);
-    const actions=E("div","gov-source-actions");actions.append(A("Primärquelle öffnen ↗",entity.source_url,"btn primary"));const events=countEvents(code);if(events)actions.append(B("Chronik ansehen ("+events+")",()=>{state.timelineCountry=code;state.timelineType="ALL";changeView("chronicle")},"btn outline country-chronicle"));card.append(actions);list.append(card);
-  }country.append(list);view.append(country);
-  const footer=E("div","government-footer");footer.append(B("Regierungs-Chronik ansehen",()=>{state.timelineCountry="ALL";state.timelineType="ALL";changeView("chronicle")},"btn outline chronicle-jump"),A("Quellen und Methodik","https://github.com/chekento/politicsfeed/blob/main/docs/GOVERNMENTS.md"));view.append(footer);
+  function governmentCard(entity){
+    const card=E("article","gov-entry compact-gov-entry"),picture=E("div","gov-source-picture"),image=E("img"),code=entity.country_iso2;card.dataset.governmentId=entity.id;
+    image.src=civicImage(code);image.decoding="async";image.width=144;image.height=112;picture.title=L("governmentImageDescription");image.alt="";image.loading="lazy";picture.append(image,E("span","",flag(code)));card.append(picture);
+    const content=E("div","gov-source-content"),heading=E("div","gov-row-heading");heading.append(E("h3","",countryName(code)),badge(L("governmentPrimarySource")));content.append(heading,E("p","gov-institution",entity.original_name),E("span","gov-source-host",new URL(entity.source_url).hostname),info(L("governmentChecked",{date:entity.source_checked_on})));
+    const details=E("details","gov-scope-details");details.append(E("summary","",L("governmentScopeDetails")),info(entity.scope_note||L("governmentInstitutionEvidence")));content.append(details);card.append(content);
+    const actions=E("div","gov-source-actions");actions.append(A(L("governmentOpenSource"),entity.source_url,"btn primary"));const events=countEvents(code);if(events)actions.append(B(L("governmentOpenEvents",{count:events}),()=>{state.timelineCountry=code;state.timelineType="ALL";changeView("chronicle")},"btn outline country-chronicle"));card.append(actions);return card;
+  }
+  function appendCards(start,end){const fragment=document.createDocumentFragment();for(const entity of found.slice(start,end))fragment.append(governmentCard(entity));list.append(fragment)}
+  appendCards(0,governmentVisibleCount);country.append(list);
+  if(found.length){
+    const paging=E("div","more-governments"),status=E("p","note",L("governmentPageCount",{shown:Math.min(governmentVisibleCount,found.length),total:found.length}));status.setAttribute("role","status");
+    const more=B(L("governmentShowMore"),()=>{const start=list.children.length,end=Math.min(start+20,found.length);appendCards(start,end);governmentVisibleCount=end;status.textContent=L("governmentPageCount",{shown:end,total:found.length});more.hidden=end>=found.length;const heading=list.children[start]?.querySelector('h3');if(heading){heading.tabIndex=-1;heading.focus({preventScroll:true})}},"btn outline");more.hidden=governmentVisibleCount>=found.length;paging.append(status,more);country.append(paging);
+  }
+  view.append(country);
+  const footer=E("div","government-footer");footer.append(B(L("governmentChronicle"),()=>{state.timelineCountry="ALL";state.timelineType="ALL";changeView("chronicle")},"btn outline chronicle-jump"),A(L("governmentMethodology"),"https://github.com/chekento/politicsfeed/blob/main/docs/GOVERNMENTS.md"));view.append(footer);
 }
 function governmentChronicle(){
   view.append(hero("OFFICIAL GOVERNMENT CHRONICLE","Regierungs-Chronik",L("chronicleLead")));
@@ -1250,7 +1264,7 @@ function parties(){
     const top=E("div","party-entry-head");
     const body=E("div");
     const jurisdiction={national:"partyJurisdictionNational",regional:"partyJurisdictionRegional"}[party.jurisdiction]||"partyJurisdictionUnknown";
-    const evidence={parliamentary_label:"partyParliamentLabel",registered_name:"partyRegisteredLabel",manifesto_directory_name:"partyManifestoLabel"}[party.entity_kind]||"partyNameCandidate";
+    const evidence={parliamentary_label:"partyParliamentLabel",registered_name:"partyRegisteredLabel",manifesto_directory_name:"partyManifestoLabel",electoral_label:"partyElectoralLabel"}[party.entity_kind]||"partyNameCandidate";
     append(body,E("h3","",party.official_name),info((party.short_name||"–")+" · "+countryName(party.country)+" · "+L(jurisdiction)),E("p","note party-evidence-kind",L(evidence)));
     const mark=E("span","party-monogram",party.short_name||flag(party.country));mark.setAttribute("aria-hidden","true");append(top,mark,body,badge(flag(party.country)+" "+countryName(party.country),"muted"),badge(L("partyUnverified"),"warn"));box.append(top);
     const details=E("details","party-entry-details");details.open=state.partyFocus===party.id;details.append(E("summary","",L("partyOpenResearch")));box.append(details);
