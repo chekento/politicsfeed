@@ -114,7 +114,7 @@ try:
             go("governments")
             assert page.locator('select[aria-label="Regierungsland auswählen"]').count()==1
             assert "Bundeskabinett" in page.locator("#view").inner_text(),"German official institutional source missing"
-            assert page.locator('.compact-gov-entry').count()==64
+            assert page.locator('.compact-gov-entry').count()==20
             assert page.locator('.gov-country-chip').count()==9
             page.locator('.gov-country-chip').filter(has_text='Schweiz').click()
             assert 'Schweizerischer Bundesrat' in page.locator('#view').inner_text()
@@ -296,6 +296,7 @@ try:
 finally:
     process.terminate()
     process.wait(timeout=5)
+
 
 
 

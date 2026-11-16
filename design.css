@@ -21,6 +21,7 @@ body{background:radial-gradient(ellipse at 65% 0,#063b5366,transparent 46%),#001
 .section-link:last-child{display:flex}
 .verified-region-panel{margin:0 0 20px}.region-breadcrumb{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 18px}
 .verified-region-panel .btn{margin:10px 10px 0 0}
+.more-governments{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:16px}.more-governments .note{margin:0}
 .region-picker{min-width:0;max-width:100%;border:1px solid var(--border,#355d72);border-radius:14px;padding:10px 12px}.region-picker summary{cursor:pointer;overflow-wrap:anywhere}.region-picker-body{display:grid;gap:9px;padding-top:12px;min-width:0}.region-picker-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:10px}.region-picker .setup-field{min-width:0;margin:0;display:grid;gap:6px}.region-picker .field{width:100%;min-width:0;max-width:100%}.region-picker .note{margin:0;overflow-wrap:anywhere}.region-results{display:grid;gap:6px;max-height:320px;overflow:auto}.region-result{text-align:start;white-space:normal;overflow-wrap:anywhere;width:100%}.toolbar>.region-picker{flex-basis:100%;grid-column:1/-1;width:100%}
 .dash-card-label{text-transform:none;letter-spacing:0;color:#e4f2fa}.dash-card{animation:none}
 .news-sidebar>.stats{grid-template-columns:repeat(2,minmax(0,1fr));margin:0}.news-sidebar .topic-overview-grid{grid-template-columns:1fr}

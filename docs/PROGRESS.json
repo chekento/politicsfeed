@@ -132,5 +132,44 @@
     "current_snapshot_titles": 1202,
     "weighted_estimate_recalculated": false,
     "original_reference_images_available_for_exact_comparison": false
+  },
+  "baseline_note": "Top-level version, estimates and measured_coverage describe the previously assessed 0.1.25 baseline. Use latest_development_checkpoint for the current unreleased source/data inventory; no new overall completion estimate calculated.",
+  "latest_development_checkpoint": {
+    "checked_on": "2026-11-16",
+    "version": "0.1.26-alpha",
+    "state": "source_changes_not_new_apk",
+    "party_names": 826,
+    "party_name_countries": 56,
+    "primary_party_source_links": 58,
+    "primary_party_source_countries": 57,
+    "government_institution_source_countries": 80,
+    "government_source_countries_missing": 115,
+    "fully_audited_party_countries": 0,
+    "fully_verified_current_cabinets": 0,
+    "germany_regions": {
+      "edition": "2026-01-31",
+      "states": 16,
+      "districts": 401,
+      "municipalities": 10747
+    },
+    "bundled_partial_ui_languages": [
+      "de",
+      "en",
+      "fr",
+      "es"
+    ],
+    "ui_keys_each": 297,
+    "national_active_rss_source_countries": 11,
+    "native_build_this_run": false,
+    "new_apk_this_run": false,
+    "evidence_document": "INTERNATIONAL-INTAKE-2026-11-16.md",
+    "local_qa": {
+      "commands_passed": 61,
+      "commands_requested": 61,
+      "js_suites": 20,
+      "python_tests": 75,
+      "browser_suites": 12,
+      "native_build": false
+    }
   }
 }

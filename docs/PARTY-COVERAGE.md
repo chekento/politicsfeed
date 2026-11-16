@@ -2,9 +2,9 @@
 
 **Version:** v0.1.26-alpha · **State:** Incomplete global parties registry
 
-Countries in scope: **195** · countries with candidate records: **45** · remaining countries: **150**.
+Countries in scope: **195** · countries with candidate records: **56** · remaining countries: **139**.
 
-Candidate party entries: **640** · manually reviewed: **0** · fully audited countries: **0**.
+Candidate party entries: **826** · manually reviewed: **0** · fully audited countries: **0**.
 
 **Do not confuse a listed party with an active party.** A German entry from the Bundeswahlleiterin documents collection is not a legally definitive party recognition, and local electoral lists may be absent.
 
@@ -21,13 +21,13 @@ For each country the registry will later add current official register/party sou
 | AF | 0 | 0 | not_started |
 | AG | 0 | 0 | not_started |
 | AL | 0 | 0 | not_started |
-| AM | 0 | 0 | not_started |
+| AM | 8 | 0 | seeded_incomplete |
 | AO | 0 | 0 | not_started |
 | AR | 0 | 0 | not_started |
 | AT | 5 | 0 | seeded_incomplete |
 | AU | 16 | 0 | seeded_incomplete |
 | AZ | 0 | 0 | not_started |
-| BA | 0 | 0 | not_started |
+| BA | 8 | 0 | seeded_incomplete |
 | BB | 0 | 0 | not_started |
 | BD | 0 | 0 | not_started |
 | BE | 11 | 0 | seeded_incomplete |
@@ -57,13 +57,13 @@ For each country the registry will later add current official register/party sou
 | CR | 28 | 0 | seeded_incomplete |
 | CU | 0 | 0 | not_started |
 | CV | 0 | 0 | not_started |
-| CY | 0 | 0 | not_started |
+| CY | 19 | 0 | seeded_incomplete |
 | CZ | 8 | 0 | seeded_incomplete |
 | DE | 32 | 0 | seeded_incomplete |
 | DJ | 0 | 0 | not_started |
 | DK | 16 | 0 | seeded_incomplete |
 | DM | 0 | 0 | not_started |
-| DO | 0 | 0 | not_started |
+| DO | 11 | 0 | seeded_incomplete |
 | DZ | 0 | 0 | not_started |
 | EC | 17 | 0 | seeded_incomplete |
 | EE | 6 | 0 | seeded_incomplete |
@@ -83,7 +83,7 @@ For each country the registry will later add current official register/party sou
 | GM | 0 | 0 | not_started |
 | GN | 0 | 0 | not_started |
 | GQ | 0 | 0 | not_started |
-| GR | 0 | 0 | not_started |
+| GR | 7 | 0 | seeded_incomplete |
 | GT | 0 | 0 | not_started |
 | GW | 0 | 0 | not_started |
 | GY | 0 | 0 | not_started |
@@ -119,7 +119,7 @@ For each country the registry will later add current official register/party sou
 | LK | 47 | 0 | seeded_incomplete |
 | LR | 0 | 0 | not_started |
 | LS | 0 | 0 | not_started |
-| LT | 0 | 0 | not_started |
+| LT | 6 | 0 | seeded_incomplete |
 | LU | 7 | 0 | seeded_incomplete |
 | LV | 6 | 0 | seeded_incomplete |
 | LY | 0 | 0 | not_started |
@@ -141,7 +141,7 @@ For each country the registry will later add current official register/party sou
 | MX | 6 | 0 | seeded_incomplete |
 | MY | 0 | 0 | not_started |
 | MZ | 0 | 0 | not_started |
-| NA | 0 | 0 | not_started |
+| NA | 25 | 0 | seeded_incomplete |
 | NE | 0 | 0 | not_started |
 | NG | 22 | 0 | seeded_incomplete |
 | NI | 0 | 0 | not_started |
@@ -160,10 +160,10 @@ For each country the registry will later add current official register/party sou
 | PS | 0 | 0 | not_started |
 | PT | 24 | 0 | seeded_incomplete |
 | PW | 0 | 0 | not_started |
-| PY | 0 | 0 | not_started |
+| PY | 32 | 0 | seeded_incomplete |
 | QA | 0 | 0 | not_started |
 | RO | 7 | 0 | seeded_incomplete |
-| RS | 0 | 0 | not_started |
+| RS | 18 | 0 | seeded_incomplete |
 | RU | 0 | 0 | not_started |
 | RW | 0 | 0 | not_started |
 | SA | 0 | 0 | not_started |
@@ -171,7 +171,7 @@ For each country the registry will later add current official register/party sou
 | SC | 0 | 0 | not_started |
 | SD | 0 | 0 | not_started |
 | SE | 8 | 0 | seeded_incomplete |
-| SG | 0 | 0 | not_started |
+| SG | 41 | 0 | seeded_incomplete |
 | SI | 0 | 0 | not_started |
 | SK | 7 | 0 | seeded_incomplete |
 | SL | 0 | 0 | not_started |
@@ -199,7 +199,7 @@ For each country the registry will later add current official register/party sou
 | UA | 0 | 0 | not_started |
 | UG | 27 | 0 | seeded_incomplete |
 | US | 2 | 0 | seeded_incomplete |
-| UY | 0 | 0 | not_started |
+| UY | 11 | 0 | seeded_incomplete |
 | UZ | 0 | 0 | not_started |
 | VA | 0 | 0 | not_started |
 | VC | 0 | 0 | not_started |

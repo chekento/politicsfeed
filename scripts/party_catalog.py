@@ -74,7 +74,7 @@ def validate(countries,database):
         if not isinstance(name,str) or len(name.strip())<2:problems.append("Invalid party name: "+pid)
         if p.get("record_status") not in ("seeded_from_primary_source","candidate_unverified","manually_reviewed"):
             problems.append("Invalid record evidence status: "+pid)
-        if p.get("entity_kind") is not None and p["entity_kind"] not in ("parliamentary_label","registered_name","manifesto_directory_name"):
+        if p.get("entity_kind") is not None and p["entity_kind"] not in ("parliamentary_label","registered_name","manifesto_directory_name","electoral_label"):
             problems.append("Invalid source-label kind: "+pid)
         source=p.get("source") or {}
         if not https(source.get("url","")) or not source.get("type") or not source.get("accessed_on"):

@@ -1,3 +1,11 @@
+# Internationaler Ausbau II · 16.11.2026
+
+**826 Namensbezeichnungen in 56/195 Ländern** (+186 / +11 Länder), **58 Behörden-, Parlaments- und Berichtsquellen in 57 Ländern** und **80 Regierungsquellenländer** (+16). Quellenart, historische Ausgabe und unbekannter Rechtsstatus bleiben getrennt. Die Regierungsansicht lädt 20 Karten je Schritt und durchsucht den gesamten Bestand; kombinierte akzenttolerante Suche, Reset/Fokus und Quellenbedienung in vier Sprachen sind ergänzt. **297 app-eigene UI-Schlüssel je DE/EN/FR/ES**. Abschlusslauf: 61/61 lokale Prüfkommandos einschließlich aller zwölf Browser-Suiten bestanden. [Datenumfang und Abnahme](INTERNATIONAL-INTAKE-2026-11-16.md) · [Regierungsquellen](GOVERNMENTS.md).
+
+Der neue Bestand enthält keine zusätzlichen aktiven Länderfeeds und keine verifizierten vollständigen aktuellen Kabinette. Es wurde keine neue APK veröffentlicht. Ältere Prozentwerte unten bleiben historische Planungsschätzungen und wurden nicht automatisch erhöht.
+
+---
+
 # Regionalausbau Deutschland · 16.11.2026
 
 Das bisherige 19-Knoten-Pilotregister wurde durch **11.165 amtliche Gebietseinträge** ersetzt: Deutschland, 16 Bundesländer, 401 Kreise/kreisfreie Städte und 10.747 Gemeinden. Quelle ist die bundesweite Ausgabe des Anschriftenverzeichnisses der Statistischen Ämter vom **31.01.2026**, am 16.11. abgerufen; spätere Gebietsänderungen sind nicht zugesichert. Gestufte Auswahl und begrenzte, akzenttolerante Orts-/AGS-Suche funktionieren in Einrichtung, Einstellungen und Nachrichtenfiltern. Bestehende Regionskennungen bleiben kompatibel, es gibt weiterhin keinen vorgewählten Wohnort. **266 app-eigene UI-Schlüssel je DE/EN/FR/ES**. Lokale Abnahme: 60/60 Prüfkommandos einschließlich aller elf Browser-Suiten bestanden. [Quelle, Umsetzung und Prüfungen](REGIONS-2026-11-16.md).
