@@ -299,6 +299,13 @@
     "governmentPageCount": "{shown} sources affichées sur {total}",
     "governmentShowMore": "Afficher 20 sources de plus",
     "governmentChronicle": "Voir la chronologie gouvernementale",
-    "governmentMethodology": "Sources et méthodologie"
+    "governmentMethodology": "Sources et méthodologie",
+    "sourceEdit": "Modifier la source",
+    "sourceEditName": "Modifier le nom de la source",
+    "sourceEditUrl": "Modifier l’adresse de la source",
+    "sourceEditCancel": "Annuler",
+    "sourceEditSave": "Enregistrer les modifications",
+    "sourceEditInvalid": "Adresse HTTPS invalide ou déjà présente. La source précédente est conservée.",
+    "sourceEditNote": "Le nom et l’adresse changent uniquement dans votre liste personnelle. La modification ne télécharge aucune actualité."
   }
 }

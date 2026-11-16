@@ -133,7 +133,7 @@
     "weighted_estimate_recalculated": false,
     "original_reference_images_available_for_exact_comparison": false
   },
-  "baseline_note": "Top-level version, estimates and measured_coverage describe the previously assessed 0.1.25 baseline. Use latest_development_checkpoint for the current unreleased source/data inventory; no new overall completion estimate calculated.",
+  "baseline_note": "Top-level estimates describe the previously assessed 0.1.25 baseline. current_rubric is the current detailed implementation estimate; latest_development_checkpoint describes source/data inventory. Lab is separate from the regular alpha release.",
   "latest_development_checkpoint": {
     "checked_on": "2026-11-16",
     "version": "0.1.26-alpha",
@@ -158,7 +158,7 @@
       "fr",
       "es"
     ],
-    "ui_keys_each": 297,
+    "ui_keys_each": 304,
     "national_active_rss_source_countries": 11,
     "native_build_this_run": false,
     "new_apk_this_run": false,
@@ -170,6 +170,84 @@
       "python_tests": 75,
       "browser_suites": 12,
       "native_build": false
+    },
+    "lab_candidate": "0.1.27-lab"
+  },
+  "current_rubric": {
+    "as_of": "2026-11-16",
+    "version": "0.1.27-lab",
+    "weighted_estimate": 55.53,
+    "item_count": 92,
+    "unassessed_possible_points": 1.2,
+    "method": "Weighted scoped implementation rubric; new detailed method, not directly comparable with historical 49.38 baseline. Measured coverage is separately labelled.",
+    "detail": "PROGRESS-DETAIL.json",
+    "readable_report": "PROGRESS-DETAIL.md",
+    "targets": [
+      {
+        "target": "Nachrichten und weltweite Quellen",
+        "weight": 20,
+        "estimate": 63.41
+      },
+      {
+        "target": "Interaktive Karten",
+        "weight": 15,
+        "estimate": 53.51
+      },
+      {
+        "target": "Deutschland bis zur Kommune",
+        "weight": 12,
+        "estimate": 65.0
+      },
+      {
+        "target": "Weltweites Wahlzentrum",
+        "weight": 12,
+        "estimate": 40.0
+      },
+      {
+        "target": "Parteien und Regierungsverzeichnisse",
+        "weight": 10,
+        "estimate": 26.6
+      },
+      {
+        "target": "Responsive App und Bedienung",
+        "weight": 8,
+        "estimate": 68.0
+      },
+      {
+        "target": "Diagramme und Datenauswertung",
+        "weight": 6,
+        "estimate": 90.0
+      },
+      {
+        "target": "Betrieb und Quellenfreigaben",
+        "weight": 8,
+        "estimate": 25.0
+      },
+      {
+        "target": "Qualitätssicherung",
+        "weight": 4,
+        "estimate": 80.0
+      },
+      {
+        "target": "Versionierung und Veröffentlichung",
+        "weight": 2,
+        "estimate": 50.0
+      },
+      {
+        "target": "Einstellungen und persönlicher Fokus",
+        "weight": 3,
+        "estimate": 84.0
+      }
+    ],
+    "validation": {
+      "checked_at": "2026-11-16T19:46:47.722660+00:00",
+      "local_checks_passed": 63,
+      "local_checks_total": 63,
+      "javascript_suites": 20,
+      "python_tests": 77,
+      "browser_suites": 13,
+      "java_validator_tests": 8,
+      "physical_device_acceptance": false
     }
   }
 }

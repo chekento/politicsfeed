@@ -1,3 +1,9 @@
+# Aktueller Zwischenstand · 16.11.2026
+
+304 eigene UI-Schlüssel je DE/EN/FR/ES. Quellen-/Parteien-/Regierungs-/Regionsbedienung und der neue persönliche Quellen-Editordialog wurden erweitert. Viele weitere Detailtexte bleiben deutsch. Kein produktiver Google-Dienst und keine vollständige Weltsprachenabdeckung. Die folgenden Einträge beschreiben den früheren Ausbau und behalten ihren historischen Umfang.
+
+---
+
 # PoliticsFeed – Google Cloud Translation und Offline-Lokalisierung
 
 **Stand 15. November 2026 · Issue #29 · Ausbau im Entwicklungsbranch, noch kein APK-Release.**
@@ -64,4 +70,5 @@ Google: https://docs.cloud.google.com/translate/docs/samples/translate-v3-get-su
 Offline-Regressionen: `tests/test_translation.cjs` und `tests/test_google_translation.py`. Weitere Android-Paketprüfung: `tests/test_android_packaging.py`.
 
 **Nicht behaupten:** vollständige App-Übersetzung, alle Sprachen der Welt oder aktive Cloud-Integration. Diese drei Ziele sind mit dem vorliegenden Teilpaket noch nicht erreicht.
+
 

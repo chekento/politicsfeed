@@ -299,6 +299,13 @@
     "governmentPageCount": "Showing {shown} of {total} sources",
     "governmentShowMore": "Show 20 more sources",
     "governmentChronicle": "View government timeline",
-    "governmentMethodology": "Sources and methodology"
+    "governmentMethodology": "Sources and methodology",
+    "sourceEdit": "Edit source",
+    "sourceEditName": "Edit source name",
+    "sourceEditUrl": "Edit source URL",
+    "sourceEditCancel": "Cancel",
+    "sourceEditSave": "Save changes",
+    "sourceEditInvalid": "Invalid or duplicate HTTPS URL. The previous source is kept.",
+    "sourceEditNote": "The name and URL change only in your personal list. Editing does not fetch news."
   }
 }

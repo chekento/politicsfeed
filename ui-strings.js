@@ -299,7 +299,14 @@
     "governmentPageCount": "{shown} von {total} Quellen angezeigt",
     "governmentShowMore": "Weitere 20 Quellen",
     "governmentChronicle": "Regierungs-Chronik ansehen",
-    "governmentMethodology": "Quellen und Methodik"
+    "governmentMethodology": "Quellen und Methodik",
+    "sourceEdit": "Quelle bearbeiten",
+    "sourceEditName": "Quellenname bearbeiten",
+    "sourceEditUrl": "Quellenadresse bearbeiten",
+    "sourceEditCancel": "Abbrechen",
+    "sourceEditSave": "Änderungen speichern",
+    "sourceEditInvalid": "Ungültige oder bereits vorhandene HTTPS-Adresse. Die bisherige Quelle bleibt erhalten.",
+    "sourceEditNote": "Name und Adresse werden nur in deiner persönlichen Liste geändert. Das Bearbeiten startet keinen Nachrichtenabruf."
   },
   "en": {
     "dashboard": "Dashboard",
@@ -598,7 +605,14 @@
     "governmentPageCount": "Showing {shown} of {total} sources",
     "governmentShowMore": "Show 20 more sources",
     "governmentChronicle": "View government timeline",
-    "governmentMethodology": "Sources and methodology"
+    "governmentMethodology": "Sources and methodology",
+    "sourceEdit": "Edit source",
+    "sourceEditName": "Edit source name",
+    "sourceEditUrl": "Edit source URL",
+    "sourceEditCancel": "Cancel",
+    "sourceEditSave": "Save changes",
+    "sourceEditInvalid": "Invalid or duplicate HTTPS URL. The previous source is kept.",
+    "sourceEditNote": "The name and URL change only in your personal list. Editing does not fetch news."
   },
   "fr": {
     "dashboard": "Tableau de bord",
@@ -897,7 +911,14 @@
     "governmentPageCount": "{shown} sources affichées sur {total}",
     "governmentShowMore": "Afficher 20 sources de plus",
     "governmentChronicle": "Voir la chronologie gouvernementale",
-    "governmentMethodology": "Sources et méthodologie"
+    "governmentMethodology": "Sources et méthodologie",
+    "sourceEdit": "Modifier la source",
+    "sourceEditName": "Modifier le nom de la source",
+    "sourceEditUrl": "Modifier l’adresse de la source",
+    "sourceEditCancel": "Annuler",
+    "sourceEditSave": "Enregistrer les modifications",
+    "sourceEditInvalid": "Adresse HTTPS invalide ou déjà présente. La source précédente est conservée.",
+    "sourceEditNote": "Le nom et l’adresse changent uniquement dans votre liste personnelle. La modification ne télécharge aucune actualité."
   },
   "es": {
     "dashboard": "Panel",
@@ -1196,7 +1217,14 @@
     "governmentPageCount": "{shown} de {total} fuentes mostradas",
     "governmentShowMore": "Mostrar 20 fuentes más",
     "governmentChronicle": "Ver cronología gubernamental",
-    "governmentMethodology": "Fuentes y metodología"
+    "governmentMethodology": "Fuentes y metodología",
+    "sourceEdit": "Editar fuente",
+    "sourceEditName": "Editar nombre de la fuente",
+    "sourceEditUrl": "Editar dirección de la fuente",
+    "sourceEditCancel": "Cancelar",
+    "sourceEditSave": "Guardar cambios",
+    "sourceEditInvalid": "Dirección HTTPS no válida o duplicada. Se conserva la fuente anterior.",
+    "sourceEditNote": "El nombre y la dirección cambian solo en tu lista personal. Editar no descarga noticias."
   }
 };
  for(const value of Object.values(strings))Object.freeze(value);

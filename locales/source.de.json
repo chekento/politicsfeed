@@ -299,6 +299,13 @@
     "governmentPageCount": "{shown} von {total} Quellen angezeigt",
     "governmentShowMore": "Weitere 20 Quellen",
     "governmentChronicle": "Regierungs-Chronik ansehen",
-    "governmentMethodology": "Quellen und Methodik"
+    "governmentMethodology": "Quellen und Methodik",
+    "sourceEdit": "Quelle bearbeiten",
+    "sourceEditName": "Quellenname bearbeiten",
+    "sourceEditUrl": "Quellenadresse bearbeiten",
+    "sourceEditCancel": "Abbrechen",
+    "sourceEditSave": "Änderungen speichern",
+    "sourceEditInvalid": "Ungültige oder bereits vorhandene HTTPS-Adresse. Die bisherige Quelle bleibt erhalten.",
+    "sourceEditNote": "Name und Adresse werden nur in deiner persönlichen Liste geändert. Das Bearbeiten startet keinen Nachrichtenabruf."
   }
 }

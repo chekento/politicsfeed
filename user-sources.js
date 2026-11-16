@@ -27,7 +27,13 @@
   }
   function add(rows,item){const next=normalize([...normalize(rows),item]);return {items:next,added:next.length>normalize(rows).length}}
   function remove(rows,url){return normalize(rows).filter(s=>s.url!==url)}
-  const api=Object.freeze({MAX,validate,normalize,add,remove});
+  function update(rows,originalUrl,input){
+    const items=normalize(rows),at=items.findIndex(item=>item.url===originalUrl),next=validate(input);
+    if(at<0||!next||items.some((item,i)=>i!==at&&item.url===next.url))return {items,updated:false};
+    items[at]=next;return {items,updated:true};
+  }
+  const api=Object.freeze({MAX,validate,normalize,add,remove,update});
   if(typeof window!=="undefined")window.PoliticsUserSources=api;
   if(typeof module!=="undefined"&&module.exports)module.exports=api;
 })();
+
