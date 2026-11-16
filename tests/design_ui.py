@@ -62,10 +62,19 @@ try:
      assert page.locator('.party-entry').filter(has_text='uMkhonto weSizwe').count()==1
      page.get_by_label('Land des Parteienkatalogs',exact=True).select_option('ALL')
      assert not page.locator('.registry-panel').evaluate('(e)=>e.open'),'Global authority list should not push the party names down the page'
-     assert page.locator('.party-entry').count()==page.evaluate('partyRegistry.parties.length'),'Party list must not silently truncate at 70'
+     total=page.evaluate('partyRegistry.parties.length')
+     assert page.locator('.party-entry').count()==min(total,60),'Initial party rendering must stay bounded'
+     page.evaluate('window.firstPartyNode=document.querySelector(".party-entry")')
      assert not page.locator('.party-entry-details').first.evaluate('(e)=>e.open')
      page.locator('.party-entry-details > summary').first.click()
      assert page.locator('.party-entry-details').first.evaluate('(e)=>e.open')
+     page.locator('.more-parties button').click()
+     assert page.locator('.party-entry').count()==min(total,120)
+     assert page.evaluate('document.querySelector(".party-entry")===window.firstPartyNode')
+     assert page.locator('.party-entry-details').first.evaluate('(e)=>e.open')
+     assert page.evaluate('document.activeElement===document.querySelectorAll(".party-entry h3")[60]')
+     while page.locator('.more-parties button').is_visible():page.locator('.more-parties button').click()
+     assert page.locator('.party-entry').count()==total,'Every catalog entry must remain reachable'
      page.get_by_label('Land des Parteienkatalogs',exact=True).select_option('KE')
      assert page.locator('.party-entry').count()==21
      kenya=page.locator('.party-entry').filter(has_text='Chama Cha Mashinani')

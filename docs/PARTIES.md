@@ -1,6 +1,6 @@
 # PoliticsFeed · Internationaler Namen- und Parteienkatalog
 
-Aktueller Entwicklungsstand: **427 quellenbelegte Namenskandidaten und parlamentarische Bezeichnungen in 35/195 Ländern**; 160 Länder ohne importierte Namen, kein Land vollständig auditiert. 37 amtliche Quellenverweise in 36 Ländern. Rechtsstatus und Social-Konten bleiben separat ungeprüft. [Jüngster Quellenimport und Grenzen](PARTY-INTAKE-2026-11-15.md) · [automatisch erzeugte Länderübersicht](PARTY-COVERAGE.md).
+Aktueller Entwicklungsstand: **640 quellenbelegte Namenskandidaten und parlamentarische Bezeichnungen in 45/195 Ländern**; 150 Länder ohne importierte Namen, kein Land vollständig auditiert. 47 amtliche Quellenverweise in 46 Ländern. Rechtsstatus und Social-Konten bleiben separat ungeprüft. [Jüngster Quellenimport und Grenzen](PARTY-INTAKE-2026-11-16.md) · [automatisch erzeugte Länderübersicht](PARTY-COVERAGE.md).
 
 Neue Einträge kennzeichnen mit `entity_kind` den Ursprung als `parliamentary_label`, `registered_name` oder `manifesto_directory_name`. Das Feld behauptet keinen rechtlich überprüften Entitätstyp. `source.edition_on` ist das ausdrücklich belegte Ausgabedatum eines Dokuments, nicht Parteigründung, Aktivitätsbeginn oder Aktualitätsnachweis. Die Karten zeigen Quelle, Umfang und Ausgabe; unbekannter Geltungsbereich bleibt unbekannt. Ältere Einträge ohne diese Zusatzfelder bleiben kompatibel.
 

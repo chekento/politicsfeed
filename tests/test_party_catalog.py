@@ -84,6 +84,17 @@ class PartyCatalogTests(unittest.TestCase):
         self.assertEqual(data["fully_covered_countries"],0)
         self.assertGreaterEqual(data["candidate_party_entries"],300)
 
+    def test_new_global_intake_retains_evidence_limits(self):
+        by_country={code:[p for p in self.data["parties"] if p["country"]==code] for code in ("CL","CO","EC","LK","TH","NG","UG","HR","LU","IS")}
+        self.assertTrue(all(by_country.values()))
+        self.assertEqual({p["source"]["edition_on"] for p in by_country["EC"]},{"2024-06-20"})
+        self.assertTrue(all(p["valid_from"] is None and p["party_status"]=="not_verified" for rows in by_country.values() for p in rows))
+        for code in ("TH","CO","LU","IS"):
+            self.assertTrue(all(p["source"]["retrieval"]=="indexed_primary_source" and p["record_status"]=="candidate_unverified" for p in by_country[code]))
+        self.assertFalse(any(p["official_name"]=="CONSEJO COMUNITARIO EL NARANJO" for p in by_country["CO"]))
+        thai=next(p for p in by_country["TH"] if p["official_name"]=="เพื่อไทย")
+        self.assertIn("PHEU THAI PARTY",thai["aliases"])
+
     def test_bulk_import_stages_without_assuming_active_party(self):
         with tempfile.TemporaryDirectory() as td:
             f=Path(td)/"parties.csv"

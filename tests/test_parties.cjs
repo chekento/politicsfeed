@@ -6,7 +6,7 @@ require("../parties.js");
 const registry=JSON.parse(fs.readFileSync("data/parties.json","utf8"));
 const catalog=window.PoliticsParties;
 const list=registry.parties;
-const names=(headline)=>catalog.find(headline,list).map(x=>x.name);
+const names=(headline)=>catalog.find(headline,list,{country:'DE'}).map(x=>x.name);
 assert(names("CDU und SPD beraten Wahlrecht").some(x=>x.includes("Christlich Demokratische Union")));
 assert(names("CDU und SPD beraten Wahlrecht").some(x=>x.includes("Sozialdemokratische Partei")));
 assert.equal(names("Die XS PDU erklärt etwas").length,0);
@@ -53,5 +53,12 @@ assert(catalog.search(list,'prvni','CZ').length===0);
 assert(!matcher.find('ANC announces policy').some(p=>['KE','ZA'].includes(p.country)), 'Shared ANC abbreviation needs separate evidence');
 assert(matcher.find('Продължаваме Промяната представя предложение').some(p=>p.country==='BG'));
 assert(matcher.find('Chama Cha Mashinani announces policy').some(p=>p.country==='KE'));
+assert(!matcher.find('SPD announces policy').length,'Shared DE/UG acronym needs explicit country context');
+assert(matcher.find('SPD announces policy',{country:'DE'}).some(p=>p.country==='DE'));
+assert(matcher.find('SPD announces policy',{country:'UG'}).some(p=>p.country==='UG'));
+assert(!matcher.find('SPD announces policy').length,'Scoped cache must not leak into global lookup');
+for(const country of ['DE','UG','NG','ALL'])for(const title of ['SPD announces policy','Labour Party proposal','SDP announces policy'])
+ assert.deepEqual(matcher.find(title,{country}),catalog.find(title,list,{country}));
+assert.deepEqual(catalog.search([{official_name:'กิ'},{official_name:'กี'}],'กิ').map(p=>p.official_name),['กิ'],'Thai vowel marks must remain distinct');
 
 

@@ -1,5 +1,7 @@
 # Entwicklung während der Actions-Pause · 16.11.2026
 
+Aktualisierung im anschließenden Entwicklungslauf: Browser und Android-Werkzeugkette sind lokal ausführbar; erster vollständiger APK-/Java-Testlauf erfolgreich. Frühere Hindernisse unten sind Diagnosehistorie. Aktueller Umfang und verbleibende Freigabepunkte: [Releasevorbereitung](RELEASE-PREP-2026-11-16.md). Ein Preview-Build mit `-PpoliticsfeedPreview=true` verwendet eine separate Testkennung und ersetzt keine bisherige Alpha.
+
 GitHub Actions ist ein Ausführungsweg für Prüfungen und Builds. Quellcode, Datenpflege und lokale Prüfungen können parallel dazu weitergehen. Eine bestandene lokale Prüfung ersetzt nur ihren tatsächlich ausgeführten Umfang. Der offene Daten-/UI-Stand liegt in PR #53; die ausgefallenen Browser- und Android-Läufe bleiben offen.
 
 ## Ein lokaler Prüfaufruf

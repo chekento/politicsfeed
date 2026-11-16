@@ -273,6 +273,7 @@ function updateCivicHeader(){
 let renderNewsCache=null;
 let renderSourceIndex=null;
 let partyMatcherRegistry=null,partyMatcher=null;
+let partyPageKey="",partyVisibleCount=60;
 function getPartyMatcher(){
   if(partyMatcherRegistry!==partyRegistry.parties){partyMatcherRegistry=partyRegistry.parties;partyMatcher=window.PoliticsParties?.createMatcher(partyRegistry.parties)}
   return partyMatcher;
@@ -282,11 +283,12 @@ function visibleNews(){
   if(renderNewsCache)return renderNewsCache;
   const q=state.search.toLocaleLowerCase("de");
   const searchMatches=window.PoliticsNewsFilters?.compileSearch(state.search);
+  const selectedPartyCountry=state.newsParty?partyRegistry.parties.find(p=>p.id===state.newsParty)?.country:undefined;
   const base=news.articles.filter(a=>{
     if(!allowedSource(a.source_id))return false;
     if(state.country!=="ALL" && a.country!==state.country)return false;
     if(state.country==="DE" && state.region!=="DE" && a.region!==state.region)return false;
-    if(state.newsParty&&!getPartyMatcher()?.find(a.title,{limit:200}).some(p=>p.id===state.newsParty))return false;
+    if(state.newsParty&&!getPartyMatcher()?.find(a.title,{limit:200,country:selectedPartyCountry}).some(p=>p.id===state.newsParty))return false;
     return searchMatches?searchMatches(a):!q||(a.title||"").toLocaleLowerCase("de").includes(q)||(a.source_name||"").toLocaleLowerCase("de").includes(q)
   });
   if(!window.PoliticsNewsFilters)return renderNewsCache=base;
@@ -1153,111 +1155,129 @@ function youtubeShortcutsView(){
 }
 
 function parties(){
-  const tabs=E("nav","party-subtabs");tabs.setAttribute("aria-label","Untertabs im Parteienbereich");
-  for(const [id,label] of [["catalog","Parteienverzeichnis"],["shortcuts","YouTube-Shortcuts"]]){
+  const tabs=E("nav","party-subtabs");tabs.setAttribute("aria-label",L("partyTabs"));
+  for(const [id,label] of [["catalog",L("partyCatalogTab")],["shortcuts","YouTube-Shortcuts"]]){
     const b=B(label,()=>{state.partySubtab=id;state.shortcutEditing=null;render()},"party-subtab"+(state.partySubtab===id?" active":""));
     b.setAttribute("aria-current",state.partySubtab===id?"page":"false");tabs.append(b);
   }
   view.append(tabs);
   if(state.partySubtab==="shortcuts"){youtubeShortcutsView();return}
-  view.append(hero("PARTY INTELLIGENCE · OPEN WORLD REGISTRY","Parteienkatalog","Historisch erweiterbarer Parteienkatalog für 195 Länder. Einträge werden nur mit belegbarer Quelle angezeigt; Namen in Schlagzeilen sind keine Aussage über rechtlichen Parteistatus oder politische Unterstützung."));
+  view.append(hero("PARTY INTELLIGENCE · OPEN WORLD REGISTRY",L("partyCatalogTitle"),L("partyCatalogDescription")));
   const stats=E("div","stats");
   append(stats,
-    stat("Länder mit Namen",partyCoverage.countries_with_candidate_entries||0,"Nicht gleich vollständige Erfassung"),
-    stat("Dokumentierte Namen",partyRegistry.parties.length,"Status jeweils einzeln prüfen"),
-    stat("Rechtsstatus geprüft",partyCoverage.reviewed_party_entries||0,"Kein automatisch bestätigter Parteistatus"));
+    stat(L("partyCountriesWithNames"),partyCoverage.countries_with_candidate_entries||0,L("partyIncompleteCount")),
+    stat(L("partyDocumentedNames"),partyRegistry.parties.length,L("partyCheckStatus")),
+    stat(L("partyReviewedStatus"),partyCoverage.reviewed_party_entries||0,L("partyNoAutomaticStatus")));
   view.append(stats);
-  view.append(E("div","warning","Quellenbasierter Teilbestand; kein vollständiges Rechtsregister. Namen belegen weder heutige Aktivität noch Wahlzulassung. "+(195-partyCoverage.countries_with_candidate_entries)+" Länder sind noch nicht erfasst."));
+  view.append(E("div","warning",L("partyCoverageWarning",{count:195-partyCoverage.countries_with_candidate_entries})));
   const controls=E("form","toolbar party-controls");
-  const country=E("select","field");
-  country.setAttribute("aria-label","Land des Parteienkatalogs");
+  const country=E("select","field");country.id="party-country";
+  country.setAttribute("aria-label",L("partyCatalogCountry"));
   country.append(new Option("Alle 195 Staaten","ALL"));
   for(const code of [...ISO].sort((a,b)=>countryName(a).localeCompare(countryName(b),uiLocale())))
     country.append(new Option(countryName(code),code));
   country.value=state.partyCountry;
-  country.addEventListener("change",()=>{state.partyCountry=country.value;state.partyFocus=null;render()});
-  const input=E("input","search-field");input.type="search";
+  country.addEventListener("change",()=>{state.partyCountry=country.value;state.partyFocus=null;render();document.getElementById("party-country")?.focus({preventScroll:true})});
+  const input=E("input","search-field");input.type="search";input.id="party-search";
   input.placeholder=L("partySearchHint");input.value=state.partySearch;input.maxLength=500;
-  input.setAttribute("aria-label","Parteienverzeichnis durchsuchen");
-  controls.addEventListener("submit",ev=>{ev.preventDefault();state.partySearch=input.value.trim();state.partyFocus=null;render()});
-  const button=E("button","btn primary","Parteien suchen");button.type="submit";
+  input.setAttribute("aria-label",L("partyCatalogSearch"));
+  controls.addEventListener("submit",ev=>{ev.preventDefault();state.partySearch=input.value.trim();state.partyFocus=null;render();document.getElementById("party-search")?.focus({preventScroll:true})});
+  const button=E("button","btn primary",L("partySearchButton"));button.type="submit";
   append(controls,country,input,button);view.append(controls);
+  if(state.partySearch||state.partyCountry!=="ALL")controls.append(B(L("resetFilters"),()=>{state.partySearch="";state.partyCountry="ALL";state.partyFocus=null;partyPageKey="";render();document.getElementById("party-search")?.focus({preventScroll:true})},"btn outline party-reset"));
   const row=partyCoverage.country_rows?.find(x=>x.country===state.partyCountry);
   const coverage=E("div","country-brief");
   append(coverage,E("div","eyebrow","COUNTRY PARTY COVERAGE"));
   append(coverage,E("h2","",state.partyCountry==="ALL"?L("all195"):countryName(state.partyCountry)));
   const facts=E("div","country-brief-stats");
-  for(const [label,num] of [["Vorgefundene Namen",state.partyCountry==="ALL"?partyRegistry.parties.length:row?.candidate_records??0],
-    ["Geprüfte Datensätze",state.partyCountry==="ALL"?partyCoverage.reviewed_party_entries||0:row?.reviewed_records??0],
-    ["Länder mit begonnenem Katalog",partyCoverage.countries_with_candidate_entries||0]]){
+  for(const [label,num] of [[L("partyFoundNames"),state.partyCountry==="ALL"?partyRegistry.parties.length:row?.candidate_records??0],
+    [L("partyReviewedRecords"),state.partyCountry==="ALL"?partyCoverage.reviewed_party_entries||0:row?.reviewed_records??0],
+    [L("partyStartedCountries"),partyCoverage.countries_with_candidate_entries||0]]){
       const cell=E("div","country-brief-stat");append(cell,E("span","",label),E("strong","",num));facts.append(cell);
   }
   coverage.append(facts);
-  coverage.append(info(state.partyCountry!=="ALL"&&row?.coverage_status==="not_started"?"Für dieses Land wurde noch kein Parteienverzeichnis importiert. Das bedeutet NICHT, dass dort keine Parteien existieren.":"Der Quellenstand ist unvollständig. Die Anzahl ist kein amtlich bestätigter nationaler Gesamtbestand."));
+  coverage.append(info(state.partyCountry!=="ALL"&&row?.coverage_status==="not_started"?L("partyNoCountryCatalog"):L("partyIncompleteSource")));
   view.append(coverage);
   const primary=E("details","registry-panel");primary.open=state.partyCountry!=="ALL";
   const relevantRegisters=partyRegisters.registries.filter(x=>state.partyCountry==="ALL"||x.country===state.partyCountry);
   primary.append(E("summary","registry-summary",L("partyAuthorities",{count:relevantRegisters.length})));
-  if(!relevantRegisters.length)primary.append(info("Noch keine verifizierte nationale Registerquelle in unserer Quellenliste. Das bedeutet nicht, dass keine Behörde oder kein Register existiert."));
+  if(!relevantRegisters.length)primary.append(info(L("partyNoAuthority")));
   else for(const entry of relevantRegisters){
     const row=E("div","registry-row");
     append(row,A(entry.authority+" · "+entry.title+" ↗",entry.url,"external"),
       E("p","note",entry.national_scope));
     primary.append(row);
   }
-  primary.append(E("p","media-note","Ein Behördenlink ist noch kein Import aller dort verzeichneten Parteien. Nationale und kommunale Register müssen getrennt bewertet werden."));
+  primary.append(E("p","media-note",L("partyAuthorityScope")));
   view.append(primary);
   const relevant=window.PoliticsParties.search(partyRegistry.parties,state.partySearch,state.partyCountry,countryName);
-  view.append(headline(L("partyNamesHeading"),relevant.length+" Datensätze · "+new Set(wikipediaLinks.direct_article_links.map(x=>x.party_id)).size+" Parteien mit geprüften Wikipedia-Artikeln"));
+  const pageKey=JSON.stringify([state.partyCountry,state.partySearch]);
+  if(pageKey!==partyPageKey){partyPageKey=pageKey;partyVisibleCount=60}
+  view.append(headline(L("partyNamesHeading"),L("partyResultSummary",{count:relevant.length,wiki:new Set(wikipediaLinks.direct_article_links.map(x=>x.party_id)).size})));
   const records=E("div","party-catalog");
-  if(!relevant.length)records.append(E("div","empty","Für diese Kombination liegen noch keine Parteieinträge vor. Bitte den Quellenaufbau später ergänzen; dies ist kein Beleg für Parteilosigkeit."));
-  for(const party of relevant){
+  if(!relevant.length)records.append(E("div","empty",L("partyNoEntries")));
+  function partyEntry(party){
     const box=E("article","party-entry compact-party-entry");box.dataset.partyId=party.id;
     const top=E("div","party-entry-head");
     const body=E("div");
     const jurisdiction={national:"partyJurisdictionNational",regional:"partyJurisdictionRegional"}[party.jurisdiction]||"partyJurisdictionUnknown";
     const evidence={parliamentary_label:"partyParliamentLabel",registered_name:"partyRegisteredLabel",manifesto_directory_name:"partyManifestoLabel"}[party.entity_kind]||"partyNameCandidate";
     append(body,E("h3","",party.official_name),info((party.short_name||"–")+" · "+countryName(party.country)+" · "+L(jurisdiction)),E("p","note party-evidence-kind",L(evidence)));
-    const mark=E("span","party-monogram",party.short_name||flag(party.country));mark.setAttribute("aria-hidden","true");append(top,mark,body,badge(flag(party.country)+" "+countryName(party.country),"muted"),badge("Status nicht verifiziert","warn"));box.append(top);
-    const details=E("details","party-entry-details");details.open=state.partyFocus===party.id;details.append(E("summary","","Quellen und Recherche öffnen"));box.append(details);
+    const mark=E("span","party-monogram",party.short_name||flag(party.country));mark.setAttribute("aria-hidden","true");append(top,mark,body,badge(flag(party.country)+" "+countryName(party.country),"muted"),badge(L("partyUnverified"),"warn"));box.append(top);
+    const details=E("details","party-entry-details");details.open=state.partyFocus===party.id;details.append(E("summary","",L("partyOpenResearch")));box.append(details);
     if(party.source.scope_note)details.append(E("p","note party-source-scope",L("partySourceScope")+": "+party.source.scope_note));
     if(party.source.edition_on)details.append(E("p","note party-source-edition",L("partySourceEdition",{date:party.source.edition_on})));
+    if(party.source.retrieval==="indexed_primary_source")details.append(E("p","note party-source-retrieval",L("partyIndexedSource")));
     const tags=E("div","party-tags");
     for(const term of party.search_tags.slice(0,7)){
-      const chip=E("span","party-term",term.term);chip.title="Wörtlicher Suchbegriff, aus Quellennamen; kein Hashtag- oder Social-Nachweis";
+      const chip=E("span","party-term",term.term);chip.title=L("partyLiteralTerm");
       tags.append(chip);
     }details.append(tags);
     const actions=E("div","party-actions");
-    actions.append(A("Quellennachweis ↗",party.source.url,"btn small"));
-    actions.append(A("Nachrichten recherchieren ↗",searchUrl(window.PoliticsParties?window.PoliticsParties.query(party):party.official_name+" Partei"),"btn small"));
-    actions.append(A("Offizielle Social-Kanäle suchen ↗",searchUrl(window.PoliticsParties?window.PoliticsParties.query(party,"social"):party.official_name+" offizielle Social-Kanäle"),"btn small"));
-    actions.append(B("RSS-Titel prüfen",()=>{state.partyFocus=state.partyFocus===party.id?null:party.id;render()},"btn small"));
+    actions.append(A(L("partyEvidenceLink"),party.source.url,"btn small"));
+    actions.append(A(L("partyResearchNews"),searchUrl(window.PoliticsParties?window.PoliticsParties.query(party):party.official_name+" Partei"),"btn small"));
+    actions.append(A(L("partyResearchSocial"),searchUrl(window.PoliticsParties?window.PoliticsParties.query(party,"social"):party.official_name+" offizielle Social-Kanäle"),"btn small"));
+    actions.append(B(L("partyCheckRss"),()=>{state.partyFocus=state.partyFocus===party.id?null:party.id;render()},"btn small"));
     actions.append(B(L("partyInNewsroom"),()=>{state.newsParty=party.id;state.newsVisibleCount=null;changeView("news")},"btn small party-newsroom-link"));
-    actions.append(B("Parteinamen live recherchieren",()=>{changeView("news");window.PoliticsLiveResearch?.prepare('"'+party.official_name.replace(/"/g,"")+'"',party.country)},"btn small"));
+    actions.append(B(L("partyResearchLive"),()=>{changeView("news");window.PoliticsLiveResearch?.prepare('"'+party.official_name.replace(/"/g,"")+'"',party.country)},"btn small"));
     details.append(actions);
     details.append(partyMediaResearch(party));
-    details.append(E("p","party-meta","Social-Kanäle: nicht verifiziert · Quelle geprüft am "+party.source.accessed_on+" · Nächste Katalogprüfung: "+(party.review?.next_check_on||"offen")));
+    details.append(E("p","party-meta",L("partySourceMeta",{date:party.source.accessed_on,next:party.review?.next_check_on||"–"})));
     if(state.partyFocus===party.id){
-      const matched=(window.PoliticsParties?news.articles.filter(a=>!a.stale&&allowedSource(a.source_id)&&getPartyMatcher().find(a.title).some(hit=>hit.id===party.id)):[]);
-      details.append(E("h4","",matched.length+" RSS-Titel mit eindeutiger Namensnennung"));
-      details.append(info("Reine Erwähnung der Partei/Abkürzung im Titel. Kein Popularitätswert, keine Parteiaussage, kein Fakt über Handlung oder Verantwortung."));
-      if(!matched.length)details.append(E("div","empty","Kein eindeutiger Treffer im geladenen RSS-Snapshot. Andere Medienquellen und offizielle Parteikanäle sind noch nicht katalogisiert."));
+      const matched=(window.PoliticsParties?news.articles.filter(a=>!a.stale&&allowedSource(a.source_id)&&getPartyMatcher().find(a.title,{country:party.country,limit:200}).some(hit=>hit.id===party.id)):[]);
+      details.append(E("h4","",L("partyRssCount",{count:matched.length})));
+      details.append(info(L("partyMentionDisclaimer")));
+      if(!matched.length)details.append(E("div","empty",L("partyNoRss")));
       else for(const a of matched.slice(0,12))details.append(articleItem(a));
     }
-    records.append(box);
+    return box;
   }
+  function appendEntries(start,end){const fragment=document.createDocumentFragment();for(const party of relevant.slice(start,end))fragment.append(partyEntry(party));records.append(fragment)}
+  appendEntries(0,partyVisibleCount);
   view.append(records);
-  view.append(headline("Persönliche Merkliste","Nur im Browser; dauerhaft ausschließlich nach lokaler Einwilligung"));
-  const personal=E("details","panel party-watch");personal.append(E("summary","","Manuelle Recherchebegriffe verwalten ("+state.watch.length+")"));
-  const form=E("form","inline-form");const field=E("input","field");field.maxLength=90;field.placeholder="Eigener Parteiname …";field.setAttribute("aria-label","Eigener Recherchebegriff");
+  if(relevant.length){
+    const paging=E("div","more-parties");
+    const status=E("p","note",L("partyPageCount",{shown:Math.min(partyVisibleCount,relevant.length),total:relevant.length}));status.setAttribute("role","status");
+    const more=B(L("partyShowMore"),()=>{
+      const before=records.children.length,end=Math.min(before+60,relevant.length);
+      appendEntries(before,end);partyVisibleCount=end;
+      status.textContent=L("partyPageCount",{shown:end,total:relevant.length});
+      more.hidden=end>=relevant.length;
+      const heading=records.children[before]?.querySelector("h3");if(heading){heading.tabIndex=-1;heading.focus({preventScroll:true})}
+    },"btn outline");more.hidden=partyVisibleCount>=relevant.length;
+    paging.append(status,more);view.append(paging);
+  }
+  view.append(headline(L("partyPersonalWatch"),L("partyWatchConsent")));
+  const personal=E("details","panel party-watch");personal.append(E("summary","",L("partyWatchTerms",{count:state.watch.length})));
+  const form=E("form","inline-form");const field=E("input","field");field.maxLength=90;field.placeholder=L("partyOwnName");field.setAttribute("aria-label",L("partyOwnTerm"));
   form.addEventListener("submit",ev=>{ev.preventDefault();const name=field.value.trim();if(name&&!state.watch.includes(name)&&state.watch.length<30){state.watch.push(name);persist();render()}});
-  const add=E("button","btn","Hinzufügen");add.type="submit";append(form,field,add);personal.append(form);
-  for(const name of state.watch){const p=E("div","list-row");append(p,E("span","",name),B("Entfernen",()=>{state.watch=state.watch.filter(v=>v!==name);persist();render()},"btn small"));personal.append(p)}
+  const add=E("button","btn",L("partyAddTerm"));add.type="submit";append(form,field,add);personal.append(form);
+  for(const name of state.watch){const p=E("div","list-row");append(p,E("span","",name),B(L("partyRemoveTerm"),()=>{state.watch=state.watch.filter(v=>v!==name);persist();render()},"btn small"));personal.append(p)}
   view.append(personal);
-  view.append(headline("Datenquellen und Abdeckung"));
+  view.append(headline(L("partySourcesCoverage")));
   const docs=E("div","links");
-  docs.append(A("195-Länder-Erfassungsstand ↗","https://github.com/chekento/politicsfeed/blob/main/docs/PARTY-COVERAGE.md"));
-  docs.append(A("Parteien-Datenmodell ↗","https://github.com/chekento/politicsfeed/blob/main/docs/PARTIES.md"));
+  docs.append(A(L("partyCountryCoverageLink"),"https://github.com/chekento/politicsfeed/blob/main/docs/PARTY-COVERAGE.md"));
+  docs.append(A(L("partyDataModelLink"),"https://github.com/chekento/politicsfeed/blob/main/docs/PARTIES.md"));
   view.append(docs);
   view.append(createResearch("offizielle Parteienlisten Wahlbehörde "+(state.partyCountry==="ALL"?"weltweit":countryName(state.partyCountry))));
 }

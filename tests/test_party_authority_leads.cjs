@@ -4,7 +4,7 @@ const assert=require("node:assert/strict");
 const scope=JSON.parse(fs.readFileSync("config/countries.json","utf8"));
 const data=JSON.parse(fs.readFileSync("config/party-registers.json","utf8"));
 assert.equal(data.schema,1);
-assert.equal(data.updated_on,"2026-11-15");
+assert.match(data.updated_on,/^\d{4}-\d{2}-\d{2}$/);
 assert.ok(data.registries.length>=37);
 assert.ok(new Set(data.registries.map(r=>r.country)).size>=36);
 assert.equal(data.countries_with_primary_source_lead,new Set(data.registries.map(r=>r.country)).size);

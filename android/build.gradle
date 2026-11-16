@@ -2,6 +2,9 @@ plugins {
     id 'com.android.application' version '8.7.3'
 }
 
+// A local test install must not replace an alpha signed by the CI identity.
+def previewBuild = providers.gradleProperty('politicsfeedPreview').getOrElse('false') == 'true'
+
 android {
     namespace 'cloud.kosch.politicsfeed'
     compileSdk 35
@@ -12,6 +15,7 @@ android {
         targetSdk 35
         versionCode 26
         versionName '0.1.26-alpha'
+        manifestPlaceholders = [appLabel: previewBuild ? 'PoliticsFeed Test' : 'PoliticsFeed Alpha']
     }
 
     buildFeatures { buildConfig true }
@@ -27,6 +31,10 @@ android {
     buildTypes {
         debug {
             debuggable true
+            if (previewBuild) {
+                applicationIdSuffix '.preview'
+                versionNameSuffix '-preview'
+            }
         }
         release {
             minifyEnabled false
@@ -47,6 +55,7 @@ dependencies {
     testImplementation 'junit:junit:4.13.2'
     testImplementation 'org.json:json:20240303'
 }
+
 
 
 

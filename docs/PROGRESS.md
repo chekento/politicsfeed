@@ -1,3 +1,9 @@
+# Releasevorbereitung · 16.11.2026
+
+640 Namenskandidaten in 45 Ländern (+213 / +10 Länder), 47 amtliche Quellenlinks in 46 Ländern. Parteienkarten in 60er-Schritten, Vollbestandsuche, Länderrahmen bei Kürzelkollisionen, Thai-Schriftzeichen, Fokus/Reset und 253 UI-Schlüssel je DE/EN/FR/ES. RSS erneuert: 47/49 Feeds erfolgreich, 1.191 Titel. Lokaler Chromium- und Android-Buildweg verfügbar, erste APK mit acht bestandenen Java-Tests gebaut. Eine getrennte Testinstallation wird vor regulärer Veröffentlichung geprüft. [Ausführungs-/Freigabestand](RELEASE-PREP-2026-11-16.md) · [Quellenumfang](PARTY-INTAKE-2026-11-16.md).
+
+---
+
 # Internationaler Daten- und Kataloglauf · 15.11.2026
 
 123 zusätzliche Namen aus zwölf Ländern: **427 quellenbelegte Namen/Parlamentsbezeichnungen in 35/195 Ländern**, 37 amtliche Quellenverweise in 36 Ländern. Quellenart, Umfang, dokumentierte Ausgabedaten und unbekannter Geltungsbereich sind sichtbar; die globale Behördenliste startet eingeklappt. **202 UI-Schlüssel je DE/EN/FR/ES**. Rechtsstatus, Weltvollständigkeit, neue aktive Länderfeeds und APK-Veröffentlichung bleiben separat offen. [Quellenimport und Grenzen](PARTY-INTAKE-2026-11-15.md) · [Erfassungsstand](PARTY-COVERAGE.md).
