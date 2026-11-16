@@ -1,3 +1,11 @@
+# Regionalausbau Deutschland · 16.11.2026
+
+Das bisherige 19-Knoten-Pilotregister wurde durch **11.165 amtliche Gebietseinträge** ersetzt: Deutschland, 16 Bundesländer, 401 Kreise/kreisfreie Städte und 10.747 Gemeinden. Quelle ist die bundesweite Ausgabe des Anschriftenverzeichnisses der Statistischen Ämter vom **31.01.2026**, am 16.11. abgerufen; spätere Gebietsänderungen sind nicht zugesichert. Gestufte Auswahl und begrenzte, akzenttolerante Orts-/AGS-Suche funktionieren in Einrichtung, Einstellungen und Nachrichtenfiltern. Bestehende Regionskennungen bleiben kompatibel, es gibt weiterhin keinen vorgewählten Wohnort. **266 app-eigene UI-Schlüssel je DE/EN/FR/ES**. Lokale Abnahme: 60/60 Prüfkommandos einschließlich aller elf Browser-Suiten bestanden. [Quelle, Umsetzung und Prüfungen](REGIONS-2026-11-16.md).
+
+Die Verzeichnisabdeckung erhöht nicht automatisch lokale RSS-Abdeckung, aktuelle Lokalregierungen oder Karten-Grenzlayer. Reguläre veröffentlichte Alpha bleibt 0.1.25; die vorherige Test-APK enthält diesen neuen Regionalausbau noch nicht. Die älteren Prozentwerte unten sind historische Planungsschätzungen und wurden nicht pauschal erhöht.
+
+---
+
 # Releasevorbereitung · 16.11.2026
 
 640 Namenskandidaten in 45 Ländern (+213 / +10 Länder), 47 amtliche Quellenlinks in 46 Ländern. Parteienkarten in 60er-Schritten, Vollbestandsuche, Länderrahmen bei Kürzelkollisionen, Thai-Schriftzeichen, Fokus/Reset und 253 UI-Schlüssel je DE/EN/FR/ES. RSS erneuert: 47/49 Feeds erfolgreich, 1.191 Titel. Lokaler Chromium- und Android-Buildweg verfügbar, erste APK mit acht bestandenen Java-Tests gebaut. Eine getrennte Testinstallation wird vor regulärer Veröffentlichung geprüft. [Ausführungs-/Freigabestand](RELEASE-PREP-2026-11-16.md) · [Quellenumfang](PARTY-INTAKE-2026-11-16.md).

@@ -255,7 +255,20 @@
     "partyWatchTerms": "Manuelle Recherchebegriffe verwalten ({count})",
     "partyNamesByCountry": "Dokumentierte Namen nach Land",
     "partyCountryChartNote": "Teilbestand des Katalogs; keine Parteistärke oder Vollständigkeit.",
-    "partyMethod": "Quellen, Länderabdeckung und Methodik"
+    "partyMethod": "Quellen, Länderabdeckung und Methodik",
+    "regionChoose": "Region wählen",
+    "regionUnavailable": "Das amtliche Verzeichnis konnte nicht geladen werden.",
+    "regionState": "Bundesland",
+    "regionDistrict": "Kreis / kreisfreie Stadt",
+    "regionMunicipality": "Gemeinde / Stadt",
+    "regionWhole": "Gesamtgebiet: {name}",
+    "regionSearch": "Gemeinde oder AGS suchen",
+    "regionSearchHint": "Mindestens 3 Zeichen; Ortsname, Kreis, Bundesland oder 8-stelliger Gemeindeschlüssel.",
+    "regionSearchCount": "{shown} von {total} Treffern. Für weitere Orte die Suche eingrenzen.",
+    "regionNoResults": "Keine Gemeinde im Verzeichnis gefunden. Schreibweise oder Gemeindeschlüssel prüfen.",
+    "regionEdition": "Amtlicher Verzeichnisstand: {date}. Spätere Gebietsänderungen können fehlen.",
+    "regionCoverageNote": "Gebietsverzeichnis und Nachrichtenabdeckung sind getrennt. Eine Gemeindeauswahl garantiert keine lokalen RSS-Meldungen.",
+    "regionOfficialSource": "Quelle: Statistische Ämter des Bundes und der Länder ↗"
   },
   "en": {
     "dashboard": "Dashboard",
@@ -510,7 +523,20 @@
     "partyWatchTerms": "Manage manual research terms ({count})",
     "partyNamesByCountry": "Documented names by country",
     "partyCountryChartNote": "Partial catalog; not party strength or complete coverage.",
-    "partyMethod": "Sources, country coverage and methodology"
+    "partyMethod": "Sources, country coverage and methodology",
+    "regionChoose": "Choose a region",
+    "regionUnavailable": "The official directory could not be loaded.",
+    "regionState": "Federal state",
+    "regionDistrict": "District / independent city",
+    "regionMunicipality": "Municipality / town",
+    "regionWhole": "Entire area: {name}",
+    "regionSearch": "Search municipality or official code",
+    "regionSearchHint": "At least 3 characters; place name, district, state or 8-digit municipality code.",
+    "regionSearchCount": "Showing {shown} of {total} matches. Narrow your search for other places.",
+    "regionNoResults": "No municipality found in this directory. Check the name or official code.",
+    "regionEdition": "Official directory dated {date}. Later boundary changes may be missing.",
+    "regionCoverageNote": "Directory coverage and news coverage are separate. Selecting a municipality does not guarantee local RSS news.",
+    "regionOfficialSource": "Source: Federal and State Statistical Offices ↗"
   },
   "fr": {
     "dashboard": "Tableau de bord",
@@ -765,7 +791,20 @@
     "partyWatchTerms": "Gérer les termes de recherche manuels ({count})",
     "partyNamesByCountry": "Noms documentés par pays",
     "partyCountryChartNote": "Catalogue partiel ; ne mesure ni la force des partis ni la couverture complète.",
-    "partyMethod": "Sources, couverture des pays et méthodologie"
+    "partyMethod": "Sources, couverture des pays et méthodologie",
+    "regionChoose": "Choisir une région",
+    "regionUnavailable": "Le répertoire officiel n’a pas pu être chargé.",
+    "regionState": "Land",
+    "regionDistrict": "Arrondissement / ville indépendante",
+    "regionMunicipality": "Commune / ville",
+    "regionWhole": "Territoire entier : {name}",
+    "regionSearch": "Rechercher une commune ou son code AGS",
+    "regionSearchHint": "Au moins 3 caractères ; nom, arrondissement, Land ou code communal à 8 chiffres.",
+    "regionSearchCount": "{shown} résultats sur {total}. Affinez la recherche pour d’autres communes.",
+    "regionNoResults": "Aucune commune trouvée dans ce répertoire. Vérifiez le nom ou le code.",
+    "regionEdition": "Répertoire officiel au {date}. Les changements ultérieurs peuvent manquer.",
+    "regionCoverageNote": "Le répertoire territorial et la couverture médiatique sont distincts. Choisir une commune ne garantit pas de nouvelles locales RSS.",
+    "regionOfficialSource": "Source : offices statistiques fédéral et des Länder ↗"
   },
   "es": {
     "dashboard": "Panel",
@@ -1020,7 +1059,20 @@
     "partyWatchTerms": "Gestionar términos de investigación manuales ({count})",
     "partyNamesByCountry": "Nombres documentados por país",
     "partyCountryChartNote": "Catálogo parcial; no mide fuerza política ni cobertura completa.",
-    "partyMethod": "Fuentes, cobertura de países y metodología"
+    "partyMethod": "Fuentes, cobertura de países y metodología",
+    "regionChoose": "Elegir región",
+    "regionUnavailable": "No se pudo cargar el directorio oficial.",
+    "regionState": "Estado federado",
+    "regionDistrict": "Distrito / ciudad independiente",
+    "regionMunicipality": "Municipio / ciudad",
+    "regionWhole": "Todo el territorio: {name}",
+    "regionSearch": "Buscar municipio o código AGS",
+    "regionSearchHint": "Al menos 3 caracteres; nombre, distrito, estado o código municipal de 8 dígitos.",
+    "regionSearchCount": "{shown} de {total} resultados. Afina la búsqueda para otros municipios.",
+    "regionNoResults": "No se encontró ningún municipio. Comprueba el nombre o el código.",
+    "regionEdition": "Directorio oficial del {date}. Puede faltar algún cambio territorial posterior.",
+    "regionCoverageNote": "El directorio territorial y la cobertura informativa son distintos. Elegir un municipio no garantiza noticias RSS locales.",
+    "regionOfficialSource": "Fuente: oficinas estadísticas federal y de los estados ↗"
   }
 };
  for(const value of Object.values(strings))Object.freeze(value);

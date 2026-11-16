@@ -51,6 +51,7 @@ on:
       - "tests/election_ui.py"
       - "tests/theme_ui.py"
       - "tests/usability_ui.py"
+      - "tests/regions_ui.py"
       - "regions.js"
       - "config/regions.json"
       - "data/geo/**"
@@ -101,6 +102,7 @@ on:
       - "tests/election_ui.py"
       - "tests/theme_ui.py"
       - "tests/usability_ui.py"
+      - "tests/regions_ui.py"
       - "regions.js"
       - "config/regions.json"
       - "data/geo/**"
@@ -163,6 +165,8 @@ jobs:
       - name: Combined newsroom search on phone and desktop
         if: always()
         run: python tests/search_ui.py
+      - name: Nationwide regional cascade, offline search and persistence
+        run: python tests/regions_ui.py
       - name: Reviewed offline languages, RTL and fail-closed locale switch
         if: always()
         run: python tests/i18n_ui.py
@@ -250,6 +254,7 @@ jobs:
             git pull --rebase origin main
             git push origin HEAD:main
           fi
+
 
 
 

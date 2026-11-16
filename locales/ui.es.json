@@ -255,6 +255,19 @@
     "partyWatchTerms": "Gestionar términos de investigación manuales ({count})",
     "partyNamesByCountry": "Nombres documentados por país",
     "partyCountryChartNote": "Catálogo parcial; no mide fuerza política ni cobertura completa.",
-    "partyMethod": "Fuentes, cobertura de países y metodología"
+    "partyMethod": "Fuentes, cobertura de países y metodología",
+    "regionChoose": "Elegir región",
+    "regionUnavailable": "No se pudo cargar el directorio oficial.",
+    "regionState": "Estado federado",
+    "regionDistrict": "Distrito / ciudad independiente",
+    "regionMunicipality": "Municipio / ciudad",
+    "regionWhole": "Todo el territorio: {name}",
+    "regionSearch": "Buscar municipio o código AGS",
+    "regionSearchHint": "Al menos 3 caracteres; nombre, distrito, estado o código municipal de 8 dígitos.",
+    "regionSearchCount": "{shown} de {total} resultados. Afina la búsqueda para otros municipios.",
+    "regionNoResults": "No se encontró ningún municipio. Comprueba el nombre o el código.",
+    "regionEdition": "Directorio oficial del {date}. Puede faltar algún cambio territorial posterior.",
+    "regionCoverageNote": "El directorio territorial y la cobertura informativa son distintos. Elegir un municipio no garantiza noticias RSS locales.",
+    "regionOfficialSource": "Fuente: oficinas estadísticas federal y de los estados ↗"
   }
 }

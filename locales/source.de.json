@@ -255,6 +255,19 @@
     "partyWatchTerms": "Manuelle Recherchebegriffe verwalten ({count})",
     "partyNamesByCountry": "Dokumentierte Namen nach Land",
     "partyCountryChartNote": "Teilbestand des Katalogs; keine Parteistärke oder Vollständigkeit.",
-    "partyMethod": "Quellen, Länderabdeckung und Methodik"
+    "partyMethod": "Quellen, Länderabdeckung und Methodik",
+    "regionChoose": "Region wählen",
+    "regionUnavailable": "Das amtliche Verzeichnis konnte nicht geladen werden.",
+    "regionState": "Bundesland",
+    "regionDistrict": "Kreis / kreisfreie Stadt",
+    "regionMunicipality": "Gemeinde / Stadt",
+    "regionWhole": "Gesamtgebiet: {name}",
+    "regionSearch": "Gemeinde oder AGS suchen",
+    "regionSearchHint": "Mindestens 3 Zeichen; Ortsname, Kreis, Bundesland oder 8-stelliger Gemeindeschlüssel.",
+    "regionSearchCount": "{shown} von {total} Treffern. Für weitere Orte die Suche eingrenzen.",
+    "regionNoResults": "Keine Gemeinde im Verzeichnis gefunden. Schreibweise oder Gemeindeschlüssel prüfen.",
+    "regionEdition": "Amtlicher Verzeichnisstand: {date}. Spätere Gebietsänderungen können fehlen.",
+    "regionCoverageNote": "Gebietsverzeichnis und Nachrichtenabdeckung sind getrennt. Eine Gemeindeauswahl garantiert keine lokalen RSS-Meldungen.",
+    "regionOfficialSource": "Quelle: Statistische Ämter des Bundes und der Länder ↗"
   }
 }

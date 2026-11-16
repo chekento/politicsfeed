@@ -255,6 +255,19 @@
     "partyWatchTerms": "Gérer les termes de recherche manuels ({count})",
     "partyNamesByCountry": "Noms documentés par pays",
     "partyCountryChartNote": "Catalogue partiel ; ne mesure ni la force des partis ni la couverture complète.",
-    "partyMethod": "Sources, couverture des pays et méthodologie"
+    "partyMethod": "Sources, couverture des pays et méthodologie",
+    "regionChoose": "Choisir une région",
+    "regionUnavailable": "Le répertoire officiel n’a pas pu être chargé.",
+    "regionState": "Land",
+    "regionDistrict": "Arrondissement / ville indépendante",
+    "regionMunicipality": "Commune / ville",
+    "regionWhole": "Territoire entier : {name}",
+    "regionSearch": "Rechercher une commune ou son code AGS",
+    "regionSearchHint": "Au moins 3 caractères ; nom, arrondissement, Land ou code communal à 8 chiffres.",
+    "regionSearchCount": "{shown} résultats sur {total}. Affinez la recherche pour d’autres communes.",
+    "regionNoResults": "Aucune commune trouvée dans ce répertoire. Vérifiez le nom ou le code.",
+    "regionEdition": "Répertoire officiel au {date}. Les changements ultérieurs peuvent manquer.",
+    "regionCoverageNote": "Le répertoire territorial et la couverture médiatique sont distincts. Choisir une commune ne garantit pas de nouvelles locales RSS.",
+    "regionOfficialSource": "Source : offices statistiques fédéral et des Länder ↗"
   }
 }
