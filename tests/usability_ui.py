@@ -26,6 +26,16 @@ try:
             cdp.send('Emulation.setCPUThrottlingRate', {'rate': 4})
             elapsed = page.evaluate("""() => {const start=performance.now(); changeView('news'); return performance.now()-start;}""")
             page.locator('.news-main .item').first.wait_for()
+            party_elapsed=page.evaluate("""() => {const start=performance.now();changeView('parties');return performance.now()-start;}""")
+            assert page.locator('.party-entry').count()==60
+            page.evaluate('window.firstParty=document.querySelector(".party-entry")')
+            page.locator('.party-entry-details > summary').first.click()
+            page.locator('.more-parties button').click()
+            assert page.locator('.party-entry').count()==120
+            assert page.evaluate('document.querySelector(".party-entry")===window.firstParty')
+            assert page.locator('.party-entry-details').first.evaluate('(d)=>d.open')
+            print(json.dumps({'width':width,'partyInitialMsAt4xCPU':round(party_elapsed,2),'initialEntries':60,'totalCatalog':page.evaluate('partyRegistry.parties.length')}),flush=True)
+            page.locator('.sidebar [data-view="news"]').click()
             assert page.locator('#civic-art').evaluate('(img)=>img.complete && img.naturalWidth>0')
             assert page.locator('#civic-art').get_attribute('src').endswith('.webp')
             count = page.locator('.news-main .item').count()
@@ -92,3 +102,4 @@ try:
 finally:
     server.terminate()
     server.wait(timeout=10)
+

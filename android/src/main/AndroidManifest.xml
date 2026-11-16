@@ -8,7 +8,7 @@
     <uses-permission android:name="android.permission.INTERNET"/>
     <application
         android:allowBackup="false"
-        android:label="PoliticsFeed Alpha"
+        android:label="${appLabel}"
         android:icon="@drawable/ic_politicsfeed"
         android:theme="@android:style/Theme.Material.NoActionBar"
         android:usesCleartextTraffic="false"
@@ -24,4 +24,5 @@
         </activity>
     </application>
 </manifest>
+
 

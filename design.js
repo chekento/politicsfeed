@@ -104,11 +104,11 @@
  }
  function partyDesign(){
   const hero=view.querySelector('.hero'),tabs=view.querySelector('.party-subtabs');if(hero&&tabs)hero.after(tabs);
-  const primary=view.querySelector('.registry-panel');disclosure(primary,'Amtliche Register und Quellenmethodik','party-register-method');
-  const catalogue=view.querySelector('.party-catalog'),coverage=view.querySelector('.country-brief');if(catalogue&&coverage){const wrap=E('div','party-overview');coverage.before(wrap);wrap.append(coverage);const chart=E('section','panel party-country-chart');chart.append(headline('Dokumentierte Namen nach Land'),info('Teilbestand des Katalogs; keine Parteistärke oder Vollständigkeit.'));
-   const counted=new Map();for(const p of partyRegistry.parties)counted.set(p.country,(counted.get(p.country)||0)+1);const max=Math.max(...counted.values(),1);
+  const primary=view.querySelector('.registry-panel');primary?.classList.add('party-register-method');
+  const catalogue=view.querySelector('.party-catalog'),coverage=view.querySelector('.country-brief');if(catalogue&&coverage){const wrap=E('div','party-overview');coverage.before(wrap);wrap.append(coverage);const chart=E('section','panel party-country-chart');chart.append(headline(L('partyNamesByCountry')),info(L('partyCountryChartNote')));
+   const counted=new Map();for(const p of partyRegistry.parties)if(state.partyCountry==='ALL'||p.country===state.partyCountry)counted.set(p.country,(counted.get(p.country)||0)+1);const max=Math.max(...counted.values(),1);
    for(const [code,count] of [...counted].sort((a,b)=>b[1]-a[1])){const row=E('div','party-country-count'),track=E('div','count-track'),fill=E('span','count-fill');fill.style.width=count/max*100+'%';track.append(fill);row.append(E('span','',countryName(code)),track,E('strong','',count));chart.append(row)}wrap.append(chart);
-   const details=E('details','party-evidence');details.append(E('summary','','Quellen, Länderabdeckung und Methodik'));const method=view.querySelector('.party-register-method');if(method)method.before(details);else wrap.before(details);details.append(wrap);if(method)details.append(method);
+   const details=E('details','party-evidence');details.open=state.partyCountry!=='ALL';details.append(E('summary','',L('partyMethod')));const method=view.querySelector('.party-register-method');if(method)method.before(details);else wrap.before(details);details.append(wrap);if(method)details.append(method);
   }
  }
  function settingsDesign(){
@@ -123,6 +123,7 @@
  const systemTheme=matchMedia('(prefers-color-scheme: light)');systemTheme.addEventListener?.('change',()=>{if(state.theme==='system')applyTheme()});
  window.PoliticsDesign=Object.freeze({enhance,lineChart,applyTheme,icon});
 })();
+
 
 
 

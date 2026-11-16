@@ -21,8 +21,18 @@ def manifest(apk: Path, commit: str):
         raise ValueError('Expected exact source commit SHA')
     with zipfile.ZipFile(apk) as archive:
         assets = archive.read('assets/politicsfeed/snapshot-manifest.json')
-        if not json.loads(assets).get('files'):
+        files = json.loads(assets).get('files')
+        if not isinstance(files, dict) or not files:
             raise ValueError('Missing asset provenance')
+        for name, expected in files.items():
+            if not isinstance(name, str) or name.startswith('/') or '..' in name.split('/') or not isinstance(expected, str) or not re.fullmatch('[0-9a-f]{64}', expected):
+                raise ValueError('Invalid asset manifest entry')
+            try:
+                actual = archive.read('assets/politicsfeed/' + name)
+            except KeyError as exc:
+                raise ValueError('Missing embedded asset: ' + name) from exc
+            if hashlib.sha256(actual).hexdigest() != expected:
+                raise ValueError('Embedded asset hash mismatch: ' + name)
         if any(n.startswith('assets/politicsfeed/docs/screenshots/') for n in archive.namelist()):
             raise ValueError('Documentation screenshots were accidentally packaged')
     return {'schema': 1, 'version': build_version(), 'source_commit': commit,
@@ -37,6 +47,7 @@ if __name__ == '__main__':
     parser=argparse.ArgumentParser();parser.add_argument('--apk',type=Path,required=True)
     parser.add_argument('--commit',required=True);parser.add_argument('--output',type=Path,required=True)
     args=parser.parse_args();args.output.write_text(json.dumps(manifest(args.apk,args.commit),indent=2)+'\n')
+
 
 
 

@@ -47,6 +47,28 @@ class PartyCatalogTests(unittest.TestCase):
         candidate["parties"]=list(self.data["parties"])+[dict(self.data["parties"][0])]
         self.assertTrue(any("duplicate" in e for e in validate(self.countries,candidate)))
 
+    def test_source_label_scope_and_edition_are_validated(self):
+        first=dict(self.data["parties"][0])
+        first["entity_kind"]="registered_name"
+        first["source"]={**first["source"],"scope_note":"","edition_on":"2026-02-31"}
+        errors=validate(self.countries,{**self.data,"parties":[first]})
+        self.assertTrue(any("explicit source scope" in e for e in errors))
+        self.assertTrue(any("Invalid source edition" in e for e in errors))
+        first["entity_kind"]="active_party"
+        self.assertTrue(any("Invalid source-label kind" in e for e in validate(self.countries,{**self.data,"parties":[first]})))
+
+    def test_international_source_boundaries_survive_intake(self):
+        by_country={code:[p for p in self.data["parties"] if p["country"]==code] for code in ("IT","CZ","SK","RO","BG","EE","LV","JP","GH","CR","BE","KE")}
+        self.assertTrue(all(by_country.values()))
+        # Edition date describes the document, never the party's legal lifetime.
+        self.assertEqual({p["source"]["edition_on"] for p in by_country["KE"]},{"2025-02-25"})
+        self.assertTrue(all(p["valid_from"] is None and p["valid_to"] is None for p in by_country["KE"]))
+        self.assertTrue(all(p["entity_kind"]=="parliamentary_label" for p in by_country["IT"]+by_country["BG"]))
+        self.assertTrue(any(p["official_name"]=="SLOVENSKO - ZA ĽUDÍ" for p in by_country["SK"]))
+        self.assertFalse(any(p["official_name"]=="ZA ĽUDÍ" for p in by_country["SK"]),"No inferred constituent entity from joint label")
+        self.assertFalse(any(p["official_name"]=="Alianza Patriótica" for p in by_country["CR"]),"Explicitly inactive source rows were excluded from this partial intake")
+        self.assertFalse(any(p["official_name"] in ("MISTO","Independent Member","Independents") for rows in by_country.values() for p in rows))
+
     def test_social_links_require_verification(self):
         candidate=dict(self.data)
         first=dict(self.data["parties"][0])
@@ -61,6 +83,17 @@ class PartyCatalogTests(unittest.TestCase):
         self.assertEqual(data["reviewed_party_entries"],0)
         self.assertEqual(data["fully_covered_countries"],0)
         self.assertGreaterEqual(data["candidate_party_entries"],300)
+
+    def test_new_global_intake_retains_evidence_limits(self):
+        by_country={code:[p for p in self.data["parties"] if p["country"]==code] for code in ("CL","CO","EC","LK","TH","NG","UG","HR","LU","IS")}
+        self.assertTrue(all(by_country.values()))
+        self.assertEqual({p["source"]["edition_on"] for p in by_country["EC"]},{"2024-06-20"})
+        self.assertTrue(all(p["valid_from"] is None and p["party_status"]=="not_verified" for rows in by_country.values() for p in rows))
+        for code in ("TH","CO","LU","IS"):
+            self.assertTrue(all(p["source"]["retrieval"]=="indexed_primary_source" and p["record_status"]=="candidate_unverified" for p in by_country[code]))
+        self.assertFalse(any(p["official_name"]=="CONSEJO COMUNITARIO EL NARANJO" for p in by_country["CO"]))
+        thai=next(p for p in by_country["TH"] if p["official_name"]=="เพื่อไทย")
+        self.assertIn("PHEU THAI PARTY",thai["aliases"])
 
     def test_bulk_import_stages_without_assuming_active_party(self):
         with tempfile.TemporaryDirectory() as td:
@@ -107,5 +140,6 @@ class PartyCatalogTests(unittest.TestCase):
 
 if __name__=="__main__":
     unittest.main()
+
 
 

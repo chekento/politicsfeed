@@ -30,6 +30,7 @@
     return ["die partei","partei","party","bp"].includes(fold(name));
   }
   function find(title,parties,options={}){
+    if(options.country&&options.country!=="ALL")parties=parties.filter(p=>p.country===options.country);
     const owners=aliasOwners(parties),results=[];
     for(const p of parties){
       const hit=aliases(p).filter(term=>!isGeneric(term)&&owners.get(term)?.size===1&&exact(title,term));
@@ -49,21 +50,29 @@
   // normalize each title once, and keep only a bounded session cache.
   function createMatcher(parties){
     const owners=aliasOwners(parties),compiled=[];
+    const countryOwners=new Map();
+    for(const p of parties)for(const term of aliases(p)){
+      const key=p.country+"\0"+term;
+      if(!countryOwners.has(key))countryOwners.set(key,new Set());
+      countryOwners.get(key).add(p.id);
+    }
     const normalize=value=>fold(value).replace(/\s+/gu," ");
     for(const p of parties){
-      const terms=aliases(p).filter(term=>term.length>=3&&!isGeneric(term)&&owners.get(term)?.size===1)
-        .map(term=>({term,value:normalize(term),pattern:new RegExp("(?<![\\p{L}\\p{N}_-])"+normalize(term).split(" ").map(escaped).join("\\s+")+"(?![\\p{L}\\p{N}_-])","u")}));
+      const terms=aliases(p).filter(term=>term.length>=3&&!isGeneric(term))
+        .map(term=>({term,value:normalize(term),globalUnique:owners.get(term)?.size===1,countryUnique:countryOwners.get(p.country+"\0"+term)?.size===1,pattern:new RegExp("(?<![\\p{L}\\p{N}_-])"+normalize(term).split(" ").map(escaped).join("\\s+")+"(?![\\p{L}\\p{N}_-])","u")}));
       if(terms.length)compiled.push({id:p.id,name:p.official_name,country:p.country,
         party_status_verified:["active_verified","inactive_verified","dissolved_verified","banned_verified"].includes(p.party_status),terms});
     }
     const cache=new Map();
     function match(title,options={}){
-      const key=normalize(title);
+      const titleKey=normalize(title),country=options.country&&options.country!=="ALL"?options.country:"";
+      const key=country+"\0"+titleKey;
       let rows=cache.get(key);
       if(!rows){
         rows=[];
         for(const p of compiled){
-          const hits=p.terms.filter(t=>key.includes(t.value)&&t.pattern.test(key)).map(t=>t.term);
+          if(country&&p.country!==country)continue;
+          const hits=p.terms.filter(t=>(country?t.countryUnique:t.globalUnique)&&titleKey.includes(t.value)&&t.pattern.test(titleKey)).map(t=>t.term);
           if(hits.length)rows.push({id:p.id,name:p.name,country:p.country,matched_terms:hits,
             basis:"explicit_party_name_or_acronym_in_headline",event_verified:false,
             party_status_verified:p.party_status_verified});
@@ -85,7 +94,9 @@
     return Object.freeze({find:match,counts:tally});
   }
   function search(parties,query="",country="ALL",countryName=code=>code){
-    const normalize=value=>String(value??"").normalize("NFKD").replace(/\p{M}/gu,"").toLocaleLowerCase("de").trim();
+    // Latin accents are optional in lookup; Thai vowel/tone marks are letters'
+    // meaningful components and must survive normalization.
+    const normalize=value=>String(value??"").normalize("NFKD").replace(/(\p{Script=Latin})\p{M}+/gu,"$1").toLocaleLowerCase("de").trim();
     const terms=normalize(query).slice(0,500).split(/\s+/u).filter(Boolean);
     return parties.filter(p=>{
       if(country!=="ALL"&&p.country!==country)return false;
@@ -101,4 +112,5 @@
   }
   window.PoliticsParties=Object.freeze({find,counts,aliases,query,exact,createMatcher,search});
 })();
+
 

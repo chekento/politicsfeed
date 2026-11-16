@@ -74,9 +74,16 @@ def validate(countries,database):
         if not isinstance(name,str) or len(name.strip())<2:problems.append("Invalid party name: "+pid)
         if p.get("record_status") not in ("seeded_from_primary_source","candidate_unverified","manually_reviewed"):
             problems.append("Invalid record evidence status: "+pid)
+        if p.get("entity_kind") is not None and p["entity_kind"] not in ("parliamentary_label","registered_name","manifesto_directory_name"):
+            problems.append("Invalid source-label kind: "+pid)
         source=p.get("source") or {}
         if not https(source.get("url","")) or not source.get("type") or not source.get("accessed_on"):
             problems.append("Missing qualified provenance: "+pid)
+        if p.get("entity_kind") and not source.get("scope_note"):
+            problems.append("Source-label kind requires explicit source scope: "+pid)
+        if source.get("edition_on") is not None:
+            try:dt.date.fromisoformat(source["edition_on"])
+            except (TypeError,ValueError):problems.append("Invalid source edition date: "+pid)
         if p.get("party_status") not in ("not_verified","active_verified","inactive_verified","dissolved_verified","banned_verified"):
             problems.append("Invalid political-party status: "+pid)
         if p.get("party_status")!="not_verified" and p.get("record_status")!="manually_reviewed":
@@ -313,3 +320,4 @@ def main():
 
 if __name__=="__main__":
     main()
+

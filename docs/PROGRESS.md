@@ -1,3 +1,17 @@
+# Releasevorbereitung · 16.11.2026
+
+640 Namenskandidaten in 45 Ländern (+213 / +10 Länder), 47 amtliche Quellenlinks in 46 Ländern. Parteienkarten in 60er-Schritten, Vollbestandsuche, Länderrahmen bei Kürzelkollisionen, Thai-Schriftzeichen, Fokus/Reset und 253 UI-Schlüssel je DE/EN/FR/ES. RSS erneuert: 47/49 Feeds erfolgreich, 1.191 Titel. Lokaler Chromium- und Android-Buildweg verfügbar, erste APK mit acht bestandenen Java-Tests gebaut. Eine getrennte Testinstallation wird vor regulärer Veröffentlichung geprüft. [Ausführungs-/Freigabestand](RELEASE-PREP-2026-11-16.md) · [Quellenumfang](PARTY-INTAKE-2026-11-16.md).
+
+---
+
+# Internationaler Daten- und Kataloglauf · 15.11.2026
+
+123 zusätzliche Namen aus zwölf Ländern: **427 quellenbelegte Namen/Parlamentsbezeichnungen in 35/195 Ländern**, 37 amtliche Quellenverweise in 36 Ländern. Quellenart, Umfang, dokumentierte Ausgabedaten und unbekannter Geltungsbereich sind sichtbar; die globale Behördenliste startet eingeklappt. **202 UI-Schlüssel je DE/EN/FR/ES**. Rechtsstatus, Weltvollständigkeit, neue aktive Länderfeeds und APK-Veröffentlichung bleiben separat offen. [Quellenimport und Grenzen](PARTY-INTAKE-2026-11-15.md) · [Erfassungsstand](PARTY-COVERAGE.md).
+
+Frühere Fortschrittsmeldungen unten sind historische Zwischenstände.
+
+---
+
 # Breiter Bedienungs- und Zuverlässigkeitslauf · 15.11.2026
 
 Sichtbare Nachrichtenfilter mit Einzelentfernung und Reset, direkte Partei→RSS-Übergabe, kombinierbare akzenttolerante Registersuche, kompilierte Namenserkennung, Tastaturfokus, transaktionaler Sprachimport und bewusstes Übernehmen neuer RSS-Daten während der Lektüre. Bestehender Gestaltungsrahmen mit lesbareren Platzhaltern/Metadaten und größeren Touch-Zielen. **191 eigene Schlüssel je DE/EN/FR/ES.** Kein neuer APK-Release und keine pauschale Prozent-Erhöhung. [Funktionsmatrix und Grenzen](FEATURE-VERIFICATION.md).
@@ -73,4 +87,5 @@ Der ausgelieferte Snapshot wurde am **14.11.2026 um 20:47 MEZ** geprüft: **1.19
 **GDELT-Verfügbarkeit bleibt eingeschränkt:** Echte Prüfungen erhielten Rate-Limit- bzw. ungültige Listen-Antworten. Erfolgreiche kontrollierte Browserprüfungen sind kein Verfügbarkeitsnachweis des externen Dienstes. Die externe Nachrichtensuche bleibt nutzbar.
 
 Offen bleiben vollständige aktuelle Parteien-/Kabinettbestände für alle 195 Staaten, weitere amtliche Wahlen/Kalender, Live-Auszählung, kommunale Grenzen/OSM, flächendeckende Kommunaldaten, eigene RSS-Abos, vollständige Übersetzung, Produktionssignierung sowie physische Samsung-/Screenreader-Abnahme.
+
 

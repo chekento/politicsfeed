@@ -1,10 +1,14 @@
-# PoliticsFeed · Internationales Parteienregister v0.1.4-alpha
+# PoliticsFeed · Internationaler Namen- und Parteienkatalog
+
+Aktueller Entwicklungsstand: **640 quellenbelegte Namenskandidaten und parlamentarische Bezeichnungen in 45/195 Ländern**; 150 Länder ohne importierte Namen, kein Land vollständig auditiert. 47 amtliche Quellenverweise in 46 Ländern. Rechtsstatus und Social-Konten bleiben separat ungeprüft. [Jüngster Quellenimport und Grenzen](PARTY-INTAKE-2026-11-16.md) · [automatisch erzeugte Länderübersicht](PARTY-COVERAGE.md).
+
+Neue Einträge kennzeichnen mit `entity_kind` den Ursprung als `parliamentary_label`, `registered_name` oder `manifesto_directory_name`. Das Feld behauptet keinen rechtlich überprüften Entitätstyp. `source.edition_on` ist das ausdrücklich belegte Ausgabedatum eines Dokuments, nicht Parteigründung, Aktivitätsbeginn oder Aktualitätsnachweis. Die Karten zeigen Quelle, Umfang und Ausgabe; unbekannter Geltungsbereich bleibt unbekannt. Ältere Einträge ohne diese Zusatzfelder bleiben kompatibel.
 
 ## Kernprinzip: Parteien als versionierte Entitäten
 
 Der Katalog ist Grundlage für Quellenfindung, Nachrichtenrecherche und später belegte Wahlstatistiken. Eine Parteierwähnung in einem RSS-Titel ist kein Beleg für Parteistatus, Popularität, politische Unterstützung, Amtsinhaberschaft, Wahlzulassung oder Regierungsverantwortung.
 
-## Was wirklich vorliegt
+## Historische Ausgangsbasis v0.1.4
 - 195 Länder im Erfassungsplan (config/countries.json).
 - 32 deutsche politische Parteibezeichnungen aus der Unterlagensammlung der Bundeswahlleiterin (data/parties.json), nicht das vollständige deutsche Verzeichnis und nicht alle kommunalen Wählervereinigungen.
 - 1 Land mit ersten Kandidaten, 194 Länder ohne erfasste Datensätze; **unbekannt ist nicht null**.
@@ -74,3 +78,4 @@ Personalisierte Merkliste und Recherchefokus werden nicht serverseitig zur polit
 - docs/ANALYTICS.md: strikte Trennung von Titeln, Wahlresultaten und Datenständen.
 
 **Release-Gate:** Vor öffentlicher Nutzung Quellen- und Datenschutzrechte prüfen; kein ungeprüftes politisches Targeting, keine automatische Wahlempfehlung und keine behauptete vollständige Weltparteienliste.
+

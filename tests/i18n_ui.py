@@ -123,6 +123,21 @@ try:
                 assert page.locator(".live-research-item a").inner_text() == '<b>Original RSS title</b> $&'
                 assert page.locator(".live-research-item b").count() == 0
                 assert page.locator(".live-research-status").inner_text().startswith("1 ")
+                page.locator('.section-nav [data-destination="parties"]').click()
+                assert page.locator('.party-entry').count()==60
+                assert page.locator('#party-search').get_attribute('aria-label')==page.evaluate("L('partyCatalogSearch')")
+                assert page.locator('.more-parties button').inner_text()==page.evaluate("L('partyShowMore')")
+                assert page.locator('.party-evidence > summary').inner_text()==page.evaluate("L('partyMethod')")
+                page.locator('#party-country').select_option('TH')
+                page.locator('#party-search').fill('PHEU THAI');page.locator('#party-search').press('Enter')
+                expect(page.locator('#party-search')).to_be_focused()
+                assert page.locator('.party-entry h3').inner_text()=='เพื่อไทย'
+                page.locator('.party-entry-details > summary').click()
+                assert page.locator('.party-source-retrieval').inner_text()==page.evaluate("L('partyIndexedSource')")
+                page.locator('.party-reset').click()
+                expect(page.locator('#party-search')).to_be_focused()
+                assert page.locator('.party-entry').count()==60
+                page.locator('.sidebar [data-view="news"]').click()
                 page.evaluate("state.locale='en';render()")
                 assert "1 result ·" in page.locator(".live-research-status").inner_text()
                 assert len(calls) == 1, "Changing language must not fetch again"
@@ -135,4 +150,5 @@ try:
 finally:
     server.terminate()
     server.wait(timeout=5)
+
 
