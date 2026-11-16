@@ -1,0 +1,847 @@
+{
+  "schema": 1,
+  "as_of": "2026-11-16",
+  "build": "0.1.27-lab",
+  "method": "Gewichtete Umsetzungsschätzung der vereinbarten Gesamtvision, aus einzeln benannten Teilzielen. Keine Messung vollständiger Datenqualität oder Fehlerfreiheit. 100 % gilt nur für den ausdrücklich benannten Umfang. Unbewertete Abnahmen erhalten keine Fertigstellungsgutschrift, ohne eine schlechte visuelle Qualität zu behaupten.",
+  "historical_baseline": {
+    "estimate": 49.38,
+    "version": "0.1.25-alpha",
+    "note": "Ältere, gröbere Bereichsschätzung; durch die neue Detailrubrik nicht direkt vergleichbar."
+  },
+  "measured": {
+    "country_picker": 195,
+    "country_scope": 195,
+    "party_names": 826,
+    "party_countries": 56,
+    "fully_audited_party_countries": 0,
+    "party_source_links": 58,
+    "party_source_countries": 57,
+    "government_source_countries": 80,
+    "verified_complete_cabinets": 0,
+    "national_feed_countries": 11,
+    "feeds_active": 49,
+    "feeds_ok": 48,
+    "snapshot_checked_at": "2026-11-16T19:32:34.870127Z",
+    "snapshot_titles": 1210,
+    "snapshot_stale": 30,
+    "germany_states": 16,
+    "germany_districts": 401,
+    "germany_municipalities": 10747,
+    "germany_directory_edition": "2026-01-31",
+    "ui_keys": 304,
+    "ui_languages": [
+      "de",
+      "en",
+      "fr",
+      "es"
+    ],
+    "world_geo_features": 177,
+    "world_countries_with_geometry": 166,
+    "wikipedia_links": 27,
+    "wikipedia_party_ids": 23
+  },
+  "targets": [
+    {
+      "target": "Nachrichten und weltweite Quellen",
+      "weight": 20,
+      "items": [
+        {
+          "task": "RSS-/Atom-/RDF-Metadatenimport",
+          "weight": 10,
+          "percent": 100,
+          "basis": "Umsetzungsschätzung",
+          "next": "Vorhandener begrenzter Import; weitere Quellformate bei Bedarf.",
+          "evidence": "scripts/refresh.py"
+        },
+        {
+          "task": "Timeout, Retry, 429 und Cache-Fallback",
+          "weight": 8,
+          "percent": 100,
+          "basis": "Umsetzungsschätzung",
+          "next": "Fehler einzelner Anbieter bleiben sichtbar; keine Erreichbarkeitsgarantie.",
+          "evidence": "tests/test_refresh.py"
+        },
+        {
+          "task": "Zeitstempel und Kennzeichnung älterer Titel",
+          "weight": 8,
+          "percent": 100,
+          "basis": "Umsetzungsschätzung",
+          "next": "Cache-Titel werden ausdrücklich getrennt.",
+          "evidence": "snapshot-sync.js"
+        },
+        {
+          "task": "Nationale aktive Feedländer",
+          "weight": 25,
+          "percent": 5.641025641025641,
+          "basis": "gezählte Abdeckung",
+          "next": "184 Länder ohne aktivierte nationale Quelle ergänzen; globale Feeds zählen separat.",
+          "evidence": "config/sources.json"
+        },
+        {
+          "task": "Kombinierte RSS-Suche mit AND/OR/Phrasen/Ausschlüssen",
+          "weight": 10,
+          "percent": 100,
+          "basis": "Umsetzungsschätzung",
+          "next": "Vorhandene Syntax und Leerzustände geprüft.",
+          "evidence": "news-filter.js"
+        },
+        {
+          "task": "Bewusst gestartete Live-Recherche",
+          "weight": 10,
+          "percent": 90,
+          "basis": "Umsetzungsschätzung",
+          "next": "Provider-Verfügbarkeit und Rate-Limits bleiben offen.",
+          "evidence": "live-news.js"
+        },
+        {
+          "task": "Persönliche Themen-/Begriffs-/Frischepriorität",
+          "weight": 8,
+          "percent": 100,
+          "basis": "Umsetzungsschätzung",
+          "next": "Vorhandene Regeln und Gewichte; kein politisches Inferenzprofil.",
+          "evidence": "ranking.js"
+        },
+        {
+          "task": "Produktiver automatischer Snapshot-Dienst",
+          "weight": 12,
+          "percent": 0,
+          "basis": "Umsetzungsschätzung",
+          "next": "Freigegebenen HTTPS-Endpunkt betreiben und überwachen.",
+          "evidence": "docs/SNAPSHOT-SYNC.md"
+        },
+        {
+          "task": "Quellenzustand, Verlauf und Einzel-Ausschlüsse",
+          "weight": 5,
+          "percent": 100,
+          "basis": "Umsetzungsschätzung",
+          "next": "Produktiver Dauerbetrieb separat offen.",
+          "evidence": "source-analytics.js"
+        },
+        {
+          "task": "Parteinamenfilter und Newsroom-Übergabe",
+          "weight": 4,
+          "percent": 100,
+          "basis": "Umsetzungsschätzung",
+          "next": "Wörtliche Namenszuordnung; keine Ereignis- oder Verantwortungsbestätigung.",
+          "evidence": "parties.js"
+        }
+      ]
+    },
+    {
+      "target": "Interaktive Karten",
+      "weight": 15,
+      "items": [
+        {
+          "task": "Interaktion der vorhandenen Weltkarte und Länderwahl",
+          "weight": 15,
+          "percent": 100,
+          "basis": "Umsetzungsschätzung",
+          "next": "Vorhandene Vektorkarte; keine komplette politische Geodatenbank.",
+          "evidence": "maps.js"
+        },
+        {
+          "task": "Länder im 195er-Katalog mit eigener Weltkarten-Geometrie",
+          "weight": 10,
+          "percent": 85.12820512820512,
+          "basis": "gezählte Abdeckung",
+          "next": "166/195 Länder mit eigener Geometrie in der gebündelten 177-Feature-Datei; fehlende kleine Staaten/Geometrien ergänzen.",
+          "evidence": "data/geo/world-110m.geojson"
+        },
+        {
+          "task": "Alle 16 deutschen Bundesländer als Kartenebene",
+          "weight": 15,
+          "percent": 100,
+          "basis": "Abnahme des benannten Umfangs",
+          "next": "Länderkarte implementiert und lokal geprüft.",
+          "evidence": "tests/election_ui.py"
+        },
+        {
+          "task": "Zoom, Verschieben, Touch und Tastatur",
+          "weight": 15,
+          "percent": 100,
+          "basis": "Abnahme des benannten Umfangs",
+          "next": "Physische Samsung-Bedienung separat offen.",
+          "evidence": "tests/usability_ui.py"
+        },
+        {
+          "task": "Amtliche Kreisgrenzen als eigene Kartenebene",
+          "weight": 15,
+          "percent": 0,
+          "basis": "Umsetzungsschätzung",
+          "next": "Versionierte amtliche Geometrien importieren und verknüpfen.",
+          "evidence": "docs/ROADMAP.md"
+        },
+        {
+          "task": "Gemeinde-/Stimmbezirks-Grenzebenen",
+          "weight": 15,
+          "percent": 0,
+          "basis": "Umsetzungsschätzung",
+          "next": "Geometrie, zeitliche Änderungen und Schlüssel verbinden.",
+          "evidence": "docs/ROADMAP.md"
+        },
+        {
+          "task": "OSM-Karten-/Kachelebenen",
+          "weight": 10,
+          "percent": 0,
+          "basis": "Umsetzungsschätzung",
+          "next": "Reale Kartenanbindung samt Herkunft und Nutzungsbedingungen umsetzen.",
+          "evidence": "docs/ROADMAP.md"
+        },
+        {
+          "task": "Verifizierte lokale Ereignismarker/Overlays",
+          "weight": 5,
+          "percent": 0,
+          "basis": "Umsetzungsschätzung",
+          "next": "Ereignisort nicht aus bloßer Ortsnennung ableiten.",
+          "evidence": "docs/ROADMAP.md"
+        }
+      ]
+    },
+    {
+      "target": "Deutschland bis zur Kommune",
+      "weight": 12,
+      "items": [
+        {
+          "task": "Bundesweites amtliches Gebietsverzeichnis der Ausgabe 31.01.2026",
+          "weight": 20,
+          "percent": 100,
+          "basis": "gezählte Abdeckung",
+          "next": "16 Länder, 401 Kreise, 10.747 Gemeinden; keine Zusicherung des heutigen Gebietsstands.",
+          "evidence": "config/regions.json"
+        },
+        {
+          "task": "Bundeslandauswahl und stabile IDs",
+          "weight": 10,
+          "percent": 100,
+          "basis": "Abnahme des benannten Umfangs",
+          "next": "Vorhandene Kennungen und alte Einstellungen kompatibel.",
+          "evidence": "regions.js"
+        },
+        {
+          "task": "Kreis-/kreisfreie-Stadt-Auswahl",
+          "weight": 10,
+          "percent": 100,
+          "basis": "Abnahme des benannten Umfangs",
+          "next": "Nur Kinder des gewählten Bundeslands anzeigen.",
+          "evidence": "tests/regions_ui.py"
+        },
+        {
+          "task": "Gemeinde-/AGS-Suche und mehrdeutige Ortsnamen",
+          "weight": 15,
+          "percent": 100,
+          "basis": "Abnahme des benannten Umfangs",
+          "next": "Begrenzte Treffer, Gebietsweg, Reset und Stadtstaaten geprüft.",
+          "evidence": "tests/regions_ui.py"
+        },
+        {
+          "task": "Strikter Regionsfilter für Quellenmeldungen",
+          "weight": 10,
+          "percent": 100,
+          "basis": "Umsetzungsschätzung",
+          "next": "Quellengebiet bleibt von Ereignisort getrennt.",
+          "evidence": "regions.js"
+        },
+        {
+          "task": "Flächendeckende kommunale Nachrichtenquellen",
+          "weight": 10,
+          "percent": 0,
+          "basis": "Umsetzungsschätzung",
+          "next": "Noch keine deutschlandweite Zuordnung lokaler Feeds.",
+          "evidence": "docs/REGIONS-2026-11-16.md"
+        },
+        {
+          "task": "Rats-/Ausschuss-/Sitzungsdaten flächendeckend",
+          "weight": 10,
+          "percent": 0,
+          "basis": "Umsetzungsschätzung",
+          "next": "Einzelne institutionelle Links ersetzen keinen vollständigen Datenbestand.",
+          "evidence": "docs/ROADMAP.md"
+        },
+        {
+          "task": "Automatische Übernahme neuer amtlicher Gebietsausgaben",
+          "weight": 10,
+          "percent": 0,
+          "basis": "Umsetzungsschätzung",
+          "next": "Aktuell manueller, prüfsummengesicherter Import einer datierten Ausgabe.",
+          "evidence": "scripts/import_germany_regions.py"
+        },
+        {
+          "task": "Entsprechende Gebietshierarchien anderer Staaten",
+          "weight": 5,
+          "percent": 0,
+          "basis": "Umsetzungsschätzung",
+          "next": "Länderspezifische amtliche Modelle und Quellen ergänzen.",
+          "evidence": "docs/ROADMAP.md"
+        }
+      ]
+    },
+    {
+      "target": "Weltweites Wahlzentrum",
+      "weight": 12,
+      "items": [
+        {
+          "task": "Amtliches Bundestagswahlarchiv 2025",
+          "weight": 25,
+          "percent": 100,
+          "basis": "Abnahme des benannten Umfangs",
+          "next": "Bund, 16 Länder und 299 Wahlkreise importiert.",
+          "evidence": "data/elections/btw2025.json"
+        },
+        {
+          "task": "Erst-/Zweitstimme, Vergleich und Wahlbeteiligung",
+          "weight": 15,
+          "percent": 100,
+          "basis": "Abnahme des benannten Umfangs",
+          "next": "Vorhandene Zahlen-/Nullwertdarstellung geprüft.",
+          "evidence": "tests/test_elections.cjs"
+        },
+        {
+          "task": "Internationaler Bestand amtlicher Wahlarchive",
+          "weight": 15,
+          "percent": 0,
+          "basis": "Umsetzungsschätzung",
+          "next": "Weitere Staaten und ihre Ergebnisverträge importieren.",
+          "evidence": "docs/ROADMAP.md"
+        },
+        {
+          "task": "Automatisch gepflegter Wahlkalender",
+          "weight": 15,
+          "percent": 0,
+          "basis": "Umsetzungsschätzung",
+          "next": "Termine, Wahlarten und Änderungen mit Behördenbelegen erfassen.",
+          "evidence": "docs/ROADMAP.md"
+        },
+        {
+          "task": "Amtliche Live-Auszählung",
+          "weight": 15,
+          "percent": 0,
+          "basis": "Umsetzungsschätzung",
+          "next": "Datenlieferung, Auszählungsstand, Korrekturen und Zeitstempel fehlen.",
+          "evidence": "docs/ROADMAP.md"
+        },
+        {
+          "task": "Hochrechnungen",
+          "weight": 5,
+          "percent": 0,
+          "basis": "Umsetzungsschätzung",
+          "next": "Belastbare Datenquelle und klare Status-/Methodenkennzeichnung fehlen.",
+          "evidence": "docs/ROADMAP.md"
+        },
+        {
+          "task": "Reale Umfrage-Zeitreihen",
+          "weight": 5,
+          "percent": 0,
+          "basis": "Umsetzungsschätzung",
+          "next": "RSS-Titelzählungen sind keine Wähleranteile.",
+          "evidence": "docs/ROADMAP.md"
+        },
+        {
+          "task": "Wahlkampf-/Debatten-/Programmzentrum",
+          "weight": 5,
+          "percent": 0,
+          "basis": "Umsetzungsschätzung",
+          "next": "Über einzelne externe Quelleneinstiege hinaus ausbauen.",
+          "evidence": "docs/ROADMAP.md"
+        }
+      ]
+    },
+    {
+      "target": "Parteien und Regierungsverzeichnisse",
+      "weight": 10,
+      "items": [
+        {
+          "task": "Neutraler 195-Länder-Auswahlkatalog",
+          "weight": 5,
+          "percent": 100,
+          "basis": "gezählte Abdeckung",
+          "next": "Alle Staaten im definierten Produktumfang auswählbar.",
+          "evidence": "config/countries.json"
+        },
+        {
+          "task": "Länder mit mindestens einem Namenseintrag",
+          "weight": 25,
+          "percent": 28.717948717948715,
+          "basis": "gezählte Abdeckung",
+          "next": "826 Namen in 56 Ländern; 139 ohne Namen. Kein Land vollständig auditiert.",
+          "evidence": "data/party-coverage.json"
+        },
+        {
+          "task": "Namenssuche, Aliase und nachladbarer Parteienkatalog",
+          "weight": 5,
+          "percent": 100,
+          "basis": "Abnahme des benannten Umfangs",
+          "next": "Vollbestandssuche, Unicode und Kürzelkollisionen geprüft.",
+          "evidence": "tests/test_parties.cjs"
+        },
+        {
+          "task": "Vollständig auditierte nationale Parteienregister",
+          "weight": 15,
+          "percent": 0,
+          "basis": "gezählte Abdeckung",
+          "next": "Rechtsstatus, Regionalität und Aktualität pro Land separat prüfen.",
+          "evidence": "data/party-coverage.json"
+        },
+        {
+          "task": "Länder mit amtlichem Regierungs-Institutionseinstieg",
+          "weight": 15,
+          "percent": 41.02564102564102,
+          "basis": "gezählte Abdeckung",
+          "next": "115 Lücken; bestehende Einträge sind keine vollständigen Kabinette.",
+          "evidence": "data/governments.json"
+        },
+        {
+          "task": "Vollständige aktuelle Kabinette/Amtsinhaber",
+          "weight": 10,
+          "percent": 0,
+          "basis": "gezählte Abdeckung",
+          "next": "Personen, Ernennungen, Entlassungen und Amtszeiten noch nicht vollständig importiert.",
+          "evidence": "docs/GOVERNMENTS.md"
+        },
+        {
+          "task": "Länder mit mindestens einer datierten Regierungsmitteilung",
+          "weight": 5,
+          "percent": 3.5897435897435894,
+          "basis": "gezählte Abdeckung",
+          "next": "Sieben Mitteilungen sind keine lückenlose Regierungshistorie.",
+          "evidence": "data/government-events.json"
+        },
+        {
+          "task": "Automatisch gepflegte offizielle Parteiwebseiten/-feeds",
+          "weight": 5,
+          "percent": 0,
+          "basis": "Umsetzungsschätzung",
+          "next": "Aktuell Recherche-Rezepte, keine verifizierten Feeds je Partei.",
+          "evidence": "data/party-source-plan.json"
+        },
+        {
+          "task": "Direkte Wikipedia-Parteiverknüpfungen",
+          "weight": 3,
+          "percent": 2.784503631961259,
+          "basis": "gezählte Abdeckung",
+          "next": "27 Artikellinks für 23 verschiedene Partei-IDs; übrige separat prüfen.",
+          "evidence": "data/wikipedia-links.json"
+        },
+        {
+          "task": "Modulare YouTube-/Wikipedia-Recherchelinks",
+          "weight": 3,
+          "percent": 100,
+          "basis": "Umsetzungsschätzung",
+          "next": "Bewusste externe Suche; keine automatisierte Social-Media-Sammlung.",
+          "evidence": "media.js"
+        },
+        {
+          "task": "Echte belegte Parteienlogos",
+          "weight": 4,
+          "percent": 0,
+          "basis": "Umsetzungsschätzung",
+          "next": "Aktuell Monogramme/Flaggen statt flächendeckender Original-Logos.",
+          "evidence": "app.js"
+        },
+        {
+          "task": "Verifizierte offizielle Social-Media-Konten",
+          "weight": 5,
+          "percent": 0,
+          "basis": "gezählte Abdeckung",
+          "next": "Noch keine geprüften Konten importiert.",
+          "evidence": "data/parties.json"
+        }
+      ]
+    },
+    {
+      "target": "Responsive App und Bedienung",
+      "weight": 8,
+      "items": [
+        {
+          "task": "Telefon-/Tablet-/Desktop-Layout",
+          "weight": 20,
+          "percent": 100,
+          "basis": "Abnahme des benannten Umfangs",
+          "next": "Vorhandene Breiten lokal geprüft; Realgerät separat.",
+          "evidence": "tests/design_ui.py"
+        },
+        {
+          "task": "Hell/Dunkel/System und reduzierte Bewegung",
+          "weight": 10,
+          "percent": 100,
+          "basis": "Abnahme des benannten Umfangs",
+          "next": "Lokale Theme-/Kontrastprüfungen bestanden.",
+          "evidence": "tests/theme_ui.py"
+        },
+        {
+          "task": "Navigation, Browserhistorie und Ansichtsfokus",
+          "weight": 10,
+          "percent": 100,
+          "basis": "Abnahme des benannten Umfangs",
+          "next": "Weitere Assistenztechnologie-Abnahme bleibt offen.",
+          "evidence": "tests/interaction_audit_ui.py"
+        },
+        {
+          "task": "Nachladen ohne Verlust vorhandener Karten/Details",
+          "weight": 10,
+          "percent": 100,
+          "basis": "Abnahme des benannten Umfangs",
+          "next": "News, Parteien und Regierungsquellen geprüft.",
+          "evidence": "tests/governments_ui.py"
+        },
+        {
+          "task": "Tastaturbedienung über alle Detailbereiche",
+          "weight": 10,
+          "percent": 90,
+          "basis": "Umsetzungsschätzung",
+          "next": "Kernabläufe geprüft; vollständiger manueller Audit offen.",
+          "evidence": "tests/interaction_audit_ui.py"
+        },
+        {
+          "task": "Vollständige UI-Lokalisierung der vier eingebauten Sprachen",
+          "weight": 15,
+          "percent": 60,
+          "basis": "Umsetzungsschätzung",
+          "next": "304 eigene Schlüssel; weitere Detailtexte weiterhin deutsch, Gesamtzahl noch nicht vollständig extrahiert.",
+          "evidence": "locales/source.de.json"
+        },
+        {
+          "task": "Alle zusätzlich gewünschten Sprachpakete",
+          "weight": 10,
+          "percent": 0,
+          "basis": "Umsetzungsschätzung",
+          "next": "Google-Staging vorbereitet; produktive/geprüfte weltweite Sprachpakete fehlen.",
+          "evidence": "docs/TRANSLATION.md"
+        },
+        {
+          "task": "Direkter Abgleich gegen die zehn ursprünglichen Screenshots",
+          "weight": 15,
+          "percent": null,
+          "basis": "Abnahme des benannten Umfangs",
+          "next": "Vorlagen hier nicht verfügbar; kein belastbarer visueller Prozentwert.",
+          "evidence": "docs/FEATURE-VERIFICATION.md"
+        }
+      ]
+    },
+    {
+      "target": "Diagramme und Datenauswertung",
+      "weight": 6,
+      "items": [
+        {
+          "task": "Quellen-Erfolg, Fehler und Verlauf",
+          "weight": 30,
+          "percent": 100,
+          "basis": "Abnahme des benannten Umfangs",
+          "next": "Bezieht sich auf tatsächlich beobachtete Abrufe.",
+          "evidence": "source-analytics.js"
+        },
+        {
+          "task": "RSS-Themen-/Länder-/Parteierwähnungsdiagramme",
+          "weight": 25,
+          "percent": 100,
+          "basis": "Abnahme des benannten Umfangs",
+          "next": "Erwähnungen ausdrücklich von Unterstützung/Votum getrennt.",
+          "evidence": "charts.js"
+        },
+        {
+          "task": "Diagramme des importierten amtlichen Wahlarchivs",
+          "weight": 25,
+          "percent": 100,
+          "basis": "Abnahme des benannten Umfangs",
+          "next": "Gilt für den vorhandenen Bundestagswahlbestand.",
+          "evidence": "election-ui.js"
+        },
+        {
+          "task": "Fehlende Werte, Cache und Zeitstände verständlich",
+          "weight": 10,
+          "percent": 100,
+          "basis": "Abnahme des benannten Umfangs",
+          "next": "Keine erfundenen Nullwerte für unbekannte Daten.",
+          "evidence": "tests/test_charts.cjs"
+        },
+        {
+          "task": "Weitere reale politische Zeitreihen",
+          "weight": 10,
+          "percent": 0,
+          "basis": "Umsetzungsschätzung",
+          "next": "Quellen und versionierte Datenverträge fehlen.",
+          "evidence": "docs/ROADMAP.md"
+        }
+      ]
+    },
+    {
+      "target": "Betrieb und Quellenfreigaben",
+      "weight": 8,
+      "items": [
+        {
+          "task": "Offline-Grundbetrieb und Verzicht auf Tracking",
+          "weight": 20,
+          "percent": 100,
+          "basis": "Umsetzungsschätzung",
+          "next": "Keine gespeicherten GPS-Koordinaten oder politischen Inferenzprofile.",
+          "evidence": "android/src/main/AndroidManifest.xml"
+        },
+        {
+          "task": "Produktiver Snapshot-HTTPS-Endpunkt",
+          "weight": 20,
+          "percent": 0,
+          "basis": "Umsetzungsschätzung",
+          "next": "In dieser Lab-APK kein standardmäßig konfigurierter Dienst.",
+          "evidence": "docs/SNAPSHOT-SYNC.md"
+        },
+        {
+          "task": "Produktive Google-Übersetzung",
+          "weight": 15,
+          "percent": 0,
+          "basis": "Umsetzungsschätzung",
+          "next": "Kein aktiver Google-Cloud-Übersetzungsdienst freigegeben/deployt.",
+          "evidence": "docs/TRANSLATION.md"
+        },
+        {
+          "task": "Serveradapter/Zielsprachen-/Platzhaltervalidierung",
+          "weight": 5,
+          "percent": 100,
+          "basis": "Abnahme des benannten Umfangs",
+          "next": "Vorbereiteter Adapter lokal geprüft; kein Nachweis eines aktiven Dienstes.",
+          "evidence": "services/google_translation.py"
+        },
+        {
+          "task": "Produktive Cloud-Identität, Quoten und Kostenkontrolle",
+          "weight": 5,
+          "percent": 0,
+          "basis": "Umsetzungsschätzung",
+          "next": "Für tatsächlichen Betrieb noch einzurichten.",
+          "evidence": "docs/TRANSLATION.md"
+        },
+        {
+          "task": "Abgeschlossene Quellen-/Weiterverwendungsfreigaben",
+          "weight": 15,
+          "percent": 0,
+          "basis": "Umsetzungsschätzung",
+          "next": "Quellenbeleg allein ersetzt keine Freigabe aller geplanten Verwendungen.",
+          "evidence": "docs/COMPLIANCE.md"
+        },
+        {
+          "task": "Produktives Monitoring und Wartungsbetrieb",
+          "weight": 10,
+          "percent": 0,
+          "basis": "Umsetzungsschätzung",
+          "next": "Lokale Prüfsuiten ersetzen keinen überwachten Dauerbetrieb.",
+          "evidence": "docs/ROADMAP.md"
+        },
+        {
+          "task": "Abgeschlossene Betreiber-/Store-Veröffentlichungsunterlagen",
+          "weight": 10,
+          "percent": 0,
+          "basis": "Umsetzungsschätzung",
+          "next": "Endgültige Freigabeunterlagen vor öffentlicher Version fertigstellen.",
+          "evidence": "docs/COMPLIANCE.md"
+        }
+      ]
+    },
+    {
+      "target": "Qualitätssicherung",
+      "weight": 4,
+      "items": [
+        {
+          "task": "Vorhandene JavaScript-Prüfsuiten",
+          "weight": 15,
+          "percent": 100,
+          "basis": "Abnahme des benannten Umfangs",
+          "next": "100 % der angeforderten Suiten; kein Beweis aller denkbaren Fehlerfälle.",
+          "evidence": "scripts/check_local.py"
+        },
+        {
+          "task": "Vorhandene Python-/Paketierungsprüfungen",
+          "weight": 15,
+          "percent": 100,
+          "basis": "Abnahme des benannten Umfangs",
+          "next": "Aktueller angeforderter lokaler Prüfstand.",
+          "evidence": "scripts/check_local.py"
+        },
+        {
+          "task": "Vorhandene echte Browser-Prüfsuiten",
+          "weight": 20,
+          "percent": 100,
+          "basis": "Abnahme des benannten Umfangs",
+          "next": "13 Suiten nach Abschluss dieses Laufs; keine physische Geräteprüfung.",
+          "evidence": "scripts/check_local.py"
+        },
+        {
+          "task": "Native Java-Validator-Tests",
+          "weight": 15,
+          "percent": 100,
+          "basis": "Abnahme des benannten Umfangs",
+          "next": "Acht Tests im lokalen Android-Build bestanden.",
+          "evidence": "android/src/test/java/cloud/kosch/politicsfeed/SnapshotValidatorTest.java"
+        },
+        {
+          "task": "APK-Signatur/Identität/Assets geprüft",
+          "weight": 15,
+          "percent": 100,
+          "basis": "Abnahme des benannten Umfangs",
+          "next": "Auslieferung nur nach abschließender tatsächlicher APK-Prüfung.",
+          "evidence": "scripts/release_manifest.py"
+        },
+        {
+          "task": "Physische Samsung-Abnahme des aktuellen Builds",
+          "weight": 10,
+          "percent": 0,
+          "basis": "Abnahme des benannten Umfangs",
+          "next": "Aktuellen Lab-Build auf deinem Gerät testen.",
+          "evidence": "docs/LAB-BUILD.md"
+        },
+        {
+          "task": "Vollständiger realer Screenreader-Audit",
+          "weight": 10,
+          "percent": 0,
+          "basis": "Abnahme des benannten Umfangs",
+          "next": "Noch keine vollständige TalkBack-/Screenreader-Abnahme.",
+          "evidence": "docs/FEATURE-VERIFICATION.md"
+        }
+      ]
+    },
+    {
+      "target": "Versionierung und Veröffentlichung",
+      "weight": 2,
+      "items": [
+        {
+          "task": "Quellstand, Commits und Datei-Hash-Nachweis",
+          "weight": 15,
+          "percent": 100,
+          "basis": "Abnahme des benannten Umfangs",
+          "next": "Der ausgelieferte Build erhält eine konkrete Quellenreferenz.",
+          "evidence": "scripts/release_manifest.py"
+        },
+        {
+          "task": "Neue lokal gebaute Test-APK",
+          "weight": 20,
+          "percent": 100,
+          "basis": "Abnahme des benannten Umfangs",
+          "next": "PoliticsFeed Lab 0.1.27, neue getrennte Paketkennung.",
+          "evidence": "android/build.gradle"
+        },
+        {
+          "task": "Dauerhaft gesicherte Lab-Testsignatur",
+          "weight": 15,
+          "percent": 100,
+          "basis": "Abnahme des benannten Umfangs",
+          "next": "Nur Lab-Testkanal; keine Produktionssignatur.",
+          "evidence": "docs/LAB-BUILD.md"
+        },
+        {
+          "task": "Bisherige Alpha-/Preview-Signatur hier wiederhergestellt",
+          "weight": 15,
+          "percent": 0,
+          "basis": "Abnahme des benannten Umfangs",
+          "next": "Alte Signaturdateien hier nicht verfügbar; Lab installiert parallel.",
+          "evidence": "docs/LAB-BUILD.md"
+        },
+        {
+          "task": "Dauerhafte Produktionssignatur",
+          "weight": 15,
+          "percent": 0,
+          "basis": "Umsetzungsschätzung",
+          "next": "Noch einzurichten; Lab-Schlüssel nicht dafür verwenden.",
+          "evidence": "docs/RELEASE-GATES-2026-11-15.md"
+        },
+        {
+          "task": "Neue reguläre öffentliche Version freigegeben",
+          "weight": 15,
+          "percent": 0,
+          "basis": "Abnahme des benannten Umfangs",
+          "next": "Lab ist eine Testauslieferung, keine Produktivfreigabe.",
+          "evidence": "docs/LAB-BUILD.md"
+        },
+        {
+          "task": "Play-Store-Veröffentlichung",
+          "weight": 5,
+          "percent": 0,
+          "basis": "Abnahme des benannten Umfangs",
+          "next": "Noch nicht erfolgt.",
+          "evidence": "docs/ROADMAP.md"
+        }
+      ]
+    },
+    {
+      "target": "Einstellungen und persönlicher Fokus",
+      "weight": 3,
+      "items": [
+        {
+          "task": "Manuelle Länder-/Ortswahl ohne Standardwohnort",
+          "weight": 15,
+          "percent": 100,
+          "basis": "Abnahme des benannten Umfangs",
+          "next": "Kein automatischer Ahrensburg-/Stormarn-Fokus.",
+          "evidence": "location.js"
+        },
+        {
+          "task": "Einmalige Standortfreigabe und lokale Länderzuordnung",
+          "weight": 10,
+          "percent": 90,
+          "basis": "Umsetzungsschätzung",
+          "next": "Code/Browserfälle vorhanden; physisches Android-Verhalten noch abnehmen.",
+          "evidence": "docs/LOCATION-PRIVACY.md"
+        },
+        {
+          "task": "Einrichtungsassistent und Dashboard-Anordnung",
+          "weight": 10,
+          "percent": 100,
+          "basis": "Abnahme des benannten Umfangs",
+          "next": "Module, Reihenfolge und getrennte Entwürfe geprüft.",
+          "evidence": "setup.js"
+        },
+        {
+          "task": "Lokale Speichereinwilligung und vollständiger Reset",
+          "weight": 15,
+          "percent": 100,
+          "basis": "Abnahme des benannten Umfangs",
+          "next": "Ohne Einwilligung nur Sitzungsspeicher.",
+          "evidence": "profiles.js"
+        },
+        {
+          "task": "Einstellungen exportieren/importieren",
+          "weight": 15,
+          "percent": 100,
+          "basis": "Abnahme des benannten Umfangs",
+          "next": "Keine Übernahme von Speicher-/GPS-Freigaben aus Dateien.",
+          "evidence": "profiles.js"
+        },
+        {
+          "task": "Eigene Quellenlinks hinzufügen/bearbeiten",
+          "weight": 5,
+          "percent": 100,
+          "basis": "Abnahme des benannten Umfangs",
+          "next": "Validierung, Duplikate, Reihenfolge und Abbruch geprüft.",
+          "evidence": "tests/source_edit_ui.py"
+        },
+        {
+          "task": "Eigene Quellen entfernen mit Bestätigung",
+          "weight": 5,
+          "percent": 100,
+          "basis": "Abnahme des benannten Umfangs",
+          "next": "Abbrechen lässt den Bestand unverändert.",
+          "evidence": "tests/smoke_ui.py"
+        },
+        {
+          "task": "Eigene Links als echte Live-RSS-Abos",
+          "weight": 15,
+          "percent": 0,
+          "basis": "Umsetzungsschätzung",
+          "next": "Derzeit Lesezeichen; geprüfter Import-/Backendweg fehlt.",
+          "evidence": "docs/USER-SOURCES.md"
+        },
+        {
+          "task": "YouTube-Short-Binder mit drei Beispielen",
+          "weight": 5,
+          "percent": 100,
+          "basis": "Abnahme des benannten Umfangs",
+          "next": "Allgemeine Politik, spezielleres Thema, KI/Arbeitsmarkt.",
+          "evidence": "youtube-shortcuts.js"
+        },
+        {
+          "task": "Eigene Short-Suchbegriffe bearbeiten und speichern",
+          "weight": 5,
+          "percent": 100,
+          "basis": "Abnahme des benannten Umfangs",
+          "next": "Frei belegbare Begriffe; bewusste externe Suche.",
+          "evidence": "tests/test_youtube_shortcuts.cjs"
+        }
+      ]
+    }
+  ]
+}

@@ -9,3 +9,7 @@ local.properties
 
 __pycache__/
 artifacts/
+*.jks
+*.keystore
+lab-config.json
+

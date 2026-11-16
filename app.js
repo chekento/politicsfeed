@@ -1398,10 +1398,12 @@ function sourceToolbox(){
   if(!state.userSources.length)list.append(info("Noch keine persönlichen Quellenlinks. Die kuratierten RSS-Feeds bleiben unverändert."));
   for(const item of state.userSources){
     const row=E("div","user-source-item");
+    row.dataset.sourceUrl=item.url;
     const description=E("div","user-source-description");
     append(description,E("strong","",item.name),E("small","",new URL(item.url).hostname));
     const actions=E("div","user-source-actions");
     actions.append(A("Website öffnen ↗",item.url,"btn outline"));
+    actions.append(B(L("sourceEdit"),()=>editUserSource(item),"btn outline source-edit"));
     actions.append(B("Entfernen",()=>confirmSourceAction(item.name,()=>{
       state.userSources=window.PoliticsUserSources.remove(state.userSources,item.url);
       state.sourceToolsOpen=true;persist();render()
@@ -1411,6 +1413,22 @@ function sourceToolbox(){
   content.append(list);
   content.append(info("Entfernen verlangt immer eine zweite Bestätigung. „Abbrechen“ verändert nichts. Ohne lokale Speicher-Einwilligung gehen die persönlichen Quellenlinks beim Schließen verloren."));
   box.append(content);return box;
+}
+function editUserSource(item){
+  const dialog=E("dialog","confirm-source source-edit-dialog"),title=E("h2","",L("sourceEdit")),form=E("form","source-create-form");
+  title.id="source-edit-title";dialog.setAttribute("aria-labelledby",title.id);
+  const name=E("input","field"),url=E("input","field");name.type="text";name.maxLength=90;name.required=true;name.value=item.name;name.setAttribute("aria-label",L("sourceEditName"));
+  url.type="url";url.maxLength=500;url.required=true;url.value=item.url;url.setAttribute("aria-label",L("sourceEditUrl"));
+  const error=E("p","note source-update-feedback");error.setAttribute("role","alert");
+  const actions=E("div","confirm-buttons"),cancel=B(L("sourceEditCancel"),()=>dialog.close(),"btn outline"),save=E("button","btn primary",L("sourceEditSave"));save.type="submit";actions.append(cancel,save);
+  let target=item.url;
+  form.append(name,url,error,actions);form.addEventListener("submit",ev=>{
+    ev.preventDefault();const result=window.PoliticsUserSources.update(state.userSources,item.url,{name:name.value,url:url.value});
+    if(!result.updated){error.textContent=L("sourceEditInvalid");return}
+    target=window.PoliticsUserSources.validate({name:name.value,url:url.value}).url;state.userSources=result.items;state.sourceToolsOpen=true;persist();render();dialog.close();
+  });
+  dialog.addEventListener("close",()=>{dialog.remove();const row=[...view.querySelectorAll('.user-source-item')].find(el=>el.dataset.sourceUrl===target);row?.querySelector('.source-edit')?.focus()},{once:true});
+  dialog.append(title,info(L("sourceEditNote")),form);document.body.append(dialog);dialog.showModal();name.focus();name.select();
 }
 function sources(){
   view.append(hero("SOURCE CONTROL","Quellenanalyse","Eine kuratierte Liste ohne kommerzielle Nachrichten-APIs. Die automatisierte Pipeline ruft ausschließlich explizit konfigurierte öffentliche RSS-/Atom-Feeds ab. Individuelle Ausschlüsse bleiben im Browser."));

@@ -1,3 +1,13 @@
+# Testauslieferung und Detailstand · 16.11.2026
+
+Neuer getrennter Testkanal **PoliticsFeed Lab 0.1.27** mit gesicherter Testidentität, ohne die vorhandene Alpha/Preview zu ersetzen. Persönliche Quellenlinks jetzt bearbeitbar mit Abbruch, Duplikatprüfung und erhaltenem Fokus; 304 UI-Schlüssel je DE/EN/FR/ES. RSS erneuert: 48/49 Feeds erfolgreich, 1.210 Titel, davon 30 ausdrücklich älterer Cache. [Lab-Build und Installation](LAB-BUILD.md).
+
+Der neue nachvollziehbare Detailstand umfasst **92 Teilziele** und ergibt **55,5 % gewichtete Umsetzungsschätzung**. Datenabdeckung, Umsetzung und tatsächliche Abnahme sind getrennt. Der direkte Vergleich mit den ursprünglichen zehn Bildvorlagen bleibt nicht bewertbar. Die alte 49,4-%-Schätzung ist wegen gröberer Methode nicht direkt vergleichbar. [Alle Teilziele, Gewichte, Prozente und Restarbeit](PROGRESS-DETAIL.md).
+
+Lokaler Abschlusslauf: **63/63 Prüfkommandos bestanden**, einschließlich 20 JavaScript-Suiten, 77 Python-Tests und aller 13 Browser-Suiten. Separater erster Lab-Build mit acht bestandenen Java-Validator-Tests; endgültige APK und deren Signatur-/Assetnachweis werden nach dem Quellen-Commit separat geprüft. Physische Samsung-Abnahme bleibt offen.
+
+---
+
 # Internationaler Ausbau II · 16.11.2026
 
 **826 Namensbezeichnungen in 56/195 Ländern** (+186 / +11 Länder), **58 Behörden-, Parlaments- und Berichtsquellen in 57 Ländern** und **80 Regierungsquellenländer** (+16). Quellenart, historische Ausgabe und unbekannter Rechtsstatus bleiben getrennt. Die Regierungsansicht lädt 20 Karten je Schritt und durchsucht den gesamten Bestand; kombinierte akzenttolerante Suche, Reset/Fokus und Quellenbedienung in vier Sprachen sind ergänzt. **297 app-eigene UI-Schlüssel je DE/EN/FR/ES**. Abschlusslauf: 61/61 lokale Prüfkommandos einschließlich aller zwölf Browser-Suiten bestanden. [Datenumfang und Abnahme](INTERNATIONAL-INTAKE-2026-11-16.md) · [Regierungsquellen](GOVERNMENTS.md).

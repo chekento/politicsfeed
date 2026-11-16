@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 import tempfile
 import unittest
+from unittest.mock import patch
 import zipfile
 spec=importlib.util.spec_from_file_location('release_manifest',Path(__file__).resolve().parents[1]/'scripts/release_manifest.py')
 module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
@@ -36,6 +37,19 @@ class ReleaseManifestTests(unittest.TestCase):
   with tempfile.TemporaryDirectory() as d:
    path=Path(d)/'missing.apk';self.write_apk(path,include=False)
    with self.assertRaisesRegex(ValueError,'Missing embedded asset'):module.manifest(path,'a'*40)
+ def test_lab_identity_is_read_from_actual_apk(self):
+  with tempfile.TemporaryDirectory() as d:
+   path=Path(d)/'lab.apk';self.write_apk(path)
+   with self.assertRaisesRegex(ValueError,'aapt'):module.manifest(path,'a'*40,'lab')
+   good="package: name='cloud.kosch.politicsfeed.lab' versionCode='27' versionName='0.1.27-lab' platformBuildVersionName='15'"
+   with patch.object(module.subprocess,'check_output',return_value=good):
+    actual=module.manifest(path,'a'*40,'lab','aapt');self.assertEqual(actual['version'],'0.1.27-lab');self.assertEqual(actual['application_id'],'cloud.kosch.politicsfeed.lab');self.assertEqual(actual['version_code'],27)
+   with patch.object(module.subprocess,'check_output',return_value=good.replace('.lab\'',".preview'")):
+    with self.assertRaisesRegex(ValueError,'identity differs'):module.manifest(path,'a'*40,'lab','aapt')
+ def test_variants_preserve_regular_and_preview_identity(self):
+  self.assertEqual(module.build_identity()['version'],'0.1.26-alpha')
+  self.assertEqual(module.build_identity('preview')['application_id'],'cloud.kosch.politicsfeed.preview')
+  with self.assertRaises(ValueError):module.build_identity('unknown')
 if __name__=='__main__':unittest.main()
 
 

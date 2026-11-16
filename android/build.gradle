@@ -4,6 +4,13 @@ plugins {
 
 // A local test install must not replace an alpha signed by the CI identity.
 def previewBuild = providers.gradleProperty('politicsfeedPreview').getOrElse('false') == 'true'
+def labBuild = providers.gradleProperty('politicsfeedLab').getOrElse('false') == 'true'
+if (previewBuild && labBuild) throw new GradleException('Choose preview or lab, not both')
+def labStore = providers.environmentVariable('POLITICSFEED_LAB_KEYSTORE').getOrElse('')
+def labPassword = providers.environmentVariable('POLITICSFEED_LAB_STORE_PASSWORD').getOrElse('')
+if (labBuild && (!labStore || !labPassword || !file(labStore).isFile())) {
+    throw new GradleException('Lab build requires an explicitly retained test keystore and password')
+}
 
 android {
     namespace 'cloud.kosch.politicsfeed'
@@ -14,8 +21,10 @@ android {
         minSdk 26
         targetSdk 35
         versionCode 26
+        if (labBuild) versionCode 27
         versionName '0.1.26-alpha'
-        manifestPlaceholders = [appLabel: previewBuild ? 'PoliticsFeed Test' : 'PoliticsFeed Alpha']
+        if (labBuild) versionName '0.1.27-lab'
+        manifestPlaceholders = [appLabel: labBuild ? 'PoliticsFeed Lab' : previewBuild ? 'PoliticsFeed Test' : 'PoliticsFeed Alpha']
     }
 
     buildFeatures { buildConfig true }
@@ -28,12 +37,27 @@ android {
         buildConfigField 'String', 'SNAPSHOT_URL', '"' + snapshotUrl + '"'
     }
 
+    signingConfigs {
+        if (labBuild) {
+            retainedLab {
+                storeFile file(labStore)
+                storePassword labPassword
+                keyAlias 'politicsfeed-lab'
+                keyPassword labPassword
+            }
+        }
+    }
+
     buildTypes {
         debug {
             debuggable true
             if (previewBuild) {
                 applicationIdSuffix '.preview'
                 versionNameSuffix '-preview'
+            }
+            if (labBuild) {
+                applicationIdSuffix '.lab'
+                signingConfig signingConfigs.retainedLab
             }
         }
         release {

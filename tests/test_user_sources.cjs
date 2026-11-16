@@ -17,3 +17,14 @@ assert.equal(s.normalize([{name:"Source A",url:"https://example.org/a"},{name:"S
 assert.equal(s.remove(a.items,"https://example.org/rss").length,0);
 assert.equal(s.normalize(Array.from({length:45},(_,i)=>({name:"RSS "+i,url:"https://example.org/"+i}))).length,30);
 console.log("Local HTTPS source-link validation, add/dedupe/cap and explicit deletion primitives passed.");
+const original=[{name:'Original',url:'https://example.org/one'},{name:'Second',url:'https://example.org/two'}];
+const edited=s.update(original,original[0].url,{name:'Changed',url:'https://example.net/new#fragment'});
+assert.equal(edited.updated,true);assert.equal(edited.items.length,2);assert.deepEqual(edited.items[0],{name:'Changed',url:'https://example.net/new'});assert.deepEqual(original[0],{name:'Original',url:'https://example.org/one'});
+for(const replacement of [{name:'Duplicate',url:original[1].url},{name:'Unsafe',url:'http://example.org/new'},{name:'',url:'https://example.org/new'}]){
+ const result=s.update(original,original[0].url,replacement);assert.equal(result.updated,false);assert.deepEqual(result.items,original);
+}
+assert.equal(s.update(original,'https://example.org/missing',{name:'Safe',url:'https://example.org/new'}).updated,false);
+const full=Array.from({length:30},(_,i)=>({name:'Source '+i,url:'https://example.org/'+i}));
+assert.equal(s.update(full,full[0].url,{name:'Renamed',url:full[0].url}).updated,true,'A full list must remain editable');
+console.log('Transactional source editing, duplicate/invalid rejection, stable order and full-list editing passed.');
+

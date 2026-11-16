@@ -299,6 +299,13 @@
     "governmentPageCount": "{shown} de {total} fuentes mostradas",
     "governmentShowMore": "Mostrar 20 fuentes más",
     "governmentChronicle": "Ver cronología gubernamental",
-    "governmentMethodology": "Fuentes y metodología"
+    "governmentMethodology": "Fuentes y metodología",
+    "sourceEdit": "Editar fuente",
+    "sourceEditName": "Editar nombre de la fuente",
+    "sourceEditUrl": "Editar dirección de la fuente",
+    "sourceEditCancel": "Cancelar",
+    "sourceEditSave": "Guardar cambios",
+    "sourceEditInvalid": "Dirección HTTPS no válida o duplicada. Se conserva la fuente anterior.",
+    "sourceEditNote": "El nombre y la dirección cambian solo en tu lista personal. Editar no descarga noticias."
   }
 }

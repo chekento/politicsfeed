@@ -17,13 +17,13 @@ import time
 ROOT = Path(__file__).resolve().parents[1]
 BROWSER_SUITES = (
     "design", "usability", "search", "i18n", "snapshot", "theme",
-    "election", "smoke", "interaction_audit", "live_search", "regions", "governments",
+    "election", "smoke", "interaction_audit", "live_search", "regions", "governments", "source_edit",
 )
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--browser", action="store_true", help="Run the twelve browser suites")
+    parser.add_argument("--browser", action="store_true", help="Run the thirteen browser suites")
     parser.add_argument("--android", action="store_true", help="Run validator tests and assembleDebug; no release")
     parser.add_argument("--output", type=Path, default=ROOT / "artifacts/local-qa.json")
     args = parser.parse_args()
@@ -56,6 +56,7 @@ def main():
 
     for name, command in (
         ("Offline UI catalogs", ["scripts/build_ui_catalog.py", "--check"]),
+        ("Detailed progress rubric", ["scripts/progress_report.py", "--check"]),
         ("Party catalog", ["scripts/party_catalog.py", "validate"]),
         ("Wikipedia registry structure", ["scripts/wiki_link_audit.py", "--validate"]),
         # Discovery also executes the existing packaging and release-guard modules.
