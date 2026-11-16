@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "version": "0.1.27-lab",
+  "version_code": 27,
+  "application_id": "cloud.kosch.politicsfeed.lab",
+  "variant": "lab",
+  "source_commit": "31bb70dd25b160298c80dcc3c88fd2e322b2d216",
+  "apk": "PoliticsFeed-0.1.27-lab-debug.apk",
+  "apk_bytes": 2776679,
+  "apk_sha256": "34cd6c35add5f834cd83a270e3eb69af2eba24f9ba1f816d56ac4f8a623022b3",
+  "asset_manifest_sha256": "36aa00e8d29a7c2bb749d804294342fa6a7acc6dd7b770bf9f45a995a43097ef",
+  "toolchain": {
+    "jdk": "17",
+    "gradle": "8.10.2",
+    "agp": "8.7.3",
+    "compile_sdk": 35
+  },
+  "signing": "debug; not a production release-signing identity",
+  "sync": "manual JSON import; optional foreground HTTPS endpoint; no default endpoint",
+  "signature_verified": true,
+  "certificate_sha256": "60e7f6ab6625f841fb353ea88b7597bf31ecc75aa913bc47444994d6298da3ef",
+  "retained_lab_test_identity": true,
+  "asset_files_verified_against_source": 113,
+  "local_validation": {
+    "commands": 63,
+    "javascript_suites": 20,
+    "python_tests": 77,
+    "browser_suites": 13,
+    "native_java_validator_tests": 8,
+    "exact_byte_core_recheck": 50,
+    "physical_device": false,
+    "reference_image_signoff": false
+  },
+  "distribution": "Private user test delivery; not a regular GitHub/Play release"
+}
