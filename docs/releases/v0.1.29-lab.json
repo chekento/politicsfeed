@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "version": "0.1.29-lab",
+  "version_code": 29,
+  "application_id": "cloud.kosch.politicsfeed.lab",
+  "variant": "lab",
+  "source_commit": "70939af34e15a16ae3c25abf5493948127b472af",
+  "apk": "PoliticsFeed-0.1.29-lab-debug.apk",
+  "apk_bytes": 2839431,
+  "apk_sha256": "ea442104ec91acba3a0b70aa7c0fe9c61c13355d60254a1119a2e0b28ae2458e",
+  "asset_manifest_sha256": "dce9dda8fb4d0b2f5bb073c0bb7cf463f42f2e705e88c1ff97430a4f75c85920",
+  "toolchain": {
+    "jdk": "17",
+    "gradle": "8.10.2",
+    "agp": "8.7.3",
+    "compile_sdk": 35
+  },
+  "signing": "retained Lab test identity; not a production release",
+  "sync": "manual JSON import; optional foreground HTTPS endpoint; no default endpoint",
+  "certificate_sha256": "60e7f6ab6625f841fb353ea88b7597bf31ecc75aa913bc47444994d6298da3ef",
+  "embedded_files_verified": 126,
+  "qa": {
+    "local_commands_passed": 69,
+    "browser_suites": 15,
+    "javascript_suites": 22,
+    "python_tests": 84,
+    "native_java_tests": 18,
+    "device_acceptance": false
+  },
+  "party_catalog": {
+    "names": 1197,
+    "countries": 76,
+    "new_names": 371,
+    "new_countries": 20,
+    "fully_audited_countries": 0
+  },
+  "rss_snapshot": {
+    "titles": 1263,
+    "older_cache_titles": 100,
+    "successful_feeds": 52,
+    "active_feeds": 56,
+    "checked_at": "2026-11-17T12:49:04.959154Z"
+  }
+}
