@@ -1,0 +1,185 @@
+{
+  "schema": 1,
+  "checked_at": "2026-11-17T11:57:05.492301+00:00",
+  "scope": "Feed identity and successful title/link parsing, not general government coverage or reuse clearance",
+  "sources": [
+    {
+      "source": {
+        "id": "za-sanews",
+        "name": "SAnews · South African Government",
+        "type": "official",
+        "region": "ZA",
+        "country": "ZA",
+        "url": "https://www.sanews.gov.za/south-africa-news-stories.xml",
+        "site": "sanews.gov.za",
+        "enabled": true,
+        "rights_status": "review_before_publication",
+        "discovery_url": "https://www.sanews.gov.za/content/sa-news",
+        "reviewed_on": "2026-11-17"
+      },
+      "ok": true,
+      "count": 10
+    },
+    {
+      "source": {
+        "id": "be-federal-news",
+        "name": "Belgium · Federal Government News",
+        "type": "official",
+        "region": "BE",
+        "country": "BE",
+        "url": "https://news.belgium.be/en/feeds/all",
+        "site": "news.belgium.be",
+        "enabled": true,
+        "rights_status": "review_before_publication",
+        "discovery_url": "https://news.belgium.be/en",
+        "reviewed_on": "2026-11-17"
+      },
+      "ok": true,
+      "count": 10
+    },
+    {
+      "source": {
+        "id": "cz-government",
+        "name": "Vláda České republiky · Aktuality",
+        "type": "official",
+        "region": "CZ",
+        "country": "CZ",
+        "url": "https://vlada.gov.cz/cs/urad/RSS/rss.xml",
+        "site": "vlada.gov.cz",
+        "enabled": true,
+        "rights_status": "review_before_publication",
+        "discovery_url": "https://vlada.gov.cz/cz/urad-vlady/poskytovani-informaci/poskytnute-informace-na-zadost/informace-tykajici-se-uradu-vlady-cr-219687/",
+        "reviewed_on": "2026-11-17"
+      },
+      "ok": true,
+      "count": 3
+    },
+    {
+      "source": {
+        "id": "in-pib-releases",
+        "name": "India · Press Information Bureau",
+        "type": "official",
+        "region": "IN",
+        "country": "IN",
+        "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=1",
+        "site": "pib.gov.in",
+        "enabled": true,
+        "rights_status": "review_before_publication",
+        "discovery_url": "https://www.pib.gov.in/ViewRss.aspx?lang=1&reg=1",
+        "reviewed_on": "2026-11-17",
+        "feed_hosts": [
+          "pib.gov.in",
+          "www.pib.gov.in"
+        ],
+        "link_hosts": [
+          "pib.gov.in",
+          "www.pib.gov.in"
+        ]
+      },
+      "ok": false,
+      "count": 0
+    },
+    {
+      "source": {
+        "id": "nl-government-news",
+        "name": "Government of the Netherlands · News",
+        "type": "official",
+        "region": "NL",
+        "country": "NL",
+        "url": "https://www.government.nl/latest/news/rss",
+        "site": "government.nl",
+        "enabled": true,
+        "rights_status": "review_before_publication",
+        "discovery_url": "https://www.government.nl/service/rss",
+        "reviewed_on": "2026-11-17"
+      },
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": {
+        "id": "gr-civilprotection",
+        "name": "Greece · Ministry of Climate Crisis and Civil Protection",
+        "type": "official",
+        "region": "GR",
+        "country": "GR",
+        "url": "https://civilprotection.gov.gr/deltia-tupou.rss",
+        "site": "civilprotection.gov.gr",
+        "enabled": true,
+        "rights_status": "review_before_publication",
+        "discovery_url": "https://civilprotection.gov.gr/rss",
+        "reviewed_on": "2026-11-17"
+      },
+      "ok": true,
+      "count": 10
+    },
+    {
+      "source": {
+        "id": "ro-anaf-releases",
+        "name": "Romania · ANAF Press Releases",
+        "type": "official",
+        "region": "RO",
+        "country": "RO",
+        "url": "https://www.anaf.ro/ANAFRSS/?canal=comunicate",
+        "site": "anaf.ro",
+        "enabled": true,
+        "rights_status": "review_before_publication",
+        "discovery_url": "https://static.anaf.ro/static/10/Anaf/Informatii_R/rss_anaf.htm",
+        "reviewed_on": "2026-11-17"
+      },
+      "ok": true,
+      "count": 5
+    },
+    {
+      "source": {
+        "id": "fr-service-public",
+        "name": "France · Service Public Actualités",
+        "type": "official",
+        "region": "FR",
+        "country": "FR",
+        "url": "https://www.service-public.gouv.fr/abonnements/rss/actu-actualites-particuliers.rss",
+        "site": "service-public.gouv.fr",
+        "enabled": true,
+        "rights_status": "review_before_publication",
+        "discovery_url": "https://www.service-public.gouv.fr/P10008",
+        "reviewed_on": "2026-11-17"
+      },
+      "ok": true,
+      "count": 10
+    },
+    {
+      "source": {
+        "id": "id-cabinet-news",
+        "name": "Indonesia · Cabinet Secretariat",
+        "type": "official",
+        "region": "ID",
+        "country": "ID",
+        "url": "https://setkab.go.id/feed/",
+        "site": "setkab.go.id",
+        "enabled": true,
+        "rights_status": "review_before_publication",
+        "discovery_url": "https://setkab.go.id/",
+        "reviewed_on": "2026-11-17"
+      },
+      "ok": true,
+      "count": 10
+    },
+    {
+      "source": {
+        "id": "my-pmo-news",
+        "name": "Malaysia · Prime Minister Office",
+        "type": "official",
+        "region": "MY",
+        "country": "MY",
+        "url": "https://www.pmo.gov.my/en/feed/",
+        "site": "pmo.gov.my",
+        "enabled": true,
+        "rights_status": "review_before_publication",
+        "discovery_url": "https://www.pmo.gov.my/en/",
+        "reviewed_on": "2026-11-17"
+      },
+      "ok": false,
+      "error": "<urlopen error timed out>"
+    }
+  ]
+}

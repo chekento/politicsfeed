@@ -1,3 +1,7 @@
+# Entwicklung 17.11.2026 · Lab 0.1.28
+
+Aktueller Umfang: [Direktabruf, OSM und Dateiimport](INCREMENT-2026-11-17.md). Vollständige unverändert gewichtete Rubrik: [92 Teilziele](PROGRESS-DETAIL.md), 57,1 %. Nationale aktive Feedländer: 18/195. Die bisherigen Einträge unten sind Entwicklungshistorie.
+
 # Testauslieferung und Detailstand · 16.11.2026
 
 Neuer getrennter Testkanal **PoliticsFeed Lab 0.1.27** mit gesicherter Testidentität, ohne die vorhandene Alpha/Preview zu ersetzen. Persönliche Quellenlinks jetzt bearbeitbar mit Abbruch, Duplikatprüfung und erhaltenem Fokus; 304 UI-Schlüssel je DE/EN/FR/ES. RSS erneuert: 48/49 Feeds erfolgreich, 1.210 Titel, davon 30 ausdrücklich älterer Cache. [Lab-Build und Installation](LAB-BUILD.md).

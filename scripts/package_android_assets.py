@@ -7,9 +7,13 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-FILES = ("index.html", "styles.css", "design.css", "live-news.css", "manifest.webmanifest")
+FILES = ("index.html", "styles.css", "design.css", "live-news.css", "extensions.css", "manifest.webmanifest", "CHANGELOG.md")
 DIRS = ("assets", "config", "data", "docs", "locales")
 REQUIRED = (
+    "osm-map.js",
+    "feed-import.js",
+    "extensions.css",
+    "CHANGELOG.md",
     "index.html",
     "app.js",
     "setup.js",

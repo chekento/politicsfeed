@@ -1,6 +1,6 @@
-# PoliticsFeed · detaillierter Entwicklungsstand 2026-11-16
+# PoliticsFeed · detaillierter Entwicklungsstand 2026-11-17
 
-**Gewichtete Gesamt-Umsetzungsschätzung: 55,5 %**, berechnet aus **92 Teilzielen**. Testkanal: `0.1.27-lab`.
+**Gewichtete Gesamt-Umsetzungsschätzung: 57,1 %**, berechnet aus **92 Teilzielen**. Testkanal: `0.1.28-lab`.
 
 Gewichtete Umsetzungsschätzung der vereinbarten Gesamtvision, aus einzeln benannten Teilzielen. Keine Messung vollständiger Datenqualität oder Fehlerfreiheit. 100 % gilt nur für den ausdrücklich benannten Umfang. Unbewertete Abnahmen erhalten keine Fertigstellungsgutschrift, ohne eine schlechte visuelle Qualität zu behaupten.
 
@@ -10,8 +10,8 @@ Der nicht direkt abgenommene Screenshot-Abgleich umfasst 1,2 % mögliche Gesamtp
 
 | Bereich | Gewicht | Umsetzungsstand |
 | --- | ---: | ---: |
-| Nachrichten und weltweite Quellen | 20 % | 63,4 % |
-| Interaktive Karten | 15 % | 53,5 % |
+| Nachrichten und weltweite Quellen | 20 % | 64,3 % |
+| Interaktive Karten | 15 % | 62,5 % |
 | Deutschland bis zur Kommune | 12 % | 65,0 % |
 | Weltweites Wahlzentrum | 12 % | 40,0 % |
 | Parteien und Regierungsverzeichnisse | 10 % | 26,6 % |
@@ -33,32 +33,32 @@ Der nicht direkt abgenommene Screenshot-Abgleich umfasst 1,2 % mögliche Gesamtp
 | Regierungs-Institutionsquellen | 80/195 Länder | 41,0 % Quellenabdeckung; keine Kabinettsvollständigkeit |
 | Vollständig verifizierte aktuelle Kabinette | 0 | Keine vollständigen Amtsinhaber-/Amtszeitbestände |
 | Direkte Wikipedia-Verknüpfungen | 27 Artikellinks für 23 Partei-IDs | Sprachvarianten zählen nicht als weitere Partei |
-| Nationale aktive Feedländer | 11/195 | 5,6 %; globale Feeds nicht umgedeutet |
-| Erfolgreiche aktive Feeds | 48/49 | 98,0 % in diesem Abruf, keine Dauerverfügbarkeitsquote |
-| RSS-Snapshot | 1210 Titel, davon 30 älterer Cache | Geprüft: 2026-11-16T19:32:34.870127Z |
+| Nationale aktive Feedländer | 18/195 | 9,2 %; globale Feeds nicht umgedeutet |
+| Erfolgreiche aktive Feeds | 55/56 | 98,2 % in diesem Abruf, keine Dauerverfügbarkeitsquote |
+| RSS-Snapshot | 1257 Titel, davon 30 älterer Cache | Geprüft: 2026-11-17T12:02:55.692508Z |
 | Deutschland-Verzeichnis | 16 Länder, 401 Kreise, 10747 Gemeinden | Ausgabe 2026-01-31; spätere Gebietsänderungen nicht zugesichert |
-| Offline-UI | 304 eigene Schlüssel je DE/EN/FR/ES | Vier teilweise lokalisierte Sprachen, kein Anteil aller Sprachen der Welt |
+| Offline-UI | 338 eigene Schlüssel je DE/EN/FR/ES | Vier teilweise lokalisierte Sprachen, kein Anteil aller Sprachen der Welt |
 
 ## Alle Teilziele
 
 Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und Abnahme eines konkret benannten Umfangs. Die Untergewichte werden innerhalb eines Bereichs zu 100 % summiert; Bereichsgewichte stehen oben. 100 % einer Prüfsuite bedeutet ausschließlich: die angeforderten vorhandenen Fälle bestehen.
 
-### Nachrichten und weltweite Quellen · 63,4 %
+### Nachrichten und weltweite Quellen · 64,3 %
 
 | Teilziel | Stand | Art / Untergewicht | Noch offen beziehungsweise Geltung | Beleg |
 | --- | ---: | --- | --- | --- |
 | RSS-/Atom-/RDF-Metadatenimport | 100,0 % | Umsetzungsschätzung · 10 % | Vorhandener begrenzter Import; weitere Quellformate bei Bedarf. | [scripts/refresh.py](../scripts/refresh.py) |
 | Timeout, Retry, 429 und Cache-Fallback | 100,0 % | Umsetzungsschätzung · 8 % | Fehler einzelner Anbieter bleiben sichtbar; keine Erreichbarkeitsgarantie. | [tests/test_refresh.py](../tests/test_refresh.py) |
 | Zeitstempel und Kennzeichnung älterer Titel | 100,0 % | Umsetzungsschätzung · 8 % | Cache-Titel werden ausdrücklich getrennt. | [snapshot-sync.js](../snapshot-sync.js) |
-| Nationale aktive Feedländer | 5,6 % | gezählte Abdeckung · 25 % | 184 Länder ohne aktivierte nationale Quelle ergänzen; globale Feeds zählen separat. | [config/sources.json](../config/sources.json) |
+| Nationale aktive Feedländer | 9,2 % | gezählte Abdeckung · 25 % | 177 Länder ohne aktivierte nationale Quelle. Neu: BE/CZ/FR/GR/ID/RO/ZA; Einträge sind amtliche Quellen, keine ausgewogene Medienvollabdeckung. | [config/sources.json](../config/sources.json) |
 | Kombinierte RSS-Suche mit AND/OR/Phrasen/Ausschlüssen | 100,0 % | Umsetzungsschätzung · 10 % | Vorhandene Syntax und Leerzustände geprüft. | [news-filter.js](../news-filter.js) |
 | Bewusst gestartete Live-Recherche | 90,0 % | Umsetzungsschätzung · 10 % | Provider-Verfügbarkeit und Rate-Limits bleiben offen. | [live-news.js](../live-news.js) |
 | Persönliche Themen-/Begriffs-/Frischepriorität | 100,0 % | Umsetzungsschätzung · 8 % | Vorhandene Regeln und Gewichte; kein politisches Inferenzprofil. | [ranking.js](../ranking.js) |
-| Produktiver automatischer Snapshot-Dienst | 0,0 % | Umsetzungsschätzung · 12 % | Freigegebenen HTTPS-Endpunkt betreiben und überwachen. | [docs/SNAPSHOT-SYNC.md](../docs/SNAPSHOT-SYNC.md) |
+| Produktiver automatischer Snapshot-Dienst | 0,0 % | Umsetzungsschätzung · 12 % | Zentraler Dienst bleibt offen. Android besitzt jetzt einen gesonderten manuell gestarteten Direktabruf kuratierter Feeds; kein automatischer Hintergrunddienst. | [docs/SNAPSHOT-SYNC.md](../docs/SNAPSHOT-SYNC.md) |
 | Quellenzustand, Verlauf und Einzel-Ausschlüsse | 100,0 % | Umsetzungsschätzung · 5 % | Produktiver Dauerbetrieb separat offen. | [source-analytics.js](../source-analytics.js) |
 | Parteinamenfilter und Newsroom-Übergabe | 100,0 % | Umsetzungsschätzung · 4 % | Wörtliche Namenszuordnung; keine Ereignis- oder Verantwortungsbestätigung. | [parties.js](../parties.js) |
 
-### Interaktive Karten · 53,5 %
+### Interaktive Karten · 62,5 %
 
 | Teilziel | Stand | Art / Untergewicht | Noch offen beziehungsweise Geltung | Beleg |
 | --- | ---: | --- | --- | --- |
@@ -68,7 +68,7 @@ Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und A
 | Zoom, Verschieben, Touch und Tastatur | 100,0 % | Abnahme des benannten Umfangs · 15 % | Physische Samsung-Bedienung separat offen. | [tests/usability_ui.py](../tests/usability_ui.py) |
 | Amtliche Kreisgrenzen als eigene Kartenebene | 0,0 % | Umsetzungsschätzung · 15 % | Versionierte amtliche Geometrien importieren und verknüpfen. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
 | Gemeinde-/Stimmbezirks-Grenzebenen | 0,0 % | Umsetzungsschätzung · 15 % | Geometrie, zeitliche Änderungen und Schlüssel verbinden. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
-| OSM-Karten-/Kachelebenen | 0,0 % | Umsetzungsschätzung · 10 % | Reale Kartenanbindung samt Herkunft und Nutzungsbedingungen umsetzen. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
+| OSM-Karten-/Kachelebenen | 90,0 % | Umsetzungsschätzung · 10 % | Zuschaltbare Straßenkarte mit Herkunft, Touch-/Tastatursteuerung und normalem HTTP-Cache implementiert. Physische Android-Abnahme und langfristiger Anbieterbetrieb offen. | [tests/extensions_ui.py](../tests/extensions_ui.py) |
 | Verifizierte lokale Ereignismarker/Overlays | 0,0 % | Umsetzungsschätzung · 5 % | Ereignisort nicht aus bloßer Ortsnennung ableiten. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
 
 ### Deutschland bis zur Kommune · 65,0 %
@@ -124,8 +124,8 @@ Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und A
 | Navigation, Browserhistorie und Ansichtsfokus | 100,0 % | Abnahme des benannten Umfangs · 10 % | Weitere Assistenztechnologie-Abnahme bleibt offen. | [tests/interaction_audit_ui.py](../tests/interaction_audit_ui.py) |
 | Nachladen ohne Verlust vorhandener Karten/Details | 100,0 % | Abnahme des benannten Umfangs · 10 % | News, Parteien und Regierungsquellen geprüft. | [tests/governments_ui.py](../tests/governments_ui.py) |
 | Tastaturbedienung über alle Detailbereiche | 90,0 % | Umsetzungsschätzung · 10 % | Kernabläufe geprüft; vollständiger manueller Audit offen. | [tests/interaction_audit_ui.py](../tests/interaction_audit_ui.py) |
-| Vollständige UI-Lokalisierung der vier eingebauten Sprachen | 60,0 % | Umsetzungsschätzung · 15 % | 304 eigene Schlüssel; weitere Detailtexte weiterhin deutsch, Gesamtzahl noch nicht vollständig extrahiert. | [locales/source.de.json](../locales/source.de.json) |
-| Alle zusätzlich gewünschten Sprachpakete | 0,0 % | Umsetzungsschätzung · 10 % | Google-Staging vorbereitet; produktive/geprüfte weltweite Sprachpakete fehlen. | [docs/TRANSLATION.md](../docs/TRANSLATION.md) |
+| Vollständige UI-Lokalisierung der vier eingebauten Sprachen | 60,0 % | Umsetzungsschätzung · 15 % | 338 eigene Schlüssel; neue Erweiterungen in vier Sprachen, bestehende Detailtexte teilweise deutsch. | [locales/source.de.json](../locales/source.de.json) |
+| Alle zusätzlich gewünschten Sprachpakete | 0,0 % | Umsetzungsschätzung · 10 % | Google-Staging vorhanden; produktive weltweite Sprachpakete fehlen. Neue Funktionen besitzen geprüfte DE/EN/FR/ES-Texte. | [docs/TRANSLATION.md](../docs/TRANSLATION.md) |
 | Direkter Abgleich gegen die zehn ursprünglichen Screenshots | nicht bewertbar | Abnahme des benannten Umfangs · 15 % | Vorlagen hier nicht verfügbar; kein belastbarer visueller Prozentwert. | [docs/FEATURE-VERIFICATION.md](../docs/FEATURE-VERIFICATION.md) |
 
 ### Diagramme und Datenauswertung · 90,0 %
@@ -158,7 +158,7 @@ Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und A
 | Vorhandene JavaScript-Prüfsuiten | 100,0 % | Abnahme des benannten Umfangs · 15 % | 100 % der angeforderten Suiten; kein Beweis aller denkbaren Fehlerfälle. | [scripts/check_local.py](../scripts/check_local.py) |
 | Vorhandene Python-/Paketierungsprüfungen | 100,0 % | Abnahme des benannten Umfangs · 15 % | Aktueller angeforderter lokaler Prüfstand. | [scripts/check_local.py](../scripts/check_local.py) |
 | Vorhandene echte Browser-Prüfsuiten | 100,0 % | Abnahme des benannten Umfangs · 20 % | 13 Suiten nach Abschluss dieses Laufs; keine physische Geräteprüfung. | [scripts/check_local.py](../scripts/check_local.py) |
-| Native Java-Validator-Tests | 100,0 % | Abnahme des benannten Umfangs · 15 % | Acht Tests im lokalen Android-Build bestanden. | [android/src/test/java/cloud/kosch/politicsfeed/SnapshotValidatorTest.java](../android/src/test/java/cloud/kosch/politicsfeed/SnapshotValidatorTest.java) |
+| Native Java-Validator-Tests | 100,0 % | Abnahme des benannten Umfangs · 15 % | Snapshot-Validator und Direktfeed-Parser/Collector werden getrennt lokal getestet; reale Samsung-Abnahme bleibt offen. | [android/src/test/java/cloud/kosch/politicsfeed/NativeFeedRefreshTest.java](../android/src/test/java/cloud/kosch/politicsfeed/NativeFeedRefreshTest.java) |
 | APK-Signatur/Identität/Assets geprüft | 100,0 % | Abnahme des benannten Umfangs · 15 % | Auslieferung nur nach abschließender tatsächlicher APK-Prüfung. | [scripts/release_manifest.py](../scripts/release_manifest.py) |
 | Physische Samsung-Abnahme des aktuellen Builds | 0,0 % | Abnahme des benannten Umfangs · 10 % | Aktuellen Lab-Build auf deinem Gerät testen. | [docs/LAB-BUILD.md](../docs/LAB-BUILD.md) |
 | Vollständiger realer Screenreader-Audit | 0,0 % | Abnahme des benannten Umfangs · 10 % | Noch keine vollständige TalkBack-/Screenreader-Abnahme. | [docs/FEATURE-VERIFICATION.md](../docs/FEATURE-VERIFICATION.md) |
@@ -168,7 +168,7 @@ Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und A
 | Teilziel | Stand | Art / Untergewicht | Noch offen beziehungsweise Geltung | Beleg |
 | --- | ---: | --- | --- | --- |
 | Quellstand, Commits und Datei-Hash-Nachweis | 100,0 % | Abnahme des benannten Umfangs · 15 % | Der ausgelieferte Build erhält eine konkrete Quellenreferenz. | [scripts/release_manifest.py](../scripts/release_manifest.py) |
-| Neue lokal gebaute Test-APK | 100,0 % | Abnahme des benannten Umfangs · 20 % | PoliticsFeed Lab 0.1.27, neue getrennte Paketkennung. | [android/build.gradle](../android/build.gradle) |
+| Neue lokal gebaute Test-APK | 100,0 % | Abnahme des benannten Umfangs · 20 % | PoliticsFeed Lab 0.1.28; Freigabe erst nach erfolgreichem finalem Build und Signatur-/Assetprüfung. | [android/build.gradle](../android/build.gradle) |
 | Dauerhaft gesicherte Lab-Testsignatur | 100,0 % | Abnahme des benannten Umfangs · 15 % | Nur Lab-Testkanal; keine Produktionssignatur. | [docs/LAB-BUILD.md](../docs/LAB-BUILD.md) |
 | Bisherige Alpha-/Preview-Signatur hier wiederhergestellt | 0,0 % | Abnahme des benannten Umfangs · 15 % | Alte Signaturdateien hier nicht verfügbar; Lab installiert parallel. | [docs/LAB-BUILD.md](../docs/LAB-BUILD.md) |
 | Dauerhafte Produktionssignatur | 0,0 % | Umsetzungsschätzung · 15 % | Noch einzurichten; Lab-Schlüssel nicht dafür verwenden. | [docs/RELEASE-GATES-2026-11-15.md](../docs/RELEASE-GATES-2026-11-15.md) |
@@ -186,7 +186,7 @@ Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und A
 | Einstellungen exportieren/importieren | 100,0 % | Abnahme des benannten Umfangs · 15 % | Keine Übernahme von Speicher-/GPS-Freigaben aus Dateien. | [profiles.js](../profiles.js) |
 | Eigene Quellenlinks hinzufügen/bearbeiten | 100,0 % | Abnahme des benannten Umfangs · 5 % | Validierung, Duplikate, Reihenfolge und Abbruch geprüft. | [tests/source_edit_ui.py](../tests/source_edit_ui.py) |
 | Eigene Quellen entfernen mit Bestätigung | 100,0 % | Abnahme des benannten Umfangs · 5 % | Abbrechen lässt den Bestand unverändert. | [tests/smoke_ui.py](../tests/smoke_ui.py) |
-| Eigene Links als echte Live-RSS-Abos | 0,0 % | Umsetzungsschätzung · 15 % | Derzeit Lesezeichen; geprüfter Import-/Backendweg fehlt. | [docs/USER-SOURCES.md](../docs/USER-SOURCES.md) |
+| Eigene Links als echte Live-RSS-Abos | 0,0 % | Umsetzungsschätzung · 15 % | Dateiimport für RSS/Atom/RDF mit Vorschau implementiert; automatische Live-Abos beliebiger eigener URLs bleiben offen. | [feed-import.js](../feed-import.js) |
 | YouTube-Short-Binder mit drei Beispielen | 100,0 % | Abnahme des benannten Umfangs · 5 % | Allgemeine Politik, spezielleres Thema, KI/Arbeitsmarkt. | [youtube-shortcuts.js](../youtube-shortcuts.js) |
 | Eigene Short-Suchbegriffe bearbeiten und speichern | 100,0 % | Abnahme des benannten Umfangs · 5 % | Frei belegbare Begriffe; bewusste externe Suche. | [tests/test_youtube_shortcuts.cjs](../tests/test_youtube_shortcuts.cjs) |
 

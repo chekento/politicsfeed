@@ -91,3 +91,7 @@ Browser-Bedienung in zwei realen Viewports mit kontrollierten JSON-Daten.
 `SnapshotValidatorTest.java` überprüft Android Schema 1/3 und Ablehnung
 alter/defekter Daten. Produktive Dienstverfügbarkeit wird durch
 kontrollierte Tests **nicht** bewiesen.
+
+## Lab 0.1.28: manueller Android-Direktabruf
+
+Zusätzlich zum optionalen Server-Endpunkt kann die App ihre aktivierten eingebauten Feeds einmalig direkt über HTTPS abrufen. Native Bestätigung, keine eigenen URLs, vier parallele Abrufe, begrenzte Bytes/Zeit und sichere RSS-/Atom-/RDF-Verarbeitung. Ausfälle markieren Cache-Titel; vollständiger Ausfall lässt den letzten Stand unverändert. Kein neuer automatischer Hintergrunddienst. Aktive UI-Auswahl und persönliche Dateiimporte bleiben bei Übernahme in der geöffneten App erhalten. [Umfang und Grenzen](INCREMENT-2026-11-17.md).

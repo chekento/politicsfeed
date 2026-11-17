@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "checked_at": "2026-11-17T12:06:01.690960712Z",
+  "runtime": "JDK 17 executing the same Java parser/collector as the Android wrapper",
+  "scope": "Actual HTTPS fetches of bundled registered sources; not a physical Android device acceptance",
+  "active": 56,
+  "ok": 55,
+  "failed": 1,
+  "titles": 1257,
+  "stale": 30,
+  "snapshot_validator": "passed",
+  "failures": [
+    {
+      "id": "un-world",
+      "state": "failed",
+      "error": "Document declarations prohibited"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "as_of": "2026-11-16",
-  "build": "0.1.27-lab",
+  "as_of": "2026-11-17",
+  "build": "0.1.28-lab",
   "method": "Gewichtete Umsetzungsschätzung der vereinbarten Gesamtvision, aus einzeln benannten Teilzielen. Keine Messung vollständiger Datenqualität oder Fehlerfreiheit. 100 % gilt nur für den ausdrücklich benannten Umfang. Unbewertete Abnahmen erhalten keine Fertigstellungsgutschrift, ohne eine schlechte visuelle Qualität zu behaupten.",
   "historical_baseline": {
     "estimate": 49.38,
@@ -18,17 +18,17 @@
     "party_source_countries": 57,
     "government_source_countries": 80,
     "verified_complete_cabinets": 0,
-    "national_feed_countries": 11,
-    "feeds_active": 49,
-    "feeds_ok": 48,
-    "snapshot_checked_at": "2026-11-16T19:32:34.870127Z",
-    "snapshot_titles": 1210,
+    "national_feed_countries": 18,
+    "feeds_active": 56,
+    "feeds_ok": 55,
+    "snapshot_checked_at": "2026-11-17T12:02:55.692508Z",
+    "snapshot_titles": 1257,
     "snapshot_stale": 30,
     "germany_states": 16,
     "germany_districts": 401,
     "germany_municipalities": 10747,
     "germany_directory_edition": "2026-01-31",
-    "ui_keys": 304,
+    "ui_keys": 338,
     "ui_languages": [
       "de",
       "en",
@@ -72,9 +72,9 @@
         {
           "task": "Nationale aktive Feedländer",
           "weight": 25,
-          "percent": 5.641025641025641,
+          "percent": 9.230769230769232,
           "basis": "gezählte Abdeckung",
-          "next": "184 Länder ohne aktivierte nationale Quelle ergänzen; globale Feeds zählen separat.",
+          "next": "177 Länder ohne aktivierte nationale Quelle. Neu: BE/CZ/FR/GR/ID/RO/ZA; Einträge sind amtliche Quellen, keine ausgewogene Medienvollabdeckung.",
           "evidence": "config/sources.json"
         },
         {
@@ -106,7 +106,7 @@
           "weight": 12,
           "percent": 0,
           "basis": "Umsetzungsschätzung",
-          "next": "Freigegebenen HTTPS-Endpunkt betreiben und überwachen.",
+          "next": "Zentraler Dienst bleibt offen. Android besitzt jetzt einen gesonderten manuell gestarteten Direktabruf kuratierter Feeds; kein automatischer Hintergrunddienst.",
           "evidence": "docs/SNAPSHOT-SYNC.md"
         },
         {
@@ -182,10 +182,10 @@
         {
           "task": "OSM-Karten-/Kachelebenen",
           "weight": 10,
-          "percent": 0,
+          "percent": 90,
           "basis": "Umsetzungsschätzung",
-          "next": "Reale Kartenanbindung samt Herkunft und Nutzungsbedingungen umsetzen.",
-          "evidence": "docs/ROADMAP.md"
+          "next": "Zuschaltbare Straßenkarte mit Herkunft, Touch-/Tastatursteuerung und normalem HTTP-Cache implementiert. Physische Android-Abnahme und langfristiger Anbieterbetrieb offen.",
+          "evidence": "tests/extensions_ui.py"
         },
         {
           "task": "Verifizierte lokale Ereignismarker/Overlays",
@@ -496,7 +496,7 @@
           "weight": 15,
           "percent": 60,
           "basis": "Umsetzungsschätzung",
-          "next": "304 eigene Schlüssel; weitere Detailtexte weiterhin deutsch, Gesamtzahl noch nicht vollständig extrahiert.",
+          "next": "338 eigene Schlüssel; neue Erweiterungen in vier Sprachen, bestehende Detailtexte teilweise deutsch.",
           "evidence": "locales/source.de.json"
         },
         {
@@ -504,7 +504,7 @@
           "weight": 10,
           "percent": 0,
           "basis": "Umsetzungsschätzung",
-          "next": "Google-Staging vorbereitet; produktive/geprüfte weltweite Sprachpakete fehlen.",
+          "next": "Google-Staging vorhanden; produktive weltweite Sprachpakete fehlen. Neue Funktionen besitzen geprüfte DE/EN/FR/ES-Texte.",
           "evidence": "docs/TRANSLATION.md"
         },
         {
@@ -666,8 +666,8 @@
           "weight": 15,
           "percent": 100,
           "basis": "Abnahme des benannten Umfangs",
-          "next": "Acht Tests im lokalen Android-Build bestanden.",
-          "evidence": "android/src/test/java/cloud/kosch/politicsfeed/SnapshotValidatorTest.java"
+          "next": "Snapshot-Validator und Direktfeed-Parser/Collector werden getrennt lokal getestet; reale Samsung-Abnahme bleibt offen.",
+          "evidence": "android/src/test/java/cloud/kosch/politicsfeed/NativeFeedRefreshTest.java"
         },
         {
           "task": "APK-Signatur/Identität/Assets geprüft",
@@ -712,7 +712,7 @@
           "weight": 20,
           "percent": 100,
           "basis": "Abnahme des benannten Umfangs",
-          "next": "PoliticsFeed Lab 0.1.27, neue getrennte Paketkennung.",
+          "next": "PoliticsFeed Lab 0.1.28; Freigabe erst nach erfolgreichem finalem Build und Signatur-/Assetprüfung.",
           "evidence": "android/build.gradle"
         },
         {
@@ -822,8 +822,8 @@
           "weight": 15,
           "percent": 0,
           "basis": "Umsetzungsschätzung",
-          "next": "Derzeit Lesezeichen; geprüfter Import-/Backendweg fehlt.",
-          "evidence": "docs/USER-SOURCES.md"
+          "next": "Dateiimport für RSS/Atom/RDF mit Vorschau implementiert; automatische Live-Abos beliebiger eigener URLs bleiben offen.",
+          "evidence": "feed-import.js"
         },
         {
           "task": "YouTube-Short-Binder mit drei Beispielen",

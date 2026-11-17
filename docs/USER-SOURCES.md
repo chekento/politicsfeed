@@ -23,3 +23,7 @@ Name und HTTPS-Adresse können über „Quelle bearbeiten“ geändert werden. S
 ## Künftige Phase
 User-konfigurierbare echte RSS-Abonnements mit geprüftem Backend statt beliebiger Cross-Origin-Fetches, portable Exports, Quellengruppen, sinnvolle automatische Feed-Prüfung mit Rechtekennzeichnung und unabhängige Kontrolle über das Verschwinden von Artikeln. Kein Tracking, keine politischen Inferenzprofile.
 
+
+## Lab 0.1.28: lokaler Dateiimport
+
+Der neue Knopf „RSS-Datei importieren“ an jedem eigenen Quellenlink öffnet einen lokalen RSS-/Atom-/RDF-Dateiimport mit Vorschau. Nach Bestätigung erscheinen sichere Titel/Links als gekennzeichnete Sitzungsdaten im Newsroom. Bis zu 300 Titel je Feed, 20 Feeds und 2 MiB je Datei. Ein erneuter Import ersetzt die bisherige Sitzungsversion. Entfernen verlangt Bestätigung. Kein Hintergrundabruf eigener URLs; Neuladen verwirft die importierten Artikel. Die Profil-Datei enthält weiterhin nur Einstellungen und Quellenlinks. [Details](INCREMENT-2026-11-17.md).

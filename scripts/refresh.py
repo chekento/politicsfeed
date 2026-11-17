@@ -180,7 +180,13 @@ def records_from_items(source, items, link_hosts):
         # Resolve against the registered HTTPS feed, then enforce the SAME
         # host/scheme restrictions. Missing links must not become feed URLs.
         raw_link = item["link"].strip()
-        url = urllib.parse.urljoin(source["url"], raw_link) if raw_link else ""
+        if any(ord(char) < 32 or ord(char) == 127 for char in raw_link):
+            continue
+        # Some official feeds contain literal spaces in document filenames.
+        # Normalize them for the Android URI contract; reject control characters.
+        url = urllib.parse.urljoin(source["url"], raw_link).replace(" ", "%20") if raw_link else ""
+        if any(ord(char) < 32 or ord(char) == 127 for char in url):
+            continue
         if not title or not allowed_link(url, link_hosts):
             continue
         records.append({

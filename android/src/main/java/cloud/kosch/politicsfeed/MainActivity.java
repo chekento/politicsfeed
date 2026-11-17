@@ -83,6 +83,7 @@ public final class MainActivity extends Activity {
 
         WebSettings settings = webView.getSettings();
         settings.setJavaScriptEnabled(true);
+        settings.setUserAgentString(settings.getUserAgentString() + " PoliticsFeed/0.1.28 (+https://kosch.cloud)");
         settings.setDomStorageEnabled(true);
         settings.setAllowFileAccess(false);
         settings.setAllowContentAccess(false);
@@ -106,6 +107,12 @@ public final class MainActivity extends Activity {
                     } catch (IOException ignored) { /* Use embedded snapshot. */ }
                 }
                 if (isPackagedAppUrl(uri)) return loader.shouldInterceptRequest(uri);
+                // OSM images are requested only by the explicit, session-only map toggle.
+                // WebView retains its normal HTTP cache and provider cache headers.
+                if (!request.isForMainFrame() && "GET".equals(request.getMethod())
+                    && "https".equals(uri.getScheme()) && "tile.openstreetmap.org".equals(uri.getHost())
+                    && uri.getPort() == -1 && uri.getUserInfo() == null && uri.getQuery() == null
+                    && uri.getPath() != null && uri.getPath().matches("/([2-9]|1[0-8])/[0-9]{1,6}/[0-9]{1,6}\\.png")) return null;
                 // Fixed-endpoint metadata search, explicitly started in the app.
                 if (!request.isForMainFrame() && "GET".equals(request.getMethod())
                     && "https".equals(uri.getScheme()) && "api.gdeltproject.org".equals(uri.getHost())
@@ -116,6 +123,10 @@ public final class MainActivity extends Activity {
 
             @Override public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {
                 final Uri uri = request.getUrl();
+                if (isPackagedAppUrl(uri) && (ASSET_ROOT + "feeds-refresh").equals(uri.getPath())) {
+                    if (request.hasGesture()) confirmDirectFeedRefresh();
+                    return true;
+                }
                 if (isPackagedAppUrl(uri) && (ASSET_ROOT + "settings-export").equals(uri.getPath())) {
                     if (request.hasGesture()) chooseSettingsDestination(uri.getQueryParameter("payload"));
                     return true;
@@ -150,8 +161,11 @@ public final class MainActivity extends Activity {
             @Override public boolean onShowFileChooser(WebView view, ValueCallback<Uri[]> callback, FileChooserParams params) {
                 if (pendingFileCallback != null) pendingFileCallback.onReceiveValue(null);
                 pendingFileCallback = callback;
-                Intent intent = new Intent(Intent.ACTION_OPEN_DOCUMENT).setType("application/json")
+                boolean feedFile = java.util.Arrays.stream(params.getAcceptTypes()).anyMatch(type ->
+                    type.contains("xml") || type.contains("rss") || type.contains("atom"));
+                Intent intent = new Intent(Intent.ACTION_OPEN_DOCUMENT).setType(feedFile ? "*/*" : "application/json")
                     .addCategory(Intent.CATEGORY_OPENABLE);
+                if (feedFile) intent.putExtra(Intent.EXTRA_MIME_TYPES, new String[]{"application/xml", "text/xml", "application/rss+xml", "application/atom+xml", "application/rdf+xml", "text/plain", "application/octet-stream"});
                 try {startActivityForResult(intent, CHOOSE_WEB_FILE);}
                 catch(ActivityNotFoundException e){callback.onReceiveValue(null);pendingFileCallback=null;}
                 return true;
@@ -242,6 +256,31 @@ public final class MainActivity extends Activity {
         new AlertDialog.Builder(this).setTitle("Nachrichten-Snapshot aktualisieren?")
             .setMessage("Einmaliger HTTPS-Abruf von " + BuildConfig.SNAPSHOT_URL + ". Dabei erhält der Server deine IP-Adresse. Standort und Einstellungen werden nicht gesendet. Bei Fehlern bleibt der letzte Snapshot erhalten.")
             .setPositiveButton("Jetzt abrufen",(d,w)->refreshSnapshot()).setNegativeButton("Abbrechen",null).show();
+    }
+
+    private void confirmDirectFeedRefresh() {
+        if (snapshotBusy) {Toast.makeText(this,"Ein Nachrichten-Abgleich läuft bereits",Toast.LENGTH_SHORT).show();return;}
+        new AlertDialog.Builder(this).setTitle("Amtliche und journalistische Feeds jetzt abrufen?")
+            .setMessage("Einmaliger direkter HTTPS-Abruf der aktivierten Feeds im eingebauten Quellenkatalog. Die Anbieter sehen deine IP-Adresse. Standort, Suchbegriffe, Merklisten und persönliche Quellenlinks werden nicht übertragen. Der Abruf kann mobiles Datenvolumen verwenden und bis zu einigen Minuten dauern. Fehler einzelner Quellen bleiben sichtbar; bei vollständigem Ausfall bleibt der bisherige Snapshot erhalten. Kein automatischer Hintergrundabruf.")
+            .setPositiveButton("Jetzt Feeds abrufen",(d,w)->refreshDirectFeeds()).setNegativeButton("Abbrechen",null).show();
+    }
+
+    private void refreshDirectFeeds() {
+        if(snapshotBusy)return;snapshotBusy=true;
+        Toast.makeText(this,"Feeds werden abgerufen. Du kannst die App weiter bedienen.",Toast.LENGTH_LONG).show();
+        new Thread(()->{
+            boolean success=false,changed=false;
+            try {
+                JSONObject catalog;
+                try(InputStream config=getAssets().open("politicsfeed/config/sources.json")){catalog=new JSONObject(new String(readSnapshot(config),StandardCharsets.UTF_8));}
+                JSONObject previous=null;File cache=new File(getFilesDir(),"news-snapshot.json");
+                if(cache.exists())try(InputStream input=new AtomicFile(cache).openRead()){previous=SnapshotValidator.validate(readSnapshot(input));}catch(Exception ignored){}
+                if(previous==null)try(InputStream input=getAssets().open("politicsfeed/data/news.json")){previous=SnapshotValidator.validate(readSnapshot(input));}catch(Exception ignored){}
+                JSONObject next=NativeFeedRefresh.refresh(catalog,previous);
+                changed=storeSnapshot(next.toString().getBytes(StandardCharsets.UTF_8));success=true;
+            }catch(Exception ignored){/* Atomic, last-good storage is preserved. */}
+            finally{finishSnapshot(success,changed,true);}
+        },"politicsfeed-direct-feeds").start();
     }
 
     private SharedPreferences syncPreferences() {
@@ -351,7 +390,7 @@ public final class MainActivity extends Activity {
                         : "Abgleich fehlgeschlagen. Der bisherige Snapshot bleibt verfügbar.",
                 Toast.LENGTH_LONG).show();
             if (success && changed && webView != null) {
-                if (foreground) webView.reload();
+                if (foreground) webView.evaluateJavascript("if(typeof refreshNewsSnapshot==='function')refreshNewsSnapshot({nativeStored:true});",null);
                 else reloadOnResume = true;
             }
         });

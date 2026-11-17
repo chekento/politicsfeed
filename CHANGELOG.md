@@ -1,3 +1,14 @@
+# 0.1.28-lab · 17 November 2026
+
+- Add an opt-in viewport-only OpenStreetMap street layer with touch/keyboard navigation, attribution and native host restrictions.
+- Import local RSS/Atom/RDF files through preview/confirmation into a labelled session-only searchable newsroom.
+- Add an Android foreground direct-feed collector for bundled active sources, without a deployed snapshot endpoint. Preserve last-good data, disclose partial failures and keep running UI preferences when applying an update.
+- Activate seven verified institutional feeds: national source coverage grows from 11 to 18 countries; 73 catalog entries / 56 active.
+- Normalize literal spaces in official document links for Android URI validation; add parser, cache and regression checks.
+- New UI text in DE/EN/FR/ES. Lab testing increment; physical Samsung, production translation and public-release gates remain open.
+
+Details and dated evidence: [development increment](docs/INCREMENT-2026-11-17.md).
+
 # 0.1.26-alpha · Kandidat 2026-11-15 · noch NICHT als APK veröffentlicht
 
 - Lokaler Abschlusslauf: 63/63 Prüfkommandos, 20 JavaScript-Suiten, 77 Python-Tests und alle 13 Browser-Suiten bestanden. Erster nativer Lab-Build mit acht grünen Java-Validator-Tests; endgültige APK-Identität, Signatur und Asset-Hashes separat vor Auslieferung prüfen.

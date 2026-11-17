@@ -889,6 +889,97 @@
       "evidence": "https://valtioneuvosto.fi/en/about-the-site",
       "source_checked_on": "2026-11-14",
       "usage_note": "Government press-releases RSS linked in the official About the website page. Title/link/date only, no images or full text. Official terms permit contextual attributed use; commercial reuse requires separate permission. Source country describes the publisher, not event location."
+    },
+    {
+      "id": "za-sanews",
+      "name": "SAnews · South African Government",
+      "type": "official",
+      "region": "ZA",
+      "country": "ZA",
+      "url": "https://www.sanews.gov.za/south-africa-news-stories.xml",
+      "site": "sanews.gov.za",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "discovery_url": "https://www.sanews.gov.za/content/sa-news",
+      "reviewed_on": "2026-11-17"
+    },
+    {
+      "id": "be-federal-news",
+      "name": "Belgium · Federal Government News",
+      "type": "official",
+      "region": "BE",
+      "country": "BE",
+      "url": "https://news.belgium.be/en/feeds/all",
+      "site": "news.belgium.be",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "discovery_url": "https://news.belgium.be/en",
+      "reviewed_on": "2026-11-17"
+    },
+    {
+      "id": "cz-government",
+      "name": "Vláda České republiky · Aktuality",
+      "type": "official",
+      "region": "CZ",
+      "country": "CZ",
+      "url": "https://vlada.gov.cz/cs/urad/RSS/rss.xml",
+      "site": "vlada.gov.cz",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "discovery_url": "https://vlada.gov.cz/cz/urad-vlady/poskytovani-informaci/poskytnute-informace-na-zadost/informace-tykajici-se-uradu-vlady-cr-219687/",
+      "reviewed_on": "2026-11-17"
+    },
+    {
+      "id": "gr-civilprotection",
+      "name": "Greece · Ministry of Climate Crisis and Civil Protection",
+      "type": "official",
+      "region": "GR",
+      "country": "GR",
+      "url": "https://civilprotection.gov.gr/deltia-tupou.rss",
+      "site": "civilprotection.gov.gr",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "discovery_url": "https://civilprotection.gov.gr/rss",
+      "reviewed_on": "2026-11-17"
+    },
+    {
+      "id": "ro-anaf-releases",
+      "name": "Romania · ANAF Press Releases",
+      "type": "official",
+      "region": "RO",
+      "country": "RO",
+      "url": "https://www.anaf.ro/ANAFRSS/?canal=comunicate",
+      "site": "anaf.ro",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "discovery_url": "https://static.anaf.ro/static/10/Anaf/Informatii_R/rss_anaf.htm",
+      "reviewed_on": "2026-11-17"
+    },
+    {
+      "id": "fr-service-public",
+      "name": "France · Service Public Actualités",
+      "type": "official",
+      "region": "FR",
+      "country": "FR",
+      "url": "https://www.service-public.gouv.fr/abonnements/rss/actu-actualites-particuliers.rss",
+      "site": "service-public.gouv.fr",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "discovery_url": "https://www.service-public.gouv.fr/P10008",
+      "reviewed_on": "2026-11-17"
+    },
+    {
+      "id": "id-cabinet-news",
+      "name": "Indonesia · Cabinet Secretariat",
+      "type": "official",
+      "region": "ID",
+      "country": "ID",
+      "url": "https://setkab.go.id/feed/",
+      "site": "setkab.go.id",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "discovery_url": "https://setkab.go.id/",
+      "reviewed_on": "2026-11-17"
     }
   ]
 }

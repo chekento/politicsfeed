@@ -2,7 +2,7 @@ import sys
 import unittest
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from refresh import parse_feed, allowed_link, date_iso, collect
+from refresh import parse_feed, allowed_link, date_iso, collect, records_from_items
 
 
 class FeedTests(unittest.TestCase):
@@ -26,6 +26,12 @@ class FeedTests(unittest.TestCase):
         articles, status, errors = collect([{"id":"disabled", "enabled":False}])
         self.assertEqual((articles,errors), ([],[]))
         self.assertEqual(status[0]["state"],"disabled")
+
+    def test_official_pdf_spaces_and_control_characters(self):
+        source={"id":"test-feed","name":"Official","type":"official","country":"RO","region":"RO","url":"https://example.org/feed"}
+        rows=records_from_items(source,[{"title":"PDF","link":"/document name.pdf","published_at":None},{"title":"Bad","link":"https://example.org/a\nb","published_at":None}],["example.org"])
+        self.assertEqual(len(rows),1)
+        self.assertEqual(rows[0]["url"],"https://example.org/document%20name.pdf")
 
 if __name__ == "__main__":
     unittest.main()

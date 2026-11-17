@@ -37,3 +37,7 @@ Die genaue Signalmethode und Einschränkungen stehen in [SIGNALS.md](SIGNALS.md)
 - OSM tile servers are a volunteer-funded service, NOT unrestricted free infrastructure. In particular public OSM tiles prohibit bulk downloading and offline prefetch.
 - Before a public release, re-check each dataset's attribution, source and deployment licence.
 
+
+## Lab 0.1.28: OpenStreetMap-Straßenkarte
+
+Zusätzliche pro Ansicht einschaltbare Rasterkarte im World Atlas. Keine Standortabfrage oder amtliche Kommunalgrenzebene. Nur sichtbare Kacheln, normaler HTTP-Cache, Anbieterkennzeichnung und sichtbare Attribution; WebView erlaubt ausschließlich feste OSM-Kachelpfade. Zoom/Pan per Knöpfen, Tastatur und Ziehen, Ausschalten und Rücksetzen. Browser-Prüfungen simulieren Kacheln und rufen keine OSM-Daten für automatisierte Navigationsläufe ab. [Details](INCREMENT-2026-11-17.md).
