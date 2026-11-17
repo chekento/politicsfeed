@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "version": "0.1.31-lab",
+  "version_code": 31,
+  "application_id": "cloud.kosch.politicsfeed.lab",
+  "variant": "lab",
+  "source_commit": "51142c68b2d150728e782dc660258af30f742b9b",
+  "apk": "PoliticsFeed-0.1.31-lab-debug.apk",
+  "apk_bytes": 2968521,
+  "apk_sha256": "41ce29b3bdac616772c3e0b2446220cf93e58552d7187dfe99b86303da089ad6",
+  "asset_manifest_sha256": "49c1931b310f2a1538e637b8929387592e85f7e785510f4c45da869b8c5ce5dd",
+  "toolchain": {
+    "jdk": "17",
+    "gradle": "8.10.2",
+    "agp": "8.7.3",
+    "compile_sdk": 35
+  },
+  "signing": "retained Lab test signing; same certificate as Lab 0.1.27–0.1.30; not production",
+  "sync": "manual JSON import; optional foreground HTTPS endpoint; no default endpoint",
+  "certificate_sha256": "60e7f6ab6625f841fb353ea88b7597bf31ecc75aa913bc47444994d6298da3ef",
+  "source_assets_equal": 133,
+  "remote_source_assets_equal": 133,
+  "native_unit_tests": {
+    "tests": 24,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  }
+}

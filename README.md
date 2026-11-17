@@ -1,4 +1,4 @@
-> **Entwicklung 17.11.2026 · PoliticsFeed Lab 0.1.31:** Eigene RSS-Abos mit Aktualisierung bei sichtbarer App und optionalem Titelcache. [Bedienung](docs/OWN-FEEDS.md) · [Gesamtvision: 57,7 %](docs/PROGRESS-DETAIL.md). Physische Samsung-Abnahme offen.
+> **Entwicklung 17.11.2026 · PoliticsFeed Lab 0.1.31:** Eigene RSS-Abos mit Aktualisierung bei sichtbarer App und optionalem Titelcache. [Bedienung](docs/OWN-FEEDS.md) · [Gesamtvision: 57,7 %](docs/PROGRESS-DETAIL.md). 74 lokale Prüfschritte und 24 Java-Tests bestanden. [APK-Nachweis](docs/releases/v0.1.31-lab.md). Physische Samsung-Abnahme offen.
 
 > **Entwicklung 17.11.2026 · PoliticsFeed Lab 0.1.30:** Eigene HTTPS-Feeds direkt abrufen, Vorschau prüfen und Sitzungstitel übernehmen. 55/56 Feeds beim erneuten Abruf, 1.265 Titel. 72 lokale Prüfschritte und 22 Java-Tests bestanden; signierte Lab-Test-APK erstellt. [Bedienung](docs/OWN-FEEDS.md) · [Build und Tests](docs/releases/v0.1.30-lab.md) · [Gesamtvision: 57,5 %](docs/PROGRESS-DETAIL.md). Reguläre öffentliche Alpha bleibt separat.
 

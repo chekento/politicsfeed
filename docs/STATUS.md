@@ -1,6 +1,6 @@
 # Entwicklung 17.11.2026 · Lab 0.1.31
 
-Eigene RSS-Abos bei geöffneter App, einzeln zuschaltbar; separater lokaler Titelcache, Fehler-Backoff und sicherer Widerruf. [Bedienung und Grenzen](OWN-FEEDS.md). 378 UI-Schlüssel je DE/EN/FR/ES. Gesamtvision **57,7 %** nach unveränderter 92-Teilziele-Rubrik. Landes-/Parteien-/Regierungsbestände und Snapshot wurden in diesem Lauf nicht erweitert oder neu abgerufen. Prüf- und Auslieferungsnachweis wird separat geführt.
+Eigene RSS-Abos bei geöffneter App, einzeln zuschaltbar; separater lokaler Titelcache, Fehler-Backoff und sicherer Widerruf. [Bedienung und Grenzen](OWN-FEEDS.md). 378 UI-Schlüssel je DE/EN/FR/ES. Gesamtvision **57,7 %** nach unveränderter 92-Teilziele-Rubrik. Landes-/Parteien-/Regierungsbestände und Snapshot wurden in diesem Lauf nicht erweitert oder neu abgerufen. 74/74 lokale Prüfschritte und 24/24 Java-Tests bestanden. [APK-/Signatur-/Assetnachweis](releases/v0.1.31-lab.md).
 
 ---
 
