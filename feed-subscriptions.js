@@ -4,6 +4,7 @@
  const KEY="politicsfeed-own-feeds-v1",INTERVAL=15*60*1000,MAX_CACHE=1024*1024,MAX_TITLES=50;
  let items=new Map(),cacheEnabled=false,storageAllowed=false,busy=null,revision=0,storageError=false;
  const status=new Map();
+ function erase(){try{localStorage.removeItem(KEY)}catch{storageError=true}}
  const valid=source=>window.PoliticsUserSources.validate(source);
  const native=(path,url)=>{if(!window.PoliticsUserFeed.native())return;const target=new URL(path,location.href);if(url)target.searchParams.set("url",url);location.assign(target.href)};
  function save(){
@@ -12,7 +13,7 @@
   const data={schema:1,cacheEnabled,items:[...items.values()],feeds};
   let json=JSON.stringify(data);
   while(new TextEncoder().encode(json).length>MAX_CACHE&&data.feeds.length){data.feeds.pop();json=JSON.stringify(data)}
-  try{localStorage.setItem(KEY,json);storageError=false}catch{storageError=true}
+  try{if(!cacheEnabled)erase();localStorage.setItem(KEY,json);storageError=false}catch{storageError=true}
  }
  function load(sources,allowed){
   stop();items.clear();status.clear();storageAllowed=allowed===true;cacheEnabled=false;
@@ -33,10 +34,10 @@
   if(enabled){if(!storageAllowed||(!items.has(src.url)&&items.size>=20))return false;
    const current=window.PoliticsFeedImport.snapshot().find(p=>p.source.url===src.url);
    items.set(src.url,{...src,country:current?.source.country||country,lastAttempt:current?.imported_at||new Date().toISOString(),failures:0});native("user-feed-authorize",src.url);
-  }else{stop();items.delete(src.url);status.delete(src.url);native("user-feed-revoke",src.url)}
+  }else{stop();items.delete(src.url);status.delete(src.url);erase();native("user-feed-revoke",src.url)}
   save();return true;
  }
- function remove(url){subscribe({name:"Removed source",url},false);window.PoliticsFeedImport.remove(url);save()}
+ function remove(url){subscribe({name:"Removed source",url},false);window.PoliticsFeedImport.remove(url);erase();save()}
  function changed(preview){const item=items.get(preview?.source.url);if(item){item.country=preview.source.country;item.lastAttempt=preview.imported_at;item.failures=0;status.set(item.url,{state:"waiting",at:preview.imported_at})}save()}
  function enabled(url){return items.has(url)}
  function summary(url){return status.get(url)||{state:items.has(url)?"waiting":"off",at:items.get(url)?.lastAttempt||null}}
