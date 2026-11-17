@@ -349,7 +349,7 @@
     "partyReviewDue": "Revisión de la fuente pendiente",
     "partyReviewUnknown": "Calendario ausente o no válido",
     "partyReviewMeaning": "El calendario se refiere a la fuente. No confirma el estatus legal ni la elegibilidad electoral actual. Las cifras por país cuentan nombres catalogados.",
-    "partyElectionReference": "Referencia electoral: {date} · fuente fechada",
+    "partyElectionReference": "Lista electoral del {date} · no acredita el estado actual del partido",
     "partyIpuSource": "Archivo electoral de la UIP: compilación interparlamentaria con referencias, distinta de un registro nacional de partidos. La referencia electoral no acredita el estado actual.",
     "partyCountryOption": "{country} · {count} nombres",
     "partyCountryMissing": "{country} · sin nombres catalogados",

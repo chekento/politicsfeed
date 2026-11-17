@@ -1,3 +1,9 @@
+# Lab 0.1.32 · 17.11.2026
+
+- 265 neue datierte Quellennamen aus 39 zuvor leeren Ländern; jetzt 1.462 Namen in 115/195 Ländern. IPU-Wahlbezüge, Quellenumfang und Prüfdatum bleiben sichtbar; kein heutiger Rechtsstatus aus historischen Listen abgeleitet.
+- Benannte Bündnisse bleiben einzelne Quellennamen. Generische Repräsentationskategorien werden ausgeschlossen; Importer schützt gegen versehentliche Übernahme.
+- Klarerer Hinweis zu datierten Wahllisten in DE/EN/FR/ES und erweiterte Suche-/Filter-/Importprüfungen. Wiederholung erzeugt keine Dubletten.
+
 # Lab 0.1.31 · 17.11.2026
 
 - Eigene RSS-Abos: pro Quelle zuschaltbare 15-Minuten-Aktualisierung bei sichtbarer App, sequenzielle Abrufe und 30-/60-Minuten-Backoff bei Fehlern.

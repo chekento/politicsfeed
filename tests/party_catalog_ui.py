@@ -16,12 +16,12 @@ try:
   for width in [360,390,834,1440]:
    page=browser.new_page(viewport={'width':width,'height':900});errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
    page.goto('http://127.0.0.1:8790',wait_until='networkidle');page.locator('.dash-card').first.wait_for();page.evaluate("changeView('parties')")
-   assert page.evaluate('partyRegistry.parties.length')==1197
-   assert page.evaluate('partyCoverage.countries_with_candidate_entries')==76
+   assert page.evaluate('partyRegistry.parties.length')==1462
+   assert page.evaluate('partyCoverage.countries_with_candidate_entries')==115
    cards=page.locator('.party-entry');assert cards.count()==60
    country=page.locator('#party-country');assert country.locator('option').count()==196
    assert '189' in country.locator('option[value=TR]').inner_text()
-   assert 'noch kein Namensbestand' in country.locator('option[value=AL]').inner_text()
+   assert 'noch kein Namensbestand' in country.locator('option[value=AE]').inner_text()
    country.select_option('TR');assert cards.count()==60
    page.evaluate('window.firstParty=document.querySelector(".party-entry")');cards.first.locator('.party-entry-details > summary').click();page.locator('.more-parties button').click()
    assert cards.count()==120;assert page.evaluate('window.firstParty===document.querySelector(".party-entry")');assert cards.first.locator('.party-entry-details').evaluate('(el)=>el.open')
@@ -40,6 +40,13 @@ try:
    page.screenshot(path=str(OUT/f'party-catalog-{width}-election.png'),animations='disabled')
    country.select_option('NP');assert cards.count()==6
    cards.first.locator('.party-entry-details > summary').click();assert 'kein nationales Parteiregister' in cards.first.locator('.party-interparliamentary').inner_text()
+   country.select_option('MY');assert cards.count()==11
+   search.fill('Pakatan Harapan');search.press('Enter');assert cards.count()==1
+   assert 'kein Nachweis des heutigen Parteistatus' in cards.first.locator('.party-election-reference').inner_text()
+   page.locator('.party-reset').click();country.select_option('LB');search.fill('Independent National Bloc');search.press('Enter');assert cards.count()==1
+   page.locator('.party-reset').click();country.select_option('UA');assert cards.count()==10
+   assert '2019-07-21' in cards.first.locator('.party-election-reference').inner_text()
+   cards.first.locator('.party-entry-details > summary').click();assert 'Historical 2019' in cards.first.locator('.party-source-scope').inner_text()
    review=page.locator('[data-party-filter=partyReview]');review.select_option('unknown');assert cards.count()==0
    page.locator('.party-reset').click();assert cards.count()==60;assert page.evaluate('state.partyEvidenceKind')=='all' and page.evaluate('state.partyReview')=='all'
    for locale in ['en','fr','es']:
@@ -49,7 +56,7 @@ try:
     assert cards.count()==24
     assert page.evaluate('document.documentElement.scrollWidth<=innerWidth'),f'overflow at {width}/{locale}'
    assert not errors,errors
-   report.append({'width':width,'passed':True,'catalog_names':1197,'countries':76,'cases':['paging continuity','Turkish/Bengali search','source/review filters','dated election provenance','IPU scope','four locales','no overflow']});page.close()
+   report.append({'width':width,'passed':True,'catalog_names':1462,'countries':115,'cases':['paging continuity','Turkish/Bengali search','source/review filters','dated election provenance','IPU scope','four locales','no overflow']});page.close()
   browser.close()
  (OUT/'party-catalog-report.json').write_text(json.dumps(report,indent=2)+'\n');print(json.dumps(report))
 finally:

@@ -1,3 +1,9 @@
+# Entwicklung 17.11.2026 · Lab 0.1.32
+
+265 zusätzliche Quellennamen aus 39 bisher leeren Ländern: **1.462 Einträge in 115/195 Ländern** (59,0 % mit mindestens einem Namen). Datierte IPU-Wahlübersichten, klarere Statushinweise in DE/EN/FR/ES und Ausschluss generischer Repräsentationskategorien. [Aufnahme und Quellen](PARTY-INTAKE-2026-11-17b.md). Gesamtvision: **58,2 %** nach derselben 92-Teilziele-Rubrik. Vollständige Parteien-Rechtsstatusprüfungen, weltweite Live-Feeds und Google-Übersetzung bleiben offen. Nachrichten und Regierungsdaten in diesem Lauf nicht neu abgerufen oder erweitert. Endgerätetest bleibt offen.
+
+---
+
 # Entwicklung 17.11.2026 · Lab 0.1.31
 
 Eigene RSS-Abos bei geöffneter App, einzeln zuschaltbar; separater lokaler Titelcache, Fehler-Backoff und sicherer Widerruf. [Bedienung und Grenzen](OWN-FEEDS.md). 378 UI-Schlüssel je DE/EN/FR/ES. Gesamtvision **57,7 %** nach unveränderter 92-Teilziele-Rubrik. Landes-/Parteien-/Regierungsbestände und Snapshot wurden in diesem Lauf nicht erweitert oder neu abgerufen. 74/74 lokale Prüfschritte und 24/24 Java-Tests bestanden. [APK-/Signatur-/Assetnachweis](releases/v0.1.31-lab.md).

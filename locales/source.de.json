@@ -349,7 +349,7 @@
     "partyReviewDue": "Quellenprüfung fällig",
     "partyReviewUnknown": "Prüfplanung fehlt oder ist ungültig",
     "partyReviewMeaning": "Die Prüfplanung betrifft die Quelle. Sie bestätigt weder Parteirechtsstatus noch heutige Wahlzulassung. Landeszahlen zählen erfasste Namen.",
-    "partyElectionReference": "Wahlbezug: {date} · datierte Quellenaufnahme",
+    "partyElectionReference": "Wahlliste vom {date} · kein Nachweis des heutigen Parteistatus",
     "partyIpuSource": "IPU-Wahlarchiv: überparlamentarische Zusammenstellung mit Quellenhinweisen, kein nationales Parteiregister. Der Wahlbezug belegt keinen heutigen Status.",
     "partyCountryOption": "{country} · {count} Namen",
     "partyCountryMissing": "{country} · noch kein Namensbestand",

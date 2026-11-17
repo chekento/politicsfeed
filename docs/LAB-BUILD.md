@@ -4,7 +4,7 @@ Die neue Testauslieferung verwendet `cloud.kosch.politicsfeed.lab` und die sicht
 
 ## Bauen und Identität behalten
 
-`bash scripts/build_android.sh -PpoliticsfeedLab=true` baut aktuell Version `0.1.31-lab`, VersionCode 31. Der reguläre Alpha-Build bleibt bei 0.1.26-alpha/26; der frühere Preview-Schalter bleibt separat kompatibel. Beide Testschalter gemeinsam werden abgewiesen.
+`bash scripts/build_android.sh -PpoliticsfeedLab=true` baut aktuell Version `0.1.32-lab`, VersionCode 32. Der reguläre Alpha-Build bleibt bei 0.1.26-alpha/26; der frühere Preview-Schalter bleibt separat kompatibel. Beide Testschalter gemeinsam werden abgewiesen.
 
 Ein Lab-Build benötigt ausdrücklich `POLITICSFEED_LAB_KEYSTORE` (absoluter Dateipfad) und `POLITICSFEED_LAB_STORE_PASSWORD` mit dem gesicherten Testschlüssel, Alias `politicsfeed-lab`. Fehlt der Schlüssel, bricht der Build ab, statt eine andere Identität zu erzeugen. Keine Kennwörter oder Schlüssel in Git speichern. Der Testschlüssel ist ausschließlich für den Lab-Kanal vorgesehen.
 
@@ -18,4 +18,4 @@ python scripts/release_manifest.py --apk dist/PoliticsFeed-0.1.27-lab-debug.apk 
 
 Der Prüfer vergleicht die tatsächlich im APK enthaltene Paketkennung, Version und Versionsnummer mit dem gewählten Testkanal und kontrolliert alle eingebetteten Datei-Hashes. Zusätzlich `apksigner verify --verbose --print-certs` verwenden. Keine Dokumentations-Screenshots im APK. Bei jedem Lab-Update muss dieselbe gesicherte Signatur verwendet werden.
 
-Der neue Build enthält das deutschlandweite Verzeichnis, 826 quellengebundene Namen in 56 Ländern, 80 Regierungsquellenländer, Bearbeitung persönlicher Quellenlinks und den erneuerten RSS-Snapshot. Kein standardmäßiger Produktiv-Snapshot-Endpunkt und keine produktive Google-Übersetzung. Physische Samsung- und vollständige Screenreader-Abnahme bleiben offen. Der genaue Fortschrittsumfang steht in [PROGRESS-DETAIL.md](PROGRESS-DETAIL.md).
+Der neue Build enthält das deutschlandweite Verzeichnis, 1.462 quellengebundene Namen in 115 Ländern, 80 Regierungsquellenländer, Bearbeitung persönlicher Quellenlinks, optionale Vordergrund-Abos und Titelcache. Der RSS-Snapshot stammt aus dem dokumentierten vorherigen Abruf. Kein standardmäßiger Produktiv-Snapshot-Endpunkt und keine produktive Google-Übersetzung. Physische Samsung- und vollständige Screenreader-Abnahme bleiben offen. Der genaue Fortschrittsumfang steht in [PROGRESS-DETAIL.md](PROGRESS-DETAIL.md).

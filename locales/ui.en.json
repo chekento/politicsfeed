@@ -349,7 +349,7 @@
     "partyReviewDue": "Source review due",
     "partyReviewUnknown": "Review schedule missing or invalid",
     "partyReviewMeaning": "The review schedule concerns the source. It confirms neither legal party status nor current electoral eligibility. Country counts refer to cataloged names.",
-    "partyElectionReference": "Election reference: {date} · dated source record",
+    "partyElectionReference": "Election list dated {date} · does not establish current party status",
     "partyIpuSource": "IPU election archive: an inter-parliamentary compilation with source references, not a national party register. The election reference does not establish present status.",
     "partyCountryOption": "{country} · {count} names",
     "partyCountryMissing": "{country} · no names cataloged yet",

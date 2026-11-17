@@ -1,6 +1,6 @@
 # PoliticsFeed · detaillierter Entwicklungsstand 2026-11-17
 
-**Gewichtete Gesamt-Umsetzungsschätzung: 57,7 %**, berechnet aus **92 Teilzielen**. Testkanal: `0.1.31-lab`.
+**Gewichtete Gesamt-Umsetzungsschätzung: 58,2 %**, berechnet aus **92 Teilzielen**. Testkanal: `0.1.32-lab`.
 
 Gewichtete Umsetzungsschätzung der vereinbarten Gesamtvision, aus einzeln benannten Teilzielen. Keine Messung vollständiger Datenqualität oder Fehlerfreiheit. 100 % gilt nur für den ausdrücklich benannten Umfang. Unbewertete Abnahmen erhalten keine Fertigstellungsgutschrift, ohne eine schlechte visuelle Qualität zu behaupten.
 
@@ -14,7 +14,7 @@ Der nicht direkt abgenommene Screenshot-Abgleich umfasst 1,2 % mögliche Gesamtp
 | Interaktive Karten | 15 % | 62,5 % |
 | Deutschland bis zur Kommune | 12 % | 65,0 % |
 | Weltweites Wahlzentrum | 12 % | 40,0 % |
-| Parteien und Regierungsverzeichnisse | 10 % | 29,1 % |
+| Parteien und Regierungsverzeichnisse | 10 % | 34,1 % |
 | Responsive App und Bedienung | 8 % | 68,0 % |
 | Diagramme und Datenauswertung | 6 % | 90,0 % |
 | Betrieb und Quellenfreigaben | 8 % | 25,0 % |
@@ -28,7 +28,7 @@ Der nicht direkt abgenommene Screenshot-Abgleich umfasst 1,2 % mögliche Gesamtp
 | --- | ---: | --- |
 | Länderwahl | 195/195 | 100,0 % des definierten Auswahlumfangs |
 | Eigene Weltkarten-Geometrie | 166/195 Länder | 177 Geofeatures insgesamt; nicht jede kleine Nation besitzt eine Form |
-| Namensbestand | 1197 Namen in 76/195 Ländern | 39,0 % Länder mit mindestens einem Namen; keine Vollerfassung |
+| Namensbestand | 1462 Namen in 115/195 Ländern | 59,0 % Länder mit mindestens einem Namen; keine Vollerfassung |
 | Vollständig auditierte Parteienländer | 0/195 | Rechtsstatus und Vollständigkeit separat offen |
 | Regierungs-Institutionsquellen | 80/195 Länder | 41,0 % Quellenabdeckung; keine Kabinettsvollständigkeit |
 | Vollständig verifizierte aktuelle Kabinette | 0 | Keine vollständigen Amtsinhaber-/Amtszeitbestände |
@@ -98,13 +98,13 @@ Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und A
 | Reale Umfrage-Zeitreihen | 0,0 % | Umsetzungsschätzung · 5 % | RSS-Titelzählungen sind keine Wähleranteile. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
 | Wahlkampf-/Debatten-/Programmzentrum | 0,0 % | Umsetzungsschätzung · 5 % | Über einzelne externe Quelleneinstiege hinaus ausbauen. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
 
-### Parteien und Regierungsverzeichnisse · 29,1 %
+### Parteien und Regierungsverzeichnisse · 34,1 %
 
 | Teilziel | Stand | Art / Untergewicht | Noch offen beziehungsweise Geltung | Beleg |
 | --- | ---: | --- | --- | --- |
 | Neutraler 195-Länder-Auswahlkatalog | 100,0 % | gezählte Abdeckung · 5 % | Alle Staaten im definierten Produktumfang auswählbar. | [config/countries.json](../config/countries.json) |
-| Länder mit mindestens einem Namenseintrag | 39,0 % | gezählte Abdeckung · 25 % | 1197 Namenseinträge in 76 Ländern; 119 noch ohne Namen. Neue datierte Wahlbezüge werden gesondert angezeigt. Kein vollständiger Rechtsstatus-Audit. | [data/party-coverage.json](../data/party-coverage.json) |
-| Namenssuche, Aliase und nachladbarer Parteienkatalog | 100,0 % | Abnahme des benannten Umfangs · 5 % | 1.197 Namen, Quellenart-/Prüfplanungsfilter, türkisches I/İ und Bengali geprüft. Namenszuordnung bleibt wörtliche Recherche. | [tests/test_party_filters.cjs](../tests/test_party_filters.cjs) |
+| Länder mit mindestens einem Namenseintrag | 59,0 % | gezählte Abdeckung · 25 % | 1.462 datierte/sourcebezogene Namenseinträge in 115 Ländern; 80 Länder ohne Namen. 39 neue Länder aus IPU-Wahlübersichten. Bündnisse bleiben eigene Quellennamen; keine heutige Rechtsstatus-Vollerfassung. | [docs/PARTY-INTAKE-2026-11-17b.md](../docs/PARTY-INTAKE-2026-11-17b.md) |
+| Namenssuche, Aliase und nachladbarer Parteienkatalog | 100,0 % | Abnahme des benannten Umfangs · 5 % | 1.462 Namen; Quellen-/Prüffilter, türkische und bengalische Suche sowie neue Länder und historische Wahlbezüge prüfen. Kein heutiger Parteistatus aus Wahlarchiven abgeleitet. | [tests/test_party_filters.cjs](../tests/test_party_filters.cjs) |
 | Vollständig auditierte nationale Parteienregister | 0,0 % | gezählte Abdeckung · 15 % | Rechtsstatus, Regionalität und Aktualität pro Land separat prüfen. | [data/party-coverage.json](../data/party-coverage.json) |
 | Länder mit amtlichem Regierungs-Institutionseinstieg | 41,0 % | gezählte Abdeckung · 15 % | 115 Lücken; bestehende Einträge sind keine vollständigen Kabinette. | [data/governments.json](../data/governments.json) |
 | Vollständige aktuelle Kabinette/Amtsinhaber | 0,0 % | gezählte Abdeckung · 10 % | Personen, Ernennungen, Entlassungen und Amtszeiten noch nicht vollständig importiert. | [docs/GOVERNMENTS.md](../docs/GOVERNMENTS.md) |

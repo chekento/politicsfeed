@@ -1,0 +1,1614 @@
+{
+  "schema": 1,
+  "checked_on": "2026-11-17",
+  "release": "0.1.32-lab",
+  "scope": "Source-scoped dated electoral names; no current legal or parliamentary status asserted",
+  "groups": [
+    {
+      "country": "AL",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/AL/AL-LC01/election/AL-LC01-E20250511/",
+        "accessed_on": "2026-11-17",
+        "election_on": "2025-05-11",
+        "scope_note": "Names from the Parties or coalitions winning seats table in the IPU Parline election edition 2025-05-11. Coalition/list labels retained as a single source label; generic independent/other categories excluded. Inter-parliamentary compilation, not a complete national legal party register or a claim of current activity or caucus membership. No vote totals, seats, officeholders or contact data imported.",
+        "snapshot_sha256": "23f491afbc02118d7f3295ba111a4dfa1a947ca765395fd161ff4660bbcad33b"
+      },
+      "records": [
+        {
+          "name": "Socialist Party of Albania (PS)",
+          "short_name": null
+        },
+        {
+          "name": "Democratic Party - Alliance for a Greater Albania (PD-ASHM)",
+          "short_name": null
+        },
+        {
+          "name": "Social Democratic Party of Albania (PSD)",
+          "short_name": null
+        },
+        {
+          "name": "Opportunity Party (MUNDESIA)",
+          "short_name": null
+        },
+        {
+          "name": "Together Movement (BASHKE)",
+          "short_name": null
+        },
+        {
+          "name": "Albania Becomes Initiative (NISMA-SHB)",
+          "short_name": null
+        }
+      ]
+    },
+    {
+      "country": "AO",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/AO/AO-LC01/election/AO-LC01-E20220824/",
+        "accessed_on": "2026-11-17",
+        "election_on": "2022-08-24",
+        "scope_note": "Names from the Parties or coalitions winning seats table in the IPU Parline election edition 2022-08-24. Coalition/list labels retained as a single source label; generic independent/other categories excluded. Inter-parliamentary compilation, not a complete national legal party register or a claim of current activity or caucus membership. No vote totals, seats, officeholders or contact data imported.",
+        "snapshot_sha256": "7d50b7e9afbf2a0d3c7965f28a107bd84585ba13267e2b4d7586d9d8d93df9b0"
+      },
+      "records": [
+        {
+          "name": "Popular Movement for the Liberation of Angola (MPLA)",
+          "short_name": null
+        },
+        {
+          "name": "National Union for the Total Independence of Angola (UNITA)",
+          "short_name": null
+        },
+        {
+          "name": "Social Renewal Party (PRS)",
+          "short_name": null
+        },
+        {
+          "name": "Angolan National Liberation Front (FNLA)",
+          "short_name": null
+        },
+        {
+          "name": "Humanist Party of Angola (PHA)",
+          "short_name": null
+        }
+      ]
+    },
+    {
+      "country": "AR",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/AR/AR-LC01/election/AR-LC01-E20251026/",
+        "accessed_on": "2026-11-17",
+        "election_on": "2025-10-26",
+        "scope_note": "Names from the Parties or coalitions winning seats table in the IPU Parline election edition 2025-10-26. Coalition/list labels retained as a single source label; generic independent/other categories excluded. Inter-parliamentary compilation, not a complete national legal party register or a claim of current activity or caucus membership. No vote totals, seats, officeholders or contact data imported.",
+        "snapshot_sha256": "b2bd2ab238efb1b2b4ff1d01e19744635a7a215d1d10d6666c3b021981d3abed"
+      },
+      "records": [
+        {
+          "name": "Freedom Advances (LLA)",
+          "short_name": null
+        },
+        {
+          "name": "Homeland Force Coalition",
+          "short_name": null
+        },
+        {
+          "name": "United Provinces Coalition",
+          "short_name": null
+        },
+        {
+          "name": "Workers’ Left Front - Unity",
+          "short_name": null
+        },
+        {
+          "name": "Federal Innovation Coalition",
+          "short_name": null
+        },
+        {
+          "name": "Let’s defend Córdoba",
+          "short_name": null
+        },
+        {
+          "name": "For San Juan",
+          "short_name": null
+        }
+      ]
+    },
+    {
+      "country": "AZ",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/AZ/AZ-LC01/election/AZ-LC01-E20240901/",
+        "accessed_on": "2026-11-17",
+        "election_on": "2024-09-01",
+        "scope_note": "Names from the Parties or coalitions winning seats table in the IPU Parline election edition 2024-09-01. Coalition/list labels retained as a single source label; generic independent/other categories excluded. Inter-parliamentary compilation, not a complete national legal party register or a claim of current activity or caucus membership. No vote totals, seats, officeholders or contact data imported.",
+        "snapshot_sha256": "290d3b1fd3757ce5fcd73d3a132a7f94d5372f991b133571ae61012f5752287a"
+      },
+      "records": [
+        {
+          "name": "New Azerbaidjan Party (YAP)",
+          "short_name": null
+        },
+        {
+          "name": "Civic Solidarity Party (VHP)",
+          "short_name": null
+        },
+        {
+          "name": "Justice, Law and Democracy Party",
+          "short_name": null
+        },
+        {
+          "name": "Great Azerbaijan Party",
+          "short_name": null
+        },
+        {
+          "name": "Democratic Reform Party",
+          "short_name": null
+        },
+        {
+          "name": "Great Creation Party (BQP)",
+          "short_name": null
+        },
+        {
+          "name": "Republican Alternative Party",
+          "short_name": null
+        },
+        {
+          "name": "Motherland Party (AVP)",
+          "short_name": null
+        },
+        {
+          "name": "Azerbaijan National Independence Party",
+          "short_name": null
+        },
+        {
+          "name": "National Front Party",
+          "short_name": null
+        },
+        {
+          "name": "Azerbaijan Democratic Enlightenment Party",
+          "short_name": null
+        }
+      ]
+    },
+    {
+      "country": "BO",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/BO/BO-LC01/election/BO-LC01-E20250817/",
+        "accessed_on": "2026-11-17",
+        "election_on": "2025-08-17",
+        "scope_note": "Names from the Parties or coalitions winning seats table in the IPU Parline election edition 2025-08-17. Coalition/list labels retained as a single source label; generic independent/other categories excluded. Inter-parliamentary compilation, not a complete national legal party register or a claim of current activity or caucus membership. No vote totals, seats, officeholders or contact data imported. The named indigenous council entry is an electoral label, not recast as a legal political party.",
+        "snapshot_sha256": "5f8ab402e9589648dc595ecbe0cd1a4e6659f5de1f74c3be4dcfca2c971906a0"
+      },
+      "records": [
+        {
+          "name": "Christian Democratic Party (PDC)",
+          "short_name": null
+        },
+        {
+          "name": "LIBRE",
+          "short_name": null
+        },
+        {
+          "name": "Unity",
+          "short_name": null
+        },
+        {
+          "name": "Popular Alliance",
+          "short_name": null
+        },
+        {
+          "name": "Autonomy for Bolivia – Súmate (APB-Súmate)",
+          "short_name": null
+        },
+        {
+          "name": "Movement for Socialism (MAS-IPSP)",
+          "short_name": null
+        },
+        {
+          "name": "Yuqui Bia Recuate Indigenous Council (BIA-YUQUI)",
+          "short_name": null
+        }
+      ]
+    },
+    {
+      "country": "BY",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/BY/BY-LC01/election/BY-LC01-E20240225/",
+        "accessed_on": "2026-11-17",
+        "election_on": "2024-02-25",
+        "scope_note": "Names from the Parties or coalitions winning seats table in the IPU Parline election edition 2024-02-25. Coalition/list labels retained as a single source label; generic independent/other categories excluded. Inter-parliamentary compilation, not a complete national legal party register or a claim of current activity or caucus membership. No vote totals, seats, officeholders or contact data imported.",
+        "snapshot_sha256": "6dca44ad62be037ed08a6e70308c1081e0f4cdc68326d4bbfee6a2cfdc5807d0"
+      },
+      "records": [
+        {
+          "name": "Belaya Rus party",
+          "short_name": null
+        },
+        {
+          "name": "Republican Party of Labour and Justice",
+          "short_name": null
+        },
+        {
+          "name": "Communist Party of Belarus",
+          "short_name": null
+        },
+        {
+          "name": "Liberal Democratic Party of Belarus",
+          "short_name": null
+        }
+      ]
+    },
+    {
+      "country": "DZ",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/DZ/DZ-LC01/election/DZ-LC01-E20260702/",
+        "accessed_on": "2026-11-17",
+        "election_on": "2026-07-02",
+        "scope_note": "Names from the Parties or coalitions winning seats table in the IPU Parline election edition 2026-07-02. Coalition/list labels retained as a single source label; generic independent/other categories excluded. Inter-parliamentary compilation, not a complete national legal party register or a claim of current activity or caucus membership. No vote totals, seats, officeholders or contact data imported. Punctuation and unmatched quotation marks in the published source label are preserved; no corrected identity is invented.",
+        "snapshot_sha256": "46ed4f1e61d0b6199d45e59b972918a2ad786ca3169b3b23fee1b91eca96affd"
+      },
+      "records": [
+        {
+          "name": "National Liberation Front (FLN)",
+          "short_name": null
+        },
+        {
+          "name": "National Democratic Rally (RND)",
+          "short_name": null
+        },
+        {
+          "name": "El-Moustakbel Front (Future\", FM)",
+          "short_name": null
+        },
+        {
+          "name": "Movement of Society for Peace (MSP)",
+          "short_name": null
+        },
+        {
+          "name": "El Binaa Movement",
+          "short_name": null
+        },
+        {
+          "name": "Sawt Echaab party (Voice of the People)",
+          "short_name": null
+        },
+        {
+          "name": "Socialist Forces Front (FFS)",
+          "short_name": null
+        }
+      ]
+    },
+    {
+      "country": "GE",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/GE/GE-LC01/election/GE-LC01-E20241026/",
+        "accessed_on": "2026-11-17",
+        "election_on": "2024-10-26",
+        "scope_note": "Names from the Parties or coalitions winning seats table in the IPU Parline election edition 2024-10-26. Coalition/list labels retained as a single source label; generic independent/other categories excluded. Inter-parliamentary compilation, not a complete national legal party register or a claim of current activity or caucus membership. No vote totals, seats, officeholders or contact data imported.",
+        "snapshot_sha256": "88057e9916a90c3f8f81dba6aca688a7bd053113bbb681f9288f82da58f37c53"
+      },
+      "records": [
+        {
+          "name": "Georgian Dream",
+          "short_name": null
+        },
+        {
+          "name": "Coalition for Changes",
+          "short_name": null
+        },
+        {
+          "name": "Unity - National Movement",
+          "short_name": null
+        },
+        {
+          "name": "Strong Georgia – Lelo, For people, For Liberty!",
+          "short_name": null
+        },
+        {
+          "name": "For Georgia",
+          "short_name": null
+        }
+      ]
+    },
+    {
+      "country": "GM",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/GM/GM-LC01/election/GM-LC01-E20220409/",
+        "accessed_on": "2026-11-17",
+        "election_on": "2022-04-09",
+        "scope_note": "Names from the Parties or coalitions winning seats table in the IPU Parline election edition 2022-04-09. Coalition/list labels retained as a single source label; generic independent/other categories excluded. Inter-parliamentary compilation, not a complete national legal party register or a claim of current activity or caucus membership. No vote totals, seats, officeholders or contact data imported.",
+        "snapshot_sha256": "e5bc114e5f8443f6dbc5418087525d6310a18cbcb28c56f4574a350d9d936e5c"
+      },
+      "records": [
+        {
+          "name": "National People's Party (NPP)",
+          "short_name": null
+        },
+        {
+          "name": "United Democratic Party (UDP)",
+          "short_name": null
+        },
+        {
+          "name": "National Reconciliation Party (NRP)",
+          "short_name": null
+        },
+        {
+          "name": "Alliance for Patriotic Re-Orientation and Construction (APRC)",
+          "short_name": null
+        },
+        {
+          "name": "People's Democratic Organisation for Independence and Socialism (PDOIS)",
+          "short_name": null
+        }
+      ]
+    },
+    {
+      "country": "GT",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/GT/GT-LC01/election/GT-LC01-E20230625/",
+        "accessed_on": "2026-11-17",
+        "election_on": "2023-06-25",
+        "scope_note": "Names from the Parties or coalitions winning seats table in the IPU Parline election edition 2023-06-25. Coalition/list labels retained as a single source label; generic independent/other categories excluded. Inter-parliamentary compilation, not a complete national legal party register or a claim of current activity or caucus membership. No vote totals, seats, officeholders or contact data imported.",
+        "snapshot_sha256": "fa2c522e1770c211f9bdd31282993d14f0c2b6523f040cb8f48d19ea58fe925f"
+      },
+      "records": [
+        {
+          "name": "Let’s Go for a Different Guatemala (Vamos)",
+          "short_name": null
+        },
+        {
+          "name": "National Unity of Hope Party (UNE)",
+          "short_name": null
+        },
+        {
+          "name": "Seed Movement (Semilla)",
+          "short_name": null
+        },
+        {
+          "name": "Cabal",
+          "short_name": null
+        },
+        {
+          "name": "Vision with Values (VIVA)",
+          "short_name": null
+        },
+        {
+          "name": "Coalition between the Unionist Party and Valor",
+          "short_name": null
+        },
+        {
+          "name": "All together for Guatemala (TODOS)",
+          "short_name": null
+        },
+        {
+          "name": "VALOR",
+          "short_name": null
+        },
+        {
+          "name": "National Welfare (BIEN)",
+          "short_name": null
+        },
+        {
+          "name": "Will, Opportunity and Solidarity (Vos)",
+          "short_name": null
+        },
+        {
+          "name": "Commitment, Renewal and Order (CREO)",
+          "short_name": null
+        },
+        {
+          "name": "We (Nosotros)",
+          "short_name": null
+        },
+        {
+          "name": "Victory (Victoria)",
+          "short_name": null
+        },
+        {
+          "name": "Blue Party",
+          "short_name": null
+        },
+        {
+          "name": "Elephant Community",
+          "short_name": null
+        },
+        {
+          "name": "Change",
+          "short_name": null
+        },
+        {
+          "name": "Coalition between Winaq and the URNG (National Revolutionary Unity of Guatemala)",
+          "short_name": null
+        }
+      ]
+    },
+    {
+      "country": "HN",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/HN/HN-LC01/election/HN-LC01-E20251130/",
+        "accessed_on": "2026-11-17",
+        "election_on": "2025-11-30",
+        "scope_note": "Names from the Parties or coalitions winning seats table in the IPU Parline election edition 2025-11-30. Coalition/list labels retained as a single source label; generic independent/other categories excluded. Inter-parliamentary compilation, not a complete national legal party register or a claim of current activity or caucus membership. No vote totals, seats, officeholders or contact data imported.",
+        "snapshot_sha256": "b0351837605ebc927bb33b22f8346b8e2cff5de131372f5444e760ed8d173a60"
+      },
+      "records": [
+        {
+          "name": "National Party (PN)",
+          "short_name": null
+        },
+        {
+          "name": "Liberal Party (PL)",
+          "short_name": null
+        },
+        {
+          "name": "Liberty and Refoundation Party (LIBRE)",
+          "short_name": null
+        },
+        {
+          "name": "Innovation and Unity Party (PINU)",
+          "short_name": null
+        },
+        {
+          "name": "Christian Democratic Party of Honduras (DC)",
+          "short_name": null
+        }
+      ]
+    },
+    {
+      "country": "IL",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/IL/IL-LC01/election/IL-LC01-E20221101/",
+        "accessed_on": "2026-11-17",
+        "election_on": "2022-11-01",
+        "scope_note": "Names from the Parties or coalitions winning seats table in the IPU Parline election edition 2022-11-01. Coalition/list labels retained as a single source label; generic independent/other categories excluded. Inter-parliamentary compilation, not a complete national legal party register or a claim of current activity or caucus membership. No vote totals, seats, officeholders or contact data imported.",
+        "snapshot_sha256": "d98cdce071c560f5598ef7f45c506a75aab0acc4daee25bd2ea92dfe5bc51ed3"
+      },
+      "records": [
+        {
+          "name": "Likud",
+          "short_name": null
+        },
+        {
+          "name": "Yesh Atid",
+          "short_name": null
+        },
+        {
+          "name": "Religious Zionism",
+          "short_name": null
+        },
+        {
+          "name": "National Unity",
+          "short_name": null
+        },
+        {
+          "name": "Shas",
+          "short_name": null
+        },
+        {
+          "name": "United Torah Judaism (Yahadut Hatorah)",
+          "short_name": null
+        },
+        {
+          "name": "Yisrael Beiteinu",
+          "short_name": null
+        },
+        {
+          "name": "United Arab List",
+          "short_name": null
+        },
+        {
+          "name": "Hadash-Ta'al",
+          "short_name": null
+        },
+        {
+          "name": "Labour Party",
+          "short_name": null
+        }
+      ]
+    },
+    {
+      "country": "KH",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/KH/KH-LC01/election/KH-LC01-E20230723/",
+        "accessed_on": "2026-11-17",
+        "election_on": "2023-07-23",
+        "scope_note": "Names from the Parties or coalitions winning seats table in the IPU Parline election edition 2023-07-23. Coalition/list labels retained as a single source label; generic independent/other categories excluded. Inter-parliamentary compilation, not a complete national legal party register or a claim of current activity or caucus membership. No vote totals, seats, officeholders or contact data imported.",
+        "snapshot_sha256": "dda08a0d239a5e5d9c4a03eabb6fb3ec8d4e7683b8878fb8e132af88c7bbf9dc"
+      },
+      "records": [
+        {
+          "name": "Cambodian People's Party (CPP)",
+          "short_name": null
+        },
+        {
+          "name": "United National Front for an Independent, Neutral, Peaceful and Co-operative Cambodia (FUNCINPEC)",
+          "short_name": null
+        }
+      ]
+    },
+    {
+      "country": "KR",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/KR/KR-LC01/election/KR-LC01-E20240410/",
+        "accessed_on": "2026-11-17",
+        "election_on": "2024-04-10",
+        "scope_note": "Names from the Parties or coalitions winning seats table in the IPU Parline election edition 2024-04-10. Coalition/list labels retained as a single source label; generic independent/other categories excluded. Inter-parliamentary compilation, not a complete national legal party register or a claim of current activity or caucus membership. No vote totals, seats, officeholders or contact data imported.",
+        "snapshot_sha256": "80e25eb1d0e86caab0c1fc2b2eff8406083744738c6d3a92e7ed395163238da7"
+      },
+      "records": [
+        {
+          "name": "Democratic Party of Korea",
+          "short_name": null
+        },
+        {
+          "name": "People Power Party",
+          "short_name": null
+        },
+        {
+          "name": "People Future Party",
+          "short_name": null
+        },
+        {
+          "name": "Democratic Alliance",
+          "short_name": null
+        },
+        {
+          "name": "Rebuilding Korea Party",
+          "short_name": null
+        },
+        {
+          "name": "New Reform Party",
+          "short_name": null
+        },
+        {
+          "name": "New Future Party",
+          "short_name": null
+        },
+        {
+          "name": "Progressive Party",
+          "short_name": null
+        }
+      ]
+    },
+    {
+      "country": "KZ",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/KZ/KZ-LC01/election/KZ-LC01-E20230319/",
+        "accessed_on": "2026-11-17",
+        "election_on": "2023-03-19",
+        "scope_note": "Names from the Parties or coalitions winning seats table in the IPU Parline election edition 2023-03-19. Coalition/list labels retained as a single source label; generic independent/other categories excluded. Inter-parliamentary compilation, not a complete national legal party register or a claim of current activity or caucus membership. No vote totals, seats, officeholders or contact data imported.",
+        "snapshot_sha256": "ba717e2e8bea92ff00d9e81b11fdca03ae2649b2449837de179ab5ceefb134d6"
+      },
+      "records": [
+        {
+          "name": "Amanat party",
+          "short_name": null
+        },
+        {
+          "name": "Auyl party",
+          "short_name": null
+        },
+        {
+          "name": "Ak Zhol Democratic Party of Kazakhstan",
+          "short_name": null
+        },
+        {
+          "name": "Respublica",
+          "short_name": null
+        },
+        {
+          "name": "People's Party of Kazakhstan",
+          "short_name": null
+        },
+        {
+          "name": "National Social Democratic Party",
+          "short_name": null
+        }
+      ]
+    },
+    {
+      "country": "LB",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/LB/LB-LC01/election/LB-LC01-E20220515/",
+        "accessed_on": "2026-11-17",
+        "election_on": "2022-05-15",
+        "scope_note": "Names from the Parties or coalitions winning seats table in the IPU Parline election edition 2022-05-15. Coalition/list labels retained as a single source label; generic independent/other categories excluded. Inter-parliamentary compilation, not a complete national legal party register or a claim of current activity or caucus membership. No vote totals, seats, officeholders or contact data imported. The specifically named Independent National Bloc is retained as a named bloc; generic Independent Deputies/Independents are excluded.",
+        "snapshot_sha256": "521d9b4b088f4faeb9343b086ac2c24f024600e895b327753ebd1069737d3b91"
+      },
+      "records": [
+        {
+          "name": "Strong Republic",
+          "short_name": null
+        },
+        {
+          "name": "Strong Lebanon",
+          "short_name": null
+        },
+        {
+          "name": "Development and Liberation",
+          "short_name": null
+        },
+        {
+          "name": "Loyalty to the Resistance",
+          "short_name": null
+        },
+        {
+          "name": "Democratic Gathering",
+          "short_name": null
+        },
+        {
+          "name": "Northern Parliamentary Meeting",
+          "short_name": null
+        },
+        {
+          "name": "Kataeb Representatives",
+          "short_name": null
+        },
+        {
+          "name": "Armenian Bloc",
+          "short_name": null
+        },
+        {
+          "name": "North of Confrontation",
+          "short_name": null
+        },
+        {
+          "name": "Projects Association bloc",
+          "short_name": null
+        },
+        {
+          "name": "Homeland of Man project bloc",
+          "short_name": null
+        },
+        {
+          "name": "Islamic Group",
+          "short_name": null
+        },
+        {
+          "name": "Independent National Bloc",
+          "short_name": null
+        }
+      ]
+    },
+    {
+      "country": "MA",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/MA/MA-LC01/election/MA-LC01-E20260923/",
+        "accessed_on": "2026-11-17",
+        "election_on": "2026-09-23",
+        "scope_note": "Names from the Parties or coalitions winning seats table in the IPU Parline election edition 2026-09-23. Coalition/list labels retained as a single source label; generic independent/other categories excluded. Inter-parliamentary compilation, not a complete national legal party register or a claim of current activity or caucus membership. No vote totals, seats, officeholders or contact data imported.",
+        "snapshot_sha256": "db75ac98ba741793c625c2a473f8d11223a8c7e19d6582c9f63beb37683671e5"
+      },
+      "records": [
+        {
+          "name": "Authenticity and Modernity Party (PAM)",
+          "short_name": null
+        },
+        {
+          "name": "National Rally of Independents (RNI)",
+          "short_name": null
+        },
+        {
+          "name": "Istiqlal Party (PI)",
+          "short_name": null
+        },
+        {
+          "name": "Justice and Development Party (PJD)",
+          "short_name": null
+        },
+        {
+          "name": "Popular Movement (MP)",
+          "short_name": null
+        },
+        {
+          "name": "Socialist Union of Popular Forces (USFP)",
+          "short_name": null
+        },
+        {
+          "name": "Progress and Socialism Party (PPS)",
+          "short_name": null
+        },
+        {
+          "name": "Constitutional Union (UC)",
+          "short_name": null
+        }
+      ]
+    },
+    {
+      "country": "MD",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/MD/MD-LC01/election/MD-LC01-E20250928/",
+        "accessed_on": "2026-11-17",
+        "election_on": "2025-09-28",
+        "scope_note": "Names from the Parties or coalitions winning seats table in the IPU Parline election edition 2025-09-28. Coalition/list labels retained as a single source label; generic independent/other categories excluded. Inter-parliamentary compilation, not a complete national legal party register or a claim of current activity or caucus membership. No vote totals, seats, officeholders or contact data imported.",
+        "snapshot_sha256": "dfd3d77635be3fceb66eb8462f7b3b73912ea1ed70fdfc62f07f5090dadd3817"
+      },
+      "records": [
+        {
+          "name": "Action and Solidarity Party (PAS)",
+          "short_name": null
+        },
+        {
+          "name": "Electoral Bloc “Patriotic of Socialists, Communists, Heart and Future of Moldova”",
+          "short_name": null
+        },
+        {
+          "name": "Alternative Bloc",
+          "short_name": null
+        },
+        {
+          "name": "Our Party",
+          "short_name": null
+        },
+        {
+          "name": "Democracy at Home Party",
+          "short_name": null
+        }
+      ]
+    },
+    {
+      "country": "ME",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/ME/ME-LC01/election/ME-LC01-E20230611/",
+        "accessed_on": "2026-11-17",
+        "election_on": "2023-06-11",
+        "scope_note": "Names from the Parties or coalitions winning seats table in the IPU Parline election edition 2023-06-11. Coalition/list labels retained as a single source label; generic independent/other categories excluded. Inter-parliamentary compilation, not a complete national legal party register or a claim of current activity or caucus membership. No vote totals, seats, officeholders or contact data imported. Punctuation and unmatched quotation marks in the published source label are preserved; no corrected identity is invented.",
+        "snapshot_sha256": "f30beebb760cd82d67470fed8700c16310af12833ecc87d2a89c3bab3b881e30"
+      },
+      "records": [
+        {
+          "name": "Europe now! (Evropa sad)",
+          "short_name": null
+        },
+        {
+          "name": "Together! For the future that belongs to you (DPS – SD – DUA – LP - UDSh)",
+          "short_name": null
+        },
+        {
+          "name": "For the future of Montenegro (New Serb Democracy; Democratic People’s Party of Montenegro, Labour Party)",
+          "short_name": null
+        },
+        {
+          "name": "Bravery counts! (HRABRO se broji!)",
+          "short_name": null
+        },
+        {
+          "name": "It’s clear! (Jasno je!) – Bosniak Party",
+          "short_name": null
+        },
+        {
+          "name": "Socialist People’s Party of Montenegro (SNP) – DEMOS",
+          "short_name": null
+        },
+        {
+          "name": "Albanian Forum - Besa for European development\"",
+          "short_name": null
+        },
+        {
+          "name": "Albanian Alliance",
+          "short_name": null
+        },
+        {
+          "name": "Croatian Civic Initiative (HGI) – On the right side of the world",
+          "short_name": null
+        }
+      ]
+    },
+    {
+      "country": "MG",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/MG/MG-LC01/election/MG-LC01-E20240529/",
+        "accessed_on": "2026-11-17",
+        "election_on": "2024-05-29",
+        "scope_note": "Names from the Parties or coalitions winning seats table in the IPU Parline election edition 2024-05-29. Coalition/list labels retained as a single source label; generic independent/other categories excluded. Inter-parliamentary compilation, not a complete national legal party register or a claim of current activity or caucus membership. No vote totals, seats, officeholders or contact data imported.",
+        "snapshot_sha256": "9dfd9d9c5ff57b3de603540832c2ab9c457cb0df299f69bd847072d05ed9a53a"
+      },
+      "records": [
+        {
+          "name": "Isika Rehetra Miaraka Amin’i Andry Rajoelina (IRMAR)",
+          "short_name": null
+        },
+        {
+          "name": "Firaisankina",
+          "short_name": null
+        },
+        {
+          "name": "Fivoi",
+          "short_name": null
+        },
+        {
+          "name": "Kolektifa",
+          "short_name": null
+        },
+        {
+          "name": "GJMP",
+          "short_name": null
+        },
+        {
+          "name": "Green Party",
+          "short_name": null
+        }
+      ]
+    },
+    {
+      "country": "MK",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/MK/MK-LC01/election/MK-LC01-E20240508/",
+        "accessed_on": "2026-11-17",
+        "election_on": "2024-05-08",
+        "scope_note": "Names from the Parties or coalitions winning seats table in the IPU Parline election edition 2024-05-08. Coalition/list labels retained as a single source label; generic independent/other categories excluded. Inter-parliamentary compilation, not a complete national legal party register or a claim of current activity or caucus membership. No vote totals, seats, officeholders or contact data imported.",
+        "snapshot_sha256": "fe2e0177aa34649e5dbfc4af73122d63d7a1a06b359dd3bdecfa17caa6cb7531"
+      },
+      "records": [
+        {
+          "name": "Coalition \"Your Macedonia\" (led by VMRO-DPMNE)",
+          "short_name": null
+        },
+        {
+          "name": "Coalition \"European Front\" (led by the Democratic Union for Integration – DUI)",
+          "short_name": null
+        },
+        {
+          "name": "Coalition \"For a European Future\" (led by the Social Democratic Union of Macedonia – SDSM)",
+          "short_name": null
+        },
+        {
+          "name": "Coalition VLEN",
+          "short_name": null
+        },
+        {
+          "name": "ZNAM (Movement \"I know\": For our Macedonia)",
+          "short_name": null
+        },
+        {
+          "name": "The Left (Levica)",
+          "short_name": null
+        }
+      ]
+    },
+    {
+      "country": "MW",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/MW/MW-LC01/election/MW-LC01-E20250916/",
+        "accessed_on": "2026-11-17",
+        "election_on": "2025-09-16",
+        "scope_note": "Names from the Parties or coalitions winning seats table in the IPU Parline election edition 2025-09-16. Coalition/list labels retained as a single source label; generic independent/other categories excluded. Inter-parliamentary compilation, not a complete national legal party register or a claim of current activity or caucus membership. No vote totals, seats, officeholders or contact data imported.",
+        "snapshot_sha256": "ad8cc807d9886c0b0338c5db698d933d900db6eef862ae424bdaded1a7b3f4b3"
+      },
+      "records": [
+        {
+          "name": "Democratic Progressive Party (DPP)",
+          "short_name": null
+        },
+        {
+          "name": "Malawi Congress Party (MCP)",
+          "short_name": null
+        },
+        {
+          "name": "United Transformation Movement (UTM)",
+          "short_name": null
+        },
+        {
+          "name": "United Democratic Front (UDF)",
+          "short_name": null
+        },
+        {
+          "name": "Alliance for Democracy (AFORD)",
+          "short_name": null
+        },
+        {
+          "name": "People's Party (PP)",
+          "short_name": null
+        },
+        {
+          "name": "Freedom's Party (FP)",
+          "short_name": null
+        },
+        {
+          "name": "National Development Party (NDP)",
+          "short_name": null
+        },
+        {
+          "name": "People's Development Party (PDP)",
+          "short_name": null
+        }
+      ]
+    },
+    {
+      "country": "MY",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/MY/MY-LC01/election/MY-LC01-E20221119/",
+        "accessed_on": "2026-11-17",
+        "election_on": "2022-11-19",
+        "scope_note": "Names from the Parties or coalitions winning seats table in the IPU Parline election edition 2022-11-19. Coalition/list labels retained as a single source label; generic independent/other categories excluded. Inter-parliamentary compilation, not a complete national legal party register or a claim of current activity or caucus membership. No vote totals, seats, officeholders or contact data imported.",
+        "snapshot_sha256": "34a8168989ee4d1bc2e642e6d2b736566839a604cf709ed11886bbb725ff335d"
+      },
+      "records": [
+        {
+          "name": "Pakatan Harapan (PH)",
+          "short_name": null
+        },
+        {
+          "name": "National Alliance (PN)",
+          "short_name": null
+        },
+        {
+          "name": "National Front (BN)",
+          "short_name": null
+        },
+        {
+          "name": "Sarawak Parties Alliance (GPS)",
+          "short_name": null
+        },
+        {
+          "name": "Pan-Malaysian Islamic Party (PAS)",
+          "short_name": null
+        },
+        {
+          "name": "Gabungan Rakyat Sabah (GRS)",
+          "short_name": null
+        },
+        {
+          "name": "Democratic Action Party (DAP)",
+          "short_name": null
+        },
+        {
+          "name": "Heritage Party (WARISAN)",
+          "short_name": null
+        },
+        {
+          "name": "Parti Bangsa Malaysia (PBM)",
+          "short_name": null
+        },
+        {
+          "name": "Kesejahteraan Demokratik Masyarakat (KDM)",
+          "short_name": null
+        },
+        {
+          "name": "Malaysian United Democratic Alliance (MUDA)",
+          "short_name": null
+        }
+      ]
+    },
+    {
+      "country": "PA",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/PA/PA-LC01/election/PA-LC01-E20240505/",
+        "accessed_on": "2026-11-17",
+        "election_on": "2024-05-05",
+        "scope_note": "Names from the Parties or coalitions winning seats table in the IPU Parline election edition 2024-05-05. Coalition/list labels retained as a single source label; generic independent/other categories excluded. Inter-parliamentary compilation, not a complete national legal party register or a claim of current activity or caucus membership. No vote totals, seats, officeholders or contact data imported.",
+        "snapshot_sha256": "98a67fd830e583ced3f29ee0521f7439db10c7d98fff94d5a55bf4d83f61a320"
+      },
+      "records": [
+        {
+          "name": "Realizing Goals (RM)",
+          "short_name": null
+        },
+        {
+          "name": "Democratic Revolutionary Party (PRD)",
+          "short_name": null
+        },
+        {
+          "name": "Democratic Change (CD)",
+          "short_name": null
+        },
+        {
+          "name": "Panamenista Party",
+          "short_name": null
+        },
+        {
+          "name": "Another Way Movement (MOCA)",
+          "short_name": null
+        },
+        {
+          "name": "Alliance Party",
+          "short_name": null
+        },
+        {
+          "name": "People's Party (PP)",
+          "short_name": null
+        },
+        {
+          "name": "Nationalist Republican Liberal Movement (MOLIRENA)",
+          "short_name": null
+        }
+      ]
+    },
+    {
+      "country": "PE",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/PE/PE-LC01/election/PE-LC01-E20260412/",
+        "accessed_on": "2026-11-17",
+        "election_on": "2026-04-12",
+        "scope_note": "Names from the Parties or coalitions winning seats table in the IPU Parline election edition 2026-04-12. Coalition/list labels retained as a single source label; generic independent/other categories excluded. Inter-parliamentary compilation, not a complete national legal party register or a claim of current activity or caucus membership. No vote totals, seats, officeholders or contact data imported.",
+        "snapshot_sha256": "863e1964855a0a2b2a17eea19529bdcf31b49f5a09f2ac8fad509d114853029f"
+      },
+      "records": [
+        {
+          "name": "Popular Force (FP)",
+          "short_name": null
+        },
+        {
+          "name": "Together for Peru (JP)",
+          "short_name": null
+        },
+        {
+          "name": "Party of Good Government",
+          "short_name": null
+        },
+        {
+          "name": "Popular Renewal (RP)",
+          "short_name": null
+        },
+        {
+          "name": "Civic Party OBRAS",
+          "short_name": null
+        },
+        {
+          "name": "Now Nation",
+          "short_name": null
+        }
+      ]
+    },
+    {
+      "country": "PH",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/PH/PH-LC01/election/PH-LC01-E20250512/",
+        "accessed_on": "2026-11-17",
+        "election_on": "2025-05-12",
+        "scope_note": "Names from the Parties or coalitions winning seats table in the IPU Parline election edition 2025-05-12. Coalition/list labels retained as a single source label; generic independent/other categories excluded. Inter-parliamentary compilation, not a complete national legal party register or a claim of current activity or caucus membership. No vote totals, seats, officeholders or contact data imported.",
+        "snapshot_sha256": "f8f4a1309ccc42e3436a428f337c87bc42ae65a2595d71d64031a744119e6cfa"
+      },
+      "records": [
+        {
+          "name": "Lakas- CMD party",
+          "short_name": null
+        },
+        {
+          "name": "National Unity Party (NUP)",
+          "short_name": null
+        },
+        {
+          "name": "Nationalist People's Coalition (NPC)",
+          "short_name": null
+        },
+        {
+          "name": "Partido Federal ng Pilipinas (PFP)",
+          "short_name": null
+        },
+        {
+          "name": "Nacionalista Party (NP)",
+          "short_name": null
+        }
+      ]
+    },
+    {
+      "country": "SI",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/SI/SI-LC01/election/SI-LC01-E20260322/",
+        "accessed_on": "2026-11-17",
+        "election_on": "2026-03-22",
+        "scope_note": "Names from the Parties or coalitions winning seats table in the IPU Parline election edition 2026-03-22. Coalition/list labels retained as a single source label; generic independent/other categories excluded. Inter-parliamentary compilation, not a complete national legal party register or a claim of current activity or caucus membership. No vote totals, seats, officeholders or contact data imported.",
+        "snapshot_sha256": "8f040c2635830447add57e3d129f5805f073a231f3b75794bbe442ca68b68937"
+      },
+      "records": [
+        {
+          "name": "Freedom Movement (SVOBODA)",
+          "short_name": null
+        },
+        {
+          "name": "Slovenian Democratic Party (SDS)",
+          "short_name": null
+        },
+        {
+          "name": "NSi, SLS, FOKUS",
+          "short_name": null
+        },
+        {
+          "name": "Social Democrats (SD)",
+          "short_name": null
+        },
+        {
+          "name": "Democrats",
+          "short_name": null
+        },
+        {
+          "name": "Left- Vesna",
+          "short_name": null
+        },
+        {
+          "name": "Resni.ca",
+          "short_name": null
+        }
+      ]
+    },
+    {
+      "country": "SL",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/SL/SL-LC01/election/SL-LC01-E20230624/",
+        "accessed_on": "2026-11-17",
+        "election_on": "2023-06-24",
+        "scope_note": "Names from the Parties or coalitions winning seats table in the IPU Parline election edition 2023-06-24. Coalition/list labels retained as a single source label; generic independent/other categories excluded. Inter-parliamentary compilation, not a complete national legal party register or a claim of current activity or caucus membership. No vote totals, seats, officeholders or contact data imported.",
+        "snapshot_sha256": "020e39b79a8a7cceac4166bbb7e9656e223acc24d8664a7926d0a1c6bd858524"
+      },
+      "records": [
+        {
+          "name": "Sierra Leone People's Party (SLPP)",
+          "short_name": null
+        },
+        {
+          "name": "All People's Congress (APC)",
+          "short_name": null
+        }
+      ]
+    },
+    {
+      "country": "SM",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/SM/SM-LC01/election/SM-LC01-E20240609/",
+        "accessed_on": "2026-11-17",
+        "election_on": "2024-06-09",
+        "scope_note": "Names from the Parties or coalitions winning seats table in the IPU Parline election edition 2024-06-09. Coalition/list labels retained as a single source label; generic independent/other categories excluded. Inter-parliamentary compilation, not a complete national legal party register or a claim of current activity or caucus membership. No vote totals, seats, officeholders or contact data imported.",
+        "snapshot_sha256": "d4f024ac591823dcf79d376437069257efee95a0cfcdd2d7828d221c9efca946"
+      },
+      "records": [
+        {
+          "name": "Christian Democratic Party of San Marino (PDCS)",
+          "short_name": null
+        },
+        {
+          "name": "Free (Libera) – Socialist Party (PS)",
+          "short_name": null
+        },
+        {
+          "name": "Future Republic (RF)",
+          "short_name": null
+        },
+        {
+          "name": "Party of Socialists and Democrats (PSD)",
+          "short_name": null
+        },
+        {
+          "name": "Tomorrow - Motus Liberi",
+          "short_name": null
+        },
+        {
+          "name": "Reformist Alliance (AR)",
+          "short_name": null
+        },
+        {
+          "name": "R.E.T.E. Citizens' Movement",
+          "short_name": null
+        }
+      ]
+    },
+    {
+      "country": "SN",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/SN/SN-LC01/election/SN-LC01-E20241117/",
+        "accessed_on": "2026-11-17",
+        "election_on": "2024-11-17",
+        "scope_note": "Names from the Parties or coalitions winning seats table in the IPU Parline election edition 2024-11-17. Coalition/list labels retained as a single source label; generic independent/other categories excluded. Inter-parliamentary compilation, not a complete national legal party register or a claim of current activity or caucus membership. No vote totals, seats, officeholders or contact data imported.",
+        "snapshot_sha256": "780cadeaf644311a351ee3f1b2a5d896aa9b21662f110d5d65c9b61f0905126e"
+      },
+      "records": [
+        {
+          "name": "Pastef Party",
+          "short_name": null
+        },
+        {
+          "name": "Coalition Takku Wallu Sénégal",
+          "short_name": null
+        },
+        {
+          "name": "Coalition Jamm ak Njarin",
+          "short_name": null
+        },
+        {
+          "name": "Coalition Samm Sa Kaddu",
+          "short_name": null
+        },
+        {
+          "name": "Coalition La Marche des Territoires/ Andu-Nawlé",
+          "short_name": null
+        },
+        {
+          "name": "Senegaal Kesé",
+          "short_name": null
+        },
+        {
+          "name": "Coalition pole alternatif 3ème voie kiraay ak natangue",
+          "short_name": null
+        },
+        {
+          "name": "Coalition And Ci Koolute Nguir Sénégal (AKS)",
+          "short_name": null
+        },
+        {
+          "name": "Coalition And Bessal Sénégal",
+          "short_name": null
+        },
+        {
+          "name": "Coalition FARLU",
+          "short_name": null
+        },
+        {
+          "name": "Coalition Sopi Sénégal",
+          "short_name": null
+        },
+        {
+          "name": "Entité indépendante Les Nationalistes/ Jël liñu Moom",
+          "short_name": null
+        }
+      ]
+    },
+    {
+      "country": "SR",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/SR/SR-LC01/election/SR-LC01-E20250525/",
+        "accessed_on": "2026-11-17",
+        "election_on": "2025-05-25",
+        "scope_note": "Names from the Parties or coalitions winning seats table in the IPU Parline election edition 2025-05-25. Coalition/list labels retained as a single source label; generic independent/other categories excluded. Inter-parliamentary compilation, not a complete national legal party register or a claim of current activity or caucus membership. No vote totals, seats, officeholders or contact data imported.",
+        "snapshot_sha256": "3c5f597d968b91f07d6135a903645530c54b8ccc39fc93bcf0f3525cf4e5d56d"
+      },
+      "records": [
+        {
+          "name": "National Democratic Party (NDP)",
+          "short_name": null
+        },
+        {
+          "name": "Progressive Reform Party (VHP)",
+          "short_name": null
+        },
+        {
+          "name": "National Party of Suriname (NPS)",
+          "short_name": null
+        },
+        {
+          "name": "General Liberation and Development Party (ABOP)",
+          "short_name": null
+        },
+        {
+          "name": "Pertjajah Luhur (PL)",
+          "short_name": null
+        },
+        {
+          "name": "Alternative 2020 (A20)",
+          "short_name": null
+        },
+        {
+          "name": "Brotherhood and Unity in Politics (BEP)",
+          "short_name": null
+        }
+      ]
+    },
+    {
+      "country": "SV",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/SV/SV-LC01/election/SV-LC01-E20240204/",
+        "accessed_on": "2026-11-17",
+        "election_on": "2024-02-04",
+        "scope_note": "Names from the Parties or coalitions winning seats table in the IPU Parline election edition 2024-02-04. Coalition/list labels retained as a single source label; generic independent/other categories excluded. Inter-parliamentary compilation, not a complete national legal party register or a claim of current activity or caucus membership. No vote totals, seats, officeholders or contact data imported.",
+        "snapshot_sha256": "2a5e4de97212c939599385d77a061432ab474ffabc37504bd43407b564ac12d5"
+      },
+      "records": [
+        {
+          "name": "New Ideas (N)",
+          "short_name": null
+        },
+        {
+          "name": "National Coalition Party (PCN)",
+          "short_name": null
+        },
+        {
+          "name": "National Republican Alliance (ARENA)",
+          "short_name": null
+        },
+        {
+          "name": "Christian Democratic Party (PDC)",
+          "short_name": null
+        },
+        {
+          "name": "Vamos",
+          "short_name": null
+        }
+      ]
+    },
+    {
+      "country": "TJ",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/TJ/TJ-LC01/election/TJ-LC01-E20250302/",
+        "accessed_on": "2026-11-17",
+        "election_on": "2025-03-02",
+        "scope_note": "Names from the Parties or coalitions winning seats table in the IPU Parline election edition 2025-03-02. Coalition/list labels retained as a single source label; generic independent/other categories excluded. Inter-parliamentary compilation, not a complete national legal party register or a claim of current activity or caucus membership. No vote totals, seats, officeholders or contact data imported.",
+        "snapshot_sha256": "6da3de846bdde968c782e47170c4072be5936934a63313a2b8b2206474f76323"
+      },
+      "records": [
+        {
+          "name": "People's Democratic Party of Tajikistan (PDPT)",
+          "short_name": null
+        },
+        {
+          "name": "Agrarian Party of Tajikistan (APT)",
+          "short_name": null
+        },
+        {
+          "name": "Party of Economic Reforms of Tajikistan (PERT)",
+          "short_name": null
+        },
+        {
+          "name": "Socialist Party of Tajikistan (SPT)",
+          "short_name": null
+        },
+        {
+          "name": "Democratic Party of Tajikistan (DPT)",
+          "short_name": null
+        }
+      ]
+    },
+    {
+      "country": "TL",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/TL/TL-LC01/election/TL-LC01-E20230521/",
+        "accessed_on": "2026-11-17",
+        "election_on": "2023-05-21",
+        "scope_note": "Names from the Parties or coalitions winning seats table in the IPU Parline election edition 2023-05-21. Coalition/list labels retained as a single source label; generic independent/other categories excluded. Inter-parliamentary compilation, not a complete national legal party register or a claim of current activity or caucus membership. No vote totals, seats, officeholders or contact data imported.",
+        "snapshot_sha256": "2bec6050b34ead1f1719d17ad62b8fd249836b7ae88c950a158b4a3a6017cdac"
+      },
+      "records": [
+        {
+          "name": "National Congress for the Reconstruction of Timor-Leste (CNRT)",
+          "short_name": null
+        },
+        {
+          "name": "Revolutionary Front for an independent East Timor (FRETILIN)",
+          "short_name": null
+        },
+        {
+          "name": "Democratic Party (PD)",
+          "short_name": null
+        },
+        {
+          "name": "Kmanek Haburas Unidade Nasional Timor Oan (KHUNTO)",
+          "short_name": null
+        },
+        {
+          "name": "People's Liberation Party (PLP)",
+          "short_name": null
+        }
+      ]
+    },
+    {
+      "country": "TM",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/TM/TM-LC01/election/TM-LC01-E20230326/",
+        "accessed_on": "2026-11-17",
+        "election_on": "2023-03-26",
+        "scope_note": "Names from the Parties or coalitions winning seats table in the IPU Parline election edition 2023-03-26. Coalition/list labels retained as a single source label; generic independent/other categories excluded. Inter-parliamentary compilation, not a complete national legal party register or a claim of current activity or caucus membership. No vote totals, seats, officeholders or contact data imported.",
+        "snapshot_sha256": "4ae5f590db5f568eab809f61218df0c298d550bdcd5249e36484dfdfbc865fd6"
+      },
+      "records": [
+        {
+          "name": "Democratic Party of Turkmenistan (DPT)",
+          "short_name": null
+        },
+        {
+          "name": "Agrarian Party",
+          "short_name": null
+        },
+        {
+          "name": "Party of Industrialists and Entrepreneurs",
+          "short_name": null
+        }
+      ]
+    },
+    {
+      "country": "TT",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/TT/TT-LC01/election/TT-LC01-E20250428/",
+        "accessed_on": "2026-11-17",
+        "election_on": "2025-04-28",
+        "scope_note": "Names from the Parties or coalitions winning seats table in the IPU Parline election edition 2025-04-28. Coalition/list labels retained as a single source label; generic independent/other categories excluded. Inter-parliamentary compilation, not a complete national legal party register or a claim of current activity or caucus membership. No vote totals, seats, officeholders or contact data imported.",
+        "snapshot_sha256": "95ec9755d750803c91647c6e1bc74311d1893bcf57806eeedf19b6093981f4c6"
+      },
+      "records": [
+        {
+          "name": "United National Congress (UNC)",
+          "short_name": null
+        },
+        {
+          "name": "People's National Movement (PNM)",
+          "short_name": null
+        },
+        {
+          "name": "Tobago People’s Party (TPP)",
+          "short_name": null
+        }
+      ]
+    },
+    {
+      "country": "TZ",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/TZ/TZ-LC01/election/TZ-LC01-E20251029/",
+        "accessed_on": "2026-11-17",
+        "election_on": "2025-10-29",
+        "scope_note": "Names from the Parties or coalitions winning seats table in the IPU Parline election edition 2025-10-29. Coalition/list labels retained as a single source label; generic independent/other categories excluded. Inter-parliamentary compilation, not a complete national legal party register or a claim of current activity or caucus membership. No vote totals, seats, officeholders or contact data imported.",
+        "snapshot_sha256": "7f689a21131cf665f704de37f9efd9e81a1966040977158f5289e04c5621f3d7"
+      },
+      "records": [
+        {
+          "name": "Revolutionary Party of Tanzania (CCM)",
+          "short_name": null
+        },
+        {
+          "name": "ACT Wazalendo",
+          "short_name": null
+        },
+        {
+          "name": "CHAUMMA",
+          "short_name": null
+        }
+      ]
+    },
+    {
+      "country": "UA",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/UA/UA-LC01/election/UA-LC01-E20190721/",
+        "accessed_on": "2026-11-17",
+        "election_on": "2019-07-21",
+        "scope_note": "Names from the Parties or coalitions winning seats table in the IPU Parline election edition 2019-07-21. Coalition/list labels retained as a single source label; generic independent/other categories excluded. Inter-parliamentary compilation, not a complete national legal party register or a claim of current activity or caucus membership. No vote totals, seats, officeholders or contact data imported. Historical 2019 election labels only; later dissolution, bans, changed names, mandates and legal status are not inferred. This is not a current list of legally active Ukrainian parties.",
+        "snapshot_sha256": "4accc314d97ab25ea49358a9a737e87ef722d2661e8da08b3fb8d26b8ecaa8ef"
+      },
+      "records": [
+        {
+          "name": "Servant of the People",
+          "short_name": null
+        },
+        {
+          "name": "Opposition Platform - For Life",
+          "short_name": null
+        },
+        {
+          "name": "Fatherland",
+          "short_name": null
+        },
+        {
+          "name": "European Solidarity",
+          "short_name": null
+        },
+        {
+          "name": "Voice (Holos)",
+          "short_name": null
+        },
+        {
+          "name": "Opposition Bloc",
+          "short_name": null
+        },
+        {
+          "name": "Svoboda",
+          "short_name": null
+        },
+        {
+          "name": "Samopomich",
+          "short_name": null
+        },
+        {
+          "name": "United Center",
+          "short_name": null
+        },
+        {
+          "name": "Bila Tserkva Together",
+          "short_name": null
+        }
+      ]
+    },
+    {
+      "country": "UZ",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/UZ/UZ-LC01/election/UZ-LC01-E20241027/",
+        "accessed_on": "2026-11-17",
+        "election_on": "2024-10-27",
+        "scope_note": "Names from the Parties or coalitions winning seats table in the IPU Parline election edition 2024-10-27. Coalition/list labels retained as a single source label; generic independent/other categories excluded. Inter-parliamentary compilation, not a complete national legal party register or a claim of current activity or caucus membership. No vote totals, seats, officeholders or contact data imported.",
+        "snapshot_sha256": "e340063a2e1693e5defb24978eeb723214ce529229c89e366c11cdd49a0278a2"
+      },
+      "records": [
+        {
+          "name": "Movement of Entrepreneurs and Businesspeople - Liberal Democratic Party (UzLiDeP)",
+          "short_name": null
+        },
+        {
+          "name": "Milliy Tiklanish Democratic Party (O'zMTDP)",
+          "short_name": null
+        },
+        {
+          "name": "Social Democratic Party (\"Adolat\" SDP)",
+          "short_name": null
+        },
+        {
+          "name": "People's Democratic Party (XDP)",
+          "short_name": null
+        },
+        {
+          "name": "Ecological Party (O'EP)",
+          "short_name": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "as_of": "2026-11-17",
-  "build": "0.1.31-lab",
+  "build": "0.1.32-lab",
   "method": "Gewichtete Umsetzungsschätzung der vereinbarten Gesamtvision, aus einzeln benannten Teilzielen. Keine Messung vollständiger Datenqualität oder Fehlerfreiheit. 100 % gilt nur für den ausdrücklich benannten Umfang. Unbewertete Abnahmen erhalten keine Fertigstellungsgutschrift, ohne eine schlechte visuelle Qualität zu behaupten.",
   "historical_baseline": {
     "estimate": 49.38,
@@ -11,11 +11,11 @@
   "measured": {
     "country_picker": 195,
     "country_scope": 195,
-    "party_names": 1197,
-    "party_countries": 76,
+    "party_names": 1462,
+    "party_countries": 115,
     "fully_audited_party_countries": 0,
-    "party_source_links": 78,
-    "party_source_countries": 77,
+    "party_source_links": 117,
+    "party_source_countries": 115,
     "government_source_countries": 80,
     "verified_complete_cabinets": 0,
     "national_feed_countries": 18,
@@ -360,17 +360,17 @@
         {
           "task": "Länder mit mindestens einem Namenseintrag",
           "weight": 25,
-          "percent": 38.97435897435898,
+          "percent": 58.97435897435898,
           "basis": "gezählte Abdeckung",
-          "next": "1197 Namenseinträge in 76 Ländern; 119 noch ohne Namen. Neue datierte Wahlbezüge werden gesondert angezeigt. Kein vollständiger Rechtsstatus-Audit.",
-          "evidence": "data/party-coverage.json"
+          "next": "1.462 datierte/sourcebezogene Namenseinträge in 115 Ländern; 80 Länder ohne Namen. 39 neue Länder aus IPU-Wahlübersichten. Bündnisse bleiben eigene Quellennamen; keine heutige Rechtsstatus-Vollerfassung.",
+          "evidence": "docs/PARTY-INTAKE-2026-11-17b.md"
         },
         {
           "task": "Namenssuche, Aliase und nachladbarer Parteienkatalog",
           "weight": 5,
           "percent": 100,
           "basis": "Abnahme des benannten Umfangs",
-          "next": "1.197 Namen, Quellenart-/Prüfplanungsfilter, türkisches I/İ und Bengali geprüft. Namenszuordnung bleibt wörtliche Recherche.",
+          "next": "1.462 Namen; Quellen-/Prüffilter, türkische und bengalische Suche sowie neue Länder und historische Wahlbezüge prüfen. Kein heutiger Parteistatus aus Wahlarchiven abgeleitet.",
           "evidence": "tests/test_party_filters.cjs"
         },
         {
