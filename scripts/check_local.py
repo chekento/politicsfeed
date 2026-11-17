@@ -17,7 +17,7 @@ import time
 ROOT = Path(__file__).resolve().parents[1]
 BROWSER_SUITES = (
     "design", "usability", "search", "i18n", "snapshot", "theme",
-    "election", "smoke", "interaction_audit", "live_search", "regions", "governments", "source_edit", "extensions", "party_catalog", "user_feed",
+    "election", "smoke", "interaction_audit", "live_search", "regions", "governments", "source_edit", "extensions", "party_catalog", "user_feed", "feed_subscriptions",
 )
 
 

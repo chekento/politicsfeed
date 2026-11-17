@@ -1,6 +1,6 @@
 # PoliticsFeed · detaillierter Entwicklungsstand 2026-11-17
 
-**Gewichtete Gesamt-Umsetzungsschätzung: 57,5 %**, berechnet aus **92 Teilzielen**. Testkanal: `0.1.30-lab`.
+**Gewichtete Gesamt-Umsetzungsschätzung: 57,7 %**, berechnet aus **92 Teilzielen**. Testkanal: `0.1.31-lab`.
 
 Gewichtete Umsetzungsschätzung der vereinbarten Gesamtvision, aus einzeln benannten Teilzielen. Keine Messung vollständiger Datenqualität oder Fehlerfreiheit. 100 % gilt nur für den ausdrücklich benannten Umfang. Unbewertete Abnahmen erhalten keine Fertigstellungsgutschrift, ohne eine schlechte visuelle Qualität zu behaupten.
 
@@ -20,7 +20,7 @@ Der nicht direkt abgenommene Screenshot-Abgleich umfasst 1,2 % mögliche Gesamtp
 | Betrieb und Quellenfreigaben | 8 % | 25,0 % |
 | Qualitätssicherung | 4 % | 80,0 % |
 | Versionierung und Veröffentlichung | 2 % | 50,0 % |
-| Einstellungen und persönlicher Fokus | 3 % | 90,0 % |
+| Einstellungen und persönlicher Fokus | 3 % | 96,8 % |
 
 ## Gezählt statt geschätzt
 
@@ -37,7 +37,7 @@ Der nicht direkt abgenommene Screenshot-Abgleich umfasst 1,2 % mögliche Gesamtp
 | Erfolgreiche aktive Feeds | 55/56 | 98,2 % in diesem Abruf, keine Dauerverfügbarkeitsquote |
 | RSS-Snapshot | 1265 Titel, davon 5 älterer Cache | Geprüft: 2026-11-17T19:51:46.389885Z |
 | Deutschland-Verzeichnis | 16 Länder, 401 Kreise, 10747 Gemeinden | Ausgabe 2026-01-31; spätere Gebietsänderungen nicht zugesichert |
-| Offline-UI | 369 eigene Schlüssel je DE/EN/FR/ES | Vier teilweise lokalisierte Sprachen, kein Anteil aller Sprachen der Welt |
+| Offline-UI | 378 eigene Schlüssel je DE/EN/FR/ES | Vier teilweise lokalisierte Sprachen, kein Anteil aller Sprachen der Welt |
 
 ## Alle Teilziele
 
@@ -175,7 +175,7 @@ Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und A
 | Neue reguläre öffentliche Version freigegeben | 0,0 % | Abnahme des benannten Umfangs · 15 % | Lab ist eine Testauslieferung, keine Produktivfreigabe. | [docs/LAB-BUILD.md](../docs/LAB-BUILD.md) |
 | Play-Store-Veröffentlichung | 0,0 % | Abnahme des benannten Umfangs · 5 % | Noch nicht erfolgt. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
 
-### Einstellungen und persönlicher Fokus · 90,0 %
+### Einstellungen und persönlicher Fokus · 96,8 %
 
 | Teilziel | Stand | Art / Untergewicht | Noch offen beziehungsweise Geltung | Beleg |
 | --- | ---: | --- | --- | --- |
@@ -186,7 +186,7 @@ Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und A
 | Einstellungen exportieren/importieren | 100,0 % | Abnahme des benannten Umfangs · 15 % | Keine Übernahme von Speicher-/GPS-Freigaben aus Dateien. | [profiles.js](../profiles.js) |
 | Eigene Quellenlinks hinzufügen/bearbeiten | 100,0 % | Abnahme des benannten Umfangs · 5 % | Validierung, Duplikate, Reihenfolge und Abbruch geprüft. | [tests/source_edit_ui.py](../tests/source_edit_ui.py) |
 | Eigene Quellen entfernen mit Bestätigung | 100,0 % | Abnahme des benannten Umfangs · 5 % | Abbrechen lässt den Bestand unverändert. | [tests/smoke_ui.py](../tests/smoke_ui.py) |
-| Eigene Links als echte Live-RSS-Abos | 40,0 % | Umsetzungsschätzung · 15 % | Einmaliger Direktabruf eigener öffentlicher HTTPS-Feeds mit Vorschau und Sitzungsübernahme implementiert. Automatische/periodische Abos und dauerhafter Artikelcache bleiben offen; Browser unterliegt CORS. | [tests/user_feed_ui.py](../tests/user_feed_ui.py) |
+| Eigene Links als echte Live-RSS-Abos | 85,0 % | Umsetzungsschätzung · 15 % | Einzeln aktivierbare Aktualisierung bei sichtbarer App, 15-Minuten-Abstand, Fehler-Backoff und optionaler lokaler Titelcache implementiert. Browser benötigt CORS. Physischer Android-/WebView-Test, Dauerbetrieb und Hintergrundaktualisierung bleiben offen. | [tests/feed_subscriptions_ui.py](../tests/feed_subscriptions_ui.py) |
 | YouTube-Short-Binder mit drei Beispielen | 100,0 % | Abnahme des benannten Umfangs · 5 % | Allgemeine Politik, spezielleres Thema, KI/Arbeitsmarkt. | [youtube-shortcuts.js](../youtube-shortcuts.js) |
 | Eigene Short-Suchbegriffe bearbeiten und speichern | 100,0 % | Abnahme des benannten Umfangs · 5 % | Frei belegbare Begriffe; bewusste externe Suche. | [tests/test_youtube_shortcuts.cjs](../tests/test_youtube_shortcuts.cjs) |
 

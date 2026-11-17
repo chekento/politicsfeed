@@ -4,7 +4,7 @@ Die neue Testauslieferung verwendet `cloud.kosch.politicsfeed.lab` und die sicht
 
 ## Bauen und Identität behalten
 
-`bash scripts/build_android.sh -PpoliticsfeedLab=true` baut aktuell Version `0.1.30-lab`, VersionCode 30. Der reguläre Alpha-Build bleibt bei 0.1.26-alpha/26; der frühere Preview-Schalter bleibt separat kompatibel. Beide Testschalter gemeinsam werden abgewiesen.
+`bash scripts/build_android.sh -PpoliticsfeedLab=true` baut aktuell Version `0.1.31-lab`, VersionCode 31. Der reguläre Alpha-Build bleibt bei 0.1.26-alpha/26; der frühere Preview-Schalter bleibt separat kompatibel. Beide Testschalter gemeinsam werden abgewiesen.
 
 Ein Lab-Build benötigt ausdrücklich `POLITICSFEED_LAB_KEYSTORE` (absoluter Dateipfad) und `POLITICSFEED_LAB_STORE_PASSWORD` mit dem gesicherten Testschlüssel, Alias `politicsfeed-lab`. Fehlt der Schlüssel, bricht der Build ab, statt eine andere Identität zu erzeugen. Keine Kennwörter oder Schlüssel in Git speichern. Der Testschlüssel ist ausschließlich für den Lab-Kanal vorgesehen.
 

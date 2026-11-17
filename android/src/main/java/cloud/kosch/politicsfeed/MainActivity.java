@@ -49,6 +49,7 @@ public final class MainActivity extends Activity {
     private WebView webView;
     private boolean snapshotBusy;
     private boolean userFeedBusy;
+    private final java.util.Map<String,Long> ownFeedAttempts=new java.util.HashMap<>();
     private final java.util.concurrent.ConcurrentHashMap<String,byte[]> userFeedResults=new java.util.concurrent.ConcurrentHashMap<>();
     private boolean foreground;
     private boolean reloadOnResume;
@@ -130,9 +131,26 @@ public final class MainActivity extends Activity {
 
             @Override public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {
                 final Uri uri = request.getUrl();
+                if(isPackagedAppUrl(uri)&&java.util.Arrays.asList(ASSET_ROOT+"user-feed-authorize",ASSET_ROOT+"user-feed-revoke",ASSET_ROOT+"user-feed-revoke-all").contains(uri.getPath())){
+                    if(request.isForMainFrame()&&isPackagedAppUrl(Uri.parse(view.getUrl()))){
+                        java.util.Set<String> allowed=new java.util.HashSet<>(syncPreferences().getStringSet("own_feed_subscriptions",java.util.Collections.emptySet()));
+                        String url=uri.getQueryParameter("url");
+                        if(uri.getPath().endsWith("revoke-all")){allowed.clear();ownFeedAttempts.clear();}
+                        else if(uri.getPath().endsWith("revoke")){allowed.remove(url);ownFeedAttempts.remove(url);}
+                        else if(request.hasGesture()&&foreground){try{UserFeedFetch.validate(url);if(allowed.size()<20)allowed.add(url);}catch(Exception ignored){}}
+                        syncPreferences().edit().putStringSet("own_feed_subscriptions",allowed).apply();
+                    }
+                    return true;
+                }
                 if(isPackagedAppUrl(uri)&&(ASSET_ROOT+"user-feed-fetch").equals(uri.getPath())){
                     if(request.isForMainFrame()&&isPackagedAppUrl(Uri.parse(view.getUrl()))){
-                        if(request.hasGesture())fetchUserFeed(uri);
+                        String url=uri.getQueryParameter("url");
+                        boolean subscribed=syncPreferences().getStringSet("own_feed_subscriptions",java.util.Collections.emptySet()).contains(url);
+                        long now=android.os.SystemClock.elapsedRealtime();
+                        if(request.hasGesture()||OwnFeedPolicy.mayFetch(foreground,subscribed,now,ownFeedAttempts.get(url))){
+                            if(!userFeedBusy)ownFeedAttempts.put(url,now);
+                            fetchUserFeed(uri);
+                        }
                         else{String id=uri.getQueryParameter("id");if(id!=null&&id.matches("[a-f0-9-]{36}"))userFeedReply(id,"feedBlocked");}
                     }
                     return true;
@@ -155,6 +173,11 @@ public final class MainActivity extends Activity {
                 }
                 if (isPackagedAppUrl(uri) && (ASSET_ROOT + "snapshot-auto").equals(uri.getPath())) {
                     if (request.hasGesture()) confirmAutoSync();
+                    return true;
+                }
+                if (isPackagedAppUrl(uri) && (ASSET_ROOT + "all-local-opt-out").equals(uri.getPath())) {
+                    disableAutoSync();
+                    syncPreferences().edit().remove("own_feed_subscriptions").apply();ownFeedAttempts.clear();
                     return true;
                 }
                 if (isPackagedAppUrl(uri) && (ASSET_ROOT + "snapshot-opt-out").equals(uri.getPath())) {

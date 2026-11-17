@@ -13,6 +13,7 @@ REQUIRED = (
     "osm-map.js",
     "feed-import.js",
     "user-feed.js",
+    "feed-subscriptions.js",
     "extensions.css",
     "CHANGELOG.md",
     "index.html",

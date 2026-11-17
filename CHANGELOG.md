@@ -1,3 +1,11 @@
+# Lab 0.1.31 · 17.11.2026
+
+- Eigene RSS-Abos: pro Quelle zuschaltbare 15-Minuten-Aktualisierung bei sichtbarer App, sequenzielle Abrufe und 30-/60-Minuten-Backoff bei Fehlern.
+- Separater lokaler Titelcache nach Speichereinwilligung: bis 50 Titel je Quelle, 20 Quellen, 1 MiB; letzter Bestand bleibt nach Abruffehlern erhalten und als älter markiert.
+- Cache-/Abo-Widerruf, Abbruchschutz, Quellenänderung und Einstellungsimport berücksichtigen bestehende Daten und Freigaben. Kein Hintergrunddienst.
+- Android prüft zusätzlich individuelle per Nutzergeste freigegebene Adressen, Vordergrund und Mindestintervall. Gleiche Lab-Testsignatur; Samsung-Abnahme offen.
+- Neue Bedienhinweise in DE/EN/FR/ES; kein produktiver Google-Übersetzungsdienst.
+
 ## 0.1.30-lab · 17.11.2026
 
 Eigene öffentliche HTTPS-RSS-/Atom-/RDF-Quellen lassen sich gezielt direkt abrufen, mit Vorschau prüfen und für die Sitzung übernehmen. Browser-CORS-Fallback, nativer Android-Abruf, sichere Fehler-/Abbruchbehandlung, Ladezeit und klare Quellenkennzeichnung ergänzt. Keine automatischen Abos. [Bedienung und Grenzen](docs/OWN-FEEDS.md).

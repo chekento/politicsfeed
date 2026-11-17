@@ -1,3 +1,9 @@
+# Entwicklung 17.11.2026 · Lab 0.1.31
+
+Eigene RSS-Abos bei geöffneter App, einzeln zuschaltbar; separater lokaler Titelcache, Fehler-Backoff und sicherer Widerruf. [Bedienung und Grenzen](OWN-FEEDS.md). 378 UI-Schlüssel je DE/EN/FR/ES. Gesamtvision **57,7 %** nach unveränderter 92-Teilziele-Rubrik. Landes-/Parteien-/Regierungsbestände und Snapshot wurden in diesem Lauf nicht erweitert oder neu abgerufen. Prüf- und Auslieferungsnachweis wird separat geführt.
+
+---
+
 # Entwicklung 17.11.2026 · Lab 0.1.30
 
 Eigene öffentliche HTTPS-RSS-/Atom-/RDF-Quellen lassen sich gezielt direkt abrufen, mit Vorschau prüfen und für die Sitzung übernehmen. Browser-CORS-Fallback, nativer Android-Abruf, sichere Fehler-/Abbruchbehandlung, Ladezeit und klare Quellenkennzeichnung ergänzt. Keine automatischen Abos. [Bedienung und Grenzen](OWN-FEEDS.md).
