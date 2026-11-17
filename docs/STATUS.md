@@ -2,7 +2,7 @@
 
 Eigene öffentliche HTTPS-RSS-/Atom-/RDF-Quellen lassen sich gezielt direkt abrufen, mit Vorschau prüfen und für die Sitzung übernehmen. Browser-CORS-Fallback, nativer Android-Abruf, sichere Fehler-/Abbruchbehandlung, Ladezeit und klare Quellenkennzeichnung ergänzt. Keine automatischen Abos. [Bedienung und Grenzen](OWN-FEEDS.md).
 
-RSS erneut gemessen: **55/56** Feeds erfolgreich, **1.265 Titel**, davon **5 ältere Cache-Titel**. Ein rumänischer Feed lieferte kein gültiges Feedformat; die übrigen Quellen wurden weiter verarbeitet. **369 UI-Schlüssel je DE/EN/FR/ES**. Gesamtvision: **57,5 %** nach unveränderter 92-Teilziele-Rubrik. Test-/APK-Nachweis folgt im separaten Buildbericht.
+RSS erneut gemessen: **55/56** Feeds erfolgreich, **1.265 Titel**, davon **5 ältere Cache-Titel**. Ein rumänischer Feed lieferte kein gültiges Feedformat; die übrigen Quellen wurden weiter verarbeitet. **369 UI-Schlüssel je DE/EN/FR/ES**. Gesamtvision: **57,5 %** nach unveränderter 92-Teilziele-Rubrik. 72 lokale Prüfschritte und 22 native Java-Tests bestanden; Android-Build und Signatur-/Assetprüfung erfolgreich. [Buildnachweis](releases/v0.1.30-lab.md).
 
 ---
 

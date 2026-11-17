@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "version": "0.1.30-lab",
+  "version_code": 30,
+  "application_id": "cloud.kosch.politicsfeed.lab",
+  "variant": "lab",
+  "source_commit": "8182bca7612db6baefd5e1a8687e424d6b45912b",
+  "apk": "PoliticsFeed-0.1.30-lab-debug.apk",
+  "apk_bytes": 3003631,
+  "apk_sha256": "04d16f8f9fa9ae05c0c08accd90ec9254c77e5d26023380e99a37a24e7500ba4",
+  "asset_manifest_sha256": "ef3705501ed345950c3cadde4854979992c65625231969a6fd1b89aab8a6cfbf",
+  "toolchain": {
+    "jdk": "17",
+    "gradle": "8.10.2",
+    "agp": "8.7.3",
+    "compile_sdk": 35
+  },
+  "signing": "retained Lab test signing; same certificate as Lab 0.1.27\u20130.1.29; not production",
+  "sync": "manual JSON import; optional foreground HTTPS endpoint; no default endpoint",
+  "certificate_sha256": "60e7f6ab6625f841fb353ea88b7597bf31ecc75aa913bc47444994d6298da3ef",
+  "source_assets_equal": 130,
+  "native_live_transport_probe": "not completed in this host: DNS resolution unavailable; device acceptance remains open"
+}
