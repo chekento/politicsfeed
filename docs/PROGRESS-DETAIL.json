@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "as_of": "2026-11-17",
-  "build": "0.1.29-lab",
+  "build": "0.1.30-lab",
   "method": "Gewichtete Umsetzungsschätzung der vereinbarten Gesamtvision, aus einzeln benannten Teilzielen. Keine Messung vollständiger Datenqualität oder Fehlerfreiheit. 100 % gilt nur für den ausdrücklich benannten Umfang. Unbewertete Abnahmen erhalten keine Fertigstellungsgutschrift, ohne eine schlechte visuelle Qualität zu behaupten.",
   "historical_baseline": {
     "estimate": 49.38,
@@ -20,15 +20,15 @@
     "verified_complete_cabinets": 0,
     "national_feed_countries": 18,
     "feeds_active": 56,
-    "feeds_ok": 52,
-    "snapshot_checked_at": "2026-11-17T12:49:04.959154Z",
-    "snapshot_titles": 1263,
-    "snapshot_stale": 100,
+    "feeds_ok": 55,
+    "snapshot_checked_at": "2026-11-17T19:51:46.389885Z",
+    "snapshot_titles": 1265,
+    "snapshot_stale": 5,
     "germany_states": 16,
     "germany_districts": 401,
     "germany_municipalities": 10747,
     "germany_directory_edition": "2026-01-31",
-    "ui_keys": 354,
+    "ui_keys": 369,
     "ui_languages": [
       "de",
       "en",
@@ -496,7 +496,7 @@
           "weight": 15,
           "percent": 60,
           "basis": "Umsetzungsschätzung",
-          "next": "354 eigene Schlüssel; neue Quellen-/Prüffilter in vier Sprachen. Bestehende Detailtexte bleiben teilweise deutsch.",
+          "next": "369 eigene Schlüssel; neue Quellen-/Prüffilter in vier Sprachen. Bestehende Detailtexte bleiben teilweise deutsch.",
           "evidence": "locales/source.de.json"
         },
         {
@@ -820,10 +820,10 @@
         {
           "task": "Eigene Links als echte Live-RSS-Abos",
           "weight": 15,
-          "percent": 0,
+          "percent": 40,
           "basis": "Umsetzungsschätzung",
-          "next": "Dateiimport für RSS/Atom/RDF mit Vorschau implementiert; automatische Live-Abos beliebiger eigener URLs bleiben offen.",
-          "evidence": "feed-import.js"
+          "next": "Einmaliger Direktabruf eigener öffentlicher HTTPS-Feeds mit Vorschau und Sitzungsübernahme implementiert. Automatische/periodische Abos und dauerhafter Artikelcache bleiben offen; Browser unterliegt CORS.",
+          "evidence": "tests/user_feed_ui.py"
         },
         {
           "task": "YouTube-Short-Binder mit drei Beispielen",

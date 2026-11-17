@@ -1,3 +1,11 @@
+## 0.1.30-lab · 17.11.2026
+
+Eigene öffentliche HTTPS-RSS-/Atom-/RDF-Quellen lassen sich gezielt direkt abrufen, mit Vorschau prüfen und für die Sitzung übernehmen. Browser-CORS-Fallback, nativer Android-Abruf, sichere Fehler-/Abbruchbehandlung, Ladezeit und klare Quellenkennzeichnung ergänzt. Keine automatischen Abos. [Bedienung und Grenzen](docs/OWN-FEEDS.md).
+
+RSS erneut gemessen: **55/56** Feeds erfolgreich, **1.265 Titel**, davon **5 ältere Cache-Titel**. Ein rumänischer Feed lieferte kein gültiges Feedformat; die übrigen Quellen wurden weiter verarbeitet. **369 UI-Schlüssel je DE/EN/FR/ES**. Gesamtvision: **57,5 %** nach unveränderter 92-Teilziele-Rubrik. Test-/APK-Nachweis folgt im separaten Buildbericht.
+
+---
+
 # 0.1.29-lab · 17 November 2026
 
 - Add 371 sourced party/coalition/group name labels from 20 previously empty country catalogs: 1,197 names in 76 countries. Preserve source kind, original scripts, dated election reference and unverified legal/activity status.

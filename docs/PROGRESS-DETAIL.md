@@ -1,6 +1,6 @@
 # PoliticsFeed · detaillierter Entwicklungsstand 2026-11-17
 
-**Gewichtete Gesamt-Umsetzungsschätzung: 57,3 %**, berechnet aus **92 Teilzielen**. Testkanal: `0.1.29-lab`.
+**Gewichtete Gesamt-Umsetzungsschätzung: 57,5 %**, berechnet aus **92 Teilzielen**. Testkanal: `0.1.30-lab`.
 
 Gewichtete Umsetzungsschätzung der vereinbarten Gesamtvision, aus einzeln benannten Teilzielen. Keine Messung vollständiger Datenqualität oder Fehlerfreiheit. 100 % gilt nur für den ausdrücklich benannten Umfang. Unbewertete Abnahmen erhalten keine Fertigstellungsgutschrift, ohne eine schlechte visuelle Qualität zu behaupten.
 
@@ -20,7 +20,7 @@ Der nicht direkt abgenommene Screenshot-Abgleich umfasst 1,2 % mögliche Gesamtp
 | Betrieb und Quellenfreigaben | 8 % | 25,0 % |
 | Qualitätssicherung | 4 % | 80,0 % |
 | Versionierung und Veröffentlichung | 2 % | 50,0 % |
-| Einstellungen und persönlicher Fokus | 3 % | 84,0 % |
+| Einstellungen und persönlicher Fokus | 3 % | 90,0 % |
 
 ## Gezählt statt geschätzt
 
@@ -34,10 +34,10 @@ Der nicht direkt abgenommene Screenshot-Abgleich umfasst 1,2 % mögliche Gesamtp
 | Vollständig verifizierte aktuelle Kabinette | 0 | Keine vollständigen Amtsinhaber-/Amtszeitbestände |
 | Direkte Wikipedia-Verknüpfungen | 27 Artikellinks für 23 Partei-IDs | Sprachvarianten zählen nicht als weitere Partei |
 | Nationale aktive Feedländer | 18/195 | 9,2 %; globale Feeds nicht umgedeutet |
-| Erfolgreiche aktive Feeds | 52/56 | 92,9 % in diesem Abruf, keine Dauerverfügbarkeitsquote |
-| RSS-Snapshot | 1263 Titel, davon 100 älterer Cache | Geprüft: 2026-11-17T12:49:04.959154Z |
+| Erfolgreiche aktive Feeds | 55/56 | 98,2 % in diesem Abruf, keine Dauerverfügbarkeitsquote |
+| RSS-Snapshot | 1265 Titel, davon 5 älterer Cache | Geprüft: 2026-11-17T19:51:46.389885Z |
 | Deutschland-Verzeichnis | 16 Länder, 401 Kreise, 10747 Gemeinden | Ausgabe 2026-01-31; spätere Gebietsänderungen nicht zugesichert |
-| Offline-UI | 354 eigene Schlüssel je DE/EN/FR/ES | Vier teilweise lokalisierte Sprachen, kein Anteil aller Sprachen der Welt |
+| Offline-UI | 369 eigene Schlüssel je DE/EN/FR/ES | Vier teilweise lokalisierte Sprachen, kein Anteil aller Sprachen der Welt |
 
 ## Alle Teilziele
 
@@ -124,7 +124,7 @@ Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und A
 | Navigation, Browserhistorie und Ansichtsfokus | 100,0 % | Abnahme des benannten Umfangs · 10 % | Weitere Assistenztechnologie-Abnahme bleibt offen. | [tests/interaction_audit_ui.py](../tests/interaction_audit_ui.py) |
 | Nachladen ohne Verlust vorhandener Karten/Details | 100,0 % | Abnahme des benannten Umfangs · 10 % | News, Parteien und Regierungsquellen geprüft. | [tests/governments_ui.py](../tests/governments_ui.py) |
 | Tastaturbedienung über alle Detailbereiche | 90,0 % | Umsetzungsschätzung · 10 % | Kernabläufe geprüft; vollständiger manueller Audit offen. | [tests/interaction_audit_ui.py](../tests/interaction_audit_ui.py) |
-| Vollständige UI-Lokalisierung der vier eingebauten Sprachen | 60,0 % | Umsetzungsschätzung · 15 % | 354 eigene Schlüssel; neue Quellen-/Prüffilter in vier Sprachen. Bestehende Detailtexte bleiben teilweise deutsch. | [locales/source.de.json](../locales/source.de.json) |
+| Vollständige UI-Lokalisierung der vier eingebauten Sprachen | 60,0 % | Umsetzungsschätzung · 15 % | 369 eigene Schlüssel; neue Quellen-/Prüffilter in vier Sprachen. Bestehende Detailtexte bleiben teilweise deutsch. | [locales/source.de.json](../locales/source.de.json) |
 | Alle zusätzlich gewünschten Sprachpakete | 0,0 % | Umsetzungsschätzung · 10 % | Google-Staging vorhanden; produktive weltweite Sprachpakete fehlen. Neue Funktionen besitzen geprüfte DE/EN/FR/ES-Texte. | [docs/TRANSLATION.md](../docs/TRANSLATION.md) |
 | Direkter Abgleich gegen die zehn ursprünglichen Screenshots | nicht bewertbar | Abnahme des benannten Umfangs · 15 % | Vorlagen hier nicht verfügbar; kein belastbarer visueller Prozentwert. | [docs/FEATURE-VERIFICATION.md](../docs/FEATURE-VERIFICATION.md) |
 
@@ -175,7 +175,7 @@ Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und A
 | Neue reguläre öffentliche Version freigegeben | 0,0 % | Abnahme des benannten Umfangs · 15 % | Lab ist eine Testauslieferung, keine Produktivfreigabe. | [docs/LAB-BUILD.md](../docs/LAB-BUILD.md) |
 | Play-Store-Veröffentlichung | 0,0 % | Abnahme des benannten Umfangs · 5 % | Noch nicht erfolgt. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
 
-### Einstellungen und persönlicher Fokus · 84,0 %
+### Einstellungen und persönlicher Fokus · 90,0 %
 
 | Teilziel | Stand | Art / Untergewicht | Noch offen beziehungsweise Geltung | Beleg |
 | --- | ---: | --- | --- | --- |
@@ -186,7 +186,7 @@ Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und A
 | Einstellungen exportieren/importieren | 100,0 % | Abnahme des benannten Umfangs · 15 % | Keine Übernahme von Speicher-/GPS-Freigaben aus Dateien. | [profiles.js](../profiles.js) |
 | Eigene Quellenlinks hinzufügen/bearbeiten | 100,0 % | Abnahme des benannten Umfangs · 5 % | Validierung, Duplikate, Reihenfolge und Abbruch geprüft. | [tests/source_edit_ui.py](../tests/source_edit_ui.py) |
 | Eigene Quellen entfernen mit Bestätigung | 100,0 % | Abnahme des benannten Umfangs · 5 % | Abbrechen lässt den Bestand unverändert. | [tests/smoke_ui.py](../tests/smoke_ui.py) |
-| Eigene Links als echte Live-RSS-Abos | 0,0 % | Umsetzungsschätzung · 15 % | Dateiimport für RSS/Atom/RDF mit Vorschau implementiert; automatische Live-Abos beliebiger eigener URLs bleiben offen. | [feed-import.js](../feed-import.js) |
+| Eigene Links als echte Live-RSS-Abos | 40,0 % | Umsetzungsschätzung · 15 % | Einmaliger Direktabruf eigener öffentlicher HTTPS-Feeds mit Vorschau und Sitzungsübernahme implementiert. Automatische/periodische Abos und dauerhafter Artikelcache bleiben offen; Browser unterliegt CORS. | [tests/user_feed_ui.py](../tests/user_feed_ui.py) |
 | YouTube-Short-Binder mit drei Beispielen | 100,0 % | Abnahme des benannten Umfangs · 5 % | Allgemeine Politik, spezielleres Thema, KI/Arbeitsmarkt. | [youtube-shortcuts.js](../youtube-shortcuts.js) |
 | Eigene Short-Suchbegriffe bearbeiten und speichern | 100,0 % | Abnahme des benannten Umfangs · 5 % | Frei belegbare Begriffe; bewusste externe Suche. | [tests/test_youtube_shortcuts.cjs](../tests/test_youtube_shortcuts.cjs) |
 

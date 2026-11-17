@@ -48,6 +48,8 @@ public final class MainActivity extends Activity {
     private static final String HOME = "https://" + ASSET_HOST + ASSET_ROOT + "index.html";
     private WebView webView;
     private boolean snapshotBusy;
+    private boolean userFeedBusy;
+    private final java.util.concurrent.ConcurrentHashMap<String,byte[]> userFeedResults=new java.util.concurrent.ConcurrentHashMap<>();
     private boolean foreground;
     private boolean reloadOnResume;
     private static final long FOREGROUND_REFRESH_MS = 30L * 60L * 1000L;
@@ -100,6 +102,11 @@ public final class MainActivity extends Activity {
         webView.setWebViewClient(new WebViewClientCompat() {
             @Override public WebResourceResponse shouldInterceptRequest(WebView view, WebResourceRequest request) {
                 Uri uri=request.getUrl();
+                if(isPackagedAppUrl(uri)&&uri.getPath()!=null&&uri.getPath().startsWith(ASSET_ROOT+"user-feed-result/")){
+                    String id=uri.getLastPathSegment();byte[] bytes=id==null?null:userFeedResults.remove(id);
+                    return new WebResourceResponse("application/xml","UTF-8",bytes==null?404:200,bytes==null?"Not Found":"OK",
+                        java.util.Map.of("Cache-Control","no-store","X-Content-Type-Options","nosniff"),new ByteArrayInputStream(bytes==null?new byte[0]:bytes));
+                }
                 if (isPackagedAppUrl(uri) && (ASSET_ROOT + "data/news.json").equals(uri.getPath())) {
                     File cached=new File(getFilesDir(), "news-snapshot.json");
                     if (cached.exists()) try {
@@ -123,6 +130,13 @@ public final class MainActivity extends Activity {
 
             @Override public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {
                 final Uri uri = request.getUrl();
+                if(isPackagedAppUrl(uri)&&(ASSET_ROOT+"user-feed-fetch").equals(uri.getPath())){
+                    if(request.isForMainFrame()&&isPackagedAppUrl(Uri.parse(view.getUrl()))){
+                        if(request.hasGesture())fetchUserFeed(uri);
+                        else{String id=uri.getQueryParameter("id");if(id!=null&&id.matches("[a-f0-9-]{36}"))userFeedReply(id,"feedBlocked");}
+                    }
+                    return true;
+                }
                 if (isPackagedAppUrl(uri) && (ASSET_ROOT + "feeds-refresh").equals(uri.getPath())) {
                     if (request.hasGesture()) confirmDirectFeedRefresh();
                     return true;
@@ -256,6 +270,28 @@ public final class MainActivity extends Activity {
         new AlertDialog.Builder(this).setTitle("Nachrichten-Snapshot aktualisieren?")
             .setMessage("Einmaliger HTTPS-Abruf von " + BuildConfig.SNAPSHOT_URL + ". Dabei erhält der Server deine IP-Adresse. Standort und Einstellungen werden nicht gesendet. Bei Fehlern bleibt der letzte Snapshot erhalten.")
             .setPositiveButton("Jetzt abrufen",(d,w)->refreshSnapshot()).setNegativeButton("Abbrechen",null).show();
+    }
+
+    private void userFeedReply(String id,String error){
+        if(webView==null||isFinishing()||isDestroyed()||!isPackagedAppUrl(Uri.parse(webView.getUrl())))return;
+        JSONObject payload=new JSONObject();
+        try{if(error==null)payload.put("ready",true);else payload.put("error",error);}catch(Exception ignored){}
+        webView.evaluateJavascript("window.PoliticsUserFeed&&window.PoliticsUserFeed.receive("+JSONObject.quote(id)+","+payload.toString()+")",null);
+    }
+
+    private void fetchUserFeed(Uri uri){
+        String id=uri.getQueryParameter("id"),url=uri.getQueryParameter("url");
+        if(id==null||!id.matches("[a-f0-9-]{36}"))return;
+        if(userFeedBusy){userFeedReply(id,"feedBusy");return;}
+        try{UserFeedFetch.validate(url);}catch(Exception invalid){userFeedReply(id,"feedInvalid");return;}
+        userFeedBusy=true;userFeedResults.clear();
+        new Thread(()->{
+            String failure=null;
+            try{userFeedResults.put(id,UserFeedFetch.download(url));}
+            catch(Exception error){String message=error.getMessage();failure=java.util.Arrays.asList("feedTooLarge","feedEmpty","feedInvalid","feedTimeout","feedRateLimited","feedBlocked").contains(message)?message:"feedFetchFailed";}
+            final String result=failure;
+            runOnUiThread(()->{userFeedBusy=false;userFeedReply(id,result);});
+        },"politicsfeed-user-feed").start();
     }
 
     private void confirmDirectFeedRefresh() {
@@ -455,7 +491,7 @@ public final class MainActivity extends Activity {
     }
 
     private static boolean isPackagedAppUrl(Uri uri) {
-        return "https".equals(uri.getScheme())
+        return uri != null && "https".equals(uri.getScheme())
             && ASSET_HOST.equals(uri.getHost())
             && uri.getPath() != null
             && uri.getPath().startsWith(ASSET_ROOT);
@@ -497,6 +533,7 @@ public final class MainActivity extends Activity {
         mainHandler.removeCallbacks(foregroundRefreshCheck);
         if(pendingFileCallback!=null){pendingFileCallback.onReceiveValue(null);pendingFileCallback=null;}
         pendingSettingsExport=null;
+        userFeedResults.clear();
         if (webView != null) {
             webView.destroy();
             webView = null;

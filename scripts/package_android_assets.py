@@ -12,6 +12,7 @@ DIRS = ("assets", "config", "data", "docs", "locales")
 REQUIRED = (
     "osm-map.js",
     "feed-import.js",
+    "user-feed.js",
     "extensions.css",
     "CHANGELOG.md",
     "index.html",

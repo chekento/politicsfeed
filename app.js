@@ -542,7 +542,7 @@ function newsFilterControls(){
   const layout=E("div","news-filter-grid");
   const fields=[
     [L("publicationPeriod"),"news-period",state.newsPeriod,[["any",L("anyPublication")],["24h",L("last24h")],["7d",L("last7d")],["30d",L("last30d")]],value=>{state.newsPeriod=value}],
-    [L("sourceFeed"),"news-feed",state.newsFeed,[["ALL",L("allFeeds")],...newsSourcePool().filter(s=>s.enabled).map(s=>[s.id,s.name+(s.imported?" · "+L("feedImported"):"")])],value=>{state.newsFeed=value}],
+    [L("sourceFeed"),"news-feed",state.newsFeed,[["ALL",L("allFeeds")],...newsSourcePool().filter(s=>s.enabled).map(s=>[s.id,s.name+(s.imported?" · "+L(s.fetched?"feedFetched":"feedImported"):"")])],value=>{state.newsFeed=value}],
     [L("headlineTopic"),"news-topic",state.newsTopic,[["ALL",L("allTopics")],...(window.PoliticsRanking?.TOPICS||[]).map(t=>[t.id,topicName(t)])],value=>{state.newsTopic=value}],
     [L("newsStatus"),"news-freshness",state.newsFreshness,[["all",L("freshAndCached")],["fresh",L("freshOnly")],["stale",L("cachedOnly")]],value=>{state.newsFreshness=value}]
   ];
@@ -574,13 +574,14 @@ function articleItem(a,priorityInfo=null){
   origin.append(image,E("span","news-origin-code",a.country==="GLOBAL"?"WELT":a.country));
   origin.title="Originalillustration zum Quellengebiet; kein Nachrichtenfoto";
   const body=E("div","news-item-body");const topline=E("div","pill-row");
-  if(a.imported)topline.append(badge(L("feedImported"),"feed-import-badge"));
-  append(topline,badge(a.type==="official"?"Institution":"Journalismus",a.type==="official"?"":"muted"),badge("Quellengebiet: "+(a.region==="GLOBAL"?"International":a.region==="SH"?"Schleswig-Holstein":a.country==="DE"&&a.region!=="DE"?a.region:countryName(a.country))));if(a.stale)topline.append(badge("ALT · Quelle nicht erreichbar","warn"));
+  if(a.imported)topline.append(badge(L(a.fetched?"feedFetched":"feedImported"),"feed-import-badge"));
+  append(topline,badge(a.imported?L("feedOwnType"):a.type==="official"?"Institution":"Journalismus",a.type==="official"?"":"muted"),badge("Quellengebiet: "+(a.region==="GLOBAL"?"International":a.region==="SH"?"Schleswig-Holstein":a.country==="DE"&&a.region!=="DE"?a.region:countryName(a.country))));if(a.stale)topline.append(badge("ALT · Quelle nicht erreichbar","warn"));
   if(window.PoliticsParties&&partyRegistry.parties.length){
     const mentions=getPartyMatcher().find(a.title,{limit:2});
     for(const m of mentions)topline.append(badge("Parteienname: "+m.name.slice(0,36),"muted"));
   }
   const title=E("h3");title.append(A(a.title,a.url,""));const meta=E("div","meta");append(meta,E("span","",a.source_name),E("span","","·"),E("span","",time(a.published_at)));
+  if(a.imported&&a.imported_at)meta.append(E("span","",L("feedLoadedAt",{time:time(a.imported_at)})));
   append(body,topline,title,meta);
   const topics=window.PoliticsCharts?.matchedTopics(a)||[];
   if(topics.length){const tags=E("div","news-item-topics");for(const id of topics.slice(0,2))tags.append(E("span","",window.PoliticsRanking?.TOPICS.find(t=>t.id===id)?.name||id));body.append(tags)}
@@ -1422,6 +1423,7 @@ function sourceToolbox(){
     const actions=E("div","user-source-actions");
     actions.append(A("Website öffnen ↗",item.url,"btn outline"));
     actions.append(B(L("sourceEdit"),()=>editUserSource(item),"btn outline source-edit"));
+    actions.append(B(L("feedFetch"),()=>importUserFeed(item,true),"btn primary feed-fetch-button"));
     actions.append(B(L("feedImport"),()=>importUserFeed(item),"btn outline feed-import-button"));
     actions.append(B("Entfernen",()=>confirmSourceAction(item.name,()=>{
       state.userSources=window.PoliticsUserSources.remove(state.userSources,item.url);
@@ -1439,17 +1441,30 @@ function sourceToolbox(){
   content.append(info("Entfernen verlangt immer eine zweite Bestätigung. „Abbrechen“ verändert nichts. Ohne lokale Speicher-Einwilligung gehen die persönlichen Quellenlinks beim Schließen verloren."));
   box.append(content);return box;
 }
-function importUserFeed(item){
+function importUserFeed(item,online=false){
   const opener=document.activeElement,dialog=E("dialog","confirm-source feed-import-dialog"),heading=E("h2","",L("feedImportTitle")),form=E("form","feed-import-form"),file=E("input","field feed-import-file"),country=E("select","field"),status=E("p","note"),preview=E("ol","feed-import-preview"),actions=E("div","confirm-buttons");
+  if(online)heading.textContent=L("feedFetchTitle");
   heading.id="feed-import-title";dialog.setAttribute("aria-labelledby",heading.id);file.type="file";file.accept=".xml,.rss,.atom,.rdf,application/xml,text/xml,application/rss+xml,application/atom+xml";file.required=true;file.setAttribute("aria-label",L("feedFile"));country.setAttribute("aria-label",L("feedCountry"));country.append(new Option(L("feedUnassigned"),"GLOBAL"));for(const code of ISO)country.append(new Option(countryName(code),code));
-  status.setAttribute("role","status");const check=E("button","btn primary",L("feedPreview"));check.type="submit";const accept=B(L("feedConfirm"),()=>{if(!result)return;try{window.PoliticsFeedImport.commit(result);state.sourceToolsOpen=true;state.newsVisibleCount=null;render();dialog.close()}catch(e){status.textContent=L(e.message)}},"btn primary");accept.hidden=true;
-  let result=null,revision=0;
-  const invalidate=()=>{result=null;revision++;accept.hidden=true;preview.replaceChildren();status.textContent=""};file.addEventListener("change",invalidate);country.addEventListener("change",invalidate);
-  form.append(E("p","note",item.name+" · "+item.url),info(L("feedImportNote")),file,country,check,status,preview);actions.append(B(L("sourceEditCancel"),()=>dialog.close(),"btn outline"),accept);dialog.append(heading,form,actions);
-  form.addEventListener("submit",async event=>{event.preventDefault();invalidate();const version=revision,selected=file.files?.[0];if(!selected)return;if(selected.size>window.PoliticsFeedImport.MAX_BYTES){status.textContent=L("feedTooLarge");return}check.disabled=true;
-    try{const xml=await selected.text();if(!dialog.isConnected||revision!==version)return;result=window.PoliticsFeedImport.parse(xml,item,{country:country.value});status.textContent=L("feedPreviewCount",{count:result.articles.length,skipped:result.skipped});for(const article of result.articles.slice(0,12)){const li=E("li");li.append(E("strong","",article.title),E("small","",new URL(article.url).hostname+" · "+time(article.published_at)));preview.append(li)}accept.hidden=false}catch(error){if(dialog.isConnected&&revision===version)status.textContent=L(["feedTooLarge","feedEmpty","feedInvalid"].includes(error.message)?error.message:"feedInvalid")}finally{check.disabled=false}
+  status.setAttribute("role","status");const check=E("button","btn primary",L(online?"feedFetchPreview":"feedPreview"));check.type="submit";const accept=B(L("feedConfirm"),()=>{if(!result)return;try{window.PoliticsFeedImport.commit(result);state.sourceToolsOpen=true;state.newsVisibleCount=null;render();dialog.close()}catch(e){status.textContent=L(e.message)}},"btn primary");accept.hidden=true;
+  let result=null,revision=0,controller=null;
+  const invalidate=()=>{controller?.abort();controller=null;result=null;revision++;accept.hidden=true;preview.replaceChildren();status.textContent="";check.disabled=false};file.addEventListener("change",invalidate);country.addEventListener("change",invalidate);
+  if(online){file.required=false;file.hidden=true}
+  form.append(E("p","note",item.name+" · "+item.url),info(L(online?"feedFetchNote":"feedImportNote")),file,country,check,status,preview);actions.append(B(L("sourceEditCancel"),()=>dialog.close(),"btn outline"),accept);dialog.append(heading,form,actions);
+  form.addEventListener("submit",async event=>{
+    event.preventDefault();invalidate();const version=revision,selected=file.files?.[0];if(!online&&!selected)return;
+    if(selected?.size>window.PoliticsFeedImport.MAX_BYTES){status.textContent=L("feedTooLarge");return}
+    controller=new AbortController();const request=controller;check.disabled=true;if(online)status.textContent=L("feedFetching");
+    try{
+      const xml=online?await window.PoliticsUserFeed.load(item,{signal:request.signal}):await selected.text();
+      if(!dialog.isConnected||revision!==version)return;
+      result=window.PoliticsFeedImport.parse(xml,item,{country:country.value});
+      if(online){result.source.fetched=true;for(const article of result.articles)article.fetched=true}
+      status.textContent=L("feedPreviewCount",{count:result.articles.length,skipped:result.skipped});
+      for(const article of result.articles.slice(0,12)){const li=E("li");li.append(E("strong","",article.title),E("small","",new URL(article.url).hostname+" · "+time(article.published_at)));preview.append(li)}accept.hidden=false;
+    }catch(error){if(dialog.isConnected&&revision===version)status.textContent=L(["feedTooLarge","feedEmpty","feedInvalid","feedTimeout","feedRateLimited","feedBlocked","feedFetchFailed","feedBrowserBlocked","feedCancelled","feedBusy"].includes(error.message)?error.message:"feedInvalid")}
+    finally{if(dialog.isConnected&&revision===version)check.disabled=false}
   });
-  dialog.addEventListener("close",()=>{revision++;dialog.remove();const row=[...view.querySelectorAll('.user-source-item')].find(el=>el.dataset.sourceUrl===item.url);const target=row?.querySelector('.feed-import-button');if(target)target.focus();else if(opener?.isConnected)opener.focus()},{once:true});document.body.append(dialog);dialog.showModal();file.focus();
+  dialog.addEventListener("close",()=>{invalidate();dialog.remove();const row=[...view.querySelectorAll('.user-source-item')].find(el=>el.dataset.sourceUrl===item.url);const target=row?.querySelector(online?'.feed-fetch-button':'.feed-import-button');if(target)target.focus();else if(opener?.isConnected)opener.focus()},{once:true});document.body.append(dialog);dialog.showModal();if(online)check.focus();else file.focus();
 }
 function editUserSource(item){
   const dialog=E("dialog","confirm-source source-edit-dialog"),title=E("h2","",L("sourceEdit")),form=E("form","source-create-form");

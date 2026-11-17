@@ -1,3 +1,11 @@
+# Entwicklung 17.11.2026 · Lab 0.1.30
+
+Eigene öffentliche HTTPS-RSS-/Atom-/RDF-Quellen lassen sich gezielt direkt abrufen, mit Vorschau prüfen und für die Sitzung übernehmen. Browser-CORS-Fallback, nativer Android-Abruf, sichere Fehler-/Abbruchbehandlung, Ladezeit und klare Quellenkennzeichnung ergänzt. Keine automatischen Abos. [Bedienung und Grenzen](OWN-FEEDS.md).
+
+RSS erneut gemessen: **55/56** Feeds erfolgreich, **1.265 Titel**, davon **5 ältere Cache-Titel**. Ein rumänischer Feed lieferte kein gültiges Feedformat; die übrigen Quellen wurden weiter verarbeitet. **369 UI-Schlüssel je DE/EN/FR/ES**. Gesamtvision: **57,5 %** nach unveränderter 92-Teilziele-Rubrik. Test-/APK-Nachweis folgt im separaten Buildbericht.
+
+---
+
 # Entwicklung 17.11.2026 · Lab 0.1.29
 
 Aktuell: 1.197 Namenseinträge in 76 Ländern, neue Quellen-/Prüffilter und Türkisch/Bengali-Verbesserungen. [Aufnahme und Grenzen](PARTY-INTAKE-2026-11-17.md) · [92 Teilziele: 57,3 %](PROGRESS-DETAIL.md). Keine Vollerfassung oder aktuelle Rechtsstatus-Abnahme. Die folgenden Abschnitte sind Entwicklungshistorie.

@@ -1,3 +1,9 @@
+# Direktabruf eigener Quellen
+
+Ab Lab 0.1.30 ist zusätzlich zum Dateiimport ein bewusster HTTPS-Direktabruf mit Vorschau verfügbar. [Aktuelle Bedienung, Umfang und Prüfungen](OWN-FEEDS.md). Automatische Abos bleiben offen.
+
+---
+
 # PoliticsFeed · Persönliche Quellenverwaltung · Stand 16.11.2026
 
 Der Newsroom bietet ein **kleines Werkzeug im Quellenbereich**, „⚙ Persönliche Quellenwerkzeuge“, standardmäßig eingeklappt; alternativ über Einstellungen erreichbar. Es ist bewusst keine aufdringliche zentrale Funktion.
