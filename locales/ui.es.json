@@ -222,7 +222,7 @@
     "partyCatalogSearch": "Buscar en el directorio de partidos",
     "partySearchButton": "Buscar partidos",
     "partyFoundNames": "Nombres encontrados",
-    "partyReviewedRecords": "Registros revisados",
+    "partyReviewedRecords": "Estatus legal revisado aparte",
     "partyStartedCountries": "Países con catálogo iniciado",
     "partyNoCountryCatalog": "Aún no se ha importado un directorio para este país. Esto no significa que no existan partidos allí.",
     "partyIncompleteSource": "La cobertura de fuentes es incompleta. La cifra no es un total nacional confirmado oficialmente.",
@@ -340,6 +340,22 @@
     "feedRemove": "Eliminar importación de sesión",
     "feedToolboxNote": "Añade enlaces HTTPS, oculta fuentes del catálogo e importa archivos RSS/Atom con vista previa para esta sesión. La descarga automática de URL personales aún no está disponible.",
     "nativeFeedNote": "Actualiza las fuentes predefinidas desde este dispositivo sin servidor de instantáneas. No se descargan URL personales. La sincronización con servidor y las actualizaciones automáticas requieren un punto de conexión configurado.",
-    "nativeFeedRefresh": "Actualizar fuentes en directo"
+    "nativeFeedRefresh": "Actualizar fuentes en directo",
+    "partyEvidenceFilter": "Filtrar base documental",
+    "partyAllEvidence": "Todos los tipos de fuente",
+    "partyReviewFilter": "Filtrar calendario de revisión",
+    "partyAllReview": "Todos los calendarios",
+    "partyReviewScheduled": "Próxima revisión programada",
+    "partyReviewDue": "Revisión de la fuente pendiente",
+    "partyReviewUnknown": "Calendario ausente o no válido",
+    "partyReviewMeaning": "El calendario se refiere a la fuente. No confirma el estatus legal ni la elegibilidad electoral actual. Las cifras por país cuentan nombres catalogados.",
+    "partyElectionReference": "Referencia electoral: {date} · fuente fechada",
+    "partyIpuSource": "Archivo electoral de la UIP: compilación interparlamentaria con referencias, distinta de un registro nacional de partidos. La referencia electoral no acredita el estado actual.",
+    "partyCountryOption": "{country} · {count} nombres",
+    "partyCountryMissing": "{country} · sin nombres catalogados",
+    "partyFilterRegistered": "Lista de nombres del registro",
+    "partyFilterParliament": "Denominación parlamentaria",
+    "partyFilterElectoral": "Lista electoral/de participantes",
+    "partyFilterManifesto": "Lista de programas/documentos"
   }
 }

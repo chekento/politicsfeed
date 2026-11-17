@@ -1,0 +1,1696 @@
+{
+  "schema": 1,
+  "checked_on": "2026-11-17",
+  "release": "0.1.29-lab",
+  "scope": "Reviewed intake of source labels, not legal party-status verification",
+  "groups": [
+    {
+      "country": "TR",
+      "entity_kind": "registered_name",
+      "source": {
+        "authority": "Yargıtay Cumhuriyet Başsavcılığı",
+        "url": "https://www.yargitaycb.gov.tr/sipars",
+        "accessed_on": "2026-11-17",
+        "scope_note": "Names and short labels from the public prosecutor register page accessed 2026-11-17. Three empty placeholder rows excluded. Page membership-count update label is not treated as the edition date of every row. No membership counts, founders, addresses or legal/current activity verification imported.",
+        "snapshot_sha256": "335d146a3f7cc644acd67a80efc15f84907b6f5850a1e96e12efc9124663e0bc"
+      },
+      "records": [
+        {
+          "name": "ADALET BİRLİK PARTİSİ",
+          "short_name": "AB PARTİ"
+        },
+        {
+          "name": "ADALET PARTİSİ",
+          "short_name": "AP"
+        },
+        {
+          "name": "ADALET TÜRKİYE PARTİSİ",
+          "short_name": null
+        },
+        {
+          "name": "ADALET VE ÇAĞRI PARTİSİ",
+          "short_name": "AÇP"
+        },
+        {
+          "name": "ADALET VE GENÇLİK PARTİSİ",
+          "short_name": "SÜPER PARTİ"
+        },
+        {
+          "name": "ADALET VE HÜRRİYET PARTİSİ",
+          "short_name": "AHP"
+        },
+        {
+          "name": "ADALET VE KALKINMA PARTİSİ",
+          "short_name": "AK PARTİ"
+        },
+        {
+          "name": "ADİL TÜRKİYE PARTİSİ",
+          "short_name": "ATP"
+        },
+        {
+          "name": "AKLI SELİM GENÇLER PARTİSİ",
+          "short_name": "ASGEP"
+        },
+        {
+          "name": "ALTERNATİF PARTİ",
+          "short_name": "ALTERNATİF PARTİ"
+        },
+        {
+          "name": "ANADOLU BİRLİĞİ PARTİSİ",
+          "short_name": "ABP"
+        },
+        {
+          "name": "ANADOLU CUMHURİYET PARTİSİ",
+          "short_name": "ACP"
+        },
+        {
+          "name": "ANADOLU ÇINARLARI PARTİSİ",
+          "short_name": "AÇI PARTİSİ"
+        },
+        {
+          "name": "ANADOLU MEDENİYET PARTİSİ",
+          "short_name": "ANA PARTİ"
+        },
+        {
+          "name": "ANAHTAR PARTİ",
+          "short_name": "A PARTİ"
+        },
+        {
+          "name": "ANAVATAN PARTİSİ",
+          "short_name": "ANAP"
+        },
+        {
+          "name": "ANA YOL PARTİSİ",
+          "short_name": "ANA YOL"
+        },
+        {
+          "name": "ASİL PARTİ",
+          "short_name": "ASLP"
+        },
+        {
+          "name": "ATA PARTİ",
+          "short_name": "ATA PARTİ"
+        },
+        {
+          "name": "AYDINLIK GELECEĞİN PARTİSİ",
+          "short_name": "AYGİP"
+        },
+        {
+          "name": "BAĞIMSIZLIK PARTİSİ",
+          "short_name": "BAP"
+        },
+        {
+          "name": "BAĞIMSIZ TÜRKİYE PARTİSİ",
+          "short_name": "BTP"
+        },
+        {
+          "name": "BARIŞ VE EŞİTLİK PARTİSİ",
+          "short_name": "BEP"
+        },
+        {
+          "name": "BEREKET PARTİSİ",
+          "short_name": "BRK.P."
+        },
+        {
+          "name": "BİRLEŞİK DEVRİMCİ PARTİ",
+          "short_name": "DEVRİMCİ PARTİ"
+        },
+        {
+          "name": "BİRLEŞİK KOMÜNİST PARTİ",
+          "short_name": "BKP"
+        },
+        {
+          "name": "BİRLİK VE İLERLEME PARTİSİ",
+          "short_name": "BİR PARTİ"
+        },
+        {
+          "name": "BİRLİK VE YÜKSELİŞ PARTİSİ",
+          "short_name": "BYP"
+        },
+        {
+          "name": "BİZİM PARTİ",
+          "short_name": "BİZİM PARTİ"
+        },
+        {
+          "name": "BÜYÜK BİRLİK PARTİSİ",
+          "short_name": "BBP"
+        },
+        {
+          "name": "BÜYÜK DEĞİŞİM BİRLİK PARTİSİ",
+          "short_name": "BDBP"
+        },
+        {
+          "name": "BÜYÜK İKTİDAR PARTİSİ",
+          "short_name": "Bİ PARTİ"
+        },
+        {
+          "name": "BÜYÜK MEDENİYET PARTİSİ",
+          "short_name": null
+        },
+        {
+          "name": "BÜYÜK PARTİ",
+          "short_name": "BP"
+        },
+        {
+          "name": "BÜYÜK TÜRKİYE PARTİSİ",
+          "short_name": null
+        },
+        {
+          "name": "CİHAN PARTİSİ",
+          "short_name": "CİHAP"
+        },
+        {
+          "name": "CUMHURİYETÇİ AYDINLIK PARTİSİ",
+          "short_name": "CUMHURİYETÇİ"
+        },
+        {
+          "name": "CUMHURİYETÇİ MİLLETİN PARTİSİ",
+          "short_name": "CMP"
+        },
+        {
+          "name": "CUMHURİYETÇİ SOL PARTİ",
+          "short_name": "CSP"
+        },
+        {
+          "name": "CUMHURİYETÇİ VATANSEVERLER PARTİSİ",
+          "short_name": "CVP"
+        },
+        {
+          "name": "CUMHURİYET EMEK PARTİSİ",
+          "short_name": "CEM PARTİ"
+        },
+        {
+          "name": "CUMHURİYET HALK PARTİSİ",
+          "short_name": "CHP"
+        },
+        {
+          "name": "CUMHURİYET PARTİSİ",
+          "short_name": "CUMHURİYET"
+        },
+        {
+          "name": "CUMHURİYET VE ADALET PARTİSİ",
+          "short_name": "CAP"
+        },
+        {
+          "name": "CUMHURİYET VE İSTİKLAL PARTİSİ",
+          "short_name": "CİP PARTİ"
+        },
+        {
+          "name": "CUMHURİYET VE KALKINMA ANA PARTİSİ",
+          "short_name": "ANA PARTİSİ"
+        },
+        {
+          "name": "ÇAĞDAŞ TÜRKİYE PARTİSİ",
+          "short_name": "ÇAĞDAŞ TÜRKİYE"
+        },
+        {
+          "name": "ÇAĞDAŞ YENİ NESİL PARTİSİ",
+          "short_name": "Ç.Y.N.P"
+        },
+        {
+          "name": "ÇOĞULCU DEMOKRASİ PARTİSİ",
+          "short_name": "ÇDP"
+        },
+        {
+          "name": "DEĞER PARTİSİ",
+          "short_name": "DEĞER PARTİSİ"
+        },
+        {
+          "name": "DEMOKRASİ VE ATILIM PARTİSİ",
+          "short_name": "DEVA PARTİSİ"
+        },
+        {
+          "name": "DEMOKRASİ ZAMANI PARTİSİ",
+          "short_name": "DEZA-PAR"
+        },
+        {
+          "name": "DEMOKRATİK BÖLGELER PARTİSİ",
+          "short_name": "DBP"
+        },
+        {
+          "name": "DEMOKRATİK SOL PARTİ",
+          "short_name": "DSP"
+        },
+        {
+          "name": "DEMOKRAT PARTİ",
+          "short_name": "DP"
+        },
+        {
+          "name": "DENGE PARTİSİ",
+          "short_name": "DENGE"
+        },
+        {
+          "name": "DEVLET PARTİSİ",
+          "short_name": "DEVLET PARTİSİ"
+        },
+        {
+          "name": "DEVRİMCİ İŞÇİ PARTİSİ",
+          "short_name": "DİP"
+        },
+        {
+          "name": "DEVRİMCİ SOSYALİST İŞÇİ PARTİSİ",
+          "short_name": "DSİP"
+        },
+        {
+          "name": "DEVRİM PARTİSİ",
+          "short_name": "DEVRİM"
+        },
+        {
+          "name": "DİRİLİŞ VE DEĞİŞİM PARTİSİ",
+          "short_name": "DDP"
+        },
+        {
+          "name": "DOĞRU PARTİ",
+          "short_name": "DOĞRU PARTİ"
+        },
+        {
+          "name": "DOĞRU YOL PARTİSİ",
+          "short_name": "DYP"
+        },
+        {
+          "name": "DOĞUŞ PARTİSİ",
+          "short_name": null
+        },
+        {
+          "name": "DOST PARTİ",
+          "short_name": null
+        },
+        {
+          "name": "EBEDİ NİZAM PARTİSİ",
+          "short_name": "ENPA"
+        },
+        {
+          "name": "EGEMEN TÜRKİYE PARTİSİ",
+          "short_name": "ETP"
+        },
+        {
+          "name": "EMEKÇİ HAREKET PARTİSİ",
+          "short_name": "EHP"
+        },
+        {
+          "name": "EMEKLİLER VE YURTTAŞLAR PARTİSİ",
+          "short_name": "EYP"
+        },
+        {
+          "name": "EMEK PARTİSİ",
+          "short_name": "EMEP"
+        },
+        {
+          "name": "EŞİTLİK VE ADALET PARTİSİ",
+          "short_name": "EVAP"
+        },
+        {
+          "name": "EVRENSEL MEDENİYET PARTİSİ",
+          "short_name": "EMP"
+        },
+        {
+          "name": "EZİLENLERİN SOSYALİST PARTİSİ",
+          "short_name": "ESP"
+        },
+        {
+          "name": "FETİH PARTİSİ",
+          "short_name": "FETİH"
+        },
+        {
+          "name": "GENÇ PARTİ",
+          "short_name": "GENÇPARTİ"
+        },
+        {
+          "name": "GENÇ TÜRKİYE PARTİSİ",
+          "short_name": "GTP"
+        },
+        {
+          "name": "GÜÇ BİRLİĞİ PARTİSİ",
+          "short_name": "GBP"
+        },
+        {
+          "name": "GÜÇLÜ ANADOLU PARTİSİ",
+          "short_name": "GAP"
+        },
+        {
+          "name": "GÜÇLÜ PARTİ",
+          "short_name": "GP"
+        },
+        {
+          "name": "GÜÇLÜ TÜRKİYE PARTİSİ",
+          "short_name": null
+        },
+        {
+          "name": "GÜÇLÜ YOL PARTİSİ",
+          "short_name": "GYP"
+        },
+        {
+          "name": "GÜVEN ADALET VE AYDINLIK PARTİSİ",
+          "short_name": "GAAP"
+        },
+        {
+          "name": "GÜZEL PARTİ",
+          "short_name": null
+        },
+        {
+          "name": "HAK BİRLİĞİ HAREKETİ PARTİSİ",
+          "short_name": "HAKBİR"
+        },
+        {
+          "name": "HAKTA BİRLİK PARTİSİ",
+          "short_name": null
+        },
+        {
+          "name": "HAK VE ADALET PARTİSİ",
+          "short_name": "HAP"
+        },
+        {
+          "name": "HAK VE HAKİKAT PARTİSİ",
+          "short_name": "HAK PARTİ"
+        },
+        {
+          "name": "HAK VE HUZUR PARTİSİ",
+          "short_name": "HHP"
+        },
+        {
+          "name": "HAK VE ÖZGÜRLÜKLER PARTİSİ",
+          "short_name": "HAK-PAR"
+        },
+        {
+          "name": "HALKIN KURTULUŞ PARTİSİ",
+          "short_name": "HKP"
+        },
+        {
+          "name": "HALKIN SESİ PARTİSİ",
+          "short_name": "HSP"
+        },
+        {
+          "name": "HALKLARIN DEMOKRATİK PARTİSİ",
+          "short_name": "HDP"
+        },
+        {
+          "name": "HALKLARIN EŞİTLİK VE DEMOKRASİ PARTİSİ",
+          "short_name": "DEM PARTİ"
+        },
+        {
+          "name": "HUZUR VE GÜVEN PARTİSİ",
+          "short_name": "HUZUR VE GÜVEN"
+        },
+        {
+          "name": "HÜR DAVA PARTİSİ",
+          "short_name": "HÜDA PAR"
+        },
+        {
+          "name": "HÜRRİYET PARTİSİ",
+          "short_name": null
+        },
+        {
+          "name": "İNSANCA YAŞAM PARTİSİ",
+          "short_name": "İYP"
+        },
+        {
+          "name": "İNSAN VE ÖZGÜRLÜK PARTİSİ",
+          "short_name": null
+        },
+        {
+          "name": "İŞÇİ DEMOKRASİSİ PARTİSİ",
+          "short_name": "İDP"
+        },
+        {
+          "name": "İYİ PARTİ",
+          "short_name": "İYİ PARTİ"
+        },
+        {
+          "name": "KADIN PARTİSİ",
+          "short_name": "KP"
+        },
+        {
+          "name": "KARAR PARTİ",
+          "short_name": "KARAR PARTİ"
+        },
+        {
+          "name": "KIZILELMA PARTİSİ",
+          "short_name": "KP"
+        },
+        {
+          "name": "KIZIL PARTİ",
+          "short_name": "KIZIL PARTİ"
+        },
+        {
+          "name": "KOMÜNİST PARTİ",
+          "short_name": null
+        },
+        {
+          "name": "KUTLU PARTİ",
+          "short_name": "KUTLU PARTİ"
+        },
+        {
+          "name": "KÜRESEL ADALET VE LİYAKAT PARTİSİ",
+          "short_name": "KALP"
+        },
+        {
+          "name": "LİBERAL DEMOKRAT PARTİ",
+          "short_name": "LDP"
+        },
+        {
+          "name": "LİBERAL PARTİ",
+          "short_name": "LP"
+        },
+        {
+          "name": "MERKEZ ANA PARTİ",
+          "short_name": "MAP"
+        },
+        {
+          "name": "MERKEZ PARTİ",
+          "short_name": "MEP"
+        },
+        {
+          "name": "MERKEZ SAĞ PARTİ",
+          "short_name": "MS.PARTİ"
+        },
+        {
+          "name": "MİLLET PARTİSİ",
+          "short_name": "MİLLET"
+        },
+        {
+          "name": "MİLLİ BERABERLİK PARTİSİ",
+          "short_name": null
+        },
+        {
+          "name": "MİLLİ BİRLİK VE GELİŞİM PARTİSİ",
+          "short_name": null
+        },
+        {
+          "name": "MİLLİ DİRİLİŞ PARTİSİ",
+          "short_name": "MDP"
+        },
+        {
+          "name": "MİLLİ KALKINMA PARTİSİ",
+          "short_name": "MKP"
+        },
+        {
+          "name": "MİLLİ MÜCADELE PARTİSİ",
+          "short_name": "MMP"
+        },
+        {
+          "name": "MİLLİ PARTİ",
+          "short_name": "MİLLİ PARTİ"
+        },
+        {
+          "name": "MİLLİ ULUSAL PARTİ",
+          "short_name": "MUP"
+        },
+        {
+          "name": "MİLLİYETÇİ CUMHURİYET PARTİSİ",
+          "short_name": "MCP"
+        },
+        {
+          "name": "MİLLİYETÇİ HAREKET PARTİSİ",
+          "short_name": "MHP"
+        },
+        {
+          "name": "MİLLİYETÇİ TÜRKİYE PARTİSİ",
+          "short_name": "MTP"
+        },
+        {
+          "name": "MİLLİ YOL PARTİSİ",
+          "short_name": "MİLLİ YOL"
+        },
+        {
+          "name": "MÜDAFAA-İ HUKUK HAREKETİ PARTİSİ",
+          "short_name": "MHHP"
+        },
+        {
+          "name": "OCAK PARTİSİ",
+          "short_name": "OCAK"
+        },
+        {
+          "name": "OSMANLI PARTİSİ",
+          "short_name": "OSMANLI"
+        },
+        {
+          "name": "OSMANLI YİĞİTLERİ PARTİSİ",
+          "short_name": null
+        },
+        {
+          "name": "ÖNCE VATAN PARTİSİ",
+          "short_name": "ÖNCE VATAN PARTİSİ"
+        },
+        {
+          "name": "ÖTÜKEN BİRLİĞİ PARTİSİ",
+          "short_name": "ÖTÜKEN"
+        },
+        {
+          "name": "ÖZGÜRLÜK VE SOSYALİZM PARTİSİ",
+          "short_name": "ÖSP"
+        },
+        {
+          "name": "SAADET PARTİSİ",
+          "short_name": "SAADET"
+        },
+        {
+          "name": "SAĞDUYU PARTİSİ",
+          "short_name": "SAGDUYU"
+        },
+        {
+          "name": "SAĞ PARTİ",
+          "short_name": "SAĞ"
+        },
+        {
+          "name": "SEVGİ VE SAYGI PARTİSİ",
+          "short_name": "SVS"
+        },
+        {
+          "name": "SOL PARTİ",
+          "short_name": "SOL PARTİ"
+        },
+        {
+          "name": "SON PARTİ",
+          "short_name": "SON PARTİ"
+        },
+        {
+          "name": "SOSYAL DEMOKRAT HALKÇI PARTİ",
+          "short_name": "SHP"
+        },
+        {
+          "name": "SOSYALİST CUMHURİYET PARTİSİ",
+          "short_name": "SCP"
+        },
+        {
+          "name": "SOSYALİST EMEKÇİLER PARTİSİ",
+          "short_name": "SEP"
+        },
+        {
+          "name": "SOSYALİST EŞİTLİK PARTİSİ-DÖRDÜNCÜ ENTERNASYONAL",
+          "short_name": "SOSYALİST EŞİTLİK PARTİSİ"
+        },
+        {
+          "name": "SOSYALİST İKTİDAR PARTİSİ",
+          "short_name": "SİP"
+        },
+        {
+          "name": "SOSYALİST YENİDEN KURULUŞ PARTİSİ",
+          "short_name": "SYKP"
+        },
+        {
+          "name": "TEKNOLOJİ KALKINMA PARTİSİ",
+          "short_name": "TEK PARTİ"
+        },
+        {
+          "name": "TOPLUMCU KURTULUŞ PARTİSİ",
+          "short_name": "1920 TKP"
+        },
+        {
+          "name": "TOPLUMSAL ÖZGÜRLÜK PARTİSİ",
+          "short_name": "TÖP"
+        },
+        {
+          "name": "TOPRAK PARTİSİ",
+          "short_name": "TP"
+        },
+        {
+          "name": "TUĞRA PARTİSİ",
+          "short_name": "TP"
+        },
+        {
+          "name": "TURAN HAREKETİ PARTİSİ",
+          "short_name": "TURAN"
+        },
+        {
+          "name": "TURAN PARTİSİ",
+          "short_name": "TURAN PARTİSİ"
+        },
+        {
+          "name": "TÜRKİYE EMEKLİLER PARTİSİ",
+          "short_name": "TEP"
+        },
+        {
+          "name": "TÜRKİYE EMEKLİLER VE ÇALIŞANLAR PARTİSİ",
+          "short_name": "TEÇPAR"
+        },
+        {
+          "name": "TÜRKİYE EMEKLİLER VE EMEKÇİLER PARTİSİ",
+          "short_name": "TEEP"
+        },
+        {
+          "name": "TÜRKİYE GÜVEN PARTİSİ",
+          "short_name": "TGP"
+        },
+        {
+          "name": "TÜRKİYE İŞÇİ PARTİSİ",
+          "short_name": "TİP"
+        },
+        {
+          "name": "TÜRKİYE İTTİFAKI PARTİSİ",
+          "short_name": "TÜRKİYE İTTİFAKI"
+        },
+        {
+          "name": "TÜRKİYE KOMÜNİST HAREKETİ",
+          "short_name": "TKH"
+        },
+        {
+          "name": "TÜRKİYE KOMÜNİST PARTİSİ",
+          "short_name": "TKP"
+        },
+        {
+          "name": "TÜRKİYE'M PARTİSİ",
+          "short_name": "TÜRKİYE'M PARTİSİ"
+        },
+        {
+          "name": "TÜRKİYE'NİN SESİ ALTINÇAĞ PARTİSİ",
+          "short_name": "SES PARTİSİ"
+        },
+        {
+          "name": "TÜRKİYE SOSYALİST İŞÇİ PARTİSİ",
+          "short_name": "TSİP"
+        },
+        {
+          "name": "TÜRKİYE SOSYALİST PARTİSİ",
+          "short_name": "TSP"
+        },
+        {
+          "name": "TÜRKİYE UYANIŞ PARTİSİ",
+          "short_name": "TUP"
+        },
+        {
+          "name": "TÜRKİYE YÜZYILI PARTİSİ",
+          "short_name": null
+        },
+        {
+          "name": "ULUSAL KURTULUŞ VE AND BİRLİĞİ PARTİSİ",
+          "short_name": "UKAB"
+        },
+        {
+          "name": "ULUSAL PARTİ",
+          "short_name": "ULUSAL PARTİ"
+        },
+        {
+          "name": "ULUSUN PARTİSİ",
+          "short_name": "UP"
+        },
+        {
+          "name": "UMUDA YÜRÜYÜŞ PARTİSİ",
+          "short_name": "UYP"
+        },
+        {
+          "name": "ÜLKEM PARTİSİ",
+          "short_name": "ÜLKEM"
+        },
+        {
+          "name": "ÜRETEN TÜRKİYE PARTİSİ",
+          "short_name": "ÜTP"
+        },
+        {
+          "name": "VATAN PARTİSİ",
+          "short_name": "VATAN PARTİSİ"
+        },
+        {
+          "name": "VATAN VE HÜRRİYET PARTİSİ",
+          "short_name": "HÜR VATAN"
+        },
+        {
+          "name": "YENİ ÇAĞ PARTİSİ",
+          "short_name": "YÇP"
+        },
+        {
+          "name": "YENİDEN DİRİLİŞ PARTİSİ",
+          "short_name": "YDP"
+        },
+        {
+          "name": "YENİDEN DOĞUŞ PARTİSİ",
+          "short_name": "DOĞUŞ"
+        },
+        {
+          "name": "YENİDEN REFAH PARTİSİ",
+          "short_name": "YENİDEN REFAH"
+        },
+        {
+          "name": "YENİDEN UMUT PARTİSİ",
+          "short_name": "YUP"
+        },
+        {
+          "name": "YENİLİK PARTİSİ",
+          "short_name": "YP"
+        },
+        {
+          "name": "YENİ PARTİ",
+          "short_name": "YENİ PARTİ"
+        },
+        {
+          "name": "YENİ TÜRKİYE PARTİSİ",
+          "short_name": "YTP"
+        },
+        {
+          "name": "YENİ YOL",
+          "short_name": "YENİ YOL"
+        },
+        {
+          "name": "YENİ YÜZYIL PARTİSİ",
+          "short_name": "YENİ YÜZYIL"
+        },
+        {
+          "name": "YERLİ VE MİLLİ PARTİ",
+          "short_name": "YMP"
+        },
+        {
+          "name": "YEŞİL SOL PARTİ",
+          "short_name": "YSP"
+        },
+        {
+          "name": "YURT PARTİSİ",
+          "short_name": "YURT-P"
+        },
+        {
+          "name": "YÜCE DİRİLİŞ PARTİSİ",
+          "short_name": "YÜCE DİRİ-P"
+        },
+        {
+          "name": "YÜKSELEN TÜRKİYE PARTİSİ",
+          "short_name": "YT-PARTİ"
+        },
+        {
+          "name": "YÜKSELİŞ PARTİSİ",
+          "short_name": "YÜKSELİŞ"
+        },
+        {
+          "name": "ZAFER PARTİSİ",
+          "short_name": null
+        }
+      ]
+    },
+    {
+      "country": "BD",
+      "entity_kind": "registered_name",
+      "source": {
+        "authority": "Bangladesh Election Commission",
+        "url": "https://ecs.gov.bd/en/page/political-parties?lang=en",
+        "accessed_on": "2026-11-17",
+        "scope_note": "Original Bengali labels. Three blank rows and one explicitly suspended source row excluded from this partial name intake. Registration dates are not imported as validity periods. No full legal-status audit or claim that the source count equals all political organisations.",
+        "snapshot_sha256": "b72ebf85aca9851a449ab315969bdee753764ea3e72a9a80a96a37b8afe162b4"
+      },
+      "records": [
+        {
+          "name": "লিবারেল ডেমোক্রেটিক পার্টি - এলডিপি",
+          "source_key": "ecs-001"
+        },
+        {
+          "name": "জাতীয় পার্টি - জেপি",
+          "source_key": "ecs-002"
+        },
+        {
+          "name": "বাংলাদেশের সাম্যবাদী দল (এম.এল)",
+          "source_key": "ecs-003"
+        },
+        {
+          "name": "কৃষক শ্রমিক জনতা লীগ",
+          "source_key": "ecs-004"
+        },
+        {
+          "name": "বাংলাদেশের কমিউনিস্ট পার্টি",
+          "source_key": "ecs-005"
+        },
+        {
+          "name": "বাংলাদেশ জাতীয়তাবাদী দল - বি.এন.পি",
+          "source_key": "ecs-007"
+        },
+        {
+          "name": "গণতন্ত্রী পার্টি",
+          "source_key": "ecs-008"
+        },
+        {
+          "name": "বাংলাদেশ ন্যাশনাল আওয়ামী পার্টি",
+          "source_key": "ecs-009"
+        },
+        {
+          "name": "বাংলাদেশের ওয়ার্কার্স পার্টি",
+          "source_key": "ecs-010"
+        },
+        {
+          "name": "বিকল্পধারা বাংলাদেশ",
+          "source_key": "ecs-011"
+        },
+        {
+          "name": "জাতীয় পার্টি",
+          "source_key": "ecs-012"
+        },
+        {
+          "name": "জাতীয় সমাজতান্ত্রিক দল-জাসদ",
+          "source_key": "ecs-013"
+        },
+        {
+          "name": "বাংলাদেশ জামায়াতে ইসলামী",
+          "source_key": "ecs-014"
+        },
+        {
+          "name": "জাতীয় সমাজতান্ত্রিক দল-জেএসডি",
+          "source_key": "ecs-015"
+        },
+        {
+          "name": "জাকের পার্টি",
+          "source_key": "ecs-016"
+        },
+        {
+          "name": "বাংলাদেশের সমাজতান্ত্রিক দল-বাসদ",
+          "source_key": "ecs-017"
+        },
+        {
+          "name": "বাংলাদেশ জাতীয় পার্টি-বিজেপি",
+          "source_key": "ecs-018"
+        },
+        {
+          "name": "বাংলাদেশ তরিকত ফেডারেশন",
+          "source_key": "ecs-019"
+        },
+        {
+          "name": "বাংলাদেশ খেলাফত আন্দোলন",
+          "source_key": "ecs-020"
+        },
+        {
+          "name": "বাংলাদেশ মুসলিম লীগ",
+          "source_key": "ecs-021"
+        },
+        {
+          "name": "ন্যাশনাল পিপলস্‌ পার্টি (এনপিপি)",
+          "source_key": "ecs-022"
+        },
+        {
+          "name": "জমিয়তে উলামায়ে ইসলাম বাংলাদেশ",
+          "source_key": "ecs-023"
+        },
+        {
+          "name": "গণফোরাম",
+          "source_key": "ecs-024"
+        },
+        {
+          "name": "গণফ্রন্ট",
+          "source_key": "ecs-025"
+        },
+        {
+          "name": "বাংলাদেশ ন্যাশনাল আওয়ামী পার্টি-বাংলাদেশ ন্যাপ",
+          "source_key": "ecs-027"
+        },
+        {
+          "name": "বাংলাদেশ জাতীয় পার্টি",
+          "source_key": "ecs-028"
+        },
+        {
+          "name": "ইসলামিক ফ্রন্ট বাংলাদেশ",
+          "source_key": "ecs-030"
+        },
+        {
+          "name": "বাংলাদেশ কল্যাণ পার্টি",
+          "source_key": "ecs-031"
+        },
+        {
+          "name": "ইসলামী ঐক্যজোট",
+          "source_key": "ecs-032"
+        },
+        {
+          "name": "বাংলাদেশ খেলাফত মজলিস",
+          "source_key": "ecs-033"
+        },
+        {
+          "name": "ইসলামী আন্দোলন বাংলাদেশ",
+          "source_key": "ecs-034"
+        },
+        {
+          "name": "বাংলাদেশ ইসলামী ফ্রন্ট",
+          "source_key": "ecs-035"
+        },
+        {
+          "name": "জাতীয় গণতান্ত্রিক পার্টি-জাগপা",
+          "source_key": "ecs-036"
+        },
+        {
+          "name": "বাংলাদেশের বিপ্লবী ওয়ার্কার্স পার্টি",
+          "source_key": "ecs-037"
+        },
+        {
+          "name": "খেলাফত মজলিস",
+          "source_key": "ecs-038"
+        },
+        {
+          "name": "বাংলাদেশ মুসলিম লীগ-বিএমএল",
+          "source_key": "ecs-040"
+        },
+        {
+          "name": "বাংলাদেশ সাংস্কৃতিক মুক্তিজোট (মুক্তিজোট)",
+          "source_key": "ecs-041"
+        },
+        {
+          "name": "বাংলাদেশ ন্যাশনালিস্ট ফ্রন্ট-বিএনএফ",
+          "source_key": "ecs-042"
+        },
+        {
+          "name": "জাতীয়তাবাদী গণতান্ত্রিক আন্দোলন-এনডিএম",
+          "source_key": "ecs-043"
+        },
+        {
+          "name": "বাংলাদেশ কংগ্রেস",
+          "source_key": "ecs-044"
+        },
+        {
+          "name": "তৃণমূল বিএনপি",
+          "source_key": "ecs-045"
+        },
+        {
+          "name": "ইনসানিয়াত বিপ্লব বাংলাদেশ",
+          "source_key": "ecs-046"
+        },
+        {
+          "name": "বাংলাদেশ জাতীয় সমাজতান্ত্রিক দল-বাংলাদেশ জাসদ",
+          "source_key": "ecs-047"
+        },
+        {
+          "name": "বাংলাদেশ জাতীয়তাবাদী আন্দোলন-বিএনএম",
+          "source_key": "ecs-048"
+        },
+        {
+          "name": "বাংলাদেশ সুপ্রীম পার্টি (বি.এস.পি)",
+          "source_key": "ecs-049"
+        },
+        {
+          "name": "আমার বাংলাদেশ পার্টি (এবি পার্টি)",
+          "source_key": "ecs-050"
+        },
+        {
+          "name": "গণঅধিকার পরিষদ (জিওপি)",
+          "source_key": "ecs-051"
+        },
+        {
+          "name": "নাগরিক ঐক্য",
+          "source_key": "ecs-052"
+        },
+        {
+          "name": "গণসংহতি আন্দোলন",
+          "source_key": "ecs-053"
+        },
+        {
+          "name": "বাংলাদেশ ডেভেলপমেন্ট পার্টি",
+          "source_key": "ecs-054"
+        },
+        {
+          "name": "বাংলাদেশ মাইনরিটি জনতা পার্টি (বিএমজেপি)",
+          "source_key": "ecs-055"
+        },
+        {
+          "name": "বাংলাদেশ লেবার পার্টি",
+          "source_key": "ecs-056"
+        },
+        {
+          "name": "বাংলাদেশ রিপাবলিকান পার্টি (বিআরপি)",
+          "source_key": "ecs-057"
+        },
+        {
+          "name": "জাতীয় নাগরিক পার্টি-এনসিপি",
+          "source_key": "ecs-058"
+        },
+        {
+          "name": "বাংলাদেশের সমাজতান্ত্রিক দল (মার্কসবাদী)",
+          "source_key": "ecs-059"
+        },
+        {
+          "name": "জনতার দল",
+          "source_key": "ecs-060"
+        },
+        {
+          "name": "আমজনতার দল",
+          "source_key": "ecs-061"
+        },
+        {
+          "name": "বাংলাদেশ সমঅধিকার পার্টি (বিইপি)",
+          "source_key": "ecs-062"
+        },
+        {
+          "name": "বাংলাদেশ নেজামে ইসলাম পার্টি",
+          "source_key": "ecs-063"
+        }
+      ]
+    },
+    {
+      "country": "ID",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Pemerintah Kabupaten Balangan · Satu Data",
+        "url": "https://dakukeren.balangankab.go.id/datasets/daftar-nama-partai-politik-peserta-pemilihan-umum-2024",
+        "accessed_on": "2026-11-17",
+        "scope_note": "2024 election participant names published by an Indonesian local-government open-data portal, attributed there to KPU election administration. Includes 18 national and six Aceh regional labels. Original source spelling preserved; no current 2026 eligibility assertion or national-register audit.",
+        "snapshot_sha256": "1b8af9c29e5b5512f82ddadbd3dd6f0e6d4bf52be70d764ee840292649e1ed7f",
+        "election_on": "2024-02-14"
+      },
+      "records": [
+        {
+          "name": "Partai Kebangkitan Bangsa",
+          "short_name": "PKB",
+          "jurisdiction": "national"
+        },
+        {
+          "name": "Partai Gerakan Indonesia Raya",
+          "short_name": "Partai GERINDRA",
+          "jurisdiction": "national"
+        },
+        {
+          "name": "Partai Demokrasi Indonesia Perjuangan",
+          "short_name": "PDI PERJUANGAN",
+          "jurisdiction": "national"
+        },
+        {
+          "name": "Partai Golongan Karya",
+          "short_name": "Partai GOLKAR",
+          "jurisdiction": "national"
+        },
+        {
+          "name": "Partai Nasdem",
+          "short_name": "NasDem",
+          "jurisdiction": "national"
+        },
+        {
+          "name": "Partai Buruh",
+          "short_name": "Partai Buruh",
+          "jurisdiction": "national"
+        },
+        {
+          "name": "Partai Gelombang Rakyat Indonesia",
+          "short_name": "GELORA INDONESIA",
+          "jurisdiction": "national"
+        },
+        {
+          "name": "Partai Keadilan Sejahtera",
+          "short_name": "PKS",
+          "jurisdiction": "national"
+        },
+        {
+          "name": "Partai Kebangkitan Nusantara",
+          "short_name": "PKN",
+          "jurisdiction": "national"
+        },
+        {
+          "name": "Partai Hati Nurani Rakyat",
+          "short_name": "HANURA",
+          "jurisdiction": "national"
+        },
+        {
+          "name": "Partai Garda Perubahan Indonesia",
+          "short_name": "Partai Garuda",
+          "jurisdiction": "national"
+        },
+        {
+          "name": "Partai Amanat Nasional",
+          "short_name": "PAN",
+          "jurisdiction": "national"
+        },
+        {
+          "name": "Partai Bulan Bintang",
+          "short_name": "PBB",
+          "jurisdiction": "national"
+        },
+        {
+          "name": "Partai Demokrat",
+          "short_name": "PD",
+          "jurisdiction": "national"
+        },
+        {
+          "name": "Partai Solidaritas Indonesia",
+          "short_name": "PSI",
+          "jurisdiction": "national"
+        },
+        {
+          "name": "Partai Perindo",
+          "short_name": "PERSATUAN INDONESIA",
+          "jurisdiction": "national"
+        },
+        {
+          "name": "Partai Persatuan Pembangunan",
+          "short_name": "PPP",
+          "jurisdiction": "national"
+        },
+        {
+          "name": "Partai Nanggroe Aceh",
+          "short_name": "PNA",
+          "jurisdiction": "regional"
+        },
+        {
+          "name": "Partai Generasi Atjeh Beusaboh Tha'at Dan Taqwa",
+          "short_name": "GABTHAT",
+          "jurisdiction": "regional"
+        },
+        {
+          "name": "Partai Darul Aceh",
+          "short_name": "PDA",
+          "jurisdiction": "regional"
+        },
+        {
+          "name": "Partai Aceh",
+          "short_name": "PA",
+          "jurisdiction": "regional"
+        },
+        {
+          "name": "Partai Adil Sejahtera Aceh",
+          "short_name": "PAS ACEH",
+          "jurisdiction": "regional"
+        },
+        {
+          "name": "Partai Sira (Soliditas Independen Rakyat Aceh)",
+          "short_name": "SIRA",
+          "jurisdiction": "regional"
+        },
+        {
+          "name": "Partai Ummat",
+          "short_name": "Partai Ummat",
+          "jurisdiction": "national"
+        }
+      ]
+    },
+    {
+      "country": "RW",
+      "entity_kind": "registered_name",
+      "source": {
+        "authority": "Rwanda Governance Board",
+        "url": "https://www.rgb.rw/1/civil-society-faith-based-and-political-organisations/political-organisastions",
+        "accessed_on": "2026-11-17",
+        "scope_note": "Public registered-organisations section; names and printed acronyms only. Source spelling including Peaople/UPDR is preserved without inferring a corrected identity. Linked websites are evidence leads, not verified feeds or accounts. No legal-status completeness audit.",
+        "snapshot_sha256": "3843ee1082894407282e88e846503dd3f9aa31b40c3a16c7460734267e1de3ea"
+      },
+      "records": [
+        {
+          "name": "Rwanda Patriotic Front (RPF)"
+        },
+        {
+          "name": "Liberal Party (PL)"
+        },
+        {
+          "name": "Democratic Union of the Rwandan Peaople (UPDR)"
+        },
+        {
+          "name": "Ideal Democratic Party (PDI)"
+        },
+        {
+          "name": "Social Democratic Party (PSD)"
+        },
+        {
+          "name": "Party for Democracy and Concord (PPC)"
+        },
+        {
+          "name": "Centrist Democratic Party (PDC)"
+        },
+        {
+          "name": "Rwanda's Labor Party (PSR)"
+        },
+        {
+          "name": "Party for Solidarity and Progress (PSP)"
+        },
+        {
+          "name": "Social Party Imberakuri"
+        },
+        {
+          "name": "Democratic Green Party of Rwanda (DGPR)"
+        }
+      ]
+    },
+    {
+      "country": "BT",
+      "entity_kind": "registered_name",
+      "source": {
+        "authority": "Election Commission of Bhutan",
+        "url": "https://ecb.bt/",
+        "accessed_on": "2026-11-17",
+        "scope_note": "Names in the official Registered Political Party section, deduplicated across repeated page sections. No party histories, registration-validity or national completeness assertion imported.",
+        "snapshot_sha256": "41414cd888f19c5b85cc926895ad40a828ccc480326114b011784d7397b9d0fd"
+      },
+      "records": [
+        {
+          "name": "People’s Democratic Party"
+        },
+        {
+          "name": "Druk Nyamrup Tshogpa"
+        },
+        {
+          "name": "Druk Phuensum Tshogpa"
+        },
+        {
+          "name": "Druk Thuendrel Tshogpa"
+        },
+        {
+          "name": "Bhutan Tendrel Party"
+        }
+      ]
+    },
+    {
+      "country": "AD",
+      "entity_kind": "parliamentary_label",
+      "source": {
+        "authority": "Consell General",
+        "url": "https://www.consellgeneral.ad/ca/composicio-actual/els-grups-parlamentaris",
+        "accessed_on": "2026-11-17",
+        "scope_note": "Exact parliamentary-group headings. Group labels are preserved and not decomposed into legal constituent parties; no seat or coalition-status claims.",
+        "snapshot_sha256": "c6165cde873f95dd0b5137dad0b8a2c9fc99a4209a8dbe4fc28a6e671ac87e47"
+      },
+      "records": [
+        {
+          "name": "Grup Parlamentari Demòcrata"
+        },
+        {
+          "name": "Grup Parlamentari de Concòrdia"
+        },
+        {
+          "name": "Grup Parlamentari Socialdemòcrata"
+        },
+        {
+          "name": "Grup Parlamentari Andorra Endavant"
+        },
+        {
+          "name": "Grup Parlamentari Ciutadans Compromesos"
+        }
+      ]
+    },
+    {
+      "country": "MT",
+      "entity_kind": "parliamentary_label",
+      "source": {
+        "authority": "Parliament of Malta",
+        "url": "https://www.parlament.mt/15th-leg/political-groups/",
+        "accessed_on": "2026-11-17",
+        "scope_note": "Fifteenth Legislature (2026–): two exact parliamentary-group headings, not the full national party register. MPs and personal contact data excluded.",
+        "snapshot_sha256": "0f332047d6f9070cd944f2fe812b9d43d4ee9b87eb1b0f698002587f55c04f8f"
+      },
+      "records": [
+        {
+          "name": "Labour Party"
+        },
+        {
+          "name": "Nationalist Party"
+        }
+      ]
+    },
+    {
+      "country": "LI",
+      "entity_kind": "parliamentary_label",
+      "source": {
+        "authority": "Landtag des Fürstentums Liechtenstein",
+        "url": "https://www.landtag.li/links",
+        "accessed_on": "2026-11-17",
+        "scope_note": "Names and abbreviations from the parliament website’s Parteien link directory. It is an institutional directory, not a legal-registration decision or complete historical party list.",
+        "snapshot_sha256": "fa415f6ab09c2e7579ad382ac59db392919c21f9a26282c1befe9678b7fbb74a"
+      },
+      "records": [
+        {
+          "name": "Demokraten pro Liechtenstein",
+          "short_name": "DPL"
+        },
+        {
+          "name": "Freie Liste",
+          "short_name": "FL"
+        },
+        {
+          "name": "Fortschrittliche Bürgerpartei",
+          "short_name": "FBP"
+        },
+        {
+          "name": "Vaterländische Union",
+          "short_name": "VU"
+        }
+      ]
+    },
+    {
+      "country": "FJ",
+      "entity_kind": "registered_name",
+      "source": {
+        "authority": "Fijian Elections Office",
+        "url": "https://www.feo.org.fj/feo-registered-parties/",
+        "accessed_on": "2026-11-17",
+        "scope_note": "Eleven names in the accessed registered-parties page. No officers, addresses, dates, logos or parliamentary seat counts imported; separate legal/current-status audit remains open.",
+        "snapshot_sha256": "0a707dcca9b56799d34b95d6cac15614e03d67c05ea7f63dc4952349bff46318"
+      },
+      "records": [
+        {
+          "name": "Kingdom Unite All Peoples Party"
+        },
+        {
+          "name": "Fiji Labour Party"
+        },
+        {
+          "name": "National Federation Party"
+        },
+        {
+          "name": "Social Democratic Liberal Party"
+        },
+        {
+          "name": "The People's Alliance"
+        },
+        {
+          "name": "Unity Fiji"
+        },
+        {
+          "name": "We Unite Fiji Party"
+        },
+        {
+          "name": "People First"
+        },
+        {
+          "name": "NeXTGEN ALLIANCE PARTY"
+        },
+        {
+          "name": "One Nation"
+        },
+        {
+          "name": "Liberation of Fiji Party"
+        }
+      ]
+    },
+    {
+      "country": "JM",
+      "entity_kind": "registered_name",
+      "source": {
+        "authority": "Electoral Commission of Jamaica",
+        "url": "https://www.ecj.com.jm/resources/political-party-registration/",
+        "accessed_on": "2026-11-17",
+        "scope_note": "Four exact names and abbreviations in the registered-parties section. No interpretation of financial compliance, candidacy rights, current officeholders or a complete historic registry.",
+        "snapshot_sha256": "09cd13eb4e60cbebc70e48a4ddef311aaf2c5c91364f2c2e8b04a3ffaa3d713c"
+      },
+      "records": [
+        {
+          "name": "JAMAICA LABOUR PARTY",
+          "short_name": "JLP"
+        },
+        {
+          "name": "JAMAICA PROGRESSIVE PARTY",
+          "short_name": "JPP"
+        },
+        {
+          "name": "PEOPLE’S NATIONAL PARTY",
+          "short_name": "PNP"
+        },
+        {
+          "name": "UNITED INDEPENDENTS’ CONGRESS",
+          "short_name": "UIC"
+        }
+      ]
+    },
+    {
+      "country": "MN",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/MN/MN-LC01/election/MN-LC01-E20240628/",
+        "accessed_on": "2026-11-17",
+        "scope_note": "Dated election record for 2024-06-28: exact names of parties/coalitions in the Political group table. IPU is an inter-parliamentary compilation with source attribution, not the national party-registration authority. Independent/other categories excluded. Names only; no result figures, winners, current parliamentary representation, coalition decomposition or legal activity status imported.",
+        "snapshot_sha256": "de55ba35c268bf8c6a833c843c887e4aa26e6f530ff37d4bc2ad7f977a5daec8",
+        "election_on": "2024-06-28"
+      },
+      "records": [
+        {
+          "name": "Mongolian People's Party (MPP)"
+        },
+        {
+          "name": "Democratic Party (DP)"
+        },
+        {
+          "name": "HUN Party"
+        },
+        {
+          "name": "National Alliance"
+        },
+        {
+          "name": "Civil Will – Green Party"
+        }
+      ]
+    },
+    {
+      "country": "BW",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/BW/BW-LC01/election/BW-LC01-E20241030/",
+        "accessed_on": "2026-11-17",
+        "scope_note": "Dated election record for 2024-10-30: exact names of parties/coalitions in the Political group table. IPU is an inter-parliamentary compilation with source attribution, not the national party-registration authority. Independent/other categories excluded. Names only; no result figures, winners, current parliamentary representation, coalition decomposition or legal activity status imported.",
+        "snapshot_sha256": "ac20f1fd0a16a01778bde078bfa2dc19780f9ebb24e4bf7e8632688c3468f143",
+        "election_on": "2024-10-30"
+      },
+      "records": [
+        {
+          "name": "Umbrella for Democratic Change (UDC)"
+        },
+        {
+          "name": "Botswana Congress Party (BCP)"
+        },
+        {
+          "name": "Botswana Patriotic Front (BPF)"
+        },
+        {
+          "name": "Botswana Democratic Party (BDP)"
+        }
+      ]
+    },
+    {
+      "country": "CV",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/CV/CV-LC01/election/CV-LC01-E20260517/",
+        "accessed_on": "2026-11-17",
+        "scope_note": "Dated election record for 2026-05-17: exact names of parties/coalitions in the Political group table. IPU is an inter-parliamentary compilation with source attribution, not the national party-registration authority. Independent/other categories excluded. Names only; no result figures, winners, current parliamentary representation, coalition decomposition or legal activity status imported.",
+        "snapshot_sha256": "f03522bb1514d894877ddbc8d6edec8491dd6a49f8b036e0fd2dd92de01f45b1",
+        "election_on": "2026-05-17"
+      },
+      "records": [
+        {
+          "name": "African Party for the Independence of Cabo Verde (PAICV)"
+        },
+        {
+          "name": "Movement for Democracy (MpD)"
+        },
+        {
+          "name": "Union for an Independent Democratic Cape Verde (UCID)"
+        }
+      ]
+    },
+    {
+      "country": "LS",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/LS/LS-LC01/election/LS-LC01-E20221007/",
+        "accessed_on": "2026-11-17",
+        "scope_note": "Dated election record for 2022-10-07: exact names of parties/coalitions in the Political group table. IPU is an inter-parliamentary compilation with source attribution, not the national party-registration authority. Independent/other categories excluded. Names only; no result figures, winners, current parliamentary representation, coalition decomposition or legal activity status imported.",
+        "snapshot_sha256": "21752df768767f2818ed61ac3aaba0de6634bc21d2d523c884b5ec8d27b00116",
+        "election_on": "2022-10-07"
+      },
+      "records": [
+        {
+          "name": "Revolution for Prosperity (RFP)"
+        },
+        {
+          "name": "Democratic Congress (DC)"
+        },
+        {
+          "name": "All Basotho Convention (ABC)"
+        },
+        {
+          "name": "Basotho Action Party (BAP)"
+        },
+        {
+          "name": "Alliance of Democrats (AD)"
+        },
+        {
+          "name": "Movement for Economic Change (MEC)"
+        },
+        {
+          "name": "Lesotho Congress for Democracy (LCD)"
+        },
+        {
+          "name": "Socialist Revolutionaries (SR)"
+        },
+        {
+          "name": "Basotho Covenant Movement (BCM)"
+        },
+        {
+          "name": "Basotho National Party (BNP)"
+        },
+        {
+          "name": "Mphatlalatsane (HOPE)"
+        },
+        {
+          "name": "Mpulule Political Summit (MPS)"
+        },
+        {
+          "name": "National Independent Party (NIP)"
+        },
+        {
+          "name": "Popular Front For Democracy (PFD)"
+        }
+      ]
+    },
+    {
+      "country": "PK",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/PK/PK-LC01/election/PK-LC01-E20240208/",
+        "accessed_on": "2026-11-17",
+        "scope_note": "Dated election record for 2024-02-08: exact names of parties/coalitions in the Political group table. IPU is an inter-parliamentary compilation with source attribution, not the national party-registration authority. Independent/other categories excluded. Names only; no result figures, winners, current parliamentary representation, coalition decomposition or legal activity status imported.",
+        "snapshot_sha256": "fa9ad72cd1e8e8aac52c8d576b9e20faa134e7eacd72c42f80daba86e4f597ea",
+        "election_on": "2024-02-08"
+      },
+      "records": [
+        {
+          "name": "Pakistan Muslim League-Nawaz (PML-N)"
+        },
+        {
+          "name": "Pakistan People's Party Parliamentarians (PPPP)"
+        },
+        {
+          "name": "Muttahida Quami Movement Pakistan (MQMP)"
+        },
+        {
+          "name": "Jamiat Ulama-e-Islam Pakistan - JUI-P"
+        },
+        {
+          "name": "Pakistan Muslim League (PML)"
+        },
+        {
+          "name": "Istehkam-e-Pakistan Party - IPP"
+        },
+        {
+          "name": "Balochistan National Party (BNP)"
+        },
+        {
+          "name": "Majlis Wahdat-e-Muslimeen Pakistan – MWM (P)"
+        },
+        {
+          "name": "Pakistan Muslim League (Zia) - PML (Z)"
+        },
+        {
+          "name": "Balochistan National Party (Awami)"
+        },
+        {
+          "name": "National Party"
+        },
+        {
+          "name": "Pashtoonkhwa Milli Awami Party (PMAP)"
+        }
+      ]
+    },
+    {
+      "country": "MV",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/MV/MV-LC01/election/MV-LC01-E20240421/",
+        "accessed_on": "2026-11-17",
+        "scope_note": "Dated election record for 2024-04-21: exact names of parties/coalitions in the Political group table. IPU is an inter-parliamentary compilation with source attribution, not the national party-registration authority. Independent/other categories excluded. Names only; no result figures, winners, current parliamentary representation, coalition decomposition or legal activity status imported.",
+        "snapshot_sha256": "fbae4b2503480c540c68248eadcde015207713049baa73e19731f12fe3d262d5",
+        "election_on": "2024-04-21"
+      },
+      "records": [
+        {
+          "name": "People's National Congress (PNC)"
+        },
+        {
+          "name": "Maldivian Democratic Party (MDP)"
+        },
+        {
+          "name": "Maldives Development Alliance (MDA)"
+        },
+        {
+          "name": "Jumhooree Party (Republican Party, JP)"
+        },
+        {
+          "name": "Maldives National Party (MNP)"
+        }
+      ]
+    },
+    {
+      "country": "ZW",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/ZW/ZW-LC01/election/ZW-LC01-E20230823/",
+        "accessed_on": "2026-11-17",
+        "scope_note": "Dated election record for 2023-08-23: exact names of parties/coalitions in the Political group table. IPU is an inter-parliamentary compilation with source attribution, not the national party-registration authority. Independent/other categories excluded. Names only; no result figures, winners, current parliamentary representation, coalition decomposition or legal activity status imported.",
+        "snapshot_sha256": "257f6fe6b797f0b1ee2d43e2d6b7ee5c892712847cd1f318d86827b0b96ce210",
+        "election_on": "2023-08-23"
+      },
+      "records": [
+        {
+          "name": "ZANU-PF"
+        },
+        {
+          "name": "Citizens Coalition for Change (CCC)"
+        }
+      ]
+    },
+    {
+      "country": "MU",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/MU/MU-LC01/election/MU-LC01-E20241110/",
+        "accessed_on": "2026-11-17",
+        "scope_note": "Dated election record for 2024-11-10: exact names of parties/coalitions in the Political group table. IPU is an inter-parliamentary compilation with source attribution, not the national party-registration authority. Independent/other categories excluded. Names only; no result figures, winners, current parliamentary representation, coalition decomposition or legal activity status imported.",
+        "snapshot_sha256": "f6564237ee58905abed415fcd62e5fe44aae243a4dc29f18c554bb6956187c81",
+        "election_on": "2024-11-10"
+      },
+      "records": [
+        {
+          "name": "Alliance Du Changement (Alliance for Change, AdC)"
+        },
+        {
+          "name": "Organization of the People of Rodrigues (OPR)"
+        }
+      ]
+    },
+    {
+      "country": "MZ",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/MZ/MZ-LC01/election/MZ-LC01-E20241009/",
+        "accessed_on": "2026-11-17",
+        "scope_note": "Dated election record for 2024-10-09: exact names of parties/coalitions in the Political group table. IPU is an inter-parliamentary compilation with source attribution, not the national party-registration authority. Independent/other categories excluded. Names only; no result figures, winners, current parliamentary representation, coalition decomposition or legal activity status imported.",
+        "snapshot_sha256": "c8cb4cb9ba18c1ebda61212f755db54b9b29974e420abece89fc6cceebd827ac",
+        "election_on": "2024-10-09"
+      },
+      "records": [
+        {
+          "name": "Mozambique Liberation Front (FRELIMO)"
+        },
+        {
+          "name": "Optimist Party for the Development of Mozambique (PODEMOS)"
+        },
+        {
+          "name": "Mozambican National Resistance (RENAMO)"
+        },
+        {
+          "name": "Democratic Movement of Mozambique (MDM)"
+        }
+      ]
+    },
+    {
+      "country": "NP",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/NP/NP-LC01/election/NP-LC01-E20260305/",
+        "accessed_on": "2026-11-17",
+        "scope_note": "Dated election record for 2026-03-05: exact names of parties/coalitions in the Political group table. IPU is an inter-parliamentary compilation with source attribution, not the national party-registration authority. Independent/other categories excluded. Names only; no result figures, winners, current parliamentary representation, coalition decomposition or legal activity status imported.",
+        "snapshot_sha256": "9b351c59b32b5eb1bb80f5de3697ecf1ddec1a7f4b9d0a3572717fab97be403a",
+        "election_on": "2026-03-05"
+      },
+      "records": [
+        {
+          "name": "Rastriya Swatantra Party"
+        },
+        {
+          "name": "Nepali Congress (NC)"
+        },
+        {
+          "name": "Communist Party of Nepal (Unified Marxist-Leninist, UML)"
+        },
+        {
+          "name": "Nepali Communist Party"
+        },
+        {
+          "name": "Shram Sanskriti Party"
+        },
+        {
+          "name": "Rastriya Prajatantra Party Nepal (RPP)"
+        }
+      ]
+    }
+  ]
+}

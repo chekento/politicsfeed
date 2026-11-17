@@ -1,10 +1,10 @@
 # PoliticsFeed – World Party Coverage
 
-**Version:** v0.1.26-alpha · **State:** Incomplete global parties registry
+**Version:** v0.1.29-lab · **State:** Incomplete global parties registry
 
-Countries in scope: **195** · countries with candidate records: **56** · remaining countries: **139**.
+Countries in scope: **195** · countries with candidate records: **76** · remaining countries: **119**.
 
-Candidate party entries: **826** · manually reviewed: **0** · fully audited countries: **0**.
+Candidate party entries: **1197** · manually reviewed: **0** · fully audited countries: **0**.
 
 **Do not confuse a listed party with an active party.** A German entry from the Bundeswahlleiterin documents collection is not a legally definitive party recognition, and local electoral lists may be absent.
 
@@ -16,7 +16,7 @@ For each country the registry will later add current official register/party sou
 
 | ISO | Candidate entries | Reviewed entries | Collection status |
 |:---|---:|---:|:---|
-| AD | 0 | 0 | not_started |
+| AD | 5 | 0 | seeded_incomplete |
 | AE | 0 | 0 | not_started |
 | AF | 0 | 0 | not_started |
 | AG | 0 | 0 | not_started |
@@ -29,7 +29,7 @@ For each country the registry will later add current official register/party sou
 | AZ | 0 | 0 | not_started |
 | BA | 8 | 0 | seeded_incomplete |
 | BB | 0 | 0 | not_started |
-| BD | 0 | 0 | not_started |
+| BD | 59 | 0 | seeded_incomplete |
 | BE | 11 | 0 | seeded_incomplete |
 | BF | 0 | 0 | not_started |
 | BG | 6 | 0 | seeded_incomplete |
@@ -40,8 +40,8 @@ For each country the registry will later add current official register/party sou
 | BO | 0 | 0 | not_started |
 | BR | 10 | 0 | seeded_incomplete |
 | BS | 0 | 0 | not_started |
-| BT | 0 | 0 | not_started |
-| BW | 0 | 0 | not_started |
+| BT | 5 | 0 | seeded_incomplete |
+| BW | 4 | 0 | seeded_incomplete |
 | BY | 0 | 0 | not_started |
 | BZ | 0 | 0 | not_started |
 | CA | 14 | 0 | seeded_incomplete |
@@ -56,7 +56,7 @@ For each country the registry will later add current official register/party sou
 | CO | 26 | 0 | seeded_incomplete |
 | CR | 28 | 0 | seeded_incomplete |
 | CU | 0 | 0 | not_started |
-| CV | 0 | 0 | not_started |
+| CV | 3 | 0 | seeded_incomplete |
 | CY | 19 | 0 | seeded_incomplete |
 | CZ | 8 | 0 | seeded_incomplete |
 | DE | 32 | 0 | seeded_incomplete |
@@ -72,7 +72,7 @@ For each country the registry will later add current official register/party sou
 | ES | 4 | 0 | seeded_incomplete |
 | ET | 0 | 0 | not_started |
 | FI | 9 | 0 | seeded_incomplete |
-| FJ | 0 | 0 | not_started |
+| FJ | 11 | 0 | seeded_incomplete |
 | FM | 0 | 0 | not_started |
 | FR | 2 | 0 | seeded_incomplete |
 | GA | 0 | 0 | not_started |
@@ -91,7 +91,7 @@ For each country the registry will later add current official register/party sou
 | HR | 21 | 0 | seeded_incomplete |
 | HT | 0 | 0 | not_started |
 | HU | 4 | 0 | seeded_incomplete |
-| ID | 0 | 0 | not_started |
+| ID | 24 | 0 | seeded_incomplete |
 | IE | 27 | 0 | seeded_incomplete |
 | IL | 0 | 0 | not_started |
 | IN | 16 | 0 | seeded_incomplete |
@@ -99,7 +99,7 @@ For each country the registry will later add current official register/party sou
 | IR | 0 | 0 | not_started |
 | IS | 6 | 0 | seeded_incomplete |
 | IT | 12 | 0 | seeded_incomplete |
-| JM | 0 | 0 | not_started |
+| JM | 4 | 0 | seeded_incomplete |
 | JO | 0 | 0 | not_started |
 | JP | 7 | 0 | seeded_incomplete |
 | KE | 21 | 0 | seeded_incomplete |
@@ -115,10 +115,10 @@ For each country the registry will later add current official register/party sou
 | LA | 0 | 0 | not_started |
 | LB | 0 | 0 | not_started |
 | LC | 0 | 0 | not_started |
-| LI | 0 | 0 | not_started |
+| LI | 4 | 0 | seeded_incomplete |
 | LK | 47 | 0 | seeded_incomplete |
 | LR | 0 | 0 | not_started |
-| LS | 0 | 0 | not_started |
+| LS | 14 | 0 | seeded_incomplete |
 | LT | 6 | 0 | seeded_incomplete |
 | LU | 7 | 0 | seeded_incomplete |
 | LV | 6 | 0 | seeded_incomplete |
@@ -132,22 +132,22 @@ For each country the registry will later add current official register/party sou
 | MK | 0 | 0 | not_started |
 | ML | 0 | 0 | not_started |
 | MM | 0 | 0 | not_started |
-| MN | 0 | 0 | not_started |
+| MN | 5 | 0 | seeded_incomplete |
 | MR | 0 | 0 | not_started |
-| MT | 0 | 0 | not_started |
-| MU | 0 | 0 | not_started |
-| MV | 0 | 0 | not_started |
+| MT | 2 | 0 | seeded_incomplete |
+| MU | 2 | 0 | seeded_incomplete |
+| MV | 5 | 0 | seeded_incomplete |
 | MW | 0 | 0 | not_started |
 | MX | 6 | 0 | seeded_incomplete |
 | MY | 0 | 0 | not_started |
-| MZ | 0 | 0 | not_started |
+| MZ | 4 | 0 | seeded_incomplete |
 | NA | 25 | 0 | seeded_incomplete |
 | NE | 0 | 0 | not_started |
 | NG | 22 | 0 | seeded_incomplete |
 | NI | 0 | 0 | not_started |
 | NL | 37 | 0 | seeded_incomplete |
 | NO | 9 | 0 | seeded_incomplete |
-| NP | 0 | 0 | not_started |
+| NP | 6 | 0 | seeded_incomplete |
 | NR | 0 | 0 | not_started |
 | NZ | 17 | 0 | seeded_incomplete |
 | OM | 0 | 0 | not_started |
@@ -155,7 +155,7 @@ For each country the registry will later add current official register/party sou
 | PE | 0 | 0 | not_started |
 | PG | 0 | 0 | not_started |
 | PH | 0 | 0 | not_started |
-| PK | 0 | 0 | not_started |
+| PK | 12 | 0 | seeded_incomplete |
 | PL | 3 | 0 | seeded_incomplete |
 | PS | 0 | 0 | not_started |
 | PT | 24 | 0 | seeded_incomplete |
@@ -165,7 +165,7 @@ For each country the registry will later add current official register/party sou
 | RO | 7 | 0 | seeded_incomplete |
 | RS | 18 | 0 | seeded_incomplete |
 | RU | 0 | 0 | not_started |
-| RW | 0 | 0 | not_started |
+| RW | 11 | 0 | seeded_incomplete |
 | SA | 0 | 0 | not_started |
 | SB | 0 | 0 | not_started |
 | SC | 0 | 0 | not_started |
@@ -192,7 +192,7 @@ For each country the registry will later add current official register/party sou
 | TM | 0 | 0 | not_started |
 | TN | 0 | 0 | not_started |
 | TO | 0 | 0 | not_started |
-| TR | 0 | 0 | not_started |
+| TR | 189 | 0 | seeded_incomplete |
 | TT | 0 | 0 | not_started |
 | TV | 0 | 0 | not_started |
 | TZ | 0 | 0 | not_started |
@@ -210,7 +210,7 @@ For each country the registry will later add current official register/party sou
 | YE | 0 | 0 | not_started |
 | ZA | 18 | 0 | seeded_incomplete |
 | ZM | 0 | 0 | not_started |
-| ZW | 0 | 0 | not_started |
+| ZW | 2 | 0 | seeded_incomplete |
 
 ## Integration and rights
 

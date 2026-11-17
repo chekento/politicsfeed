@@ -1,4 +1,4 @@
-> **Entwicklung 17.11.2026 · PoliticsFeed Lab 0.1.28:** Android-Direktabruf kuratierter Feeds, einschaltbare OSM-Straßenkarte, persönlicher RSS-/Atom-Dateiimport und sieben zusätzliche Quellenländer. [Änderungen und Grenzen](docs/INCREMENT-2026-11-17.md) · [Detaillierter Stand: 57,1 %](docs/PROGRESS-DETAIL.md). Die öffentliche Alpha und deren Freigabestatus bleiben getrennt.
+> **Entwicklung 17.11.2026 · PoliticsFeed Lab 0.1.29:** 371 zusätzliche Namenseinträge aus 20 Ländern, insgesamt 1.197 in 76/195 Ländern. Neue Quellen-/Prüffilter und verbesserte türkische/Bengali-Suche. [Umfang und Datenherkunft](docs/PARTY-INTAKE-2026-11-17.md) · [Gesamtvision: 57,3 %](docs/PROGRESS-DETAIL.md). Lab-Testkanal; reguläre öffentliche Alpha bleibt separat.
 
 # PoliticsFeed — Global Political Intelligence
 

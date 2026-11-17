@@ -83,7 +83,7 @@ public final class MainActivity extends Activity {
 
         WebSettings settings = webView.getSettings();
         settings.setJavaScriptEnabled(true);
-        settings.setUserAgentString(settings.getUserAgentString() + " PoliticsFeed/0.1.28 (+https://kosch.cloud)");
+        settings.setUserAgentString(settings.getUserAgentString() + " PoliticsFeed/" + BuildConfig.VERSION_NAME + " (+https://kosch.cloud)");
         settings.setDomStorageEnabled(true);
         settings.setAllowFileAccess(false);
         settings.setAllowContentAccess(false);

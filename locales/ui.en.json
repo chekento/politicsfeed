@@ -222,7 +222,7 @@
     "partyCatalogSearch": "Search the party directory",
     "partySearchButton": "Search parties",
     "partyFoundNames": "Names found",
-    "partyReviewedRecords": "Reviewed records",
+    "partyReviewedRecords": "Legal status separately reviewed",
     "partyStartedCountries": "Countries with a started catalog",
     "partyNoCountryCatalog": "No party directory has been imported for this country. This does not mean that no parties exist there.",
     "partyIncompleteSource": "Source coverage is incomplete. The count is not an officially confirmed national total.",
@@ -340,6 +340,22 @@
     "feedRemove": "Remove session import",
     "feedToolboxNote": "Add personal HTTPS source links, hide individual catalog feeds and import RSS/Atom files with a preview for this session. Automatic live fetching of personal URLs is not yet available.",
     "nativeFeedNote": "Refresh curated feeds directly from this device without a snapshot server. Personal URLs are not fetched. Optional server synchronization and automatic updates remain separate features requiring a configured endpoint.",
-    "nativeFeedRefresh": "Refresh live feeds now"
+    "nativeFeedRefresh": "Refresh live feeds now",
+    "partyEvidenceFilter": "Filter source basis",
+    "partyAllEvidence": "All source types",
+    "partyReviewFilter": "Filter source review schedule",
+    "partyAllReview": "All review schedules",
+    "partyReviewScheduled": "Next source review scheduled",
+    "partyReviewDue": "Source review due",
+    "partyReviewUnknown": "Review schedule missing or invalid",
+    "partyReviewMeaning": "The review schedule concerns the source. It confirms neither legal party status nor current electoral eligibility. Country counts refer to cataloged names.",
+    "partyElectionReference": "Election reference: {date} · dated source record",
+    "partyIpuSource": "IPU election archive: an inter-parliamentary compilation with source references, not a national party register. The election reference does not establish present status.",
+    "partyCountryOption": "{country} · {count} names",
+    "partyCountryMissing": "{country} · no names cataloged yet",
+    "partyFilterRegistered": "Registry name list",
+    "partyFilterParliament": "Parliamentary label",
+    "partyFilterElectoral": "Election/participant list",
+    "partyFilterManifesto": "Manifesto/document list"
   }
 }

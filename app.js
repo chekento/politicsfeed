@@ -32,7 +32,7 @@ const electionSelection={country:"ALL",state:"DE",constituency:"",search:"",vote
 const state={autoNewsRefresh:false,view:"dashboard",country:"ALL",region:"DE",land:"",locationCity:"",locationMethod:"none",userSources:[],locale:"de",search:"",newsParty:"",sourceType:"all",disabledSources:new Set(),watch:[],countryWatch:[],persist:false,worldSearch:"",partySearch:"",partyCountry:"ALL",partyFocus:null,priorityMode:"latest",
  priorityTopics:[],priorityKeywords:[],priorityCountry:"ALL",
  priorityWeights:{freshness:4,breadth:2,official:1,topics:4,locality:2},
- priorityOpen:false,partySubtab:"catalog",youtubeShortcuts:window.PoliticsShortcuts?.defaults()||[],shortcutEditing:null,
+ priorityOpen:false,partySubtab:"catalog",partyEvidenceKind:"all",partyReview:"all",youtubeShortcuts:window.PoliticsShortcuts?.defaults()||[],shortcutEditing:null,
  newsDensity:"research",newsVisibleCount:null,setupComplete:false,setupStep:0,setupDraft:null,governmentCountry:"ALL",dashboardLayout:window.PoliticsSetup.dashboardLayout(),
  newsPeriod:"any",newsFeed:"ALL",newsTopic:"ALL",newsFreshness:"all",newsFiltersOpen:false,sourceToolsOpen:false,sourceRegistryStatus:"all",sourceRegistrySearch:"",sourceRegistryCountry:"ALL",sourceRegistrySort:"name",governmentSearch:"",governmentSort:"country",sourceChartPeriod:7};
 const view=document.getElementById("view");
@@ -100,7 +100,7 @@ async function applyProfile(p,{isCurrent=()=>true}={}){
  Object.assign(state,{country:p.country,region:p.region,theme:p.theme,reduceMotion:p.reduceMotion,sourceType:p.sourceType,disabledSources:new Set(p.disabledSources),watch:p.watch,countryWatch:p.countryWatch,
  priorityMode:p.priorityMode,priorityTopics:p.priorityTopics,priorityKeywords:p.priorityKeywords,priorityWeights:p.priorityWeights,priorityCountry:p.priorityCountry,youtubeShortcuts:p.youtubeShortcuts,
  newsDensity:p.newsDensity,setupComplete:p.setupComplete,dashboardLayout:p.dashboardLayout,newsPeriod:p.newsFilters.period,newsFeed:p.newsFilters.source,newsTopic:p.newsFilters.topic,newsFreshness:p.newsFilters.freshness,
- locationCity:p.location.city,locationMethod:p.location.method,userSources:p.userSources,locale:p.locale,partyCountry:"ALL",governmentCountry:"ALL",search:"",newsParty:"",land:"",setupDraft:null,setupStep:0,newsVisibleCount:null,persist:storageConsent});
+ locationCity:p.location.city,locationMethod:p.location.method,userSources:p.userSources,locale:p.locale,partyEvidenceKind:"all",partyReview:"all",partyCountry:"ALL",governmentCountry:"ALL",search:"",newsParty:"",land:"",setupDraft:null,setupStep:0,newsVisibleCount:null,persist:storageConsent});
  state.autoNewsRefresh=false; // Imported profiles never authorize automated network requests.
  state.land=regionLand(state.region);
  persist();render();return true;
@@ -1226,8 +1226,9 @@ function parties(){
   const country=E("select","field");country.id="party-country";
   country.setAttribute("aria-label",L("partyCatalogCountry"));
   country.append(new Option("Alle 195 Staaten","ALL"));
+  const nameCounts=new Map((partyCoverage.country_rows||[]).map(row=>[row.country,row.candidate_records]));
   for(const code of [...ISO].sort((a,b)=>countryName(a).localeCompare(countryName(b),uiLocale())))
-    country.append(new Option(countryName(code),code));
+    country.append(new Option(nameCounts.get(code)?L("partyCountryOption",{country:countryName(code),count:nameCounts.get(code)}):L("partyCountryMissing",{country:countryName(code)}),code));
   country.value=state.partyCountry;
   country.addEventListener("change",()=>{state.partyCountry=country.value;state.partyFocus=null;render();document.getElementById("party-country")?.focus({preventScroll:true})});
   const input=E("input","search-field");input.type="search";input.id="party-search";
@@ -1236,7 +1237,12 @@ function parties(){
   controls.addEventListener("submit",ev=>{ev.preventDefault();state.partySearch=input.value.trim();state.partyFocus=null;render();document.getElementById("party-search")?.focus({preventScroll:true})});
   const button=E("button","btn primary",L("partySearchButton"));button.type="submit";
   append(controls,country,input,button);view.append(controls);
-  if(state.partySearch||state.partyCountry!=="ALL")controls.append(B(L("resetFilters"),()=>{state.partySearch="";state.partyCountry="ALL";state.partyFocus=null;partyPageKey="";render();document.getElementById("party-search")?.focus({preventScroll:true})},"btn outline party-reset"));
+  const extra=E("div","party-evidence-filters");
+  for(const [property,label,values] of [["partyEvidenceKind","partyEvidenceFilter",[["all","partyAllEvidence"],["registered_name","partyFilterRegistered"],["parliamentary_label","partyFilterParliament"],["electoral_label","partyFilterElectoral"],["manifesto_directory_name","partyFilterManifesto"]]],["partyReview","partyReviewFilter",[["all","partyAllReview"],["scheduled","partyReviewScheduled"],["due","partyReviewDue"],["unknown","partyReviewUnknown"]]]]){
+    const wrap=E("label","party-evidence-control"),select=E("select","field");wrap.append(E("span","note",L(label)));select.setAttribute("aria-label",L(label));select.dataset.partyFilter=property;
+    for(const [value,key] of values)select.append(new Option(L(key),value));select.value=state[property];select.addEventListener("change",()=>{state[property]=select.value;state.partyFocus=null;render();view.querySelector('[data-party-filter="'+property+'"]')?.focus({preventScroll:true})});wrap.append(select);extra.append(wrap);
+  }view.append(extra,info(L("partyReviewMeaning")));
+  if(state.partySearch||state.partyCountry!=="ALL"||state.partyEvidenceKind!=="all"||state.partyReview!=="all")controls.append(B(L("resetFilters"),()=>{state.partySearch="";state.partyCountry="ALL";state.partyEvidenceKind="all";state.partyReview="all";state.partyFocus=null;partyPageKey="";render();document.getElementById("party-search")?.focus({preventScroll:true})},"btn outline party-reset"));
   const row=partyCoverage.country_rows?.find(x=>x.country===state.partyCountry);
   const coverage=E("div","country-brief");
   append(coverage,E("div","eyebrow","COUNTRY PARTY COVERAGE"));
@@ -1262,8 +1268,8 @@ function parties(){
   }
   primary.append(E("p","media-note",L("partyAuthorityScope")));
   view.append(primary);
-  const relevant=window.PoliticsParties.search(partyRegistry.parties,state.partySearch,state.partyCountry,countryName);
-  const pageKey=JSON.stringify([state.partyCountry,state.partySearch]);
+  const relevant=window.PoliticsParties.search(partyRegistry.parties,state.partySearch,state.partyCountry,countryName,{kind:state.partyEvidenceKind,review:state.partyReview});
+  const pageKey=JSON.stringify([state.partyCountry,state.partySearch,state.partyEvidenceKind,state.partyReview]);
   if(pageKey!==partyPageKey){partyPageKey=pageKey;partyVisibleCount=60}
   view.append(headline(L("partyNamesHeading"),L("partyResultSummary",{count:relevant.length,wiki:new Set(wikipediaLinks.direct_article_links.map(x=>x.party_id)).size})));
   const records=E("div","party-catalog");
@@ -1275,10 +1281,13 @@ function parties(){
     const jurisdiction={national:"partyJurisdictionNational",regional:"partyJurisdictionRegional"}[party.jurisdiction]||"partyJurisdictionUnknown";
     const evidence={parliamentary_label:"partyParliamentLabel",registered_name:"partyRegisteredLabel",manifesto_directory_name:"partyManifestoLabel",electoral_label:"partyElectoralLabel"}[party.entity_kind]||"partyNameCandidate";
     append(body,E("h3","",party.official_name),info((party.short_name||"–")+" · "+countryName(party.country)+" · "+L(jurisdiction)),E("p","note party-evidence-kind",L(evidence)));
+    if(party.source.election_on)body.append(E("p","note party-election-reference",L("partyElectionReference",{date:party.source.election_on})));
     const mark=E("span","party-monogram",party.short_name||flag(party.country));mark.setAttribute("aria-hidden","true");append(top,mark,body,badge(flag(party.country)+" "+countryName(party.country),"muted"),badge(L("partyUnverified"),"warn"));box.append(top);
     const details=E("details","party-entry-details");details.open=state.partyFocus===party.id;details.append(E("summary","",L("partyOpenResearch")));box.append(details);
     if(party.source.scope_note)details.append(E("p","note party-source-scope",L("partySourceScope")+": "+party.source.scope_note));
     if(party.source.edition_on)details.append(E("p","note party-source-edition",L("partySourceEdition",{date:party.source.edition_on})));
+    if(party.source.type==="inter_parliamentary_election_report")details.append(E("p","note party-interparliamentary",L("partyIpuSource")));
+    const reviewState=window.PoliticsParties.reviewState(party);details.append(E("p","note party-review-state",L({scheduled:"partyReviewScheduled",due:"partyReviewDue",unknown:"partyReviewUnknown"}[reviewState])));
     if(party.source.retrieval==="indexed_primary_source")details.append(E("p","note party-source-retrieval",L("partyIndexedSource")));
     const tags=E("div","party-tags");
     for(const term of party.search_tags.slice(0,7)){
@@ -1638,7 +1647,7 @@ function settings(){
   left.append(B(L("newsPriorities"),()=>{state.priorityOpen=true;changeView("news")},"btn outline"));
   left.append(B(L("myShortcuts"),()=>{state.partySubtab="shortcuts";changeView("parties")},"btn outline"));
   left.append(B(L("personalSourceTools"),()=>{state.sourceToolsOpen=true;changeView("sources")},"btn outline"));
-  left.append(E("div","divider"));left.append(B(L("deleteSettings"),()=>{window.PoliticsLiveResearch?.clear();window.PoliticsFeedImport?.clear();try{localStorage.removeItem(storageKey)}catch{}state.persist=false;state.partyCountry="ALL";state.governmentCountry="ALL";state.partySearch="";state.worldSearch="";state.theme="dark";state.reduceMotion=false;window.PoliticsDesign?.applyTheme();state.disabledSources.clear();state.watch=[];state.countryWatch=[];state.country="ALL";state.search="";state.newsParty="";state.region="DE";state.land="";state.locationCity="";state.locationMethod="none";state.userSources=[];state.locale="de";state.sourceType="all";state.priorityMode="latest";state.priorityTopics=[];state.priorityKeywords=[];state.priorityCountry="ALL";state.priorityWeights={...window.PoliticsRanking.BASE};state.priorityOpen=false;state.youtubeShortcuts=window.PoliticsShortcuts.defaults();state.partySubtab="catalog";state.shortcutEditing=null;state.newsDensity="research";state.newsVisibleCount=null;state.newsPeriod="any";state.newsFeed="ALL";state.newsTopic="ALL";state.newsFreshness="all";state.newsFiltersOpen=false;state.setupComplete=false;state.setupDraft=null;state.setupStep=0;state.dashboardLayout=window.PoliticsSetup.dashboardLayout();state.autoNewsRefresh=false;if(location.hostname==="appassets.androidplatform.net")location.assign("snapshot-opt-out");render()},"btn warn"));
+  left.append(E("div","divider"));left.append(B(L("deleteSettings"),()=>{window.PoliticsLiveResearch?.clear();window.PoliticsFeedImport?.clear();try{localStorage.removeItem(storageKey)}catch{}state.persist=false;state.partyCountry="ALL";state.partyEvidenceKind="all";state.partyReview="all";state.governmentCountry="ALL";state.partySearch="";state.worldSearch="";state.theme="dark";state.reduceMotion=false;window.PoliticsDesign?.applyTheme();state.disabledSources.clear();state.watch=[];state.countryWatch=[];state.country="ALL";state.search="";state.newsParty="";state.region="DE";state.land="";state.locationCity="";state.locationMethod="none";state.userSources=[];state.locale="de";state.sourceType="all";state.priorityMode="latest";state.priorityTopics=[];state.priorityKeywords=[];state.priorityCountry="ALL";state.priorityWeights={...window.PoliticsRanking.BASE};state.priorityOpen=false;state.youtubeShortcuts=window.PoliticsShortcuts.defaults();state.partySubtab="catalog";state.shortcutEditing=null;state.newsDensity="research";state.newsVisibleCount=null;state.newsPeriod="any";state.newsFeed="ALL";state.newsTopic="ALL";state.newsFreshness="all";state.newsFiltersOpen=false;state.setupComplete=false;state.setupDraft=null;state.setupStep=0;state.dashboardLayout=window.PoliticsSetup.dashboardLayout();state.autoNewsRefresh=false;if(location.hostname==="appassets.androidplatform.net")location.assign("snapshot-opt-out");render()},"btn warn"));
   append(right,E("h3","","Rechts- und Transparenzstatus"),info("v0.1.0-alpha ist ein Entwicklungsstand, keine rechtsverbindliche Zertifizierung. Vor öffentlichem Betrieb sind vollständiges Impressum, konkrete Datenschutzhinweise und die Rechteprüfung aller Quellen erforderlich."));
   const tags=E("div","pill-row");append(tags,badge("Keine KI-generierten News"),badge("Kein Tracking"),badge("Launch-Gate offen","warn"));right.append(tags);
   append(layout,left,right);view.append(layout);

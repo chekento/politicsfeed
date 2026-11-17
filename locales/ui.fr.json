@@ -222,7 +222,7 @@
     "partyCatalogSearch": "Rechercher dans le répertoire des partis",
     "partySearchButton": "Rechercher des partis",
     "partyFoundNames": "Noms trouvés",
-    "partyReviewedRecords": "Entrées vérifiées",
+    "partyReviewedRecords": "Statut légal vérifié séparément",
     "partyStartedCountries": "Pays dont le catalogue a été commencé",
     "partyNoCountryCatalog": "Aucun répertoire de partis n’a encore été importé pour ce pays. Cela ne signifie pas qu’il n’y existe aucun parti.",
     "partyIncompleteSource": "La couverture des sources est incomplète. Le nombre n’est pas un total national officiellement confirmé.",
@@ -340,6 +340,22 @@
     "feedRemove": "Retirer l’import de session",
     "feedToolboxNote": "Ajoutez des liens HTTPS, masquez des flux du catalogue et importez des fichiers RSS/Atom avec aperçu pour cette session. La récupération automatique des URL personnelles n’est pas encore disponible.",
     "nativeFeedNote": "Actualisez les flux prédéfinis directement sur cet appareil, sans serveur de snapshots. Les URL personnelles ne sont pas récupérées. La synchronisation serveur et les mises à jour automatiques nécessitent un point de terminaison configuré.",
-    "nativeFeedRefresh": "Actualiser les flux en direct"
+    "nativeFeedRefresh": "Actualiser les flux en direct",
+    "partyEvidenceFilter": "Filtrer la base documentaire",
+    "partyAllEvidence": "Toutes les sources",
+    "partyReviewFilter": "Filtrer le calendrier de vérification",
+    "partyAllReview": "Tous les calendriers",
+    "partyReviewScheduled": "Prochaine vérification prévue",
+    "partyReviewDue": "Vérification de la source à effectuer",
+    "partyReviewUnknown": "Calendrier absent ou invalide",
+    "partyReviewMeaning": "Le calendrier concerne la source. Il ne confirme ni statut légal ni éligibilité électorale actuelle. Les nombres par pays comptent les noms recensés.",
+    "partyElectionReference": "Référence électorale : {date} · source datée",
+    "partyIpuSource": "Archives électorales de l’UIP : compilation interparlementaire avec références, distincte d’un registre national des partis. La date électorale ne prouve pas le statut actuel.",
+    "partyCountryOption": "{country} · {count} noms",
+    "partyCountryMissing": "{country} · aucun nom recensé",
+    "partyFilterRegistered": "Liste de noms du registre",
+    "partyFilterParliament": "Libellé parlementaire",
+    "partyFilterElectoral": "Liste électorale/de participants",
+    "partyFilterManifesto": "Liste de programmes/documents"
   }
 }

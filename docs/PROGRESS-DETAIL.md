@@ -1,6 +1,6 @@
 # PoliticsFeed · detaillierter Entwicklungsstand 2026-11-17
 
-**Gewichtete Gesamt-Umsetzungsschätzung: 57,1 %**, berechnet aus **92 Teilzielen**. Testkanal: `0.1.28-lab`.
+**Gewichtete Gesamt-Umsetzungsschätzung: 57,3 %**, berechnet aus **92 Teilzielen**. Testkanal: `0.1.29-lab`.
 
 Gewichtete Umsetzungsschätzung der vereinbarten Gesamtvision, aus einzeln benannten Teilzielen. Keine Messung vollständiger Datenqualität oder Fehlerfreiheit. 100 % gilt nur für den ausdrücklich benannten Umfang. Unbewertete Abnahmen erhalten keine Fertigstellungsgutschrift, ohne eine schlechte visuelle Qualität zu behaupten.
 
@@ -14,7 +14,7 @@ Der nicht direkt abgenommene Screenshot-Abgleich umfasst 1,2 % mögliche Gesamtp
 | Interaktive Karten | 15 % | 62,5 % |
 | Deutschland bis zur Kommune | 12 % | 65,0 % |
 | Weltweites Wahlzentrum | 12 % | 40,0 % |
-| Parteien und Regierungsverzeichnisse | 10 % | 26,6 % |
+| Parteien und Regierungsverzeichnisse | 10 % | 29,1 % |
 | Responsive App und Bedienung | 8 % | 68,0 % |
 | Diagramme und Datenauswertung | 6 % | 90,0 % |
 | Betrieb und Quellenfreigaben | 8 % | 25,0 % |
@@ -28,16 +28,16 @@ Der nicht direkt abgenommene Screenshot-Abgleich umfasst 1,2 % mögliche Gesamtp
 | --- | ---: | --- |
 | Länderwahl | 195/195 | 100,0 % des definierten Auswahlumfangs |
 | Eigene Weltkarten-Geometrie | 166/195 Länder | 177 Geofeatures insgesamt; nicht jede kleine Nation besitzt eine Form |
-| Namensbestand | 826 Namen in 56/195 Ländern | 28,7 % Länder mit mindestens einem Namen; keine Vollerfassung |
+| Namensbestand | 1197 Namen in 76/195 Ländern | 39,0 % Länder mit mindestens einem Namen; keine Vollerfassung |
 | Vollständig auditierte Parteienländer | 0/195 | Rechtsstatus und Vollständigkeit separat offen |
 | Regierungs-Institutionsquellen | 80/195 Länder | 41,0 % Quellenabdeckung; keine Kabinettsvollständigkeit |
 | Vollständig verifizierte aktuelle Kabinette | 0 | Keine vollständigen Amtsinhaber-/Amtszeitbestände |
 | Direkte Wikipedia-Verknüpfungen | 27 Artikellinks für 23 Partei-IDs | Sprachvarianten zählen nicht als weitere Partei |
 | Nationale aktive Feedländer | 18/195 | 9,2 %; globale Feeds nicht umgedeutet |
-| Erfolgreiche aktive Feeds | 55/56 | 98,2 % in diesem Abruf, keine Dauerverfügbarkeitsquote |
-| RSS-Snapshot | 1257 Titel, davon 30 älterer Cache | Geprüft: 2026-11-17T12:02:55.692508Z |
+| Erfolgreiche aktive Feeds | 52/56 | 92,9 % in diesem Abruf, keine Dauerverfügbarkeitsquote |
+| RSS-Snapshot | 1263 Titel, davon 100 älterer Cache | Geprüft: 2026-11-17T12:49:04.959154Z |
 | Deutschland-Verzeichnis | 16 Länder, 401 Kreise, 10747 Gemeinden | Ausgabe 2026-01-31; spätere Gebietsänderungen nicht zugesichert |
-| Offline-UI | 338 eigene Schlüssel je DE/EN/FR/ES | Vier teilweise lokalisierte Sprachen, kein Anteil aller Sprachen der Welt |
+| Offline-UI | 354 eigene Schlüssel je DE/EN/FR/ES | Vier teilweise lokalisierte Sprachen, kein Anteil aller Sprachen der Welt |
 
 ## Alle Teilziele
 
@@ -98,19 +98,19 @@ Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und A
 | Reale Umfrage-Zeitreihen | 0,0 % | Umsetzungsschätzung · 5 % | RSS-Titelzählungen sind keine Wähleranteile. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
 | Wahlkampf-/Debatten-/Programmzentrum | 0,0 % | Umsetzungsschätzung · 5 % | Über einzelne externe Quelleneinstiege hinaus ausbauen. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
 
-### Parteien und Regierungsverzeichnisse · 26,6 %
+### Parteien und Regierungsverzeichnisse · 29,1 %
 
 | Teilziel | Stand | Art / Untergewicht | Noch offen beziehungsweise Geltung | Beleg |
 | --- | ---: | --- | --- | --- |
 | Neutraler 195-Länder-Auswahlkatalog | 100,0 % | gezählte Abdeckung · 5 % | Alle Staaten im definierten Produktumfang auswählbar. | [config/countries.json](../config/countries.json) |
-| Länder mit mindestens einem Namenseintrag | 28,7 % | gezählte Abdeckung · 25 % | 826 Namen in 56 Ländern; 139 ohne Namen. Kein Land vollständig auditiert. | [data/party-coverage.json](../data/party-coverage.json) |
-| Namenssuche, Aliase und nachladbarer Parteienkatalog | 100,0 % | Abnahme des benannten Umfangs · 5 % | Vollbestandssuche, Unicode und Kürzelkollisionen geprüft. | [tests/test_parties.cjs](../tests/test_parties.cjs) |
+| Länder mit mindestens einem Namenseintrag | 39,0 % | gezählte Abdeckung · 25 % | 1197 Namenseinträge in 76 Ländern; 119 noch ohne Namen. Neue datierte Wahlbezüge werden gesondert angezeigt. Kein vollständiger Rechtsstatus-Audit. | [data/party-coverage.json](../data/party-coverage.json) |
+| Namenssuche, Aliase und nachladbarer Parteienkatalog | 100,0 % | Abnahme des benannten Umfangs · 5 % | 1.197 Namen, Quellenart-/Prüfplanungsfilter, türkisches I/İ und Bengali geprüft. Namenszuordnung bleibt wörtliche Recherche. | [tests/test_party_filters.cjs](../tests/test_party_filters.cjs) |
 | Vollständig auditierte nationale Parteienregister | 0,0 % | gezählte Abdeckung · 15 % | Rechtsstatus, Regionalität und Aktualität pro Land separat prüfen. | [data/party-coverage.json](../data/party-coverage.json) |
 | Länder mit amtlichem Regierungs-Institutionseinstieg | 41,0 % | gezählte Abdeckung · 15 % | 115 Lücken; bestehende Einträge sind keine vollständigen Kabinette. | [data/governments.json](../data/governments.json) |
 | Vollständige aktuelle Kabinette/Amtsinhaber | 0,0 % | gezählte Abdeckung · 10 % | Personen, Ernennungen, Entlassungen und Amtszeiten noch nicht vollständig importiert. | [docs/GOVERNMENTS.md](../docs/GOVERNMENTS.md) |
 | Länder mit mindestens einer datierten Regierungsmitteilung | 3,6 % | gezählte Abdeckung · 5 % | Sieben Mitteilungen sind keine lückenlose Regierungshistorie. | [data/government-events.json](../data/government-events.json) |
 | Automatisch gepflegte offizielle Parteiwebseiten/-feeds | 0,0 % | Umsetzungsschätzung · 5 % | Aktuell Recherche-Rezepte, keine verifizierten Feeds je Partei. | [data/party-source-plan.json](../data/party-source-plan.json) |
-| Direkte Wikipedia-Parteiverknüpfungen | 2,8 % | gezählte Abdeckung · 3 % | 27 Artikellinks für 23 verschiedene Partei-IDs; übrige separat prüfen. | [data/wikipedia-links.json](../data/wikipedia-links.json) |
+| Direkte Wikipedia-Parteiverknüpfungen | 1,9 % | gezählte Abdeckung · 3 % | 27 Artikellinks für 23 verschiedene Partei-IDs von 1197 Einträgen; übrige Verknüpfungen weiterhin separat zu prüfen. | [data/wikipedia-links.json](../data/wikipedia-links.json) |
 | Modulare YouTube-/Wikipedia-Recherchelinks | 100,0 % | Umsetzungsschätzung · 3 % | Bewusste externe Suche; keine automatisierte Social-Media-Sammlung. | [media.js](../media.js) |
 | Echte belegte Parteienlogos | 0,0 % | Umsetzungsschätzung · 4 % | Aktuell Monogramme/Flaggen statt flächendeckender Original-Logos. | [app.js](../app.js) |
 | Verifizierte offizielle Social-Media-Konten | 0,0 % | gezählte Abdeckung · 5 % | Noch keine geprüften Konten importiert. | [data/parties.json](../data/parties.json) |
@@ -124,7 +124,7 @@ Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und A
 | Navigation, Browserhistorie und Ansichtsfokus | 100,0 % | Abnahme des benannten Umfangs · 10 % | Weitere Assistenztechnologie-Abnahme bleibt offen. | [tests/interaction_audit_ui.py](../tests/interaction_audit_ui.py) |
 | Nachladen ohne Verlust vorhandener Karten/Details | 100,0 % | Abnahme des benannten Umfangs · 10 % | News, Parteien und Regierungsquellen geprüft. | [tests/governments_ui.py](../tests/governments_ui.py) |
 | Tastaturbedienung über alle Detailbereiche | 90,0 % | Umsetzungsschätzung · 10 % | Kernabläufe geprüft; vollständiger manueller Audit offen. | [tests/interaction_audit_ui.py](../tests/interaction_audit_ui.py) |
-| Vollständige UI-Lokalisierung der vier eingebauten Sprachen | 60,0 % | Umsetzungsschätzung · 15 % | 338 eigene Schlüssel; neue Erweiterungen in vier Sprachen, bestehende Detailtexte teilweise deutsch. | [locales/source.de.json](../locales/source.de.json) |
+| Vollständige UI-Lokalisierung der vier eingebauten Sprachen | 60,0 % | Umsetzungsschätzung · 15 % | 354 eigene Schlüssel; neue Quellen-/Prüffilter in vier Sprachen. Bestehende Detailtexte bleiben teilweise deutsch. | [locales/source.de.json](../locales/source.de.json) |
 | Alle zusätzlich gewünschten Sprachpakete | 0,0 % | Umsetzungsschätzung · 10 % | Google-Staging vorhanden; produktive weltweite Sprachpakete fehlen. Neue Funktionen besitzen geprüfte DE/EN/FR/ES-Texte. | [docs/TRANSLATION.md](../docs/TRANSLATION.md) |
 | Direkter Abgleich gegen die zehn ursprünglichen Screenshots | nicht bewertbar | Abnahme des benannten Umfangs · 15 % | Vorlagen hier nicht verfügbar; kein belastbarer visueller Prozentwert. | [docs/FEATURE-VERIFICATION.md](../docs/FEATURE-VERIFICATION.md) |
 
@@ -168,7 +168,7 @@ Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und A
 | Teilziel | Stand | Art / Untergewicht | Noch offen beziehungsweise Geltung | Beleg |
 | --- | ---: | --- | --- | --- |
 | Quellstand, Commits und Datei-Hash-Nachweis | 100,0 % | Abnahme des benannten Umfangs · 15 % | Der ausgelieferte Build erhält eine konkrete Quellenreferenz. | [scripts/release_manifest.py](../scripts/release_manifest.py) |
-| Neue lokal gebaute Test-APK | 100,0 % | Abnahme des benannten Umfangs · 20 % | PoliticsFeed Lab 0.1.28; Freigabe erst nach erfolgreichem finalem Build und Signatur-/Assetprüfung. | [android/build.gradle](../android/build.gradle) |
+| Neue lokal gebaute Test-APK | 100,0 % | Abnahme des benannten Umfangs · 20 % | PoliticsFeed Lab 0.1.29; finaler Build und Signatur-/Assetprüfung separat dokumentiert. | [android/build.gradle](../android/build.gradle) |
 | Dauerhaft gesicherte Lab-Testsignatur | 100,0 % | Abnahme des benannten Umfangs · 15 % | Nur Lab-Testkanal; keine Produktionssignatur. | [docs/LAB-BUILD.md](../docs/LAB-BUILD.md) |
 | Bisherige Alpha-/Preview-Signatur hier wiederhergestellt | 0,0 % | Abnahme des benannten Umfangs · 15 % | Alte Signaturdateien hier nicht verfügbar; Lab installiert parallel. | [docs/LAB-BUILD.md](../docs/LAB-BUILD.md) |
 | Dauerhafte Produktionssignatur | 0,0 % | Umsetzungsschätzung · 15 % | Noch einzurichten; Lab-Schlüssel nicht dafür verwenden. | [docs/RELEASE-GATES-2026-11-15.md](../docs/RELEASE-GATES-2026-11-15.md) |

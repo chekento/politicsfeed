@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "updated_on": "2026-11-16",
+  "updated_on": "2026-11-17",
   "scope": "Primary electoral, parliamentary, institutional and official observer source directory; entries are not a full national legal party register, a bulk data import, a reuse-rights approval or complete global coverage.",
-  "countries_with_primary_source_lead": 57,
+  "countries_with_primary_source_lead": 77,
   "registries": [
     {
       "country": "AM",
@@ -639,6 +639,226 @@
       "record_type": "official_parliamentary_listing_not_general_legal_register",
       "national_scope": "18 names in the parliamentary listing. Excludes non-parliamentary parties; not a full IEC legal register. Seat counts and current legal status are not imported.",
       "accessed_on": "2026-11-13",
+      "status": "reference_verified",
+      "intake": "manual_primary_source_name_review"
+    },
+    {
+      "country": "TR",
+      "authority": "Yargıtay Cumhuriyet Başsavcılığı",
+      "title": "Source-label intake · registered_name",
+      "url": "https://www.yargitaycb.gov.tr/sipars",
+      "record_type": "source_label_reference_not_legal_status_audit",
+      "national_scope": "Names and short labels from the public prosecutor register page accessed 2026-11-17. Three empty placeholder rows excluded. Page membership-count update label is not treated as the edition date of every row. No membership counts, founders, addresses or legal/current activity verification imported.",
+      "accessed_on": "2026-11-17",
+      "status": "reference_verified",
+      "intake": "manual_primary_source_name_review"
+    },
+    {
+      "country": "BD",
+      "authority": "Bangladesh Election Commission",
+      "title": "Source-label intake · registered_name",
+      "url": "https://ecs.gov.bd/en/page/political-parties?lang=en",
+      "record_type": "source_label_reference_not_legal_status_audit",
+      "national_scope": "Original Bengali labels. Three blank rows and one explicitly suspended source row excluded from this partial name intake. Registration dates are not imported as validity periods. No full legal-status audit or claim that the source count equals all political organisations.",
+      "accessed_on": "2026-11-17",
+      "status": "reference_verified",
+      "intake": "manual_primary_source_name_review"
+    },
+    {
+      "country": "ID",
+      "authority": "Pemerintah Kabupaten Balangan · Satu Data",
+      "title": "Source-label intake · electoral_label",
+      "url": "https://dakukeren.balangankab.go.id/datasets/daftar-nama-partai-politik-peserta-pemilihan-umum-2024",
+      "record_type": "source_label_reference_not_legal_status_audit",
+      "national_scope": "2024 election participant names published by an Indonesian local-government open-data portal, attributed there to KPU election administration. Includes 18 national and six Aceh regional labels. Original source spelling preserved; no current 2026 eligibility assertion or national-register audit.",
+      "accessed_on": "2026-11-17",
+      "status": "reference_verified",
+      "intake": "manual_primary_source_name_review"
+    },
+    {
+      "country": "RW",
+      "authority": "Rwanda Governance Board",
+      "title": "Source-label intake · registered_name",
+      "url": "https://www.rgb.rw/1/civil-society-faith-based-and-political-organisations/political-organisastions",
+      "record_type": "source_label_reference_not_legal_status_audit",
+      "national_scope": "Public registered-organisations section; names and printed acronyms only. Source spelling including Peaople/UPDR is preserved without inferring a corrected identity. Linked websites are evidence leads, not verified feeds or accounts. No legal-status completeness audit.",
+      "accessed_on": "2026-11-17",
+      "status": "reference_verified",
+      "intake": "manual_primary_source_name_review"
+    },
+    {
+      "country": "BT",
+      "authority": "Election Commission of Bhutan",
+      "title": "Source-label intake · registered_name",
+      "url": "https://ecb.bt/",
+      "record_type": "source_label_reference_not_legal_status_audit",
+      "national_scope": "Names in the official Registered Political Party section, deduplicated across repeated page sections. No party histories, registration-validity or national completeness assertion imported.",
+      "accessed_on": "2026-11-17",
+      "status": "reference_verified",
+      "intake": "manual_primary_source_name_review"
+    },
+    {
+      "country": "AD",
+      "authority": "Consell General",
+      "title": "Source-label intake · parliamentary_label",
+      "url": "https://www.consellgeneral.ad/ca/composicio-actual/els-grups-parlamentaris",
+      "record_type": "source_label_reference_not_legal_status_audit",
+      "national_scope": "Exact parliamentary-group headings. Group labels are preserved and not decomposed into legal constituent parties; no seat or coalition-status claims.",
+      "accessed_on": "2026-11-17",
+      "status": "reference_verified",
+      "intake": "manual_primary_source_name_review"
+    },
+    {
+      "country": "MT",
+      "authority": "Parliament of Malta",
+      "title": "Source-label intake · parliamentary_label",
+      "url": "https://www.parlament.mt/15th-leg/political-groups/",
+      "record_type": "source_label_reference_not_legal_status_audit",
+      "national_scope": "Fifteenth Legislature (2026–): two exact parliamentary-group headings, not the full national party register. MPs and personal contact data excluded.",
+      "accessed_on": "2026-11-17",
+      "status": "reference_verified",
+      "intake": "manual_primary_source_name_review"
+    },
+    {
+      "country": "LI",
+      "authority": "Landtag des Fürstentums Liechtenstein",
+      "title": "Source-label intake · parliamentary_label",
+      "url": "https://www.landtag.li/links",
+      "record_type": "source_label_reference_not_legal_status_audit",
+      "national_scope": "Names and abbreviations from the parliament website’s Parteien link directory. It is an institutional directory, not a legal-registration decision or complete historical party list.",
+      "accessed_on": "2026-11-17",
+      "status": "reference_verified",
+      "intake": "manual_primary_source_name_review"
+    },
+    {
+      "country": "FJ",
+      "authority": "Fijian Elections Office",
+      "title": "Source-label intake · registered_name",
+      "url": "https://www.feo.org.fj/feo-registered-parties/",
+      "record_type": "source_label_reference_not_legal_status_audit",
+      "national_scope": "Eleven names in the accessed registered-parties page. No officers, addresses, dates, logos or parliamentary seat counts imported; separate legal/current-status audit remains open.",
+      "accessed_on": "2026-11-17",
+      "status": "reference_verified",
+      "intake": "manual_primary_source_name_review"
+    },
+    {
+      "country": "JM",
+      "authority": "Electoral Commission of Jamaica",
+      "title": "Source-label intake · registered_name",
+      "url": "https://www.ecj.com.jm/resources/political-party-registration/",
+      "record_type": "source_label_reference_not_legal_status_audit",
+      "national_scope": "Four exact names and abbreviations in the registered-parties section. No interpretation of financial compliance, candidacy rights, current officeholders or a complete historic registry.",
+      "accessed_on": "2026-11-17",
+      "status": "reference_verified",
+      "intake": "manual_primary_source_name_review"
+    },
+    {
+      "country": "MN",
+      "authority": "Inter-Parliamentary Union · Parline",
+      "title": "Source-label intake · electoral_label",
+      "url": "https://data.ipu.org/parliament/MN/MN-LC01/election/MN-LC01-E20240628/",
+      "record_type": "inter_parliamentary_election_report_not_national_party_register",
+      "national_scope": "Dated election record for 2024-06-28: exact names of parties/coalitions in the Political group table. IPU is an inter-parliamentary compilation with source attribution, not the national party-registration authority. Independent/other categories excluded. Names only; no result figures, winners, current parliamentary representation, coalition decomposition or legal activity status imported.",
+      "accessed_on": "2026-11-17",
+      "status": "reference_verified",
+      "intake": "manual_primary_source_name_review"
+    },
+    {
+      "country": "BW",
+      "authority": "Inter-Parliamentary Union · Parline",
+      "title": "Source-label intake · electoral_label",
+      "url": "https://data.ipu.org/parliament/BW/BW-LC01/election/BW-LC01-E20241030/",
+      "record_type": "inter_parliamentary_election_report_not_national_party_register",
+      "national_scope": "Dated election record for 2024-10-30: exact names of parties/coalitions in the Political group table. IPU is an inter-parliamentary compilation with source attribution, not the national party-registration authority. Independent/other categories excluded. Names only; no result figures, winners, current parliamentary representation, coalition decomposition or legal activity status imported.",
+      "accessed_on": "2026-11-17",
+      "status": "reference_verified",
+      "intake": "manual_primary_source_name_review"
+    },
+    {
+      "country": "CV",
+      "authority": "Inter-Parliamentary Union · Parline",
+      "title": "Source-label intake · electoral_label",
+      "url": "https://data.ipu.org/parliament/CV/CV-LC01/election/CV-LC01-E20260517/",
+      "record_type": "inter_parliamentary_election_report_not_national_party_register",
+      "national_scope": "Dated election record for 2026-05-17: exact names of parties/coalitions in the Political group table. IPU is an inter-parliamentary compilation with source attribution, not the national party-registration authority. Independent/other categories excluded. Names only; no result figures, winners, current parliamentary representation, coalition decomposition or legal activity status imported.",
+      "accessed_on": "2026-11-17",
+      "status": "reference_verified",
+      "intake": "manual_primary_source_name_review"
+    },
+    {
+      "country": "LS",
+      "authority": "Inter-Parliamentary Union · Parline",
+      "title": "Source-label intake · electoral_label",
+      "url": "https://data.ipu.org/parliament/LS/LS-LC01/election/LS-LC01-E20221007/",
+      "record_type": "inter_parliamentary_election_report_not_national_party_register",
+      "national_scope": "Dated election record for 2022-10-07: exact names of parties/coalitions in the Political group table. IPU is an inter-parliamentary compilation with source attribution, not the national party-registration authority. Independent/other categories excluded. Names only; no result figures, winners, current parliamentary representation, coalition decomposition or legal activity status imported.",
+      "accessed_on": "2026-11-17",
+      "status": "reference_verified",
+      "intake": "manual_primary_source_name_review"
+    },
+    {
+      "country": "PK",
+      "authority": "Inter-Parliamentary Union · Parline",
+      "title": "Source-label intake · electoral_label",
+      "url": "https://data.ipu.org/parliament/PK/PK-LC01/election/PK-LC01-E20240208/",
+      "record_type": "inter_parliamentary_election_report_not_national_party_register",
+      "national_scope": "Dated election record for 2024-02-08: exact names of parties/coalitions in the Political group table. IPU is an inter-parliamentary compilation with source attribution, not the national party-registration authority. Independent/other categories excluded. Names only; no result figures, winners, current parliamentary representation, coalition decomposition or legal activity status imported.",
+      "accessed_on": "2026-11-17",
+      "status": "reference_verified",
+      "intake": "manual_primary_source_name_review"
+    },
+    {
+      "country": "MV",
+      "authority": "Inter-Parliamentary Union · Parline",
+      "title": "Source-label intake · electoral_label",
+      "url": "https://data.ipu.org/parliament/MV/MV-LC01/election/MV-LC01-E20240421/",
+      "record_type": "inter_parliamentary_election_report_not_national_party_register",
+      "national_scope": "Dated election record for 2024-04-21: exact names of parties/coalitions in the Political group table. IPU is an inter-parliamentary compilation with source attribution, not the national party-registration authority. Independent/other categories excluded. Names only; no result figures, winners, current parliamentary representation, coalition decomposition or legal activity status imported.",
+      "accessed_on": "2026-11-17",
+      "status": "reference_verified",
+      "intake": "manual_primary_source_name_review"
+    },
+    {
+      "country": "ZW",
+      "authority": "Inter-Parliamentary Union · Parline",
+      "title": "Source-label intake · electoral_label",
+      "url": "https://data.ipu.org/parliament/ZW/ZW-LC01/election/ZW-LC01-E20230823/",
+      "record_type": "inter_parliamentary_election_report_not_national_party_register",
+      "national_scope": "Dated election record for 2023-08-23: exact names of parties/coalitions in the Political group table. IPU is an inter-parliamentary compilation with source attribution, not the national party-registration authority. Independent/other categories excluded. Names only; no result figures, winners, current parliamentary representation, coalition decomposition or legal activity status imported.",
+      "accessed_on": "2026-11-17",
+      "status": "reference_verified",
+      "intake": "manual_primary_source_name_review"
+    },
+    {
+      "country": "MU",
+      "authority": "Inter-Parliamentary Union · Parline",
+      "title": "Source-label intake · electoral_label",
+      "url": "https://data.ipu.org/parliament/MU/MU-LC01/election/MU-LC01-E20241110/",
+      "record_type": "inter_parliamentary_election_report_not_national_party_register",
+      "national_scope": "Dated election record for 2024-11-10: exact names of parties/coalitions in the Political group table. IPU is an inter-parliamentary compilation with source attribution, not the national party-registration authority. Independent/other categories excluded. Names only; no result figures, winners, current parliamentary representation, coalition decomposition or legal activity status imported.",
+      "accessed_on": "2026-11-17",
+      "status": "reference_verified",
+      "intake": "manual_primary_source_name_review"
+    },
+    {
+      "country": "MZ",
+      "authority": "Inter-Parliamentary Union · Parline",
+      "title": "Source-label intake · electoral_label",
+      "url": "https://data.ipu.org/parliament/MZ/MZ-LC01/election/MZ-LC01-E20241009/",
+      "record_type": "inter_parliamentary_election_report_not_national_party_register",
+      "national_scope": "Dated election record for 2024-10-09: exact names of parties/coalitions in the Political group table. IPU is an inter-parliamentary compilation with source attribution, not the national party-registration authority. Independent/other categories excluded. Names only; no result figures, winners, current parliamentary representation, coalition decomposition or legal activity status imported.",
+      "accessed_on": "2026-11-17",
+      "status": "reference_verified",
+      "intake": "manual_primary_source_name_review"
+    },
+    {
+      "country": "NP",
+      "authority": "Inter-Parliamentary Union · Parline",
+      "title": "Source-label intake · electoral_label",
+      "url": "https://data.ipu.org/parliament/NP/NP-LC01/election/NP-LC01-E20260305/",
+      "record_type": "inter_parliamentary_election_report_not_national_party_register",
+      "national_scope": "Dated election record for 2026-03-05: exact names of parties/coalitions in the Political group table. IPU is an inter-parliamentary compilation with source attribution, not the national party-registration authority. Independent/other categories excluded. Names only; no result figures, winners, current parliamentary representation, coalition decomposition or legal activity status imported.",
+      "accessed_on": "2026-11-17",
       "status": "reference_verified",
       "intake": "manual_primary_source_name_review"
     }

@@ -1,3 +1,7 @@
+# Entwicklung 17.11.2026 · Lab 0.1.29
+
+Aktuell: 1.197 Namenseinträge in 76 Ländern, neue Quellen-/Prüffilter und Türkisch/Bengali-Verbesserungen. [Aufnahme und Grenzen](PARTY-INTAKE-2026-11-17.md) · [92 Teilziele: 57,3 %](PROGRESS-DETAIL.md). Keine Vollerfassung oder aktuelle Rechtsstatus-Abnahme. Die folgenden Abschnitte sind Entwicklungshistorie.
+
 # Entwicklung 17.11.2026 · Lab 0.1.28
 
 Aktueller Umfang: [Direktabruf, OSM und Dateiimport](INCREMENT-2026-11-17.md). Vollständige unverändert gewichtete Rubrik: [92 Teilziele](PROGRESS-DETAIL.md), 57,1 %. Nationale aktive Feedländer: 18/195. Die bisherigen Einträge unten sind Entwicklungshistorie.

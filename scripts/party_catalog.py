@@ -50,6 +50,13 @@ def https(url):
         return False
 
 
+def iso_day(value):
+    if not isinstance(value,str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}",value):
+        return None
+    try:return dt.date.fromisoformat(value)
+    except ValueError:return None
+
+
 def load():
     countries=json.loads(COUNTRIES.read_text(encoding="utf-8"))
     database=json.loads(PARTIES.read_text(encoding="utf-8"))
@@ -79,11 +86,22 @@ def validate(countries,database):
         source=p.get("source") or {}
         if not https(source.get("url","")) or not source.get("type") or not source.get("accessed_on"):
             problems.append("Missing qualified provenance: "+pid)
+        if iso_day(source.get("accessed_on")) is None:
+            problems.append("Invalid source accessed date: "+pid)
         if p.get("entity_kind") and not source.get("scope_note"):
             problems.append("Source-label kind requires explicit source scope: "+pid)
         if source.get("edition_on") is not None:
-            try:dt.date.fromisoformat(source["edition_on"])
-            except (TypeError,ValueError):problems.append("Invalid source edition date: "+pid)
+            if iso_day(source["edition_on"]) is None:problems.append("Invalid source edition date: "+pid)
+        if source.get("election_on") is not None:
+            election=iso_day(source["election_on"]);accessed=iso_day(source.get("accessed_on"))
+            if election is None or (accessed and election>accessed):problems.append("Invalid source election date: "+pid)
+        review=p.get("review") or {}
+        if not isinstance(review,dict):
+            problems.append("Invalid review object: "+pid);review={}
+        for key in ("last_checked_on","next_check_on"):
+            if review.get(key) is not None and iso_day(review[key]) is None:problems.append("Invalid review "+key+": "+pid)
+        last=iso_day(review.get("last_checked_on"));next_check=iso_day(review.get("next_check_on"))
+        if last and next_check and next_check<last:problems.append("Review deadline predates check: "+pid)
         if p.get("party_status") not in ("not_verified","active_verified","inactive_verified","dissolved_verified","banned_verified"):
             problems.append("Invalid political-party status: "+pid)
         if p.get("party_status")!="not_verified" and p.get("record_status")!="manually_reviewed":
@@ -101,7 +119,7 @@ def validate(countries,database):
             if p.get(key) is not None:
                 try:dt.date.fromisoformat(p[key])
                 except (TypeError,ValueError):problems.append("Invalid "+key+": "+pid)
-        if p.get("valid_from") and p.get("valid_to") and p["valid_to"]<p["valid_from"]:
+        if iso_day(p.get("valid_from")) and iso_day(p.get("valid_to")) and p["valid_to"]<p["valid_from"]:
             problems.append("End predates start: "+pid)
     return problems
 
@@ -117,8 +135,7 @@ def country_rows(countries,database,today=None):
         for p in found:
             d=p.get("review",{}).get("next_check_on")
             if d:
-                try:next_dates.append(dt.date.fromisoformat(d))
-                except ValueError:pass
+                if iso_day(d):next_dates.append(iso_day(d))
         rows.append({
             "country":code,
             "candidate_records":len(found),
@@ -126,8 +143,7 @@ def country_rows(countries,database,today=None):
             "party_total":None,
             "coverage_status":"seeded_incomplete" if found else "not_started",
             "source_count":len({p["source"]["url"] for p in found}),
-            "review_due":sum(dt.date.fromisoformat(p["review"]["next_check_on"])<=today
-                for p in found if p.get("review",{}).get("next_check_on")),
+            "review_due":sum(bool(iso_day(p.get("review",{}).get("next_check_on")) and iso_day(p["review"]["next_check_on"])<=today) for p in found),
             "note":"Country total unknown; political parties cannot be inferred from news headline counts",
         })
     return rows

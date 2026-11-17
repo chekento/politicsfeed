@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "as_of": "2026-11-17",
-  "build": "0.1.28-lab",
+  "build": "0.1.29-lab",
   "method": "Gewichtete Umsetzungsschätzung der vereinbarten Gesamtvision, aus einzeln benannten Teilzielen. Keine Messung vollständiger Datenqualität oder Fehlerfreiheit. 100 % gilt nur für den ausdrücklich benannten Umfang. Unbewertete Abnahmen erhalten keine Fertigstellungsgutschrift, ohne eine schlechte visuelle Qualität zu behaupten.",
   "historical_baseline": {
     "estimate": 49.38,
@@ -11,24 +11,24 @@
   "measured": {
     "country_picker": 195,
     "country_scope": 195,
-    "party_names": 826,
-    "party_countries": 56,
+    "party_names": 1197,
+    "party_countries": 76,
     "fully_audited_party_countries": 0,
-    "party_source_links": 58,
-    "party_source_countries": 57,
+    "party_source_links": 78,
+    "party_source_countries": 77,
     "government_source_countries": 80,
     "verified_complete_cabinets": 0,
     "national_feed_countries": 18,
     "feeds_active": 56,
-    "feeds_ok": 55,
-    "snapshot_checked_at": "2026-11-17T12:02:55.692508Z",
-    "snapshot_titles": 1257,
-    "snapshot_stale": 30,
+    "feeds_ok": 52,
+    "snapshot_checked_at": "2026-11-17T12:49:04.959154Z",
+    "snapshot_titles": 1263,
+    "snapshot_stale": 100,
     "germany_states": 16,
     "germany_districts": 401,
     "germany_municipalities": 10747,
     "germany_directory_edition": "2026-01-31",
-    "ui_keys": 338,
+    "ui_keys": 354,
     "ui_languages": [
       "de",
       "en",
@@ -360,9 +360,9 @@
         {
           "task": "Länder mit mindestens einem Namenseintrag",
           "weight": 25,
-          "percent": 28.717948717948715,
+          "percent": 38.97435897435898,
           "basis": "gezählte Abdeckung",
-          "next": "826 Namen in 56 Ländern; 139 ohne Namen. Kein Land vollständig auditiert.",
+          "next": "1197 Namenseinträge in 76 Ländern; 119 noch ohne Namen. Neue datierte Wahlbezüge werden gesondert angezeigt. Kein vollständiger Rechtsstatus-Audit.",
           "evidence": "data/party-coverage.json"
         },
         {
@@ -370,8 +370,8 @@
           "weight": 5,
           "percent": 100,
           "basis": "Abnahme des benannten Umfangs",
-          "next": "Vollbestandssuche, Unicode und Kürzelkollisionen geprüft.",
-          "evidence": "tests/test_parties.cjs"
+          "next": "1.197 Namen, Quellenart-/Prüfplanungsfilter, türkisches I/İ und Bengali geprüft. Namenszuordnung bleibt wörtliche Recherche.",
+          "evidence": "tests/test_party_filters.cjs"
         },
         {
           "task": "Vollständig auditierte nationale Parteienregister",
@@ -416,9 +416,9 @@
         {
           "task": "Direkte Wikipedia-Parteiverknüpfungen",
           "weight": 3,
-          "percent": 2.784503631961259,
+          "percent": 1.921470342522974,
           "basis": "gezählte Abdeckung",
-          "next": "27 Artikellinks für 23 verschiedene Partei-IDs; übrige separat prüfen.",
+          "next": "27 Artikellinks für 23 verschiedene Partei-IDs von 1197 Einträgen; übrige Verknüpfungen weiterhin separat zu prüfen.",
           "evidence": "data/wikipedia-links.json"
         },
         {
@@ -496,7 +496,7 @@
           "weight": 15,
           "percent": 60,
           "basis": "Umsetzungsschätzung",
-          "next": "338 eigene Schlüssel; neue Erweiterungen in vier Sprachen, bestehende Detailtexte teilweise deutsch.",
+          "next": "354 eigene Schlüssel; neue Quellen-/Prüffilter in vier Sprachen. Bestehende Detailtexte bleiben teilweise deutsch.",
           "evidence": "locales/source.de.json"
         },
         {
@@ -712,7 +712,7 @@
           "weight": 20,
           "percent": 100,
           "basis": "Abnahme des benannten Umfangs",
-          "next": "PoliticsFeed Lab 0.1.28; Freigabe erst nach erfolgreichem finalem Build und Signatur-/Assetprüfung.",
+          "next": "PoliticsFeed Lab 0.1.29; finaler Build und Signatur-/Assetprüfung separat dokumentiert.",
           "evidence": "android/build.gradle"
         },
         {

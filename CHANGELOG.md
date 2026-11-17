@@ -1,3 +1,11 @@
+# 0.1.29-lab · 17 November 2026
+
+- Add 371 sourced party/coalition/group name labels from 20 previously empty country catalogs: 1,197 names in 76 countries. Preserve source kind, original scripts, dated election reference and unverified legal/activity status.
+- Add country name counts, explicit unknown catalogs, evidence-kind and source-review schedule filters, keyboard focus and reset handling.
+- Correct Turkish I/İ/ı case handling and cache isolation in literal headline matching; retain Bengali lookup and optional Latin diacritics in catalog search.
+- Add replayable local intake with dry-run default, provenance hashes, idempotence, explicit conflict rejection and calendar-date validation.
+- New filter and provenance text in DE/EN/FR/ES. See [intake and scope](docs/PARTY-INTAKE-2026-11-17.md).
+
 # 0.1.28-lab · 17 November 2026
 
 - Add an opt-in viewport-only OpenStreetMap street layer with touch/keyboard navigation, attribution and native host restrictions.

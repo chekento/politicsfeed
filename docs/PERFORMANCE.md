@@ -23,3 +23,7 @@ Zusätzliche Browserprüfungen bestätigen bei 360/390/834/1440 px: bestehende M
 
 Die erste Prüfung fand einen Scrollsprung durch geschätzte Offscreen-Höhen. Diese Darstellung wurde entfernt; neue Meldungen werden in einem Fragment angehängt und die Leseposition bleibt erhalten. Physische Samsung- und Screenreader-Abnahme bleiben offen.
 
+
+## 17.11.2026 · erweiterter Parteienkatalog
+
+Lokale Komponentenmessung: 1.197 Namen / 1.257 Titel, identische Treffer, Einzelsuche 8.780,67 ms vs. kompilierter Matcher einschließlich Aufbau 166,91 ms. Kein physischer Samsung-Benchmark und keine Messung der gesamten App.

@@ -17,13 +17,13 @@ import time
 ROOT = Path(__file__).resolve().parents[1]
 BROWSER_SUITES = (
     "design", "usability", "search", "i18n", "snapshot", "theme",
-    "election", "smoke", "interaction_audit", "live_search", "regions", "governments", "source_edit", "extensions",
+    "election", "smoke", "interaction_audit", "live_search", "regions", "governments", "source_edit", "extensions", "party_catalog",
 )
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--browser", action="store_true", help="Run the thirteen browser suites")
+    parser.add_argument("--browser", action="store_true", help="Run all configured browser suites")
     parser.add_argument("--android", action="store_true", help="Run validator tests and assembleDebug; no release")
     parser.add_argument("--output", type=Path, default=ROOT / "artifacts/local-qa.json")
     args = parser.parse_args()

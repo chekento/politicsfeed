@@ -222,7 +222,7 @@
     "partyCatalogSearch": "Parteienverzeichnis durchsuchen",
     "partySearchButton": "Parteien suchen",
     "partyFoundNames": "Vorgefundene Namen",
-    "partyReviewedRecords": "Geprüfte Datensätze",
+    "partyReviewedRecords": "Rechtsstatus separat geprüft",
     "partyStartedCountries": "Länder mit begonnenem Katalog",
     "partyNoCountryCatalog": "Für dieses Land wurde noch kein Parteienverzeichnis importiert. Das bedeutet NICHT, dass dort keine Parteien existieren.",
     "partyIncompleteSource": "Der Quellenstand ist unvollständig. Die Anzahl ist kein amtlich bestätigter nationaler Gesamtbestand.",
@@ -340,6 +340,22 @@
     "feedRemove": "Sitzungsimport entfernen",
     "feedToolboxNote": "Eigene HTTPS-Quellenlinks ergänzen, einzelne Katalogfeeds ausblenden und RSS-/Atom-Dateien mit Vorschau für diese Sitzung importieren. Automatischer Live-Abruf eigener URLs ist noch nicht verfügbar.",
     "nativeFeedNote": "Feeds direkt vom Gerät aus aktualisieren: einmaliger Abruf der fest hinterlegten Quellen, ohne Snapshot-Server. Persönliche URLs werden nicht abgerufen. Optionaler Server-Abgleich und Automatik bleiben getrennte Funktionen und benötigen einen eingerichteten Endpunkt.",
-    "nativeFeedRefresh": "Live-Feeds jetzt aktualisieren"
+    "nativeFeedRefresh": "Live-Feeds jetzt aktualisieren",
+    "partyEvidenceFilter": "Quellengrundlage filtern",
+    "partyAllEvidence": "Alle Quellengrundlagen",
+    "partyReviewFilter": "Quellen-Prüfplanung filtern",
+    "partyAllReview": "Alle Prüfplanungen",
+    "partyReviewScheduled": "Nächste Quellenprüfung vorgemerkt",
+    "partyReviewDue": "Quellenprüfung fällig",
+    "partyReviewUnknown": "Prüfplanung fehlt oder ist ungültig",
+    "partyReviewMeaning": "Die Prüfplanung betrifft die Quelle. Sie bestätigt weder Parteirechtsstatus noch heutige Wahlzulassung. Landeszahlen zählen erfasste Namen.",
+    "partyElectionReference": "Wahlbezug: {date} · datierte Quellenaufnahme",
+    "partyIpuSource": "IPU-Wahlarchiv: überparlamentarische Zusammenstellung mit Quellenhinweisen, kein nationales Parteiregister. Der Wahlbezug belegt keinen heutigen Status.",
+    "partyCountryOption": "{country} · {count} Namen",
+    "partyCountryMissing": "{country} · noch kein Namensbestand",
+    "partyFilterRegistered": "Register-Namensliste",
+    "partyFilterParliament": "Parlamentarische Bezeichnung",
+    "partyFilterElectoral": "Wahl-/Teilnehmerliste",
+    "partyFilterManifesto": "Programm-/Dokumentenliste"
   }
 }
