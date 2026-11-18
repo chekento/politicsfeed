@@ -428,6 +428,21 @@
     "mapLayers": "Couche de la carte mondiale",
     "mapWorldFocus": "Monde",
     "mapLocalFocus": "Hyperlocal",
-    "newsQuickFilters": "Filtres rapides des actualités"
+    "newsQuickFilters": "Filtres rapides des actualités",
+    "districtTitle": "Arrondissements et villes autonomes",
+    "districtState": "Carte des arrondissements · {name}",
+    "districtCount": "Territoires sélectionnables · {count}",
+    "districtUnavailable": "La carte est indisponible. Utilisez le sélecteur de territoire pour continuer.",
+    "districtKeys": "Utilisez les flèches pour parcourir les arrondissements. Appuyez sur Entrée ou Espace pour sélectionner.",
+    "districtEdition": "Limites des arrondissements · édition du {date} · reprojetées et arrondies pour l’affichage.",
+    "districtSources": "Sources des données",
+    "mapNav": "Commandes de la carte",
+    "mapZoomIn": "Agrandir la carte",
+    "mapZoomOut": "Réduire la carte",
+    "mapReset": "Réinitialiser la vue",
+    "mapPanEnable": "Activer le déplacement",
+    "mapPan": "Déplacer",
+    "mapNavHelp": "Utilisez plus et moins pour zoomer, puis les flèches pour déplacer la vue. Échap la réinitialise.",
+    "districtLoading": "Chargement de la carte…"
   }
 }

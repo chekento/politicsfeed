@@ -428,6 +428,21 @@
     "mapLayers": "Capa del mapa mundial",
     "mapWorldFocus": "Mundo",
     "mapLocalFocus": "Hiperlocal",
-    "newsQuickFilters": "Filtros rápidos de noticias"
+    "newsQuickFilters": "Filtros rápidos de noticias",
+    "districtTitle": "Distritos y ciudades independientes",
+    "districtState": "Mapa de distritos · {name}",
+    "districtCount": "Áreas seleccionables · {count}",
+    "districtUnavailable": "El mapa no está disponible. Usa el selector de zonas para continuar.",
+    "districtKeys": "Usa las flechas para recorrer los distritos. Pulsa Intro o Espacio para seleccionar.",
+    "districtEdition": "Límites de distritos · edición {date} · reproyectados y redondeados para su visualización.",
+    "districtSources": "Fuentes de datos",
+    "mapNav": "Controles del mapa",
+    "mapZoomIn": "Acercar el mapa",
+    "mapZoomOut": "Alejar el mapa",
+    "mapReset": "Restablecer la vista",
+    "mapPanEnable": "Activar desplazamiento",
+    "mapPan": "Desplazar",
+    "mapNavHelp": "Usa más y menos para hacer zoom y las flechas para desplazar la vista. Escape restablece la vista.",
+    "districtLoading": "Cargando el mapa de distritos…"
   }
 }

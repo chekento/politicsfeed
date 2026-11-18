@@ -1,17 +1,18 @@
-# Live-Daten für Wahltermine, Parteien und Regierungsquellen
+# Live-Daten für Wahlen, Parteien, Regierungsquellen und Regionen
 
-Seit Lab 0.1.35 beziehen die Web-App und Android drei unabhängige Datenpakete. In den Einstellungen unter **Live-Datenverbindung** lässt sich ein HTTPS-Ordner verbinden und der regelmäßige Abgleich aktivieren. Bei sichtbarer App prüft der automatische Abgleich frühestens nach 30 Minuten erneut. Ein manueller Abruf ist jederzeit möglich. Die App zeigt pro Paket die zuletzt übernommene Ausgabe und den letzten Abrufstatus. Beim Lesen wird die Seite erst nach Klick auf „Neue Daten anzeigen“ oder beim nächsten Ansichtswechsel neu gerendert.
+Mit Lab 0.1.36 erhalten Web und Android ein viertes Datenpaket für das deutsche Gebietsverzeichnis und die Kreisgrenzen. Die drei bisherigen Datenpakete sind weiterhin separat abrufbar. In den Einstellungen unter **Live-Datenverbindung** lässt sich ein HTTPS-Ordner verbinden und der regelmäßige Abgleich aktivieren. Bei sichtbarer App prüft der automatische Abgleich frühestens nach 30 Minuten erneut. Ein manueller Abruf ist jederzeit möglich. Die App zeigt pro Paket die zuletzt übernommene Ausgabe und den letzten Abrufstatus. Beim Lesen wird die Seite erst nach Klick auf „Neue Daten anzeigen“ oder beim nächsten Ansichtswechsel neu gerendert.
 
-Der Server erhält die IP-Adresse und die Namen der angefragten Pakete. Suchbegriffe, Standort, Konten und Einstellungen werden nicht übertragen. Android ruft nur die drei definierten JSON-Dateien unter dem bestätigten Serverpfad ab. Ein ungültiges, zu großes oder älteres Paket kann die zuletzt geprüfte Ausgabe nicht überschreiben. Die App behält einen Offline-Stand pro Paket. „Verbindung trennen“ entfernt Adresse, Abgleich und den heruntergeladenen Bestand und kehrt zu den eingebauten Daten zurück.
+Der Server erhält die IP-Adresse und die Namen der angefragten Pakete. Suchbegriffe, Standort, Konten und Einstellungen werden nicht übertragen. Android ruft nur die vier definierten JSON-Dateien unter dem bestätigten Serverpfad ab. Ein ungültiges, zu großes oder älteres Paket kann die zuletzt geprüfte Ausgabe nicht überschreiben. Die App behält einen Offline-Stand pro Paket. „Verbindung trennen“ entfernt Adresse, Abgleich und den heruntergeladenen Bestand und kehrt zu den eingebauten Daten zurück.
 
 ## Daten auf einem vorhandenen HTTPS-Server bereitstellen
 
-Die drei Dateien sind statisches JSON. Sie benötigen keine Datenbank und keinen Cloud-Anbieter. Das vorhandene Datenreview erfolgt vor der Veröffentlichung. Die folgenden Quelldateien können unabhängig vom Android-Build gepflegt werden.
+Die vier Dateien sind statisches JSON. Sie benötigen keine Datenbank und keinen Cloud-Anbieter. Das vorhandene Datenreview erfolgt vor der Veröffentlichung. Die folgenden Quelldateien können unabhängig vom Android-Build gepflegt werden.
 
 | Paket | Versionierter Pfad unter dem Datenordner | Geprüfte Eingaben |
 | --- | --- | --- |
 | Wahlen | `v1/elections.json` | `data/elections/calendar.json` |
 | Parteien | `v1/parties.json` | `data/parties.json` und neu berechnete `data/party-coverage.json` |
+| Deutsche Regionen | `v1/regions.json` | `config/regions.json` und `data/geo/germany-districts.geojson` |
 | Regierungen | `v1/governments.json` | `data/governments.json` und `data/government-events.json` |
 
 Für Änderungen im Parteienregister zuerst `python3 scripts/party_catalog.py validate` und `python3 scripts/party_catalog.py report` ausführen. Der zweite Befehl erzeugt die Übersicht passend zum Register. Zum Export den vorhandenen Ausgabebaum mit seinen bisherigen Ausgaben beibehalten und einen neuen UTC-Veröffentlichungszeitpunkt angeben.
@@ -20,7 +21,7 @@ Für Änderungen im Parteienregister zuerst `python3 scripts/party_catalog.py va
 node scripts/publish_live_catalogs.cjs /srv/www/live-data "$(date -u +%Y-%m-%dT%H:%M:%S.000Z)"
 ```
 
-Für eine einzelne Ausgabe am Ende `elections`, `parties` oder `governments` ergänzen. Das Skript prüft zuerst die angeforderten Pakete und ersetzt jede Datei atomar. Identische Daten behalten ihr Datum. Der Export verweigert eine ältere Veröffentlichung eines veränderten Pakets. Ein neu eingetragenes Datum und eine spätere Publikationszeit sind getrennte Dinge. Für eine Korrektur eine neuere, redaktionell geprüfte Ausgabe veröffentlichen.
+Für eine einzelne Ausgabe am Ende `elections`, `parties`, `governments` oder `regions` ergänzen. Das Skript prüft zuerst die angeforderten Pakete und ersetzt jede Datei atomar. Identische Daten behalten ihr Datum. Der Export verweigert eine ältere Veröffentlichung eines veränderten Pakets. Ein neu eingetragenes Datum und eine spätere Publikationszeit sind getrennte Dinge. Für eine Korrektur eine neuere, redaktionell geprüfte Ausgabe veröffentlichen.
 
 Den Ordner `https://…/live-data/v1/` in der App verbinden. Dateien ohne Weiterleitungen und mit `Content-Type: application/json` ausliefern. Für die Web-App auf einer anderen Domain den entsprechenden Origin per CORS freigeben. Das Paket enthält ausschließlich freigegebene Daten und keine App-Dateien, Zugangsdaten oder Einstellungen. Backups des veröffentlichten Ordners erhalten die letzte gültige Ausgabe und deren Zeitstempel.
 
@@ -28,8 +29,10 @@ Den Ordner `https://…/live-data/v1/` in der App verbinden. Dateien ohne Weiter
 
 Der JSON-Umschlag enthält `schema: 1`, einen unveränderlichen Paketnamen, `published_at` als UTC-Zeitstempel und `payload`. Partei-ID, Wahldatum-ID und Institutions-ID bleiben bei Korrekturen stabil. Innerhalb eines Pakets wird eine vollständige geprüfte Ausgabe bereitgestellt. Änderungen am Parteienregister und an seiner Abdeckung werden als eine Ausgabe übernommen. Institutionen und zugehörige Chronik werden gemeinsam geprüft.
 
-Kompatible Ergänzungen können unter `v1/` bleiben. Bei einem inkompatiblen Modell liefern Betreiber `v1/` und `v2/` parallel aus, solange ältere App-Versionen unterstützt werden. Ein Hostwechsel ist in den Einstellungen möglich. Die aktuelle Fassung begrenzt einen Download auf 512 KiB für Wahltermine, 8 MiB für Parteien und 1 MiB für Regierungen. Wenn ein Register diese Grenze erreicht, kann ein neuer Vertrag Länderpakete ausliefern und die alte Schnittstelle im Übergang erhalten.
+Kompatible Ergänzungen können unter `v1/` bleiben. Bei einem inkompatiblen Modell liefern Betreiber `v1/` und `v2/` parallel aus, solange ältere App-Versionen unterstützt werden. Ein Hostwechsel ist in den Einstellungen möglich. Die aktuelle Fassung begrenzt einen Download auf 512 KiB für Wahltermine, 8 MiB für Parteien, 1 MiB für Regierungen und 6 MiB für das gemeinsame Regionalpaket. Wenn ein Register diese Grenze erreicht, kann ein neuer Vertrag Länderpakete ausliefern und die alte Schnittstelle im Übergang erhalten.
+
+Das Regionalpaket verbindet jede Kreisfläche über den amtlichen Schlüssel mit genau einem Kreis im Verzeichnis. Gebietsstand des Verzeichnisses und Stichtag der Grenzen werden einzeln auf Rückschritte geprüft. Ein fehlerhaftes Regionalpaket lässt die zuvor geladene Ausgabe weiterhin nutzbar. Betreiber älterer Datenserver können `regions.json` nachreichen. Bis dahin nutzt die App ihre mitgelieferten regionalen Daten.
 
 ## Betriebsstand
 
-Version 0.1.35 enthält die Abruflogik, den Exporter und Offline-Daten. Ein Produktionsendpunkt und die regelmäßige automatische Recherche neuer amtlicher Daten stehen aus. Betreiber können einen eigenen HTTPS-Ordner bereits jetzt verbinden. Der vorhandene RSS-Abruf läuft separat weiter. Amtliche Live-Auszählungen und Google-Übersetzung sind getrennte Vorhaben.
+Version 0.1.36 enthält die Abruflogik, den Exporter und Offline-Daten. Ein Produktionsendpunkt und die regelmäßige automatische Recherche neuer amtlicher Daten stehen aus. Betreiber können einen eigenen HTTPS-Ordner bereits jetzt verbinden. Der vorhandene RSS-Abruf läuft separat weiter. Amtliche Live-Auszählungen und Google-Übersetzung sind getrennte Vorhaben.

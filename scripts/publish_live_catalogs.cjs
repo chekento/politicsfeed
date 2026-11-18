@@ -10,6 +10,7 @@ const json=file=>JSON.parse(fs.readFileSync(path.join(root,file),"utf8"));
 
 function publish(output,issuedAt, selected=Object.keys(live.limits)){
   const payloads={
+    regions:()=>({directory:json("config/regions.json"),boundaries:json("data/geo/germany-districts.geojson")}),
     elections:()=>({calendar:json("data/elections/calendar.json")}),
     parties:()=>({registry:json("data/parties.json"),coverage:json("data/party-coverage.json")}),
     governments:()=>({registry:json("data/governments.json"),chronicle:json("data/government-events.json")})
@@ -25,7 +26,7 @@ function publish(output,issuedAt, selected=Object.keys(live.limits)){
       const previous=JSON.parse(fs.readFileSync(file,"utf8"));
       const old=live.validate(previous,dataset,codes),next=live.prepare(dataset,payload,codes);
       if(JSON.stringify(previous.payload)===JSON.stringify(payload))return {file,dataset};
-      if(previous.published_at>=issuedAt||old.day>next.day)throw Error("Refusing an older revision: "+dataset);
+      if(previous.published_at>=issuedAt||live.isOlder(next,old))throw Error("Refusing an older revision: "+dataset);
     }
     const data=Buffer.from(JSON.stringify(envelope)+"\n");
     if(data.length>live.limits[dataset])throw Error("Dataset exceeds byte budget: "+dataset);
@@ -43,7 +44,7 @@ function publish(output,issuedAt, selected=Object.keys(live.limits)){
 if(require.main===module){
   const [output,issuedAt,...datasets]=process.argv.slice(2);
   if(!output||!issuedAt||new Set(datasets).size!==datasets.length){
-    console.error("node scripts/publish_live_catalogs.cjs OUTPUT YYYY-MM-DDTHH:mm:ss.sssZ [elections parties governments]");
+    console.error("node scripts/publish_live_catalogs.cjs OUTPUT YYYY-MM-DDTHH:mm:ss.sssZ [elections parties governments regions]");
     process.exitCode=2;
   }else{
     try{publish(path.resolve(output),issuedAt,datasets.length?datasets:undefined)}

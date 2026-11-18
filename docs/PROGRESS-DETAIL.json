@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "as_of": "2026-11-18",
-  "build": "0.1.35-lab",
+  "build": "0.1.36-lab",
   "method": "Gewichtete Umsetzungsschätzung der vereinbarten Gesamtvision, aus einzeln benannten Teilzielen. Keine Messung vollständiger Datenqualität oder Fehlerfreiheit. 100 % gilt nur für den ausdrücklich benannten Umfang. Unbewertete Abnahmen erhalten keine Fertigstellungsgutschrift, ohne eine schlechte visuelle Qualität zu behaupten.",
   "historical_baseline": {
     "estimate": 49.38,
@@ -28,7 +28,7 @@
     "germany_districts": 401,
     "germany_municipalities": 10747,
     "germany_directory_edition": "2026-01-31",
-    "ui_keys": 426,
+    "ui_keys": 441,
     "ui_languages": [
       "de",
       "en",
@@ -42,7 +42,9 @@
     "election_calendar_dates": 11,
     "election_calendar_countries": 5,
     "reference_screens_available": 9,
-    "reference_checks_passed": 34
+    "reference_checks_passed": 34,
+    "district_boundaries": 401,
+    "boundary_edition": "2026-01-01"
   },
   "targets": [
     {
@@ -170,10 +172,10 @@
         {
           "task": "Amtliche Kreisgrenzen als eigene Kartenebene",
           "weight": 15,
-          "percent": 0,
-          "basis": "Umsetzungsschätzung",
-          "next": "Versionierte amtliche Geometrien importieren und verknüpfen.",
-          "evidence": "docs/ROADMAP.md"
+          "percent": 100,
+          "basis": "Abnahme der Ausgabe vom 01.01.2026",
+          "next": "401 von 401 Kreisen verknüpft. Flächenauswahl, Bundesland-Zoom, Tastatur und Ausweichbedienung vorhanden.",
+          "evidence": "tests/district_map_ui.py"
         },
         {
           "task": "Gemeinde-/Stimmbezirks-Grenzebenen",
@@ -264,10 +266,10 @@
         {
           "task": "Automatische Übernahme neuer amtlicher Gebietsausgaben",
           "weight": 10,
-          "percent": 0,
+          "percent": 40,
           "basis": "Umsetzungsschätzung",
-          "next": "Aktuell manueller, prüfsummengesicherter Import einer datierten Ausgabe.",
-          "evidence": "scripts/import_germany_regions.py"
+          "next": "Der Client übernimmt veröffentlichte Verzeichnisse und Kreisgrenzen als gemeinsames Paket. Automatische Beschaffung, redaktionelle Prüfung neuer Amtsausgaben und zentraler Betrieb stehen aus.",
+          "evidence": "docs/LIVE-CATALOGS.md"
         },
         {
           "task": "Entsprechende Gebietshierarchien anderer Staaten",
@@ -500,7 +502,7 @@
           "weight": 15,
           "percent": 60,
           "basis": "Umsetzungsschätzung",
-          "next": "426 eigene Schlüssel in DE/EN/FR/ES. Neue Kalender- und Karten-Bedienelemente lokalisiert. Detailtexte bleiben teilweise deutsch.",
+          "next": "441 eigene Schlüssel in DE/EN/FR/ES. Neue Kalender- und Karten-Bedienelemente lokalisiert. Detailtexte bleiben teilweise deutsch.",
           "evidence": "locales/source.de.json"
         },
         {

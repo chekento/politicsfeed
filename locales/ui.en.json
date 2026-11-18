@@ -428,6 +428,21 @@
     "mapLayers": "World map layer",
     "mapWorldFocus": "World",
     "mapLocalFocus": "Hyperlocal",
-    "newsQuickFilters": "Quick news filters"
+    "newsQuickFilters": "Quick news filters",
+    "districtTitle": "Districts and independent cities",
+    "districtState": "District map · {name}",
+    "districtCount": "Selectable areas · {count}",
+    "districtUnavailable": "The district map is unavailable. Use the area selector to continue.",
+    "districtKeys": "Use the arrow keys to move between districts. Press Enter or Space to select.",
+    "districtEdition": "District boundaries · edition {date} · reprojected and rounded for display.",
+    "districtSources": "Data sources",
+    "mapNav": "Map controls",
+    "mapZoomIn": "Zoom in",
+    "mapZoomOut": "Zoom out",
+    "mapReset": "Reset map view",
+    "mapPanEnable": "Enable map panning",
+    "mapPan": "Pan",
+    "mapNavHelp": "Use plus and minus to zoom, then use the arrows to pan. Escape resets the view.",
+    "districtLoading": "Loading district map…"
   }
 }

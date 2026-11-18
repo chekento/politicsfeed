@@ -26,7 +26,9 @@ def packages():
     calendar["events"].append({**calendar["events"][0],"id":"fixture-election","area":"Testwahlgebiet A","day":"2027-02-01"})
     gov=read("data/governments.json")
     gov["entities"][0]["original_name"]="Testregierung Datenverbindung"
-    raw={"elections":{"calendar":calendar},"parties":{"registry":registry,"coverage":coverage},
+    directory=read("config/regions.json")
+    next(row for row in directory["nodes"] if row.get("official_code")=="06415")["name"]="Hanau Testausgabe"
+    raw={"regions":{"directory":directory,"boundaries":read("data/geo/germany-districts.geojson")},"elections":{"calendar":calendar},"parties":{"registry":registry,"coverage":coverage},
          "governments":{"registry":gov,"chronicle":read("data/government-events.json")}}
     return {dataset:{"schema":1,"dataset":dataset,"published_at":"2026-11-18T11:00:00.000Z","payload":payload}
             for dataset,payload in raw.items()}
@@ -59,12 +61,16 @@ try:
         page.get_by_role("textbox",name="HTTPS-Ordner für Live-Daten").fill(BASE)
         page.get_by_role("button",name="Verbinden",exact=True).click()
         expect(page.locator("[data-live-catalog-status=parties]")).to_contain_text("Aktualisiert")
-        assert sorted(calls)==["elections","governments","parties"]
+        assert sorted(calls)==["elections","governments","parties","regions"]
         assert page.evaluate("partyRegistry.parties.length")==1463
         assert page.evaluate("governmentRegistry.entities[0].original_name")=="Testregierung Datenverbindung"
         page.locator("[data-destination=elections]").click()
         expect(page.locator("[data-calendar-id=fixture-election]")).to_contain_text("Testwahlgebiet A")
 
+        expect(page.locator("[data-calendar-id=fixture-election]")).to_be_visible()
+        assert page.evaluate('districtLayer.districts.get("06415").name')=="Hanau Testausgabe"
+        data["regions"]["published_at"]="2026-11-18T11:15:00.000Z"
+        data["regions"]["payload"]["boundaries"]["features"].pop()
         data["elections"]["published_at"]="2026-11-18T11:15:00.000Z"
         data["elections"]["payload"]["calendar"]["events"][-1]["area"]="Testwahlgebiet B"
         data["parties"]["published_at"]="2026-11-18T11:15:00.000Z"
@@ -75,6 +81,8 @@ try:
 
         page.locator(".sidebar [data-view=settings]").click()
         expect(page.locator("[data-live-catalog-status=parties]")).to_contain_text("Abruf fehlgeschlagen")
+        expect(page.locator("[data-live-catalog-status=regions]")).to_contain_text("Abruf fehlgeschlagen")
+        assert page.evaluate('districtLayer.features.size')==401
         page.get_by_label("Automatisch bei geöffneter App prüfen",exact=False).check()
         page.locator("[data-destination=elections]").click()
         data["elections"]["published_at"]="2026-11-18T12:15:00.000Z"
@@ -99,14 +107,16 @@ try:
         assert page.evaluate("governmentRegistry.entities[0].original_name")=="Testregierung Datenverbindung"
 
         page.locator(".sidebar [data-view=settings]").click()
+        assert page.evaluate('districtLayer.districts.get("06415").name')=="Hanau Testausgabe"
         page.get_by_role("button",name="Verbindung trennen").click()
         expect(page.get_by_role("button",name="Datenstand prüfen",exact=True)).to_be_disabled()
         page.locator("[data-destination=elections]").click()
         expect(page.locator("[data-calendar-id=fixture-election]")).to_have_count(0)
         assert page.evaluate("partyRegistry.parties.length")==1462
+        assert page.evaluate('PoliticsRegions.byId(regionRegistry.nodes,"DE-06415").name')!="Hanau Testausgabe"
         assert not errors,errors
         browser.close()
-    print("Live catalogs: no unapproved calls, updated all 3 datasets, isolated malformed data, auto refresh, rollback and offline restart passed")
+    print("Live catalogs: no unapproved calls, updated all 4 datasets, isolated malformed data, auto refresh, rollback and offline restart passed")
 finally:
     server.terminate()
     server.wait(timeout=5)

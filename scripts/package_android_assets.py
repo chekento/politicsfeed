@@ -11,6 +11,9 @@ FILES = ("index.html", "styles.css", "design.css", "live-news.css", "extensions.
 DIRS = ("assets", "config", "data", "docs", "locales")
 REQUIRED = (
     "osm-map.js",
+    "district-boundaries.js",
+    "data/geo/germany-districts.geojson",
+    "data/geo/germany-districts.meta.json",
     "feed-import.js",
     "user-feed.js",
     "feed-subscriptions.js",

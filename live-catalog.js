@@ -2,7 +2,8 @@
 (function(){
   const calendar=typeof module==="object"?require("./election-calendar.js"):window.PoliticsElectionCalendar;
   const governments=typeof module==="object"?require("./governments.js"):window.PoliticsGovernments;
-  const limits=Object.freeze({elections:512*1024,parties:8*1024*1024,governments:1024*1024});
+  const districts=typeof module==="object"?require("./district-boundaries.js"):window.PoliticsDistricts;
+  const limits=Object.freeze({elections:512*1024,parties:8*1024*1024,governments:1024*1024,regions:6*1024*1024});
   const object=value=>value!==null&&typeof value==="object"&&!Array.isArray(value);
   const text=(value,max)=>typeof value==="string"&&value.trim().length>0&&value.length<=max;
   function day(value){
@@ -28,6 +29,7 @@
   function prepare(dataset,payload,countries){
     if(!object(payload))throw Error("payload");
     switch(dataset){
+      case "regions": return districts.prepare(payload);
       case "elections": {
         const model=calendar.load(payload.calendar,countries);
         if(!model.checkedOn||model.events.length!==payload.calendar.events.length||model.events.length>4000||
@@ -114,7 +116,12 @@
     if(!response.ok||!/^application\/(?:[\w.+-]+\+)?json(?:\s*;|$)/i.test(response.headers.get("content-type")||""))throw Error("response");
     return JSON.parse(await read(response,limits[dataset]));
   }
-  const api=Object.freeze({limits,directory,prepare,validate,fetchPackage});
+  function isOlder(candidate,previous){
+    if(!previous)return false;
+    return candidate.day<previous.day||Object.entries(previous.revisions||{}).some(
+      ([series,date])=>!candidate.revisions?.[series]||candidate.revisions[series]<date);
+  }
+  const api=Object.freeze({limits,directory,prepare,validate,fetchPackage,isOlder});
   if(typeof module==="object"&&module.exports)module.exports=api;
   else window.PoliticsLiveCatalog=api;
 })();

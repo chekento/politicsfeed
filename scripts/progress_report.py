@@ -59,6 +59,7 @@ def render(data):
             f"| Erfolgreiche aktive Feeds | {m['feeds_ok']}/{m['feeds_active']} | {percent(m['feeds_ok']/m['feeds_active']*100)} in diesem Abruf, keine Dauerverfügbarkeitsquote |",
             f"| RSS-Snapshot | {m['snapshot_titles']} Titel, davon {m['snapshot_stale']} älterer Cache | Geprüft: {m['snapshot_checked_at']} |",
             f"| Deutschland-Verzeichnis | {m['germany_states']} Länder, {m['germany_districts']} Kreise, {m['germany_municipalities']} Gemeinden | Ausgabe {m['germany_directory_edition']}; spätere Gebietsänderungen nicht zugesichert |",
+            f"| Kreisgrenzen | {m['district_boundaries']}/{m['germany_districts']} Kreise | Kartenausgabe {m['boundary_edition']}, deutschlandweiter Schlüsselabgleich |",
             f"| Amtlicher Wahlkalender | {m['election_calendar_dates']} Termine in {m['election_calendar_countries']} Ländern | Geprüfte Auswahl mit Quellen, automatischer Import offen |",
             f"| Offline-UI | {m['ui_keys']} eigene Schlüssel je DE/EN/FR/ES | Vier teilweise lokalisierte Sprachen, kein Anteil aller Sprachen der Welt |",'',
             '## Alle Teilziele','', 'Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und Abnahme eines konkret benannten Umfangs. Die Untergewichte werden innerhalb eines Bereichs zu 100 % summiert; Bereichsgewichte stehen oben. 100 % einer Prüfsuite bedeutet ausschließlich: die angeforderten vorhandenen Fälle bestehen.']

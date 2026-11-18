@@ -24,6 +24,7 @@ let sourceHistory={days:{},source_state:{},updated_at:null};
 let newsHistory={days:{},updated_at:null,first_observed_date:null};
 let partyCoverage={countries_in_scope:195,countries_with_candidate_entries:0,candidate_party_entries:0,reviewed_party_entries:0,country_rows:[]};
 let partyRegisters={registries:[]};
+let districtLayer=null;
 let regionRegistry={nodes:[],issues:[]};
 let governmentRegistry={entities:[],loaded:false,issues:[]};
 let governmentEvents={events:[],loaded:false,issues:[]};
@@ -1065,15 +1066,59 @@ function worldCountryDetail(){
   const tools=E("div","hero-actions");tools.append(B(L("news"),()=>changeView("news"),"btn outline"),B("Regierungsquellen",()=>{state.governmentCountry=code;state.governmentSearch="";changeView("governments")},"btn outline"),B(L("parties"),()=>{state.partyCountry=code;state.partySearch="";changeView("parties")},"btn outline"),B("Wahlergebnisse",()=>{state.electionTab="results";Object.assign(electionSelection,{country:code,state:"DE",constituency:"",search:""});changeView("elections")},"btn outline"),B("Weltweiten Fokus wiederherstellen",()=>{state.country="ALL";state.region="DE";state.land="";persist();render()},"btn outline"));panel.append(tools);
   if(items.length){panel.append(headline("Meldungen aus nationalen Quellen",items.length+" Titel für den aktuellen Filter"));for(const a of items.slice(0,3))panel.append(articleItem(a));}else panel.append(info("Keine passenden Titel aus nationalen Quellen vorhanden. Das bedeutet nicht, dass in diesem Land keine politischen Nachrichten existieren."));return panel;
 }
+function installRegions(model){
+  districtLayer=model;
+  regionRegistry=model?.registry||{nodes:[],issues:[]};
+  REGIONS.length=0;
+  for(const node of regionRegistry.nodes)REGIONS.push([node.feed_region,node.name,node.level]);
+}
+function reconcileRegion(previous){
+  if(state.country!=="DE")return;
+  const selected=window.PoliticsRegions.byFeed(regionRegistry.nodes,state.region);
+  if(!selected&&state.region!=="DE"){
+    const api=window.PoliticsRegions;
+    const old=previous&&api.byFeed(previous.nodes,state.region);
+    const surviving=old&&api.chain(previous.nodes,old.id).reverse()
+      .map(node=>api.byId(regionRegistry.nodes,node.id)).find(Boolean);
+    state.region=surviving?.feed_region||"DE";
+    state.locationCity=surviving?.level==="municipality"?surviving.name:"";
+  }else if(selected?.level==="municipality")state.locationCity=selected.name;
+  state.land=regionLand(state.region);
+}
 function hyperlocal(){
   view.append(hero("REGIONAL","Deutschland hyperlokal",L("regionLead")));
-  const choose=node=>{state.country="DE";applyRegion(node)};
+  const choose=node=>{
+    const current=window.PoliticsRegions.byId(regionRegistry.nodes,node.id);
+    if(current){state.country="DE";applyRegion(current)}else render();
+  };
   const region=state.country==="DE"?state.region:"DE";
   const picker=E("section","panel hyperlocal-picker");
   const configured=region!=="DE";
-  picker.append(regionPicker(region,choose,"hyperlocal",!configured||Boolean(state.hyperlocalPickerOpen)));
-  if(configured)view.append(verifiedRegionPanel());
+  picker.append(regionPicker(region,choose,"hyperlocal",Boolean(state.hyperlocalPickerOpen)));
   view.append(picker);
+  const map=E("section","geo-card district-map");
+  if(configured){
+    const detail=verifiedRegionPanel();
+    detail.querySelector(".region-workspace")?.prepend(map);
+    view.append(detail);
+  }else view.append(map);
+  const layer=districtLayer;
+  const show=model=>{
+    if(!map.isConnected)return;
+    map.replaceChildren();
+    const api=window.PoliticsRegions;
+    const path=api.chain(model.registry.nodes,api.byFeed(model.registry.nodes,region)?.id);
+    window.PoliticsMaps.mountDistricts(map,model,path,node=>{
+      choose(node);
+      view.querySelector(".district-map [aria-pressed=true][data-id]")?.focus({preventScroll:true});
+    },L);
+  };
+  if(layer?.features)show(layer);
+  else if(layer?.loadGeometry){
+    const loading=info(L("districtLoading"));loading.setAttribute("role","status");map.append(loading);
+    layer.loadGeometry().then(show).catch(()=>{if(map.isConnected)map.replaceChildren(info(L("districtUnavailable")))});
+  }else map.append(info(L("districtUnavailable")));
+  view.append(liveCatalogBar("regions"));
   if(!configured)view.append(info("Wähle ein Bundesland, einen Kreis oder eine Gemeinde. Die Auswahl erfolgt von Hand."));
 }
 function verifiedRegionPanel(){
@@ -1752,11 +1797,16 @@ function newsSyncSettings(){
   return section;
 }
 
-const catalogLabels={elections:"Wahlkalender",parties:"Parteienregister",governments:"Regierungsquellen und Chronik"};
+const catalogLabels={elections:"Wahlkalender",parties:"Parteienregister",governments:"Regierungsquellen und Chronik",regions:"Deutschland · Gebietsverzeichnis und Kreisgrenzen"};
 function applyLiveCatalog(dataset,model){
   if(dataset==="elections"){
     electionCalendar=model||{checkedOn:null,events:[]};
     if(state.calendarFilters&&!electionCalendar.events.some(row=>row.country===state.calendarFilters.country))state.calendarFilters.country="ALL";
+  }
+  if(dataset==="regions"){
+    const previous=regionRegistry;
+    installRegions(model);
+    reconcileRegion(previous);
   }
   if(dataset==="parties"){
     partyRegistry=model?.registry||{parties:[]};
@@ -1791,7 +1841,7 @@ function paintLiveCatalog(){
 }
 function liveCatalogControls(){
   const panel=E("section","panel live-catalog-settings");
-  panel.append(headline("Live-Datenverbindung"),info("Wahltermine, Parteien und Regierungsquellen werden unabhängig von der App-Version aktualisiert. Verbinde den HTTPS-Ordner deines Datenservers. Beim Abruf sieht der Anbieter deine IP-Adresse. Die geprüften Daten bleiben für Offline-Nutzung auf diesem Gerät."));
+  panel.append(headline("Live-Datenverbindung"),info("Wahltermine, Parteien, Regierungsquellen und deutsche Verwaltungsgebiete werden unabhängig von der App-Version aktualisiert. Verbinde den HTTPS-Ordner deines Datenservers. Beim Abruf sieht der Anbieter deine IP-Adresse. Die geprüften Daten bleiben für Offline-Nutzung auf diesem Gerät."));
   const native=location.hostname==="appassets.androidplatform.net",form=E("form","toolbar");
   const endpoint=E("input","field");endpoint.type="url";endpoint.required=true;endpoint.maxLength=460;
   endpoint.setAttribute("aria-label","HTTPS-Ordner für Live-Daten");
@@ -2022,7 +2072,34 @@ async function boot(){
     const events=window.PoliticsGovernments.loadEvents(await response.json(),governmentRegistry.entities,ISO);
     governmentEvents={events:events.events,loaded:events.valid,issues:events.issues};
   }catch(err){governmentEvents={events:[],loaded:false,issues:["Government notices could not be loaded"]};console.warn("PoliticsFeed government notices:",err)}
-  try{const r=await fetch("config/regions.json");if(r.ok){regionRegistry=window.PoliticsRegions.load(await r.json());REGIONS.splice(0,REGIONS.length,...regionRegistry.nodes.map(n=>[n.feed_region,n.name,n.level]));if(state.region!=="DE"&&!regionRegistry.nodes.some(n=>n.country===state.country&&n.feed_region===state.region))state.region="DE";state.land=regionLand(state.region)}}catch(err){console.warn("Region registry unavailable",err)}
+  try{
+    const [directoryResponse,metadata]=await Promise.all([
+      fetch("config/regions.json"),
+      fetch("data/geo/germany-districts.meta.json").then(r=>r.ok?r.json():null).catch(()=>null)
+    ]);
+    if(!directoryResponse.ok)throw Error("Regional directory missing");
+    const directory=await directoryResponse.json();
+    const registry=window.PoliticsRegions.load(directory);
+    const bundled={registry};
+    let loading;
+    bundled.loadGeometry=()=>{
+      if(!loading)loading=fetch("data/geo/germany-districts.geojson").then(async response=>{
+        if(!response.ok)throw Error("District geometry missing");
+        const boundaries=await response.json();
+        if(metadata&&["edition","retrieved_on","source_sha256"].some(key=>boundaries[key]!==metadata[key]))
+          throw Error("District geometry edition mismatch");
+        const ready=window.PoliticsDistricts.prepare({directory,boundaries},registry);
+        Object.assign(bundled,ready.model);
+        return bundled;
+      }).catch(error=>{loading=null;throw error});
+      return loading;
+    };
+    installRegions(bundled);
+    const revisions={directory:directory.provenance?.dataset_date};
+    if(metadata?.edition)revisions.boundaries=metadata.edition;
+    const checked=[directory.defaults?.checked_on,metadata?.retrieved_on].filter(Boolean).sort().at(-1);
+    liveCatalog.setBundled("regions",bundled,checked,revisions);
+  }catch(err){console.warn("Regional layer unavailable",err)}
   try{const r=await fetch("data/elections/btw2025.json");if(!r.ok)throw Error("Election data missing");electionRegistry=window.PoliticsElections.load(await r.json());if(!electionRegistry.valid)console.warn("Election data invalid",electionRegistry.issues)}catch(err){console.warn("Election results unavailable",err)}
   if(window.PoliticsTranslation){
     await window.PoliticsTranslation.loadManifest(fetch);
@@ -2049,6 +2126,7 @@ async function boot(){
     events:{events:governmentEvents.events,valid:governmentEvents.loaded,issues:governmentEvents.issues}
   },[...governmentRegistry.entities,...governmentEvents.events].reduce((max,row)=>row.source_checked_on>max?row.source_checked_on:max,""));
   await liveCatalog.start();
+  reconcileRegion();
   const checkCatalog=()=>liveCatalog.refresh(true);
   document.addEventListener("visibilitychange",checkCatalog);
   window.addEventListener("online",checkCatalog);

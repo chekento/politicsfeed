@@ -30,14 +30,14 @@
         else localStorage.removeItem(key);
       }catch{ /* Connection still works in the current session. */ }
     }
-    function setBundled(dataset,model,day){fallback.set(dataset,{model,day});}
+    function setBundled(dataset,model,day,revisions){fallback.set(dataset,{model,day,revisions});}
     function status(dataset){return {record:latest.get(dataset),result:results.get(dataset),checking};}
     function install(dataset,envelope,via){
       const ready=api.validate(envelope,dataset,countries);
       const current=latest.get(dataset);
-      if(ready.day<(current?.day||fallback.get(dataset)?.day||"")||
+      if(api.isOlder(ready,current||fallback.get(dataset))||
          current&&envelope.published_at<=current.publishedAt)return false;
-      latest.set(dataset,{day:ready.day,publishedAt:envelope.published_at,via});
+      latest.set(dataset,{day:ready.day,revisions:ready.revisions,publishedAt:envelope.published_at,via});
       apply(dataset,ready.model);
       return true;
     }

@@ -250,3 +250,30 @@ input::placeholder,textarea::placeholder{color:#aac5d3;opacity:1}
  .news-quick-filters .pill { flex:none; white-space:nowrap; padding-inline:11px; }
  .newsroom-grid { grid-template-areas:'main' 'status' 'aside'; }
 }
+
+/* Official district geometry in the regional workspace */
+.district-map { min-width:0; margin-block:12px; overflow:hidden; }
+.region-workspace>.district-map { margin:0; }
+@media(min-width:701px){
+  .region-workspace>.district-map { grid-column:1; grid-row:1 / span 2; }
+  .region-workspace>.district-map~.region-stories { grid-column:2; grid-row:1; }
+  .region-workspace>.district-map~.region-authorities { grid-column:2; grid-row:2; }
+}
+.district-map .geo-card-header { gap:6px 14px; padding:12px 15px; }
+.district-map .geo-controls { margin:0; }
+.district-map .geo-scroller { height:clamp(250px,42vh,430px); padding:8px; box-sizing:border-box; }
+.district-map .geo-map { height:100%; max-height:100%; }
+.district-map .geo-region { stroke:#a1c9d7; stroke-width:.7; stroke-opacity:.8; }
+.district-map [data-state-tone="0"] { fill:#17516a; }
+.district-map [data-state-tone="1"] { fill:#25687b; }
+.district-map [data-state-tone="2"] { fill:#215e71; }
+.district-map [data-state-tone="3"] { fill:#206b68; }
+.district-map .geo-region:is(.selected,:focus-visible,:hover) { fill:#18d9aa; stroke:#fff; stroke-width:1.9; }
+.district-map .district-credit { display:grid; justify-content:start; gap:4px; padding:9px 14px; }
+.district-credit .geo-note,.district-credit-links,.district-credit-links a { font-size:11px; line-height:1.45; color:#d9eaf0; }
+.district-credit-links a { text-decoration:underline; }
+@media(max-width:700px){
+  .region-workspace>.district-map { grid-column:1/-1; grid-row:auto; }
+  .district-map .geo-card-header { flex-direction:row; }
+  .district-map .geo-controls { width:100%; }
+}

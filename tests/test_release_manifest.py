@@ -41,9 +41,9 @@ class ReleaseManifestTests(unittest.TestCase):
   with tempfile.TemporaryDirectory() as d:
    path=Path(d)/'lab.apk';self.write_apk(path)
    with self.assertRaisesRegex(ValueError,'aapt'):module.manifest(path,'a'*40,'lab')
-   good="package: name='cloud.kosch.politicsfeed.lab' versionCode='35' versionName='0.1.35-lab' platformBuildVersionName='15'"
+   good="package: name='cloud.kosch.politicsfeed.lab' versionCode='36' versionName='0.1.36-lab' platformBuildVersionName='15'"
    with patch.object(module.subprocess,'check_output',return_value=good):
-    actual=module.manifest(path,'a'*40,'lab','aapt');self.assertEqual(actual['version'],'0.1.35-lab');self.assertEqual(actual['application_id'],'cloud.kosch.politicsfeed.lab');self.assertEqual(actual['version_code'],35)
+    actual=module.manifest(path,'a'*40,'lab','aapt');self.assertEqual(actual['version'],'0.1.36-lab');self.assertEqual(actual['application_id'],'cloud.kosch.politicsfeed.lab');self.assertEqual(actual['version_code'],36)
    with patch.object(module.subprocess,'check_output',return_value=good.replace('.lab\'',".preview'")):
     with self.assertRaisesRegex(ValueError,'identity differs'):module.manifest(path,'a'*40,'lab','aapt')
  def test_variants_preserve_regular_and_preview_identity(self):

@@ -12,7 +12,7 @@ import java.util.concurrent.TimeUnit;
 /** Transport for a user-approved, data-only catalog endpoint. The web app validates each package. */
 final class LiveCatalogFetch {
     private static final Map<String,Integer> LIMITS=Map.of("elections.json",512*1024,
-        "parties.json",8*1024*1024,"governments.json",1024*1024);
+        "parties.json",8*1024*1024,"governments.json",1024*1024,"regions.json",6*1024*1024);
 
     static String directory(String value)throws Exception {
         URI uri=UserFeedFetch.validate(value);

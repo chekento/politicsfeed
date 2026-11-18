@@ -1,3 +1,10 @@
+# Lab 0.1.36 · 18.11.2026
+
+- **Deutschland hyperlokal** zeigt 401 amtliche Kreisflächen. Länder, Kreise und Gemeinden sind über ihre Schlüssel verknüpft. Die Karte unterstützt Touch, Tastatur und den Wechsel zur Region.
+- Die Bundeskarte lädt ihre Geometrien beim Öffnen. Für eine ausgewählte Gemeinde hebt die App den zugehörigen Kreis hervor. Herkunft, Gebietsstand und Bearbeitung sind direkt an der Karte sichtbar.
+- Ein viertes Live-Datenpaket aktualisiert Ortsverzeichnis und Kreisgrenzen gemeinsam. Web und Android behalten die letzte gültige Ausgabe. Die Verbindung erfolgt über den konfigurierten HTTPS-Datenserver.
+- [Kartenausgabe und Import](docs/MAPS.md) · [Gewichteter Entwicklungsstand](docs/PROGRESS-DETAIL.md)
+
 # Lab 0.1.35 · 18.11.2026
 
 - Neue Wahltermine, Parteien und Regierungsdaten lassen sich über einen konfigurierbaren HTTPS-Ordner aktualisieren. Web und Android verwenden dieselben versionierten Datenpakete.

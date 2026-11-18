@@ -19,7 +19,7 @@ public class LiveCatalogFetchTest {
     }
 
     @Test public void onlySupportsVersionedCatalogFileNames() {
-        for(String file:new String[]{"elections.json","parties.json","governments.json"})assertTrue(LiveCatalogFetch.supports(file));
+        for(String file:new String[]{"elections.json","parties.json","governments.json","regions.json"})assertTrue(LiveCatalogFetch.supports(file));
         assertFalse(LiveCatalogFetch.supports("../parties.json"));
         assertFalse(LiveCatalogFetch.supports("news.json"));
     }

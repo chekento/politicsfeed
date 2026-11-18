@@ -428,6 +428,21 @@
     "mapLayers": "Datenschicht der Weltkarte",
     "mapWorldFocus": "Welt",
     "mapLocalFocus": "Hyperlokal",
-    "newsQuickFilters": "Nachrichten-Schnellfilter"
+    "newsQuickFilters": "Nachrichten-Schnellfilter",
+    "districtTitle": "Kreise und kreisfreie Städte",
+    "districtState": "Kreiskarte · {name}",
+    "districtCount": "Auswählbare Gebiete · {count}",
+    "districtUnavailable": "Die Kreiskarte ist nicht verfügbar. Über die Gebietsauswahl kannst du weiter recherchieren.",
+    "districtKeys": "Mit den Pfeiltasten zwischen Kreisflächen wechseln. Mit Eingabe oder Leertaste auswählen.",
+    "districtEdition": "Kreisgrenzen · Stand {date} · für die Anzeige umprojiziert und gerundet.",
+    "districtSources": "Datenquellen",
+    "mapNav": "Kartenausschnitt steuern",
+    "mapZoomIn": "Karte vergrößern",
+    "mapZoomOut": "Karte verkleinern",
+    "mapReset": "Kartenausschnitt zurücksetzen",
+    "mapPanEnable": "Karte verschieben aktivieren",
+    "mapPan": "Verschieben",
+    "mapNavHelp": "Plus und Minus zoomen. Bei Vergrößerung verschieben die Pfeiltasten den Ausschnitt. Escape setzt die Ansicht zurück.",
+    "districtLoading": "Kreiskarte wird geladen …"
   }
 }
