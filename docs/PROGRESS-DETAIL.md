@@ -1,10 +1,10 @@
 # PoliticsFeed · detaillierter Entwicklungsstand 2026-11-18
 
-**Gewichtete Gesamt-Umsetzungsschätzung: 58,6 %**, berechnet aus **92 Teilzielen**. Testkanal: `0.1.33-lab`.
+**Gewichtete Gesamt-Umsetzungsschätzung: 60,1 %**, berechnet aus **92 Teilzielen**. Testkanal: `0.1.34-lab`.
 
 Gewichtete Umsetzungsschätzung der vereinbarten Gesamtvision, aus einzeln benannten Teilzielen. Keine Messung vollständiger Datenqualität oder Fehlerfreiheit. 100 % gilt nur für den ausdrücklich benannten Umfang. Unbewertete Abnahmen erhalten keine Fertigstellungsgutschrift, ohne eine schlechte visuelle Qualität zu behaupten.
 
-Der nicht direkt abgenommene Screenshot-Abgleich umfasst 1,2 % mögliche Gesamtpunkte. Er wird als **nicht bewertbar** gezeigt und erhält vorerst keine Fertigstellungsgutschrift. Das ist keine Aussage, dass die Oberfläche optisch bei 0 % liegt. Die frühere pauschale 49,4-%-Schätzung wurde mit einer gröberen Methode gebildet und ist nicht direkt vergleichbar.
+Designabgleich: 34 von 50 Kriterien erreicht. Vorlagen für 9 von zehn Ansichten lagen vor. Die frühere pauschale 49,4-%-Schätzung verwendete eine gröbere Methode.
 
 ## Bereichsübersicht
 
@@ -13,9 +13,9 @@ Der nicht direkt abgenommene Screenshot-Abgleich umfasst 1,2 % mögliche Gesamtp
 | Nachrichten und weltweite Quellen | 20 % | 64,3 % |
 | Interaktive Karten | 15 % | 62,5 % |
 | Deutschland bis zur Kommune | 12 % | 65,0 % |
-| Weltweites Wahlzentrum | 12 % | 43,0 % |
+| Weltweites Wahlzentrum | 12 % | 49,0 % |
 | Parteien und Regierungsverzeichnisse | 10 % | 34,1 % |
-| Responsive App und Bedienung | 8 % | 68,0 % |
+| Responsive App und Bedienung | 8 % | 78,2 % |
 | Diagramme und Datenauswertung | 6 % | 90,0 % |
 | Betrieb und Quellenfreigaben | 8 % | 25,0 % |
 | Qualitätssicherung | 4 % | 80,0 % |
@@ -37,7 +37,8 @@ Der nicht direkt abgenommene Screenshot-Abgleich umfasst 1,2 % mögliche Gesamtp
 | Erfolgreiche aktive Feeds | 55/56 | 98,2 % in diesem Abruf, keine Dauerverfügbarkeitsquote |
 | RSS-Snapshot | 1265 Titel, davon 5 älterer Cache | Geprüft: 2026-11-17T19:51:46.389885Z |
 | Deutschland-Verzeichnis | 16 Länder, 401 Kreise, 10747 Gemeinden | Ausgabe 2026-01-31; spätere Gebietsänderungen nicht zugesichert |
-| Offline-UI | 400 eigene Schlüssel je DE/EN/FR/ES | Vier teilweise lokalisierte Sprachen, kein Anteil aller Sprachen der Welt |
+| Amtlicher Wahlkalender | 11 Termine in 5 Ländern | Geprüfte Auswahl mit Quellen, automatischer Import offen |
+| Offline-UI | 426 eigene Schlüssel je DE/EN/FR/ES | Vier teilweise lokalisierte Sprachen, kein Anteil aller Sprachen der Welt |
 
 ## Alle Teilziele
 
@@ -85,14 +86,14 @@ Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und A
 | Automatische Übernahme neuer amtlicher Gebietsausgaben | 0,0 % | Umsetzungsschätzung · 10 % | Aktuell manueller, prüfsummengesicherter Import einer datierten Ausgabe. | [scripts/import_germany_regions.py](../scripts/import_germany_regions.py) |
 | Entsprechende Gebietshierarchien anderer Staaten | 0,0 % | Umsetzungsschätzung · 5 % | Länderspezifische amtliche Modelle und Quellen ergänzen. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
 
-### Weltweites Wahlzentrum · 43,0 %
+### Weltweites Wahlzentrum · 49,0 %
 
 | Teilziel | Stand | Art / Untergewicht | Noch offen beziehungsweise Geltung | Beleg |
 | --- | ---: | --- | --- | --- |
 | Amtliches Bundestagswahlarchiv 2025 | 100,0 % | Abnahme des benannten Umfangs · 25 % | Bund, 16 Länder und 299 Wahlkreise importiert. | [data/elections/btw2025.json](../data/elections/btw2025.json) |
 | Erst-/Zweitstimme, Vergleich und Wahlbeteiligung | 100,0 % | Abnahme des benannten Umfangs · 15 % | Vorhandene Zahlen-/Nullwertdarstellung geprüft. | [tests/test_elections.cjs](../tests/test_elections.cjs) |
 | Internationaler Bestand amtlicher Wahlarchive | 20,0 % | Umsetzungsschätzung · 15 % | Amtliche Wahlausgaben für Deutschland, Kanada und Neuseeland. Für Kanada zusätzlich 13 Provinzen und Territorien. Weitere Länder und Wahlausgaben fehlen. | [docs/INTERNATIONALES-WAHLARCHIV.md](../docs/INTERNATIONALES-WAHLARCHIV.md) |
-| Automatisch gepflegter Wahlkalender | 0,0 % | Umsetzungsschätzung · 15 % | Termine, Wahlarten und Änderungen mit Behördenbelegen erfassen. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
+| Automatisch gepflegter Wahlkalender | 40,0 % | Umsetzungsschätzung · 15 % | Bedienbarer Kalender mit elf amtlichen Terminen, Zeitzonen, Filtern und Karte. Regelmäßiger Import, Änderungsabgleich und globale Abdeckung offen. | [data/elections/calendar.json](../data/elections/calendar.json) |
 | Amtliche Live-Auszählung | 0,0 % | Umsetzungsschätzung · 15 % | Datenlieferung, Auszählungsstand, Korrekturen und Zeitstempel fehlen. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
 | Hochrechnungen | 0,0 % | Umsetzungsschätzung · 5 % | Belastbare Datenquelle und klare Status-/Methodenkennzeichnung fehlen. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
 | Reale Umfrage-Zeitreihen | 0,0 % | Umsetzungsschätzung · 5 % | RSS-Titelzählungen sind keine Wähleranteile. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
@@ -115,7 +116,7 @@ Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und A
 | Echte belegte Parteienlogos | 0,0 % | Umsetzungsschätzung · 4 % | Aktuell Monogramme/Flaggen statt flächendeckender Original-Logos. | [app.js](../app.js) |
 | Verifizierte offizielle Social-Media-Konten | 0,0 % | gezählte Abdeckung · 5 % | Noch keine geprüften Konten importiert. | [data/parties.json](../data/parties.json) |
 
-### Responsive App und Bedienung · 68,0 %
+### Responsive App und Bedienung · 78,2 %
 
 | Teilziel | Stand | Art / Untergewicht | Noch offen beziehungsweise Geltung | Beleg |
 | --- | ---: | --- | --- | --- |
@@ -124,9 +125,9 @@ Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und A
 | Navigation, Browserhistorie und Ansichtsfokus | 100,0 % | Abnahme des benannten Umfangs · 10 % | Weitere Assistenztechnologie-Abnahme bleibt offen. | [tests/interaction_audit_ui.py](../tests/interaction_audit_ui.py) |
 | Nachladen ohne Verlust vorhandener Karten/Details | 100,0 % | Abnahme des benannten Umfangs · 10 % | News, Parteien und Regierungsquellen geprüft. | [tests/governments_ui.py](../tests/governments_ui.py) |
 | Tastaturbedienung über alle Detailbereiche | 90,0 % | Umsetzungsschätzung · 10 % | Kernabläufe geprüft; vollständiger manueller Audit offen. | [tests/interaction_audit_ui.py](../tests/interaction_audit_ui.py) |
-| Vollständige UI-Lokalisierung der vier eingebauten Sprachen | 60,0 % | Umsetzungsschätzung · 15 % | 369 eigene Schlüssel; neue Quellen-/Prüffilter in vier Sprachen. Bestehende Detailtexte bleiben teilweise deutsch. | [locales/source.de.json](../locales/source.de.json) |
+| Vollständige UI-Lokalisierung der vier eingebauten Sprachen | 60,0 % | Umsetzungsschätzung · 15 % | 426 eigene Schlüssel in DE/EN/FR/ES. Neue Kalender- und Karten-Bedienelemente lokalisiert. Detailtexte bleiben teilweise deutsch. | [locales/source.de.json](../locales/source.de.json) |
 | Alle zusätzlich gewünschten Sprachpakete | 0,0 % | Umsetzungsschätzung · 10 % | Google-Staging vorhanden; produktive weltweite Sprachpakete fehlen. Neue Funktionen besitzen geprüfte DE/EN/FR/ES-Texte. | [docs/TRANSLATION.md](../docs/TRANSLATION.md) |
-| Direkter Abgleich gegen die zehn ursprünglichen Screenshots | nicht bewertbar | Abnahme des benannten Umfangs · 15 % | Vorlagen hier nicht verfügbar; kein belastbarer visueller Prozentwert. | [docs/FEATURE-VERIFICATION.md](../docs/FEATURE-VERIFICATION.md) |
+| Direkter Abgleich gegen die zehn ursprünglichen Screenshots | 68,0 % | Abnahme des benannten Umfangs · 15 % | 34 von 50 Prüfpunkten erreicht. Neun Vorlagen abgenommen. Die zehnte Vorlage und elf Punkte der gelieferten Vorlagen bleiben offen. | [docs/VISUAL-REVIEW-0.1.34.md](../docs/VISUAL-REVIEW-0.1.34.md) |
 
 ### Diagramme und Datenauswertung · 90,0 %
 
@@ -168,7 +169,7 @@ Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und A
 | Teilziel | Stand | Art / Untergewicht | Noch offen beziehungsweise Geltung | Beleg |
 | --- | ---: | --- | --- | --- |
 | Quellstand, Commits und Datei-Hash-Nachweis | 100,0 % | Abnahme des benannten Umfangs · 15 % | Der ausgelieferte Build erhält eine konkrete Quellenreferenz. | [scripts/release_manifest.py](../scripts/release_manifest.py) |
-| Neue lokal gebaute Test-APK | 100,0 % | Abnahme des benannten Umfangs · 20 % | PoliticsFeed Lab 0.1.29; finaler Build und Signatur-/Assetprüfung separat dokumentiert. | [android/build.gradle](../android/build.gradle) |
+| Neue lokal gebaute Test-APK | 100,0 % | Abnahme des benannten Umfangs · 20 % | PoliticsFeed Lab 0.1.34. Build und Signatur separat dokumentiert. | [android/build.gradle](../android/build.gradle) |
 | Dauerhaft gesicherte Lab-Testsignatur | 100,0 % | Abnahme des benannten Umfangs · 15 % | Nur Lab-Testkanal; keine Produktionssignatur. | [docs/LAB-BUILD.md](../docs/LAB-BUILD.md) |
 | Bisherige Alpha-/Preview-Signatur hier wiederhergestellt | 0,0 % | Abnahme des benannten Umfangs · 15 % | Alte Signaturdateien hier nicht verfügbar; Lab installiert parallel. | [docs/LAB-BUILD.md](../docs/LAB-BUILD.md) |
 | Dauerhafte Produktionssignatur | 0,0 % | Umsetzungsschätzung · 15 % | Noch einzurichten; Lab-Schlüssel nicht dafür verwenden. | [docs/RELEASE-GATES-2026-11-15.md](../docs/RELEASE-GATES-2026-11-15.md) |
@@ -194,4 +195,4 @@ Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und A
 
 PoliticsFeed Lab ist eine eigene Testinstallation mit Paketkennung `cloud.kosch.politicsfeed.lab`. Sie ersetzt keine vorhandene Alpha/Preview und übernimmt deren privaten Speicher nicht automatisch. Für Übernahme den vorhandenen Einstellungs-Export/-Import verwenden. Die Lab-Testsignatur ist gesichert; sie ist keine Produktionssignatur. Die reguläre veröffentlichte Alpha bleibt 0.1.25.
 
-Für eine belastbare nächste Freigabe zuerst die neue APK auf dem Samsung-Gerät prüfen und den direkten Abgleich mit den ursprünglichen zehn Bildvorlagen abschließen. Danach folgen der freigegebene Snapshot-Dienst, die produktive Übersetzung und die deutlich größeren globalen Datenlücken. Eine Test-APK mit grünen lokalen Prüfungen ist keine Zusage vollständiger Weltabdeckung oder öffentlicher Produktivfreigabe.
+Für eine belastbare nächste Freigabe zuerst die neue APK auf dem Samsung-Gerät prüfen und die offenen Punkte aus dem Designabgleich nachziehen. Danach folgen der freigegebene Snapshot-Dienst, die produktive Übersetzung und die deutlich größeren globalen Datenlücken. Eine Test-APK mit grünen lokalen Prüfungen ist keine Zusage vollständiger Weltabdeckung oder öffentlicher Produktivfreigabe.

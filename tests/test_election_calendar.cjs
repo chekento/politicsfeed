@@ -1,0 +1,20 @@
+"use strict";
+const assert=require("node:assert/strict");
+const calendar=require("../election-calendar.js");
+const data=require("../data/elections/calendar.json");
+
+const valid=calendar.load(data,["AU","DE","FR","NO","NZ"]);
+assert.equal(valid.events.length,11);
+assert.equal(valid.checkedOn,"2026-11-18");
+assert.equal(new Set(valid.events.map(row=>row.id)).size,11);
+const now=new Date("2026-11-18T12:00:00Z");
+assert.equal(calendar.rows(valid.events,{},now).length,10);
+assert.deepEqual(calendar.rows(valid.events,{period:"past"},now).map(row=>row.id),["nz-2026"]);
+assert.deepEqual(calendar.rows(valid.events,{country:"FR",kind:"president"},now).map(row=>row.round),[1,2]);
+assert.equal(calendar.rows(valid.events,{country:"AU"},new Date("2026-11-27T15:00:00Z"))[0].delta,0);
+assert.equal(calendar.rows(valid.events,{country:"AU"},new Date("2026-11-28T12:59:00Z"))[0].delta,0);
+assert.equal(calendar.rows(valid.events,{country:"AU"},new Date("2026-11-28T12:59:00Z"))[0].id,"au-vic-2026");
+assert.equal(calendar.rows(valid.events,{country:"AU"},new Date("2026-11-28T13:00:00Z"))[0].id,"au-nsw-2027");
+const template=data.events[0];
+assert.equal(calendar.load({...data,events:[template,template,{...template,id:"bad-date",day:"2026-02-30"},{...template,id:"bad-url",url:"http://elections.nz"},{...template,id:"bad-zone",zone:"Mars/Colony"}]},["NZ"]).events.length,1);
+console.log("Election calendar: official inventory, filters, date validation and local-day rollover passed");

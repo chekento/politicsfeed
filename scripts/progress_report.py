@@ -39,12 +39,12 @@ def percent(value):
 
 
 def render(data):
-    overall,unknown,rows=calculate(data)
+    overall,_,rows=calculate(data)
     count=sum(len(c['items']) for c in data['targets'])
     m=data['measured']
     lines=[f"# PoliticsFeed · detaillierter Entwicklungsstand {data['as_of']}",'',
            f"**Gewichtete Gesamt-Umsetzungsschätzung: {percent(overall)}**, berechnet aus **{count} Teilzielen**. Testkanal: `{data['build']}`.",'',data['method'],'',
-           f"Der nicht direkt abgenommene Screenshot-Abgleich umfasst {percent(unknown)} mögliche Gesamtpunkte. Er wird als **nicht bewertbar** gezeigt und erhält vorerst keine Fertigstellungsgutschrift. Das ist keine Aussage, dass die Oberfläche optisch bei 0 % liegt. Die frühere pauschale 49,4-%-Schätzung wurde mit einer gröberen Methode gebildet und ist nicht direkt vergleichbar.",'',
+           f"Designabgleich: {m['reference_checks_passed']} von 50 Kriterien erreicht. Vorlagen für {m['reference_screens_available']} von zehn Ansichten lagen vor. Die frühere pauschale 49,4-%-Schätzung verwendete eine gröbere Methode.",'',
            '## Bereichsübersicht','', '| Bereich | Gewicht | Umsetzungsstand |','| --- | ---: | ---: |']
     for category,value in rows:lines.append(f"| {category['target']} | {category['weight']} % | {percent(value)} |")
     lines+=['','## Gezählt statt geschätzt','', '| Bestand | Aktueller Wert | Bedeutung |','| --- | ---: | --- |',
@@ -59,6 +59,7 @@ def render(data):
             f"| Erfolgreiche aktive Feeds | {m['feeds_ok']}/{m['feeds_active']} | {percent(m['feeds_ok']/m['feeds_active']*100)} in diesem Abruf, keine Dauerverfügbarkeitsquote |",
             f"| RSS-Snapshot | {m['snapshot_titles']} Titel, davon {m['snapshot_stale']} älterer Cache | Geprüft: {m['snapshot_checked_at']} |",
             f"| Deutschland-Verzeichnis | {m['germany_states']} Länder, {m['germany_districts']} Kreise, {m['germany_municipalities']} Gemeinden | Ausgabe {m['germany_directory_edition']}; spätere Gebietsänderungen nicht zugesichert |",
+            f"| Amtlicher Wahlkalender | {m['election_calendar_dates']} Termine in {m['election_calendar_countries']} Ländern | Geprüfte Auswahl mit Quellen, automatischer Import offen |",
             f"| Offline-UI | {m['ui_keys']} eigene Schlüssel je DE/EN/FR/ES | Vier teilweise lokalisierte Sprachen, kein Anteil aller Sprachen der Welt |",'',
             '## Alle Teilziele','', 'Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und Abnahme eines konkret benannten Umfangs. Die Untergewichte werden innerhalb eines Bereichs zu 100 % summiert; Bereichsgewichte stehen oben. 100 % einer Prüfsuite bedeutet ausschließlich: die angeforderten vorhandenen Fälle bestehen.']
     for category,value in rows:
@@ -68,7 +69,7 @@ def render(data):
             lines.append(f"| {item['task']} | {value} | {item['basis']} · {item['weight']} % | {item['next']} | [{item['evidence']}](../{item['evidence']}) |")
     lines+=['','## Testauslieferung und nächster Abnahmeschritt','',
             'PoliticsFeed Lab ist eine eigene Testinstallation mit Paketkennung `cloud.kosch.politicsfeed.lab`. Sie ersetzt keine vorhandene Alpha/Preview und übernimmt deren privaten Speicher nicht automatisch. Für Übernahme den vorhandenen Einstellungs-Export/-Import verwenden. Die Lab-Testsignatur ist gesichert; sie ist keine Produktionssignatur. Die reguläre veröffentlichte Alpha bleibt 0.1.25.', '',
-            'Für eine belastbare nächste Freigabe zuerst die neue APK auf dem Samsung-Gerät prüfen und den direkten Abgleich mit den ursprünglichen zehn Bildvorlagen abschließen. Danach folgen der freigegebene Snapshot-Dienst, die produktive Übersetzung und die deutlich größeren globalen Datenlücken. Eine Test-APK mit grünen lokalen Prüfungen ist keine Zusage vollständiger Weltabdeckung oder öffentlicher Produktivfreigabe.','']
+            'Für eine belastbare nächste Freigabe zuerst die neue APK auf dem Samsung-Gerät prüfen und die offenen Punkte aus dem Designabgleich nachziehen. Danach folgen der freigegebene Snapshot-Dienst, die produktive Übersetzung und die deutlich größeren globalen Datenlücken. Eine Test-APK mit grünen lokalen Prüfungen ist keine Zusage vollständiger Weltabdeckung oder öffentlicher Produktivfreigabe.','']
     return '\n'.join(lines)
 
 

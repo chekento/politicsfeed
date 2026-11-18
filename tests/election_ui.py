@@ -19,7 +19,24 @@ try:
   for device,width,height in [('phone',390,844),('tablet',834,1112),('desktop',1440,1000)]:
    page=browser.new_page(viewport={'width':width,'height':height})
    page.on('pageerror',lambda e:errors.append(str(e)))
+   page.clock.set_fixed_time("2026-11-18T12:00:00Z")  # 18 November 2026 UTC
    page.goto('http://127.0.0.1:8767/#elections',wait_until='networkidle')
+   assert page.locator('.calendar-date').count() >= 9
+   assert page.locator('.calendar-day').first.get_attribute('datetime') == '2026-11-28'
+   page.locator('[data-calendar-filter="country"]').select_option('FR')
+   assert page.locator('.calendar-date').count()==2
+   assert 'falls erforderlich' in page.locator('.calendar-date').last.inner_text()
+   page.locator('[data-calendar-filter="kind"]').select_option('regional')
+   assert page.locator('.calendar-dates .empty').is_visible()
+   page.locator('[data-calendar-filter="kind"]').select_option('ALL')
+   page.locator('[data-calendar-filter="country"]').select_option('NZ')
+   page.locator('[data-calendar-filter="period"]').select_option('past')
+   assert page.locator('.calendar-date[data-calendar-id="nz-2026"]').is_visible()
+   page.locator('[data-calendar-filter="period"]').select_option('upcoming')
+   page.locator('.calendar-map .geo-region[data-id="DE"]').press('Enter')
+   assert page.locator('[data-calendar-filter="country"]').input_value()=='DE'
+   assert page.locator('.calendar-date').count()==5
+   page.get_by_role('button',name='Amtliche Ergebnisse',exact=True).click()
    page.locator('.election-region').first.wait_for()
    assert page.locator('.election-region').count()==16
    assert page.locator('.election-workspace').get_attribute('data-area')=='DE'
@@ -149,10 +166,12 @@ try:
   failure.on('pageerror',lambda e:errors.append(str(e)))
   failure.route('**/data/elections/btw2025.json',lambda route:route.fulfill(status=503,body='unavailable'))
   failure.goto('http://127.0.0.1:8767/#elections',wait_until='networkidle')
+  failure.get_by_role('button',name='Amtliche Ergebnisse',exact=True).click()
   assert failure.locator('.international-election').count()==1
   assert failure.locator('#archive-country-CA').get_attribute('aria-pressed')=='true'
   failure.route('**/data/elections/international.json',lambda route:route.fulfill(status=503,body='unavailable'))
   failure.reload(wait_until='networkidle')
+  failure.get_by_role('button',name='Amtliche Ergebnisse',exact=True).click()
   assert failure.locator('.election-unavailable').count()==1
   assert failure.locator('.election-results').count()==0
   failure.locator('.sidebar [data-view="news"]').click()

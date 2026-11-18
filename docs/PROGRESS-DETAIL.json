@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "as_of": "2026-11-18",
-  "build": "0.1.33-lab",
+  "build": "0.1.34-lab",
   "method": "Gewichtete Umsetzungsschätzung der vereinbarten Gesamtvision, aus einzeln benannten Teilzielen. Keine Messung vollständiger Datenqualität oder Fehlerfreiheit. 100 % gilt nur für den ausdrücklich benannten Umfang. Unbewertete Abnahmen erhalten keine Fertigstellungsgutschrift, ohne eine schlechte visuelle Qualität zu behaupten.",
   "historical_baseline": {
     "estimate": 49.38,
@@ -28,7 +28,7 @@
     "germany_districts": 401,
     "germany_municipalities": 10747,
     "germany_directory_edition": "2026-01-31",
-    "ui_keys": 400,
+    "ui_keys": 426,
     "ui_languages": [
       "de",
       "en",
@@ -38,7 +38,11 @@
     "world_geo_features": 177,
     "world_countries_with_geometry": 166,
     "wikipedia_links": 27,
-    "wikipedia_party_ids": 23
+    "wikipedia_party_ids": 23,
+    "election_calendar_dates": 11,
+    "election_calendar_countries": 5,
+    "reference_screens_available": 9,
+    "reference_checks_passed": 34
   },
   "targets": [
     {
@@ -306,10 +310,10 @@
         {
           "task": "Automatisch gepflegter Wahlkalender",
           "weight": 15,
-          "percent": 0,
+          "percent": 40,
           "basis": "Umsetzungsschätzung",
-          "next": "Termine, Wahlarten und Änderungen mit Behördenbelegen erfassen.",
-          "evidence": "docs/ROADMAP.md"
+          "next": "Bedienbarer Kalender mit elf amtlichen Terminen, Zeitzonen, Filtern und Karte. Regelmäßiger Import, Änderungsabgleich und globale Abdeckung offen.",
+          "evidence": "data/elections/calendar.json"
         },
         {
           "task": "Amtliche Live-Auszählung",
@@ -496,7 +500,7 @@
           "weight": 15,
           "percent": 60,
           "basis": "Umsetzungsschätzung",
-          "next": "369 eigene Schlüssel; neue Quellen-/Prüffilter in vier Sprachen. Bestehende Detailtexte bleiben teilweise deutsch.",
+          "next": "426 eigene Schlüssel in DE/EN/FR/ES. Neue Kalender- und Karten-Bedienelemente lokalisiert. Detailtexte bleiben teilweise deutsch.",
           "evidence": "locales/source.de.json"
         },
         {
@@ -510,10 +514,10 @@
         {
           "task": "Direkter Abgleich gegen die zehn ursprünglichen Screenshots",
           "weight": 15,
-          "percent": null,
+          "percent": 68,
           "basis": "Abnahme des benannten Umfangs",
-          "next": "Vorlagen hier nicht verfügbar; kein belastbarer visueller Prozentwert.",
-          "evidence": "docs/FEATURE-VERIFICATION.md"
+          "next": "34 von 50 Prüfpunkten erreicht. Neun Vorlagen abgenommen. Die zehnte Vorlage und elf Punkte der gelieferten Vorlagen bleiben offen.",
+          "evidence": "docs/VISUAL-REVIEW-0.1.34.md"
         }
       ]
     },
@@ -712,7 +716,7 @@
           "weight": 20,
           "percent": 100,
           "basis": "Abnahme des benannten Umfangs",
-          "next": "PoliticsFeed Lab 0.1.29; finaler Build und Signatur-/Assetprüfung separat dokumentiert.",
+          "next": "PoliticsFeed Lab 0.1.34. Build und Signatur separat dokumentiert.",
           "evidence": "android/build.gradle"
         },
         {

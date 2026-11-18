@@ -29,6 +29,7 @@ let governmentRegistry={entities:[],loaded:false,issues:[]};
 let governmentEvents={events:[],loaded:false,issues:[]};
 let electionRegistry={data:null,valid:false,issues:[]};
 let internationalElections=new Map();
+let electionCalendar={checkedOn:null,events:[]};
 const electionSelection={country:"ALL",state:"DE",constituency:"",search:"",vote:"second",compare:true,metric:"leader"};
 const state={autoNewsRefresh:false,view:"dashboard",country:"ALL",region:"DE",land:"",locationCity:"",locationMethod:"none",userSources:[],locale:"de",search:"",newsParty:"",sourceType:"all",disabledSources:new Set(),watch:[],countryWatch:[],persist:false,worldSearch:"",partySearch:"",partyCountry:"ALL",partyFocus:null,priorityMode:"latest",
  priorityTopics:[],priorityKeywords:[],priorityCountry:"ALL",
@@ -266,7 +267,7 @@ function changeView(name){
   focusViewHeading();
 }
 function focusViewHeading(){const heading=view.querySelector('.hero h1');if(heading){heading.tabIndex=-1;heading.focus({preventScroll:true})}}
-window.addEventListener("popstate",()=>{const name=location.hash.slice(1);state.view=["dashboard","news","world","elections","governments","chronicle","parties","sources","settings"].includes(name)?name:"dashboard";render();window.scrollTo(0,0);focusViewHeading()});
+window.addEventListener("popstate",()=>{const name=location.hash.slice(1);state.view=["dashboard","news","world","germany","elections","governments","chronicle","parties","sources","settings"].includes(name)?name:"dashboard";render();window.scrollTo(0,0);focusViewHeading()});
 nav.addEventListener("click",event=>{const b=event.target.closest("button[data-view]");if(b)changeView(b.dataset.view)});
 document.getElementById("menu").addEventListener("click",()=>{
   const side=document.querySelector(".sidebar");const open=side.classList.toggle("open");document.getElementById("menu").setAttribute("aria-expanded",String(open))
@@ -731,7 +732,10 @@ function dashboard(){
   activity.append(window.PoliticsDesign?.lineChart(visibleNews())||window.PoliticsCharts.render(visibleNews()));grid.append(activity);
   const chronicle=E("section","panel overview-chronicle");chronicle.append(headline("Regierungs-Chronik","Amtliche Mitteilungen"));
   const latest=window.PoliticsGovernments.timeline(governmentEvents.events)[0];
-  if(latest){append(chronicle,badge(countryName(latest.country_iso2)),E("h3","",latest.original_title),info(latest.scope_note),info(latest.effective_on),A("Originalquelle öffnen ↗",latest.source_url,"btn outline"))}
+  if(latest){
+    const art=E("img","overview-chronicle-art");art.src=civicImage(latest.country_iso2);art.alt="";art.loading="lazy";
+    append(chronicle,art,badge(flag(latest.country_iso2)+" "+countryName(latest.country_iso2)),E("h3","",latest.original_title),info(latest.scope_note),info(latest.effective_on),A("Originalquelle öffnen ↗",latest.source_url,"btn outline"))
+  }
   else chronicle.append(info("Keine amtlich belegten Mitteilungen geladen."));
   chronicle.append(B("Alle Mitteilungen",()=>changeView("chronicle"),"btn outline"));
   const modules={map,news:tops,activity,chronicle};
@@ -739,7 +743,7 @@ function dashboard(){
   for(const [id,panel] of Object.entries(modules))panel.dataset.dashboardModule=id;
   grid.replaceChildren(...layout.map(row=>modules[row.id]));grid.dataset.moduleCount=String(layout.length);
   if(!layout.length)grid.append(info(L("modulesEmpty")),B(L("dashboardModules"),()=>changeView("settings"),"btn outline"));view.append(grid);
-  if(layout.some(row=>row.id==="map"))window.PoliticsMaps.mount(host,{mode:"world",codes:ISO,selected:state.country,onSelect:code=>{state.country=code;persist();changeView("news")}}).then(()=>{
+  if(layout.some(row=>row.id==="map"))window.PoliticsMaps.mount(host,{mode:"world",codes:ISO,selected:state.country,coverage:{counts:countCountries(visibleNews().filter(a=>!a.stale).map(a=>a.country)),label:"Frische RSS-Titel aus national zugeordneten Quellen"},onSelect:code=>{if(state.country!==code){state.region="DE";state.land="";state.locationCity="";state.locationMethod="none"}state.country=code;persist();changeView("world")}}).then(()=>{
     const footer=host.querySelector('.geo-footer');if(!footer)return;
     const details=E('details','map-source-details');details.append(E('summary','','Kartenquelle & Grenzen'));footer.before(details);details.append(footer);
   });
@@ -901,7 +905,7 @@ function governmentTimeline(){
   for(const item of events){
     const card=E("article","gov-event-card");
     if(state.view==="chronicle"){
-      const picture=E("img","gov-event-illustration");picture.src="assets/header-"+(["FR","JP","DE","GB","US","CH"].includes(item.country_iso2)?item.country_iso2.toLowerCase():"world")+".svg";picture.alt="";picture.loading="lazy";card.append(picture);
+      const picture=E("img","gov-event-illustration");picture.src=civicImage(item.country_iso2);picture.alt="";picture.loading="lazy";card.append(picture);
     }
     append(card,E("span","gov-event-date",item.effective_on),E("h3","",item.original_title),
       E("p","gov-event-country",countryName(item.country_iso2)+" · "+({
@@ -925,7 +929,7 @@ function newsroom(){
   const h=hero("GLOBAL NEWS INTELLIGENCE","Newsroom","Politische Schlagzeilen aus kuratierten, öffentlich angebotenen RSS-Feeds. Quellen und Abrufzeiten bleiben sichtbar. Keine Artikelvolltexte, keine synthetischen Nachrichten und keine vermeintlichen Live-Wahlergebnisse.");
   const actions=E("div","hero-actions");append(actions,B(L("configureDashboard"),()=>changeView("dashboard"),"btn primary"),B(L("newsRadar"),()=>changeView("elections"),"btn outline"),B(L("countryMap"),()=>changeView("world"),"btn outline"),B(L("sourceStatus"),()=>changeView("sources"),"btn outline"));
   if(location.hostname==="appassets.androidplatform.net"){const live=E("a","btn outline",L("nativeFeedRefresh"));live.href="feeds-refresh";actions.append(live)}
-  h.append(actions);view.append(h,topStats(),filters());
+  h.append(actions);view.append(h,newsQuickFilters(),topStats(),filters());
   const updateNotice=E("section","panel rss-update-notice");updateNotice.hidden=true;view.append(updateNotice);paintPendingRss();
   if(window.PoliticsLiveResearch){const live=E("details","live-research");view.querySelector('.news-filter-panel').append(live);window.PoliticsLiveResearch.mount(live,{E,B,A,info,time,countries:ISO,countryName})}
   view.append(countryBrief(),prioritizedTopicOverview(),politicalSignalBoard());
@@ -958,17 +962,67 @@ function newsroom(){
   view.append(headline("Recherche & Quellennachweis","ohne kostenpflichtige Nachrichten-API"));
   view.append(createResearch((state.country==="ALL"?"Politik aktuell":countryName(state.country)+" Politik aktuell")+(state.search?" "+state.search:"")));
 }
+function newsQuickFilters(){
+  const bar=E("div","pill-row news-quick-filters");
+  bar.setAttribute("role","group");bar.setAttribute("aria-label",L("newsQuickFilters"));
+  const topics=window.PoliticsRanking.TOPICS;
+  const choices=[
+    ["newsPeriod","24h",L("last24h"),"any"],["newsPeriod","7d",L("last7d"),"any"],
+    ["country","DE",flag("DE")+" "+countryName("DE"),"ALL"],
+    ...["election","foreign","climate"].map(id=>["newsTopic",id,topicName(topics.find(t=>t.id===id)),"ALL"])
+  ];
+  for(const [key,value,label,fallback] of choices){
+    const selected=state[key]===value,button=B(label,()=>{
+      const scrollLeft=bar.scrollLeft;
+      state[key]=selected?fallback:value;
+      if(key==="country"){state.region="DE";state.land="";state.locationCity="";state.locationMethod="none"}
+      state.newsVisibleCount=null;persist();render();
+      view.querySelector('.news-quick-filters').scrollLeft=scrollLeft;
+      view.querySelector('[data-quick-value="'+value+'"]')?.focus({preventScroll:true});
+    },"pill"+(selected?" selected":""));
+    button.dataset.quickValue=value;button.setAttribute("aria-pressed",String(selected));bar.append(button);
+  }
+  return bar;
+}
+function countCountries(codes){
+  const counts=new Map();
+  for(const code of codes)if(ISO.includes(code))counts.set(code,(counts.get(code)||0)+1);
+  return counts;
+}
 function world(){
-  if(state.country!=="ALL"&&state.region!=="DE"&&regionRegistry.nodes.some(n=>n.country===state.country&&n.feed_region===state.region))view.append(verifiedRegionPanel());
-  view.append(hero("GLOBAL RESEARCH",L("map"),"195 Staaten nach der UN-bezogenen Zählung. Die Open-Data-Karte zeigt generalisierte Länderflächen, während das Länderregister alle Staaten umfasst. Umfangreiche nationale Parteienregister und Wahlstatistiken bleiben Ausbauziele."),topStats());
-  const wm=E("section","geo-host");view.append(wm);
-  if(window.PoliticsMaps)window.PoliticsMaps.mount(wm,{mode:"world",codes:ISO,selected:state.country,onSelect:code=>{state.country=code;state.region="DE";state.land="";persist();render()}});
+  view.append(hero("GLOBAL RESEARCH",L("map"),L("worldLead")));
+  const atlas=E("section","atlas-workspace"),layers=E("div","pill-row atlas-layers"),wm=E("section","geo-host");
+  layers.setAttribute("role","group");layers.setAttribute("aria-label",L("mapLayers"));
+  const definitions=[
+    ["news",L("news"),"Frische RSS-Titel aus national zugeordneten Quellen im Snapshot",news.articles.filter(a=>!a.stale&&allowedSource(a.source_id)).map(a=>a.country)],
+    ["elections",L("calendarTab"),"Anstehende amtlich angekündigte Wahltermine im Kalender",window.PoliticsElectionCalendar.rows(electionCalendar.events).map(a=>a.country)],
+    ["parties",L("parties"),"Erfasste Parteiennamen im Katalog",partyRegistry.parties.map(a=>a.country)],
+    ["governments",L("governments"),"Amtlich belegte Regierungsquellen im Verzeichnis",governmentRegistry.entities.map(a=>a.country_iso2)]
+  ];
+  const selectCountry=code=>{state.country=code;state.region="DE";state.land="";state.locationCity="";state.locationMethod="none";persist();render()};
+  const controls=E("div","pill-row atlas-focus");
+  for(const [key,label] of [["ALL",L("mapWorldFocus")],["DE",flag("DE")+" "+countryName("DE")]]){
+    const button=B(label,()=>{selectCountry(key);view.querySelector('[data-atlas-focus="'+key+'"]')?.focus({preventScroll:true})},"pill"+(state.country===key?" selected":""));
+    button.dataset.atlasFocus=key;button.setAttribute("aria-pressed",String(state.country===key));controls.append(button);
+  }
+  controls.append(B(L("mapLocalFocus"),()=>changeView("germany"),"pill"));
+  function activateLayer(key){
+    const [id,,description,codes]=definitions.find(row=>row[0]===key)||definitions[0];
+    state.atlasLayer=id;
+    for(const button of layers.children){const selected=button.dataset.atlasLayer===id;button.classList.toggle("selected",selected);button.setAttribute("aria-pressed",String(selected))}
+    window.PoliticsMaps.mount(wm,{mode:"world",codes:ISO,selected:state.country,onSelect:selectCountry,coverage:{counts:countCountries(codes),label:description}});
+  }
+  for(const [id,label] of definitions){
+    const button=B("",()=>activateLayer(id),"pill");button.dataset.atlasLayer=id;button.append(window.PoliticsDesign.icon(id),E("span","",label));layers.append(button);
+  }
+  atlas.append(controls,layers,wm);view.append(atlas);activateLayer(state.atlasLayer);
+  view.append(worldCountryDetail());
+  if(state.country==="DE"&&state.region!=="DE"&&regionRegistry.nodes.some(n=>n.country===state.country&&n.feed_region===state.region))view.append(verifiedRegionPanel());
   const osmHost=E("div","osm-host");view.append(osmHost);
   const osmCountry=state.country,osmLand=state.land;
   Promise.all([fetch("data/geo/world-110m.geojson").then(r=>r.json()),osmCountry==="DE"&&osmLand?fetch("data/geo/germany-states.geojson").then(r=>r.json()):Promise.resolve(null)])
     .then(([world,states])=>{if(!osmHost.isConnected)return;const feature=states?.features.find(f=>f.properties.name===osmLand)||world.features.find(f=>f.properties.iso_a2===osmCountry);window.PoliticsOSM?.mount(osmHost,{locale:state.locale,bounds:window.PoliticsOSM.bounds(feature)})})
     .catch(()=>{if(osmHost.isConnected)window.PoliticsOSM?.mount(osmHost,{locale:state.locale})});
-  view.append(worldCountryDetail());
   if(state.country==="DE"){
     const panel=E("section","panel atlas-state-panel"),host=E("div","geo-host"),select=E("select","field");select.setAttribute("aria-label","Bundesland auf der Nachrichtenkarte");select.append(new Option("Bundesland auswählen",""));for(const name of STATES)select.append(new Option(name,name));select.value=state.land;
     const choose=name=>{const node=regionRegistry.nodes.find(n=>n.level==="state"&&n.name===name)||window.PoliticsRegions.byId(regionRegistry.nodes,"DE");if(node)applyRegion(node)};select.addEventListener("change",()=>choose(select.value));
@@ -1002,27 +1056,50 @@ function worldCountryDetail(){
   const tools=E("div","hero-actions");tools.append(B(L("news"),()=>changeView("news"),"btn outline"),B("Regierungsquellen",()=>{state.governmentCountry=code;state.governmentSearch="";changeView("governments")},"btn outline"),B(L("parties"),()=>{state.partyCountry=code;state.partySearch="";changeView("parties")},"btn outline"),B("Wahlergebnisse",()=>{state.electionTab="results";Object.assign(electionSelection,{country:code,state:"DE",constituency:"",search:""});changeView("elections")},"btn outline"),B("Weltweiten Fokus wiederherstellen",()=>{state.country="ALL";state.region="DE";state.land="";persist();render()},"btn outline"));panel.append(tools);
   if(items.length){panel.append(headline("Meldungen aus nationalen Quellen",items.length+" Titel für den aktuellen Filter"));for(const a of items.slice(0,3))panel.append(articleItem(a));}else panel.append(info("Keine passenden Titel aus nationalen Quellen vorhanden. Das bedeutet nicht, dass in diesem Land keine politischen Nachrichten existieren."));return panel;
 }
+function hyperlocal(){
+  view.append(hero("REGIONAL","Deutschland hyperlokal",L("regionLead")));
+  const choose=node=>{state.country="DE";applyRegion(node)};
+  const region=state.country==="DE"?state.region:"DE";
+  const picker=E("section","panel hyperlocal-picker");
+  const configured=region!=="DE";
+  picker.append(regionPicker(region,choose,"hyperlocal",!configured||Boolean(state.hyperlocalPickerOpen)));
+  if(configured)view.append(verifiedRegionPanel());
+  view.append(picker);
+  if(!configured)view.append(info("Wähle ein Bundesland, einen Kreis oder eine Gemeinde. Die Auswahl erfolgt von Hand."));
+}
 function verifiedRegionPanel(){
   const panel=E("section","panel verified-region-panel"),path=E("nav","region-breadcrumb");path.setAttribute("aria-label","Amtlich bestätigte Gebietskette");
   panel.append(headline("Ausgewählte Region","Amtlich bestätigte Gebietsebene"));
   const current=regionRegistry.nodes.find(n=>n.country===state.country&&n.feed_region===state.region);for(const node of window.PoliticsRegions.chain(regionRegistry.nodes,current?.id)){const b=B(node.name,()=>applyRegion(node),"pill"+(state.region===node.feed_region?" selected":""));path.append(b)}panel.append(path);
   const selected=regionRegistry.nodes.find(n=>n.feed_region===state.region)||regionRegistry.nodes[0];
-  if(selected){panel.append(E("h2","",selected.name),info("Amtlich bestätigte Ebene: "+({country:"Staat",state:"Bundesland",district:"Kreis",municipality:"Gemeinde"}[selected.level])+" · Gebietskennung: "+(selected.official_code||"DE")),A("Amtlichen Gebietsbeleg öffnen ↗",selected.source_url));
-    if(selected.territorial_date)panel.append(info(L("regionEdition",{date:selected.territorial_date})));
-    if(selected.population)panel.append(info("Einwohner: "+selected.population.toLocaleString(uiLocale())+" · Fläche: "+selected.area_km2.toLocaleString(uiLocale())+" km² · Gebietsstand: "+selected.territorial_date));
-    if(selected.institution_url)panel.append(A("Politik / Bürgerinformationssystem ↗",selected.institution_url,"btn outline"));
+  if(selected){
+    const label={country:"Staat",state:"Bundesland",district:"Kreis",municipality:"Gemeinde"}[selected.level];
+    const banner=E("div","region-banner"),metrics=E("div","stats region-metrics");
+    metrics.append(stat("Gebietskennung",selected.official_code||"DE",label));
+    if(Number.isFinite(selected.population))metrics.append(stat("Einwohner",selected.population.toLocaleString(uiLocale()),"Amtlicher Gebietsstand"));
+    if(Number.isFinite(selected.area_km2))metrics.append(stat("Fläche",selected.area_km2.toLocaleString(uiLocale())+" km²","Amtlicher Gebietsstand"));
+    banner.append(E("h2","",selected.name),metrics);panel.append(banner);
+    const grid=E("div","region-workspace"),sources=E("section","panel region-authorities"),stories=E("section","panel region-stories");
+    sources.append(headline("Amtliche Links"),A("Amtlichen Gebietsbeleg öffnen ↗",selected.source_url,"btn outline"));
+    if(selected.territorial_date)sources.append(info(L("regionEdition",{date:selected.territorial_date})));
+    if(selected.institution_url)sources.append(A("Politik / Bürgerinformationssystem ↗",selected.institution_url,"btn outline"));
     const items=news.articles.filter(a=>allowedSource(a.source_id)&&window.PoliticsRegions.matchesSource(a,selected));
-    panel.append(headline("Regionale Nachrichten",items.length+" RSS-Titel aus diesem Quellengebiet"));
-    for(const item of items.slice(0,6))panel.append(articleItem(item));
-    if(!items.length)panel.append(info("Für diese amtliche Ebene liegt kein passender Quellen-Snapshot vor. Ortsnennungen aus überregionalen Titeln werden nicht als lokale Ereignisse ausgegeben."));
-    panel.append(B("Alle regionalen Quellenmeldungen",()=>changeView("news"),"btn outline"));
+    stories.append(headline("Regionale Nachrichten",items.length+" RSS-Titel aus diesem Quellengebiet"));
+    for(const item of items.slice(0,6))stories.append(articleItem(item));
+    if(!items.length)stories.append(info("Für diese amtliche Ebene liegt kein passender Quellen-Snapshot vor. Ortsnennungen aus überregionalen Titeln werden nicht als lokale Ereignisse ausgegeben."));
+    stories.append(B("Alle regionalen Quellenmeldungen",()=>changeView("news"),"btn outline"));
+    grid.append(stories,sources);panel.append(grid);
   }else panel.append(info("Keine amtlich bestätigte regionale Gebietskette geladen."));
   return panel;
 }
 function elections(){
   view.append(hero("ELECTION COMMAND","Wahlzentrum","Schneller Länderwechsel, nachvollziehbare Stichwortanalyse und Originalquellen. Nachrichtentitel über Wahlen sind etwas anderes als Wahlresultate, Hochrechnungen oder Umfragen."));
   const tabs=E("div","pill-row election-tabs");tabs.setAttribute("role","group");tabs.setAttribute("aria-label","Bereich des Wahlzentrums");
-  for(const [id,label] of [["results","Amtliche Ergebnisse"],["news","Wahl-Nachrichten"]]){const selected=(state.electionTab||"results")===id,b=B(label,()=>{state.electionTab=id;render()},"pill"+(selected?" selected":""));b.setAttribute("aria-pressed",String(selected));tabs.append(b)}view.append(tabs);
+  for(const [id,label] of [["calendar",L("calendarTab")],["results",L("calendarResults")],["news",L("calendarNews")]]){
+    const selected=(state.electionTab||"calendar")===id,b=B(label,()=>{state.electionTab=id;render();view.querySelector('[data-election-tab="'+id+'"]')?.focus({preventScroll:true})},"pill"+(selected?" selected":""));
+    b.dataset.electionTab=id;b.setAttribute("aria-pressed",String(selected));tabs.append(b)
+  }view.append(tabs);
+  if(!state.electionTab||state.electionTab==="calendar"){view.append(electionCalendarPanel());return}
   if(state.electionTab!=="news"){
     view.append(window.PoliticsElectionUI.render(electionRegistry.data,electionSelection,{countries:[...ISO].sort((a,b)=>countryName(a).localeCompare(countryName(b),uiLocale())),countryName,archive:internationalElections,t:L,locale:uiLocale()},patch=>{Object.assign(electionSelection,patch);render()}));return;
   }
@@ -1036,7 +1113,6 @@ function elections(){
   const list=E("div","articles");if(!hits.length)list.append(E("div","empty","Keine aktuell erfassten Wahl-Schlagworttreffer für diesen Filter. Das bedeutet NICHT, dass im ausgewählten Land keine Wahlen oder Wahlkampfthemen stattfinden."));else for(const row of orderedHits.slice(0,20))list.append(articleItem(row.article,row));view.append(list);
   view.append(sectionCards([
     {title:"Offizielle Ergebnisdaten",desc:"Amtliche Ergebnisse für Deutschland, Kanada und Neuseeland.",tag:"WAHLARCHIV",url:state.country==="DE"?OFFICIAL[0].url:"https://www.idea.int/data-tools"},
-    {title:"Wahlkalender",desc:"Wahltermine, Wahlarten und Verweise auf nationale Wahlbehörden. Noch kein automatisierter Kalender.",tag:"AUSBAU"},
     {title:"Wahlkampf & Debatten",desc:"Parteiprogramme, Wahlkampfveranstaltungen und Finanzierungsberichte aus belegbaren Primärquellen.",tag:"AUSBAU"}
   ]));
   view.append(headline("Direkt zu Wahl- und Parlamentsquellen"));
@@ -1045,6 +1121,53 @@ function elections(){
   for(const s of officialLinks){const line=E("div","list-row");append(line,A(s.title,s.url),info(s.desc));links.append(line)}
   view.append(links);
   view.append(createResearch((state.country==="ALL"?"weltweit":countryName(state.country))+" Wahlbehörde Wahltermin amtliches Ergebnis"));
+}
+
+function electionCalendarPanel(){
+  const api=window.PoliticsElectionCalendar,panel=E("section","calendar-workspace");
+  const now=new Date(),upcoming=api.rows(electionCalendar.events,{},now);
+  const localDate=(day,options)=>new Intl.DateTimeFormat(uiLocale(),{...options,timeZone:"UTC"}).format(new Date(day+"T00:00:00Z"));
+  const notice=E("p","warning calendar-notice",L("calendarOfficial"));
+  const stats=E("div","stats calendar-metrics");
+  stats.append(stat(L("calendarUpcoming"),upcoming.length,"Erfasst im Kalender"),stat(L("calendarNext"),upcoming.filter(row=>row.delta<=30).length,"Ab dem jeweiligen lokalen Datum"),stat(L("calendarCountries"),new Set(electionCalendar.events.map(row=>row.country)).size,"Amtliche Quellen je Termin"));
+  const layout=E("div","calendar-grid"),main=E("section","panel calendar-list"),side=E("section","panel calendar-map"),map=E("div","calendar-map-host");
+  const filters=E("div","calendar-filters"),selection=state.calendarFilters||={country:"ALL",kind:"ALL",period:"upcoming"};
+  for(const [key,label,choices] of [
+    ["country","Land",[["ALL",L("allCountries")],...[...new Set(electionCalendar.events.map(row=>row.country))].sort((a,b)=>countryName(a).localeCompare(countryName(b),uiLocale())).map(code=>[code,countryName(code)])]],
+    ["kind",L("calendarType"),[["ALL",L("calendarAllTypes")],...Object.entries(api.kinds).map(([kind,key])=>[kind,L(key)])]],
+    ["period",L("calendarTime"),[["upcoming",L("calendarFutureFilter")],["past",L("calendarPast")],["all",L("calendarAllDates")]]]
+  ]){
+    const field=E("label","election-field"),select=E("select","field");
+    select.dataset.calendarFilter=key;field.append(E("span","",label),select);
+    for(const [value,text] of choices)select.append(new Option(text,value));
+    select.value=selection[key];select.addEventListener("change",()=>{selection[key]=select.value;paintDates()});filters.append(field);
+  }
+  const results=E("div","calendar-dates");
+  function paintDates(){
+    const rows=api.rows(electionCalendar.events,selection,now);
+    results.replaceChildren(info(rows.length+" "+(rows.length===1?"Termin":"Termine")));
+    if(!rows.length)results.append(E("p","empty",L("calendarEmpty")));
+    for(const row of rows){
+      const card=E("article","calendar-date"),date=E("time","calendar-day"),body=E("div","calendar-event");
+      date.dateTime=row.day;date.append(E("strong","",row.day.slice(8)),E("span","",localDate(row.day,{month:"short",year:"numeric"})));
+      card.dataset.calendarId=row.id;
+      body.append(E("strong","",flag(row.country)+" "+countryName(row.country)+(row.area?" · "+row.area:"")),info(L(api.kinds[row.kind])+(row.round?" · "+L("calendarRound",{number:row.round}):"")+(row.delta===0?" · "+L("calendarDayToday"):"")));
+      if(row.note)body.append(info(row.note));
+      card.append(date,body,A(row.authority+" ↗",row.url,"btn outline"));results.append(card);
+    }
+  }
+  main.append(headline(L("calendarHeadline")),filters,results);paintDates();
+  side.append(headline(L("calendarRadar")),map,info(electionCalendar.checkedOn?"Quellen geprüft am "+localDate(electionCalendar.checkedOn,{dateStyle:"medium"})+". Auswahl aus amtlichen Veröffentlichungen.":"Der Kalender konnte nicht geladen werden."));
+  const counts=countCountries(upcoming.map(row=>row.country));
+  layout.append(main,side);panel.append(notice,stats,layout);
+  // Mount after insertion, so cached geometry can render and stay keyboard accessible.
+  queueMicrotask(()=>{if(panel.isConnected)window.PoliticsMaps.mount(map,{mode:"world",codes:[...counts.keys()],selected:null,coverage:{counts,label:"Anstehende Termine im Wahlkalender"},onSelect:country=>{
+    selection.country=country;selection.period="upcoming";
+    filters.querySelector('[data-calendar-filter="country"]').value=country;
+    filters.querySelector('[data-calendar-filter="period"]').value="upcoming";
+    paintDates();filters.querySelector('[data-calendar-filter="country"]').focus();
+  }})});
+  return panel;
 }
 
 function partyMediaResearch(party){
@@ -1715,13 +1838,13 @@ function settings(){
 function render(){
   if(state.view!=="news")window.PoliticsLiveResearch?.cancel();
   // Native details toggles are queued: capture before replacing old nodes.
-  for(const [selector,key] of [[".dashboard-configuration","dashboardConfigureOpen"],[".news-filter-panel","newsFiltersOpen"],[".source-toolbox","sourceToolsOpen"]]){
+  for(const [selector,key] of [[".dashboard-configuration","dashboardConfigureOpen"],[".news-filter-panel","newsFiltersOpen"],[".source-toolbox","sourceToolsOpen"],[".hyperlocal-picker .region-picker","hyperlocalPickerOpen"]]){
     const old=view.querySelector(selector);if(old)state[key]=old.open;
   }
   renderNewsCache=null;renderSourceIndex=new Map(newsSourcePool().map(source=>[source.id,source]));
   updateCivicHeader();
   view.replaceChildren();
-  switch(state.view){case "dashboard":dashboard();break;case "governments":governments();break;case "chronicle":governmentChronicle();break;case "world":world();break;case "germany":world();break;case "elections":elections();break;case "parties":parties();break;case "sources":sources();break;case "settings":settings();break;default:newsroom()}
+  switch(state.view){case "dashboard":dashboard();break;case "governments":governments();break;case "chronicle":governmentChronicle();break;case "world":world();break;case "germany":hyperlocal();break;case "elections":elections();break;case "parties":parties();break;case "sources":sources();break;case "settings":settings();break;default:newsroom()}
   window.PoliticsDesign?.enhance();
   renderNewsCache=null;renderSourceIndex=null;
 }
@@ -1803,7 +1926,10 @@ async function boot(){
   window.addEventListener("online",()=>window.PoliticsFeedSubscriptions.tick());
   window.setInterval(()=>window.PoliticsFeedSubscriptions.tick(),60*1000);
   window.PoliticsFeedSubscriptions.tick();
-  try{const response=await fetch("data/elections/international.json");if(response.ok)internationalElections=window.PoliticsElectionArchive.load(await response.json())}catch(error){console.warn("International election archives unavailable",error)}
+  await Promise.allSettled([
+    fetch("data/elections/international.json").then(async response=>{if(response.ok)internationalElections=window.PoliticsElectionArchive.load(await response.json())}),
+    fetch("data/elections/calendar.json").then(async response=>{if(response.ok)electionCalendar=window.PoliticsElectionCalendar.load(await response.json(),ISO)})
+  ]);
   const hash=location.hash.replace("#","");
   if(["dashboard","news","world","germany","elections","parties","governments","chronicle","sources","settings"].includes(hash))state.view=hash;
   changeView(state.view);

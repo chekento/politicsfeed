@@ -1,3 +1,10 @@
+# Lab 0.1.34 · 18.11.2026
+
+- Amtlicher Wahlkalender mit elf Terminen in fünf Ländern, Länder-/Typ-/Zeitfiltern und Wahlradar. Auswertung nach dem lokalen Wahldatum. Jede Zeile verweist auf die veröffentlichende Wahlbehörde.
+- Vier thematische Weltkartenschichten mit belegten Katalogzahlen. Die Weltkarte erscheint direkt unter dem Seitentitel. Eine eigene Hyperlokal-Ansicht bündelt amtliche Gebietsbelege und regionale Nachrichten.
+- Schnellfilter im Newsroom, Länderzahlen im Parteienkatalog und ergänzte Bildkacheln in Dashboard und Regierungs-Chronik.
+- Neun gelieferte Designvorlagen mit der responsiven App verglichen. [Abgleich und Restpunkte](docs/VISUAL-REVIEW-0.1.34.md).
+
 # Lab 0.1.33 · 18.11.2026
 
 - Amtliche Wahlergebnisse für Kanada 2025 und Neuseeland 2023. Kanada enthält Ergebnisse für 13 Provinzen und Territorien.
