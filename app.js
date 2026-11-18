@@ -1288,33 +1288,39 @@ function parties(){
     if(party.source.election_on)body.append(E("p","note party-election-reference",L("partyElectionReference",{date:party.source.election_on})));
     const mark=E("span","party-monogram",party.short_name||flag(party.country));mark.setAttribute("aria-hidden","true");append(top,mark,body,badge(flag(party.country)+" "+countryName(party.country),"muted"),badge(L("partyUnverified"),"warn"));box.append(top);
     const details=E("details","party-entry-details");details.open=state.partyFocus===party.id;details.append(E("summary","",L("partyOpenResearch")));box.append(details);
-    if(party.source.scope_note)details.append(E("p","note party-source-scope",L("partySourceScope")+": "+party.source.scope_note));
-    if(party.source.edition_on)details.append(E("p","note party-source-edition",L("partySourceEdition",{date:party.source.edition_on})));
-    if(party.source.type==="inter_parliamentary_election_report")details.append(E("p","note party-interparliamentary",L("partyIpuSource")));
-    const reviewState=window.PoliticsParties.reviewState(party);details.append(E("p","note party-review-state",L({scheduled:"partyReviewScheduled",due:"partyReviewDue",unknown:"partyReviewUnknown"}[reviewState])));
-    if(party.source.retrieval==="indexed_primary_source")details.append(E("p","note party-source-retrieval",L("partyIndexedSource")));
-    const tags=E("div","party-tags");
-    for(const term of party.search_tags.slice(0,7)){
-      const chip=E("span","party-term",term.term);chip.title=L("partyLiteralTerm");
-      tags.append(chip);
-    }details.append(tags);
-    const actions=E("div","party-actions");
-    actions.append(A(L("partyEvidenceLink"),party.source.url,"btn small"));
-    actions.append(A(L("partyResearchNews"),searchUrl(window.PoliticsParties?window.PoliticsParties.query(party):party.official_name+" Partei"),"btn small"));
-    actions.append(A(L("partyResearchSocial"),searchUrl(window.PoliticsParties?window.PoliticsParties.query(party,"social"):party.official_name+" offizielle Social-Kanäle"),"btn small"));
-    actions.append(B(L("partyCheckRss"),()=>{state.partyFocus=state.partyFocus===party.id?null:party.id;render()},"btn small"));
-    actions.append(B(L("partyInNewsroom"),()=>{state.newsParty=party.id;state.newsVisibleCount=null;changeView("news")},"btn small party-newsroom-link"));
-    actions.append(B(L("partyResearchLive"),()=>{changeView("news");window.PoliticsLiveResearch?.prepare('"'+party.official_name.replace(/"/g,"")+'"',party.country)},"btn small"));
-    details.append(actions);
-    details.append(partyMediaResearch(party));
-    details.append(E("p","party-meta",L("partySourceMeta",{date:party.source.accessed_on,next:party.review?.next_check_on||"–"})));
-    if(state.partyFocus===party.id){
-      const matched=(window.PoliticsParties?news.articles.filter(a=>!a.stale&&allowedSource(a.source_id)&&getPartyMatcher().find(a.title,{country:party.country,limit:200}).some(hit=>hit.id===party.id)):[]);
-      details.append(E("h4","",L("partyRssCount",{count:matched.length})));
-      details.append(info(L("partyMentionDisclaimer")));
-      if(!matched.length)details.append(E("div","empty",L("partyNoRss")));
-      else for(const a of matched.slice(0,12))details.append(articleItem(a));
+    function populateDetails() {
+      if (!details.open) return;
+      details.removeEventListener("toggle", populateDetails);
+      if(party.source.scope_note)details.append(E("p","note party-source-scope",L("partySourceScope")+": "+party.source.scope_note));
+      if(party.source.edition_on)details.append(E("p","note party-source-edition",L("partySourceEdition",{date:party.source.edition_on})));
+      if(party.source.type==="inter_parliamentary_election_report")details.append(E("p","note party-interparliamentary",L("partyIpuSource")));
+      const reviewState=window.PoliticsParties.reviewState(party);details.append(E("p","note party-review-state",L({scheduled:"partyReviewScheduled",due:"partyReviewDue",unknown:"partyReviewUnknown"}[reviewState])));
+      if(party.source.retrieval==="indexed_primary_source")details.append(E("p","note party-source-retrieval",L("partyIndexedSource")));
+      const tags=E("div","party-tags");
+      for(const term of party.search_tags.slice(0,7)){
+        const chip=E("span","party-term",term.term);chip.title=L("partyLiteralTerm");
+        tags.append(chip);
+      }details.append(tags);
+      const actions=E("div","party-actions");
+      actions.append(A(L("partyEvidenceLink"),party.source.url,"btn small"));
+      actions.append(A(L("partyResearchNews"),searchUrl(window.PoliticsParties?window.PoliticsParties.query(party):party.official_name+" Partei"),"btn small"));
+      actions.append(A(L("partyResearchSocial"),searchUrl(window.PoliticsParties?window.PoliticsParties.query(party,"social"):party.official_name+" offizielle Social-Kanäle"),"btn small"));
+      actions.append(B(L("partyCheckRss"),()=>{state.partyFocus=state.partyFocus===party.id?null:party.id;render()},"btn small"));
+      actions.append(B(L("partyInNewsroom"),()=>{state.newsParty=party.id;state.newsVisibleCount=null;changeView("news")},"btn small party-newsroom-link"));
+      actions.append(B(L("partyResearchLive"),()=>{changeView("news");window.PoliticsLiveResearch?.prepare('"'+party.official_name.replace(/"/g,"")+'"',party.country)},"btn small"));
+      details.append(actions);
+      details.append(partyMediaResearch(party));
+      details.append(E("p","party-meta",L("partySourceMeta",{date:party.source.accessed_on,next:party.review?.next_check_on||"–"})));
+      if(state.partyFocus===party.id){
+        const matched=(window.PoliticsParties?news.articles.filter(a=>!a.stale&&allowedSource(a.source_id)&&getPartyMatcher().find(a.title,{country:party.country,limit:200}).some(hit=>hit.id===party.id)):[]);
+        details.append(E("h4","",L("partyRssCount",{count:matched.length})));
+        details.append(info(L("partyMentionDisclaimer")));
+        if(!matched.length)details.append(E("div","empty",L("partyNoRss")));
+        else for(const a of matched.slice(0,12))details.append(articleItem(a));
+      }
     }
+    if (details.open) populateDetails();
+    else details.addEventListener("toggle", populateDetails);
     return box;
   }
   function appendEntries(start,end){const fragment=document.createDocumentFragment();for(const party of relevant.slice(start,end))fragment.append(partyEntry(party));records.append(fragment)}

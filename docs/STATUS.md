@@ -1,6 +1,6 @@
 # Entwicklung 18.11.2026 · Lab 0.1.33
 
-Das Wahlzentrum enthält amtliche Ergebnisse für Deutschland, Kanada und Neuseeland. Kanada umfasst zusätzlich 13 Provinzen und Territorien. Der gewichtete Umsetzungsstand liegt bei 58,6 %. [Wahldaten und Quellen](INTERNATIONALES-WAHLARCHIV.md) · [Alle 92 Teilziele](PROGRESS-DETAIL.md).
+Das Wahlzentrum enthält amtliche Ergebnisse für Deutschland, Kanada und Neuseeland. Kanada umfasst zusätzlich 13 Provinzen und Territorien. Der Parteienkatalog lädt Details beim Öffnen einer Karte. Der gewichtete Umsetzungsstand liegt bei 58,6 %. [Wahldaten und Quellen](INTERNATIONALES-WAHLARCHIV.md) · [Alle 92 Teilziele](PROGRESS-DETAIL.md).
 
 # Entwicklung 17.11.2026 · Lab 0.1.32
 

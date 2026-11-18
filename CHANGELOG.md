@@ -2,6 +2,7 @@
 
 - Amtliche Wahlergebnisse für Kanada 2025 und Neuseeland 2023. Kanada enthält Ergebnisse für 13 Provinzen und Territorien.
 - Stimmen, Sitze und Quellen mit deutscher, englischer, französischer und spanischer Bedienung.
+- Der Parteienkatalog baut Quellenlinks und Recherchewerkzeuge beim Öffnen der jeweiligen Karte auf.
 - Offline-Prüfung der Daten und Abgleich der Stimmen- und Sitzsummen.
 
 # Lab 0.1.32 · 17.11.2026

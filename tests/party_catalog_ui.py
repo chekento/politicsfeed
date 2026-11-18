@@ -27,6 +27,7 @@ try:
    assert cards.count()==120;assert page.evaluate('window.firstParty===document.querySelector(".party-entry")');assert cards.first.locator('.party-entry-details').evaluate('(el)=>el.open')
    while page.locator('.more-parties button').is_visible():page.locator('.more-parties button').click()
    assert cards.count()==189
+   assert cards.locator('.party-actions').count()==1
    search=page.locator('#party-search');search.fill('halkin kurtulus');search.press('Enter');assert cards.count()==1 and 'HALKIN KURTULUŞ PARTİSİ' in cards.inner_text()
    assert search.evaluate('(el)=>el===document.activeElement')
    page.screenshot(path=str(OUT/f'party-catalog-{width}-turkish.png'),animations='disabled')
