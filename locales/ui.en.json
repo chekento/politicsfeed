@@ -443,6 +443,8 @@
     "mapPanEnable": "Enable map panning",
     "mapPan": "Pan",
     "mapNavHelp": "Use plus and minus to zoom, then use the arrows to pan. Escape resets the view.",
-    "districtLoading": "Loading district map…"
+    "districtLoading": "Loading district map…",
+    "regionOfficialCode": "Area code {code}",
+    "regionDataDate": "Area directory · {date}"
   }
 }

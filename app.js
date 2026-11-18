@@ -160,7 +160,7 @@ function applyRegion(node){
 function regionPicker(feed,onChange,context,expanded=false){
   const api=window.PoliticsRegions,nodes=regionRegistry.nodes,current=api.byFeed(nodes,feed)||api.byId(nodes,"DE");
   const box=E("details","region-picker");box.dataset.regionContext=context;box.open=expanded;
-  box.append(E("summary","",L("regionChoose")+": "+(current?.name||"Deutschland")));
+  box.append(E("summary","",context==="hyperlocal"&&current?.level!=="country"?L("regionChoose"):L("regionChoose")+": "+(current?.name||"Deutschland")));
   const body=E("div","region-picker-body");box.append(body);
   if(!current){body.append(info(L("regionUnavailable")));return box}
   const path=api.chain(nodes,current.id),selected=level=>path.find(n=>n.level===level);
@@ -1123,13 +1123,19 @@ function hyperlocal(){
 }
 function verifiedRegionPanel(){
   const panel=E("section","panel verified-region-panel"),path=E("nav","region-breadcrumb");path.setAttribute("aria-label","Amtlich bestätigte Gebietskette");
-  panel.append(headline("Ausgewählte Region","Amtlich bestätigte Gebietsebene"));
+  const compact=state.view==="germany";
+  if(!compact)panel.append(headline("Ausgewählte Region","Amtlich bestätigte Gebietsebene"));
   const current=regionRegistry.nodes.find(n=>n.country===state.country&&n.feed_region===state.region);for(const node of window.PoliticsRegions.chain(regionRegistry.nodes,current?.id)){const b=B(node.name,()=>applyRegion(node),"pill"+(state.region===node.feed_region?" selected":""));path.append(b)}panel.append(path);
   const selected=regionRegistry.nodes.find(n=>n.feed_region===state.region)||regionRegistry.nodes[0];
   if(selected){
     const label={country:"Staat",state:"Bundesland",district:"Kreis",municipality:"Gemeinde"}[selected.level];
     const banner=E("div","region-banner"),metrics=E("div","stats region-metrics");
-    metrics.append(stat("Gebietskennung",selected.official_code||"DE",label));
+    if(compact){
+      const key={state:"regionState",district:"regionDistrict",municipality:"regionMunicipality"}[selected.level];
+      metrics.className="region-metrics compact-region-meta";
+      if(key)metrics.append(E("span","",L(key)));
+      metrics.append(E("span","",L("regionOfficialCode",{code:selected.official_code||"DE"})));
+    }else metrics.append(stat("Gebietskennung",selected.official_code||"DE",label));
     if(Number.isFinite(selected.population))metrics.append(stat("Einwohner",selected.population.toLocaleString(uiLocale()),"Amtlicher Gebietsstand"));
     if(Number.isFinite(selected.area_km2))metrics.append(stat("Fläche",selected.area_km2.toLocaleString(uiLocale())+" km²","Amtlicher Gebietsstand"));
     banner.append(E("h2","",selected.name),metrics);panel.append(banner);

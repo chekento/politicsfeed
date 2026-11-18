@@ -443,6 +443,8 @@
     "mapPanEnable": "Karte verschieben aktivieren",
     "mapPan": "Verschieben",
     "mapNavHelp": "Plus und Minus zoomen. Bei Vergrößerung verschieben die Pfeiltasten den Ausschnitt. Escape setzt die Ansicht zurück.",
-    "districtLoading": "Kreiskarte wird geladen …"
+    "districtLoading": "Kreiskarte wird geladen …",
+    "regionOfficialCode": "Gebietskennung {code}",
+    "regionDataDate": "Gebietsverzeichnis · {date}"
   }
 }

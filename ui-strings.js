@@ -443,7 +443,9 @@
     "mapPanEnable": "Karte verschieben aktivieren",
     "mapPan": "Verschieben",
     "mapNavHelp": "Plus und Minus zoomen. Bei Vergrößerung verschieben die Pfeiltasten den Ausschnitt. Escape setzt die Ansicht zurück.",
-    "districtLoading": "Kreiskarte wird geladen …"
+    "districtLoading": "Kreiskarte wird geladen …",
+    "regionOfficialCode": "Gebietskennung {code}",
+    "regionDataDate": "Gebietsverzeichnis · {date}"
   },
   "en": {
     "dashboard": "Dashboard",
@@ -886,7 +888,9 @@
     "mapPanEnable": "Enable map panning",
     "mapPan": "Pan",
     "mapNavHelp": "Use plus and minus to zoom, then use the arrows to pan. Escape resets the view.",
-    "districtLoading": "Loading district map…"
+    "districtLoading": "Loading district map…",
+    "regionOfficialCode": "Area code {code}",
+    "regionDataDate": "Area directory · {date}"
   },
   "fr": {
     "dashboard": "Tableau de bord",
@@ -1329,7 +1333,9 @@
     "mapPanEnable": "Activer le déplacement",
     "mapPan": "Déplacer",
     "mapNavHelp": "Utilisez plus et moins pour zoomer, puis les flèches pour déplacer la vue. Échap la réinitialise.",
-    "districtLoading": "Chargement de la carte…"
+    "districtLoading": "Chargement de la carte…",
+    "regionOfficialCode": "Code territorial {code}",
+    "regionDataDate": "Répertoire territorial · {date}"
   },
   "es": {
     "dashboard": "Panel",
@@ -1772,7 +1778,9 @@
     "mapPanEnable": "Activar desplazamiento",
     "mapPan": "Desplazar",
     "mapNavHelp": "Usa más y menos para hacer zoom y las flechas para desplazar la vista. Escape restablece la vista.",
-    "districtLoading": "Cargando el mapa de distritos…"
+    "districtLoading": "Cargando el mapa de distritos…",
+    "regionOfficialCode": "Código territorial {code}",
+    "regionDataDate": "Directorio territorial · {date}"
   }
 };
  for(const value of Object.values(strings))Object.freeze(value);

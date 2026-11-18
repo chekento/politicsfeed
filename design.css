@@ -277,3 +277,11 @@ input::placeholder,textarea::placeholder{color:#aac5d3;opacity:1}
   .district-map .geo-card-header { flex-direction:row; }
   .district-map .geo-controls { width:100%; }
 }
+
+[data-page=germany] .hyperlocal-picker { padding:0; margin:8px 0; border:0; background:none; box-shadow:none; }
+[data-page=germany] .verified-region-panel { padding:12px; }
+[data-page=germany] .region-breadcrumb { gap:4px; margin:0 0 6px; }
+[data-page=germany] .region-breadcrumb .pill { padding:4px 8px; min-height:32px; font-size:11px; }
+[data-page=germany] .region-banner { padding:8px 0 10px; margin:0; background:none; border:0; }
+[data-page=germany] .region-banner h2 { margin:0 0 4px; font-size:clamp(18px,2.5vw,26px); }
+.compact-region-meta { display:flex; flex-wrap:wrap; gap:3px 12px; align-items:baseline; font-size:12px; color:var(--muted); }

@@ -28,7 +28,10 @@
   view.querySelectorAll('.dash-card-icon').forEach((slot,i)=>slot.replaceChildren(icon(['news','governments','parties','elections'][i])));
   const titles={dashboard:L("dashboardLead"),news:L("newsLead"),world:L("worldLead"),chronicle:L("chronicleLead"),governments:L("governmentLead"),parties:L("partiesLead"),elections:L("electionsLead"),sources:L("sourcesLead"),settings:L("settingsLead"),germany:L("regionLead")};
   const hero=view.querySelector('.hero');if(hero){const lead=hero.querySelector('.lead');if(lead)lead.textContent=titles[state.view]||lead.textContent;
-   const status=E('span','page-status',news.last_success_at?'Snapshot · '+new Date(news.last_success_at).toLocaleDateString(uiLocale()):L("noData"));status.prepend(E('span','state-dot'));hero.append(status);
+   const regionDate=regionRegistry.provenance?.dataset_date;
+   const badge=state.view==='germany'&&regionDate?L("regionDataDate",{date:new Intl.DateTimeFormat(uiLocale(),{timeZone:"UTC"}).format(new Date(regionDate+"T00:00:00Z"))}):
+     news.last_success_at?'Snapshot · '+new Date(news.last_success_at).toLocaleDateString(uiLocale()):L("noData");
+   const status=E('span','page-status',badge);status.prepend(E('span','state-dot'));hero.append(status);
   }
   if(state.view==='news'){
    const list=view.querySelector('.articles'),side=E('aside','news-sidebar'),grid=E('div','newsroom-grid'),main=E('div','news-main');

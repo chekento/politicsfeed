@@ -443,6 +443,8 @@
     "mapPanEnable": "Activar desplazamiento",
     "mapPan": "Desplazar",
     "mapNavHelp": "Usa más y menos para hacer zoom y las flechas para desplazar la vista. Escape restablece la vista.",
-    "districtLoading": "Cargando el mapa de distritos…"
+    "districtLoading": "Cargando el mapa de distritos…",
+    "regionOfficialCode": "Código territorial {code}",
+    "regionDataDate": "Directorio territorial · {date}"
   }
 }
