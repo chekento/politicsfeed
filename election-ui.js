@@ -38,7 +38,7 @@
   controls.append(field(t("archiveSort"), sort));
   section.append(controls);
 
-  const facts = el("div", "stats");
+  const facts = el("div", "stats archive-metrics");
   facts.append(stat(voteLabel, formatCount.format(area.validVotes), t("archiveValid")),
     stat(t("archiveSeats"), formatCount.format(area.seats), t("archiveAllocated")));
   if (area.turnout !== null) facts.append(stat(t("archiveTurnout"), formatShare.format(area.turnout), t("archiveOfficial")));

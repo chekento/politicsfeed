@@ -28,6 +28,7 @@ try:
    assert page.locator('#archive-country-CA').evaluate('(el)=>el===document.activeElement')
    international=page.locator('.international-election')
    assert '19.641.663' in international.inner_text()
+   assert international.locator('.archive-metrics .num').evaluate_all('(values)=>values.every(e=>getComputedStyle(e).display==="block" && e.scrollWidth<=e.clientWidth)')
    assert international.locator('#archive-area option').count()==14
    international.locator('#archive-area').select_option('QC')
    assert '4.470.702' in international.inner_text()
