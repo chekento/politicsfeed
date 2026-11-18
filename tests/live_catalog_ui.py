@@ -1,0 +1,112 @@
+"""Updates data in the existing page and recovers the last good edition after a restart."""
+import copy
+import json
+import os
+from pathlib import Path
+import subprocess
+import time
+
+from playwright.sync_api import sync_playwright, expect
+
+ROOT=Path(__file__).resolve().parents[1]
+BASE="https://catalog.example.org/live-data/v1/"
+def read(name):
+    return json.loads((ROOT/name).read_text())
+
+def packages():
+    registry=read("data/parties.json")
+    coverage=read("data/party-coverage.json")
+    new_party=copy.deepcopy(next(row for row in registry["parties"] if row["country"]=="DE"))
+    new_party.update(id="pf:de:fixture-live-catalog",official_name="Testpartei Datenverbindung",short_name="TDV",
+        aliases=["TDV"],search_tags=[{"term":"TDV","match_mode":"exact_phrase","origin":"test_fixture"}])
+    registry["parties"].append(new_party)
+    coverage["candidate_party_entries"]+=1
+    next(row for row in coverage["country_rows"] if row["country"]=="DE")["candidate_records"]+=1
+    calendar=read("data/elections/calendar.json")
+    calendar["events"].append({**calendar["events"][0],"id":"fixture-election","area":"Testwahlgebiet A","day":"2027-02-01"})
+    gov=read("data/governments.json")
+    gov["entities"][0]["original_name"]="Testregierung Datenverbindung"
+    raw={"elections":{"calendar":calendar},"parties":{"registry":registry,"coverage":coverage},
+         "governments":{"registry":gov,"chronicle":read("data/government-events.json")}}
+    return {dataset:{"schema":1,"dataset":dataset,"published_at":"2026-11-18T11:00:00.000Z","payload":payload}
+            for dataset,payload in raw.items()}
+
+server=subprocess.Popen(["python3","-m","http.server","8785","--bind","127.0.0.1"],cwd=ROOT,
+                        stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
+try:
+    time.sleep(.8)
+    with sync_playwright() as p:
+        options={"executable_path":os.environ["CHROMIUM_PATH"]} if os.environ.get("CHROMIUM_PATH") else {}
+        browser=p.chromium.launch(**options)
+        data=packages()
+        errors=[]
+        calls=[]
+        offline=False
+        def endpoint(route):
+            dataset=route.request.url.rsplit("/",1)[-1].split(".")[0]
+            calls.append(dataset)
+            assert not ({"cookie","referer","authorization"} & route.request.headers.keys())
+            if offline:
+                route.abort()
+                return
+            route.fulfill(json=data[dataset],headers={"access-control-allow-origin":"*"})
+        page=browser.new_page(viewport={"width":390,"height":844})
+        page.on("pageerror",lambda error:errors.append(str(error)))
+        page.clock.set_fixed_time("2026-11-18T12:00:00Z")
+        page.route(BASE+"*.json",endpoint)
+        page.goto("http://127.0.0.1:8785/#settings",wait_until="networkidle")
+        assert not calls,"Unconnected app must never call the live server"
+        page.get_by_role("textbox",name="HTTPS-Ordner für Live-Daten").fill(BASE)
+        page.get_by_role("button",name="Verbinden",exact=True).click()
+        expect(page.locator("[data-live-catalog-status=parties]")).to_contain_text("Aktualisiert")
+        assert sorted(calls)==["elections","governments","parties"]
+        assert page.evaluate("partyRegistry.parties.length")==1463
+        assert page.evaluate("governmentRegistry.entities[0].original_name")=="Testregierung Datenverbindung"
+        page.locator("[data-destination=elections]").click()
+        expect(page.locator("[data-calendar-id=fixture-election]")).to_contain_text("Testwahlgebiet A")
+
+        data["elections"]["published_at"]="2026-11-18T11:15:00.000Z"
+        data["elections"]["payload"]["calendar"]["events"][-1]["area"]="Testwahlgebiet B"
+        data["parties"]["published_at"]="2026-11-18T11:15:00.000Z"
+        data["parties"]["payload"]["coverage"]["candidate_party_entries"]=0
+        page.get_by_role("button",name="Aktualisieren",exact=True).click()
+        expect(page.locator("[data-calendar-id=fixture-election]")).to_contain_text("Testwahlgebiet B")
+        assert page.evaluate("partyRegistry.parties.length")==1463
+
+        page.locator(".sidebar [data-view=settings]").click()
+        expect(page.locator("[data-live-catalog-status=parties]")).to_contain_text("Abruf fehlgeschlagen")
+        page.get_by_label("Automatisch bei geöffneter App prüfen",exact=False).check()
+        page.locator("[data-destination=elections]").click()
+        data["elections"]["published_at"]="2026-11-18T12:15:00.000Z"
+        data["elections"]["payload"]["calendar"]["events"][-1]["area"]="Testwahlgebiet C"
+        page.clock.set_fixed_time("2026-11-18T12:31:00Z")
+        page.evaluate("window.dispatchEvent(new Event('online'))")
+        expect(page.get_by_role("button",name="Neue Daten anzeigen")).to_be_visible()
+        expect(page.locator("[data-calendar-id=fixture-election]")).to_contain_text("Testwahlgebiet B")
+        page.get_by_role("button",name="Neue Daten anzeigen").click()
+        expect(page.locator("[data-calendar-id=fixture-election]")).to_contain_text("Testwahlgebiet C")
+
+        # Older data must not replace the already accepted publication.
+        data["elections"]["published_at"]="2026-11-18T11:00:00.000Z"
+        data["elections"]["payload"]["calendar"]["events"][-1]["area"]="Alte Revision"
+        page.get_by_role("button",name="Aktualisieren",exact=True).click()
+        expect(page.locator("[data-live-catalog-status=elections]")).to_contain_text("neueren Stand")
+        expect(page.locator("[data-calendar-id=fixture-election]")).to_contain_text("Testwahlgebiet C")
+        offline=True
+        page.reload(wait_until="networkidle")
+        expect(page.locator("[data-calendar-id=fixture-election]")).to_contain_text("Testwahlgebiet C")
+        assert page.evaluate("partyRegistry.parties.length")==1463
+        assert page.evaluate("governmentRegistry.entities[0].original_name")=="Testregierung Datenverbindung"
+
+        page.locator(".sidebar [data-view=settings]").click()
+        page.get_by_role("button",name="Verbindung trennen").click()
+        expect(page.get_by_role("button",name="Datenstand prüfen",exact=True)).to_be_disabled()
+        page.locator("[data-destination=elections]").click()
+        expect(page.locator("[data-calendar-id=fixture-election]")).to_have_count(0)
+        assert page.evaluate("partyRegistry.parties.length")==1462
+        assert not errors,errors
+        browser.close()
+    print("Live catalogs: no unapproved calls, updated all 3 datasets, isolated malformed data, auto refresh, rollback and offline restart passed")
+finally:
+    server.terminate()
+    server.wait(timeout=5)

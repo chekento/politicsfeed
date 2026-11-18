@@ -1,6 +1,6 @@
 # PoliticsFeed · detaillierter Entwicklungsstand 2026-11-18
 
-**Gewichtete Gesamt-Umsetzungsschätzung: 60,1 %**, berechnet aus **92 Teilzielen**. Testkanal: `0.1.34-lab`.
+**Gewichtete Gesamt-Umsetzungsschätzung: 60,3 %**, berechnet aus **92 Teilzielen**. Testkanal: `0.1.35-lab`.
 
 Gewichtete Umsetzungsschätzung der vereinbarten Gesamtvision, aus einzeln benannten Teilzielen. Keine Messung vollständiger Datenqualität oder Fehlerfreiheit. 100 % gilt nur für den ausdrücklich benannten Umfang. Unbewertete Abnahmen erhalten keine Fertigstellungsgutschrift, ohne eine schlechte visuelle Qualität zu behaupten.
 
@@ -13,7 +13,7 @@ Designabgleich: 34 von 50 Kriterien erreicht. Vorlagen für 9 von zehn Ansichten
 | Nachrichten und weltweite Quellen | 20 % | 64,3 % |
 | Interaktive Karten | 15 % | 62,5 % |
 | Deutschland bis zur Kommune | 12 % | 65,0 % |
-| Weltweites Wahlzentrum | 12 % | 49,0 % |
+| Weltweites Wahlzentrum | 12 % | 50,5 % |
 | Parteien und Regierungsverzeichnisse | 10 % | 34,1 % |
 | Responsive App und Bedienung | 8 % | 78,2 % |
 | Diagramme und Datenauswertung | 6 % | 90,0 % |
@@ -86,14 +86,14 @@ Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und A
 | Automatische Übernahme neuer amtlicher Gebietsausgaben | 0,0 % | Umsetzungsschätzung · 10 % | Aktuell manueller, prüfsummengesicherter Import einer datierten Ausgabe. | [scripts/import_germany_regions.py](../scripts/import_germany_regions.py) |
 | Entsprechende Gebietshierarchien anderer Staaten | 0,0 % | Umsetzungsschätzung · 5 % | Länderspezifische amtliche Modelle und Quellen ergänzen. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
 
-### Weltweites Wahlzentrum · 49,0 %
+### Weltweites Wahlzentrum · 50,5 %
 
 | Teilziel | Stand | Art / Untergewicht | Noch offen beziehungsweise Geltung | Beleg |
 | --- | ---: | --- | --- | --- |
 | Amtliches Bundestagswahlarchiv 2025 | 100,0 % | Abnahme des benannten Umfangs · 25 % | Bund, 16 Länder und 299 Wahlkreise importiert. | [data/elections/btw2025.json](../data/elections/btw2025.json) |
 | Erst-/Zweitstimme, Vergleich und Wahlbeteiligung | 100,0 % | Abnahme des benannten Umfangs · 15 % | Vorhandene Zahlen-/Nullwertdarstellung geprüft. | [tests/test_elections.cjs](../tests/test_elections.cjs) |
 | Internationaler Bestand amtlicher Wahlarchive | 20,0 % | Umsetzungsschätzung · 15 % | Amtliche Wahlausgaben für Deutschland, Kanada und Neuseeland. Für Kanada zusätzlich 13 Provinzen und Territorien. Weitere Länder und Wahlausgaben fehlen. | [docs/INTERNATIONALES-WAHLARCHIV.md](../docs/INTERNATIONALES-WAHLARCHIV.md) |
-| Automatisch gepflegter Wahlkalender | 40,0 % | Umsetzungsschätzung · 15 % | Bedienbarer Kalender mit elf amtlichen Terminen, Zeitzonen, Filtern und Karte. Regelmäßiger Import, Änderungsabgleich und globale Abdeckung offen. | [data/elections/calendar.json](../data/elections/calendar.json) |
+| Automatisch gepflegter Wahlkalender | 50,0 % | Umsetzungsschätzung · 15 % | Elf amtliche Termine. Unabhängige HTTPS-Datenpakete, Abruf und Offline-Stand vorhanden. Automatische Beschaffung und produktiver Datenserver fehlen. | [docs/LIVE-CATALOGS.md](../docs/LIVE-CATALOGS.md) |
 | Amtliche Live-Auszählung | 0,0 % | Umsetzungsschätzung · 15 % | Datenlieferung, Auszählungsstand, Korrekturen und Zeitstempel fehlen. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
 | Hochrechnungen | 0,0 % | Umsetzungsschätzung · 5 % | Belastbare Datenquelle und klare Status-/Methodenkennzeichnung fehlen. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
 | Reale Umfrage-Zeitreihen | 0,0 % | Umsetzungsschätzung · 5 % | RSS-Titelzählungen sind keine Wähleranteile. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
@@ -169,7 +169,7 @@ Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und A
 | Teilziel | Stand | Art / Untergewicht | Noch offen beziehungsweise Geltung | Beleg |
 | --- | ---: | --- | --- | --- |
 | Quellstand, Commits und Datei-Hash-Nachweis | 100,0 % | Abnahme des benannten Umfangs · 15 % | Der ausgelieferte Build erhält eine konkrete Quellenreferenz. | [scripts/release_manifest.py](../scripts/release_manifest.py) |
-| Neue lokal gebaute Test-APK | 100,0 % | Abnahme des benannten Umfangs · 20 % | PoliticsFeed Lab 0.1.34. Build und Signatur separat dokumentiert. | [android/build.gradle](../android/build.gradle) |
+| Neue lokal gebaute Test-APK | 100,0 % | Abnahme des benannten Umfangs · 20 % | PoliticsFeed Lab 0.1.35. Build und Signatur separat dokumentiert. | [android/build.gradle](../android/build.gradle) |
 | Dauerhaft gesicherte Lab-Testsignatur | 100,0 % | Abnahme des benannten Umfangs · 15 % | Nur Lab-Testkanal; keine Produktionssignatur. | [docs/LAB-BUILD.md](../docs/LAB-BUILD.md) |
 | Bisherige Alpha-/Preview-Signatur hier wiederhergestellt | 0,0 % | Abnahme des benannten Umfangs · 15 % | Alte Signaturdateien hier nicht verfügbar; Lab installiert parallel. | [docs/LAB-BUILD.md](../docs/LAB-BUILD.md) |
 | Dauerhafte Produktionssignatur | 0,0 % | Umsetzungsschätzung · 15 % | Noch einzurichten; Lab-Schlüssel nicht dafür verwenden. | [docs/RELEASE-GATES-2026-11-15.md](../docs/RELEASE-GATES-2026-11-15.md) |

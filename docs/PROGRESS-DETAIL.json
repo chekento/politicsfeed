@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "as_of": "2026-11-18",
-  "build": "0.1.34-lab",
+  "build": "0.1.35-lab",
   "method": "Gewichtete Umsetzungsschätzung der vereinbarten Gesamtvision, aus einzeln benannten Teilzielen. Keine Messung vollständiger Datenqualität oder Fehlerfreiheit. 100 % gilt nur für den ausdrücklich benannten Umfang. Unbewertete Abnahmen erhalten keine Fertigstellungsgutschrift, ohne eine schlechte visuelle Qualität zu behaupten.",
   "historical_baseline": {
     "estimate": 49.38,
@@ -310,10 +310,10 @@
         {
           "task": "Automatisch gepflegter Wahlkalender",
           "weight": 15,
-          "percent": 40,
+          "percent": 50,
           "basis": "Umsetzungsschätzung",
-          "next": "Bedienbarer Kalender mit elf amtlichen Terminen, Zeitzonen, Filtern und Karte. Regelmäßiger Import, Änderungsabgleich und globale Abdeckung offen.",
-          "evidence": "data/elections/calendar.json"
+          "next": "Elf amtliche Termine. Unabhängige HTTPS-Datenpakete, Abruf und Offline-Stand vorhanden. Automatische Beschaffung und produktiver Datenserver fehlen.",
+          "evidence": "docs/LIVE-CATALOGS.md"
         },
         {
           "task": "Amtliche Live-Auszählung",
@@ -716,7 +716,7 @@
           "weight": 20,
           "percent": 100,
           "basis": "Abnahme des benannten Umfangs",
-          "next": "PoliticsFeed Lab 0.1.34. Build und Signatur separat dokumentiert.",
+          "next": "PoliticsFeed Lab 0.1.35. Build und Signatur separat dokumentiert.",
           "evidence": "android/build.gradle"
         },
         {

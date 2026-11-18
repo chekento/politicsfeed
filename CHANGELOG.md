@@ -1,3 +1,9 @@
+# Lab 0.1.35 · 18.11.2026
+
+- Neue Wahltermine, Parteien und Regierungsdaten lassen sich über einen konfigurierbaren HTTPS-Ordner aktualisieren. Web und Android verwenden dieselben versionierten Datenpakete.
+- Pro Paket gibt es einen geprüften Offline-Stand und Schutz vor älteren oder ungültigen Ausgaben.
+- Der Exporter erstellt die drei statischen Pakete aus geprüften Quelldaten. [Verbindung, Datenformat und Betrieb](docs/LIVE-CATALOGS.md).
+
 # Lab 0.1.34 · 18.11.2026
 
 - Amtlicher Wahlkalender mit elf Terminen in fünf Ländern, Länder-/Typ-/Zeitfiltern und Wahlradar. Auswertung nach dem lokalen Wahldatum. Jede Zeile verweist auf die veröffentlichende Wahlbehörde.

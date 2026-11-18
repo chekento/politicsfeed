@@ -5,3 +5,11 @@
 .party-evidence-filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}.party-evidence-control{display:grid;gap:6px;min-width:0}.party-evidence-control select{width:100%;min-width:0;max-width:100%}.party-election-reference{color:var(--accent,#66ddcf);overflow-wrap:anywhere}.party-controls #party-country{max-width:100%;min-width:0}@media(max-width:600px){.party-evidence-filters{grid-template-columns:1fr}}
 
 .feed-subscription-option{display:flex;align-items:flex-start;gap:10px;margin:12px 0;overflow-wrap:anywhere}.feed-subscription-option input{flex:0 0 auto;width:20px;height:20px;margin:0}.feed-subscription-status{display:block;overflow-wrap:anywhere}
+
+.live-catalog-bar,.live-catalog-row { display:flex; flex-wrap:wrap; align-items:center; gap:8px 15px; }
+.live-catalog-bar { margin:0 0 12px; }
+.live-catalog-bar .btn { min-height:38px; font-size:.82rem; }
+.live-catalog-row { justify-content:space-between; padding:9px 0; border-top:1px solid var(--line,#2c566a); }
+.live-catalog-settings form input { flex:1; min-width:min(245px,100%); }
+.live-catalog-settings .switch { margin:8px 0; }
+.live-catalog-settings [data-check-live-catalog] { margin:0 0 9px 5px; }
