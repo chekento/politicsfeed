@@ -1,0 +1,954 @@
+{
+  "schema": 1,
+  "retrievedOn": "2026-11-18",
+  "elections": [
+    {
+      "country": "CA",
+      "date": "2025-04-28",
+      "vote": "candidate",
+      "sources": [
+        {
+          "authority": "Elections Canada",
+          "url": "https://www.elections.ca/res/rep/off/ovrGE45/62/table8E.html",
+          "sha256": "482466f692e3a2b159f2130f38c8f148d1ac46149c3b2220df10475b41427b49"
+        },
+        {
+          "authority": "Elections Canada",
+          "url": "https://www.elections.ca/res/rep/off/ovrGE45/62/table7E.html",
+          "sha256": "66de2c67a8ac3c2656ec0d2333d4f50b1be246458a30c27c9ccd22dd9ca4bb5b"
+        },
+        {
+          "authority": "Elections Canada",
+          "url": "https://www.elections.ca/res/rep/off/ovrGE45/62/table3E.html",
+          "sha256": "b433825db422107b40139dd4c2db5d18aa393fb3e552cb360295906ac27b6102"
+        }
+      ],
+      "areas": [
+        {
+          "code": "CA",
+          "name": "Canada",
+          "validVotes": 19641663,
+          "seats": 343,
+          "turnout": 0.69,
+          "rows": [
+            {
+              "name": "Animal Protection Party of Canada",
+              "votes": 1301,
+              "seats": 0
+            },
+            {
+              "name": "Bloc Québécois",
+              "votes": 1236349,
+              "seats": 22
+            },
+            {
+              "name": "Canadian Future Party",
+              "votes": 3123,
+              "seats": 0
+            },
+            {
+              "name": "Centrist Party of Canada",
+              "votes": 3314,
+              "seats": 0
+            },
+            {
+              "name": "Christian Heritage Party of Canada",
+              "votes": 10065,
+              "seats": 0
+            },
+            {
+              "name": "Communist Party of Canada",
+              "votes": 4685,
+              "seats": 0
+            },
+            {
+              "name": "Conservative Party of Canada",
+              "votes": 8113484,
+              "seats": 144
+            },
+            {
+              "name": "Green Party of Canada",
+              "votes": 238892,
+              "seats": 1
+            },
+            {
+              "name": "Liberal Party of Canada",
+              "votes": 8595488,
+              "seats": 169
+            },
+            {
+              "name": "Libertarian Party of Canada",
+              "votes": 5561,
+              "seats": 0
+            },
+            {
+              "name": "Marijuana Party",
+              "votes": 133,
+              "seats": 0
+            },
+            {
+              "name": "Marxist-Leninist Party of Canada",
+              "votes": 4996,
+              "seats": 0
+            },
+            {
+              "name": "New Democratic Party",
+              "votes": 1234673,
+              "seats": 7
+            },
+            {
+              "name": "Parti Rhinocéros Party",
+              "votes": 7063,
+              "seats": 0
+            },
+            {
+              "name": "People's Party of Canada",
+              "votes": 136977,
+              "seats": 0
+            },
+            {
+              "name": "United Party of Canada (UP)",
+              "votes": 6061,
+              "seats": 0
+            },
+            {
+              "name": "Independent",
+              "votes": 34289,
+              "seats": 0
+            },
+            {
+              "name": "No Affiliation",
+              "votes": 5209,
+              "seats": 0
+            }
+          ]
+        },
+        {
+          "code": "NL",
+          "name": "Newfoundland and Labrador",
+          "validVotes": 278007,
+          "seats": 7,
+          "turnout": 0.6579999999999999,
+          "rows": [
+            {
+              "name": "Animal Protection Party of Canada",
+              "votes": 170,
+              "seats": 0
+            },
+            {
+              "name": "Communist Party of Canada",
+              "votes": 98,
+              "seats": 0
+            },
+            {
+              "name": "Conservative Party of Canada",
+              "votes": 110259,
+              "seats": 3
+            },
+            {
+              "name": "Green Party of Canada",
+              "votes": 299,
+              "seats": 0
+            },
+            {
+              "name": "Liberal Party of Canada",
+              "votes": 150458,
+              "seats": 4
+            },
+            {
+              "name": "New Democratic Party",
+              "votes": 15319,
+              "seats": 0
+            },
+            {
+              "name": "Parti Rhinocéros Party",
+              "votes": 230,
+              "seats": 0
+            },
+            {
+              "name": "People's Party of Canada",
+              "votes": 537,
+              "seats": 0
+            },
+            {
+              "name": "Independent",
+              "votes": 637,
+              "seats": 0
+            }
+          ]
+        },
+        {
+          "code": "PE",
+          "name": "Prince Edward Island",
+          "validVotes": 97241,
+          "seats": 4,
+          "turnout": 0.787,
+          "rows": [
+            {
+              "name": "Conservative Party of Canada",
+              "votes": 35846,
+              "seats": 0
+            },
+            {
+              "name": "Green Party of Canada",
+              "votes": 2170,
+              "seats": 0
+            },
+            {
+              "name": "Liberal Party of Canada",
+              "votes": 56011,
+              "seats": 4
+            },
+            {
+              "name": "New Democratic Party",
+              "votes": 2367,
+              "seats": 0
+            },
+            {
+              "name": "People's Party of Canada",
+              "votes": 443,
+              "seats": 0
+            },
+            {
+              "name": "Independent",
+              "votes": 404,
+              "seats": 0
+            }
+          ]
+        },
+        {
+          "code": "NS",
+          "name": "Nova Scotia",
+          "validVotes": 578543,
+          "seats": 11,
+          "turnout": 0.723,
+          "rows": [
+            {
+              "name": "Canadian Future Party",
+              "votes": 169,
+              "seats": 0
+            },
+            {
+              "name": "Conservative Party of Canada",
+              "votes": 204051,
+              "seats": 1
+            },
+            {
+              "name": "Green Party of Canada",
+              "votes": 5448,
+              "seats": 0
+            },
+            {
+              "name": "Liberal Party of Canada",
+              "votes": 332354,
+              "seats": 10
+            },
+            {
+              "name": "Libertarian Party of Canada",
+              "votes": 320,
+              "seats": 0
+            },
+            {
+              "name": "Marxist-Leninist Party of Canada",
+              "votes": 85,
+              "seats": 0
+            },
+            {
+              "name": "New Democratic Party",
+              "votes": 29413,
+              "seats": 0
+            },
+            {
+              "name": "People's Party of Canada",
+              "votes": 5130,
+              "seats": 0
+            },
+            {
+              "name": "Independent",
+              "votes": 1573,
+              "seats": 0
+            }
+          ]
+        },
+        {
+          "code": "NB",
+          "name": "New Brunswick",
+          "validVotes": 467778,
+          "seats": 10,
+          "turnout": 0.731,
+          "rows": [
+            {
+              "name": "Canadian Future Party",
+              "votes": 345,
+              "seats": 0
+            },
+            {
+              "name": "Centrist Party of Canada",
+              "votes": 44,
+              "seats": 0
+            },
+            {
+              "name": "Communist Party of Canada",
+              "votes": 146,
+              "seats": 0
+            },
+            {
+              "name": "Conservative Party of Canada",
+              "votes": 190429,
+              "seats": 4
+            },
+            {
+              "name": "Green Party of Canada",
+              "votes": 7982,
+              "seats": 0
+            },
+            {
+              "name": "Liberal Party of Canada",
+              "votes": 250659,
+              "seats": 6
+            },
+            {
+              "name": "Libertarian Party of Canada",
+              "votes": 776,
+              "seats": 0
+            },
+            {
+              "name": "New Democratic Party",
+              "votes": 13626,
+              "seats": 0
+            },
+            {
+              "name": "People's Party of Canada",
+              "votes": 3771,
+              "seats": 0
+            }
+          ]
+        },
+        {
+          "code": "QC",
+          "name": "Quebec",
+          "validVotes": 4470702,
+          "seats": 78,
+          "turnout": 0.679,
+          "rows": [
+            {
+              "name": "Bloc Québécois",
+              "votes": 1236349,
+              "seats": 22
+            },
+            {
+              "name": "Centrist Party of Canada",
+              "votes": 60,
+              "seats": 0
+            },
+            {
+              "name": "Christian Heritage Party of Canada",
+              "votes": 181,
+              "seats": 0
+            },
+            {
+              "name": "Communist Party of Canada",
+              "votes": 572,
+              "seats": 0
+            },
+            {
+              "name": "Conservative Party of Canada",
+              "votes": 1040992,
+              "seats": 11
+            },
+            {
+              "name": "Green Party of Canada",
+              "votes": 40795,
+              "seats": 0
+            },
+            {
+              "name": "Liberal Party of Canada",
+              "votes": 1904206,
+              "seats": 44
+            },
+            {
+              "name": "Marxist-Leninist Party of Canada",
+              "votes": 2385,
+              "seats": 0
+            },
+            {
+              "name": "New Democratic Party",
+              "votes": 200900,
+              "seats": 1
+            },
+            {
+              "name": "Parti Rhinocéros Party",
+              "votes": 4998,
+              "seats": 0
+            },
+            {
+              "name": "People's Party of Canada",
+              "votes": 35082,
+              "seats": 0
+            },
+            {
+              "name": "Independent",
+              "votes": 3687,
+              "seats": 0
+            },
+            {
+              "name": "No Affiliation",
+              "votes": 495,
+              "seats": 0
+            }
+          ]
+        },
+        {
+          "code": "ON",
+          "name": "Ontario",
+          "validVotes": 7588695,
+          "seats": 122,
+          "turnout": 0.691,
+          "rows": [
+            {
+              "name": "Animal Protection Party of Canada",
+              "votes": 723,
+              "seats": 0
+            },
+            {
+              "name": "Canadian Future Party",
+              "votes": 872,
+              "seats": 0
+            },
+            {
+              "name": "Centrist Party of Canada",
+              "votes": 3103,
+              "seats": 0
+            },
+            {
+              "name": "Christian Heritage Party of Canada",
+              "votes": 5193,
+              "seats": 0
+            },
+            {
+              "name": "Communist Party of Canada",
+              "votes": 1707,
+              "seats": 0
+            },
+            {
+              "name": "Conservative Party of Canada",
+              "votes": 3324929,
+              "seats": 52
+            },
+            {
+              "name": "Green Party of Canada",
+              "votes": 85907,
+              "seats": 0
+            },
+            {
+              "name": "Liberal Party of Canada",
+              "votes": 3730652,
+              "seats": 70
+            },
+            {
+              "name": "Libertarian Party of Canada",
+              "votes": 2484,
+              "seats": 0
+            },
+            {
+              "name": "Marijuana Party",
+              "votes": 133,
+              "seats": 0
+            },
+            {
+              "name": "Marxist-Leninist Party of Canada",
+              "votes": 1898,
+              "seats": 0
+            },
+            {
+              "name": "New Democratic Party",
+              "votes": 367819,
+              "seats": 0
+            },
+            {
+              "name": "Parti Rhinocéros Party",
+              "votes": 839,
+              "seats": 0
+            },
+            {
+              "name": "People's Party of Canada",
+              "votes": 51580,
+              "seats": 0
+            },
+            {
+              "name": "United Party of Canada (UP)",
+              "votes": 2498,
+              "seats": 0
+            },
+            {
+              "name": "Independent",
+              "votes": 7740,
+              "seats": 0
+            },
+            {
+              "name": "No Affiliation",
+              "votes": 618,
+              "seats": 0
+            }
+          ]
+        },
+        {
+          "code": "MB",
+          "name": "Manitoba",
+          "validVotes": 641037,
+          "seats": 14,
+          "turnout": 0.672,
+          "rows": [
+            {
+              "name": "Animal Protection Party of Canada",
+              "votes": 213,
+              "seats": 0
+            },
+            {
+              "name": "Communist Party of Canada",
+              "votes": 428,
+              "seats": 0
+            },
+            {
+              "name": "Conservative Party of Canada",
+              "votes": 297510,
+              "seats": 7
+            },
+            {
+              "name": "Green Party of Canada",
+              "votes": 4579,
+              "seats": 0
+            },
+            {
+              "name": "Liberal Party of Canada",
+              "votes": 261113,
+              "seats": 6
+            },
+            {
+              "name": "New Democratic Party",
+              "votes": 70685,
+              "seats": 1
+            },
+            {
+              "name": "People's Party of Canada",
+              "votes": 6008,
+              "seats": 0
+            },
+            {
+              "name": "United Party of Canada (UP)",
+              "votes": 404,
+              "seats": 0
+            },
+            {
+              "name": "Independent",
+              "votes": 97,
+              "seats": 0
+            }
+          ]
+        },
+        {
+          "code": "SK",
+          "name": "Saskatchewan",
+          "validVotes": 561519,
+          "seats": 14,
+          "turnout": 0.679,
+          "rows": [
+            {
+              "name": "Canadian Future Party",
+              "votes": 568,
+              "seats": 0
+            },
+            {
+              "name": "Conservative Party of Canada",
+              "votes": 362495,
+              "seats": 13
+            },
+            {
+              "name": "Green Party of Canada",
+              "votes": 2869,
+              "seats": 0
+            },
+            {
+              "name": "Liberal Party of Canada",
+              "votes": 149397,
+              "seats": 1
+            },
+            {
+              "name": "Libertarian Party of Canada",
+              "votes": 226,
+              "seats": 0
+            },
+            {
+              "name": "New Democratic Party",
+              "votes": 42378,
+              "seats": 0
+            },
+            {
+              "name": "People's Party of Canada",
+              "votes": 3003,
+              "seats": 0
+            },
+            {
+              "name": "Independent",
+              "votes": 583,
+              "seats": 0
+            }
+          ]
+        },
+        {
+          "code": "AB",
+          "name": "Alberta",
+          "validVotes": 2267230,
+          "seats": 37,
+          "turnout": 0.696,
+          "rows": [
+            {
+              "name": "Canadian Future Party",
+              "votes": 1079,
+              "seats": 0
+            },
+            {
+              "name": "Centrist Party of Canada",
+              "votes": 107,
+              "seats": 0
+            },
+            {
+              "name": "Christian Heritage Party of Canada",
+              "votes": 3604,
+              "seats": 0
+            },
+            {
+              "name": "Communist Party of Canada",
+              "votes": 865,
+              "seats": 0
+            },
+            {
+              "name": "Conservative Party of Canada",
+              "votes": 1442094,
+              "seats": 34
+            },
+            {
+              "name": "Green Party of Canada",
+              "votes": 8944,
+              "seats": 0
+            },
+            {
+              "name": "Liberal Party of Canada",
+              "votes": 631929,
+              "seats": 2
+            },
+            {
+              "name": "Libertarian Party of Canada",
+              "votes": 623,
+              "seats": 0
+            },
+            {
+              "name": "Marxist-Leninist Party of Canada",
+              "votes": 511,
+              "seats": 0
+            },
+            {
+              "name": "New Democratic Party",
+              "votes": 142198,
+              "seats": 1
+            },
+            {
+              "name": "Parti Rhinocéros Party",
+              "votes": 616,
+              "seats": 0
+            },
+            {
+              "name": "People's Party of Canada",
+              "votes": 19704,
+              "seats": 0
+            },
+            {
+              "name": "United Party of Canada (UP)",
+              "votes": 3030,
+              "seats": 0
+            },
+            {
+              "name": "Independent",
+              "votes": 7830,
+              "seats": 0
+            },
+            {
+              "name": "No Affiliation",
+              "votes": 4096,
+              "seats": 0
+            }
+          ]
+        },
+        {
+          "code": "BC",
+          "name": "British Columbia",
+          "validVotes": 2644069,
+          "seats": 43,
+          "turnout": 0.6920000000000001,
+          "rows": [
+            {
+              "name": "Animal Protection Party of Canada",
+              "votes": 195,
+              "seats": 0
+            },
+            {
+              "name": "Canadian Future Party",
+              "votes": 90,
+              "seats": 0
+            },
+            {
+              "name": "Christian Heritage Party of Canada",
+              "votes": 1087,
+              "seats": 0
+            },
+            {
+              "name": "Communist Party of Canada",
+              "votes": 869,
+              "seats": 0
+            },
+            {
+              "name": "Conservative Party of Canada",
+              "votes": 1088655,
+              "seats": 19
+            },
+            {
+              "name": "Green Party of Canada",
+              "votes": 79255,
+              "seats": 1
+            },
+            {
+              "name": "Liberal Party of Canada",
+              "votes": 1105033,
+              "seats": 20
+            },
+            {
+              "name": "Libertarian Party of Canada",
+              "votes": 1132,
+              "seats": 0
+            },
+            {
+              "name": "Marxist-Leninist Party of Canada",
+              "votes": 117,
+              "seats": 0
+            },
+            {
+              "name": "New Democratic Party",
+              "votes": 343670,
+              "seats": 3
+            },
+            {
+              "name": "Parti Rhinocéros Party",
+              "votes": 380,
+              "seats": 0
+            },
+            {
+              "name": "People's Party of Canada",
+              "votes": 11719,
+              "seats": 0
+            },
+            {
+              "name": "United Party of Canada (UP)",
+              "votes": 129,
+              "seats": 0
+            },
+            {
+              "name": "Independent",
+              "votes": 11738,
+              "seats": 0
+            }
+          ]
+        },
+        {
+          "code": "YT",
+          "name": "Yukon",
+          "validVotes": 22636,
+          "seats": 1,
+          "turnout": 0.725,
+          "rows": [
+            {
+              "name": "Conservative Party of Canada",
+              "votes": 8719,
+              "seats": 0
+            },
+            {
+              "name": "Green Party of Canada",
+              "votes": 474,
+              "seats": 0
+            },
+            {
+              "name": "Liberal Party of Canada",
+              "votes": 12009,
+              "seats": 1
+            },
+            {
+              "name": "New Democratic Party",
+              "votes": 1434,
+              "seats": 0
+            }
+          ]
+        },
+        {
+          "code": "NT",
+          "name": "Northwest Territories",
+          "validVotes": 16549,
+          "seats": 1,
+          "turnout": 0.5489999999999999,
+          "rows": [
+            {
+              "name": "Conservative Party of Canada",
+              "votes": 5513,
+              "seats": 0
+            },
+            {
+              "name": "Green Party of Canada",
+              "votes": 170,
+              "seats": 0
+            },
+            {
+              "name": "Liberal Party of Canada",
+              "votes": 8855,
+              "seats": 1
+            },
+            {
+              "name": "New Democratic Party",
+              "votes": 2011,
+              "seats": 0
+            }
+          ]
+        },
+        {
+          "code": "NU",
+          "name": "Nunavut",
+          "validVotes": 7657,
+          "seats": 1,
+          "turnout": 0.354,
+          "rows": [
+            {
+              "name": "Conservative Party of Canada",
+              "votes": 1992,
+              "seats": 0
+            },
+            {
+              "name": "Liberal Party of Canada",
+              "votes": 2812,
+              "seats": 0
+            },
+            {
+              "name": "New Democratic Party",
+              "votes": 2853,
+              "seats": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "country": "NZ",
+      "date": "2023-10-14",
+      "vote": "party",
+      "sources": [
+        {
+          "authority": "Electoral Commission New Zealand",
+          "url": "https://www.electionresults.govt.nz/electionresults_2023/index.html",
+          "sha256": "9da959398ab666a4f511db76026e4a7261a376c836420e55eb27628901b5546e"
+        }
+      ],
+      "areas": [
+        {
+          "code": "NZ",
+          "name": "New Zealand",
+          "validVotes": 2851211,
+          "seats": 122,
+          "turnout": null,
+          "rows": [
+            {
+              "name": "National Party",
+              "votes": 1085851,
+              "seats": 48
+            },
+            {
+              "name": "Labour Party",
+              "votes": 767540,
+              "seats": 34
+            },
+            {
+              "name": "Green Party",
+              "votes": 330907,
+              "seats": 15
+            },
+            {
+              "name": "ACT New Zealand",
+              "votes": 246473,
+              "seats": 11
+            },
+            {
+              "name": "New Zealand First Party",
+              "votes": 173553,
+              "seats": 8
+            },
+            {
+              "name": "Te Pāti Māori",
+              "votes": 87844,
+              "seats": 6
+            },
+            {
+              "name": "The Opportunities Party (TOP)",
+              "votes": 63344,
+              "seats": 0
+            },
+            {
+              "name": "New Zealand Loyal",
+              "votes": 34478,
+              "seats": 0
+            },
+            {
+              "name": "NewZeal",
+              "votes": 16126,
+              "seats": 0
+            },
+            {
+              "name": "Aotearoa Legalise Cannabis Party",
+              "votes": 13025,
+              "seats": 0
+            },
+            {
+              "name": "Freedoms NZ",
+              "votes": 9586,
+              "seats": 0
+            },
+            {
+              "name": "DemocracyNZ",
+              "votes": 6786,
+              "seats": 0
+            },
+            {
+              "name": "Animal Justice Party",
+              "votes": 5018,
+              "seats": 0
+            },
+            {
+              "name": "New Conservatives",
+              "votes": 4532,
+              "seats": 0
+            },
+            {
+              "name": "Women’s Rights Party",
+              "votes": 2513,
+              "seats": 0
+            },
+            {
+              "name": "Leighton Baker Party",
+              "votes": 2105,
+              "seats": 0
+            },
+            {
+              "name": "New Nation Party",
+              "votes": 1530,
+              "seats": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

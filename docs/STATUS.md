@@ -1,3 +1,7 @@
+# Entwicklung 18.11.2026 · Lab 0.1.33
+
+Das Wahlzentrum enthält amtliche Ergebnisse für Deutschland, Kanada und Neuseeland. Kanada umfasst zusätzlich 13 Provinzen und Territorien. Der gewichtete Umsetzungsstand liegt bei 58,6 %. [Wahldaten und Quellen](INTERNATIONALES-WAHLARCHIV.md) · [Alle 92 Teilziele](PROGRESS-DETAIL.md).
+
 # Entwicklung 17.11.2026 · Lab 0.1.32
 
 265 zusätzliche Quellennamen aus 39 bisher leeren Ländern: **1.462 Einträge in 115/195 Ländern** (59,0 % mit mindestens einem Namen). Datierte IPU-Wahlübersichten, klarere Statushinweise in DE/EN/FR/ES und Ausschluss generischer Repräsentationskategorien. [Aufnahme und Quellen](PARTY-INTAKE-2026-11-17b.md). Gesamtvision: **58,2 %** nach derselben 92-Teilziele-Rubrik. Vollständige Parteien-Rechtsstatusprüfungen, weltweite Live-Feeds und Google-Übersetzung bleiben offen. Nachrichten und Regierungsdaten in diesem Lauf nicht neu abgerufen oder erweitert. 57 Kernprüfungen, vier gezielte Browser-Suiten und 24 Java-Tests bestanden. [Auslieferungsnachweis](releases/v0.1.32-lab.md). Endgerätetest bleibt offen.

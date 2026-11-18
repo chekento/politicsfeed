@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "as_of": "2026-11-17",
-  "build": "0.1.32-lab",
+  "as_of": "2026-11-18",
+  "build": "0.1.33-lab",
   "method": "Gewichtete Umsetzungsschätzung der vereinbarten Gesamtvision, aus einzeln benannten Teilzielen. Keine Messung vollständiger Datenqualität oder Fehlerfreiheit. 100 % gilt nur für den ausdrücklich benannten Umfang. Unbewertete Abnahmen erhalten keine Fertigstellungsgutschrift, ohne eine schlechte visuelle Qualität zu behaupten.",
   "historical_baseline": {
     "estimate": 49.38,
@@ -28,7 +28,7 @@
     "germany_districts": 401,
     "germany_municipalities": 10747,
     "germany_directory_edition": "2026-01-31",
-    "ui_keys": 378,
+    "ui_keys": 400,
     "ui_languages": [
       "de",
       "en",
@@ -298,10 +298,10 @@
         {
           "task": "Internationaler Bestand amtlicher Wahlarchive",
           "weight": 15,
-          "percent": 0,
+          "percent": 20,
           "basis": "Umsetzungsschätzung",
-          "next": "Weitere Staaten und ihre Ergebnisverträge importieren.",
-          "evidence": "docs/ROADMAP.md"
+          "next": "Amtliche Wahlausgaben für Deutschland, Kanada und Neuseeland. Für Kanada zusätzlich 13 Provinzen und Territorien. Weitere Länder und Wahlausgaben fehlen.",
+          "evidence": "docs/INTERNATIONALES-WAHLARCHIV.md"
         },
         {
           "task": "Automatisch gepflegter Wahlkalender",

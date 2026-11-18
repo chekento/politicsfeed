@@ -1,3 +1,9 @@
+# Lab 0.1.33 · 18.11.2026
+
+- Amtliche Wahlergebnisse für Kanada 2025 und Neuseeland 2023. Kanada enthält Ergebnisse für 13 Provinzen und Territorien.
+- Stimmen, Sitze und Quellen mit deutscher, englischer, französischer und spanischer Bedienung.
+- Offline-Prüfung der Daten und Abgleich der Stimmen- und Sitzsummen.
+
 # Lab 0.1.32 · 17.11.2026
 
 - 265 neue datierte Quellennamen aus 39 zuvor leeren Ländern; jetzt 1.462 Namen in 115/195 Ländern. IPU-Wahlbezüge, Quellenumfang und Prüfdatum bleiben sichtbar; kein heutiger Rechtsstatus aus historischen Listen abgeleitet.

@@ -30,6 +30,8 @@ REQUIRED = (
     "elections.js",
     "election-ui.js",
     "data/elections/btw2025.json",
+    "data/elections/international.json",
+    "election-archive.js",
     "data/news.json",
     "data/governments.json",
     "data/government-events.json",

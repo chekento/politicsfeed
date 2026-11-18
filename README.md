@@ -1,3 +1,5 @@
+> **Lab 0.1.33 · 18.11.2026.** Amtliche Wahlarchive für Deutschland, Kanada und Neuseeland. Kanada bis zu den 13 Provinzen und Territorien. [Wahldaten und Quellen](docs/INTERNATIONALES-WAHLARCHIV.md) · [Fortschritt](docs/PROGRESS-DETAIL.md).
+
 > **Entwicklung 17.11.2026 · PoliticsFeed Lab 0.1.32:** 265 zusätzliche datierte Quellennamen aus 39 zuvor leeren Ländern. Insgesamt 1.462 Namen in 115/195 Ländern. [Aufnahme und Grenzen](docs/PARTY-INTAKE-2026-11-17b.md) · [92 Teilziele: 58,2 %](docs/PROGRESS-DETAIL.md). Kein heutiger Rechtsstatus aus Wahlarchiven abgeleitet. [APK-/Prüfnachweis](docs/releases/v0.1.32-lab.md).
 
 > **Entwicklung 17.11.2026 · PoliticsFeed Lab 0.1.31:** Eigene RSS-Abos mit Aktualisierung bei sichtbarer App und optionalem Titelcache. [Bedienung](docs/OWN-FEEDS.md) · [Gesamtvision: 57,7 %](docs/PROGRESS-DETAIL.md). 74 lokale Prüfschritte und 24 Java-Tests bestanden. [APK-Nachweis](docs/releases/v0.1.31-lab.md). Physische Samsung-Abnahme offen.

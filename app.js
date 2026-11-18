@@ -28,6 +28,7 @@ let regionRegistry={nodes:[],issues:[]};
 let governmentRegistry={entities:[],loaded:false,issues:[]};
 let governmentEvents={events:[],loaded:false,issues:[]};
 let electionRegistry={data:null,valid:false,issues:[]};
+let internationalElections=new Map();
 const electionSelection={country:"ALL",state:"DE",constituency:"",search:"",vote:"second",compare:true,metric:"leader"};
 const state={autoNewsRefresh:false,view:"dashboard",country:"ALL",region:"DE",land:"",locationCity:"",locationMethod:"none",userSources:[],locale:"de",search:"",newsParty:"",sourceType:"all",disabledSources:new Set(),watch:[],countryWatch:[],persist:false,worldSearch:"",partySearch:"",partyCountry:"ALL",partyFocus:null,priorityMode:"latest",
  priorityTopics:[],priorityKeywords:[],priorityCountry:"ALL",
@@ -714,11 +715,11 @@ function dashboard(){
   const rows=[["Nachrichtenquellen",catalog.sources.filter(s=>s.enabled).length,"Aktiv konfigurierte Feeds","news"],
     ["Regierungsquellen",governmentRegistry.entities.length,"Belegte Institutionen","governments"],
     [L("parties"),partyRegistry.parties.length,"Quellenbelegte Namenskandidaten","parties"],
-    ["Wahlarchiv",electionRegistry.valid?1:0,electionRegistry.valid?"Amtliche Wahl · 316 Gebiete":"Kein Ergebnisimport geladen","elections"]];
+    ["Wahlarchiv",Number(electionRegistry.valid)+internationalElections.size,L("archiveDashboard"),"elections"]];
   for(const [label,value,detail,dest] of rows){const c=B("",()=>changeView(dest),"dash-card");c.setAttribute("aria-label",label+" öffnen");
     c.title=label+" · "+detail;
     const shortLabel={news:"Newsquellen",governments:"Reg.-Quellen",parties:L("parties"),elections:"Wahlarchiv"}[dest];
-    const shortDetail={news:"Aktivierte RSS-Feeds",governments:"Belegte Institutionen",parties:"Erfasste Namen",elections:electionRegistry.valid?"316 Gebiete · BTW 2025":"Kein Import"}[dest];
+    const shortDetail={news:"Aktivierte RSS-Feeds",governments:"Belegte Institutionen",parties:"Erfasste Namen",elections:L("archiveDashboard")}[dest];
     append(c,E("span","dash-card-icon",{news:"▤",governments:"♜",parties:"♧",elections:"☑"}[dest]),E("span","dash-card-label",shortLabel),E("strong","dash-card-value",value.toLocaleString(uiLocale())),E("span","dash-card-detail",shortDetail));cards.append(c)}
   view.append(cards);
   const grid=E("div","overview-grid"),map=E("section","panel overview-map"),host=E("div","geo-host");
@@ -1023,7 +1024,7 @@ function elections(){
   const tabs=E("div","pill-row election-tabs");tabs.setAttribute("role","group");tabs.setAttribute("aria-label","Bereich des Wahlzentrums");
   for(const [id,label] of [["results","Amtliche Ergebnisse"],["news","Wahl-Nachrichten"]]){const selected=(state.electionTab||"results")===id,b=B(label,()=>{state.electionTab=id;render()},"pill"+(selected?" selected":""));b.setAttribute("aria-pressed",String(selected));tabs.append(b)}view.append(tabs);
   if(state.electionTab!=="news"){
-    view.append(window.PoliticsElectionUI.render(electionRegistry.data,electionSelection,{countries:[...ISO].sort((a,b)=>countryName(a).localeCompare(countryName(b),uiLocale())),countryName},patch=>{Object.assign(electionSelection,patch);render()}));return;
+    view.append(window.PoliticsElectionUI.render(electionRegistry.data,electionSelection,{countries:[...ISO].sort((a,b)=>countryName(a).localeCompare(countryName(b),uiLocale())),countryName,archive:internationalElections,t:L,locale:uiLocale()},patch=>{Object.assign(electionSelection,patch);render()}));return;
   }
   view.append(E("div","warning","NOCH KEINE AMTLICHEN LIVE-WAHLERGEBNISSE. Die Zahlen in den folgenden Grafiken zählen ausschließlich RSS-Titel mit Wahl-Stichwörtern. Keine Wähleranteile, keine Prognose, keine Hochrechnung."));
   view.append(filters(),countryBrief());
@@ -1034,7 +1035,7 @@ function elections(){
   const orderedHits=rankedNews(hits);
   const list=E("div","articles");if(!hits.length)list.append(E("div","empty","Keine aktuell erfassten Wahl-Schlagworttreffer für diesen Filter. Das bedeutet NICHT, dass im ausgewählten Land keine Wahlen oder Wahlkampfthemen stattfinden."));else for(const row of orderedHits.slice(0,20))list.append(articleItem(row.article,row));view.append(list);
   view.append(sectionCards([
-    {title:"Offizielle Ergebnisdaten",desc:"Bundestagswahl 2025: Bund, 16 Länder und 299 Wahlkreise im Reiter Amtliche Ergebnisse. Weitere Länder folgen.",tag:"1 WAHL IMPORTIERT",url:state.country==="DE"?OFFICIAL[0].url:"https://www.idea.int/data-tools"},
+    {title:"Offizielle Ergebnisdaten",desc:"Amtliche Ergebnisse für Deutschland, Kanada und Neuseeland.",tag:"WAHLARCHIV",url:state.country==="DE"?OFFICIAL[0].url:"https://www.idea.int/data-tools"},
     {title:"Wahlkalender",desc:"Wahltermine, Wahlarten und Verweise auf nationale Wahlbehörden. Noch kein automatisierter Kalender.",tag:"AUSBAU"},
     {title:"Wahlkampf & Debatten",desc:"Parteiprogramme, Wahlkampfveranstaltungen und Finanzierungsberichte aus belegbaren Primärquellen.",tag:"AUSBAU"}
   ]));
@@ -1796,6 +1797,7 @@ async function boot(){
   window.addEventListener("online",()=>window.PoliticsFeedSubscriptions.tick());
   window.setInterval(()=>window.PoliticsFeedSubscriptions.tick(),60*1000);
   window.PoliticsFeedSubscriptions.tick();
+  try{const response=await fetch("data/elections/international.json");if(response.ok)internationalElections=window.PoliticsElectionArchive.load(await response.json())}catch(error){console.warn("International election archives unavailable",error)}
   const hash=location.hash.replace("#","");
   if(["dashboard","news","world","germany","elections","parties","governments","chronicle","sources","settings"].includes(hash))state.view=hash;
   changeView(state.view);
