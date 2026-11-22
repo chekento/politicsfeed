@@ -30,6 +30,7 @@
   const hero=view.querySelector('.hero');if(hero){const lead=hero.querySelector('.lead');if(lead)lead.textContent=titles[state.view]||lead.textContent;
    const regionDate=regionRegistry.provenance?.dataset_date;
    const badge=state.view==='germany'&&regionDate?L("regionDataDate",{date:new Intl.DateTimeFormat(uiLocale(),{timeZone:"UTC"}).format(new Date(regionDate+"T00:00:00Z"))}):
+     state.view==='parties'&&partyRegistry.generated_on?L("parlCatalogDate",{date:new Intl.DateTimeFormat(uiLocale(),{timeZone:"UTC"}).format(new Date(partyRegistry.generated_on+"T00:00:00Z"))}):
      news.last_success_at?'Snapshot · '+new Date(news.last_success_at).toLocaleDateString(uiLocale()):L("noData");
    const status=E('span','page-status',badge);status.prepend(E('span','state-dot'));hero.append(status);
   }
@@ -51,7 +52,8 @@
   }
   if(state.view==='elections'&&state.electionTab!=='news'){
    const status=hero?.querySelector('.page-status');
-   if(status)status.textContent=state.electionTab==='results'
+   if(status && state.electionTab==='parliaments')status.textContent='IPU · Parline';
+   else if(status)status.textContent=state.electionTab==='results'
      ?electionRegistry.valid?'Wahlarchiv · Amtliche Endergebnisse':'Wahlarchiv · Daten nicht verfügbar'
      :'Wahlkalender · Amtliche Termine';
   }

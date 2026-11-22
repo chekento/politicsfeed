@@ -445,6 +445,27 @@
     "mapNavHelp": "Utilisez plus et moins pour zoomer, puis les flèches pour déplacer la vue. Échap la réinitialise.",
     "districtLoading": "Chargement de la carte…",
     "regionOfficialCode": "Code territorial {code}",
-    "regionDataDate": "Répertoire territorial · {date}"
+    "regionDataDate": "Répertoire territorial · {date}",
+    "parlTab": "Élections législatives",
+    "parlTitle": "Élections législatives dans le monde",
+    "parlCoverage": "Rapports pour {count} pays sur {total}, dont {seats} avec des chiffres sur les sièges. Données du {date}.",
+    "parlChoose": "Choisir ou changer de pays",
+    "parlFind": "Rechercher un nom ou un code pays",
+    "parlMatches": "Pays trouvés : {count}",
+    "parlScope": "Les chiffres concernent le dernier scrutin recensé pour la chambre basse ou unique. La composition actuelle peut avoir changé depuis.",
+    "parlProvisional": "La source qualifie les résultats de provisoires ou de non officiels.",
+    "parlTable": "Sièges selon le rapport électoral",
+    "parlUnknown": "Non renseigné",
+    "parlNoSeats": "Ce rapport ne fournit pas de répartition des sièges par groupe.",
+    "parlNoReport": "Cette édition ne contient aucun rapport électoral pour ce pays.",
+    "parlNoReportShort": "Aucun rapport",
+    "parlUnavailable": "Les données électorales sont actuellement indisponibles.",
+    "parlMore": "Afficher plus de pays",
+    "parlSource": "Ouvrir le rapport sur Parline (UIP)",
+    "parlPartyLink": "Voir les partis de ce pays",
+    "parlCountryLink": "Voir les élections législatives · {country}",
+    "parlCatalogDate": "Catalogue des partis du {date}",
+    "parlMethod": "À propos de ces chiffres",
+    "electionCenterTitle": "Centre électoral"
   }
 }

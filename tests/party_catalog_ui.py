@@ -16,8 +16,8 @@ try:
   for width in [360,390,834,1440]:
    page=browser.new_page(viewport={'width':width,'height':900});errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
    page.goto('http://127.0.0.1:8790',wait_until='networkidle');page.locator('.dash-card').first.wait_for();page.evaluate("changeView('parties')")
-   assert page.evaluate('partyRegistry.parties.length')==1462
-   assert page.evaluate('partyCoverage.countries_with_candidate_entries')==115
+   assert page.evaluate('partyRegistry.parties.length')==1672
+   assert page.evaluate('partyCoverage.countries_with_candidate_entries')==149
    cards=page.locator('.party-entry');assert cards.count()==60
    country=page.locator('#party-country');assert country.locator('option').count()==196
    assert '189' in country.locator('option[value=TR]').inner_text()
@@ -57,7 +57,7 @@ try:
     assert cards.count()==24
     assert page.evaluate('document.documentElement.scrollWidth<=innerWidth'),f'overflow at {width}/{locale}'
    assert not errors,errors
-   report.append({'width':width,'passed':True,'catalog_names':1462,'countries':115,'cases':['paging continuity','Turkish/Bengali search','source/review filters','dated election provenance','IPU scope','four locales','no overflow']});page.close()
+   report.append({'width':width,'passed':True,'catalog_names':1672,'countries':149,'cases':['paging continuity','Turkish/Bengali search','source/review filters','dated election provenance','IPU scope','four locales','no overflow']});page.close()
   browser.close()
  (OUT/'party-catalog-report.json').write_text(json.dumps(report,indent=2)+'\n');print(json.dumps(report))
 finally:

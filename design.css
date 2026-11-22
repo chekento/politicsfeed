@@ -285,3 +285,33 @@ input::placeholder,textarea::placeholder{color:#aac5d3;opacity:1}
 [data-page=germany] .region-banner { padding:8px 0 10px; margin:0; background:none; border:0; }
 [data-page=germany] .region-banner h2 { margin:0 0 4px; font-size:clamp(18px,2.5vw,26px); }
 .compact-region-meta { display:flex; flex-wrap:wrap; gap:3px 12px; align-items:baseline; font-size:12px; color:var(--muted); }
+
+.parliament-workspace {display:grid;grid-template-columns:minmax(0,1fr);gap:.85rem;max-width:66rem}
+.parliament-heading h2,.parliament-detail h3 {margin:.1rem 0 .4rem}
+.parliament-heading p,.parliament-date {margin:.3rem 0}
+.parliament-picker summary {cursor:pointer;font-weight:700;min-height:44px;align-content:center}
+.parliament-search-label {display:grid;gap:.35rem;font-weight:600;margin:.6rem 0}
+.parliament-country-list {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:.45rem}
+.parliament-country {display:flex;flex-direction:column;align-items:start;text-align:start;min-height:48px;border:1px solid var(--line);background:var(--panel);color:inherit;border-radius:.6rem;padding:.6rem .8rem;cursor:pointer}
+.parliament-country small,.parliament-date {font-variant-numeric:tabular-nums}
+.parliament-detail {min-width:0}
+.parliament-detail[hidden] {display:none}
+.parliament-detail .btn {margin:.45rem .45rem 0 0}
+.parliament-seats {width:100%;table-layout:fixed;margin:.9rem 0;border-collapse:collapse}
+.parliament-seats caption {text-align:start;font-weight:700;padding:.45rem 0}
+.parliament-seats th {text-align:start;overflow-wrap:anywhere}
+.parliament-seats th:last-child,.parliament-seats td {width:27%;text-align:end}
+.parliament-seats td {position:relative;isolation:isolate;font-variant-numeric:tabular-nums}
+.parliament-bar {position:absolute;inset:auto 0 2px auto;background:currentColor;color:var(--accent,#29d9ba);height:3px;opacity:.8}
+.parliament-credit {margin:0}
+.parliament-method {margin:.8rem 0}
+.parliament-method summary {cursor:pointer}
+.parliament-country[aria-pressed="true"] {outline:2px solid var(--accent,#20c3a2);outline-offset:-2px}
+.parliament-seats td,.parliament-seats th {padding:.55rem .35rem}
+.parliament-seats td strong {position:relative}
+.parliament-bar {inset:auto auto 3px 0;height:5px;background:linear-gradient(90deg,#0d8e9e,#24e1b1);border-radius:1rem}
+@media(min-width:1000px){
+  .parliament-workspace.has-selection {grid-template-columns:minmax(15rem,.8fr) minmax(0,1.7fr);align-items:start}
+  .parliament-workspace.has-selection .parliament-heading,.parliament-credit {grid-column:1/-1}
+  .parliament-workspace.has-selection .parliament-country-list {grid-template-columns:1fr}
+}

@@ -1,3 +1,10 @@
+# Lab 0.1.37 · 22.11.2026
+
+- Unter **Wahlen → Parlamentswahlen** lassen sich 193 datierte Wahlberichte durchsuchen. 142 Berichte enthalten Sitzangaben. Jeder Datensatz verlinkt die Ausgabe bei IPU Parline. Kalender und Parlamentsarchiv können als gemeinsames Live-Datenpaket aktualisiert werden.
+- Der Parteienkatalog enthält 210 zusätzliche Namen aus 34 Ländern. Über die Länderansicht lässt sich die zugehörige Wahl öffnen. Der Rückweg öffnet den passenden Parteienkatalog.
+- Der mitgelieferte Nachrichtenstand umfasst 1.264 Titel aus 56 erfolgreich abgerufenen Feeds.
+- [Datenherkunft und Aktualisierung](docs/PARLINE.md) · [Entwicklungsstand](docs/PROGRESS-DETAIL.md)
+
 # Lab 0.1.36 · 18.11.2026
 
 - **Deutschland hyperlokal** zeigt 401 amtliche Kreisflächen. Länder, Kreise und Gemeinden sind über ihre Schlüssel verknüpft. Die Karte unterstützt Touch, Tastatur und den Wechsel zur Region.

@@ -35,7 +35,30 @@
         if(!model.checkedOn||model.events.length!==payload.calendar.events.length||model.events.length>4000||
            model.events.some(row=>!https(row.url)||!text(row.authority,200)||row.area.length>200||
              row.note!=null&&!text(row.note,800)||row.round!=null&&(!Number.isInteger(row.round)||row.round<1||row.round>10)))throw Error("elections");
-        return {model,day:model.checkedOn};
+        const revisions={calendar:model.checkedOn};
+        const archive=payload.parliaments;
+        if(archive!==undefined){
+          if(!object(archive)||archive.schema!==1||!day(archive.checked_on)||
+             archive.publisher!=="Inter-Parliamentary Union"||archive.licence!=="https://creativecommons.org/licenses/by-nc-sa/4.0/"||
+             !Array.isArray(archive.records)||!archive.records.length||archive.records.length>countries.length)throw Error("parliaments");
+          const seen=new Set();
+          for(const record of archive.records){
+            if(!object(record)||!countries.includes(record.country)||seen.has(record.country)||
+               !/^[A-Z]{2}-LC[0-9]{2}-E[0-9]{8}$/.test(record.id)||record.id.slice(0,2)!==record.country||
+               !day(record.start)||!day(record.end)||record.start>record.end||record.end>archive.checked_on||
+               typeof record.provisional!=="boolean"||!Array.isArray(record.rows)||record.rows.length>500)throw Error("parliament record");
+            const names=new Set();
+            for(const row of record.rows){
+              if(!object(row)||!text(row.name,300)||names.has(row.name)||
+                 !(row.seats===null||Number.isInteger(row.seats)&&row.seats>=0&&row.seats<=99999))throw Error("parliament seats");
+              names.add(row.name);
+            }
+            seen.add(record.country);
+          }
+          model.parliaments=archive;
+          revisions.parliaments=archive.checked_on;
+        }
+        return {model,day:Object.values(revisions).sort().at(-1),revisions};
       }
       case "parties": {
         const {registry,coverage}=payload;

@@ -37,6 +37,8 @@ REQUIRED = (
     "data/elections/calendar.json",
     "election-archive.js",
     "election-calendar.js",
+    "parliament-results.js",
+    "data/elections/parliaments.json",
     "live-catalog.js",
     "live-catalog-client.js",
     "data/news.json",

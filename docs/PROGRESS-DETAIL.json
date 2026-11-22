@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "as_of": "2026-11-18",
-  "build": "0.1.36-lab",
+  "as_of": "2026-11-22",
+  "build": "0.1.37-lab",
   "method": "Gewichtete Umsetzungsschätzung der vereinbarten Gesamtvision, aus einzeln benannten Teilzielen. Keine Messung vollständiger Datenqualität oder Fehlerfreiheit. 100 % gilt nur für den ausdrücklich benannten Umfang. Unbewertete Abnahmen erhalten keine Fertigstellungsgutschrift, ohne eine schlechte visuelle Qualität zu behaupten.",
   "historical_baseline": {
     "estimate": 49.38,
@@ -11,24 +11,24 @@
   "measured": {
     "country_picker": 195,
     "country_scope": 195,
-    "party_names": 1462,
-    "party_countries": 115,
+    "party_names": 1672,
+    "party_countries": 149,
     "fully_audited_party_countries": 0,
-    "party_source_links": 117,
-    "party_source_countries": 115,
+    "party_source_links": 151,
+    "party_source_countries": 149,
     "government_source_countries": 80,
     "verified_complete_cabinets": 0,
     "national_feed_countries": 18,
     "feeds_active": 56,
-    "feeds_ok": 55,
-    "snapshot_checked_at": "2026-11-17T19:51:46.389885Z",
-    "snapshot_titles": 1265,
-    "snapshot_stale": 5,
+    "feeds_ok": 56,
+    "snapshot_checked_at": "2026-11-22T18:36:29.477266Z",
+    "snapshot_titles": 1264,
+    "snapshot_stale": 0,
     "germany_states": 16,
     "germany_districts": 401,
     "germany_municipalities": 10747,
     "germany_directory_edition": "2026-01-31",
-    "ui_keys": 443,
+    "ui_keys": 464,
     "ui_languages": [
       "de",
       "en",
@@ -44,7 +44,9 @@
     "reference_screens_available": 9,
     "reference_checks_passed": 34,
     "district_boundaries": 401,
-    "boundary_edition": "2026-01-01"
+    "boundary_edition": "2026-01-01",
+    "parliament_elections": 193,
+    "parliament_seat_countries": 142
   },
   "targets": [
     {
@@ -306,7 +308,7 @@
           "weight": 15,
           "percent": 20,
           "basis": "Umsetzungsschätzung",
-          "next": "Amtliche Wahlausgaben für Deutschland, Kanada und Neuseeland. Für Kanada zusätzlich 13 Provinzen und Territorien. Weitere Länder und Wahlausgaben fehlen.",
+          "next": "Nationale Ergebnisarchive für Deutschland, Kanada und Neuseeland. Zusätzlich 193 datierte IPU-Wahlberichte, darunter 142 mit Sitzangaben. Nationale Primärarchive weiter ausbauen.",
           "evidence": "docs/INTERNATIONALES-WAHLARCHIV.md"
         },
         {
@@ -366,9 +368,9 @@
         {
           "task": "Länder mit mindestens einem Namenseintrag",
           "weight": 25,
-          "percent": 58.97435897435898,
+          "percent": 76.41025641025641,
           "basis": "gezählte Abdeckung",
-          "next": "1.462 datierte/sourcebezogene Namenseinträge in 115 Ländern; 80 Länder ohne Namen. 39 neue Länder aus IPU-Wahlübersichten. Bündnisse bleiben eigene Quellennamen; keine heutige Rechtsstatus-Vollerfassung.",
+          "next": "1.672 Namen in 149 Ländern. 46 Länder ohne Namensbestand. Datierte Wahlbelege und Rechtsstatus werden separat ausgewiesen.",
           "evidence": "docs/PARTY-INTAKE-2026-11-17b.md"
         },
         {
@@ -376,7 +378,7 @@
           "weight": 5,
           "percent": 100,
           "basis": "Abnahme des benannten Umfangs",
-          "next": "1.462 Namen; Quellen-/Prüffilter, türkische und bengalische Suche sowie neue Länder und historische Wahlbezüge prüfen. Kein heutiger Parteistatus aus Wahlarchiven abgeleitet.",
+          "next": "1.672 Namen mit Suchbegriffen. Direkter Wechsel von einer Parlamentswahl ins Länderregister und zurück.",
           "evidence": "tests/test_party_filters.cjs"
         },
         {
@@ -422,9 +424,9 @@
         {
           "task": "Direkte Wikipedia-Parteiverknüpfungen",
           "weight": 3,
-          "percent": 1.921470342522974,
+          "percent": 1.375598086124402,
           "basis": "gezählte Abdeckung",
-          "next": "27 Artikellinks für 23 verschiedene Partei-IDs von 1197 Einträgen; übrige Verknüpfungen weiterhin separat zu prüfen.",
+          "next": "27 Artikellinks für 23 verschiedene Partei-IDs von 1.672 Einträgen. Weitere Links prüfen.",
           "evidence": "data/wikipedia-links.json"
         },
         {

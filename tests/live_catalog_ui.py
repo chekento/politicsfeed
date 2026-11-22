@@ -28,9 +28,9 @@ def packages():
     gov["entities"][0]["original_name"]="Testregierung Datenverbindung"
     directory=read("config/regions.json")
     next(row for row in directory["nodes"] if row.get("official_code")=="06415")["name"]="Hanau Testausgabe"
-    raw={"regions":{"directory":directory,"boundaries":read("data/geo/germany-districts.geojson")},"elections":{"calendar":calendar},"parties":{"registry":registry,"coverage":coverage},
+    raw={"regions":{"directory":directory,"boundaries":read("data/geo/germany-districts.geojson")},"elections":{"calendar":calendar,"parliaments":read("data/elections/parliaments.json")},"parties":{"registry":registry,"coverage":coverage},
          "governments":{"registry":gov,"chronicle":read("data/government-events.json")}}
-    return {dataset:{"schema":1,"dataset":dataset,"published_at":"2026-11-18T11:00:00.000Z","payload":payload}
+    return {dataset:{"schema":1,"dataset":dataset,"published_at":"2026-11-22T11:00:00.000Z","payload":payload}
             for dataset,payload in raw.items()}
 
 server=subprocess.Popen(["python3","-m","http.server","8785","--bind","127.0.0.1"],cwd=ROOT,
@@ -54,7 +54,7 @@ try:
             route.fulfill(json=data[dataset],headers={"access-control-allow-origin":"*"})
         page=browser.new_page(viewport={"width":390,"height":844})
         page.on("pageerror",lambda error:errors.append(str(error)))
-        page.clock.set_fixed_time("2026-11-18T12:00:00Z")
+        page.clock.set_fixed_time("2026-11-22T12:00:00Z")
         page.route(BASE+"*.json",endpoint)
         page.goto("http://127.0.0.1:8785/#settings",wait_until="networkidle")
         assert not calls,"Unconnected app must never call the live server"
@@ -62,22 +62,22 @@ try:
         page.get_by_role("button",name="Verbinden",exact=True).click()
         expect(page.locator("[data-live-catalog-status=parties]")).to_contain_text("Aktualisiert")
         assert sorted(calls)==["elections","governments","parties","regions"]
-        assert page.evaluate("partyRegistry.parties.length")==1463
+        assert page.evaluate("partyRegistry.parties.length")==len(data["parties"]["payload"]["registry"]["parties"])
         assert page.evaluate("governmentRegistry.entities[0].original_name")=="Testregierung Datenverbindung"
         page.locator("[data-destination=elections]").click()
         expect(page.locator("[data-calendar-id=fixture-election]")).to_contain_text("Testwahlgebiet A")
 
         expect(page.locator("[data-calendar-id=fixture-election]")).to_be_visible()
         assert page.evaluate('districtLayer.districts.get("06415").name')=="Hanau Testausgabe"
-        data["regions"]["published_at"]="2026-11-18T11:15:00.000Z"
+        data["regions"]["published_at"]="2026-11-22T11:15:00.000Z"
         data["regions"]["payload"]["boundaries"]["features"].pop()
-        data["elections"]["published_at"]="2026-11-18T11:15:00.000Z"
+        data["elections"]["published_at"]="2026-11-22T11:15:00.000Z"
         data["elections"]["payload"]["calendar"]["events"][-1]["area"]="Testwahlgebiet B"
-        data["parties"]["published_at"]="2026-11-18T11:15:00.000Z"
+        data["parties"]["published_at"]="2026-11-22T11:15:00.000Z"
         data["parties"]["payload"]["coverage"]["candidate_party_entries"]=0
         page.get_by_role("button",name="Aktualisieren",exact=True).click()
         expect(page.locator("[data-calendar-id=fixture-election]")).to_contain_text("Testwahlgebiet B")
-        assert page.evaluate("partyRegistry.parties.length")==1463
+        assert page.evaluate("partyRegistry.parties.length")==len(data["parties"]["payload"]["registry"]["parties"])
 
         page.locator(".sidebar [data-view=settings]").click()
         expect(page.locator("[data-live-catalog-status=parties]")).to_contain_text("Abruf fehlgeschlagen")
@@ -85,9 +85,9 @@ try:
         assert page.evaluate('districtLayer.features.size')==401
         page.get_by_label("Automatisch bei geöffneter App prüfen",exact=False).check()
         page.locator("[data-destination=elections]").click()
-        data["elections"]["published_at"]="2026-11-18T12:15:00.000Z"
+        data["elections"]["published_at"]="2026-11-22T12:15:00.000Z"
         data["elections"]["payload"]["calendar"]["events"][-1]["area"]="Testwahlgebiet C"
-        page.clock.set_fixed_time("2026-11-18T12:31:00Z")
+        page.clock.set_fixed_time("2026-11-22T12:31:00Z")
         page.evaluate("window.dispatchEvent(new Event('online'))")
         expect(page.get_by_role("button",name="Neue Daten anzeigen")).to_be_visible()
         expect(page.locator("[data-calendar-id=fixture-election]")).to_contain_text("Testwahlgebiet B")
@@ -95,7 +95,7 @@ try:
         expect(page.locator("[data-calendar-id=fixture-election]")).to_contain_text("Testwahlgebiet C")
 
         # Older data must not replace the already accepted publication.
-        data["elections"]["published_at"]="2026-11-18T11:00:00.000Z"
+        data["elections"]["published_at"]="2026-11-22T11:00:00.000Z"
         data["elections"]["payload"]["calendar"]["events"][-1]["area"]="Alte Revision"
         page.get_by_role("button",name="Aktualisieren",exact=True).click()
         expect(page.locator("[data-live-catalog-status=elections]")).to_contain_text("neueren Stand")
@@ -103,7 +103,7 @@ try:
         offline=True
         page.reload(wait_until="networkidle")
         expect(page.locator("[data-calendar-id=fixture-election]")).to_contain_text("Testwahlgebiet C")
-        assert page.evaluate("partyRegistry.parties.length")==1463
+        assert page.evaluate("partyRegistry.parties.length")==len(data["parties"]["payload"]["registry"]["parties"])
         assert page.evaluate("governmentRegistry.entities[0].original_name")=="Testregierung Datenverbindung"
 
         page.locator(".sidebar [data-view=settings]").click()
@@ -112,7 +112,7 @@ try:
         expect(page.get_by_role("button",name="Datenstand prüfen",exact=True)).to_be_disabled()
         page.locator("[data-destination=elections]").click()
         expect(page.locator("[data-calendar-id=fixture-election]")).to_have_count(0)
-        assert page.evaluate("partyRegistry.parties.length")==1462
+        assert page.evaluate("partyRegistry.parties.length")==read("data/party-coverage.json")["candidate_party_entries"]
         assert page.evaluate('PoliticsRegions.byId(regionRegistry.nodes,"DE-06415").name')!="Hanau Testausgabe"
         assert not errors,errors
         browser.close()

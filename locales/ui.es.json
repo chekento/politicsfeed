@@ -445,6 +445,27 @@
     "mapNavHelp": "Usa más y menos para hacer zoom y las flechas para desplazar la vista. Escape restablece la vista.",
     "districtLoading": "Cargando el mapa de distritos…",
     "regionOfficialCode": "Código territorial {code}",
-    "regionDataDate": "Directorio territorial · {date}"
+    "regionDataDate": "Directorio territorial · {date}",
+    "parlTab": "Elecciones parlamentarias",
+    "parlTitle": "Elecciones parlamentarias en el mundo",
+    "parlCoverage": "Informes de {count} de {total} países, con cifras de escaños en {seats}. Datos del {date}.",
+    "parlChoose": "Elegir o cambiar de país",
+    "parlFind": "Buscar por nombre o código de país",
+    "parlMatches": "Países encontrados: {count}",
+    "parlScope": "Las cifras corresponden a la última elección registrada para la cámara baja o única. La composición actual puede haber cambiado.",
+    "parlProvisional": "La fuente califica los resultados de provisionales o no oficiales.",
+    "parlTable": "Escaños según el informe electoral",
+    "parlUnknown": "Sin cifra",
+    "parlNoSeats": "Este informe no incluye un desglose de escaños por grupo.",
+    "parlNoReport": "Esta edición no incluye un informe electoral para este país.",
+    "parlNoReportShort": "Sin informe",
+    "parlUnavailable": "Los datos electorales no están disponibles.",
+    "parlMore": "Mostrar más países",
+    "parlSource": "Abrir el informe en Parline (UIP)",
+    "parlPartyLink": "Ver partidos de este país",
+    "parlCountryLink": "Ver elección parlamentaria · {country}",
+    "parlCatalogDate": "Catálogo de partidos del {date}",
+    "parlMethod": "Acerca de estas cifras",
+    "electionCenterTitle": "Centro electoral"
   }
 }

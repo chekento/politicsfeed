@@ -445,6 +445,27 @@
     "mapNavHelp": "Plus und Minus zoomen. Bei Vergrößerung verschieben die Pfeiltasten den Ausschnitt. Escape setzt die Ansicht zurück.",
     "districtLoading": "Kreiskarte wird geladen …",
     "regionOfficialCode": "Gebietskennung {code}",
-    "regionDataDate": "Gebietsverzeichnis · {date}"
+    "regionDataDate": "Gebietsverzeichnis · {date}",
+    "parlTab": "Parlamentswahlen",
+    "parlTitle": "Parlamentswahlen weltweit",
+    "parlCoverage": "Wahlberichte für {count} von {total} Ländern. Für {seats} Länder liegen Sitzangaben vor. Datenstand {date}.",
+    "parlChoose": "Land auswählen oder wechseln",
+    "parlFind": "Land oder Ländercode suchen",
+    "parlMatches": "{count} Länder gefunden",
+    "parlScope": "Die Tabelle bezieht sich auf die letzte im Datenbestand erfasste Wahl zum Unterhaus oder Einkammerparlament. Spätere Fraktionswechsel können die heutige Zusammensetzung verändern.",
+    "parlProvisional": "Die Quelle kennzeichnet das Ergebnis als vorläufig oder inoffiziell.",
+    "parlTable": "Sitze laut Wahlbericht",
+    "parlUnknown": "Keine Angabe",
+    "parlNoSeats": "Für diese Wahl enthält der Bericht keine Sitzaufschlüsselung nach Gruppen.",
+    "parlNoReport": "Für dieses Land ist in dieser Ausgabe kein Wahlbericht hinterlegt.",
+    "parlNoReportShort": "Ohne Wahlbericht",
+    "parlUnavailable": "Die Wahlausgabe ist derzeit nicht verfügbar.",
+    "parlMore": "Weitere Länder anzeigen",
+    "parlSource": "Wahlbericht bei IPU Parline öffnen",
+    "parlPartyLink": "Parteien dieses Landes ansehen",
+    "parlCountryLink": "Parlamentswahl ansehen · {country}",
+    "parlCatalogDate": "Parteienkatalog vom {date}",
+    "parlMethod": "Was die Sitzzahlen zeigen",
+    "electionCenterTitle": "Wahlzentrum"
   }
 }

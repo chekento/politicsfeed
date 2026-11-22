@@ -1153,13 +1153,24 @@ function verifiedRegionPanel(){
   return panel;
 }
 function elections(){
-  view.append(hero("ELECTION COMMAND","Wahlzentrum","Schneller Länderwechsel, nachvollziehbare Stichwortanalyse und Originalquellen. Nachrichtentitel über Wahlen sind etwas anderes als Wahlresultate, Hochrechnungen oder Umfragen."));
+  view.append(hero("ELECTION COMMAND",L("electionCenterTitle"),"Schneller Länderwechsel, nachvollziehbare Stichwortanalyse und Originalquellen. Nachrichtentitel über Wahlen sind etwas anderes als Wahlresultate, Hochrechnungen oder Umfragen."));
   const tabs=E("div","pill-row election-tabs");tabs.setAttribute("role","group");tabs.setAttribute("aria-label","Bereich des Wahlzentrums");
-  for(const [id,label] of [["calendar",L("calendarTab")],["results",L("calendarResults")],["news",L("calendarNews")]]){
+  for(const [id,label] of [["calendar",L("calendarTab")],["parliaments",L("parlTab")],["results",L("calendarResults")],["news",L("calendarNews")]]){
     const selected=(state.electionTab||"calendar")===id,b=B(label,()=>{state.electionTab=id;render();view.querySelector('[data-election-tab="'+id+'"]')?.focus({preventScroll:true})},"pill"+(selected?" selected":""));
     b.dataset.electionTab=id;b.setAttribute("aria-pressed",String(selected));tabs.append(b)
   }view.append(tabs);
   if(!state.electionTab||state.electionTab==="calendar"){view.append(liveCatalogBar("elections"),electionCalendarPanel());return}
+  if(state.electionTab==="parliaments"){
+    view.append(window.PoliticsParliamentResults.render(electionCalendar.parliaments,state.parliamentCountry,{
+      countries:ISO,countryName,t:L,locale:uiLocale(),
+      select:code=>{state.parliamentCountry=code},
+      openParty:code=>{
+        Object.assign(state,{partyCountry:code,partySearch:"",partyFocus:null,partySubtab:"catalog",partyEvidenceKind:"all",partyReview:"all"});
+        changeView("parties");
+      }
+    }),liveCatalogBar("elections"));
+    return;
+  }
   if(state.electionTab!=="news"){
     view.append(window.PoliticsElectionUI.render(electionRegistry.data,electionSelection,{countries:[...ISO].sort((a,b)=>countryName(a).localeCompare(countryName(b),uiLocale())),countryName,archive:internationalElections,t:L,locale:uiLocale()},patch=>{Object.assign(electionSelection,patch);render()}));return;
   }
@@ -1413,7 +1424,7 @@ function parties(){
   const controls=E("form","toolbar party-controls");
   const country=E("select","field");country.id="party-country";
   country.setAttribute("aria-label",L("partyCatalogCountry"));
-  country.append(new Option("Alle 195 Staaten","ALL"));
+  country.append(new Option(L("all195"),"ALL"));
   const nameCounts=new Map((partyCoverage.country_rows||[]).map(row=>[row.country,row.candidate_records]));
   for(const code of [...ISO].sort((a,b)=>countryName(a).localeCompare(countryName(b),uiLocale())))
     country.append(new Option(nameCounts.get(code)?L("partyCountryOption",{country:countryName(code),count:nameCounts.get(code)}):L("partyCountryMissing",{country:countryName(code)}),code));
@@ -1443,6 +1454,11 @@ function parties(){
   }
   coverage.append(facts);
   coverage.append(info(state.partyCountry!=="ALL"&&row?.coverage_status==="not_started"?L("partyNoCountryCatalog"):L("partyIncompleteSource")));
+  if(state.partyCountry!=="ALL" && electionCalendar.parliaments?.records.some(item=>item.country===state.partyCountry)){
+    controls.after(B(L("parlCountryLink",{country:countryName(state.partyCountry)}),()=>{
+      state.parliamentCountry=state.partyCountry;state.electionTab="parliaments";changeView("elections");
+    },"btn outline party-parliament-link"));
+  }
   view.append(coverage);
   const primary=E("details","registry-panel");primary.open=state.partyCountry!=="ALL";
   const relevantRegisters=partyRegisters.registries.filter(x=>state.partyCountry==="ALL"||x.country===state.partyCountry);
@@ -1803,7 +1819,7 @@ function newsSyncSettings(){
   return section;
 }
 
-const catalogLabels={elections:"Wahlkalender",parties:"Parteienregister",governments:"Regierungsquellen und Chronik",regions:"Deutschland · Gebietsverzeichnis und Kreisgrenzen"};
+const catalogLabels={elections:"Wahlkalender und Parlamentswahlen",parties:"Parteienregister",governments:"Regierungsquellen und Chronik",regions:"Deutschland · Gebietsverzeichnis und Kreisgrenzen"};
 function applyLiveCatalog(dataset,model){
   if(dataset==="elections"){
     electionCalendar=model||{checkedOn:null,events:[]};
@@ -2121,11 +2137,22 @@ async function boot(){
   window.PoliticsFeedSubscriptions.tick();
   await Promise.allSettled([
     fetch("data/elections/international.json").then(async response=>{if(response.ok)internationalElections=window.PoliticsElectionArchive.load(await response.json())}),
-    fetch("data/elections/calendar.json").then(async response=>{
-      if(!response.ok)return;
-      const ready=window.PoliticsLiveCatalog.prepare("elections",{calendar:await response.json()},ISO);
-      electionCalendar=ready.model;liveCatalog.setBundled("elections",ready.model,ready.day);
-    })
+    (async()=>{
+      const [calendar,parliaments]=await Promise.allSettled(["data/elections/calendar.json","data/elections/parliaments.json"].map(async file=>{
+        const response=await fetch(file);
+        if(!response.ok)throw Error(file);
+        return response.json();
+      }));
+      if(calendar.status!=="fulfilled")return;
+      const payload={calendar:calendar.value};
+      const base=window.PoliticsLiveCatalog.prepare("elections",payload,ISO);
+      let ready=base;
+      if(parliaments.status==="fulfilled"){
+        try{ready=window.PoliticsLiveCatalog.prepare("elections",{...payload,parliaments:parliaments.value},ISO)}
+        catch{ /* The local calendar remains usable if the optional archive is damaged. */ }
+      }
+      electionCalendar=ready.model;liveCatalog.setBundled("elections",ready.model,ready.day,ready.revisions);
+    })()
   ]);
   liveCatalog.setBundled("governments",{
     registry:{entities:governmentRegistry.entities,valid:governmentRegistry.loaded,issues:governmentRegistry.issues},

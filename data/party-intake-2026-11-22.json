@@ -1,0 +1,1113 @@
+{
+  "schema": 1,
+  "checked_on": "2026-11-22",
+  "release": "0.1.37-lab",
+  "groups": [
+    {
+      "country": "BB",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/BB/BB-LC01/election/BB-LC01-E20260211/",
+        "accessed_on": "2026-11-22",
+        "election_on": "2026-02-11",
+        "scope_note": "Named electoral groups with reported seats in the Parline election edition beginning 2026-02-11. Historic source labels include coalitions. Legal status and present membership require separate verification. IPU Parline, CC BY-NC-SA 4.0.",
+        "snapshot_sha256": "a7347d37133fcd04018806f88cb5baeba0773337a81b5de323707aeb1897db3d"
+      },
+      "records": [
+        {
+          "name": "Barbados Labour Party (BLP)"
+        }
+      ]
+    },
+    {
+      "country": "BI",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/BI/BI-LC01/election/BI-LC01-E20250605/",
+        "accessed_on": "2026-11-22",
+        "election_on": "2025-06-05",
+        "scope_note": "Named electoral groups with reported seats in the Parline election edition beginning 2025-06-05. Historic source labels include coalitions. Legal status and present membership require separate verification. IPU Parline, CC BY-NC-SA 4.0.",
+        "snapshot_sha256": "9198727fec2ff44468f78358c8db01c28d49d65cca543a05deeb5ffc9ad53987"
+      },
+      "records": [
+        {
+          "name": "National Council for the Defense of Democracy - Front for the Defense of Democracy (CNDD-FDD)"
+        }
+      ]
+    },
+    {
+      "country": "BJ",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/BJ/BJ-LC01/election/BJ-LC01-E20260111/",
+        "accessed_on": "2026-11-22",
+        "election_on": "2026-01-11",
+        "scope_note": "Named electoral groups with reported seats in the Parline election edition beginning 2026-01-11. Historic source labels include coalitions. Legal status and present membership require separate verification. IPU Parline, CC BY-NC-SA 4.0.",
+        "snapshot_sha256": "8ca7e86eca62f28b17e9f53d0ce77db6c9ae67a9e4365def7c6be65cf17d2191"
+      },
+      "records": [
+        {
+          "name": "Progressive Union for Renewal"
+        },
+        {
+          "name": "Republican Bloc (BR)"
+        }
+      ]
+    },
+    {
+      "country": "BS",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/BS/BS-LC01/election/BS-LC01-E20260512/",
+        "accessed_on": "2026-11-22",
+        "election_on": "2026-05-12",
+        "scope_note": "Named electoral groups with reported seats in the Parline election edition beginning 2026-05-12. Historic source labels include coalitions. Legal status and present membership require separate verification. IPU Parline, CC BY-NC-SA 4.0.",
+        "snapshot_sha256": "5332e35ebf6a7c36004cce5af35b2bbe13fcfb1508b5f813b5101e38a19dada3"
+      },
+      "records": [
+        {
+          "name": "Progressive Liberal Party (PLP)"
+        },
+        {
+          "name": "Free National Movement (FNM)"
+        }
+      ]
+    },
+    {
+      "country": "BZ",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/BZ/BZ-LC01/election/BZ-LC01-E20250312/",
+        "accessed_on": "2026-11-22",
+        "election_on": "2025-03-12",
+        "scope_note": "Named electoral groups with reported seats in the Parline election edition beginning 2025-03-12. Historic source labels include coalitions. Legal status and present membership require separate verification. IPU Parline, CC BY-NC-SA 4.0.",
+        "snapshot_sha256": "0f68c34d8db71ce97dfdeec449fccc69c08016090b8776f8d99e593837df5aca"
+      },
+      "records": [
+        {
+          "name": "People's United Party (PUP)"
+        },
+        {
+          "name": "United Democratic Party (UDP)"
+        }
+      ]
+    },
+    {
+      "country": "CD",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/CD/CD-LC01/election/CD-LC01-E20231220/",
+        "accessed_on": "2026-11-22",
+        "election_on": "2023-12-20",
+        "scope_note": "Named electoral groups with reported seats in the Parline election edition beginning 2023-12-20. Historic source labels include coalitions. Legal status and present membership require separate verification. IPU Parline, CC BY-NC-SA 4.0.",
+        "snapshot_sha256": "4736930129f4479f1d22ad05ab7279681728e98ad0f8250f483729ca28769da3"
+      },
+      "records": [
+        {
+          "name": "Union for Democracy and Social Progress/TSHISEKEDI (UDPS/TSHISEKEDI)"
+        },
+        {
+          "name": "Action of Allies and Union for the Congolese Nation (A/A-UNC)"
+        },
+        {
+          "name": "Alliance of Democratic Forces of Congo and Allies (AFDC-A)"
+        },
+        {
+          "name": "Act and Build (AB)"
+        },
+        {
+          "name": "Action of Allies/All for the Development of the Congo (2A/TDC)"
+        },
+        {
+          "name": "Alliance of Stakeholders for the People (AAAP)"
+        },
+        {
+          "name": "Alliance Bloc 50 (A/B50)"
+        },
+        {
+          "name": "Congo Liberation Movement (MLC)"
+        },
+        {
+          "name": "Together for the Republic (ENSEMBLE)"
+        },
+        {
+          "name": "Alternative Action of Stakeholders for the Love of the Congo (4AC)"
+        },
+        {
+          "name": "Alliance for the Advent of a Prosperous and Great Congo (AACPG)"
+        },
+        {
+          "name": "Alliance 2024 (A24)"
+        },
+        {
+          "name": "For Us to Build the Congo (ANB)"
+        },
+        {
+          "name": "Action of Allies for the Convention (AA/C)"
+        },
+        {
+          "name": "Coalition of Democrats (CODE)"
+        },
+        {
+          "name": "Action of Allies of the Convention for the Republic and Democracy (AACRD)"
+        },
+        {
+          "name": "Alliance of Progressive Congolese and Allies (ACP-A)"
+        },
+        {
+          "name": "Action for National Unity (AUN)"
+        },
+        {
+          "name": "Audible Actions for Good Governance (AABG)"
+        },
+        {
+          "name": "Alliance for Democratic Alternance and Allies (AAD-A)"
+        },
+        {
+          "name": "Action of Allies for the Rise of the Congo (AAeC)"
+        },
+        {
+          "name": "Action of Allies for the Convention and Unified Lumumbist Party (AAC/PALU)"
+        },
+        {
+          "name": "Alliance for the Triple A and Allies (A3A)"
+        },
+        {
+          "name": "Alliance of Nationalists (AN)"
+        },
+        {
+          "name": "Alliance for Values (AV)"
+        },
+        {
+          "name": "Alliance of Solidarity Movements for Change (AMSC)"
+        },
+        {
+          "name": "Alliance of Unified Tshisekedists and Allies (ATUA)"
+        },
+        {
+          "name": "Forward-MS (AVANCONS-MS)"
+        },
+        {
+          "name": "Another Vision of Congo and Allies (AVC-A)"
+        },
+        {
+          "name": "Christian Alternative for the Congo (A1)"
+        },
+        {
+          "name": "Political Forces Allied with UDPS (FPAU)"
+        },
+        {
+          "name": "Alliance and Action for the Rule of Law (AE)"
+        },
+        {
+          "name": "New Momentum (NOU.EL)"
+        },
+        {
+          "name": "Alternative Vital Kamerhe 2018 (A/VK2018)"
+        },
+        {
+          "name": "Alliance 2025 (A25)"
+        },
+        {
+          "name": "Progressive Revolutionary Dynamic (DYPRO)"
+        },
+        {
+          "name": "Union for Democracy and Social Progress/KIBASSA and Allies (UDPS/KIBASSA-A)"
+        },
+        {
+          "name": "Alliance for the Reform of the Republic (A2R)"
+        },
+        {
+          "name": "Alliance of Political Parties Allied to the Congo Liberation Movement (APA/MLC)"
+        },
+        {
+          "name": "Action for the Federative Cause (APCF)"
+        },
+        {
+          "name": "Alliance for Development Actions of the Congo and Allies (AADC-A)"
+        },
+        {
+          "name": "Alliance for the Rise and Democracy of the Congo and Allies (AEDC-A)"
+        },
+        {
+          "name": "Leadership and Governance for Development (LGD)"
+        }
+      ]
+    },
+    {
+      "country": "CG",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/CG/CG-LC01/election/CG-LC01-E20220710/",
+        "accessed_on": "2026-11-22",
+        "election_on": "2022-07-10",
+        "scope_note": "Named electoral groups with reported seats in the Parline election edition beginning 2022-07-10. Historic source labels include coalitions. Legal status and present membership require separate verification. IPU Parline, CC BY-NC-SA 4.0.",
+        "snapshot_sha256": "fdfc36846b984ecbe2f4bdf7966640b1e33d2c14031ab637f2419ab03abb5155"
+      },
+      "records": [
+        {
+          "name": "Congolese Workers Party (PCT)"
+        },
+        {
+          "name": "Pan-African Union for Social Democracy (UPADS)"
+        },
+        {
+          "name": "Union of Humanist Democrats-YUKI (UDH-YUKI)"
+        },
+        {
+          "name": "Action & Renewal Movement (MAR)"
+        },
+        {
+          "name": "Rally for Democracy and Social Progress (RDPS)"
+        },
+        {
+          "name": "Club 2002 - Party for the Unity of the Republic (PUR)"
+        },
+        {
+          "name": "Republican Liberal Party (PRL)"
+        },
+        {
+          "name": "Republican Dynamics for Development (DRD)"
+        },
+        {
+          "name": "La Chaîne"
+        },
+        {
+          "name": "Movement for Unity, Solidarity, and Work (MUST)"
+        },
+        {
+          "name": "Perspectives and Realities Club (CPR)"
+        },
+        {
+          "name": "Citizens' Rally (RC)"
+        },
+        {
+          "name": "Permanent Action for the Congo (APC)"
+        },
+        {
+          "name": "Movement for Democracy and Progress (MDP)"
+        },
+        {
+          "name": "Union for the Reconstruction and Development (URDP)"
+        },
+        {
+          "name": "Congolese Movement for Democracy and Integrated Development (MCDDI)"
+        },
+        {
+          "name": "Patriotic Union for Democracy and Progress (UPDP)"
+        }
+      ]
+    },
+    {
+      "country": "CI",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/CI/CI-LC01/election/CI-LC01-E20251227/",
+        "accessed_on": "2026-11-22",
+        "election_on": "2025-12-27",
+        "scope_note": "Named electoral groups with reported seats in the Parline election edition beginning 2025-12-27. Historic source labels include coalitions. Legal status and present membership require separate verification. IPU Parline, CC BY-NC-SA 4.0.",
+        "snapshot_sha256": "c5aaef21683de9091bfb04e50f40f8d9204a543399f012c9890931dcb3924e81"
+      },
+      "records": [
+        {
+          "name": "Rally of Houphouetists for Democracy and Peace (RHDP)"
+        },
+        {
+          "name": "Democratic Party of Côte d'Ivoire-African Democratic Rally (PDCI-RDA)"
+        },
+        {
+          "name": "Ivorian Popular Front (FPI)"
+        },
+        {
+          "name": "The Buffalo – Victory for Development"
+        },
+        {
+          "name": "Union for the Republic (UNPR)"
+        }
+      ]
+    },
+    {
+      "country": "CM",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/CM/CM-LC01/election/CM-LC01-E20200209/",
+        "accessed_on": "2026-11-22",
+        "election_on": "2020-02-09",
+        "scope_note": "Named electoral groups with reported seats in the Parline election edition beginning 2020-02-09. Historic source labels include coalitions. Legal status and present membership require separate verification. IPU Parline, CC BY-NC-SA 4.0.",
+        "snapshot_sha256": "8247d259bcd7d603e099590fac351e28eacb2129cb3705c221ed9be5472e7f83"
+      },
+      "records": [
+        {
+          "name": "Cameroon People's Democratic Movement (RDPC/CPDM)"
+        },
+        {
+          "name": "National Union for Democracy and Progress (UNDP)"
+        },
+        {
+          "name": "Cameroon Party for National Reconciliation (PCRN)"
+        },
+        {
+          "name": "Social Democratic Front (SDF)"
+        },
+        {
+          "name": "Cameroon Democratic Union (UDC)"
+        },
+        {
+          "name": "Front for the National Salvation of Cameroon (FSNC)"
+        },
+        {
+          "name": "Movement for the Defense of the Republic (MDR)"
+        },
+        {
+          "name": "Union of Socialist Movement (UMS)"
+        }
+      ]
+    },
+    {
+      "country": "DJ",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/DJ/DJ-LC01/election/DJ-LC01-E20230224/",
+        "accessed_on": "2026-11-22",
+        "election_on": "2023-02-24",
+        "scope_note": "Named electoral groups with reported seats in the Parline election edition beginning 2023-02-24. Historic source labels include coalitions. Legal status and present membership require separate verification. IPU Parline, CC BY-NC-SA 4.0.",
+        "snapshot_sha256": "286cdb3a0ab37565d1c97df7e5a90a1178ce79e95ead92ca8bff8602306c1e0f"
+      },
+      "records": [
+        {
+          "name": "Union for the Presidential Majority (UMP)"
+        },
+        {
+          "name": "Union for Democracy and Justice (UDJ)"
+        }
+      ]
+    },
+    {
+      "country": "DM",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/DM/DM-LC01/election/DM-LC01-E20221206/",
+        "accessed_on": "2026-11-22",
+        "election_on": "2022-12-06",
+        "scope_note": "Named electoral groups with reported seats in the Parline election edition beginning 2022-12-06. Historic source labels include coalitions. Legal status and present membership require separate verification. IPU Parline, CC BY-NC-SA 4.0.",
+        "snapshot_sha256": "7dfc5b12ac4ee03c25c42a16e229ceee0841168e335ed48a425e061b38e8cbdf"
+      },
+      "records": [
+        {
+          "name": "Dominica Labor Party (DLP)"
+        }
+      ]
+    },
+    {
+      "country": "ET",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/ET/ET-LC01/election/ET-LC01-E20260601/",
+        "accessed_on": "2026-11-22",
+        "election_on": "2026-06-01",
+        "scope_note": "Named electoral groups with reported seats in the Parline election edition beginning 2026-06-01. Historic source labels include coalitions. Legal status and present membership require separate verification. IPU Parline, CC BY-NC-SA 4.0.",
+        "snapshot_sha256": "c9f2224f6a9e30b582cb91459f30cd254485fb24e7c7332626098354ee3060b3"
+      },
+      "records": [
+        {
+          "name": "Prosperity Party"
+        },
+        {
+          "name": "Ethiopian Citizens for Social Justice (EZEMA)"
+        },
+        {
+          "name": "National Movement of Amhara (NAMA)"
+        }
+      ]
+    },
+    {
+      "country": "GQ",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/GQ/GQ-LC01/election/GQ-LC01-E20221120/",
+        "accessed_on": "2026-11-22",
+        "election_on": "2022-11-20",
+        "scope_note": "Named electoral groups with reported seats in the Parline election edition beginning 2022-11-20. Historic source labels include coalitions. Legal status and present membership require separate verification. IPU Parline, CC BY-NC-SA 4.0.",
+        "snapshot_sha256": "dd2453cb62d6d4e7bf653ac54a1f6580b649f6d58ff78d7e8d2a615ce6893fbe"
+      },
+      "records": [
+        {
+          "name": "Democratic Party of Equatorial Guinea (PDGE) and its allies"
+        }
+      ]
+    },
+    {
+      "country": "GY",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/GY/GY-LC01/election/GY-LC01-E20250901/",
+        "accessed_on": "2026-11-22",
+        "election_on": "2025-09-01",
+        "scope_note": "Named electoral groups with reported seats in the Parline election edition beginning 2025-09-01. Historic source labels include coalitions. Legal status and present membership require separate verification. IPU Parline, CC BY-NC-SA 4.0.",
+        "snapshot_sha256": "e9b8e3656da4823dced58c775a7d5f7a8b41075824544d937aa1f81f7c49c752"
+      },
+      "records": [
+        {
+          "name": "People's Progressive Party/Civic (PPP/C)"
+        },
+        {
+          "name": "We Invest in Nationhood (W.I.N.)"
+        },
+        {
+          "name": "A Partnership for National Unity (APNU)"
+        },
+        {
+          "name": "Forward Guyana Movement (FGM)"
+        }
+      ]
+    },
+    {
+      "country": "HT",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/HT/HT-LC01/election/HT-LC01-E20150809/",
+        "accessed_on": "2026-11-22",
+        "election_on": "2015-08-09",
+        "scope_note": "Named electoral groups with reported seats in the Parline election edition beginning 2015-08-09. Historic source labels include coalitions. Legal status and present membership require separate verification. IPU Parline, CC BY-NC-SA 4.0.",
+        "snapshot_sha256": "f4d724a5061af62d7248d5478fa4bfc20caf962bb83896917d8bf50b4689b120"
+      },
+      "records": [
+        {
+          "name": "Haitian Tet Kale Party (PHTK)"
+        },
+        {
+          "name": "Truth (Vérité)"
+        },
+        {
+          "name": "Konvansyon Inite Demokratik (KID)"
+        },
+        {
+          "name": "Bouclier"
+        },
+        {
+          "name": "Ayiti an aksyon (AAA)"
+        },
+        {
+          "name": "Consortium"
+        },
+        {
+          "name": "Fanmi Lavalas"
+        },
+        {
+          "name": "Pou nou tout (PONT)"
+        },
+        {
+          "name": "Patriotic Unity Party (Inite Patriyotik)"
+        },
+        {
+          "name": "Pitit Dessalines"
+        },
+        {
+          "name": "People's Struggle Party (OPL)"
+        },
+        {
+          "name": "Alternative League for the Progress and Emancipation of Haiti (LAPEH)"
+        },
+        {
+          "name": "Haitian Social-Democratic Fusion Party (Fusion)"
+        },
+        {
+          "name": "Mosano"
+        },
+        {
+          "name": "Renmen Ayiti"
+        },
+        {
+          "name": "Kontrapelela (Kontra pèp la)"
+        },
+        {
+          "name": "Palmis"
+        },
+        {
+          "name": "Socialist Action Movement (MAS)"
+        },
+        {
+          "name": "Haitian National Movement (MONHA)"
+        },
+        {
+          "name": "Federalist Party (PF)"
+        }
+      ]
+    },
+    {
+      "country": "IQ",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/IQ/IQ-LC01/election/IQ-LC01-E20251111/",
+        "accessed_on": "2026-11-22",
+        "election_on": "2025-11-11",
+        "scope_note": "Named electoral groups with reported seats in the Parline election edition beginning 2025-11-11. Historic source labels include coalitions. Legal status and present membership require separate verification. IPU Parline, CC BY-NC-SA 4.0.",
+        "snapshot_sha256": "b8483546d9c77c28560d2e5e5bed91c46961884c22114f5fd18fcb9a121c689d"
+      },
+      "records": [
+        {
+          "name": "Reconstruction and Development Coalition"
+        },
+        {
+          "name": "State of Law Coalition"
+        },
+        {
+          "name": "Sadiqoun Movement"
+        },
+        {
+          "name": "Progress Party (Taqadum)"
+        },
+        {
+          "name": "Kurdistan Democratic Party"
+        },
+        {
+          "name": "National State Forces Alliance"
+        },
+        {
+          "name": "Badr Organization"
+        },
+        {
+          "name": "Iraqi al-Azim Alliance"
+        },
+        {
+          "name": "Patriotic Union of Kurdistan (PUK)"
+        }
+      ]
+    },
+    {
+      "country": "KM",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/KM/KM-LC01/election/KM-LC01-E20250112/",
+        "accessed_on": "2026-11-22",
+        "election_on": "2025-01-12",
+        "scope_note": "Named electoral groups with reported seats in the Parline election edition beginning 2025-01-12. Historic source labels include coalitions. Legal status and present membership require separate verification. IPU Parline, CC BY-NC-SA 4.0.",
+        "snapshot_sha256": "f28632176f41a27106f4a270e0b375b999ff3a3763dbf21e57b8d3154dc52245"
+      },
+      "records": [
+        {
+          "name": "Convention for the Renewal of the Comoros (CRC)"
+        },
+        {
+          "name": "Party for the Reform of Institutions (PARI)"
+        }
+      ]
+    },
+    {
+      "country": "KN",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/KN/KN-LC01/election/KN-LC01-E20220805/",
+        "accessed_on": "2026-11-22",
+        "election_on": "2022-08-05",
+        "scope_note": "Named electoral groups with reported seats in the Parline election edition beginning 2022-08-05. Historic source labels include coalitions. Legal status and present membership require separate verification. IPU Parline, CC BY-NC-SA 4.0.",
+        "snapshot_sha256": "8a7dbf80d200e3867c82ab222493d3cff3e6ec3ec35417d44e9d6f342024a5e6"
+      },
+      "records": [
+        {
+          "name": "St. Kitts-Nevis Labour Party (SKNLP)"
+        },
+        {
+          "name": "Concerned Citizens' Movement (CCM)"
+        },
+        {
+          "name": "Peoples Labour Party (PLP)"
+        },
+        {
+          "name": "People's Action Movement (PAM)"
+        }
+      ]
+    },
+    {
+      "country": "LA",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/LA/LA-LC01/election/LA-LC01-E20260222/",
+        "accessed_on": "2026-11-22",
+        "election_on": "2026-02-22",
+        "scope_note": "Named electoral groups with reported seats in the Parline election edition beginning 2026-02-22. Historic source labels include coalitions. Legal status and present membership require separate verification. IPU Parline, CC BY-NC-SA 4.0.",
+        "snapshot_sha256": "27de236e05a93431eacc03224248f58e3ec1edb2acf669c32a8c4ef95f279c79"
+      },
+      "records": [
+        {
+          "name": "Lao People's Revolutionary Party (LPRP)"
+        }
+      ]
+    },
+    {
+      "country": "LC",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/LC/LC-LC01/election/LC-LC01-E20251201/",
+        "accessed_on": "2026-11-22",
+        "election_on": "2025-12-01",
+        "scope_note": "Named electoral groups with reported seats in the Parline election edition beginning 2025-12-01. Historic source labels include coalitions. Legal status and present membership require separate verification. IPU Parline, CC BY-NC-SA 4.0.",
+        "snapshot_sha256": "f85b66db8ee821b35bda7650619b1026813c76418265fa1cac4a30d5747580c6"
+      },
+      "records": [
+        {
+          "name": "Saint Lucia Labour Party (SLP)"
+        },
+        {
+          "name": "United Workers Party (UWP)"
+        }
+      ]
+    },
+    {
+      "country": "LR",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/LR/LR-LC01/election/LR-LC01-E20231010/",
+        "accessed_on": "2026-11-22",
+        "election_on": "2023-10-10",
+        "scope_note": "Named electoral groups with reported seats in the Parline election edition beginning 2023-10-10. Historic source labels include coalitions. Legal status and present membership require separate verification. IPU Parline, CC BY-NC-SA 4.0.",
+        "snapshot_sha256": "7fbe3dcc714e90e3fbd0543645858478ad694bf3606be6a42e08422270e719f0"
+      },
+      "records": [
+        {
+          "name": "Congress for Democratic Change (CDC)"
+        },
+        {
+          "name": "Unity Party (UP)"
+        },
+        {
+          "name": "Collaborating Political Parties (CPP)"
+        },
+        {
+          "name": "Movement for Democracy and Reconstruction (MDR)"
+        },
+        {
+          "name": "People's Unification Party (PUP)"
+        },
+        {
+          "name": "National Democratic Coalition (NDC)"
+        },
+        {
+          "name": "Liberia Restoration Party (LRP)"
+        },
+        {
+          "name": "Liberian National Union (LINU)"
+        },
+        {
+          "name": "Movement for Progressive Change (MPC)"
+        },
+        {
+          "name": "All Liberian Party (ALP)"
+        },
+        {
+          "name": "Vision for Liberia Transformation (VOLT)"
+        }
+      ]
+    },
+    {
+      "country": "MC",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/MC/MC-LC01/election/MC-LC01-E20230205/",
+        "accessed_on": "2026-11-22",
+        "election_on": "2023-02-05",
+        "scope_note": "Named electoral groups with reported seats in the Parline election edition beginning 2023-02-05. Historic source labels include coalitions. Legal status and present membership require separate verification. IPU Parline, CC BY-NC-SA 4.0.",
+        "snapshot_sha256": "78943f19ec5d4535d33afc7108e15d2322bfdf6e09b1a120e0781373f0662784"
+      },
+      "records": [
+        {
+          "name": "Monegasque National Union - l’Union"
+        }
+      ]
+    },
+    {
+      "country": "MM",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/MM/MM-LC01/election/MM-LC01-E20201108/",
+        "accessed_on": "2026-11-22",
+        "election_on": "2020-11-08",
+        "scope_note": "Named electoral groups with reported seats in the Parline election edition beginning 2020-11-08. Historic source labels include coalitions. Legal status and present membership require separate verification. IPU Parline, CC BY-NC-SA 4.0.",
+        "snapshot_sha256": "2dac128bf6e012a10b9c12ea05ba99ec89ad91002969e5f385dcbcec7423eecf"
+      },
+      "records": [
+        {
+          "name": "National League for Democracy (NLD)"
+        },
+        {
+          "name": "Union Solidarity and Development Party (USDP)"
+        },
+        {
+          "name": "Shan National League for Democracy (SNLD)"
+        },
+        {
+          "name": "Arakan National Party (ANP)"
+        },
+        {
+          "name": "Ta'ang National Party (Ta'ang NP)"
+        },
+        {
+          "name": "Pa-O National Organisation (Pa O NO)"
+        },
+        {
+          "name": "Mon Unity Party"
+        },
+        {
+          "name": "Kayah State Democratic Party"
+        },
+        {
+          "name": "Kachin State People's Party"
+        },
+        {
+          "name": "Arakan Front Party"
+        },
+        {
+          "name": "Wa National Party"
+        },
+        {
+          "name": "Zomi Congress for Democracy (Zomi CD)"
+        }
+      ]
+    },
+    {
+      "country": "NI",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/NI/NI-LC01/election/NI-LC01-E20211107/",
+        "accessed_on": "2026-11-22",
+        "election_on": "2021-11-07",
+        "scope_note": "Named electoral groups with reported seats in the Parline election edition beginning 2021-11-07. Historic source labels include coalitions. Legal status and present membership require separate verification. IPU Parline, CC BY-NC-SA 4.0.",
+        "snapshot_sha256": "e0d85bf3790fe4ec18447b1a80e1f905156ded67b3d8f6d97be037e1826a2f61"
+      },
+      "records": [
+        {
+          "name": "Sandinista National Liberation Front (FSLN)"
+        },
+        {
+          "name": "Liberal and Constitutionalist Party (PLC)"
+        },
+        {
+          "name": "Nicaraguan Liberal Alliance (ALN)"
+        },
+        {
+          "name": "Liberal Independent Party (PLI)"
+        },
+        {
+          "name": "Alliance for the Republic (APRE)"
+        },
+        {
+          "name": "YATAMA (Sons of Mother Earth\")"
+        }
+      ]
+    },
+    {
+      "country": "PG",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/PG/PG-LC01/election/PG-LC01-E20220704/",
+        "accessed_on": "2026-11-22",
+        "election_on": "2022-07-04",
+        "scope_note": "Named electoral groups with reported seats in the Parline election edition beginning 2022-07-04. Historic source labels include coalitions. Legal status and present membership require separate verification. IPU Parline, CC BY-NC-SA 4.0.",
+        "snapshot_sha256": "19da91a2771409307a4733c6639e4faa8ed98d34908735e901e51cf2071483cf"
+      },
+      "records": [
+        {
+          "name": "Papua & Niugini Union Pati (PANGU)"
+        },
+        {
+          "name": "People's National Congress Party (PNC)"
+        },
+        {
+          "name": "United Resource Party (URP)"
+        }
+      ]
+    },
+    {
+      "country": "SB",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/SB/SB-LC01/election/SB-LC01-E20240407/",
+        "accessed_on": "2026-11-22",
+        "election_on": "2024-04-17",
+        "scope_note": "Named electoral groups with reported seats in the Parline election edition beginning 2024-04-17. Historic source labels include coalitions. Legal status and present membership require separate verification. IPU Parline, CC BY-NC-SA 4.0.",
+        "snapshot_sha256": "f3793ce3d77bc4b51c477fb82b26bf651c597a9225dffa5afeb4988f3a4c1325"
+      },
+      "records": [
+        {
+          "name": "Ownership, Unity and Responsibility (OUR Party)"
+        },
+        {
+          "name": "Solomon Islands Democratic Party (SIDP)"
+        },
+        {
+          "name": "Solomon Islands United Party (UP)"
+        },
+        {
+          "name": "Solomon Islands People First Party (SIPFP)"
+        },
+        {
+          "name": "Democratic Alliance Party (DAP)"
+        },
+        {
+          "name": "Solomon Islands Kandere Party (SIKP)"
+        },
+        {
+          "name": "Solomon Islands Party for Rural Advancement (SIPRA)"
+        },
+        {
+          "name": "UMI for Change (U4C)"
+        }
+      ]
+    },
+    {
+      "country": "SC",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/SC/SC-LC01/election/SC-LC01-E20250927/",
+        "accessed_on": "2026-11-22",
+        "election_on": "2025-09-27",
+        "scope_note": "Named electoral groups with reported seats in the Parline election edition beginning 2025-09-27. Historic source labels include coalitions. Legal status and present membership require separate verification. IPU Parline, CC BY-NC-SA 4.0.",
+        "snapshot_sha256": "ce9085453b43cd2069b2ec355fd20c703e39219b62d0442f8c68ec27fdd5a875"
+      },
+      "records": [
+        {
+          "name": "United Seychelles (US)"
+        },
+        {
+          "name": "Seychelles Democratic Alliance (Linyon Demokratik Seselwa, LDS)"
+        }
+      ]
+    },
+    {
+      "country": "SD",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/SD/SD-LC01/election/SD-LC01-E20150413/",
+        "accessed_on": "2026-11-22",
+        "election_on": "2015-04-13",
+        "scope_note": "Named electoral groups with reported seats in the Parline election edition beginning 2015-04-13. Historic source labels include coalitions. Legal status and present membership require separate verification. IPU Parline, CC BY-NC-SA 4.0.",
+        "snapshot_sha256": "b80fab809ea56a59233c5b51c84295d1af69f974c3ad92475bbdb2e14a2e0f63"
+      },
+      "records": [
+        {
+          "name": "National Congress Party (NCP)"
+        },
+        {
+          "name": "Democratic Unionist Party"
+        }
+      ]
+    },
+    {
+      "country": "TD",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/TD/TD-LC01/election/TD-LC01-E20241229/",
+        "accessed_on": "2026-11-22",
+        "election_on": "2024-12-29",
+        "scope_note": "Named electoral groups with reported seats in the Parline election edition beginning 2024-12-29. Historic source labels include coalitions. Legal status and present membership require separate verification. IPU Parline, CC BY-NC-SA 4.0.",
+        "snapshot_sha256": "34a8cc94fd6ed5171274aa571a760106405a127cdabca4f329bf13af744dc936"
+      },
+      "records": [
+        {
+          "name": "Patriotic Salvation Movement (MPS)"
+        },
+        {
+          "name": "Rally of Chadian Nationalists/Awakening (RNDT/ Le Réveil)"
+        },
+        {
+          "name": "Rally for Democracy and Progress (RDP)"
+        },
+        {
+          "name": "National Union for Democracy and Renewal (UNDR)"
+        },
+        {
+          "name": "Peace and social cohesion (PCS)"
+        },
+        {
+          "name": "Movement of Chadian Patriots for the Republic (MPTR)"
+        },
+        {
+          "name": "Party for Freedoms and Development (PLD)"
+        },
+        {
+          "name": "Union for Renewal and Democracy (URD)"
+        }
+      ]
+    },
+    {
+      "country": "TG",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/TG/TG-LC01/election/TG-LC01-E20240429/",
+        "accessed_on": "2026-11-22",
+        "election_on": "2024-04-29",
+        "scope_note": "Named electoral groups with reported seats in the Parline election edition beginning 2024-04-29. Historic source labels include coalitions. Legal status and present membership require separate verification. IPU Parline, CC BY-NC-SA 4.0.",
+        "snapshot_sha256": "f6eb7351ccc6a8e003d1c4c13f2143c17d66f72b37b044de1fe10a23dd146f08"
+      },
+      "records": [
+        {
+          "name": "Union for the Republic (UNIR)"
+        },
+        {
+          "name": "Alliance of Democrats for Integral Development (ADDI)"
+        },
+        {
+          "name": "National Alliance for Change (ANC)"
+        },
+        {
+          "name": "Dynamic for the Majority of the People (DMP)"
+        },
+        {
+          "name": "Democratic Forces for the Republic (FDR)"
+        }
+      ]
+    },
+    {
+      "country": "VC",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/VC/VC-LC01/election/VC-LC01-E20251127/",
+        "accessed_on": "2026-11-22",
+        "election_on": "2025-11-27",
+        "scope_note": "Named electoral groups with reported seats in the Parline election edition beginning 2025-11-27. Historic source labels include coalitions. Legal status and present membership require separate verification. IPU Parline, CC BY-NC-SA 4.0.",
+        "snapshot_sha256": "4f866757aeb4ad9bff2aa702e60f6fd04b9ba75949faf80e68a5f890a49e95cb"
+      },
+      "records": [
+        {
+          "name": "New Democratic Party (NDP)"
+        },
+        {
+          "name": "United Labour Party (ULP)"
+        }
+      ]
+    },
+    {
+      "country": "VN",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/VN/VN-LC01/election/VN-LC01-E20260315/",
+        "accessed_on": "2026-11-22",
+        "election_on": "2026-03-15",
+        "scope_note": "Named electoral groups with reported seats in the Parline election edition beginning 2026-03-15. Historic source labels include coalitions. Legal status and present membership require separate verification. IPU Parline, CC BY-NC-SA 4.0.",
+        "snapshot_sha256": "61d487f727ecf553bd5604852e4138961de546ddc64ddd67161f73370a445c36"
+      },
+      "records": [
+        {
+          "name": "Communist Party"
+        }
+      ]
+    },
+    {
+      "country": "VU",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/VU/VU-LC01/election/VU-LC01-E20250116/",
+        "accessed_on": "2026-11-22",
+        "election_on": "2025-01-16",
+        "scope_note": "Named electoral groups with reported seats in the Parline election edition beginning 2025-01-16. Historic source labels include coalitions. Legal status and present membership require separate verification. IPU Parline, CC BY-NC-SA 4.0.",
+        "snapshot_sha256": "85a51c1372db167a1bbebd04b476f1b8a443bfe1c7902900584f96263b186a10"
+      },
+      "records": [
+        {
+          "name": "Leaders Party of Vanuatu (LPV)"
+        },
+        {
+          "name": "Vanua'aku Pati (VP)"
+        },
+        {
+          "name": "Iauko Group (IG)"
+        },
+        {
+          "name": "Union of Moderate Parties (UMP)"
+        },
+        {
+          "name": "Rural Development Party (RDP)"
+        },
+        {
+          "name": "Graon mo Jastis Pati (Land and Justice Party, GJP)"
+        },
+        {
+          "name": "Reunification Movement for Change (RMC)"
+        },
+        {
+          "name": "Vanuatu Green Confederation Party (GC)"
+        },
+        {
+          "name": "National United Party (NUP)"
+        },
+        {
+          "name": "Laverwo Party"
+        },
+        {
+          "name": "Vanuatu Progressive Development Party (VPDP)"
+        },
+        {
+          "name": "Namarakieana Movement"
+        },
+        {
+          "name": "Nagriamel Movement"
+        },
+        {
+          "name": "Ngwasoanda Custom Movement (NCM)"
+        }
+      ]
+    },
+    {
+      "country": "YE",
+      "entity_kind": "electoral_label",
+      "source": {
+        "authority": "Inter-Parliamentary Union · Parline",
+        "url": "https://data.ipu.org/parliament/YE/YE-LC01/election/YE-LC01-E20030427/",
+        "accessed_on": "2026-11-22",
+        "election_on": "2003-04-27",
+        "scope_note": "Named electoral groups with reported seats in the Parline election edition beginning 2003-04-27. Historic source labels include coalitions. Legal status and present membership require separate verification. IPU Parline, CC BY-NC-SA 4.0.",
+        "snapshot_sha256": "2ae0c4f61bea2f4f1fc94d3c73e2e3f157afd05b3779602d941eef13480b4527"
+      },
+      "records": [
+        {
+          "name": "General People's Congress (GPC)"
+        },
+        {
+          "name": "Yemeni Congregation for Reform (Islah)"
+        },
+        {
+          "name": "Yemeni Socialist Party"
+        },
+        {
+          "name": "Nasserite Unionist Popular Organization"
+        },
+        {
+          "name": "Arab Baath Socialist Party"
+        }
+      ]
+    }
+  ]
+}

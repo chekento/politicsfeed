@@ -445,6 +445,27 @@
     "mapNavHelp": "Use plus and minus to zoom, then use the arrows to pan. Escape resets the view.",
     "districtLoading": "Loading district map…",
     "regionOfficialCode": "Area code {code}",
-    "regionDataDate": "Area directory · {date}"
+    "regionDataDate": "Area directory · {date}",
+    "parlTab": "Parliamentary elections",
+    "parlTitle": "Parliamentary elections worldwide",
+    "parlCoverage": "Election reports for {count} of {total} countries. Seat figures are available for {seats}. Data checked {date}.",
+    "parlChoose": "Choose or change country",
+    "parlFind": "Find by country name or code",
+    "parlMatches": "Countries found: {count}",
+    "parlScope": "Figures refer to the latest lower or single chamber election in this dataset. Subsequent changes can affect the current composition.",
+    "parlProvisional": "The source marks these results as provisional or unofficial.",
+    "parlTable": "Seats reported at the election",
+    "parlUnknown": "Unreported",
+    "parlNoSeats": "This report has no breakdown of seats by group.",
+    "parlNoReport": "This edition includes no election report for this country.",
+    "parlNoReportShort": "No election report",
+    "parlUnavailable": "The election dataset is currently unavailable.",
+    "parlMore": "Show more countries",
+    "parlSource": "Open election report on IPU Parline",
+    "parlPartyLink": "View parties in this country",
+    "parlCountryLink": "View parliamentary election · {country}",
+    "parlCatalogDate": "Party catalog as of {date}",
+    "parlMethod": "About these seat figures",
+    "electionCenterTitle": "Election center"
   }
 }

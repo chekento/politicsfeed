@@ -30,6 +30,7 @@ try:
     page.locator('.hero h1').wait_for()
     assert page.locator('html').get_attribute('data-theme')=='light'
     if route=='elections':
+     page.get_by_role('button',name='Amtliche Ergebnisse',exact=True).click()
      page.locator('.election-region').first.wait_for()
      page.locator('.election-area-controls>summary').click()
     for node in page.locator('.field,.search-field,.btn.outline,.stat .num,.stat .label,.stat .micro,.dash-card-value,.dash-card-label,.dash-card-detail').all():
