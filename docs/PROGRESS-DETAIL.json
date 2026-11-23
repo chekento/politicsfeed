@@ -28,7 +28,7 @@
     "germany_districts": 401,
     "germany_municipalities": 10747,
     "germany_directory_edition": "2026-01-31",
-    "ui_keys": 520,
+    "ui_keys": 559,
     "ui_languages": [
       "de",
       "en",
@@ -51,7 +51,12 @@
     "international_events": 11,
     "international_bulletins": 49,
     "european_election_terms": 10,
-    "european_delegation_results": 193
+    "european_delegation_results": 193,
+    "eu_list_results": 1711,
+    "eu_turnout_values": 212,
+    "eu_turnout_years": 16,
+    "campaign_materials": 56,
+    "campaign_elections": 2
   },
   "targets": [
     {
@@ -311,10 +316,10 @@
         {
           "task": "Internationaler Bestand amtlicher Wahlarchive",
           "weight": 15,
-          "percent": 30,
+          "percent": 35,
           "basis": "Umsetzungsschätzung",
-          "next": "Drei nationale Ergebnisarchive, 193 IPU-Wahlberichte und zehn Europawahlen mit den nationalen Delegationen. Weitere Primärarchive und regionale Ergebnisse sind offen.",
-          "evidence": "docs/INTERNATIONALE-INSTITUTIONEN.md"
+          "next": "Zusätzlich liegen nationale Listensitze für alle zehn regulären Europawahlen vor. Weitere nationale Primärarchive bleiben offen.",
+          "evidence": "docs/WAHLARCHIV-ENTWICKLUNG.md"
         },
         {
           "task": "Automatisch gepflegter Wahlkalender",
@@ -351,10 +356,10 @@
         {
           "task": "Wahlkampf-/Debatten-/Programmzentrum",
           "weight": 5,
-          "percent": 0,
+          "percent": 50,
           "basis": "Umsetzungsschätzung",
-          "next": "Über einzelne externe Quelleneinstiege hinaus ausbauen.",
-          "evidence": "docs/ROADMAP.md"
+          "next": "Zwei historische Wahlen; Materialart, Suchfeld, 29 deutsche Parteiporträts und drei Debattenquellen. Weitere Länder, Wahlgänge und laufende Wahlkämpfe fehlen.",
+          "evidence": "docs/WAHLARCHIV-ENTWICKLUNG.md"
         }
       ]
     },
@@ -569,10 +574,10 @@
         {
           "task": "Weitere reale politische Zeitreihen",
           "weight": 10,
-          "percent": 0,
+          "percent": 70,
           "basis": "Umsetzungsschätzung",
-          "next": "Quellen und versionierte Datenverträge fehlen.",
-          "evidence": "docs/ROADMAP.md"
+          "next": "Wahlbeteiligung und Zusammensetzung des Europäischen Parlaments mit Landesvergleich. Weitere Institutionen und nationale Zeitreihen bleiben offen.",
+          "evidence": "docs/WAHLARCHIV-ENTWICKLUNG.md"
         }
       ]
     },
@@ -856,5 +861,6 @@
         }
       ]
     }
-  ]
+  ],
+  "source_stage": "Entwicklungsstand nach 0.1.38"
 }

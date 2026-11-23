@@ -42,8 +42,10 @@ def render(data):
     overall,_,rows=calculate(data)
     count=sum(len(c['items']) for c in data['targets'])
     m=data['measured']
+    source_stage=data.get('source_stage')
+    channel=f"Quellstand: {source_stage}. Letzte Test-APK: `{data['build']}`." if source_stage else f"Testkanal: `{data['build']}`."
     lines=[f"# PoliticsFeed · detaillierter Entwicklungsstand {data['as_of']}",'',
-           f"**Gewichtete Gesamt-Umsetzungsschätzung: {percent(overall)}**, berechnet aus **{count} Teilzielen**. Testkanal: `{data['build']}`.",'',data['method'],'',
+           f"**Gewichtete Gesamt-Umsetzungsschätzung: {percent(overall)}**, berechnet aus **{count} Teilzielen**. {channel}",'',data['method'],'',
            f"Designabgleich: {m['reference_checks_passed']} von 50 Kriterien erreicht. Vorlagen für {m['reference_screens_available']} von zehn Ansichten lagen vor. Die frühere pauschale 49,4-%-Schätzung verwendete eine gröbere Methode.",'',
            '## Bereichsübersicht','', '| Bereich | Gewicht | Umsetzungsstand |','| --- | ---: | ---: |']
     for category,value in rows:lines.append(f"| {category['target']} | {category['weight']} % | {percent(value)} |")
@@ -62,6 +64,8 @@ def render(data):
             f"| Kreisgrenzen | {m['district_boundaries']}/{m['germany_districts']} Kreise | Kartenausgabe {m['boundary_edition']}, deutschlandweiter Schlüsselabgleich |",
             f"| IPU-Parlamentswahlen | {m['parliament_elections']}/195 Länder, davon {m['parliament_seat_countries']} mit Sitzangaben | Je Land die jüngste im Import enthaltene Wahl der unteren oder einzigen Kammer |",
             f"| Europawahlergebnisse | {m['european_election_terms']} Wahlperioden, {m['european_delegation_results']} Länderergebnisse | Fraktionssitze bei der konstituierenden Sitzung jeder Wahlperiode |",
+            f"| Europäische Wahlstatistik | {m['eu_list_results']} nationale Listenergebnisse | {m['eu_turnout_values']} Beteiligungswerte in {m['eu_turnout_years']} Wahljahren |",
+            f"| Wahlkampfmaterial | {m['campaign_materials']} Quellen in {m['campaign_elections']} Wahlen | Programme, Porträts und Debatten |",
             f"| Internationale Institutionen | {m['international_institutions']} Profile, {m['international_events']} Ereignisse, {m['international_bulletins']} Pressemitteilungen | Kuratierte Auswahl mit getrennten Ereignistypen und Quellenlinks |",
             f"| Amtlicher Wahlkalender | {m['election_calendar_dates']} Termine in {m['election_calendar_countries']} Ländern | Geprüfte Auswahl mit Quellen, automatischer Import offen |",
             f"| Offline-UI | {m['ui_keys']} eigene Schlüssel je DE/EN/FR/ES | Vier teilweise lokalisierte Sprachen, kein Anteil aller Sprachen der Welt |",'',

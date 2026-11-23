@@ -52,7 +52,8 @@
   }
   if(state.view==='elections'&&state.electionTab!=='news'){
    const status=hero?.querySelector('.page-status');
-   if(status && state.electionTab==='institutions')status.textContent=L("instTab");
+   if(status && state.electionTab==='campaign')status.textContent=L('campTab');
+   else if(status && state.electionTab==='institutions')status.textContent=L("instTab");
    else if(status && state.electionTab==='parliaments')status.textContent='IPU · Parline';
    else if(status)status.textContent=state.electionTab==='results'
      ?electionRegistry.valid?'Wahlarchiv · Amtliche Endergebnisse':'Wahlarchiv · Daten nicht verfügbar'

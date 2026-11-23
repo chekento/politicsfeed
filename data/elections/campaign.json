@@ -1,0 +1,362 @@
+{
+  "schema": 1,
+  "checked_on": "2026-11-23",
+  "elections": [
+    {
+      "id": "de-btw-2025",
+      "country": "DE",
+      "name": {
+        "de": "Bundestagswahl 2025",
+        "en": "German federal election 2025",
+        "fr": "Élections fédérales allemandes de 2025",
+        "es": "Elecciones federales alemanas de 2025"
+      },
+      "source": "https://www.abgeordnetenwatch.de/bundestag/bundestag-wahl-2025/wahlprogramme",
+      "roster": "https://www.bundeswahlleiterin.de/bundestagswahlen/2025/wahlbewerber.html",
+      "entries": [
+        {
+          "label": "SPD",
+          "kind": "programme",
+          "url": "https://www.abgeordnetenwatch.de/sites/default/files/election-program-files/spdbtw25wahlprogramm.pdf",
+          "format": "pdf"
+        },
+        {
+          "label": "CDU/CSU",
+          "kind": "programme",
+          "url": "https://www.abgeordnetenwatch.de/sites/default/files/election-program-files/cducsubtw25wahlprogramm.pdf",
+          "format": "pdf"
+        },
+        {
+          "label": "Bündnis 90/Die Grünen",
+          "kind": "programme",
+          "url": "https://www.gruene.de/artikel/zusammen-wachsen"
+        },
+        {
+          "label": "FDP",
+          "kind": "programme",
+          "url": "https://www.abgeordnetenwatch.de/sites/default/files/election-program-files/fdpbtw25wahlprogramm.pdf",
+          "format": "pdf"
+        },
+        {
+          "label": "AfD",
+          "kind": "programme",
+          "url": "https://www.abgeordnetenwatch.de/sites/default/files/election-program-files/afdbundestagswahlprogramm2025.pdf",
+          "format": "pdf"
+        },
+        {
+          "label": "Die Linke",
+          "kind": "programme",
+          "url": "https://www.abgeordnetenwatch.de/sites/default/files/election-program-files/btw25linkewahlprogramm.pdf",
+          "format": "pdf"
+        },
+        {
+          "label": "Bayernpartei",
+          "kind": "programme",
+          "url": "https://www.abgeordnetenwatch.de/sites/default/files/election-program-files/bayernparteibtw-2025wahlprogramm.pdf",
+          "format": "pdf"
+        },
+        {
+          "label": "BSW",
+          "kind": "programme",
+          "url": "https://www.abgeordnetenwatch.de/sites/default/files/election-program-files/bswbtw-2025wahlprogramm.pdf",
+          "format": "pdf"
+        },
+        {
+          "label": "Bündnis Deutschland",
+          "kind": "programme",
+          "url": "https://www.abgeordnetenwatch.de/sites/default/files/election-program-files/bundnis-deutschlandbtw-2025wahlprogramm.pdf",
+          "format": "pdf"
+        },
+        {
+          "label": "Die PARTEI",
+          "kind": "programme",
+          "url": "https://www.die-partei.de/btw25/"
+        },
+        {
+          "label": "dieBasis",
+          "kind": "programme",
+          "url": "https://www.abgeordnetenwatch.de/sites/default/files/election-program-files/diebasisbtw2025wahlprogramm.pdf",
+          "format": "pdf"
+        },
+        {
+          "label": "FREIE WÄHLER",
+          "kind": "programme",
+          "url": "https://www.abgeordnetenwatch.de/sites/default/files/election-program-files/freie-wahlerbtw-2025-wahlprogramm.pdf",
+          "format": "pdf"
+        },
+        {
+          "label": "Menschliche Welt",
+          "kind": "principles",
+          "url": "https://www.menschlichewelt.de/wahlprogramm/"
+        },
+        {
+          "label": "MLPD",
+          "kind": "short",
+          "url": "https://www.abgeordnetenwatch.de/sites/default/files/election-program-files/mlpdbtw-2025kurzpgramm.pdf",
+          "format": "pdf"
+        },
+        {
+          "label": "ÖDP",
+          "kind": "programme",
+          "url": "https://www.abgeordnetenwatch.de/sites/default/files/election-program-files/odpbtw-2025wahlprogramm.pdf",
+          "format": "pdf"
+        },
+        {
+          "label": "Partei der Humanisten",
+          "kind": "programme",
+          "url": "https://www.abgeordnetenwatch.de/sites/default/files/election-program-files/pdhbtw2025wahlprogramm.pdf",
+          "format": "pdf"
+        },
+        {
+          "label": "Partei des Fortschritts (PdF)",
+          "kind": "programme",
+          "url": "https://www.abgeordnetenwatch.de/sites/default/files/election-program-files/pdf-btw-2025wahlprogramm.pdf",
+          "format": "pdf"
+        },
+        {
+          "label": "Partei für Verjüngungsforschung",
+          "kind": "programme",
+          "url": "https://verjuengungsforschung.de/wahlprogramm-fuer-die-bundestagswahl-2025"
+        },
+        {
+          "label": "Piratenpartei Deutschland",
+          "kind": "programme",
+          "url": "https://wiki.piratenpartei.de/Bundestagswahl_2025/Wahlprogramm"
+        },
+        {
+          "label": "SSW",
+          "kind": "programme",
+          "url": "https://www.abgeordnetenwatch.de/sites/default/files/election-program-files/sswbtw2025wahlprogramm.pdf",
+          "format": "pdf"
+        },
+        {
+          "label": "Tierschutzpartei",
+          "kind": "programme",
+          "url": "https://www.abgeordnetenwatch.de/sites/default/files/election-program-files/tierschutzpartei-btw-programm-2025.pdf",
+          "format": "pdf"
+        },
+        {
+          "label": "Volt",
+          "kind": "programme",
+          "url": "https://www.abgeordnetenwatch.de/sites/default/files/election-program-files/voltbtw2025wahlprogramm.pdf",
+          "format": "pdf"
+        },
+        {
+          "label": "MERA25",
+          "kind": "short",
+          "url": "https://www.abgeordnetenwatch.de/sites/default/files/election-program-files/mera25btw2025flyer.pdf",
+          "format": "pdf"
+        },
+        {
+          "label": "Sozialistische Gleichheitspartei (SGP)",
+          "kind": "statement",
+          "url": "https://www.wsws.org/de/articles/2025/01/16/wahl-j16.html"
+        },
+        {
+          "label": "Das Duell – Scholz gegen Merz",
+          "kind": "debate",
+          "date": "2025-02-09",
+          "url": "https://www.ardmediathek.de/video/ard-sondersendung/das-duell-scholz-gegen-merz/das-erste/Y3JpZDovL2Rhc2Vyc3RlLmRlL2FyZC1zb25kZXJzZW5kdW5nLzIwMjUtMDItMDlfMjAtMTUtTUVa"
+        },
+        {
+          "label": "Die Schlussrunde",
+          "kind": "debate",
+          "date": "2025-02-20",
+          "url": "https://www.ardmediathek.de/video/ard-sondersendung/bundestagswahl-2025-oder-die-schlussrunde/das-erste/Y3JpZDovL2Rhc2Vyc3RlLmRlL2FyZC1zb25kZXJzZW5kdW5nLzIwMjUtMDItMjBfMjItMDAtTUVa"
+        },
+        {
+          "label": "SPD",
+          "kind": "profile",
+          "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558913/sozialdemokratische-partei-deutschlands/",
+          "name": "Sozialdemokratische Partei Deutschlands"
+        },
+        {
+          "label": "CDU",
+          "kind": "profile",
+          "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558916/christlich-demokratische-union-deutschlands/",
+          "name": "Christlich Demokratische Union Deutschlands"
+        },
+        {
+          "label": "GRÜNE",
+          "kind": "profile",
+          "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558917/buendnis-90-die-gruenen/",
+          "name": "BÜNDNIS 90/DIE GRÜNEN"
+        },
+        {
+          "label": "FDP",
+          "kind": "profile",
+          "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558918/freie-demokratische-partei/",
+          "name": "Freie Demokratische Partei"
+        },
+        {
+          "label": "AfD",
+          "kind": "profile",
+          "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558919/alternative-fuer-deutschland/",
+          "name": "Alternative für Deutschland"
+        },
+        {
+          "label": "CSU",
+          "kind": "profile",
+          "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/559080/christlich-soziale-union-in-bayern-e-v/",
+          "name": "Christlich-Soziale Union in Bayern e.V."
+        },
+        {
+          "label": "Die Linke",
+          "kind": "profile",
+          "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558920/die-linke/"
+        },
+        {
+          "label": "FREIE WÄHLER",
+          "kind": "profile",
+          "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558922/freie-waehler/"
+        },
+        {
+          "label": "Tierschutzpartei",
+          "kind": "profile",
+          "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558923/partei-mensch-umwelt-tierschutz/",
+          "name": "PARTEI MENSCH UMWELT TIERSCHUTZ"
+        },
+        {
+          "label": "dieBasis",
+          "kind": "profile",
+          "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558924/basisdemokratische-partei-deutschland/",
+          "name": "Basisdemokratische Partei Deutschland"
+        },
+        {
+          "label": "Die PARTEI",
+          "kind": "profile",
+          "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558925/partei-fuer-arbeit-rechtsstaat-tierschutz-elitenfoerderung-und-basisdemokratische-initiative/",
+          "name": "Partei für Arbeit, Rechtsstaat, Tierschutz, Elitenförderung und basisdemokratische Initiative"
+        },
+        {
+          "label": "Die Gerechtigkeitspartei – Team Todenhöfer",
+          "kind": "profile",
+          "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558926/die-gerechtigkeitspartei-team-todenhoefer/"
+        },
+        {
+          "label": "PIRATEN",
+          "kind": "profile",
+          "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558927/piratenpartei-deutschland/",
+          "name": "Piratenpartei Deutschland"
+        },
+        {
+          "label": "Volt",
+          "kind": "profile",
+          "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558928/volt-deutschland/",
+          "name": "Volt Deutschland"
+        },
+        {
+          "label": "ÖDP",
+          "kind": "profile",
+          "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558929/oekologisch-demokratische-partei/",
+          "name": "Ökologisch-Demokratische Partei"
+        },
+        {
+          "label": "SSW",
+          "kind": "profile",
+          "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558921/suedschleswigscher-waehlerverband/",
+          "name": "Südschleswigscher Wählerverband"
+        },
+        {
+          "label": "Verjüngungsforschung",
+          "kind": "profile",
+          "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558930/partei-fuer-verjuengungsforschung/",
+          "name": "Partei für Verjüngungsforschung"
+        },
+        {
+          "label": "PdH",
+          "kind": "profile",
+          "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558931/partei-der-humanisten-fakten-freiheit-fortschritt/",
+          "name": "Partei der Humanisten"
+        },
+        {
+          "label": "Bündnis C",
+          "kind": "profile",
+          "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558932/buendnis-c-christen-fuer-deutschland/",
+          "name": "Bündnis C - Christen für Deutschland"
+        },
+        {
+          "label": "BP",
+          "kind": "profile",
+          "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558933/bayernpartei/",
+          "name": "Bayernpartei"
+        },
+        {
+          "label": "MLPD",
+          "kind": "profile",
+          "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558934/marxistisch-leninistische-partei-deutschlands/",
+          "name": "Marxistisch-Leninistische Partei Deutschlands"
+        },
+        {
+          "label": "MENSCHLICHE WELT",
+          "kind": "profile",
+          "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558935/menschliche-welt/"
+        },
+        {
+          "label": "PdF",
+          "kind": "profile",
+          "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558936/partei-des-fortschritts/",
+          "name": "Partei des Fortschritts"
+        },
+        {
+          "label": "SGP",
+          "kind": "profile",
+          "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558937/sozialistische-gleichheitspartei-vierte-internationale/",
+          "name": "Sozialistische Gleichheitspartei, Vierte Internationale"
+        },
+        {
+          "label": "BüSo",
+          "kind": "profile",
+          "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558938/buergerrechtsbewegung-solidaritaet/",
+          "name": "Bürgerrechtsbewegung Solidarität"
+        },
+        {
+          "label": "BÜNDNIS DEUTSCHLAND",
+          "kind": "profile",
+          "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558939/buendnis-deutschland/"
+        },
+        {
+          "label": "BSW",
+          "kind": "profile",
+          "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558940/buendnis-sahra-wagenknecht-vernunft-und-gerechtigkeit/",
+          "name": "Bündnis Sahra Wagenknecht - Vernunft und Gerechtigkeit"
+        },
+        {
+          "label": "MERA25",
+          "kind": "profile",
+          "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558941/mera25-gemeinsam-fuer-europaeische-unabhaengigkeit/",
+          "name": "MERA25 - Gemeinsam für Europäische Unabhängigkeit"
+        },
+        {
+          "label": "WerteUnion",
+          "kind": "profile",
+          "url": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558942/werteunion/"
+        }
+      ],
+      "start": "2025-02-23",
+      "end": "2025-02-23"
+    },
+    {
+      "id": "eu-ep-2024",
+      "country": "EU",
+      "start": "2024-06-06",
+      "end": "2024-06-09",
+      "source": "https://www.europarl.europa.eu/news/en/press-room",
+      "roster": "https://results.elections.europa.eu/en/",
+      "name": {
+        "de": "Europawahl 2024",
+        "en": "European elections 2024",
+        "fr": "Élections européennes de 2024",
+        "es": "Elecciones europeas de 2024"
+      },
+      "entries": [
+        {
+          "kind": "debate",
+          "label": "Eurovision Debate 2024",
+          "date": "2024-05-23",
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20240507IPR21409/eurovision-debate-lead-candidates-for-commission-presidency-to-debate-on-23-may"
+        }
+      ]
+    }
+  ]
+}

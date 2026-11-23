@@ -338,3 +338,22 @@ input::placeholder,textarea::placeholder{color:#aac5d3;opacity:1}
 .inst-table th small {display:block;color:var(--muted);font-weight:400}
 .inst-table th:last-child,.inst-table td {width:24%;text-align:end}
 .inst-seat-bar {display:block;background:var(--accent);height:4px;border-radius:8px}
+
+.eu-modes {display:flex;flex-wrap:wrap;gap:.4rem;margin:.6rem 0 .85rem}
+.eu-modes .pill {min-height:40px}
+.eu-history,.eu-lists {width:100%;table-layout:fixed;font-variant-numeric:tabular-nums}
+.eu-history th,.eu-history td,.eu-lists th,.eu-lists td {overflow-wrap:anywhere;vertical-align:top}
+.eu-history th:first-child {width:17%}
+.eu-history thead th:not(:first-child),.eu-history td,.eu-lists thead th:not(:first-child),.eu-lists td {text-align:right}
+.eu-history .eu-reading,.eu-history .eu-bar {display:block}
+.eu-bar {margin:.25rem 0 .05rem auto;height:4px;border-radius:2px;background:var(--aqua,#49d9bb)}
+.eu-bar.eu-baseline {background:#699fdc}
+.eu-lists th:first-child {width:54%}
+.eu-lists tbody th {text-align:start}
+.eu-lists small,.eu-preliminary {display:block;font-size:.8em;font-weight:400;line-height:1.35}
+.eu-lists .eu-coalition {font-weight:650}
+@media(max-width:480px){.eu-history th,.eu-history td,.eu-lists th,.eu-lists td {padding:.45rem .22rem}}
+.campaign-entries {list-style:none;padding:0;margin:.4rem 0 1rem}
+.campaign-entries li {padding:.6rem .1rem;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.campaign-name,.campaign-entries small {display:block;line-height:1.4}
+.campaign-panel .inst-field {min-width:0}

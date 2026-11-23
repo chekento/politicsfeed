@@ -1,3 +1,9 @@
+# In Entwicklung nach Lab 0.1.38
+
+- Europawahlen bieten Fraktionssitze, nationale Listen sowie Zeitreihen für Wahlbeteiligung und Zusammensetzung des Parlaments. Ein Länderwechsel vergleicht die Werte mit der EU desselben Jahres.
+- Das Wahlkampfarchiv macht Bundestagswahlprogramme, Kurzfassungen, unabhängige Parteiporträts und Debattenquellen durchsuchbar. Beide neuen Bestände können im Wahlpaket aktualisiert werden.
+- Beim Start werden voneinander unabhängige Kataloge parallel eingelesen. [Daten, Quellen und Prüfungen](docs/WAHLARCHIV-ENTWICKLUNG.md).
+
 # Lab 0.1.38 · 23.11.2026
 
 - In Nachrichten und Wahlen öffnet **International** dieselben 20 Institutionen. Die Auswahl bleibt beim Wechsel erhalten. Der Newsroom kennzeichnet Herausgeber und Erwähnungen. Das Wahlzentrum zeigt Wahlen, Sitzungen und Gipfel mit eigenen Filtern und Originalquellen.

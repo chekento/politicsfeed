@@ -1165,11 +1165,12 @@ function verifiedRegionPanel(){
 function elections(){
   view.append(hero("ELECTION COMMAND",L("electionCenterTitle"),"Schneller Länderwechsel, nachvollziehbare Stichwortanalyse und Originalquellen. Nachrichtentitel über Wahlen sind etwas anderes als Wahlresultate, Hochrechnungen oder Umfragen."));
   const tabs=E("div","pill-row election-tabs");tabs.setAttribute("role","group");tabs.setAttribute("aria-label","Bereich des Wahlzentrums");
-  for(const [id,label] of [["calendar",L("calendarTab")],["parliaments",L("parlTab")],["institutions",L("instTab")],["results",L("calendarResults")],["news",L("calendarNews")]]){
+  for(const [id,label] of [["calendar",L("calendarTab")],["parliaments",L("parlTab")],["institutions",L("instTab")],["campaign",L("campTab")],["results",L("calendarResults")],["news",L("calendarNews")]]){
     const selected=(state.electionTab||"calendar")===id,b=B(label,()=>{state.electionTab=id;render();view.querySelector('[data-election-tab="'+id+'"]')?.focus({preventScroll:true})},"pill"+(selected?" selected":""));
     b.dataset.electionTab=id;b.setAttribute("aria-pressed",String(selected));tabs.append(b)
   }view.append(tabs);
   if(!state.electionTab||state.electionTab==="calendar"){view.append(liveCatalogBar("elections"),electionCalendarPanel());return}
+  if(state.electionTab==="campaign"){view.append(window.PoliticsCampaign.render(electionCalendar.campaign),liveCatalogBar("elections"));return}
   if(state.electionTab==="institutions"){view.append(window.PoliticsInstitutionUI.workspace("events"),liveCatalogBar("elections"));return}
   if(state.electionTab==="parliaments"){
     view.append(window.PoliticsParliamentResults.render(electionCalendar.parliaments,state.parliamentCountry,{
@@ -2039,7 +2040,7 @@ function render(){
   catalogNeedsRender=false;paintLiveCatalog();
   renderNewsCache=null;renderSourceIndex=null;
 }
-async function boot(){
+async function loadBundledNews(){
   try{
     const responses=await Promise.all([fetch("config/sources.json",{cache:"no-store"}),fetch("data/news.json",{cache:"no-store"})]);
     if(responses.some(r=>!r.ok))throw new Error("Snapshot oder Quellenliste konnte nicht geladen werden");
@@ -2056,6 +2057,9 @@ async function boot(){
     sync.textContent="Daten nicht geladen";
     news.status="not_yet_fetched";
   }
+}
+
+async function loadBundledParties(){
   try{
     const responses=await Promise.all([
       fetch("data/parties.json",{cache:"no-store"}),
@@ -2067,6 +2071,9 @@ async function boot(){
     partyRegistry=ready.model.registry;partyCoverage=ready.model.coverage;
     liveCatalog.setBundled("parties",ready.model,ready.day);
   }catch(err){console.warn("PoliticsFeed party coverage not loaded:",err);}
+}
+
+async function loadMediaLinks(){
   try{
     const responses=await Promise.all([
       fetch("config/media-search.json",{cache:"no-store"}),
@@ -2081,18 +2088,30 @@ async function boot(){
     if(!Array.isArray(mediaSearch.terms)||!Array.isArray(mediaSearch.time_scopes)||
        !Array.isArray(wikipediaLinks.direct_article_links))throw Error("Ungültige Medienverknüpfungsdaten");
   }catch(err){console.warn("PoliticsFeed media research config not loaded:",err);}
+}
+
+async function loadPartyRegisters(){
   try{
     const response=await fetch("config/party-registers.json",{cache:"no-store"});
     if(response.ok){const data=await response.json();if(Array.isArray(data.registries))partyRegisters=data}
   }catch(err){console.warn("Party registry navigation not loaded:",err)}
+}
+
+async function loadSourceHistory(){
   try{
     const result=await fetch("data/source-health-history.json",{cache:"no-store"});
     if(result.ok){const history=await result.json();if(history&&typeof history.days==="object")sourceHistory=history}
   }catch(err){console.warn("Optional RSS source history unavailable:",err)}
+}
+
+async function loadNewsHistory(){
   try{
     const response=await fetch("data/news-history.json",{cache:"no-store"});
     if(response.ok){const data=await response.json();if(data&&typeof data.days==="object")newsHistory=data}
   }catch(err){console.warn("Optional first-observed news history unavailable:",err)}
+}
+
+async function loadBundledGovernments(){
   try{
     const response=await fetch("data/governments.json",{cache:"no-store"});
     if(!response.ok)throw Error("Registry missing");
@@ -2105,6 +2124,9 @@ async function boot(){
     const events=window.PoliticsGovernments.loadEvents(await response.json(),governmentRegistry.entities,ISO);
     governmentEvents={events:events.events,loaded:events.valid,issues:events.issues};
   }catch(err){governmentEvents={events:[],loaded:false,issues:["Government notices could not be loaded"]};console.warn("PoliticsFeed government notices:",err)}
+}
+
+async function loadBundledRegions(){
   try{
     const [directoryResponse,metadata]=await Promise.all([
       fetch("config/regions.json"),
@@ -2133,24 +2155,26 @@ async function boot(){
     const checked=[directory.defaults?.checked_on,metadata?.retrieved_on].filter(Boolean).sort().at(-1);
     liveCatalog.setBundled("regions",bundled,checked,revisions);
   }catch(err){console.warn("Regional layer unavailable",err)}
+}
+
+async function loadBundestagResults(){
   try{const r=await fetch("data/elections/btw2025.json");if(!r.ok)throw Error("Election data missing");electionRegistry=window.PoliticsElections.load(await r.json());if(!electionRegistry.valid)console.warn("Election data invalid",electionRegistry.issues)}catch(err){console.warn("Election results unavailable",err)}
+}
+
+async function loadStartingLocale(){
   if(window.PoliticsTranslation){
     await window.PoliticsTranslation.loadManifest(fetch);
     if(!(await window.PoliticsTranslation.loadLocale(state.locale,fetch)))state.locale="de";
     state.locale=window.PoliticsTranslation.normalizeLocale(state.locale);
   }
-  window.PoliticsFeedSubscriptions.load(state.userSources,state.persist);
-  window.addEventListener("politicsfeed-own-feeds-updated",()=>{if(document.activeElement?.matches("input,select,textarea,[contenteditable]")||(state.view==="news"&&window.scrollY>=250))return;if(!document.querySelector("dialog[open]")&&["news","sources","dashboard"].includes(state.view))render()});
-  document.addEventListener("visibilitychange",()=>{if(document.hidden)window.PoliticsFeedSubscriptions.stop();else window.PoliticsFeedSubscriptions.tick()});
-  window.addEventListener("offline",()=>window.PoliticsFeedSubscriptions.stop());
-  window.addEventListener("online",()=>window.PoliticsFeedSubscriptions.tick());
-  window.setInterval(()=>window.PoliticsFeedSubscriptions.tick(),60*1000);
-  window.PoliticsFeedSubscriptions.tick();
+}
+
+async function loadBundledElectionArchives(){
   await Promise.allSettled([
     fetch("data/elections/international.json").then(async response=>{if(response.ok)internationalElections=window.PoliticsElectionArchive.load(await response.json())}),
     (async()=>{
       const files={calendar:"data/elections/calendar.json",parliaments:"data/elections/parliaments.json",
-        institutions:"data/elections/institutions.json",europe:"data/elections/european-parliament.json"};
+        institutions:"data/elections/institutions.json",europe:"data/elections/european-parliament.json",europeSeries:"data/elections/europe-series.json",campaign:"data/elections/campaign.json"};
       const entries=await Promise.allSettled(Object.entries(files).map(async ([key,path])=>{
         const response=await fetch(path);
         if(!response.ok)throw Error(path);
@@ -2160,7 +2184,7 @@ async function boot(){
       if(!loaded.calendar)return;
       const payload={calendar:loaded.calendar};
       let ready=window.PoliticsLiveCatalog.prepare("elections",payload,ISO);
-      for(const key of ["parliaments","institutions","europe"]){
+      for(const key of ["parliaments","institutions","europe","europeSeries","campaign"]){
         if(!loaded[key])continue;
         try{
           ready=window.PoliticsLiveCatalog.prepare("elections",{...payload,[key]:loaded[key]},ISO);
@@ -2170,6 +2194,22 @@ async function boot(){
       electionCalendar=ready.model;liveCatalog.setBundled("elections",ready.model,ready.day,ready.revisions);
     })()
   ]);
+}
+
+async function boot(){
+  await Promise.allSettled([
+    loadBundledNews(), loadBundledParties(), loadMediaLinks(),
+    loadPartyRegisters(), loadSourceHistory(), loadNewsHistory(),
+    loadBundledGovernments(), loadBundledRegions(), loadBundestagResults(),
+    loadStartingLocale(), loadBundledElectionArchives()
+  ]);
+  window.PoliticsFeedSubscriptions.load(state.userSources,state.persist);
+  window.addEventListener("politicsfeed-own-feeds-updated",()=>{if(document.activeElement?.matches("input,select,textarea,[contenteditable]")||(state.view==="news"&&window.scrollY>=250))return;if(!document.querySelector("dialog[open]")&&["news","sources","dashboard"].includes(state.view))render()});
+  document.addEventListener("visibilitychange",()=>{if(document.hidden)window.PoliticsFeedSubscriptions.stop();else window.PoliticsFeedSubscriptions.tick()});
+  window.addEventListener("offline",()=>window.PoliticsFeedSubscriptions.stop());
+  window.addEventListener("online",()=>window.PoliticsFeedSubscriptions.tick());
+  window.setInterval(()=>window.PoliticsFeedSubscriptions.tick(),60*1000);
+  window.PoliticsFeedSubscriptions.tick();
   liveCatalog.setBundled("governments",{
     registry:{entities:governmentRegistry.entities,valid:governmentRegistry.loaded,issues:governmentRegistry.issues},
     events:{events:governmentEvents.events,valid:governmentEvents.loaded,issues:governmentEvents.issues}

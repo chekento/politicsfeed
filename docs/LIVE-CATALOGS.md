@@ -10,7 +10,7 @@ Die vier Dateien sind statisches JSON. Sie benötigen keine Datenbank und keinen
 
 | Paket | Versionierter Pfad unter dem Datenordner | Geprüfte Eingaben |
 | --- | --- | --- |
-| Wahlen | `v1/elections.json` | Kalender, Parline-Wahlberichte, Europawahlausgaben und internationale Institutionen aus `data/elections/` |
+| Wahlen | `v1/elections.json` | Kalender, Parline-Wahlberichte, Europawahlausgaben, Beteiligungs- und Mandatsreihen, nationale Listen, Wahlkampfmaterialien und internationale Institutionen aus `data/elections/` |
 | Parteien | `v1/parties.json` | `data/parties.json` und neu berechnete `data/party-coverage.json` |
 | Deutsche Regionen | `v1/regions.json` | `config/regions.json` und `data/geo/germany-districts.geojson` |
 | Regierungen | `v1/governments.json` | `data/governments.json` und `data/government-events.json` |
@@ -36,3 +36,5 @@ Das Regionalpaket verbindet jede Kreisfläche über den amtlichen Schlüssel mit
 ## Betriebsstand
 
 Version 0.1.36 enthält die Abruflogik, den Exporter und Offline-Daten. Ein Produktionsendpunkt und die regelmäßige automatische Recherche neuer amtlicher Daten stehen aus. Betreiber können einen eigenen HTTPS-Ordner bereits jetzt verbinden. Der vorhandene RSS-Abruf läuft separat weiter. Amtliche Live-Auszählungen und Google-Übersetzung sind getrennte Vorhaben.
+
+Im Entwicklungsstand nach 0.1.38 heißen die beiden Ergänzungen des Wahlpakets `europeSeries` und `campaign`. Liefert ein bisheriger Server einen neueren Kalender ohne diese Felder, bleiben die zuletzt gültigen Ergänzungen im lokalen Bestand. Nach einem Neustart wird auch diese Kombination wiederhergestellt. Explizit mitgelieferte ungültige Ergänzungen führen zur Ablehnung der Ausgabe.

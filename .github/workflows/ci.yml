@@ -94,7 +94,10 @@ jobs:
           console.log("RSS-chart computations verified");
           NODE
       - name: Election and newsroom analytics regression tests
-        run: node tests/test_charts.cjs
+        run: |
+          node tests/test_charts.cjs
+          node tests/test_institutions.cjs
+          node tests/test_eu_series.cjs
       - name: Explainable chronological, general and personal priority sorting
         run: node tests/test_ranking.cjs
       - name: Android offline asset packaging and manifest safety

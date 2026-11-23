@@ -33,13 +33,24 @@
     function setBundled(dataset,model,day,revisions){fallback.set(dataset,{model,day,revisions});}
     function status(dataset){return {record:latest.get(dataset),result:results.get(dataset),checking};}
     function install(dataset,envelope,via){
-      const ready=api.validate(envelope,dataset,countries);
       const current=latest.get(dataset);
+      let supplements;
+      if(dataset==="elections" && envelope?.payload){
+        const retained=current?.supplements||fallback.get(dataset)?.model||{};
+        const payload={...envelope.payload};
+        supplements={};
+        for(const key of ["europeSeries","campaign"]){
+          if(!Object.hasOwn(payload,key) && retained[key])payload[key]=retained[key];
+          if(Object.hasOwn(payload,key))supplements[key]=payload[key];
+        }
+        envelope={...envelope,payload};
+      }
+      const ready=api.validate(envelope,dataset,countries);
       if(api.isOlder(ready,current||fallback.get(dataset))||
          current&&envelope.published_at<=current.publishedAt)return false;
-      latest.set(dataset,{day:ready.day,revisions:ready.revisions,publishedAt:envelope.published_at,via});
+      latest.set(dataset,{day:ready.day,revisions:ready.revisions,publishedAt:envelope.published_at,via,supplements});
       apply(dataset,ready.model);
-      return true;
+      return envelope;
     }
     async function restore(){
       if(!endpoint)return;
@@ -94,7 +105,7 @@
                   prior.onsuccess=()=>{
                     if(generation!==serial)return;
                     if(prior.result?.owner!==owner||prior.result.envelope?.published_at<envelope.published_at)
-                      store.put({owner,envelope},dataset);
+                      store.put({owner,envelope:updated},dataset);
                   };
                   return prior;
                 });

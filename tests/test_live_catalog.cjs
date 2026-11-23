@@ -6,7 +6,7 @@ const path=require("node:path");
 const live=require("../live-catalog.js");
 const {publish}=require("../scripts/publish_live_catalogs.cjs");
 const {codes}=require("../config/countries.json");
-const issued="2026-11-22T12:00:00.000Z";
+const issued=new Date().toISOString();
 const earlier="2026-11-17T12:00:00.000Z";
 const dir=fs.mkdtempSync(path.join(os.tmpdir(),"catalog-"));
 try{
@@ -40,7 +40,7 @@ try{
   assert.throws(()=>live.validate(parties,"parties",codes),/party coverage/);
   governments.payload.chronicle.events[0].institution_id="missing";
   assert.throws(()=>live.validate(governments,"governments",codes),/governments/);
-  publish(dir,"2026-11-22T14:00:00.000Z");
+  publish(dir,new Date(Date.parse(issued)+60_000).toISOString());
   assert.equal(read("elections").published_at,issued);
   const different=read("elections");different.payload.calendar.events.pop();
   fs.writeFileSync(file("elections"),JSON.stringify(different));

@@ -12,25 +12,23 @@
     field.append(control);
     return field;
   }
-  function europe(data){
-    const box=E("section","panel inst-europe");
-    box.append(E("h3","",L("instEuArchive")));
-    if(!data){box.append(info(L("instNoEdition")));return box}
-    const editions=[...data.editions].sort((a,b)=>b.term.localeCompare(a.term));
-    const e=editions.find(item=>item.term===state.euTerm)||editions[0];
-    const countries=Object.keys(e.countries).sort((a,b)=>countryName(a).localeCompare(countryName(b),uiLocale()));
-    const country=countries.includes(state.euCountry)?state.euCountry:"ALL";
-    const controls=E("div","inst-controls");
-    controls.append(select(L("instTerm"),editions.map(ed=>[ed.term,ed.term]),e.term,v=>{state.euTerm=v;state.euCountry="ALL"},"inst-term"),
-      select(L("instTerritory"),[["ALL",L("instUnion")],...countries.map(c=>[c,countryName(c)])],country,v=>state.euCountry=v,"inst-eu-country"));
-    box.append(controls);
-    const national=country==="ALL"?null:e.countries[country];
-    const rows=e.groups.map(g=>({names:name(g.names),n:national?(national[g.id]||0):g.seats})).filter(g=>g.n>0).sort((a,b)=>b.n-a.n);
+  const percent = value => value===null ? L("euMissing") : new Intl.NumberFormat(uiLocale(),{
+    style:"percent", maximumFractionDigits:2
+  }).format(value/100);
+  function tableHead(labels,cls){
+    const table=E("table","data-table "+cls),row=table.createTHead().insertRow();
+    for(const label of labels){
+      const header=E("th","",label);
+      header.scope="col";row.append(header);
+    }
+    return table;
+  }
+  function groupSeats(box,edition,country){
+    const national=country==="ALL"?null:edition.countries[country];
+    const rows=edition.groups.map(g=>({names:name(g.names),n:national?(national[g.id]||0):g.seats})).filter(g=>g.n>0).sort((a,b)=>b.n-a.n);
     const total=rows.reduce((sum,r)=>sum+r.n,0);
     box.append(E("p","inst-seat-count",L("instSeatCount",{count:total})),info(L("instSeatScope")));
-    const table=E("table","data-table inst-table");
-    const th=table.createTHead().insertRow();
-    for(const label of [L("instGroup"),L("archiveSeats")]){const cell=E("th","",label);cell.scope="col";th.append(cell)}
+    const table=tableHead([L("instGroup"),L("archiveSeats")],"inst-table");
     const tbody=table.createTBody();
     for(const r of rows){
       const tr=tbody.insertRow(),label=E("th"),count=E("td");
@@ -38,7 +36,90 @@
       const bar=E("span","inst-seat-bar");bar.style.width=(100*r.n/rows[0].n)+"%";bar.setAttribute("aria-hidden","true");
       count.append(E("b","",r.n),bar);tr.append(label,count);
     }
-    box.append(table,A(L("instOfficialData"),data.source,"external"));
+    box.append(table);
+  }
+  function nationalLists(box,series,term,country){
+    if(country==="ALL"){box.append(info(L("euChooseCountry")));return}
+    const rows=series.terms[term]?.lists[country];
+    if(!rows){box.append(info(L("instNoEdition")));return}
+    const table=tableHead([L("euList"),L("euVotes"),L("archiveSeats")],"eu-lists"),body=table.createTBody();
+    for(const r of [...rows].sort((a,b)=>b.seats-a.seats || (b.votes??-1)-(a.votes??-1) || a.label.localeCompare(b.label,uiLocale()))){
+      const tr=body.insertRow(),header=E("th"),votes=E("td");
+      header.scope="row";header.append(E("strong","",r.label));
+      if(r.name)header.append(E("small","",r.name));
+      if(r.coalition)header.append(E("small","eu-coalition",L("euCoalition")));
+      votes.textContent=percent(r.votes);
+      tr.append(header,votes,E("td","",r.seats));
+    }
+    box.append(info(L("euListNote")),table);
+  }
+  function timeline(box,series,scope){
+    const metric=state.euMetric||"turnout",national=scope!=="EU";
+    const metrics=["turnout","women","men","x"];
+    box.append(select(L("euMetric"),metrics.map(m=>[m,L("euMeasure"+m)]),metric,
+      value=>{state.euMetric=value},"eu-metric"));
+    const country=national?countryName(scope):L("instUnion");
+    const headers=[L("euYear"),country];
+    if(national)headers.push(L("euUnion"),L("euGap"));
+    const rows=window.PoliticsEuropeanSeries.history(series,metric,scope);
+    const table=tableHead(headers,"eu-history"),body=table.createTBody();
+    let provisional=false;
+    for(const r of rows){
+      const tr=body.insertRow(),year=E("th","",r.year);
+      year.scope="row";tr.append(year);
+      function measure(value,preliminary,cls){
+        const td=E("td"),line=E("span","eu-bar "+cls);
+        td.append(E("span","eu-reading",percent(value)));
+        if(value!==null){
+          line.style.width=value+"%";line.setAttribute("aria-hidden","true");td.append(line);
+        }
+        if(preliminary){td.append(E("small","eu-preliminary",L("euProvisional")));provisional=true}
+        return td;
+      }
+      tr.append(measure(r.value,r.provisional,""));
+      if(national){
+        tr.append(measure(r.eu,r.euProvisional,"eu-baseline"));
+        const gap=r.value===null||r.eu===null ? null : Math.round((r.value-r.eu)*100)/100;
+        const delta=gap===null?L("euMissing"):new Intl.NumberFormat(uiLocale(),{maximumFractionDigits:2,signDisplay:"exceptZero"}).format(gap||0);
+        tr.append(E("td","eu-gap",delta));
+      }
+    }
+    box.append(info(L(metric==="turnout"?"euTurnoutNote":"euMemberNote")),table);
+    if(provisional)box.append(info(L("euPreliminarySource")));
+  }
+  function europe(data){
+    const box=E("section","panel inst-europe");
+    box.append(E("h3","",L("instEuArchive")));
+    if(!data){box.append(info(L("instNoEdition")));return box}
+    const series=electionCalendar.europeSeries;
+    const editions=[...data.editions].sort((a,b)=>b.term.localeCompare(a.term));
+    const edition=editions.find(item=>item.term===state.euTerm)||editions[0];
+    const mode=series ? (state.euMode||"seats") : "seats";
+    const sourceCountries=mode==="history" ? new Set(editions.flatMap(e=>Object.keys(e.countries))) : new Set(Object.keys(edition.countries));
+    const countries=[...sourceCountries].sort((a,b)=>countryName(a).localeCompare(countryName(b),uiLocale()));
+    const country=countries.includes(state.euCountry)?state.euCountry:"ALL";
+    if(series){
+      const nav=E("div","inst-actions eu-modes");
+      nav.setAttribute("role","group");nav.setAttribute("aria-label",L("instEuArchive"));
+      for(const m of ["seats","lists","history"]){
+        const button=B(L("euMode"+m),()=>{state.euMode=m;render();document.getElementById("eu-mode-"+m)?.focus({preventScroll:true})},
+          "pill"+(m===mode?" selected":""));
+        button.id="eu-mode-"+m;button.setAttribute("aria-pressed",String(m===mode));nav.append(button);
+      }
+      box.append(nav);
+    }
+    const controls=E("div","inst-controls");
+    if(mode!=="history")controls.append(select(L("instTerm"),editions.map(ed=>[ed.term,ed.term]),edition.term,v=>{
+      state.euTerm=v;
+      if(!Object.hasOwn(editions.find(ed=>ed.term===v).countries,state.euCountry))state.euCountry="ALL";
+    },"inst-term"));
+    controls.append(select(mode==="seats"?L("instTerritory"):L("euTerritory"),[["ALL",L("instUnion")],...countries.map(c=>[c,countryName(c)])],
+      country,v=>{state.euCountry=v},"inst-eu-country"));
+    box.append(controls);
+    if(mode==="seats")groupSeats(box,edition,country);
+    else if(mode==="lists")nationalLists(box,series,edition.term,country);
+    else timeline(box,series,country==="ALL"?"EU":country);
+    box.append(info(L("euCredit")),A(L("instOfficialData"),mode==="seats"?data.source:series.source,"external"));
     return box;
   }
   function open(section){

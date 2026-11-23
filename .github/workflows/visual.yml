@@ -59,6 +59,12 @@ on:
       - "data/geo/**"
       - "tests/smoke_ui.py"
       - "tests/design_ui.py"
+      - "tests/institutions_ui.py"
+      - "tests/live_catalog_ui.py"
+      - "institution-ui.js"
+      - "eu-series.js"
+      - "campaign.js"
+      - "live-catalog*.js"
       - ".github/workflows/visual.yml"
   pull_request:
     branches: [main]
@@ -112,6 +118,12 @@ on:
       - "data/geo/**"
       - "tests/smoke_ui.py"
       - "tests/design_ui.py"
+      - "tests/institutions_ui.py"
+      - "tests/live_catalog_ui.py"
+      - "institution-ui.js"
+      - "eu-series.js"
+      - "campaign.js"
+      - "live-catalog*.js"
       - ".github/workflows/visual.yml"
 permissions:
   contents: read
@@ -164,6 +176,10 @@ jobs:
           python -m playwright install --with-deps chromium
       - name: Reference views at Desktop Tablet Phone
         run: python tests/design_ui.py
+      - name: International election series and campaign sources
+        run: python tests/institutions_ui.py
+      - name: Live catalogue update, retention and restore
+        run: python tests/live_catalog_ui.py
       - name: Map gestures, incremental news and throttled interaction timings
         run: python tests/usability_ui.py
       - name: Combined newsroom search on phone and desktop

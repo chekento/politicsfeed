@@ -1,6 +1,6 @@
 # PoliticsFeed · detaillierter Entwicklungsstand 2026-11-23
 
-**Gewichtete Gesamt-Umsetzungsschätzung: 63,6 %**, berechnet aus **92 Teilzielen**. Testkanal: `0.1.38-lab`.
+**Gewichtete Gesamt-Umsetzungsschätzung: 64,4 %**, berechnet aus **92 Teilzielen**. Quellstand: Entwicklungsstand nach 0.1.38. Letzte Test-APK: `0.1.38-lab`.
 
 Gewichtete Umsetzungsschätzung der vereinbarten Gesamtvision, aus einzeln benannten Teilzielen. Keine Messung vollständiger Datenqualität oder Fehlerfreiheit. 100 % gilt nur für den ausdrücklich benannten Umfang. Unbewertete Abnahmen erhalten keine Fertigstellungsgutschrift, ohne eine schlechte visuelle Qualität zu behaupten.
 
@@ -13,10 +13,10 @@ Designabgleich: 34 von 50 Kriterien erreicht. Vorlagen für 9 von zehn Ansichten
 | Nachrichten und weltweite Quellen | 20 % | 64,3 % |
 | Interaktive Karten | 15 % | 77,5 % |
 | Deutschland bis zur Kommune | 12 % | 69,0 % |
-| Weltweites Wahlzentrum | 12 % | 52,0 % |
+| Weltweites Wahlzentrum | 12 % | 55,2 % |
 | Parteien und Regierungsverzeichnisse | 10 % | 38,5 % |
 | Responsive App und Bedienung | 8 % | 78,2 % |
-| Diagramme und Datenauswertung | 6 % | 90,0 % |
+| Diagramme und Datenauswertung | 6 % | 97,0 % |
 | Betrieb und Quellenfreigaben | 8 % | 25,0 % |
 | Qualitätssicherung | 4 % | 80,0 % |
 | Versionierung und Veröffentlichung | 2 % | 50,0 % |
@@ -40,9 +40,11 @@ Designabgleich: 34 von 50 Kriterien erreicht. Vorlagen für 9 von zehn Ansichten
 | Kreisgrenzen | 401/401 Kreise | Kartenausgabe 2026-01-01, deutschlandweiter Schlüsselabgleich |
 | IPU-Parlamentswahlen | 193/195 Länder, davon 142 mit Sitzangaben | Je Land die jüngste im Import enthaltene Wahl der unteren oder einzigen Kammer |
 | Europawahlergebnisse | 10 Wahlperioden, 193 Länderergebnisse | Fraktionssitze bei der konstituierenden Sitzung jeder Wahlperiode |
+| Europäische Wahlstatistik | 1711 nationale Listenergebnisse | 212 Beteiligungswerte in 16 Wahljahren |
+| Wahlkampfmaterial | 56 Quellen in 2 Wahlen | Programme, Porträts und Debatten |
 | Internationale Institutionen | 20 Profile, 11 Ereignisse, 49 Pressemitteilungen | Kuratierte Auswahl mit getrennten Ereignistypen und Quellenlinks |
 | Amtlicher Wahlkalender | 11 Termine in 5 Ländern | Geprüfte Auswahl mit Quellen, automatischer Import offen |
-| Offline-UI | 520 eigene Schlüssel je DE/EN/FR/ES | Vier teilweise lokalisierte Sprachen, kein Anteil aller Sprachen der Welt |
+| Offline-UI | 559 eigene Schlüssel je DE/EN/FR/ES | Vier teilweise lokalisierte Sprachen, kein Anteil aller Sprachen der Welt |
 
 ## Alle Teilziele
 
@@ -90,18 +92,18 @@ Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und A
 | Automatische Übernahme neuer amtlicher Gebietsausgaben | 40,0 % | Umsetzungsschätzung · 10 % | Der Client übernimmt veröffentlichte Verzeichnisse und Kreisgrenzen als gemeinsames Paket. Automatische Beschaffung, redaktionelle Prüfung neuer Amtsausgaben und zentraler Betrieb stehen aus. | [docs/LIVE-CATALOGS.md](../docs/LIVE-CATALOGS.md) |
 | Entsprechende Gebietshierarchien anderer Staaten | 0,0 % | Umsetzungsschätzung · 5 % | Länderspezifische amtliche Modelle und Quellen ergänzen. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
 
-### Weltweites Wahlzentrum · 52,0 %
+### Weltweites Wahlzentrum · 55,2 %
 
 | Teilziel | Stand | Art / Untergewicht | Noch offen beziehungsweise Geltung | Beleg |
 | --- | ---: | --- | --- | --- |
 | Amtliches Bundestagswahlarchiv 2025 | 100,0 % | Abnahme des benannten Umfangs · 25 % | Bund, 16 Länder und 299 Wahlkreise importiert. | [data/elections/btw2025.json](../data/elections/btw2025.json) |
 | Erst-/Zweitstimme, Vergleich und Wahlbeteiligung | 100,0 % | Abnahme des benannten Umfangs · 15 % | Vorhandene Zahlen-/Nullwertdarstellung geprüft. | [tests/test_elections.cjs](../tests/test_elections.cjs) |
-| Internationaler Bestand amtlicher Wahlarchive | 30,0 % | Umsetzungsschätzung · 15 % | Drei nationale Ergebnisarchive, 193 IPU-Wahlberichte und zehn Europawahlen mit den nationalen Delegationen. Weitere Primärarchive und regionale Ergebnisse sind offen. | [docs/INTERNATIONALE-INSTITUTIONEN.md](../docs/INTERNATIONALE-INSTITUTIONEN.md) |
+| Internationaler Bestand amtlicher Wahlarchive | 35,0 % | Umsetzungsschätzung · 15 % | Zusätzlich liegen nationale Listensitze für alle zehn regulären Europawahlen vor. Weitere nationale Primärarchive bleiben offen. | [docs/WAHLARCHIV-ENTWICKLUNG.md](../docs/WAHLARCHIV-ENTWICKLUNG.md) |
 | Automatisch gepflegter Wahlkalender | 50,0 % | Umsetzungsschätzung · 15 % | Elf amtliche Termine. Unabhängige HTTPS-Datenpakete, Abruf und Offline-Stand vorhanden. Automatische Beschaffung und produktiver Datenserver fehlen. | [docs/LIVE-CATALOGS.md](../docs/LIVE-CATALOGS.md) |
 | Amtliche Live-Auszählung | 0,0 % | Umsetzungsschätzung · 15 % | Datenlieferung, Auszählungsstand, Korrekturen und Zeitstempel fehlen. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
 | Hochrechnungen | 0,0 % | Umsetzungsschätzung · 5 % | Belastbare Datenquelle und klare Status-/Methodenkennzeichnung fehlen. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
 | Reale Umfrage-Zeitreihen | 0,0 % | Umsetzungsschätzung · 5 % | RSS-Titelzählungen sind keine Wähleranteile. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
-| Wahlkampf-/Debatten-/Programmzentrum | 0,0 % | Umsetzungsschätzung · 5 % | Über einzelne externe Quelleneinstiege hinaus ausbauen. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
+| Wahlkampf-/Debatten-/Programmzentrum | 50,0 % | Umsetzungsschätzung · 5 % | Zwei historische Wahlen; Materialart, Suchfeld, 29 deutsche Parteiporträts und drei Debattenquellen. Weitere Länder, Wahlgänge und laufende Wahlkämpfe fehlen. | [docs/WAHLARCHIV-ENTWICKLUNG.md](../docs/WAHLARCHIV-ENTWICKLUNG.md) |
 
 ### Parteien und Regierungsverzeichnisse · 38,5 %
 
@@ -133,7 +135,7 @@ Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und A
 | Alle zusätzlich gewünschten Sprachpakete | 0,0 % | Umsetzungsschätzung · 10 % | Google-Staging vorhanden; produktive weltweite Sprachpakete fehlen. Neue Funktionen besitzen geprüfte DE/EN/FR/ES-Texte. | [docs/TRANSLATION.md](../docs/TRANSLATION.md) |
 | Direkter Abgleich gegen die zehn ursprünglichen Screenshots | 68,0 % | Abnahme des benannten Umfangs · 15 % | 34 von 50 Prüfpunkten erreicht. Neun Vorlagen abgenommen. Die zehnte Vorlage und elf Punkte der gelieferten Vorlagen bleiben offen. | [docs/VISUAL-REVIEW-0.1.34.md](../docs/VISUAL-REVIEW-0.1.34.md) |
 
-### Diagramme und Datenauswertung · 90,0 %
+### Diagramme und Datenauswertung · 97,0 %
 
 | Teilziel | Stand | Art / Untergewicht | Noch offen beziehungsweise Geltung | Beleg |
 | --- | ---: | --- | --- | --- |
@@ -141,7 +143,7 @@ Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und A
 | RSS-Themen-/Länder-/Parteierwähnungsdiagramme | 100,0 % | Abnahme des benannten Umfangs · 25 % | Erwähnungen ausdrücklich von Unterstützung/Votum getrennt. | [charts.js](../charts.js) |
 | Diagramme des importierten amtlichen Wahlarchivs | 100,0 % | Abnahme des benannten Umfangs · 25 % | Gilt für den vorhandenen Bundestagswahlbestand. | [election-ui.js](../election-ui.js) |
 | Fehlende Werte, Cache und Zeitstände verständlich | 100,0 % | Abnahme des benannten Umfangs · 10 % | Keine erfundenen Nullwerte für unbekannte Daten. | [tests/test_charts.cjs](../tests/test_charts.cjs) |
-| Weitere reale politische Zeitreihen | 0,0 % | Umsetzungsschätzung · 10 % | Quellen und versionierte Datenverträge fehlen. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
+| Weitere reale politische Zeitreihen | 70,0 % | Umsetzungsschätzung · 10 % | Wahlbeteiligung und Zusammensetzung des Europäischen Parlaments mit Landesvergleich. Weitere Institutionen und nationale Zeitreihen bleiben offen. | [docs/WAHLARCHIV-ENTWICKLUNG.md](../docs/WAHLARCHIV-ENTWICKLUNG.md) |
 
 ### Betrieb und Quellenfreigaben · 25,0 %
 
