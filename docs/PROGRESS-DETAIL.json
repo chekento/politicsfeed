@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "as_of": "2026-11-17",
-  "build": "0.1.30-lab",
+  "as_of": "2026-11-23",
+  "build": "0.1.38-lab",
   "method": "Gewichtete Umsetzungsschätzung der vereinbarten Gesamtvision, aus einzeln benannten Teilzielen. Keine Messung vollständiger Datenqualität oder Fehlerfreiheit. 100 % gilt nur für den ausdrücklich benannten Umfang. Unbewertete Abnahmen erhalten keine Fertigstellungsgutschrift, ohne eine schlechte visuelle Qualität zu behaupten.",
   "historical_baseline": {
     "estimate": 49.38,
@@ -11,24 +11,24 @@
   "measured": {
     "country_picker": 195,
     "country_scope": 195,
-    "party_names": 1197,
-    "party_countries": 76,
+    "party_names": 1672,
+    "party_countries": 149,
     "fully_audited_party_countries": 0,
-    "party_source_links": 78,
-    "party_source_countries": 77,
+    "party_source_links": 151,
+    "party_source_countries": 149,
     "government_source_countries": 80,
     "verified_complete_cabinets": 0,
     "national_feed_countries": 18,
-    "feeds_active": 56,
-    "feeds_ok": 55,
-    "snapshot_checked_at": "2026-11-17T19:51:46.389885Z",
-    "snapshot_titles": 1265,
-    "snapshot_stale": 5,
+    "feeds_active": 61,
+    "feeds_ok": 60,
+    "snapshot_checked_at": "2026-11-23T04:12:52.168040Z",
+    "snapshot_titles": 1331,
+    "snapshot_stale": 20,
     "germany_states": 16,
     "germany_districts": 401,
     "germany_municipalities": 10747,
     "germany_directory_edition": "2026-01-31",
-    "ui_keys": 369,
+    "ui_keys": 520,
     "ui_languages": [
       "de",
       "en",
@@ -38,7 +38,20 @@
     "world_geo_features": 177,
     "world_countries_with_geometry": 166,
     "wikipedia_links": 27,
-    "wikipedia_party_ids": 23
+    "wikipedia_party_ids": 23,
+    "election_calendar_dates": 11,
+    "election_calendar_countries": 5,
+    "reference_screens_available": 9,
+    "reference_checks_passed": 34,
+    "district_boundaries": 401,
+    "boundary_edition": "2026-01-01",
+    "parliament_elections": 193,
+    "parliament_seat_countries": 142,
+    "international_institutions": 20,
+    "international_events": 11,
+    "international_bulletins": 49,
+    "european_election_terms": 10,
+    "european_delegation_results": 193
   },
   "targets": [
     {
@@ -166,10 +179,10 @@
         {
           "task": "Amtliche Kreisgrenzen als eigene Kartenebene",
           "weight": 15,
-          "percent": 0,
-          "basis": "Umsetzungsschätzung",
-          "next": "Versionierte amtliche Geometrien importieren und verknüpfen.",
-          "evidence": "docs/ROADMAP.md"
+          "percent": 100,
+          "basis": "Abnahme der Ausgabe vom 01.01.2026",
+          "next": "401 von 401 Kreisen verknüpft. Flächenauswahl, Bundesland-Zoom, Tastatur und Ausweichbedienung vorhanden.",
+          "evidence": "tests/district_map_ui.py"
         },
         {
           "task": "Gemeinde-/Stimmbezirks-Grenzebenen",
@@ -260,10 +273,10 @@
         {
           "task": "Automatische Übernahme neuer amtlicher Gebietsausgaben",
           "weight": 10,
-          "percent": 0,
+          "percent": 40,
           "basis": "Umsetzungsschätzung",
-          "next": "Aktuell manueller, prüfsummengesicherter Import einer datierten Ausgabe.",
-          "evidence": "scripts/import_germany_regions.py"
+          "next": "Der Client übernimmt veröffentlichte Verzeichnisse und Kreisgrenzen als gemeinsames Paket. Automatische Beschaffung, redaktionelle Prüfung neuer Amtsausgaben und zentraler Betrieb stehen aus.",
+          "evidence": "docs/LIVE-CATALOGS.md"
         },
         {
           "task": "Entsprechende Gebietshierarchien anderer Staaten",
@@ -298,18 +311,18 @@
         {
           "task": "Internationaler Bestand amtlicher Wahlarchive",
           "weight": 15,
-          "percent": 0,
+          "percent": 30,
           "basis": "Umsetzungsschätzung",
-          "next": "Weitere Staaten und ihre Ergebnisverträge importieren.",
-          "evidence": "docs/ROADMAP.md"
+          "next": "Drei nationale Ergebnisarchive, 193 IPU-Wahlberichte und zehn Europawahlen mit den nationalen Delegationen. Weitere Primärarchive und regionale Ergebnisse sind offen.",
+          "evidence": "docs/INTERNATIONALE-INSTITUTIONEN.md"
         },
         {
           "task": "Automatisch gepflegter Wahlkalender",
           "weight": 15,
-          "percent": 0,
+          "percent": 50,
           "basis": "Umsetzungsschätzung",
-          "next": "Termine, Wahlarten und Änderungen mit Behördenbelegen erfassen.",
-          "evidence": "docs/ROADMAP.md"
+          "next": "Elf amtliche Termine. Unabhängige HTTPS-Datenpakete, Abruf und Offline-Stand vorhanden. Automatische Beschaffung und produktiver Datenserver fehlen.",
+          "evidence": "docs/LIVE-CATALOGS.md"
         },
         {
           "task": "Amtliche Live-Auszählung",
@@ -360,17 +373,17 @@
         {
           "task": "Länder mit mindestens einem Namenseintrag",
           "weight": 25,
-          "percent": 38.97435897435898,
+          "percent": 76.41025641025641,
           "basis": "gezählte Abdeckung",
-          "next": "1197 Namenseinträge in 76 Ländern; 119 noch ohne Namen. Neue datierte Wahlbezüge werden gesondert angezeigt. Kein vollständiger Rechtsstatus-Audit.",
-          "evidence": "data/party-coverage.json"
+          "next": "1.672 Namen in 149 Ländern. 46 Länder ohne Namensbestand. Datierte Wahlbelege und Rechtsstatus werden separat ausgewiesen.",
+          "evidence": "docs/PARTY-INTAKE-2026-11-17b.md"
         },
         {
           "task": "Namenssuche, Aliase und nachladbarer Parteienkatalog",
           "weight": 5,
           "percent": 100,
           "basis": "Abnahme des benannten Umfangs",
-          "next": "1.197 Namen, Quellenart-/Prüfplanungsfilter, türkisches I/İ und Bengali geprüft. Namenszuordnung bleibt wörtliche Recherche.",
+          "next": "1.672 Namen mit Suchbegriffen. Direkter Wechsel von einer Parlamentswahl ins Länderregister und zurück.",
           "evidence": "tests/test_party_filters.cjs"
         },
         {
@@ -416,9 +429,9 @@
         {
           "task": "Direkte Wikipedia-Parteiverknüpfungen",
           "weight": 3,
-          "percent": 1.921470342522974,
+          "percent": 1.375598086124402,
           "basis": "gezählte Abdeckung",
-          "next": "27 Artikellinks für 23 verschiedene Partei-IDs von 1197 Einträgen; übrige Verknüpfungen weiterhin separat zu prüfen.",
+          "next": "27 Artikellinks für 23 verschiedene Partei-IDs von 1.672 Einträgen. Weitere Links prüfen.",
           "evidence": "data/wikipedia-links.json"
         },
         {
@@ -496,7 +509,7 @@
           "weight": 15,
           "percent": 60,
           "basis": "Umsetzungsschätzung",
-          "next": "369 eigene Schlüssel; neue Quellen-/Prüffilter in vier Sprachen. Bestehende Detailtexte bleiben teilweise deutsch.",
+          "next": "443 eigene Schlüssel in DE/EN/FR/ES. Neue Kalender- und Karten-Bedienelemente lokalisiert. Detailtexte bleiben teilweise deutsch.",
           "evidence": "locales/source.de.json"
         },
         {
@@ -510,10 +523,10 @@
         {
           "task": "Direkter Abgleich gegen die zehn ursprünglichen Screenshots",
           "weight": 15,
-          "percent": null,
+          "percent": 68,
           "basis": "Abnahme des benannten Umfangs",
-          "next": "Vorlagen hier nicht verfügbar; kein belastbarer visueller Prozentwert.",
-          "evidence": "docs/FEATURE-VERIFICATION.md"
+          "next": "34 von 50 Prüfpunkten erreicht. Neun Vorlagen abgenommen. Die zehnte Vorlage und elf Punkte der gelieferten Vorlagen bleiben offen.",
+          "evidence": "docs/VISUAL-REVIEW-0.1.34.md"
         }
       ]
     },
@@ -712,7 +725,7 @@
           "weight": 20,
           "percent": 100,
           "basis": "Abnahme des benannten Umfangs",
-          "next": "PoliticsFeed Lab 0.1.29; finaler Build und Signatur-/Assetprüfung separat dokumentiert.",
+          "next": "PoliticsFeed Lab 0.1.35. Build und Signatur separat dokumentiert.",
           "evidence": "android/build.gradle"
         },
         {
@@ -820,10 +833,10 @@
         {
           "task": "Eigene Links als echte Live-RSS-Abos",
           "weight": 15,
-          "percent": 40,
+          "percent": 85,
           "basis": "Umsetzungsschätzung",
-          "next": "Einmaliger Direktabruf eigener öffentlicher HTTPS-Feeds mit Vorschau und Sitzungsübernahme implementiert. Automatische/periodische Abos und dauerhafter Artikelcache bleiben offen; Browser unterliegt CORS.",
-          "evidence": "tests/user_feed_ui.py"
+          "next": "Einzeln aktivierbare Aktualisierung bei sichtbarer App, 15-Minuten-Abstand, Fehler-Backoff und optionaler lokaler Titelcache implementiert. Browser benötigt CORS. Physischer Android-/WebView-Test, Dauerbetrieb und Hintergrundaktualisierung bleiben offen.",
+          "evidence": "tests/feed_subscriptions_ui.py"
         },
         {
           "task": "YouTube-Short-Binder mit drei Beispielen",

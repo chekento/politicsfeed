@@ -1,0 +1,890 @@
+{
+  "schema": 1,
+  "checked_on": "2026-11-22",
+  "bodies": [
+    {
+      "id": "ep",
+      "names": {
+        "de": "Europäisches Parlament",
+        "en": "European Parliament",
+        "fr": "Parlement européen",
+        "es": "Parlamento Europeo"
+      },
+      "kind": "parliament",
+      "procedure": "directEU",
+      "source": "https://elections.europa.eu/en/",
+      "news": "https://www.europarl.europa.eu/news/en/press-room",
+      "terms": [
+        "Europaparlament",
+        "Europäisches Parlament",
+        "EU-Parlament",
+        "Europäischen Parlament",
+        "European Parliament",
+        "Parlement européen",
+        "Parlamento Europeo",
+        "MEPs"
+      ],
+      "feeds": [
+        "ep-press-en"
+      ]
+    },
+    {
+      "id": "un",
+      "names": {
+        "de": "Vereinte Nationen (UNO)",
+        "en": "United Nations (UN)",
+        "fr": "Organisation des Nations unies (ONU)",
+        "es": "Naciones Unidas (ONU)"
+      },
+      "kind": "organization",
+      "procedure": "unElection",
+      "source": "https://main.un.org/securitycouncil/en/content/current-members",
+      "news": "https://news.un.org/en/",
+      "terms": [
+        "UNO",
+        "ONU",
+        "United Nations",
+        "Nations unies",
+        "Naciones Unidas",
+        "Vereinte Nationen",
+        "Vereinten Nationen",
+        "UN-Sicherheitsrat",
+        "Security Council",
+        "UN"
+      ],
+      "feeds": [
+        "un-world",
+        "un-geneva-official-press"
+      ],
+      "votes": "https://digitallibrary.un.org/record/4060887"
+    },
+    {
+      "id": "nato",
+      "names": {
+        "de": "NATO",
+        "en": "NATO",
+        "fr": "OTAN",
+        "es": "OTAN"
+      },
+      "kind": "organization",
+      "procedure": "consensus",
+      "source": "https://www.nato.int/en/what-we-do/introduction-to-nato/nato-summits",
+      "news": "https://www.nato.int/en/news-and-events/articles/news",
+      "terms": [
+        "NATO",
+        "OTAN",
+        "North Atlantic Treaty Organization",
+        "Nordatlantikrat"
+      ],
+      "feeds": []
+    },
+    {
+      "id": "nato-pa",
+      "names": {
+        "de": "Parlamentarische Versammlung der NATO",
+        "en": "NATO Parliamentary Assembly",
+        "fr": "Assemblée parlementaire de l’OTAN",
+        "es": "Asamblea Parlamentaria de la OTAN"
+      },
+      "kind": "assembly",
+      "procedure": "autonomous",
+      "source": "https://www.nato-pa.int/content/mission",
+      "news": "https://www.nato-pa.int/news",
+      "terms": [
+        "NATO Parliamentary Assembly",
+        "NATO-PA",
+        "NATO PA",
+        "NATO lawmakers",
+        "Parlamentarische Versammlung der NATO",
+        "Assemblée parlementaire de l’OTAN",
+        "Asamblea Parlamentaria de la OTAN"
+      ],
+      "feeds": []
+    },
+    {
+      "id": "pace",
+      "names": {
+        "de": "Parlamentarische Versammlung des Europarats",
+        "en": "Parliamentary Assembly of the Council of Europe",
+        "fr": "Assemblée parlementaire du Conseil de l’Europe",
+        "es": "Asamblea Parlamentaria del Consejo de Europa"
+      },
+      "kind": "assembly",
+      "procedure": "delegation",
+      "source": "https://pace.coe.int/en/pages/national-parliaments",
+      "news": "https://pace.coe.int/en/news",
+      "terms": [
+        "PACE",
+        "Parlamentarische Versammlung des Europarats",
+        "Parliamentary Assembly of the Council of Europe",
+        "Assemblée parlementaire du Conseil de l’Europe"
+      ],
+      "feeds": []
+    },
+    {
+      "id": "osce-pa",
+      "names": {
+        "de": "Parlamentarische Versammlung der OSZE",
+        "en": "OSCE Parliamentary Assembly",
+        "fr": "Assemblée parlementaire de l’OSCE",
+        "es": "Asamblea Parlamentaria de la OSCE"
+      },
+      "kind": "assembly",
+      "procedure": "delegation",
+      "source": "https://www.oscepa.org/en/documents/rules-of-procedure/1832-rules-of-procedure-english/file",
+      "news": "https://www.oscepa.org/en/news-a-media/press-releases",
+      "terms": [
+        "OSCE PA",
+        "OSCE Parliamentary Assembly",
+        "OSZE-PV",
+        "Parlamentarische Versammlung der OSZE",
+        "Assemblée parlementaire de l’OSCE"
+      ],
+      "feeds": [
+        "osce-pa-press"
+      ]
+    },
+    {
+      "id": "ipu",
+      "names": {
+        "de": "Interparlamentarische Union (IPU)",
+        "en": "Inter-Parliamentary Union (IPU)",
+        "fr": "Union interparlementaire (UIP)",
+        "es": "Unión Interparlamentaria (UIP)"
+      },
+      "kind": "assembly",
+      "procedure": "ipuElection",
+      "source": "https://www.ipu.org/about-ipu/structure-and-governance/governing-council",
+      "news": "https://www.ipu.org/news",
+      "terms": [
+        "Interparlamentarische Union",
+        "Inter-Parliamentary Union",
+        "Union interparlementaire",
+        "Unión Interparlamentaria",
+        "IPU Assembly"
+      ],
+      "feeds": []
+    },
+    {
+      "id": "g7",
+      "names": {
+        "de": "G7",
+        "en": "G7",
+        "fr": "G7",
+        "es": "G7"
+      },
+      "kind": "forum",
+      "procedure": "summits",
+      "source": "https://www.consilium.europa.eu/en/meetings/international-summit/2026/06/15-17/",
+      "news": "https://www.elysee.fr/G7evian/toutes-les-actualites",
+      "terms": [
+        "G7",
+        "G-7",
+        "Group of Seven",
+        "Gruppe der Sieben",
+        "Groupe des sept",
+        "Grupo de los Siete"
+      ],
+      "feeds": []
+    },
+    {
+      "id": "g20",
+      "names": {
+        "de": "G20",
+        "en": "G20",
+        "fr": "G20",
+        "es": "G20"
+      },
+      "kind": "forum",
+      "procedure": "summits",
+      "source": "https://www.consilium.europa.eu/en/meetings/international-summit/2025/11/22-23/",
+      "news": "https://g20.org/",
+      "terms": [
+        "G20",
+        "G-20",
+        "Group of Twenty",
+        "Gruppe der Zwanzig",
+        "Grupo de los Veinte",
+        "Groupe des vingt"
+      ],
+      "feeds": []
+    },
+    {
+      "id": "g77",
+      "names": {
+        "de": "Gruppe der 77 (G77)",
+        "en": "Group of 77 (G77)",
+        "fr": "Groupe des 77 (G77)",
+        "es": "Grupo de los 77 (G77)"
+      },
+      "kind": "forum",
+      "procedure": "coordination",
+      "source": "https://www.g77.org/doc/index.html",
+      "news": "https://www.g77.org/statement/",
+      "terms": [
+        "G77",
+        "G-77",
+        "Group of 77",
+        "Gruppe der 77",
+        "Groupe des 77",
+        "Grupo de los 77"
+      ],
+      "feeds": []
+    },
+    {
+      "id": "g24",
+      "names": {
+        "de": "Gruppe der 24 (G24)",
+        "en": "Group of 24 (G24)",
+        "fr": "Groupe des 24 (G24)",
+        "es": "Grupo de los 24 (G24)"
+      },
+      "kind": "forum",
+      "procedure": "coordination",
+      "source": "https://g24.org/",
+      "news": "https://g24.org/communiques/",
+      "terms": [
+        "G24",
+        "G-24",
+        "Group of 24",
+        "Group of Twenty-Four",
+        "Gruppe der 24",
+        "Groupe des 24",
+        "Grupo de los 24"
+      ],
+      "feeds": [
+        "g24-publications"
+      ]
+    },
+    {
+      "id": "pap",
+      "names": {
+        "de": "Panafrikanisches Parlament",
+        "en": "Pan-African Parliament",
+        "fr": "Parlement panafricain",
+        "es": "Parlamento Panafricano"
+      },
+      "kind": "parliament",
+      "procedure": "delegation",
+      "source": "https://pap.au.int/en/about",
+      "news": "https://pap.au.int/en",
+      "terms": [
+        "Panafrikanisches Parlament",
+        "Panafrikanische Parlament",
+        "Pan-African Parliament",
+        "Parlement panafricain",
+        "Parlamento Panafricano"
+      ],
+      "feeds": []
+    },
+    {
+      "id": "eala",
+      "names": {
+        "de": "Ostafrikanische Legislativversammlung",
+        "en": "East African Legislative Assembly",
+        "fr": "Assemblée législative de l’Afrique de l’Est",
+        "es": "Asamblea Legislativa de África Oriental"
+      },
+      "kind": "assembly",
+      "procedure": "indirect",
+      "source": "https://www.eala.org/about/composition-of-the-assembly",
+      "news": "https://www.eala.org/media/category/press-releases",
+      "terms": [
+        "East African Legislative Assembly",
+        "EALA",
+        "Ostafrikanische Legislativversammlung"
+      ],
+      "feeds": []
+    },
+    {
+      "id": "aipa",
+      "names": {
+        "de": "Interparlamentarische Versammlung der ASEAN",
+        "en": "ASEAN Inter-Parliamentary Assembly",
+        "fr": "Assemblée interparlementaire de l’ASEAN",
+        "es": "Asamblea Interparlamentaria de la ASEAN"
+      },
+      "kind": "assembly",
+      "procedure": "delegation",
+      "source": "https://aipasecretariat.org/elements/member-parliaments/",
+      "news": "https://aipasecretariat.org/press-release/",
+      "terms": [
+        "ASEAN Inter-Parliamentary Assembly",
+        "AIPA",
+        "Interparlamentarische Versammlung der ASEAN"
+      ],
+      "feeds": []
+    },
+    {
+      "id": "parlatino",
+      "names": {
+        "de": "Lateinamerikanisches und Karibisches Parlament",
+        "en": "Latin American and Caribbean Parliament",
+        "fr": "Parlement latino-américain et caribéen",
+        "es": "Parlamento Latinoamericano y Caribeño"
+      },
+      "kind": "parliament",
+      "procedure": "memberParliaments",
+      "source": "https://parlatino.org/pdf/documentos/estatuto-reforma-xxxi-asamblea.pdf",
+      "news": "https://parlatino.org/",
+      "terms": [
+        "Parlatino",
+        "Parlamento Latinoamericano",
+        "Latin American and Caribbean Parliament"
+      ],
+      "feeds": [
+        "parlatino-news"
+      ]
+    },
+    {
+      "id": "parlasur",
+      "names": {
+        "de": "Parlament des Mercosur",
+        "en": "Mercosur Parliament",
+        "fr": "Parlement du Mercosur",
+        "es": "Parlamento del Mercosur"
+      },
+      "kind": "parliament",
+      "procedure": "nationalRules",
+      "source": "https://www.parlamentomercosur.org/innovaportal/v/147/1/parlasur/parlamento.html",
+      "news": "https://www.parlamentomercosur.org/",
+      "terms": [
+        "Parlasur",
+        "Parlasul",
+        "Parlamento del Mercosur",
+        "Mercosur Parliament",
+        "Parlament des Mercosur"
+      ],
+      "feeds": []
+    },
+    {
+      "id": "nordic",
+      "names": {
+        "de": "Nordischer Rat",
+        "en": "Nordic Council",
+        "fr": "Conseil nordique",
+        "es": "Consejo Nórdico"
+      },
+      "kind": "assembly",
+      "procedure": "indirect",
+      "source": "https://www.norden.org/en/nordic-council",
+      "news": "https://www.norden.org/en/news",
+      "terms": [
+        "Nordischer Rat",
+        "Nordischen Rat",
+        "Nordic Council",
+        "Conseil nordique",
+        "Consejo Nórdico"
+      ],
+      "feeds": []
+    },
+    {
+      "id": "parlacen",
+      "names": {
+        "de": "Zentralamerikanisches Parlament",
+        "en": "Central American Parliament",
+        "fr": "Parlement centraméricain",
+        "es": "Parlamento Centroamericano"
+      },
+      "kind": "parliament",
+      "procedure": "directRegional",
+      "source": "https://parlacen.int/assets/pdf/Reglamento_Inteno_2022_PARLACEN_MC.pdf",
+      "news": "https://parlacen.int/",
+      "terms": [
+        "PARLACEN",
+        "Parlamento Centroamericano",
+        "Central American Parliament",
+        "Zentralamerikanisches Parlament"
+      ],
+      "feeds": []
+    },
+    {
+      "id": "andean",
+      "names": {
+        "de": "Andenparlament",
+        "en": "Andean Parliament",
+        "fr": "Parlement andin",
+        "es": "Parlamento Andino"
+      },
+      "kind": "parliament",
+      "procedure": "nationalRules",
+      "source": "https://www.parlamentoandino.org/index.php/nosotros/organos/plenaria",
+      "news": "https://www.parlamentoandino.org/",
+      "terms": [
+        "Andenparlament",
+        "Andean Parliament",
+        "Parlement andin",
+        "Parlamento Andino"
+      ],
+      "feeds": []
+    },
+    {
+      "id": "ecowas",
+      "names": {
+        "de": "Parlament der ECOWAS",
+        "en": "ECOWAS Parliament",
+        "fr": "Parlement de la CEDEAO",
+        "es": "Parlamento de la CEDEAO"
+      },
+      "kind": "parliament",
+      "procedure": "memberParliaments",
+      "source": "https://parl.ecowas.int/ecowas-parliament-at-a-glance/",
+      "news": "https://www.parl.ecowas.int/",
+      "terms": [
+        "ECOWAS Parliament",
+        "Parlement de la CEDEAO",
+        "Parlament der ECOWAS",
+        "Parlamento de la CEDEAO"
+      ],
+      "feeds": []
+    }
+  ],
+  "events": [
+    {
+      "body": "ep",
+      "kind": "election",
+      "start": "2024-06-06",
+      "end": "2024-06-09",
+      "title": {
+        "de": "Europawahl 2024",
+        "en": "European elections 2024",
+        "fr": "Élections européennes 2024",
+        "es": "Elecciones europeas de 2024"
+      },
+      "source": "https://elections.europa.eu/en/"
+    },
+    {
+      "body": "un",
+      "kind": "election",
+      "start": "2026-06-03",
+      "end": "2026-06-03",
+      "title": {
+        "de": "Wahl zum Sicherheitsrat für 2027–2028",
+        "en": "Security Council election for 2027–2028",
+        "fr": "Élection au Conseil de sécurité pour 2027–2028",
+        "es": "Elección al Consejo de Seguridad para 2027–2028"
+      },
+      "source": "https://main.un.org/securitycouncil/sites/default/files/2026/un_security_council_in_review_montly_newsletter_June%202026.pdf",
+      "electedCountries": [
+        "AT",
+        "KG",
+        "PT",
+        "TT",
+        "ZW"
+      ]
+    },
+    {
+      "body": "pace",
+      "kind": "election",
+      "start": "2026-01-26",
+      "end": "2026-01-26",
+      "title": {
+        "de": "Petra Bayr zur Präsidentin gewählt",
+        "en": "Petra Bayr elected President",
+        "fr": "Petra Bayr élue présidente",
+        "es": "Petra Bayr elegida presidenta"
+      },
+      "source": "https://pace.coe.int/en/news/10158/petra-bayr-elue-presidente-de-l-assemblee-parlementaire-du-conseil-de-l-europe"
+    },
+    {
+      "body": "ipu",
+      "kind": "election",
+      "start": "2026-10-09",
+      "end": "2026-10-09",
+      "title": {
+        "de": "Milton Dick zum Präsidenten gewählt",
+        "en": "Milton Dick elected President",
+        "fr": "Milton Dick élu président",
+        "es": "Milton Dick elegido presidente"
+      },
+      "source": "https://www.ipu.org/news/press-releases/2026-10/milton-dick-elected-president-ipu"
+    },
+    {
+      "body": "nato",
+      "kind": "summit",
+      "start": "2026-07-07",
+      "end": "2026-07-08",
+      "title": {
+        "de": "NATO-Gipfel in Ankara",
+        "en": "NATO summit in Ankara",
+        "fr": "Sommet de l’OTAN à Ankara",
+        "es": "Cumbre de la OTAN en Ankara"
+      },
+      "source": "https://www.nato.int/en/what-we-do/introduction-to-nato/nato-summits"
+    },
+    {
+      "body": "nato-pa",
+      "kind": "session",
+      "start": "2026-11-20",
+      "end": "2026-11-23",
+      "title": {
+        "de": "Jahrestagung in Berlin",
+        "en": "Annual session in Berlin",
+        "fr": "Session annuelle à Berlin",
+        "es": "Sesión anual en Berlín"
+      },
+      "source": "https://www.nato-pa.int/agenda"
+    },
+    {
+      "body": "g7",
+      "kind": "summit",
+      "start": "2026-06-15",
+      "end": "2026-06-17",
+      "title": {
+        "de": "G7-Gipfel in Évian",
+        "en": "G7 summit in Évian",
+        "fr": "Sommet du G7 à Évian",
+        "es": "Cumbre del G7 en Évian"
+      },
+      "source": "https://www.elysee.fr/en/emmanuel-macron/2026-g7-summit-in-evian"
+    },
+    {
+      "body": "g7",
+      "kind": "session",
+      "start": "2026-11-09",
+      "end": "2026-11-10",
+      "title": {
+        "de": "Außenministertreffen in Paris",
+        "en": "Foreign ministers meet in Paris",
+        "fr": "Réunion des ministres des affaires étrangères à Paris",
+        "es": "Reunión de ministros de Exteriores en París"
+      },
+      "source": "https://www.diplomatie.gouv.fr/en/presse-et-ressources/decouvrir-et-informer/actualites/declaration-conjointe-a-l-issue-de-la-reunion-des-ministres-des-affaires-etrangeres-du-g7-a-paris"
+    },
+    {
+      "body": "g20",
+      "kind": "summit",
+      "start": "2025-11-22",
+      "end": "2025-11-23",
+      "title": {
+        "de": "G20-Gipfel in Johannesburg",
+        "en": "G20 summit in Johannesburg",
+        "fr": "Sommet du G20 à Johannesburg",
+        "es": "Cumbre del G20 en Johannesburgo"
+      },
+      "source": "https://www.consilium.europa.eu/en/meetings/international-summit/2025/11/22-23/"
+    },
+    {
+      "body": "g20",
+      "kind": "summit",
+      "start": "2026-12-14",
+      "end": "2026-12-15",
+      "title": {
+        "de": "G20-Gipfel in Miami",
+        "en": "G20 summit in Miami",
+        "fr": "Sommet du G20 à Miami",
+        "es": "Cumbre del G20 en Miami"
+      },
+      "source": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/may/ustr-host-g20-trade-ministerial-milwaukee-wisconsin"
+    },
+    {
+      "body": "g77",
+      "kind": "session",
+      "start": "2026-09-25",
+      "end": "2026-09-25",
+      "title": {
+        "de": "50. Ministertreffen in New York",
+        "en": "50th ministerial meeting in New York",
+        "fr": "50e réunion ministérielle à New York",
+        "es": "50.ª reunión ministerial en Nueva York"
+      },
+      "source": "https://www.g77.org/doc/Declaration2026.htm"
+    }
+  ],
+  "bulletins": [
+    {
+      "body": "nato",
+      "date": "2026-11-19",
+      "title": "NATO Secretary General attends meeting of the Coalition of the Willing in Berlin",
+      "url": "https://www.nato.int/en/news-and-events/articles/news/2026/11/19/nato-secretary-general-attends-meeting-of-the-coalition-of-the-willing-in-berlin"
+    },
+    {
+      "body": "g77",
+      "date": "2026-11-09",
+      "title": "G77 and China statement at the joint COP31 plenary in Antalya",
+      "url": "https://www.g77.org/statement/getstatement.php?id=261109"
+    },
+    {
+      "body": "g20",
+      "date": "2026-09-25",
+      "title": "US trade representative announces G20 trade ministerial in Milwaukee",
+      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/september/ambassador-greer-travel-milwaukee-wisconsin-host-g20-trade-ministerial"
+    },
+    {
+      "body": "g7",
+      "date": "2026-11-10",
+      "title": "G7 foreign ministers issue a joint declaration in Paris",
+      "url": "https://www.diplomatie.gouv.fr/en/presse-et-ressources/decouvrir-et-informer/actualites/declaration-conjointe-a-l-issue-de-la-reunion-des-ministres-des-affaires-etrangeres-du-g7-a-paris"
+    },
+    {
+      "body": "ipu",
+      "date": "2026-10-09",
+      "title": "Milton Dick elected President of the IPU",
+      "url": "https://www.ipu.org/news/press-releases/2026-10/milton-dick-elected-president-ipu"
+    },
+    {
+      "body": "nato-pa",
+      "date": "2026-11-22",
+      "title": "NATO lawmakers: resilience, innovation and industrial preparedness are key to deterrence and defence",
+      "url": "https://www.nato-pa.int/news/nato-lawmakers-resilience-innovation-and-industrial-preparedness-are-key-deterrence-and"
+    },
+    {
+      "body": "nato-pa",
+      "date": "2026-11-22",
+      "title": "NATO parliamentarians call for a step change in Allied defence",
+      "url": "https://www.nato-pa.int/news/nato-parliamentarians-call-step-change-allied-defence"
+    },
+    {
+      "body": "nato-pa",
+      "date": "2026-11-12",
+      "title": "In Italy, NATO parliamentarians discuss strengthening Allied defence industrial capacity",
+      "url": "https://www.nato-pa.int/news/italy-nato-parliamentarians-discuss-strengthening-allied-defence-industrial-capacity"
+    },
+    {
+      "body": "nato-pa",
+      "date": "2026-11-05",
+      "title": "Strengthening Gulf security through defence innovation and cooperation",
+      "url": "https://www.nato-pa.int/news/strengthening-gulf-security-through-defence-innovation-and-cooperation"
+    },
+    {
+      "body": "nato-pa",
+      "date": "2026-11-03",
+      "title": "Improved security opens door to political progress in Kosovo",
+      "url": "https://www.nato-pa.int/news/improved-security-opens-door-political-progress-kosovo"
+    },
+    {
+      "body": "nato-pa",
+      "date": "2026-10-27",
+      "title": "From Commitment to Delivery: Chairs of Allied Defence Committees reaffirm commitment to implementing NATO's 5% defence spending plan",
+      "url": "https://www.nato-pa.int/news/commitment-delivery-chairs-allied-defence-committees-reaffirm-commitment-implementing-natos-5"
+    },
+    {
+      "body": "nato-pa",
+      "date": "2026-10-23",
+      "title": "NATO Parliamentarians Draw Lessons from Ukraine’s Resilience at First UNIC Seminar in Warsaw",
+      "url": "https://www.nato-pa.int/news/nato-parliamentarians-draw-lessons-ukraines-resilience-first-unic-seminar-warsaw"
+    },
+    {
+      "body": "nato-pa",
+      "date": "2026-10-19",
+      "title": "NATO Parliamentarians Strengthen Ties with Australia amid Shared Security Challenges",
+      "url": "https://www.nato-pa.int/news/nato-parliamentarians-strengthen-ties-australia-amid-shared-security-challenges"
+    },
+    {
+      "body": "nato-pa",
+      "date": "2026-10-12",
+      "title": "NATO PA President highlights the role of parliamentarians in Arctic security in Reykjavik",
+      "url": "https://www.nato-pa.int/news/nato-pa-president-highlights-role-parliamentarians-arctic-security-reykjavik"
+    },
+    {
+      "body": "nato-pa",
+      "date": "2026-10-09",
+      "title": "Moldova's Resilience and Black Sea Security Take Centre Stage at NATO PA Seminar",
+      "url": "https://www.nato-pa.int/news/moldovas-resilience-and-black-sea-security-take-centre-stage-nato-pa-seminar"
+    },
+    {
+      "body": "nato-pa",
+      "date": "2026-10-02",
+      "title": "Romania’s role in Black Sea security in focus during a NATO PA visit",
+      "url": "https://www.nato-pa.int/news/romanias-role-black-sea-security-focus-during-nato-pa-visit"
+    },
+    {
+      "body": "nato-pa",
+      "date": "2026-09-10",
+      "title": "NATO lawmakers pledged renewed support during visit to Ukraine",
+      "url": "https://www.nato-pa.int/news/nato-lawmakers-pledged-renewed-support-during-visit-ukraine"
+    },
+    {
+      "body": "nato-pa",
+      "date": "2026-09-02",
+      "title": "NATO PA mourns the loss of former Secretary General Simon Lunn",
+      "url": "https://www.nato-pa.int/news/nato-pa-mourns-loss-former-secretary-general-simon-lunn"
+    },
+    {
+      "body": "nato-pa",
+      "date": "2026-07-18",
+      "title": "Building a more secure North: Canada’s Arctic defence investments in focus",
+      "url": "https://www.nato-pa.int/news/building-more-secure-north-canadas-arctic-defence-investments-focus"
+    },
+    {
+      "body": "nato-pa",
+      "date": "2026-07-09",
+      "title": "Allied parliamentarians engage in high-level meetings on the sidelines of the NATO Summit in Ankara",
+      "url": "https://www.nato-pa.int/news/allied-parliamentarians-engage-high-level-meetings-sidelines-nato-summit-ankara"
+    },
+    {
+      "body": "nato-pa",
+      "date": "2026-06-29",
+      "title": "NATO Parliamentary Summit: Implementing a Parliamentary Agenda for a Stronger NATO",
+      "url": "https://www.nato-pa.int/news/nato-parliamentary-summit-implementing-parliamentary-agenda-stronger-nato"
+    },
+    {
+      "body": "nato-pa",
+      "date": "2026-06-15",
+      "title": "Economic security, innovation, and defence manufacturing at the forefront of the NATO PA visit to the United States",
+      "url": "https://www.nato-pa.int/news/economic-security-innovation-and-defence-manufacturing-forefront-nato-pa-visit-united-states"
+    },
+    {
+      "body": "nato-pa",
+      "date": "2026-06-02",
+      "title": "NATO PA: strong Alliance essential to deter aggression and protect citizens",
+      "url": "https://www.nato-pa.int/news/nato-pa-strong-alliance-essential-deter-aggression-and-protect-citizens"
+    },
+    {
+      "body": "nato-pa",
+      "date": "2026-06-01",
+      "title": "Supporting a quantum leap in deterrence and defence: a parliamentary agenda for a stronger NATO",
+      "url": "https://www.nato-pa.int/news/supporting-quantum-leap-deterrence-and-defence-parliamentary-agenda-stronger-nato"
+    },
+    {
+      "body": "nato-pa",
+      "date": "2026-05-31",
+      "title": "NATO PA Promotes Investment in Collective Defence, Infrastructure Protection",
+      "url": "https://www.nato-pa.int/news/nato-pa-promotes-investment-collective-defence-infrastructure-protection"
+    },
+    {
+      "body": "nato-pa",
+      "date": "2026-05-30",
+      "title": "NATO Parliamentary Assembly Backs Accelerated Support for Ukraine",
+      "url": "https://www.nato-pa.int/news/nato-parliamentary-assembly-backs-accelerated-support-ukraine"
+    },
+    {
+      "body": "nato-pa",
+      "date": "2026-05-13",
+      "title": "NATO Parliamentary Assembly Concludes Milestone 30th Anniversary Seminar in Rome",
+      "url": "https://www.nato-pa.int/news/nato-parliamentary-assembly-concludes-milestone-30th-anniversary-seminar-rome"
+    },
+    {
+      "body": "nato-pa",
+      "date": "2026-04-30",
+      "title": "NATO PA Presidential Visit to Washington, D.C.",
+      "url": "https://www.nato-pa.int/news/nato-pa-presidential-visit-washington-dc"
+    },
+    {
+      "body": "nato-pa",
+      "date": "2026-04-23",
+      "title": "Estonia and Finland’s Leadership on Innovation and Resilience in Focus During NATO PA Visit",
+      "url": "https://www.nato-pa.int/news/estonia-and-finlands-leadership-innovation-and-resilience-focus-during-nato-pa-visit"
+    },
+    {
+      "body": "nato-pa",
+      "date": "2026-04-14",
+      "title": "NATO Parliamentary Assembly members explore Arctic security",
+      "url": "https://www.nato-pa.int/news/nato-parliamentary-assembly-members-explore-arctic-security"
+    },
+    {
+      "body": "nato-pa",
+      "date": "2026-04-11",
+      "title": "NATO PA Bureau calls for renewed transatlantic commitment",
+      "url": "https://www.nato-pa.int/news/nato-pa-bureau-calls-renewed-transatlantic-commitment"
+    },
+    {
+      "body": "nato-pa",
+      "date": "2026-04-01",
+      "title": "NATO PA President Marcos Perestrello Attends the Bucha Summit",
+      "url": "https://www.nato-pa.int/news/nato-pa-president-marcos-perestrello-attends-bucha-summit"
+    },
+    {
+      "body": "nato-pa",
+      "date": "2026-03-23",
+      "title": "Speed and Scale of Defence Industrial Production at the Heart of the NATO PA Defence and Security Committee Visit to Washington and Nevada",
+      "url": "https://www.nato-pa.int/news/speed-and-scale-defence-industrial-production-heart-nato-pa-defence-and-security-committee"
+    },
+    {
+      "body": "nato-pa",
+      "date": "2026-03-18",
+      "title": "Economic Resilience and Defence Investment Top Agenda for NATO Parliamentarians at Paris OECD Meetings",
+      "url": "https://www.nato-pa.int/news/economic-resilience-and-defence-investment-top-agenda-nato-parliamentarians-paris-oecd"
+    },
+    {
+      "body": "nato-pa",
+      "date": "2026-03-09",
+      "title": "Building Bridges: The NATO Parliamentary Assembly’s Landmark Visit to India",
+      "url": "https://www.nato-pa.int/news/building-bridges-nato-parliamentary-assemblys-landmark-visit-india"
+    },
+    {
+      "body": "nato-pa",
+      "date": "2026-02-24",
+      "title": "NATO PA's Bureau statement on the fourth anniversary of Russia's full-scale invasion of Ukraine",
+      "url": "https://www.nato-pa.int/news/nato-pas-bureau-statement-fourth-anniversary-russias-full-scale-invasion-ukraine"
+    },
+    {
+      "body": "nato-pa",
+      "date": "2026-02-18",
+      "title": "Collective Defence and Long-Term Support for Ukraine Dominate NATO Parliamentary Assembly Meetings in Brussels",
+      "url": "https://www.nato-pa.int/news/collective-defence-and-long-term-support-ukraine-dominate-nato-parliamentary-assembly-meetings"
+    },
+    {
+      "body": "pace",
+      "date": "2026-11-20",
+      "title": "PACE Standing Committee to meet in Montenegro",
+      "url": "https://pace.coe.int/en/news/10483/pace-standing-committee-to-meet-in-montenegro"
+    },
+    {
+      "body": "pace",
+      "date": "2026-11-19",
+      "title": "80 years on from Churchill’s call for a Council of Europe, the continent is still ‘not safe’",
+      "url": "https://pace.coe.int/en/news/10504/80-years-on-from-churchill-s-call-for-a-council-of-europe-the-continent-is-still-not-safe-"
+    },
+    {
+      "body": "pace",
+      "date": "2026-11-19",
+      "title": "‘Violence, stigmatisation and hatred against transgender persons must end’",
+      "url": "https://pace.coe.int/en/news/10505/-violence-stigmatisation-and-hatred-against-transgender-persons-must-end-"
+    },
+    {
+      "body": "pace",
+      "date": "2026-11-18",
+      "title": "Journalists should consider children’s rights when covering sexual violence against children",
+      "url": "https://pace.coe.int/en/news/10502/journalists-should-consider-children-s-rights-when-covering-sexual-violence-against-children"
+    },
+    {
+      "body": "pace",
+      "date": "2026-11-18",
+      "title": "PACE strengthens parliamentary engagement on climate action and the right to a healthy environment at COP31",
+      "url": "https://pace.coe.int/en/news/10503/pace-strengthens-parliamentary-engagement-on-climate-action-and-the-right-to-a-healthy-environment-at-cop31"
+    },
+    {
+      "body": "pace",
+      "date": "2026-11-16",
+      "title": "PACE President Petra Bayr after prison visits in Türkiye: ‘Court judgments are not suggestions, they are...",
+      "url": "https://pace.coe.int/en/news/10499/pace-president-petra-bayr-after-prison-visits-in-turkiye-court-judgments-are-not-suggestions-they-are-obligations-"
+    },
+    {
+      "body": "pace",
+      "date": "2026-11-16",
+      "title": "PACE rapporteurs call for the Rwanda ‘return hub’ not to be pursued",
+      "url": "https://pace.coe.int/en/news/10500/pace-rapporteurs-call-for-the-rwanda-return-hub-not-to-be-pursued"
+    },
+    {
+      "body": "pace",
+      "date": "2026-11-16",
+      "title": "Reggio Emilia receives the 2026 Europe Prize from PACE",
+      "url": "https://pace.coe.int/en/news/10501/reggio-emilia-receives-the-2026-europe-prize-from-pace"
+    },
+    {
+      "body": "pace",
+      "date": "2026-11-10",
+      "title": "Ending visit, PACE Netherlands monitors hail the country’s willingness to further entrench human rights and...",
+      "url": "https://pace.coe.int/en/news/10498/ending-visit-pace-netherlands-monitors-hail-the-country-s-willingness-to-further-entrench-human-rights-and-democracy"
+    },
+    {
+      "body": "pace",
+      "date": "2026-11-04",
+      "title": "‘Democracy has worked’ – PACE President reacts to US mid-term election result",
+      "url": "https://pace.coe.int/en/news/10495/-democracy-has-worked-pace-president-reacts-to-us-mid-term-election-result"
+    },
+    {
+      "body": "pace",
+      "date": "2026-11-04",
+      "title": "Protecting Romani language, culture and heritage for future generations",
+      "url": "https://pace.coe.int/en/news/10496/protecting-romani-language-culture-and-heritage-for-future-generations"
+    },
+    {
+      "body": "pace",
+      "date": "2026-11-04",
+      "title": "Safer and more inclusive sport requires accountability and responsible leadership",
+      "url": "https://pace.coe.int/en/news/10497/safer-and-more-inclusive-sport-requires-accountability-and-responsible-leadership"
+    }
+  ]
+}

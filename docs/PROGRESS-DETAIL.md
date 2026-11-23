@@ -1,26 +1,26 @@
-# PoliticsFeed · detaillierter Entwicklungsstand 2026-11-17
+# PoliticsFeed · detaillierter Entwicklungsstand 2026-11-23
 
-**Gewichtete Gesamt-Umsetzungsschätzung: 57,5 %**, berechnet aus **92 Teilzielen**. Testkanal: `0.1.30-lab`.
+**Gewichtete Gesamt-Umsetzungsschätzung: 63,6 %**, berechnet aus **92 Teilzielen**. Testkanal: `0.1.38-lab`.
 
 Gewichtete Umsetzungsschätzung der vereinbarten Gesamtvision, aus einzeln benannten Teilzielen. Keine Messung vollständiger Datenqualität oder Fehlerfreiheit. 100 % gilt nur für den ausdrücklich benannten Umfang. Unbewertete Abnahmen erhalten keine Fertigstellungsgutschrift, ohne eine schlechte visuelle Qualität zu behaupten.
 
-Der nicht direkt abgenommene Screenshot-Abgleich umfasst 1,2 % mögliche Gesamtpunkte. Er wird als **nicht bewertbar** gezeigt und erhält vorerst keine Fertigstellungsgutschrift. Das ist keine Aussage, dass die Oberfläche optisch bei 0 % liegt. Die frühere pauschale 49,4-%-Schätzung wurde mit einer gröberen Methode gebildet und ist nicht direkt vergleichbar.
+Designabgleich: 34 von 50 Kriterien erreicht. Vorlagen für 9 von zehn Ansichten lagen vor. Die frühere pauschale 49,4-%-Schätzung verwendete eine gröbere Methode.
 
 ## Bereichsübersicht
 
 | Bereich | Gewicht | Umsetzungsstand |
 | --- | ---: | ---: |
 | Nachrichten und weltweite Quellen | 20 % | 64,3 % |
-| Interaktive Karten | 15 % | 62,5 % |
-| Deutschland bis zur Kommune | 12 % | 65,0 % |
-| Weltweites Wahlzentrum | 12 % | 40,0 % |
-| Parteien und Regierungsverzeichnisse | 10 % | 29,1 % |
-| Responsive App und Bedienung | 8 % | 68,0 % |
+| Interaktive Karten | 15 % | 77,5 % |
+| Deutschland bis zur Kommune | 12 % | 69,0 % |
+| Weltweites Wahlzentrum | 12 % | 52,0 % |
+| Parteien und Regierungsverzeichnisse | 10 % | 38,5 % |
+| Responsive App und Bedienung | 8 % | 78,2 % |
 | Diagramme und Datenauswertung | 6 % | 90,0 % |
 | Betrieb und Quellenfreigaben | 8 % | 25,0 % |
 | Qualitätssicherung | 4 % | 80,0 % |
 | Versionierung und Veröffentlichung | 2 % | 50,0 % |
-| Einstellungen und persönlicher Fokus | 3 % | 90,0 % |
+| Einstellungen und persönlicher Fokus | 3 % | 96,8 % |
 
 ## Gezählt statt geschätzt
 
@@ -28,16 +28,21 @@ Der nicht direkt abgenommene Screenshot-Abgleich umfasst 1,2 % mögliche Gesamtp
 | --- | ---: | --- |
 | Länderwahl | 195/195 | 100,0 % des definierten Auswahlumfangs |
 | Eigene Weltkarten-Geometrie | 166/195 Länder | 177 Geofeatures insgesamt; nicht jede kleine Nation besitzt eine Form |
-| Namensbestand | 1197 Namen in 76/195 Ländern | 39,0 % Länder mit mindestens einem Namen; keine Vollerfassung |
+| Namensbestand | 1672 Namen in 149/195 Ländern | 76,4 % Länder mit mindestens einem Namen; keine Vollerfassung |
 | Vollständig auditierte Parteienländer | 0/195 | Rechtsstatus und Vollständigkeit separat offen |
 | Regierungs-Institutionsquellen | 80/195 Länder | 41,0 % Quellenabdeckung; keine Kabinettsvollständigkeit |
 | Vollständig verifizierte aktuelle Kabinette | 0 | Keine vollständigen Amtsinhaber-/Amtszeitbestände |
 | Direkte Wikipedia-Verknüpfungen | 27 Artikellinks für 23 Partei-IDs | Sprachvarianten zählen nicht als weitere Partei |
 | Nationale aktive Feedländer | 18/195 | 9,2 %; globale Feeds nicht umgedeutet |
-| Erfolgreiche aktive Feeds | 55/56 | 98,2 % in diesem Abruf, keine Dauerverfügbarkeitsquote |
-| RSS-Snapshot | 1265 Titel, davon 5 älterer Cache | Geprüft: 2026-11-17T19:51:46.389885Z |
+| Erfolgreiche aktive Feeds | 60/61 | 98,4 % in diesem Abruf, keine Dauerverfügbarkeitsquote |
+| RSS-Snapshot | 1331 Titel, davon 20 älterer Cache | Geprüft: 2026-11-23T04:12:52.168040Z |
 | Deutschland-Verzeichnis | 16 Länder, 401 Kreise, 10747 Gemeinden | Ausgabe 2026-01-31; spätere Gebietsänderungen nicht zugesichert |
-| Offline-UI | 369 eigene Schlüssel je DE/EN/FR/ES | Vier teilweise lokalisierte Sprachen, kein Anteil aller Sprachen der Welt |
+| Kreisgrenzen | 401/401 Kreise | Kartenausgabe 2026-01-01, deutschlandweiter Schlüsselabgleich |
+| IPU-Parlamentswahlen | 193/195 Länder, davon 142 mit Sitzangaben | Je Land die jüngste im Import enthaltene Wahl der unteren oder einzigen Kammer |
+| Europawahlergebnisse | 10 Wahlperioden, 193 Länderergebnisse | Fraktionssitze bei der konstituierenden Sitzung jeder Wahlperiode |
+| Internationale Institutionen | 20 Profile, 11 Ereignisse, 49 Pressemitteilungen | Kuratierte Auswahl mit getrennten Ereignistypen und Quellenlinks |
+| Amtlicher Wahlkalender | 11 Termine in 5 Ländern | Geprüfte Auswahl mit Quellen, automatischer Import offen |
+| Offline-UI | 520 eigene Schlüssel je DE/EN/FR/ES | Vier teilweise lokalisierte Sprachen, kein Anteil aller Sprachen der Welt |
 
 ## Alle Teilziele
 
@@ -58,7 +63,7 @@ Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und A
 | Quellenzustand, Verlauf und Einzel-Ausschlüsse | 100,0 % | Umsetzungsschätzung · 5 % | Produktiver Dauerbetrieb separat offen. | [source-analytics.js](../source-analytics.js) |
 | Parteinamenfilter und Newsroom-Übergabe | 100,0 % | Umsetzungsschätzung · 4 % | Wörtliche Namenszuordnung; keine Ereignis- oder Verantwortungsbestätigung. | [parties.js](../parties.js) |
 
-### Interaktive Karten · 62,5 %
+### Interaktive Karten · 77,5 %
 
 | Teilziel | Stand | Art / Untergewicht | Noch offen beziehungsweise Geltung | Beleg |
 | --- | ---: | --- | --- | --- |
@@ -66,12 +71,12 @@ Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und A
 | Länder im 195er-Katalog mit eigener Weltkarten-Geometrie | 85,1 % | gezählte Abdeckung · 10 % | 166/195 Länder mit eigener Geometrie in der gebündelten 177-Feature-Datei; fehlende kleine Staaten/Geometrien ergänzen. | [data/geo/world-110m.geojson](../data/geo/world-110m.geojson) |
 | Alle 16 deutschen Bundesländer als Kartenebene | 100,0 % | Abnahme des benannten Umfangs · 15 % | Länderkarte implementiert und lokal geprüft. | [tests/election_ui.py](../tests/election_ui.py) |
 | Zoom, Verschieben, Touch und Tastatur | 100,0 % | Abnahme des benannten Umfangs · 15 % | Physische Samsung-Bedienung separat offen. | [tests/usability_ui.py](../tests/usability_ui.py) |
-| Amtliche Kreisgrenzen als eigene Kartenebene | 0,0 % | Umsetzungsschätzung · 15 % | Versionierte amtliche Geometrien importieren und verknüpfen. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
+| Amtliche Kreisgrenzen als eigene Kartenebene | 100,0 % | Abnahme der Ausgabe vom 01.01.2026 · 15 % | 401 von 401 Kreisen verknüpft. Flächenauswahl, Bundesland-Zoom, Tastatur und Ausweichbedienung vorhanden. | [tests/district_map_ui.py](../tests/district_map_ui.py) |
 | Gemeinde-/Stimmbezirks-Grenzebenen | 0,0 % | Umsetzungsschätzung · 15 % | Geometrie, zeitliche Änderungen und Schlüssel verbinden. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
 | OSM-Karten-/Kachelebenen | 90,0 % | Umsetzungsschätzung · 10 % | Zuschaltbare Straßenkarte mit Herkunft, Touch-/Tastatursteuerung und normalem HTTP-Cache implementiert. Physische Android-Abnahme und langfristiger Anbieterbetrieb offen. | [tests/extensions_ui.py](../tests/extensions_ui.py) |
 | Verifizierte lokale Ereignismarker/Overlays | 0,0 % | Umsetzungsschätzung · 5 % | Ereignisort nicht aus bloßer Ortsnennung ableiten. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
 
-### Deutschland bis zur Kommune · 65,0 %
+### Deutschland bis zur Kommune · 69,0 %
 
 | Teilziel | Stand | Art / Untergewicht | Noch offen beziehungsweise Geltung | Beleg |
 | --- | ---: | --- | --- | --- |
@@ -82,40 +87,40 @@ Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und A
 | Strikter Regionsfilter für Quellenmeldungen | 100,0 % | Umsetzungsschätzung · 10 % | Quellengebiet bleibt von Ereignisort getrennt. | [regions.js](../regions.js) |
 | Flächendeckende kommunale Nachrichtenquellen | 0,0 % | Umsetzungsschätzung · 10 % | Noch keine deutschlandweite Zuordnung lokaler Feeds. | [docs/REGIONS-2026-11-16.md](../docs/REGIONS-2026-11-16.md) |
 | Rats-/Ausschuss-/Sitzungsdaten flächendeckend | 0,0 % | Umsetzungsschätzung · 10 % | Einzelne institutionelle Links ersetzen keinen vollständigen Datenbestand. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
-| Automatische Übernahme neuer amtlicher Gebietsausgaben | 0,0 % | Umsetzungsschätzung · 10 % | Aktuell manueller, prüfsummengesicherter Import einer datierten Ausgabe. | [scripts/import_germany_regions.py](../scripts/import_germany_regions.py) |
+| Automatische Übernahme neuer amtlicher Gebietsausgaben | 40,0 % | Umsetzungsschätzung · 10 % | Der Client übernimmt veröffentlichte Verzeichnisse und Kreisgrenzen als gemeinsames Paket. Automatische Beschaffung, redaktionelle Prüfung neuer Amtsausgaben und zentraler Betrieb stehen aus. | [docs/LIVE-CATALOGS.md](../docs/LIVE-CATALOGS.md) |
 | Entsprechende Gebietshierarchien anderer Staaten | 0,0 % | Umsetzungsschätzung · 5 % | Länderspezifische amtliche Modelle und Quellen ergänzen. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
 
-### Weltweites Wahlzentrum · 40,0 %
+### Weltweites Wahlzentrum · 52,0 %
 
 | Teilziel | Stand | Art / Untergewicht | Noch offen beziehungsweise Geltung | Beleg |
 | --- | ---: | --- | --- | --- |
 | Amtliches Bundestagswahlarchiv 2025 | 100,0 % | Abnahme des benannten Umfangs · 25 % | Bund, 16 Länder und 299 Wahlkreise importiert. | [data/elections/btw2025.json](../data/elections/btw2025.json) |
 | Erst-/Zweitstimme, Vergleich und Wahlbeteiligung | 100,0 % | Abnahme des benannten Umfangs · 15 % | Vorhandene Zahlen-/Nullwertdarstellung geprüft. | [tests/test_elections.cjs](../tests/test_elections.cjs) |
-| Internationaler Bestand amtlicher Wahlarchive | 0,0 % | Umsetzungsschätzung · 15 % | Weitere Staaten und ihre Ergebnisverträge importieren. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
-| Automatisch gepflegter Wahlkalender | 0,0 % | Umsetzungsschätzung · 15 % | Termine, Wahlarten und Änderungen mit Behördenbelegen erfassen. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
+| Internationaler Bestand amtlicher Wahlarchive | 30,0 % | Umsetzungsschätzung · 15 % | Drei nationale Ergebnisarchive, 193 IPU-Wahlberichte und zehn Europawahlen mit den nationalen Delegationen. Weitere Primärarchive und regionale Ergebnisse sind offen. | [docs/INTERNATIONALE-INSTITUTIONEN.md](../docs/INTERNATIONALE-INSTITUTIONEN.md) |
+| Automatisch gepflegter Wahlkalender | 50,0 % | Umsetzungsschätzung · 15 % | Elf amtliche Termine. Unabhängige HTTPS-Datenpakete, Abruf und Offline-Stand vorhanden. Automatische Beschaffung und produktiver Datenserver fehlen. | [docs/LIVE-CATALOGS.md](../docs/LIVE-CATALOGS.md) |
 | Amtliche Live-Auszählung | 0,0 % | Umsetzungsschätzung · 15 % | Datenlieferung, Auszählungsstand, Korrekturen und Zeitstempel fehlen. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
 | Hochrechnungen | 0,0 % | Umsetzungsschätzung · 5 % | Belastbare Datenquelle und klare Status-/Methodenkennzeichnung fehlen. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
 | Reale Umfrage-Zeitreihen | 0,0 % | Umsetzungsschätzung · 5 % | RSS-Titelzählungen sind keine Wähleranteile. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
 | Wahlkampf-/Debatten-/Programmzentrum | 0,0 % | Umsetzungsschätzung · 5 % | Über einzelne externe Quelleneinstiege hinaus ausbauen. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
 
-### Parteien und Regierungsverzeichnisse · 29,1 %
+### Parteien und Regierungsverzeichnisse · 38,5 %
 
 | Teilziel | Stand | Art / Untergewicht | Noch offen beziehungsweise Geltung | Beleg |
 | --- | ---: | --- | --- | --- |
 | Neutraler 195-Länder-Auswahlkatalog | 100,0 % | gezählte Abdeckung · 5 % | Alle Staaten im definierten Produktumfang auswählbar. | [config/countries.json](../config/countries.json) |
-| Länder mit mindestens einem Namenseintrag | 39,0 % | gezählte Abdeckung · 25 % | 1197 Namenseinträge in 76 Ländern; 119 noch ohne Namen. Neue datierte Wahlbezüge werden gesondert angezeigt. Kein vollständiger Rechtsstatus-Audit. | [data/party-coverage.json](../data/party-coverage.json) |
-| Namenssuche, Aliase und nachladbarer Parteienkatalog | 100,0 % | Abnahme des benannten Umfangs · 5 % | 1.197 Namen, Quellenart-/Prüfplanungsfilter, türkisches I/İ und Bengali geprüft. Namenszuordnung bleibt wörtliche Recherche. | [tests/test_party_filters.cjs](../tests/test_party_filters.cjs) |
+| Länder mit mindestens einem Namenseintrag | 76,4 % | gezählte Abdeckung · 25 % | 1.672 Namen in 149 Ländern. 46 Länder ohne Namensbestand. Datierte Wahlbelege und Rechtsstatus werden separat ausgewiesen. | [docs/PARTY-INTAKE-2026-11-17b.md](../docs/PARTY-INTAKE-2026-11-17b.md) |
+| Namenssuche, Aliase und nachladbarer Parteienkatalog | 100,0 % | Abnahme des benannten Umfangs · 5 % | 1.672 Namen mit Suchbegriffen. Direkter Wechsel von einer Parlamentswahl ins Länderregister und zurück. | [tests/test_party_filters.cjs](../tests/test_party_filters.cjs) |
 | Vollständig auditierte nationale Parteienregister | 0,0 % | gezählte Abdeckung · 15 % | Rechtsstatus, Regionalität und Aktualität pro Land separat prüfen. | [data/party-coverage.json](../data/party-coverage.json) |
 | Länder mit amtlichem Regierungs-Institutionseinstieg | 41,0 % | gezählte Abdeckung · 15 % | 115 Lücken; bestehende Einträge sind keine vollständigen Kabinette. | [data/governments.json](../data/governments.json) |
 | Vollständige aktuelle Kabinette/Amtsinhaber | 0,0 % | gezählte Abdeckung · 10 % | Personen, Ernennungen, Entlassungen und Amtszeiten noch nicht vollständig importiert. | [docs/GOVERNMENTS.md](../docs/GOVERNMENTS.md) |
 | Länder mit mindestens einer datierten Regierungsmitteilung | 3,6 % | gezählte Abdeckung · 5 % | Sieben Mitteilungen sind keine lückenlose Regierungshistorie. | [data/government-events.json](../data/government-events.json) |
 | Automatisch gepflegte offizielle Parteiwebseiten/-feeds | 0,0 % | Umsetzungsschätzung · 5 % | Aktuell Recherche-Rezepte, keine verifizierten Feeds je Partei. | [data/party-source-plan.json](../data/party-source-plan.json) |
-| Direkte Wikipedia-Parteiverknüpfungen | 1,9 % | gezählte Abdeckung · 3 % | 27 Artikellinks für 23 verschiedene Partei-IDs von 1197 Einträgen; übrige Verknüpfungen weiterhin separat zu prüfen. | [data/wikipedia-links.json](../data/wikipedia-links.json) |
+| Direkte Wikipedia-Parteiverknüpfungen | 1,4 % | gezählte Abdeckung · 3 % | 27 Artikellinks für 23 verschiedene Partei-IDs von 1.672 Einträgen. Weitere Links prüfen. | [data/wikipedia-links.json](../data/wikipedia-links.json) |
 | Modulare YouTube-/Wikipedia-Recherchelinks | 100,0 % | Umsetzungsschätzung · 3 % | Bewusste externe Suche; keine automatisierte Social-Media-Sammlung. | [media.js](../media.js) |
 | Echte belegte Parteienlogos | 0,0 % | Umsetzungsschätzung · 4 % | Aktuell Monogramme/Flaggen statt flächendeckender Original-Logos. | [app.js](../app.js) |
 | Verifizierte offizielle Social-Media-Konten | 0,0 % | gezählte Abdeckung · 5 % | Noch keine geprüften Konten importiert. | [data/parties.json](../data/parties.json) |
 
-### Responsive App und Bedienung · 68,0 %
+### Responsive App und Bedienung · 78,2 %
 
 | Teilziel | Stand | Art / Untergewicht | Noch offen beziehungsweise Geltung | Beleg |
 | --- | ---: | --- | --- | --- |
@@ -124,9 +129,9 @@ Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und A
 | Navigation, Browserhistorie und Ansichtsfokus | 100,0 % | Abnahme des benannten Umfangs · 10 % | Weitere Assistenztechnologie-Abnahme bleibt offen. | [tests/interaction_audit_ui.py](../tests/interaction_audit_ui.py) |
 | Nachladen ohne Verlust vorhandener Karten/Details | 100,0 % | Abnahme des benannten Umfangs · 10 % | News, Parteien und Regierungsquellen geprüft. | [tests/governments_ui.py](../tests/governments_ui.py) |
 | Tastaturbedienung über alle Detailbereiche | 90,0 % | Umsetzungsschätzung · 10 % | Kernabläufe geprüft; vollständiger manueller Audit offen. | [tests/interaction_audit_ui.py](../tests/interaction_audit_ui.py) |
-| Vollständige UI-Lokalisierung der vier eingebauten Sprachen | 60,0 % | Umsetzungsschätzung · 15 % | 369 eigene Schlüssel; neue Quellen-/Prüffilter in vier Sprachen. Bestehende Detailtexte bleiben teilweise deutsch. | [locales/source.de.json](../locales/source.de.json) |
+| Vollständige UI-Lokalisierung der vier eingebauten Sprachen | 60,0 % | Umsetzungsschätzung · 15 % | 443 eigene Schlüssel in DE/EN/FR/ES. Neue Kalender- und Karten-Bedienelemente lokalisiert. Detailtexte bleiben teilweise deutsch. | [locales/source.de.json](../locales/source.de.json) |
 | Alle zusätzlich gewünschten Sprachpakete | 0,0 % | Umsetzungsschätzung · 10 % | Google-Staging vorhanden; produktive weltweite Sprachpakete fehlen. Neue Funktionen besitzen geprüfte DE/EN/FR/ES-Texte. | [docs/TRANSLATION.md](../docs/TRANSLATION.md) |
-| Direkter Abgleich gegen die zehn ursprünglichen Screenshots | nicht bewertbar | Abnahme des benannten Umfangs · 15 % | Vorlagen hier nicht verfügbar; kein belastbarer visueller Prozentwert. | [docs/FEATURE-VERIFICATION.md](../docs/FEATURE-VERIFICATION.md) |
+| Direkter Abgleich gegen die zehn ursprünglichen Screenshots | 68,0 % | Abnahme des benannten Umfangs · 15 % | 34 von 50 Prüfpunkten erreicht. Neun Vorlagen abgenommen. Die zehnte Vorlage und elf Punkte der gelieferten Vorlagen bleiben offen. | [docs/VISUAL-REVIEW-0.1.34.md](../docs/VISUAL-REVIEW-0.1.34.md) |
 
 ### Diagramme und Datenauswertung · 90,0 %
 
@@ -168,14 +173,14 @@ Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und A
 | Teilziel | Stand | Art / Untergewicht | Noch offen beziehungsweise Geltung | Beleg |
 | --- | ---: | --- | --- | --- |
 | Quellstand, Commits und Datei-Hash-Nachweis | 100,0 % | Abnahme des benannten Umfangs · 15 % | Der ausgelieferte Build erhält eine konkrete Quellenreferenz. | [scripts/release_manifest.py](../scripts/release_manifest.py) |
-| Neue lokal gebaute Test-APK | 100,0 % | Abnahme des benannten Umfangs · 20 % | PoliticsFeed Lab 0.1.29; finaler Build und Signatur-/Assetprüfung separat dokumentiert. | [android/build.gradle](../android/build.gradle) |
+| Neue lokal gebaute Test-APK | 100,0 % | Abnahme des benannten Umfangs · 20 % | PoliticsFeed Lab 0.1.35. Build und Signatur separat dokumentiert. | [android/build.gradle](../android/build.gradle) |
 | Dauerhaft gesicherte Lab-Testsignatur | 100,0 % | Abnahme des benannten Umfangs · 15 % | Nur Lab-Testkanal; keine Produktionssignatur. | [docs/LAB-BUILD.md](../docs/LAB-BUILD.md) |
 | Bisherige Alpha-/Preview-Signatur hier wiederhergestellt | 0,0 % | Abnahme des benannten Umfangs · 15 % | Alte Signaturdateien hier nicht verfügbar; Lab installiert parallel. | [docs/LAB-BUILD.md](../docs/LAB-BUILD.md) |
 | Dauerhafte Produktionssignatur | 0,0 % | Umsetzungsschätzung · 15 % | Noch einzurichten; Lab-Schlüssel nicht dafür verwenden. | [docs/RELEASE-GATES-2026-11-15.md](../docs/RELEASE-GATES-2026-11-15.md) |
 | Neue reguläre öffentliche Version freigegeben | 0,0 % | Abnahme des benannten Umfangs · 15 % | Lab ist eine Testauslieferung, keine Produktivfreigabe. | [docs/LAB-BUILD.md](../docs/LAB-BUILD.md) |
 | Play-Store-Veröffentlichung | 0,0 % | Abnahme des benannten Umfangs · 5 % | Noch nicht erfolgt. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
 
-### Einstellungen und persönlicher Fokus · 90,0 %
+### Einstellungen und persönlicher Fokus · 96,8 %
 
 | Teilziel | Stand | Art / Untergewicht | Noch offen beziehungsweise Geltung | Beleg |
 | --- | ---: | --- | --- | --- |
@@ -186,7 +191,7 @@ Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und A
 | Einstellungen exportieren/importieren | 100,0 % | Abnahme des benannten Umfangs · 15 % | Keine Übernahme von Speicher-/GPS-Freigaben aus Dateien. | [profiles.js](../profiles.js) |
 | Eigene Quellenlinks hinzufügen/bearbeiten | 100,0 % | Abnahme des benannten Umfangs · 5 % | Validierung, Duplikate, Reihenfolge und Abbruch geprüft. | [tests/source_edit_ui.py](../tests/source_edit_ui.py) |
 | Eigene Quellen entfernen mit Bestätigung | 100,0 % | Abnahme des benannten Umfangs · 5 % | Abbrechen lässt den Bestand unverändert. | [tests/smoke_ui.py](../tests/smoke_ui.py) |
-| Eigene Links als echte Live-RSS-Abos | 40,0 % | Umsetzungsschätzung · 15 % | Einmaliger Direktabruf eigener öffentlicher HTTPS-Feeds mit Vorschau und Sitzungsübernahme implementiert. Automatische/periodische Abos und dauerhafter Artikelcache bleiben offen; Browser unterliegt CORS. | [tests/user_feed_ui.py](../tests/user_feed_ui.py) |
+| Eigene Links als echte Live-RSS-Abos | 85,0 % | Umsetzungsschätzung · 15 % | Einzeln aktivierbare Aktualisierung bei sichtbarer App, 15-Minuten-Abstand, Fehler-Backoff und optionaler lokaler Titelcache implementiert. Browser benötigt CORS. Physischer Android-/WebView-Test, Dauerbetrieb und Hintergrundaktualisierung bleiben offen. | [tests/feed_subscriptions_ui.py](../tests/feed_subscriptions_ui.py) |
 | YouTube-Short-Binder mit drei Beispielen | 100,0 % | Abnahme des benannten Umfangs · 5 % | Allgemeine Politik, spezielleres Thema, KI/Arbeitsmarkt. | [youtube-shortcuts.js](../youtube-shortcuts.js) |
 | Eigene Short-Suchbegriffe bearbeiten und speichern | 100,0 % | Abnahme des benannten Umfangs · 5 % | Frei belegbare Begriffe; bewusste externe Suche. | [tests/test_youtube_shortcuts.cjs](../tests/test_youtube_shortcuts.cjs) |
 
@@ -194,4 +199,4 @@ Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und A
 
 PoliticsFeed Lab ist eine eigene Testinstallation mit Paketkennung `cloud.kosch.politicsfeed.lab`. Sie ersetzt keine vorhandene Alpha/Preview und übernimmt deren privaten Speicher nicht automatisch. Für Übernahme den vorhandenen Einstellungs-Export/-Import verwenden. Die Lab-Testsignatur ist gesichert; sie ist keine Produktionssignatur. Die reguläre veröffentlichte Alpha bleibt 0.1.25.
 
-Für eine belastbare nächste Freigabe zuerst die neue APK auf dem Samsung-Gerät prüfen und den direkten Abgleich mit den ursprünglichen zehn Bildvorlagen abschließen. Danach folgen der freigegebene Snapshot-Dienst, die produktive Übersetzung und die deutlich größeren globalen Datenlücken. Eine Test-APK mit grünen lokalen Prüfungen ist keine Zusage vollständiger Weltabdeckung oder öffentlicher Produktivfreigabe.
+Für eine belastbare nächste Freigabe zuerst die neue APK auf dem Samsung-Gerät prüfen und die offenen Punkte aus dem Designabgleich nachziehen. Danach folgen der freigegebene Snapshot-Dienst, die produktive Übersetzung und die deutlich größeren globalen Datenlücken. Eine Test-APK mit grünen lokalen Prüfungen ist keine Zusage vollständiger Weltabdeckung oder öffentlicher Produktivfreigabe.

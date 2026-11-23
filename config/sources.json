@@ -980,6 +980,61 @@
       "rights_status": "review_before_publication",
       "discovery_url": "https://setkab.go.id/",
       "reviewed_on": "2026-11-17"
+    },
+    {
+      "id": "ep-press-en",
+      "name": "Europäisches Parlament · Pressedienst",
+      "type": "official",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "site": "europarl.europa.eu",
+      "url": "https://www.europarl.europa.eu/rss/doc/press-releases/en.xml",
+      "enabled": true,
+      "rights_status": "review_before_publication"
+    },
+    {
+      "id": "osce-pa-press",
+      "name": "Parlamentarische Versammlung der OSZE · Presse",
+      "type": "official",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "site": "oscepa.org",
+      "url": "https://www.oscepa.org/en/news-a-media/press-releases?format=feed&type=rss",
+      "enabled": true,
+      "rights_status": "review_before_publication"
+    },
+    {
+      "id": "fr-elysee",
+      "name": "Frankreich · Élysée",
+      "type": "official",
+      "region": "FR",
+      "country": "FR",
+      "site": "elysee.fr",
+      "url": "https://www.elysee.fr/feed",
+      "enabled": true,
+      "rights_status": "review_before_publication"
+    },
+    {
+      "id": "g24-publications",
+      "name": "G24 · Veröffentlichungen",
+      "type": "official",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://g24.org/feed/",
+      "site": "g24.org",
+      "enabled": true,
+      "rights_status": "review_before_publication"
+    },
+    {
+      "id": "parlatino-news",
+      "name": "PARLATINO · Noticias",
+      "type": "official",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://parlatino.org/feed/",
+      "site": "parlatino.org",
+      "enabled": true,
+      "rights_status": "review_before_publication"
     }
   ]
 }

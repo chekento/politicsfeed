@@ -48,4 +48,22 @@ class PartyIntakeTests(unittest.TestCase):
  def test_no_intake_mutates_the_callers_database(self):
   data,refs=self.empty();before=copy.deepcopy(data);ref_before=copy.deepcopy(refs);merge(self.batch,self.countries,data,refs);self.assertEqual(data,before);self.assertEqual(refs,ref_before)
 
+class ExpandedElectoralIntakeTests(unittest.TestCase):
+ @classmethod
+ def setUpClass(cls):
+  cls.countries,cls.database=load();cls.refs=json.loads((ROOT/'config/party-registers.json').read_text());cls.expansion=json.loads((ROOT/'data/party-intake-2026-11-17b.json').read_text())
+ def empty(self):return {**self.database,'parties':[]},{**self.refs,'registries':[]}
+ def test_expansion_replays_and_keeps_source_boundaries(self):
+  data,refs=self.empty();updated,registers,added=merge(self.expansion,self.countries,data,refs)
+  self.assertEqual(len(added),265);self.assertEqual(len(registers['registries']),39)
+  self.assertEqual(merge(self.expansion,self.countries,updated,registers)[2],[])
+  rows=updated['parties'];self.assertTrue(all(p['entity_kind']=='electoral_label' and p['party_status']=='not_verified' for p in rows))
+  self.assertEqual(len([p for p in rows if p['country']=='MY']),11)
+  self.assertTrue(any(p['country']=='LB' and p['official_name']=='Independent National Bloc' for p in rows))
+  self.assertTrue(all(p['source']['election_on']=='2019-07-21' and 'Historical 2019' in p['source']['scope_note'] for p in rows if p['country']=='UA'))
+ def test_generic_representation_categories_are_rejected(self):
+  for name in ['Non-partisans','Party-list representatives','Representatives of ethnic minorities','Groups of citizens of Turkmenistan','Independent Deputies']:
+   batch=copy.deepcopy(self.expansion);batch['groups']=batch['groups'][:1];batch['groups'][0]['records']=[{'name':name,'short_name':None}];data,refs=self.empty()
+   with self.subTest(name=name),self.assertRaisesRegex(ValueError,'Generic'):merge(batch,self.countries,data,refs)
+
 if __name__=='__main__':unittest.main()

@@ -15,6 +15,7 @@ from party_catalog import ROOT, PARTIES, load, normalized, slug, https, validate
 
 REGISTERS=ROOT/'config/party-registers.json'
 KINDS={'registered_name','parliamentary_label','electoral_label','manifesto_directory_name'}
+GENERIC_LABELS={'independent','independents','others','other','-','non-partisans','non-partisan','independent deputies','party-list representatives','representatives of ethnic minorities','groups of citizens of turkmenistan'}
 
 def day(value):
     if not isinstance(value,str) or not re.fullmatch(r'\d{4}-\d{2}-\d{2}',value):raise ValueError('Expected ISO calendar date')
@@ -38,7 +39,7 @@ def merge(batch,countries,database,registers):
         for row in rows:
             name=row.get('name');short=row.get('short_name');key=row.get('source_key')
             if not isinstance(name,str) or not 2<=len(name.strip())<=300 or name!=name.strip() or normalized(name) in seen:raise ValueError('Invalid/duplicate source label')
-            if name.casefold() in {'independent','independents','others','other','-'}:raise ValueError('Generic non-party category')
+            if name.casefold() in GENERIC_LABELS:raise ValueError('Generic non-party category')
             seen.add(normalized(name))
             if short is not None and (not isinstance(short,str) or not 1<=len(short)<=90):raise ValueError('Invalid short label')
             if key is not None and (not isinstance(key,str) or not re.fullmatch('[a-z0-9._-]{2,90}',key)):raise ValueError('Unsafe source key')

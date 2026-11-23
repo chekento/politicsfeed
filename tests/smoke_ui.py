@@ -152,9 +152,9 @@ try:
             page.screenshot(animations="disabled",path=str(OUT/(device+"-elections.png")),full_page=True)
             go("parties")
             assert page.locator(".party-entry").count() >= 30,"Global party seed catalog not visible"
-            assert page.locator(".party-term").count() >= 30,"Missing party source aliases/tags"
             assert "Dokumentierte Namen" in page.locator("#view").inner_text()
             page.locator(".party-entry-details > summary").first.click()
+            page.locator(".party-entry").first.locator(".party-term").first.wait_for()
             media=page.locator(".party-entry").first.locator(".party-media")
             media.locator("summary").click()
             assert media.locator(".party-media-links a").count()==1

@@ -1,3 +1,58 @@
+# Lab 0.1.38 · 23.11.2026
+
+- In Nachrichten und Wahlen öffnet **International** dieselben 20 Institutionen. Die Auswahl bleibt beim Wechsel erhalten. Der Newsroom kennzeichnet Herausgeber und Erwähnungen. Das Wahlzentrum zeigt Wahlen, Sitzungen und Gipfel mit eigenen Filtern und Originalquellen.
+- Alle zehn Europawahlen seit 1979 lassen sich offline nach Wahlperiode, Land und Fraktion auswerten. Die Sitzverteilung entspricht jeweils der konstituierenden Sitzung.
+- Der mitgelieferte Nachrichtenstand enthält 1.311 frisch abgerufene Titel und 20 gekennzeichnete Cache-Titel. Zusätzlich stehen 49 datierte Pressemitteilungen im Institutionsverzeichnis bereit.
+- [Quellen und Nachlieferung](docs/INTERNATIONALE-INSTITUTIONEN.md) · [Entwicklungsstand](docs/PROGRESS-DETAIL.md)
+
+# Lab 0.1.37 · 22.11.2026
+
+- Unter **Wahlen → Parlamentswahlen** lassen sich 193 datierte Wahlberichte durchsuchen. 142 Berichte enthalten Sitzangaben. Jeder Datensatz verlinkt die Ausgabe bei IPU Parline. Kalender und Parlamentsarchiv können als gemeinsames Live-Datenpaket aktualisiert werden.
+- Der Parteienkatalog enthält 210 zusätzliche Namen aus 34 Ländern. Über die Länderansicht lässt sich die zugehörige Wahl öffnen. Der Rückweg öffnet den passenden Parteienkatalog.
+- Der mitgelieferte Nachrichtenstand umfasst 1.264 Titel aus 56 erfolgreich abgerufenen Feeds.
+- [Datenherkunft und Aktualisierung](docs/PARLINE.md) · [Entwicklungsstand](docs/PROGRESS-DETAIL.md)
+
+# Lab 0.1.36 · 18.11.2026
+
+- **Deutschland hyperlokal** zeigt 401 amtliche Kreisflächen. Länder, Kreise und Gemeinden sind über ihre Schlüssel verknüpft. Die Karte unterstützt Touch, Tastatur und den Wechsel zur Region.
+- Die Bundeskarte lädt ihre Geometrien beim Öffnen. Für eine ausgewählte Gemeinde hebt die App den zugehörigen Kreis hervor. Herkunft, Gebietsstand und Bearbeitung sind direkt an der Karte sichtbar.
+- Ein viertes Live-Datenpaket aktualisiert Ortsverzeichnis und Kreisgrenzen gemeinsam. Web und Android behalten die letzte gültige Ausgabe. Die Verbindung erfolgt über den konfigurierten HTTPS-Datenserver.
+- [Kartenausgabe und Import](docs/MAPS.md) · [Gewichteter Entwicklungsstand](docs/PROGRESS-DETAIL.md)
+
+# Lab 0.1.35 · 18.11.2026
+
+- Neue Wahltermine, Parteien und Regierungsdaten lassen sich über einen konfigurierbaren HTTPS-Ordner aktualisieren. Web und Android verwenden dieselben versionierten Datenpakete.
+- Pro Paket gibt es einen geprüften Offline-Stand und Schutz vor älteren oder ungültigen Ausgaben.
+- Der Exporter erstellt die drei statischen Pakete aus geprüften Quelldaten. [Verbindung, Datenformat und Betrieb](docs/LIVE-CATALOGS.md).
+
+# Lab 0.1.34 · 18.11.2026
+
+- Amtlicher Wahlkalender mit elf Terminen in fünf Ländern, Länder-/Typ-/Zeitfiltern und Wahlradar. Auswertung nach dem lokalen Wahldatum. Jede Zeile verweist auf die veröffentlichende Wahlbehörde.
+- Vier thematische Weltkartenschichten mit belegten Katalogzahlen. Die Weltkarte erscheint direkt unter dem Seitentitel. Eine eigene Hyperlokal-Ansicht bündelt amtliche Gebietsbelege und regionale Nachrichten.
+- Schnellfilter im Newsroom, Länderzahlen im Parteienkatalog und ergänzte Bildkacheln in Dashboard und Regierungs-Chronik.
+- Neun gelieferte Designvorlagen mit der responsiven App verglichen. [Abgleich und Restpunkte](docs/VISUAL-REVIEW-0.1.34.md).
+
+# Lab 0.1.33 · 18.11.2026
+
+- Amtliche Wahlergebnisse für Kanada 2025 und Neuseeland 2023. Kanada enthält Ergebnisse für 13 Provinzen und Territorien.
+- Stimmen, Sitze und Quellen mit deutscher, englischer, französischer und spanischer Bedienung.
+- Der Parteienkatalog baut Quellenlinks und Recherchewerkzeuge beim Öffnen der jeweiligen Karte auf.
+- Offline-Prüfung der Daten und Abgleich der Stimmen- und Sitzsummen.
+
+# Lab 0.1.32 · 17.11.2026
+
+- 265 neue datierte Quellennamen aus 39 zuvor leeren Ländern; jetzt 1.462 Namen in 115/195 Ländern. IPU-Wahlbezüge, Quellenumfang und Prüfdatum bleiben sichtbar; kein heutiger Rechtsstatus aus historischen Listen abgeleitet.
+- Benannte Bündnisse bleiben einzelne Quellennamen. Generische Repräsentationskategorien werden ausgeschlossen; Importer schützt gegen versehentliche Übernahme.
+- Klarerer Hinweis zu datierten Wahllisten in DE/EN/FR/ES und erweiterte Suche-/Filter-/Importprüfungen. Wiederholung erzeugt keine Dubletten.
+
+# Lab 0.1.31 · 17.11.2026
+
+- Eigene RSS-Abos: pro Quelle zuschaltbare 15-Minuten-Aktualisierung bei sichtbarer App, sequenzielle Abrufe und 30-/60-Minuten-Backoff bei Fehlern.
+- Separater lokaler Titelcache nach Speichereinwilligung: bis 50 Titel je Quelle, 20 Quellen, 1 MiB; letzter Bestand bleibt nach Abruffehlern erhalten und als älter markiert.
+- Cache-/Abo-Widerruf, Abbruchschutz, Quellenänderung und Einstellungsimport berücksichtigen bestehende Daten und Freigaben. Kein Hintergrunddienst.
+- Android prüft zusätzlich individuelle per Nutzergeste freigegebene Adressen, Vordergrund und Mindestintervall. Gleiche Lab-Testsignatur; Samsung-Abnahme offen.
+- Neue Bedienhinweise in DE/EN/FR/ES; kein produktiver Google-Übersetzungsdienst.
+
 ## 0.1.30-lab · 17.11.2026
 
 Eigene öffentliche HTTPS-RSS-/Atom-/RDF-Quellen lassen sich gezielt direkt abrufen, mit Vorschau prüfen und für die Sitzung übernehmen. Browser-CORS-Fallback, nativer Android-Abruf, sichere Fehler-/Abbruchbehandlung, Ladezeit und klare Quellenkennzeichnung ergänzt. Keine automatischen Abos. [Bedienung und Grenzen](docs/OWN-FEEDS.md).

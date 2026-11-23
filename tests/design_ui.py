@@ -45,6 +45,20 @@ try:
      assert page.locator('.news-main .articles .item').first.bounding_box()['y']<(650 if device=='phone' else 1000),'Headlines must be visible before long analysis blocks'
      assert page.locator('.news-origin-art img').first.evaluate('(e)=>e.complete && e.naturalWidth>0')
      assert page.locator('.news-main .articles .item').first.locator('.meta').inner_text()
+     week=page.locator('[data-quick-value="7d"]')
+     week.click()
+     assert week.get_attribute('aria-pressed')=='true' and page.locator('.news-period').input_value()=='7d'
+     week.click()
+     assert page.locator('.news-period').input_value()=='any'
+    if route=='world':
+     layers=page.locator('.atlas-layers')
+     assert layers.get_by_role('button').count()==4
+     for layer in ['parties','governments','elections','news']:
+      option=layers.locator('[data-atlas-layer="'+layer+'"]')
+      option.click()
+      assert option.get_attribute('aria-pressed')=='true'
+      page.locator('.atlas-workspace .geo-region[data-id="DE"][data-coverage-count]').wait_for()
+      assert page.locator('.atlas-workspace .geo-map').count()==1
     if route=='dashboard' and width>=380:
      panels=page.locator('.overview-grid>.panel').all()
      assert abs(panels[0].bounding_box()['y']-panels[1].bounding_box()['y'])<2,'Map and headlines should share the overview row'
@@ -174,6 +188,11 @@ try:
    page.locator('.sidebar [data-view="world"]').click()
    assert page.locator('.verified-region-panel').count()==1
    assert '01062001' in page.locator('.verified-region-panel').inner_text()
+   page.get_by_role('button',name='Hyperlokal',exact=True).click()
+   assert page.locator('.hero h1').inner_text()=='Deutschland hyperlokal'
+   assert page.locator('.region-authorities a').count()>=1
+   assert page.locator('.region-stories').is_visible()
+   assert page.evaluate('document.documentElement.scrollWidth')<=width+2
    page.screenshot(animations="disabled",path=str(OUT/f'design-{device}-manual-region.png'))
    page.locator('.sidebar [data-view="settings"]').click()
    page.locator('select[aria-label="Standort-Land manuell auswählen"]').select_option('ALL')

@@ -1,24 +1,29 @@
-# Eigene Nachrichtenquellen direkt abrufen · Lab 0.1.30
+# Eigene Nachrichtenquellen · Lab 0.1.31
 
-Unter **Quellen → Persönliche Quellenwerkzeuge** einen eigenen öffentlichen HTTPS-Feed eintragen. **Feed jetzt abrufen** öffnet den Dialog; erst **Jetzt abrufen und Vorschau** startet einen einmaligen Abruf. Quellengebiet selbst zuordnen, Vorschau ansehen und **In dieser Sitzung übernehmen** wählen. Abbrechen übernimmt nichts. Eine Wiederholung ersetzt den Sitzungsbestand derselben Quellenadresse, statt Dubletten anzuhängen.
+Unter **Quellen → Persönliche Quellenwerkzeuge** einen öffentlichen HTTPS-Feed eintragen. **Feed jetzt abrufen → Jetzt abrufen und Vorschau → In dieser Sitzung übernehmen** lädt einmalig Titel. Quellengebiet selbst zuordnen; Abbrechen übernimmt nichts. Eine Wiederholung ersetzt dieselbe Quelle ohne Dubletten. Dateiimport von RSS/Atom/RDF bleibt ebenfalls verfügbar.
 
-Die Titel lassen sich im Newsroom suchen, nach Quelle/Land filtern und priorisieren. Ein Direktabruf ist gegenüber einem Dateiimport gekennzeichnet. Persönliche Quellen werden als solche bezeichnet, ohne ihnen einen geprüften journalistischen Status zuzuweisen. Veröffentlichungs- und Ladezeit bleiben getrennt; fehlende Veröffentlichungszeiten bleiben unbekannt. Die selbst gewählte Länderzuordnung ist kein amtlicher Geografiebeleg.
+## Neue Optionen
 
-## Umfang
+Nach Freigabe der lokalen Speicherung unter **Einstellungen** sind zwei getrennte Optionen verfügbar:
 
-- RSS, Atom und RDF; höchstens 2 MiB pro Abruf, 1.500 Einträge vor Auswahl, 300 verwendbare Titel je Quelle, 20 Sitzungsfeeds.
-- Nur Titel, sichere HTTPS-Artikellinks und Zeitangaben; keine Artikelvolltexte und keine ausgeführten Feed-Skripte.
-- Nach der Vorschau bewusste Sitzungsübernahme. Ohne neue Übernahme ändern fehlgeschlagene, ungültige oder abgebrochene Abrufe keine vorhandenen Titel.
-- Keine automatischen/periodischen Abos. Artikelbestand endet beim Neuladen; persönliche Quellenlinks folgen weiterhin der freiwilligen lokalen Speichereinwilligung. Einstellungsdateien enthalten keine übernommenen Artikel.
-- Einmaliger Abruf übermittelt die IP-Adresse an den Anbieter. Keine Cookies, Standortdaten, Merklisten oder Suchbegriffe. Keine Anmeldung und keine Sperrumgehung.
-- Browser: direkter Abruf nur mit erlaubtem CORS-Zugriff des Anbieters; Weiterleitungen werden abgewiesen. Bei Netzwerk-/CORS-Fehlern bleibt der Dateiimport verfügbar.
-- Android: explizite Navigation aus dem gebündelten Dokument mit Nutzergeste. Nur öffentliche HTTPS-Domains, keine Zugangsdaten, Ports, IP-Literale oder nichtöffentlichen DNS-Ziele. Bis zu drei Weiterleitungen innerhalb derselben Domain. 403/429 werden respektiert; keine automatischen Wiederholungen.
-- Android-Antwortbytes werden einmalig über einen kurzlebigen lokalen Ergebnisweg übernommen. Der JavaScript-Rückruf enthält nur die Anforderungskennung und einen Status. Remote-XML wird nie in ausführbaren JavaScript-Code eingebettet.
+- **Diese Quelle bei geöffneter App alle 15 Minuten aktualisieren**: je Quelle ausdrücklich einschalten. Der erste automatische Abruf folgt frühestens 15 Minuten nach Aktivierung beziehungsweise letztem übernommenen Abruf. Nur bei sichtbarer App und bestehender Verbindung; maximal ein eigener Abruf gleichzeitig. Beim Start und bei Rückkehr wird auf Fälligkeit geprüft. Keine Hintergrundaufgabe oder garantierte minutengenaue Ausführung.
+- **Übernommene Titel auf diesem Gerät behalten**: optionaler Cache für Titel, HTTPS-Links und Datumsangaben; bis zu 50 Titel pro Quelle, 20 Quellen und insgesamt 1 MiB. Bei Erreichen des Gesamtlimits werden weniger Quellen gespeichert. Aktuelle Sitzung: weiterhin bis zu 300 Titel je Feed. Ohne Cache endet der Artikelbestand beim Neuladen. Die Einstellungsdatei enthält weder Titel noch Abrufberechtigungen.
 
-## Prüfungen
+Fehler löschen den letzten Bestand nicht. Vorhandene Titel werden als älter gekennzeichnet; erneuter Versuch frühestens nach 30 Minuten, bei weiteren Fehlern nach 60 Minuten. Das Abschalten eines Abos stoppt laufende Übernahmen; verspätete Antworten dürfen nichts zurückschreiben. Der letzte Titelbestand bleibt nutzbar. Entfernen einer Quelle löscht auch deren Importbestand, Cache und Abo. Bearbeiten einer Quelle beendet deren bisheriges Abo und entfernt alte Titel; anschließend bewusst neu abrufen und abonnieren.
 
-`tests/user_feed_ui.py` prüft 360/390/834/1440 Pixel, erst nach Klick gestartete Abrufe, Vorschau/Abbruch/Übernahme, 429, Netzwerkfehler, ungültiges XML, Größenlimit, erneuten Abruf, Sitzungslöschung, Suchintegration und Cookies/Referrer-Abwesenheit. `tests/extensions_ui.py` deckt den gemeinsam genutzten XML-Parser zusätzlich mit RSS/Atom/RDF, DTD/Entities, Duplikaten und Datumslimits ab.
+Das Ausschalten des Titelcaches entfernt gespeicherte Titel, behält aber aktuelle Sitzungstitel. Widerruf der lokalen Speicherung entfernt den gespeicherten Titelcache und alle Abo-Freigaben. Bereits geladene Titel bleiben bis zum Schließen in der Sitzung. **Lokale Einstellungen löschen** entfernt zusätzlich diese Sitzungstitel. Einstellungsimport startet keine Abos und leert den bisherigen persönlichen Feedbestand.
 
-`tests/test_user_feed.cjs` prüft die native Anforderungszuordnung, lokale Ergebnisübernahme, unbekannte/doppelte Antworten, Abbruch, Timeout und Fehler. `UserFeedFetchTest.java` prüft URL-/DNS-Regeln, deklarierte und gestreamte Größenlimits, leere Antworten und Zeitbudget.
+## Abruf und Datenumfang
 
-Die physische Samsung-/WebView-Abnahme bleibt separat offen; lokale Tests bestätigen keinen produktiven Dauerbetrieb. Die weltweite kuratierte Länderabdeckung wächst durch persönliche Quellen nicht automatisch.
+- Nur Titel, sichere HTTPS-Artikellinks und Zeitangaben; keine Artikelvolltexte und keine ausgeführten Feed-Skripte. Höchstens 2 MiB pro Abruf, 1.500 Einträge vor Auswahl und 20 gleichzeitig übernommene Feeds.
+- Anbieter sehen beim Abruf die IP-Adresse. Keine Cookies, Geräteorte, Merklisten oder Suchbegriffe. Kein Login und keine Sperrumgehung.
+- Browser: direkter Abruf benötigt CORS-Freigabe der Quelle; Weiterleitungen werden abgewiesen. Dateiimport bleibt bei Netzwerk-/CORS-Fehlern verfügbar.
+- Android: manuelle Abrufe erfordern eine Nutzergeste. Für automatische Abrufe prüft Android zusätzlich eine separat gespeicherte, per Nutzergeste freigegebene Quellenadresse, sichtbare Activity und einen Mindestabstand von 15 Minuten. Widerruf löscht die Freigabe. Bestehende URL-/DNS-Prüfungen bleiben aktiv: nur öffentliche HTTPS-Domains, keine Zugangsdaten, Ports, IP-Literale oder privaten Netzwerkziele. Bis zu drei Weiterleitungen innerhalb derselben Domain.
+- Android-Antwortbytes werden einmalig über einen lokalen Ergebnisweg übernommen. Remote-XML wird nie in ausführbaren JavaScript-Code eingebettet.
+- Quellen-/Länderzuordnung bleibt eine persönliche Rechercheeinstellung, kein amtlich bestätigter Ereignisort und keine Erweiterung kuratierter Länderabdeckung.
+
+## Prüfungen und verbleibende Abnahme
+
+`tests/feed_subscriptions_ui.py`: 360/390/834/1440 Pixel, getrennte Einwilligungen, keine automatischen Erstabrufe, Wiederherstellung, Fehlerbestand, Backoff, offline/unsichtbar, Abbruch mit verspäteter Antwort, Cache aus, Schema-/Link-/Titelgrenzen, Speicherfehler und Widerruf. `tests/user_feed_ui.py` und `tests/extensions_ui.py`: manuelle Übernahme, Parser und Fehlerwege. `tests/test_user_feed.cjs`: native Anforderungszuordnung, doppelte Antworten, Abbruch und Timeout.
+
+`OwnFeedPolicyTest.java` prüft native Vordergrund-/Freigabe-/Intervallregeln. Ein lokaler Java-Test ersetzt keinen tatsächlichen Android-WebView-Test. Physische Samsung-/TalkBack-Abnahme und Dauerbetrieb mit echten Anbietern bleiben offen.

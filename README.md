@@ -1,3 +1,9 @@
+> **Lab 0.1.33 · 18.11.2026.** Amtliche Wahlarchive für Deutschland, Kanada und Neuseeland. Kanada bis zu den 13 Provinzen und Territorien. [Wahldaten und Quellen](docs/INTERNATIONALES-WAHLARCHIV.md) · [Fortschritt](docs/PROGRESS-DETAIL.md).
+
+> **Entwicklung 17.11.2026 · PoliticsFeed Lab 0.1.32:** 265 zusätzliche datierte Quellennamen aus 39 zuvor leeren Ländern. Insgesamt 1.462 Namen in 115/195 Ländern. [Aufnahme und Grenzen](docs/PARTY-INTAKE-2026-11-17b.md) · [92 Teilziele: 58,2 %](docs/PROGRESS-DETAIL.md). Kein heutiger Rechtsstatus aus Wahlarchiven abgeleitet. [APK-/Prüfnachweis](docs/releases/v0.1.32-lab.md).
+
+> **Entwicklung 17.11.2026 · PoliticsFeed Lab 0.1.31:** Eigene RSS-Abos mit Aktualisierung bei sichtbarer App und optionalem Titelcache. [Bedienung](docs/OWN-FEEDS.md) · [Gesamtvision: 57,7 %](docs/PROGRESS-DETAIL.md). 74 lokale Prüfschritte und 24 Java-Tests bestanden. [APK-Nachweis](docs/releases/v0.1.31-lab.md). Physische Samsung-Abnahme offen.
+
 > **Entwicklung 17.11.2026 · PoliticsFeed Lab 0.1.30:** Eigene HTTPS-Feeds direkt abrufen, Vorschau prüfen und Sitzungstitel übernehmen. 55/56 Feeds beim erneuten Abruf, 1.265 Titel. 72 lokale Prüfschritte und 22 Java-Tests bestanden; signierte Lab-Test-APK erstellt. [Bedienung](docs/OWN-FEEDS.md) · [Build und Tests](docs/releases/v0.1.30-lab.md) · [Gesamtvision: 57,5 %](docs/PROGRESS-DETAIL.md). Reguläre öffentliche Alpha bleibt separat.
 
 > **Entwicklung 17.11.2026 · PoliticsFeed Lab 0.1.29:** 371 zusätzliche Namenseinträge aus 20 Ländern, insgesamt 1.197 in 76/195 Ländern. Neue Quellen-/Prüffilter und verbesserte türkische/Bengali-Suche. [Umfang und Datenherkunft](docs/PARTY-INTAKE-2026-11-17.md) · [Gesamtvision: 57,3 %](docs/PROGRESS-DETAIL.md). Lab-Testkanal; reguläre öffentliche Alpha bleibt separat.

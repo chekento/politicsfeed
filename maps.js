@@ -1,12 +1,12 @@
 "use strict";
 (function(){
- const SVG="http://www.w3.org/2000/svg",cache=new Map();
+ const SVG="http://www.w3.org/2000/svg",cache=new Map(),latestMount=new WeakMap();
  function el(tag,attrs={},text){const x=document.createElementNS(SVG,tag);for(const [k,v] of Object.entries(attrs))x.setAttribute(k,String(v));if(text!==undefined)x.textContent=text;return x}
  function div(cls,s){const e=document.createElement("div");e.className=cls;if(s)e.textContent=s;return e}
  function proj(lon,lat,de){return de?[(lon-5.2)*73,(55.7-lat)*90]:[(lon+180)*1000/360,(89-lat)*520/180]}
- function path(g,de){if(!g)return "";const polygons=g.type==="Polygon"?[g.coordinates]:g.coordinates;const parts=[];
+ function path(g,de,project=proj){if(!g)return "";const polygons=g.type==="Polygon"?[g.coordinates]:g.coordinates;const parts=[];
    for(const poly of polygons)for(const ring of poly){let d="",lastX=null;for(const coord of ring){
-      const [x,y]=proj(Number(coord[0]),Number(coord[1]),de);
+      const [x,y]=project(Number(coord[0]),Number(coord[1]),de);
       if(!Number.isFinite(x)||!Number.isFinite(y))continue;
       const jump=lastX!==null&&Math.abs(x-lastX)>(de?450:350);
       d+=(d===""||jump?"M":"L")+x.toFixed(1)+" "+y.toFixed(1)+" ";lastX=x;
@@ -17,21 +17,23 @@
  async function getData(de){const key=de?"de":"world";if(cache.has(key))return cache.get(key);
    const request=fetch(de?"data/geo/germany-states.geojson":"data/geo/world-110m.geojson").then(r=>{if(!r.ok)throw Error("GeoJSON HTTP "+r.status);return r.json()}).then(j=>{if(!Array.isArray(j.features))throw Error("GeoJSON invalid");return j}).catch(e=>{cache.delete(key);throw e});cache.set(key,request);return request}
  function link(label,url){const a=document.createElement("a");a.textContent=label;a.href=url;a.target="_blank";a.rel="noopener noreferrer";return a}
- function navigation(svg,scroller,header,de){
-   const width=de?750:1000,height=de?790:520;
+ function navigation(svg,scroller,header,de,bounds,translate){
+   const width=bounds?.width||(de?750:1000),height=bounds?.height||(de?790:520);
+   const left=bounds?.x||0,top=bounds?.y||0;
+   const t=(key,fallback)=>translate?translate(key):fallback;
    let zoom=1,x=0,y=0,dragging=false,gesture=null,frame=0;
    const controls=div("geo-controls"),level=div("geo-zoom-level","100 %");
-   controls.setAttribute("role","group");controls.setAttribute("aria-label","Kartenausschnitt steuern");
+   controls.setAttribute("role","group");controls.setAttribute("aria-label",t("mapNav","Kartenausschnitt steuern"));
    function button(label,text,action){const b=document.createElement("button");b.type="button";b.className="geo-control";b.textContent=text;b.setAttribute("aria-label",label);b.addEventListener("click",action);controls.append(b);return b}
-   function draw(){x=Math.max(0,Math.min(width-width/zoom,x));y=Math.max(0,Math.min(height-height/zoom,y));svg.setAttribute("viewBox",[x,y,width/zoom,height/zoom].join(" "));level.textContent=Math.round(zoom*100)+" %";plus.disabled=zoom>=8;minus.disabled=zoom<=1;}
+   function draw(){x=Math.max(0,Math.min(width-width/zoom,x));y=Math.max(0,Math.min(height-height/zoom,y));svg.setAttribute("viewBox",[left+x,top+y,width/zoom,height/zoom].join(" "));level.textContent=Math.round(zoom*100)+" %";plus.disabled=zoom>=8;minus.disabled=zoom<=1;}
    function schedule(){if(!frame)frame=requestAnimationFrame(()=>{frame=0;draw()})}
    function scale(factor){const next=Math.min(8,Math.max(1,zoom*factor));x+=width/zoom/2-width/next/2;y+=height/zoom/2-height/next/2;zoom=next;draw()}
-   const plus=button("Karte vergrößern","+",()=>scale(1.5));
-   const minus=button("Karte verkleinern","−",()=>scale(1/1.5));
-   button("Kartenausschnitt zurücksetzen","↺",()=>{zoom=1;x=0;y=0;gesture=null;dragging=false;drag.setAttribute("aria-pressed","false");scroller.classList.remove("geo-drag-enabled");draw()});
-   const drag=button("Karte verschieben aktivieren","Verschieben",()=>{dragging=!dragging;drag.setAttribute("aria-pressed",String(dragging));scroller.classList.toggle("geo-drag-enabled",dragging)});drag.setAttribute("aria-pressed","false");
+   const plus=button(t("mapZoomIn","Karte vergrößern"),"+",()=>scale(1.5));
+   const minus=button(t("mapZoomOut","Karte verkleinern"),"−",()=>scale(1/1.5));
+   button(t("mapReset","Kartenausschnitt zurücksetzen"),"↺",()=>{zoom=1;x=0;y=0;gesture=null;dragging=false;drag.setAttribute("aria-pressed","false");scroller.classList.remove("geo-drag-enabled");draw()});
+   const drag=button(t("mapPanEnable","Karte verschieben aktivieren"),t("mapPan","Verschieben"),()=>{dragging=!dragging;drag.setAttribute("aria-pressed",String(dragging));scroller.classList.toggle("geo-drag-enabled",dragging)});drag.setAttribute("aria-pressed","false");
    level.setAttribute("aria-live","polite");controls.append(level);header.append(controls);
-   scroller.tabIndex=0;scroller.setAttribute("aria-description","Plus und Minus zoomen. Pfeiltasten verschieben bei Vergrößerung. Escape setzt zurück. Verschieben aktiviert das Ziehen auf Touchscreens.");
+   scroller.tabIndex=0;scroller.setAttribute("aria-description",t("mapNavHelp","Plus und Minus zoomen. Pfeiltasten verschieben bei Vergrößerung. Escape setzt zurück. Verschieben aktiviert das Ziehen auf Touchscreens."));
    scroller.addEventListener("keydown",event=>{if(event.target!==scroller)return;const steps={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]};if(event.key==='+'||event.key==='='){event.preventDefault();scale(1.5)}else if(event.key==='-'){event.preventDefault();scale(1/1.5)}else if(event.key==='Escape'){event.preventDefault();controls.children[2].click()}else if(steps[event.key]&&zoom>1){event.preventDefault();const [dx,dy]=steps[event.key];x+=dx*width/zoom*.15;y+=dy*height/zoom*.15;draw()}});
    let suppressClick=false;
    scroller.addEventListener("pointerdown",event=>{suppressClick=false;if(!dragging||zoom<=1||event.button!==0)return;if(gesture)return;const matrix=svg.getScreenCTM();if(!matrix)return;gesture={id:event.pointerId,clientX:event.clientX,clientY:event.clientY,x,y,matrix:matrix.inverse(),moved:false}});
@@ -43,12 +45,14 @@
  }
  async function mount(host,opts){
    const de=opts.mode==="germany",election=de&&opts.dataKind==="election";host.classList.add("geo-card");host.replaceChildren();
+   const request={};latestMount.set(host,request);
+   const coverage=opts.coverage,peak=coverage?Math.max(1,...coverage.counts.values()):1;
    const header=div("geo-card-header"),status=div("geo-info","Karte wird geladen …");
    header.append(div("geo-heading",opts.heading||(de?"Deutschland · Bundesländer":"Interaktive Weltkarte")),status);host.append(header);
    const scroller=div("geo-scroller");scroller.setAttribute("role","region");scroller.setAttribute("aria-label",de?"Deutschlandkarte":"Weltkarte");host.append(scroller);
    const footer=div("geo-footer");
    footer.append(link("Natural Earth · Public Domain ↗","https://www.naturalearthdata.com/about/terms-of-use/"));
-   footer.append(div("geo-note",opts.note||(de?"Titel-Ortsnennungen in regionalen Schlagzeilen; keine tatsächlichen Ereignisorte, keine Wahlwerte.":"177 generalisierte Länder-/Gebietspolygone; Grenzdarstellungen können umstritten sein. Keine Wahldaten.")));
+   footer.append(div("geo-note",opts.note||(de?"Titel-Ortsnennungen in regionalen Schlagzeilen; keine tatsächlichen Ereignisorte, keine Wahlwerte.":"177 generalisierte Länder-/Gebietspolygone; Grenzdarstellungen können umstritten sein.")));
    if(de&&!election){
      const legend=div("geo-mention-legend");
      for(const [key,label] of [["none","0"],["low","1–3"],["mid","4–9"],["high","10+"]]){
@@ -57,9 +61,16 @@
      }
      header.append(legend);
    }
+   if(coverage){
+     const legend=div("coverage-map-legend");
+     legend.append(div("",""+coverage.label));
+     const scale=div("coverage-map-scale");
+     for(const [name,label] of [["none","Kein Eintrag"],["low","Weniger"],["high","Mehr"]]){const item=div("legend-item");item.append(div("legend-swatch "+name),div("",label));scale.append(item)}
+     legend.append(scale);host.append(legend);
+   }
    host.append(footer);
    try{
-     const geo=await getData(de);if(!host.isConnected)return;
+     const geo=await getData(de);if(!host.isConnected||latestMount.get(host)!==request)return;
      const svg=el("svg",{viewBox:de?"0 0 750 790":"0 0 1000 520",role:"img","aria-label":de?"Interaktive Karte der Bundesländer":"Interaktive politische Weltkarte",preserveAspectRatio:"xMidYMid meet",class:"geo-map"});
      svg.append(el("desc",{},"Die fokussierbaren Flächen lassen sich mit Enter auswählen. Alternativ steht die Textauswahl bereit."));
      grid(svg,de);
@@ -69,8 +80,13 @@
        const selected=opts.selected===(de?name:code);
        const n=de?Math.max(0,Math.floor(Number(opts.mentionCounts?.[code]||0))):0;
        const intensity=de&&!election?(n>=10?" high":n>=4?" mid":n>0?" low":" none"):"";
-       const mapLabel=election?name+" · "+(opts.values?.[code]?.label||"keine Ergebnisdaten"):de?name+" · "+n+" Titel nennen diesen Ortsnamen (kein Ereignisort)":name;
+       const observed=coverage?.counts.get(code)||0;
+       const mapLabel=election?name+" · "+(opts.values?.[code]?.label||"keine Ergebnisdaten"):de?name+" · "+n+" Titel nennen diesen Ortsnamen (kein Ereignisort)":coverage?name+" · "+observed+" · "+coverage.label:name;
        const p=el("path",{d,class:"geo-region"+intensity+(selected?" selected":"")+(valid?" interactive":""),"data-id":code||"", "aria-label":mapLabel,"fill-rule":"evenodd"});p.append(el("title",{},mapLabel));
+       if(coverage){
+         const band=!observed?"none":observed/peak>=.5?"high":observed/peak>=.15?"mid":"low";
+         p.dataset.coverageBand=band;p.dataset.coverageCount=String(observed);
+       }
        if(election){p.classList.add("election-region");const color=opts.values?.[code]?.color;if(/^#[a-fA-F0-9]{6}$/.test(color||""))p.style.fill=color;}
        if(valid){p.setAttribute("tabindex","0");p.setAttribute("role","button");
          p.addEventListener("click",()=>opts.onSelect?.(de?name:code));
@@ -84,6 +100,66 @@
      scroller.append(svg);navigation(svg,scroller,header,de);status.textContent=String(count)+(de?" Bundesländer":" Länder-/Gebietsflächen")+" auswählbar";
    }catch(err){status.textContent="Karte nicht verfügbar";scroller.append(div("empty","Lokale GeoJSON-Datei konnte nicht geladen werden. Die Gebietslisten bleiben verfügbar."));console.warn("Map load:",err)}
  }
- window.PoliticsMaps=Object.freeze({mount});
+ const districtPaths=new WeakMap();
+ // Local equirectangular projection with a standard parallel of 51 degrees north.
+ const districtProjection=(lon,lat)=>[(lon-5)*100*Math.cos(51*Math.PI/180),(56-lat)*100];
+ function mountDistricts(host,layer,chain,choose,t){
+   const state=chain.find(node=>node.level==="state"),district=chain.find(node=>node.level==="district");
+   const title=state?t("districtState",{name:state.name}):t("districtTitle");
+   const header=div("geo-card-header"),status=div("geo-info");
+   header.append(div("geo-heading",title),status);
+   const scroller=div("geo-scroller");
+   scroller.setAttribute("role","region");
+   scroller.setAttribute("aria-label",title);
+   const svg=el("svg",{role:"group","aria-label":title,class:"geo-map",preserveAspectRatio:"xMidYMid meet"});
+   const group=el("g");
+   svg.append(el("desc",{},t("districtKeys")),group);
+   scroller.append(svg);
+   host.append(header,scroller);
+   const entries=[...layer.districts.values()].filter(node=>!state||node.parent_id===state.id);
+   entries.sort((a,b)=>a.name.localeCompare(b.name,"de"));
+   const active=district||entries[0];
+   let tabStop;
+   for(const [index,node] of entries.entries()){
+     const feature=layer.features.get(node.official_code);
+     if(!districtPaths.has(feature))districtPaths.set(feature,path(feature.geometry,true,districtProjection));
+     const label=node.name+" · "+node.official_code;
+     const selected=node===district;
+     const shape=el("path",{d:districtPaths.get(feature),"fill-rule":"evenodd",
+       class:"geo-region interactive"+(selected?" selected":""),"data-id":node.official_code,
+       role:"button","aria-label":label,"aria-pressed":selected,tabindex:node===active?0:-1});
+     shape.dataset.stateTone=Number(node.official_code.slice(0,2))%4;
+     shape.append(el("title",{},label));
+     shape.addEventListener("click",()=>choose(node));
+     shape.addEventListener("focus",()=>{
+       tabStop?.setAttribute("tabindex","-1");
+       tabStop=shape;shape.setAttribute("tabindex","0");status.textContent=label;
+     });
+     shape.addEventListener("mouseenter",()=>{status.textContent=label});
+     shape.addEventListener("keydown",event=>{
+       const delta={ArrowLeft:-1,ArrowRight:1,ArrowDown:1,ArrowUp:-1}[event.key];
+       if(delta){
+         event.preventDefault();
+         group.children[(index+delta+entries.length)%entries.length].focus({preventScroll:true});
+       }else if(event.key==="Enter"||event.key===" "){
+         event.preventDefault();choose(node);
+       }
+     });
+     group.append(shape);
+     if(node===active)tabStop=shape;
+   }
+   const box=group.getBBox(),padding=Math.max(box.width,box.height)*.045;
+   const bounds={x:box.x-padding,y:box.y-padding,width:box.width+2*padding,height:box.height+2*padding};
+   navigation(svg,scroller,header,true,bounds,t);
+   status.textContent=district?district.name+" · "+district.official_code:t("districtCount",{count:entries.length});
+   const footer=div("geo-footer district-credit");
+   const credit=div("district-credit-links");
+   credit.append("© ",link("BKG","https://www.bkg.bund.de")," ("+layer.year+") · ",
+     link("dl-de/by-2-0","https://www.govdata.de/dl-de/by-2-0")," · ",
+     link(t("districtSources"),"https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_vg_nuts.pdf"));
+   footer.append(div("geo-note",t("districtEdition",{date:layer.edition})),credit);
+   host.append(footer);
+ }
+ window.PoliticsMaps=Object.freeze({mount,mountDistricts});
 })();
 

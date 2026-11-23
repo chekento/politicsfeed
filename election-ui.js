@@ -7,14 +7,140 @@
  function field(text,control){const label=el("label","election-field");control.setAttribute("aria-label",text);label.append(el("span","",text),control);return label;}
  function select(options,value){const s=el("select","field");for(const [v,t] of options)s.append(new Option(t,v));s.value=value;return s;}
  function stat(label,value,sub){const n=el("div","stat");n.append(el("span","label",label),el("strong","num",value),el("small","micro",sub));return n;}
+ function international(record, s, context, change) {
+  const {t, locale} = context;
+  const formatCount = new Intl.NumberFormat(locale);
+  const formatShare = new Intl.NumberFormat(locale, {style:"percent", maximumFractionDigits:2});
+  const formatDate = new Intl.DateTimeFormat(locale, {dateStyle:"medium", timeZone:"UTC"});
+  const area = record.areas.find(a => a.code === s.archiveArea) || record.areas[0];
+  const metric = s.archiveMetric === "seats" ? "seats" : "votes";
+  const bySeats = metric === "seats";
+  const voteLabel = t(record.vote === "party" ? "archivePartyVotes" : "archiveCandidateVotes");
+  const rows = window.PoliticsElectionArchive.results(area, metric);
+
+  const section = el("section", "panel international-election");
+  const header = el("header", "election-result-header");
+  header.append(el("span", "election-status", t("archiveOfficial")),
+    el("h2", "", t("archiveElection", {country:context.countryName(record.country), year:record.date.slice(0,4)})),
+    el("p", "note", t("archiveElectionDate", {date:formatDate.format(new Date(record.date))})));
+  section.append(header);
+  const controls = el("div", "election-controls");
+  if (record.areas.length > 1) {
+   const regions = select(record.areas.map(a => [a.code, a.code === record.country ? context.countryName(a.code) : a.name]), area.code);
+   regions.addEventListener("change", () => change({archiveArea:regions.value}, "archive-area"));
+   const areaField = field(t("archiveArea"), regions);
+   regions.id = "archive-area";
+   controls.append(areaField);
+  }
+  const sort = select([["votes", voteLabel], ["seats", t("archiveSeats")]], metric);
+  sort.id = "archive-sort";
+  sort.addEventListener("change", () => change({archiveMetric:sort.value}, "archive-sort"));
+  controls.append(field(t("archiveSort"), sort));
+  section.append(controls);
+
+  const facts = el("div", "stats archive-metrics");
+  facts.append(stat(voteLabel, formatCount.format(area.validVotes), t("archiveValid")),
+    stat(t("archiveSeats"), formatCount.format(area.seats), t("archiveAllocated")));
+  if (area.turnout !== null) facts.append(stat(t("archiveTurnout"), formatShare.format(area.turnout), t("archiveOfficial")));
+  section.append(facts);
+
+  const chart = el("ol", "international-election-chart");
+  chart.setAttribute("aria-label", t("archiveTopResults"));
+  for (const row of rows.slice(0, 6)) {
+   const amount = bySeats ? row.seats : row.votes;
+   const share = bySeats ? row.seatShare : row.voteShare;
+   const item = el("li");
+   const meter = el("meter");
+   meter.min = 0;
+   meter.max = 1;
+   meter.value = share;
+   meter.setAttribute("aria-hidden", "true");
+   item.append(el("strong", "", row.name), meter,
+     el("span", "", formatCount.format(amount) + " · " + formatShare.format(share)));
+   chart.append(item);
+  }
+  section.append(chart);
+
+  const table = el("table", "data-table");
+  table.append(el("caption", "", t("archiveAllRows")));
+  const head = el("thead"), titles = el("tr");
+  for (const title of [t("archiveGroup"), voteLabel, t("archiveShare"), t("archiveSeats")]) {
+   const cell = el("th", "", title);
+   cell.scope = "col";
+   titles.append(cell);
+  }
+  head.append(titles);
+  table.append(head);
+  const body = el("tbody");
+  for (const row of rows) {
+   const tr = el("tr");
+   const name = el("th", "", row.name);
+   name.scope = "row";
+   tr.append(name, el("td", "", formatCount.format(row.votes)),
+    el("td", "", formatShare.format(row.voteShare)), el("td", "", formatCount.format(row.seats)));
+   body.append(tr);
+  }
+  table.append(body);
+  const scroll = el("div", "election-table-scroll");
+  scroll.tabIndex = 0;
+  scroll.setAttribute("role", "region");
+  scroll.setAttribute("aria-label", t("archiveAllRows"));
+  scroll.append(table);
+  section.append(scroll);
+  const details = el("details", "election-provenance");
+  details.append(el("summary", "", t("archiveSources")),
+    el("p", "note", t("archiveRetrieved", {date:formatDate.format(new Date(record.retrievedOn))})),
+    el("p", "note", t(record.vote === "party" ? "archiveNZNote" : "archiveCANote")));
+  const sources = el("ul");
+  for (const [index, source] of record.sources.entries()) {
+   const item = el("li");
+   const topic = record.vote === "party" ? "archivePartyVotes" : ["archiveCandidateVotes","archiveSeats","archiveTurnout"][index];
+   item.append(link(source.authority + " · " + (topic ? t(topic) : t("archiveOfficial")), source.url));
+   sources.append(item);
+  }
+  details.append(sources);
+  section.append(details);
+  return section;
+ }
  function render(data,s,context,onChange){
   const api=window.PoliticsElections,root=el("section","election-workspace"),catalog=el("div","election-catalog");
-  const change=patch=>{for(const [key,selector] of [["controlsOpen",".election-area-controls"],["countryOpen",".election-country-filter"],["showAll",".election-more"],["statesOpen",".election-state-list"],["tableOpen",".election-table-details"]]){const node=root.querySelector(selector);if(node)s[key]=node.open;}onChange(patch);};
+  const change=(patch,focusId)=>{for(const [key,selector] of [["controlsOpen",".election-area-controls"],["countryOpen",".election-country-filter"],["showAll",".election-more"],["statesOpen",".election-state-list"],["tableOpen",".election-table-details"]]){const node=root.querySelector(selector);if(node)s[key]=node.open;}onChange(patch);if(focusId)document.getElementById(focusId)?.focus({preventScroll:true});};
+  const t = context.t;
+  const archiveOptions = [
+   ...(data ? [["DE", data.title, "2025"]] : []),
+   ...[...context.archive.values()].map(record => [record.country, context.countryName(record.country), record.date.slice(0,4)])
+  ];
+  const quick = el("div", "pill-row archive-countries");
+  quick.setAttribute("role", "group");
+  quick.setAttribute("aria-label", t("archiveDashboard"));
+  function pick(code, focusId) {
+   change({country:code,state:"DE",constituency:"",search:"",archiveArea:null,archiveMetric:"votes"}, focusId);
+  }
+  if (archiveOptions.length) {
+   for (const [code, name, year] of archiveOptions) {
+    const item = btn(name.endsWith(year) ? name : name + " " + year,
+     () => pick(code, "archive-country-" + code), "pill");
+    item.id = "archive-country-" + code;
+    item.setAttribute("aria-pressed", String(s.country === code || (s.country === "ALL" && code === archiveOptions[0][0])));
+    quick.append(item);
+   }
+   root.append(quick);
+  }
   const country=select([["ALL","Alle verfügbaren Länder"],...context.countries.map(c=>[c,context.countryName(c)])],s.country);
-  country.addEventListener("change",()=>change({country:country.value,state:"DE",constituency:"",search:""}));
-  catalog.append(field("Land des Wahlarchivs",country),el("p","note","Erfasst: 1 amtliche Wahl · Deutschland · 2025. Weitere Länder folgen nach Quellenprüfung."));
+  country.id="archive-country";
+  country.addEventListener("change",()=>pick(country.value,"archive-country"));
+  catalog.append(field("Land des Wahlarchivs",country));
   const countryFilter=el("details","election-country-filter");countryFilter.open=s.countryOpen===true;countryFilter.addEventListener("toggle",()=>{if(countryFilter.isConnected)s.countryOpen=countryFilter.open});countryFilter.append(el("summary","","Wahlarchiv: "+(s.country==="ALL"?"alle erfassten Länder":context.countryName(s.country))+" · Land wechseln"),catalog);root.append(countryFilter);
-  if(!["ALL","DE"].includes(s.country)||!data){const empty=el("section","panel election-unavailable");empty.append(el("h2","",!data?"Amtliche Ergebnisdaten nicht verfügbar":"Noch kein Ergebnisimport für "+context.countryName(s.country)),el("p","note",!data?"Der lokale Datensatz konnte nicht geladen oder validiert werden. Es werden keine Ersatzwerte angezeigt.":"Für dieses Land liegt kein amtlicher Wahldatensatz vor. Die Datenlücke ist kein Nullergebnis."),btn("Alle erfassten Wahlen",()=>change({country:"ALL"})));root.append(empty);return root;}
+  const selected = context.archive.get(s.country);
+  if (selected) {
+   root.append(international(selected, s, context, change));
+   return root;
+  }
+  if (s.country === "ALL" && !data && archiveOptions.length) {
+   root.append(international(context.archive.get(archiveOptions[0][0]), s, context, change));
+   return root;
+  }
+  if(!["ALL","DE"].includes(s.country)||!data){const empty=el("section","panel election-unavailable");empty.append(el("h2","",t("archiveMissing",{country:s.country==="ALL"?t("archiveDashboard"):context.countryName(s.country)})),btn(t("archiveAllElections"),()=>pick("ALL","archive-country-"+(archiveOptions[0]?.[0]||"DE"))));root.append(empty);return root;}
   const states=api.areas(data,"DE"),state=states.find(a=>a.id===s.state),district=data.areas.find(a=>a.id===s.constituency&&a.level==="constituency"&&(!state||a.parent_id===state.id));
   const area=district||state||data.areas.find(a=>a.id==="DE"),parent=state||states.find(a=>a.id===district?.parent_id),vote=s.vote==="first"?"first":"second",i=vote==="first"?0:1,rows=api.results(area,vote);
   root.dataset.area=area.id;root.dataset.vote=vote;

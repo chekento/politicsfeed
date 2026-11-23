@@ -30,12 +30,15 @@ public final class UserFeedFetch {
         }
     }
     static byte[] limited(InputStream input,int length,long deadline)throws Exception {
-        if(length>MAX_BYTES)throw new IOException("feedTooLarge");
+        return limited(input,length,deadline,MAX_BYTES);
+    }
+    static byte[] limited(InputStream input,int length,long deadline,int maxBytes)throws Exception {
+        if(length>maxBytes)throw new IOException("feedTooLarge");
         try(ByteArrayOutputStream output=new ByteArrayOutputStream()){
             byte[] buffer=new byte[8192];int count;
             while((count=input.read(buffer))!=-1){
                 if(Thread.currentThread().isInterrupted()||System.nanoTime()>deadline)throw new IOException("feedTimeout");
-                if(output.size()+count>MAX_BYTES)throw new IOException("feedTooLarge");output.write(buffer,0,count);
+                if(output.size()+count>maxBytes)throw new IOException("feedTooLarge");output.write(buffer,0,count);
             }
             if(output.size()==0)throw new IOException("feedEmpty");return output.toByteArray();
         }

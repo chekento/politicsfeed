@@ -8,7 +8,8 @@
    const b=B('',()=>changeView(id),'section-link'+(state.view===id?' active':''));b.append(icon(token),E('span','',label));b.setAttribute('aria-current',state.view===id?'page':'false');b.dataset.destination=id;root.append(b);
   }
   const dashboard=nav.querySelector('[data-view=dashboard]');if(dashboard)nav.prepend(dashboard);
-  for(const b of nav.querySelectorAll('[data-view]')){const span=b.querySelector('span');if(span){span.replaceChildren(icon(b.dataset.view));}b.classList.toggle('active',b.dataset.view===(state.view==='chronicle'?'governments':state.view));b.setAttribute('aria-current',b.dataset.view===(state.view==='chronicle'?'governments':state.view)?'page':'false')}
+  const dockPage={chronicle:'governments',germany:'world'}[state.view]||state.view;
+  for(const b of nav.querySelectorAll('[data-view]')){const span=b.querySelector('span');if(span){span.replaceChildren(icon(b.dataset.view));}b.classList.toggle('active',b.dataset.view===dockPage);b.setAttribute('aria-current',b.dataset.view===dockPage?'page':'false')}
  }
  function lineChart(items){const rows=window.PoliticsCharts.days(items),p=E('div','activity-chart');
   p.append(E('strong','activity-total',items.length.toLocaleString(uiLocale())),E('span','note','RSS-Titel im gewählten Snapshot'));
@@ -27,9 +28,13 @@
   view.querySelectorAll('.dash-card-icon').forEach((slot,i)=>slot.replaceChildren(icon(['news','governments','parties','elections'][i])));
   const titles={dashboard:L("dashboardLead"),news:L("newsLead"),world:L("worldLead"),chronicle:L("chronicleLead"),governments:L("governmentLead"),parties:L("partiesLead"),elections:L("electionsLead"),sources:L("sourcesLead"),settings:L("settingsLead"),germany:L("regionLead")};
   const hero=view.querySelector('.hero');if(hero){const lead=hero.querySelector('.lead');if(lead)lead.textContent=titles[state.view]||lead.textContent;
-   const status=E('span','page-status',news.last_success_at?'Snapshot · '+new Date(news.last_success_at).toLocaleDateString(uiLocale()):L("noData"));status.prepend(E('span','state-dot'));hero.append(status);
+   const regionDate=regionRegistry.provenance?.dataset_date;
+   const badge=state.view==='germany'&&regionDate?L("regionDataDate",{date:new Intl.DateTimeFormat(uiLocale(),{timeZone:"UTC"}).format(new Date(regionDate+"T00:00:00Z"))}):
+     state.view==='parties'&&partyRegistry.generated_on?L("parlCatalogDate",{date:new Intl.DateTimeFormat(uiLocale(),{timeZone:"UTC"}).format(new Date(partyRegistry.generated_on+"T00:00:00Z"))}):
+     news.last_success_at?'Snapshot · '+new Date(news.last_success_at).toLocaleDateString(uiLocale()):L("noData");
+   const status=E('span','page-status',badge);status.prepend(E('span','state-dot'));hero.append(status);
   }
-  if(state.view==='news'){
+  if(state.view==='news'&&!state.newsInternational){
    const list=view.querySelector('.articles'),side=E('aside','news-sidebar'),grid=E('div','newsroom-grid'),main=E('div','news-main');
    side.setAttribute('aria-label','Quellenstatus und Nachrichtenanalyse');
    const status=newsFeedStatus();
@@ -39,13 +44,20 @@
    const brief=view.querySelector('.country-brief');if(brief){const d=E('details','news-evidence');d.append(E('summary','',L("coverageResearch")),brief);side.append(d)}
    for(const h of view.querySelectorAll(':scope>.heading')){if(h.textContent.includes(L("sourceHeadlines")))main.append(h);else if(h.textContent.includes(L("newsStatistics")))h.remove()}
    const warning=view.querySelector(':scope>.warning');if(warning)side.append(warning);
-   if(list){main.append(list);const more=view.querySelector('.more-news');if(more)main.append(more);grid.append(status,main,side);view.querySelector('.filter-suite')?.after(grid)}
+   if(list){main.append(list);const more=view.querySelector('.more-news');if(more)main.append(more);grid.append(main,status,side);view.querySelector('.filter-suite')?.after(grid)}
    const notes=E('p','news-image-note',L("newsImagesNote"));main.append(notes);
   }
   if(state.view==='governments'){
    const timeline=view.querySelector('.gov-timeline');if(timeline){const link=B('Regierungs-Chronik ansehen',()=>changeView('chronicle'),'btn outline chronicle-jump');hero?.after(link)}
   }
-  if(state.view==='elections'&&state.electionTab!=='news'){const status=hero?.querySelector('.page-status');if(status)status.textContent=electionRegistry.valid?'Wahlarchiv · Endgültiges Ergebnis 2025':'Wahlarchiv · Daten nicht verfügbar';}
+  if(state.view==='elections'&&state.electionTab!=='news'){
+   const status=hero?.querySelector('.page-status');
+   if(status && state.electionTab==='institutions')status.textContent=L("instTab");
+   else if(status && state.electionTab==='parliaments')status.textContent='IPU · Parline';
+   else if(status)status.textContent=state.electionTab==='results'
+     ?electionRegistry.valid?'Wahlarchiv · Amtliche Endergebnisse':'Wahlarchiv · Daten nicht verfügbar'
+     :'Wahlkalender · Amtliche Termine';
+  }
   if(state.view==='sources')sourceDesign();
   if(state.view==='parties'&&state.partySubtab!=='shortcuts')partyDesign();
   if(state.view==='settings')settingsDesign();
@@ -107,7 +119,9 @@
   const primary=view.querySelector('.registry-panel');primary?.classList.add('party-register-method');
   const catalogue=view.querySelector('.party-catalog'),coverage=view.querySelector('.country-brief');if(catalogue&&coverage){const wrap=E('div','party-overview');coverage.before(wrap);wrap.append(coverage);const chart=E('section','panel party-country-chart');chart.append(headline(L('partyNamesByCountry')),info(L('partyCountryChartNote')));
    const counted=new Map();for(const p of partyRegistry.parties)if(state.partyCountry==='ALL'||p.country===state.partyCountry)counted.set(p.country,(counted.get(p.country)||0)+1);const max=Math.max(...counted.values(),1);
-   for(const [code,count] of [...counted].sort((a,b)=>b[1]-a[1])){const row=E('div','party-country-count'),track=E('div','count-track'),fill=E('span','count-fill');fill.style.width=count/max*100+'%';track.append(fill);row.append(E('span','',countryName(code)),track,E('strong','',count));chart.append(row)}wrap.append(chart);
+   for(const [code,count] of [...counted].sort((a,b)=>b[1]-a[1]||countryName(a[0]).localeCompare(countryName(b[0]),uiLocale())).slice(0,5)){const row=E('div','party-country-count'),track=E('div','count-track'),fill=E('span','count-fill');fill.style.width=count/max*100+'%';track.append(fill);row.append(E('span','',countryName(code)),track,E('strong','',count));chart.append(row)}
+   const chartPanel=E('details','party-chart-preview');chartPanel.append(E('summary','',L('partyNamesByCountry')),chart);
+   view.querySelector(':scope>.stats')?.after(chartPanel);
    const details=E('details','party-evidence');details.open=state.partyCountry!=='ALL';details.append(E('summary','',L('partyMethod')));const method=view.querySelector('.party-register-method');if(method)method.before(details);else wrap.before(details);details.append(wrap);if(method)details.append(method);
   }
  }

@@ -49,11 +49,13 @@ public final class MainActivity extends Activity {
     private WebView webView;
     private boolean snapshotBusy;
     private boolean userFeedBusy;
+    private final java.util.Map<String,Long> ownFeedAttempts=new java.util.HashMap<>();
     private final java.util.concurrent.ConcurrentHashMap<String,byte[]> userFeedResults=new java.util.concurrent.ConcurrentHashMap<>();
-    private boolean foreground;
+    private volatile boolean foreground;
     private boolean reloadOnResume;
     private static final long FOREGROUND_REFRESH_MS = 30L * 60L * 1000L;
     private static final String SYNC_PREFS = "politicsfeed_native_snapshot";
+    private static final String CATALOG_ENDPOINT = "live_catalog_endpoint_v1";
     private final Handler mainHandler = new Handler(Looper.getMainLooper());
     private final Runnable foregroundRefreshCheck = new Runnable() {
         @Override public void run() {
@@ -102,6 +104,22 @@ public final class MainActivity extends Activity {
         webView.setWebViewClient(new WebViewClientCompat() {
             @Override public WebResourceResponse shouldInterceptRequest(WebView view, WebResourceRequest request) {
                 Uri uri=request.getUrl();
+                if(isPackagedAppUrl(uri)&&!request.isForMainFrame()&&"GET".equals(request.getMethod())){
+                    String path=uri.getPath();
+                    if((ASSET_ROOT+"live-catalog-endpoint.json").equals(path)){
+                        JSONObject config=new JSONObject();
+                        try{config.put("endpoint",syncPreferences().getString(CATALOG_ENDPOINT,""));}catch(Exception ignored){}
+                        return catalogResponse(200,config.toString().getBytes(StandardCharsets.UTF_8));
+                    }
+                    if(path!=null&&path.startsWith(ASSET_ROOT+"live-catalog-data/")){
+                        String file=path.substring((ASSET_ROOT+"live-catalog-data/").length());
+                        String endpoint=syncPreferences().getString(CATALOG_ENDPOINT,"");
+                        if(!foreground||endpoint.isEmpty()||!LiveCatalogFetch.supports(file)||uri.getQuery()!=null)
+                            return catalogResponse(403,new byte[0]);
+                        try{return catalogResponse(200,LiveCatalogFetch.download(endpoint,file));}
+                        catch(Exception ignored){return catalogResponse(502,new byte[0]);}
+                    }
+                }
                 if(isPackagedAppUrl(uri)&&uri.getPath()!=null&&uri.getPath().startsWith(ASSET_ROOT+"user-feed-result/")){
                     String id=uri.getLastPathSegment();byte[] bytes=id==null?null:userFeedResults.remove(id);
                     return new WebResourceResponse("application/xml","UTF-8",bytes==null?404:200,bytes==null?"Not Found":"OK",
@@ -130,9 +148,35 @@ public final class MainActivity extends Activity {
 
             @Override public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {
                 final Uri uri = request.getUrl();
+                if(isPackagedAppUrl(uri)&&(ASSET_ROOT+"live-catalog-connect").equals(uri.getPath())){
+                    if(request.isForMainFrame()&&request.hasGesture()&&foreground)
+                        confirmCatalogConnection(uri.getQueryParameter("endpoint"));
+                    return true;
+                }
+                if(isPackagedAppUrl(uri)&&(ASSET_ROOT+"live-catalog-disconnect").equals(uri.getPath())){
+                    if(request.isForMainFrame()&&request.hasGesture())setCatalogEndpoint(null);
+                    return true;
+                }
+                if(isPackagedAppUrl(uri)&&java.util.Arrays.asList(ASSET_ROOT+"user-feed-authorize",ASSET_ROOT+"user-feed-revoke",ASSET_ROOT+"user-feed-revoke-all").contains(uri.getPath())){
+                    if(request.isForMainFrame()&&isPackagedAppUrl(Uri.parse(view.getUrl()))){
+                        java.util.Set<String> allowed=new java.util.HashSet<>(syncPreferences().getStringSet("own_feed_subscriptions",java.util.Collections.emptySet()));
+                        String url=uri.getQueryParameter("url");
+                        if(uri.getPath().endsWith("revoke-all")){allowed.clear();ownFeedAttempts.clear();}
+                        else if(uri.getPath().endsWith("revoke")){allowed.remove(url);ownFeedAttempts.remove(url);}
+                        else if(request.hasGesture()&&foreground){try{UserFeedFetch.validate(url);if(allowed.size()<20)allowed.add(url);}catch(Exception ignored){}}
+                        syncPreferences().edit().putStringSet("own_feed_subscriptions",allowed).apply();
+                    }
+                    return true;
+                }
                 if(isPackagedAppUrl(uri)&&(ASSET_ROOT+"user-feed-fetch").equals(uri.getPath())){
                     if(request.isForMainFrame()&&isPackagedAppUrl(Uri.parse(view.getUrl()))){
-                        if(request.hasGesture())fetchUserFeed(uri);
+                        String url=uri.getQueryParameter("url");
+                        boolean subscribed=syncPreferences().getStringSet("own_feed_subscriptions",java.util.Collections.emptySet()).contains(url);
+                        long now=android.os.SystemClock.elapsedRealtime();
+                        if(request.hasGesture()||OwnFeedPolicy.mayFetch(foreground,subscribed,now,ownFeedAttempts.get(url))){
+                            if(!userFeedBusy)ownFeedAttempts.put(url,now);
+                            fetchUserFeed(uri);
+                        }
                         else{String id=uri.getQueryParameter("id");if(id!=null&&id.matches("[a-f0-9-]{36}"))userFeedReply(id,"feedBlocked");}
                     }
                     return true;
@@ -155,6 +199,12 @@ public final class MainActivity extends Activity {
                 }
                 if (isPackagedAppUrl(uri) && (ASSET_ROOT + "snapshot-auto").equals(uri.getPath())) {
                     if (request.hasGesture()) confirmAutoSync();
+                    return true;
+                }
+                if (isPackagedAppUrl(uri) && (ASSET_ROOT + "all-local-opt-out").equals(uri.getPath())) {
+                    disableAutoSync();
+                    setCatalogEndpoint(null);
+                    syncPreferences().edit().remove("own_feed_subscriptions").apply();ownFeedAttempts.clear();
                     return true;
                 }
                 if (isPackagedAppUrl(uri) && (ASSET_ROOT + "snapshot-opt-out").equals(uri.getPath())) {
@@ -258,6 +308,28 @@ public final class MainActivity extends Activity {
             .addCategory(Intent.CATEGORY_OPENABLE);
         try {startActivityForResult(intent, IMPORT_SNAPSHOT);}
         catch(ActivityNotFoundException e){Toast.makeText(this,"Kein Dateiauswahldienst verfügbar",Toast.LENGTH_LONG).show();}
+    }
+
+    private static WebResourceResponse catalogResponse(int status,byte[] bytes){
+        String reason=status==200?"OK":status==403?"Forbidden":"Bad Gateway";
+        return new WebResourceResponse("application/json","UTF-8",status,reason,
+            java.util.Map.of("Cache-Control","no-store","X-Content-Type-Options","nosniff"),new ByteArrayInputStream(bytes));
+    }
+
+    private void confirmCatalogConnection(String value){
+        final String endpoint;
+        try{endpoint=LiveCatalogFetch.directory(value);}
+        catch(Exception error){Toast.makeText(this,"Ungültige HTTPS-Adresse für Live-Daten",Toast.LENGTH_LONG).show();return;}
+        new AlertDialog.Builder(this).setTitle("Datenserver verbinden?")
+            .setMessage(endpoint+"\nDie Adresse wird gespeichert. Der Server erhält beim Abruf deine IP-Adresse.")
+            .setPositiveButton("Verbinden",(dialog,which)->setCatalogEndpoint(endpoint))
+            .setNegativeButton("Abbrechen",null).show();
+    }
+
+    private void setCatalogEndpoint(String endpoint){
+        syncPreferences().edit().putString(CATALOG_ENDPOINT,endpoint).apply();
+        if(webView!=null&&!isDestroyed())
+            webView.evaluateJavascript("window.politicsLiveCatalogEndpointChanged?.("+(endpoint==null?"null":JSONObject.quote(endpoint))+");",null);
     }
 
     private void confirmSync() {
