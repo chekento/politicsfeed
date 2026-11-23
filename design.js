@@ -34,7 +34,7 @@
      news.last_success_at?'Snapshot · '+new Date(news.last_success_at).toLocaleDateString(uiLocale()):L("noData");
    const status=E('span','page-status',badge);status.prepend(E('span','state-dot'));hero.append(status);
   }
-  if(state.view==='news'){
+  if(state.view==='news'&&!state.newsInternational){
    const list=view.querySelector('.articles'),side=E('aside','news-sidebar'),grid=E('div','newsroom-grid'),main=E('div','news-main');
    side.setAttribute('aria-label','Quellenstatus und Nachrichtenanalyse');
    const status=newsFeedStatus();
@@ -52,7 +52,8 @@
   }
   if(state.view==='elections'&&state.electionTab!=='news'){
    const status=hero?.querySelector('.page-status');
-   if(status && state.electionTab==='parliaments')status.textContent='IPU · Parline';
+   if(status && state.electionTab==='institutions')status.textContent=L("instTab");
+   else if(status && state.electionTab==='parliaments')status.textContent='IPU · Parline';
    else if(status)status.textContent=state.electionTab==='results'
      ?electionRegistry.valid?'Wahlarchiv · Amtliche Endergebnisse':'Wahlarchiv · Daten nicht verfügbar'
      :'Wahlkalender · Amtliche Termine';

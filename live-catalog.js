@@ -3,6 +3,7 @@
   const calendar=typeof module==="object"?require("./election-calendar.js"):window.PoliticsElectionCalendar;
   const governments=typeof module==="object"?require("./governments.js"):window.PoliticsGovernments;
   const districts=typeof module==="object"?require("./district-boundaries.js"):window.PoliticsDistricts;
+  const institutions=typeof module==="object"?require("./institutions.js"):window.PoliticsInstitutions;
   const limits=Object.freeze({elections:512*1024,parties:8*1024*1024,governments:1024*1024,regions:6*1024*1024});
   const object=value=>value!==null&&typeof value==="object"&&!Array.isArray(value);
   const text=(value,max)=>typeof value==="string"&&value.trim().length>0&&value.length<=max;
@@ -57,6 +58,14 @@
           }
           model.parliaments=archive;
           revisions.parliaments=archive.checked_on;
+        }
+        if(payload.institutions!==undefined){
+          model.institutions=institutions.validateDirectory(payload.institutions,countries,{day,https});
+          revisions.institutions=model.institutions.checked_on;
+        }
+        if(payload.europe!==undefined){
+          model.europe=institutions.validateEurope(payload.europe,countries,{day,https});
+          revisions.europe=model.europe.checked_on;
         }
         return {model,day:Object.values(revisions).sort().at(-1),revisions};
       }

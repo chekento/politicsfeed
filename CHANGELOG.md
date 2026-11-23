@@ -1,3 +1,10 @@
+# Lab 0.1.38 · 23.11.2026
+
+- In Nachrichten und Wahlen öffnet **International** dieselben 20 Institutionen. Die Auswahl bleibt beim Wechsel erhalten. Der Newsroom kennzeichnet Herausgeber und Erwähnungen. Das Wahlzentrum zeigt Wahlen, Sitzungen und Gipfel mit eigenen Filtern und Originalquellen.
+- Alle zehn Europawahlen seit 1979 lassen sich offline nach Wahlperiode, Land und Fraktion auswerten. Die Sitzverteilung entspricht jeweils der konstituierenden Sitzung.
+- Der mitgelieferte Nachrichtenstand enthält 1.311 frisch abgerufene Titel und 20 gekennzeichnete Cache-Titel. Zusätzlich stehen 49 datierte Pressemitteilungen im Institutionsverzeichnis bereit.
+- [Quellen und Nachlieferung](docs/INTERNATIONALE-INSTITUTIONEN.md) · [Entwicklungsstand](docs/PROGRESS-DETAIL.md)
+
 # Lab 0.1.37 · 22.11.2026
 
 - Unter **Wahlen → Parlamentswahlen** lassen sich 193 datierte Wahlberichte durchsuchen. 142 Berichte enthalten Sitzangaben. Jeder Datensatz verlinkt die Ausgabe bei IPU Parline. Kalender und Parlamentsarchiv können als gemeinsames Live-Datenpaket aktualisiert werden.

@@ -315,3 +315,26 @@ input::placeholder,textarea::placeholder{color:#aac5d3;opacity:1}
   .parliament-workspace.has-selection .parliament-heading,.parliament-credit {grid-column:1/-1}
   .parliament-workspace.has-selection .parliament-country-list {grid-template-columns:1fr}
 }
+
+.inst-workspace {max-width:70rem;display:grid;gap:.8rem}
+.inst-field {display:grid;gap:.3rem;font-weight:650;min-width:0;flex:1}
+.inst-field select {width:100%;min-height:44px}
+.inst-controls,.inst-actions {display:flex;gap:.65rem;flex-wrap:wrap;align-items:end}
+.inst-controls .inst-field {flex:1 1 15rem}
+.inst-actions {align-items:center}
+.inst-actions a,.inst-actions button {min-height:40px;display:inline-flex;align-items:center}
+.inst-profile h2,.inst-workspace h2,.inst-europe h3 {margin:.15rem 0 .55rem}
+.inst-news-list {list-style:none;margin:0;padding:0;display:grid;gap:.2rem}
+.inst-news-row,.inst-event {border-block-start:1px solid var(--line,#295265);padding:.65rem .25rem;display:grid;gap:.3rem}
+.inst-news-row small,.inst-event small {color:var(--muted);line-height:1.4}
+.inst-headline {color:var(--text);text-decoration:none;font-weight:650;line-height:1.4}
+.inst-headline:hover,.inst-headline:focus-visible {text-decoration:underline}
+.inst-events {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:.7rem}
+.inst-event {background:var(--panel);border:1px solid var(--line,#295265);border-radius:.75rem;padding:.85rem;align-content:start}
+.inst-europe {min-width:0}
+.inst-seat-count {color:var(--text);font-size:1.35rem;font-weight:700;margin:.8rem 0 .2rem}
+.inst-table {width:100%;table-layout:fixed;border-collapse:collapse;margin:.65rem 0}
+.inst-table th,.inst-table td {text-align:start;padding:.45rem;overflow-wrap:anywhere}
+.inst-table th small {display:block;color:var(--muted);font-weight:400}
+.inst-table th:last-child,.inst-table td {width:24%;text-align:end}
+.inst-seat-bar {display:block;background:var(--accent);height:4px;border-radius:8px}

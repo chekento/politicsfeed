@@ -10,7 +10,7 @@ Die vier Dateien sind statisches JSON. Sie benötigen keine Datenbank und keinen
 
 | Paket | Versionierter Pfad unter dem Datenordner | Geprüfte Eingaben |
 | --- | --- | --- |
-| Wahlen | `v1/elections.json` | `data/elections/calendar.json` |
+| Wahlen | `v1/elections.json` | Kalender, Parline-Wahlberichte, Europawahlausgaben und internationale Institutionen aus `data/elections/` |
 | Parteien | `v1/parties.json` | `data/parties.json` und neu berechnete `data/party-coverage.json` |
 | Deutsche Regionen | `v1/regions.json` | `config/regions.json` und `data/geo/germany-districts.geojson` |
 | Regierungen | `v1/governments.json` | `data/governments.json` und `data/government-events.json` |

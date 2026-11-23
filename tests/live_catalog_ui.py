@@ -28,7 +28,7 @@ def packages():
     gov["entities"][0]["original_name"]="Testregierung Datenverbindung"
     directory=read("config/regions.json")
     next(row for row in directory["nodes"] if row.get("official_code")=="06415")["name"]="Hanau Testausgabe"
-    raw={"regions":{"directory":directory,"boundaries":read("data/geo/germany-districts.geojson")},"elections":{"calendar":calendar,"parliaments":read("data/elections/parliaments.json")},"parties":{"registry":registry,"coverage":coverage},
+    raw={"regions":{"directory":directory,"boundaries":read("data/geo/germany-districts.geojson")},"elections":{"calendar":calendar,"parliaments":read("data/elections/parliaments.json"),"institutions":read("data/elections/institutions.json"),"europe":read("data/elections/european-parliament.json")},"parties":{"registry":registry,"coverage":coverage},
          "governments":{"registry":gov,"chronicle":read("data/government-events.json")}}
     return {dataset:{"schema":1,"dataset":dataset,"published_at":"2026-11-22T11:00:00.000Z","payload":payload}
             for dataset,payload in raw.items()}

@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "as_of": "2026-11-22",
-  "build": "0.1.37-lab",
+  "as_of": "2026-11-23",
+  "build": "0.1.38-lab",
   "method": "Gewichtete Umsetzungsschätzung der vereinbarten Gesamtvision, aus einzeln benannten Teilzielen. Keine Messung vollständiger Datenqualität oder Fehlerfreiheit. 100 % gilt nur für den ausdrücklich benannten Umfang. Unbewertete Abnahmen erhalten keine Fertigstellungsgutschrift, ohne eine schlechte visuelle Qualität zu behaupten.",
   "historical_baseline": {
     "estimate": 49.38,
@@ -19,16 +19,16 @@
     "government_source_countries": 80,
     "verified_complete_cabinets": 0,
     "national_feed_countries": 18,
-    "feeds_active": 56,
-    "feeds_ok": 56,
-    "snapshot_checked_at": "2026-11-22T18:36:29.477266Z",
-    "snapshot_titles": 1264,
-    "snapshot_stale": 0,
+    "feeds_active": 61,
+    "feeds_ok": 60,
+    "snapshot_checked_at": "2026-11-23T04:12:52.168040Z",
+    "snapshot_titles": 1331,
+    "snapshot_stale": 20,
     "germany_states": 16,
     "germany_districts": 401,
     "germany_municipalities": 10747,
     "germany_directory_edition": "2026-01-31",
-    "ui_keys": 464,
+    "ui_keys": 520,
     "ui_languages": [
       "de",
       "en",
@@ -46,7 +46,12 @@
     "district_boundaries": 401,
     "boundary_edition": "2026-01-01",
     "parliament_elections": 193,
-    "parliament_seat_countries": 142
+    "parliament_seat_countries": 142,
+    "international_institutions": 20,
+    "international_events": 11,
+    "international_bulletins": 49,
+    "european_election_terms": 10,
+    "european_delegation_results": 193
   },
   "targets": [
     {
@@ -306,10 +311,10 @@
         {
           "task": "Internationaler Bestand amtlicher Wahlarchive",
           "weight": 15,
-          "percent": 20,
+          "percent": 30,
           "basis": "Umsetzungsschätzung",
-          "next": "Nationale Ergebnisarchive für Deutschland, Kanada und Neuseeland. Zusätzlich 193 datierte IPU-Wahlberichte, darunter 142 mit Sitzangaben. Nationale Primärarchive weiter ausbauen.",
-          "evidence": "docs/INTERNATIONALES-WAHLARCHIV.md"
+          "next": "Drei nationale Ergebnisarchive, 193 IPU-Wahlberichte und zehn Europawahlen mit den nationalen Delegationen. Weitere Primärarchive und regionale Ergebnisse sind offen.",
+          "evidence": "docs/INTERNATIONALE-INSTITUTIONEN.md"
         },
         {
           "task": "Automatisch gepflegter Wahlkalender",

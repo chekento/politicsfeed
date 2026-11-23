@@ -262,7 +262,8 @@ function createResearch(terms){
 function sectionCards(data){
   const grid=E("div","cards");for(const x of data){const c=card(x.title,x.desc,x.tag);if(x.url)c.append(A("Offizielle Seite öffnen ↗",x.url));grid.append(c)}return grid;
 }
-function changeView(name){
+function changeView(name,international=false){
+  state.newsInternational=name==="news" && international===true;
   if(name!=="news")window.PoliticsLiveResearch?.cancel();
   state.view=name;
   if(location.hash!=="#"+name)history.pushState({view:name},"","#"+name);
@@ -939,7 +940,16 @@ function newsroom(){
   const h=hero("GLOBAL NEWS INTELLIGENCE","Newsroom","Politische Schlagzeilen aus kuratierten, öffentlich angebotenen RSS-Feeds. Quellen und Abrufzeiten bleiben sichtbar. Keine Artikelvolltexte, keine synthetischen Nachrichten und keine vermeintlichen Live-Wahlergebnisse.");
   const actions=E("div","hero-actions");append(actions,B(L("configureDashboard"),()=>changeView("dashboard"),"btn primary"),B(L("newsRadar"),()=>changeView("elections"),"btn outline"),B(L("countryMap"),()=>changeView("world"),"btn outline"),B(L("sourceStatus"),()=>changeView("sources"),"btn outline"));
   if(location.hostname==="appassets.androidplatform.net"){const live=E("a","btn outline",L("nativeFeedRefresh"));live.href="feeds-refresh";actions.append(live)}
-  h.append(actions);view.append(h,newsQuickFilters(),topStats(),filters());
+  h.append(actions);view.append(h);
+  const nav=E("div","pill-row inst-news-tabs");nav.setAttribute("role","group");nav.setAttribute("aria-label",L("news"));
+  for(const [institutional,label] of [[false,L("instHeadlines")],[true,L("instTab")]]){
+    const selected=Boolean(state.newsInternational)===institutional;
+    const button=B(label,()=>{state.newsInternational=institutional;render();document.getElementById(institutional?"inst-news-tab":"inst-headlines-tab")?.focus({preventScroll:true})},"pill"+(selected?" selected":""));
+    button.id=institutional?"inst-news-tab":"inst-headlines-tab";button.setAttribute("aria-pressed",String(selected));nav.append(button);
+  }
+  view.append(nav);
+  if(state.newsInternational){view.append(window.PoliticsInstitutionUI.workspace("news"));return}
+  view.append(newsQuickFilters(),topStats(),filters());
   const updateNotice=E("section","panel rss-update-notice");updateNotice.hidden=true;view.append(updateNotice);paintPendingRss();
   if(window.PoliticsLiveResearch){const live=E("details","live-research");view.querySelector('.news-filter-panel').append(live);window.PoliticsLiveResearch.mount(live,{E,B,A,info,time,countries:ISO,countryName})}
   view.append(countryBrief(),prioritizedTopicOverview(),politicalSignalBoard());
@@ -1155,11 +1165,12 @@ function verifiedRegionPanel(){
 function elections(){
   view.append(hero("ELECTION COMMAND",L("electionCenterTitle"),"Schneller Länderwechsel, nachvollziehbare Stichwortanalyse und Originalquellen. Nachrichtentitel über Wahlen sind etwas anderes als Wahlresultate, Hochrechnungen oder Umfragen."));
   const tabs=E("div","pill-row election-tabs");tabs.setAttribute("role","group");tabs.setAttribute("aria-label","Bereich des Wahlzentrums");
-  for(const [id,label] of [["calendar",L("calendarTab")],["parliaments",L("parlTab")],["results",L("calendarResults")],["news",L("calendarNews")]]){
+  for(const [id,label] of [["calendar",L("calendarTab")],["parliaments",L("parlTab")],["institutions",L("instTab")],["results",L("calendarResults")],["news",L("calendarNews")]]){
     const selected=(state.electionTab||"calendar")===id,b=B(label,()=>{state.electionTab=id;render();view.querySelector('[data-election-tab="'+id+'"]')?.focus({preventScroll:true})},"pill"+(selected?" selected":""));
     b.dataset.electionTab=id;b.setAttribute("aria-pressed",String(selected));tabs.append(b)
   }view.append(tabs);
   if(!state.electionTab||state.electionTab==="calendar"){view.append(liveCatalogBar("elections"),electionCalendarPanel());return}
+  if(state.electionTab==="institutions"){view.append(window.PoliticsInstitutionUI.workspace("events"),liveCatalogBar("elections"));return}
   if(state.electionTab==="parliaments"){
     view.append(window.PoliticsParliamentResults.render(electionCalendar.parliaments,state.parliamentCountry,{
       countries:ISO,countryName,t:L,locale:uiLocale(),
@@ -2138,18 +2149,23 @@ async function boot(){
   await Promise.allSettled([
     fetch("data/elections/international.json").then(async response=>{if(response.ok)internationalElections=window.PoliticsElectionArchive.load(await response.json())}),
     (async()=>{
-      const [calendar,parliaments]=await Promise.allSettled(["data/elections/calendar.json","data/elections/parliaments.json"].map(async file=>{
-        const response=await fetch(file);
-        if(!response.ok)throw Error(file);
-        return response.json();
+      const files={calendar:"data/elections/calendar.json",parliaments:"data/elections/parliaments.json",
+        institutions:"data/elections/institutions.json",europe:"data/elections/european-parliament.json"};
+      const entries=await Promise.allSettled(Object.entries(files).map(async ([key,path])=>{
+        const response=await fetch(path);
+        if(!response.ok)throw Error(path);
+        return [key,await response.json()];
       }));
-      if(calendar.status!=="fulfilled")return;
-      const payload={calendar:calendar.value};
-      const base=window.PoliticsLiveCatalog.prepare("elections",payload,ISO);
-      let ready=base;
-      if(parliaments.status==="fulfilled"){
-        try{ready=window.PoliticsLiveCatalog.prepare("elections",{...payload,parliaments:parliaments.value},ISO)}
-        catch{ /* The local calendar remains usable if the optional archive is damaged. */ }
+      const loaded=Object.fromEntries(entries.filter(r=>r.status==="fulfilled").map(r=>r.value));
+      if(!loaded.calendar)return;
+      const payload={calendar:loaded.calendar};
+      let ready=window.PoliticsLiveCatalog.prepare("elections",payload,ISO);
+      for(const key of ["parliaments","institutions","europe"]){
+        if(!loaded[key])continue;
+        try{
+          ready=window.PoliticsLiveCatalog.prepare("elections",{...payload,[key]:loaded[key]},ISO);
+          payload[key]=loaded[key];
+        }catch{ /* Keep other local editions usable if one bundled file fails validation. */ }
       }
       electionCalendar=ready.model;liveCatalog.setBundled("elections",ready.model,ready.day,ready.revisions);
     })()

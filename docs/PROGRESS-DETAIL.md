@@ -1,6 +1,6 @@
-# PoliticsFeed · detaillierter Entwicklungsstand 2026-11-22
+# PoliticsFeed · detaillierter Entwicklungsstand 2026-11-23
 
-**Gewichtete Gesamt-Umsetzungsschätzung: 63,4 %**, berechnet aus **92 Teilzielen**. Testkanal: `0.1.37-lab`.
+**Gewichtete Gesamt-Umsetzungsschätzung: 63,6 %**, berechnet aus **92 Teilzielen**. Testkanal: `0.1.38-lab`.
 
 Gewichtete Umsetzungsschätzung der vereinbarten Gesamtvision, aus einzeln benannten Teilzielen. Keine Messung vollständiger Datenqualität oder Fehlerfreiheit. 100 % gilt nur für den ausdrücklich benannten Umfang. Unbewertete Abnahmen erhalten keine Fertigstellungsgutschrift, ohne eine schlechte visuelle Qualität zu behaupten.
 
@@ -13,7 +13,7 @@ Designabgleich: 34 von 50 Kriterien erreicht. Vorlagen für 9 von zehn Ansichten
 | Nachrichten und weltweite Quellen | 20 % | 64,3 % |
 | Interaktive Karten | 15 % | 77,5 % |
 | Deutschland bis zur Kommune | 12 % | 69,0 % |
-| Weltweites Wahlzentrum | 12 % | 50,5 % |
+| Weltweites Wahlzentrum | 12 % | 52,0 % |
 | Parteien und Regierungsverzeichnisse | 10 % | 38,5 % |
 | Responsive App und Bedienung | 8 % | 78,2 % |
 | Diagramme und Datenauswertung | 6 % | 90,0 % |
@@ -34,13 +34,15 @@ Designabgleich: 34 von 50 Kriterien erreicht. Vorlagen für 9 von zehn Ansichten
 | Vollständig verifizierte aktuelle Kabinette | 0 | Keine vollständigen Amtsinhaber-/Amtszeitbestände |
 | Direkte Wikipedia-Verknüpfungen | 27 Artikellinks für 23 Partei-IDs | Sprachvarianten zählen nicht als weitere Partei |
 | Nationale aktive Feedländer | 18/195 | 9,2 %; globale Feeds nicht umgedeutet |
-| Erfolgreiche aktive Feeds | 56/56 | 100,0 % in diesem Abruf, keine Dauerverfügbarkeitsquote |
-| RSS-Snapshot | 1264 Titel, davon 0 älterer Cache | Geprüft: 2026-11-22T18:36:29.477266Z |
+| Erfolgreiche aktive Feeds | 60/61 | 98,4 % in diesem Abruf, keine Dauerverfügbarkeitsquote |
+| RSS-Snapshot | 1331 Titel, davon 20 älterer Cache | Geprüft: 2026-11-23T04:12:52.168040Z |
 | Deutschland-Verzeichnis | 16 Länder, 401 Kreise, 10747 Gemeinden | Ausgabe 2026-01-31; spätere Gebietsänderungen nicht zugesichert |
 | Kreisgrenzen | 401/401 Kreise | Kartenausgabe 2026-01-01, deutschlandweiter Schlüsselabgleich |
 | IPU-Parlamentswahlen | 193/195 Länder, davon 142 mit Sitzangaben | Je Land die jüngste im Import enthaltene Wahl der unteren oder einzigen Kammer |
+| Europawahlergebnisse | 10 Wahlperioden, 193 Länderergebnisse | Fraktionssitze bei der konstituierenden Sitzung jeder Wahlperiode |
+| Internationale Institutionen | 20 Profile, 11 Ereignisse, 49 Pressemitteilungen | Kuratierte Auswahl mit getrennten Ereignistypen und Quellenlinks |
 | Amtlicher Wahlkalender | 11 Termine in 5 Ländern | Geprüfte Auswahl mit Quellen, automatischer Import offen |
-| Offline-UI | 464 eigene Schlüssel je DE/EN/FR/ES | Vier teilweise lokalisierte Sprachen, kein Anteil aller Sprachen der Welt |
+| Offline-UI | 520 eigene Schlüssel je DE/EN/FR/ES | Vier teilweise lokalisierte Sprachen, kein Anteil aller Sprachen der Welt |
 
 ## Alle Teilziele
 
@@ -88,13 +90,13 @@ Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und A
 | Automatische Übernahme neuer amtlicher Gebietsausgaben | 40,0 % | Umsetzungsschätzung · 10 % | Der Client übernimmt veröffentlichte Verzeichnisse und Kreisgrenzen als gemeinsames Paket. Automatische Beschaffung, redaktionelle Prüfung neuer Amtsausgaben und zentraler Betrieb stehen aus. | [docs/LIVE-CATALOGS.md](../docs/LIVE-CATALOGS.md) |
 | Entsprechende Gebietshierarchien anderer Staaten | 0,0 % | Umsetzungsschätzung · 5 % | Länderspezifische amtliche Modelle und Quellen ergänzen. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
 
-### Weltweites Wahlzentrum · 50,5 %
+### Weltweites Wahlzentrum · 52,0 %
 
 | Teilziel | Stand | Art / Untergewicht | Noch offen beziehungsweise Geltung | Beleg |
 | --- | ---: | --- | --- | --- |
 | Amtliches Bundestagswahlarchiv 2025 | 100,0 % | Abnahme des benannten Umfangs · 25 % | Bund, 16 Länder und 299 Wahlkreise importiert. | [data/elections/btw2025.json](../data/elections/btw2025.json) |
 | Erst-/Zweitstimme, Vergleich und Wahlbeteiligung | 100,0 % | Abnahme des benannten Umfangs · 15 % | Vorhandene Zahlen-/Nullwertdarstellung geprüft. | [tests/test_elections.cjs](../tests/test_elections.cjs) |
-| Internationaler Bestand amtlicher Wahlarchive | 20,0 % | Umsetzungsschätzung · 15 % | Nationale Ergebnisarchive für Deutschland, Kanada und Neuseeland. Zusätzlich 193 datierte IPU-Wahlberichte, darunter 142 mit Sitzangaben. Nationale Primärarchive weiter ausbauen. | [docs/INTERNATIONALES-WAHLARCHIV.md](../docs/INTERNATIONALES-WAHLARCHIV.md) |
+| Internationaler Bestand amtlicher Wahlarchive | 30,0 % | Umsetzungsschätzung · 15 % | Drei nationale Ergebnisarchive, 193 IPU-Wahlberichte und zehn Europawahlen mit den nationalen Delegationen. Weitere Primärarchive und regionale Ergebnisse sind offen. | [docs/INTERNATIONALE-INSTITUTIONEN.md](../docs/INTERNATIONALE-INSTITUTIONEN.md) |
 | Automatisch gepflegter Wahlkalender | 50,0 % | Umsetzungsschätzung · 15 % | Elf amtliche Termine. Unabhängige HTTPS-Datenpakete, Abruf und Offline-Stand vorhanden. Automatische Beschaffung und produktiver Datenserver fehlen. | [docs/LIVE-CATALOGS.md](../docs/LIVE-CATALOGS.md) |
 | Amtliche Live-Auszählung | 0,0 % | Umsetzungsschätzung · 15 % | Datenlieferung, Auszählungsstand, Korrekturen und Zeitstempel fehlen. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
 | Hochrechnungen | 0,0 % | Umsetzungsschätzung · 5 % | Belastbare Datenquelle und klare Status-/Methodenkennzeichnung fehlen. | [docs/ROADMAP.md](../docs/ROADMAP.md) |

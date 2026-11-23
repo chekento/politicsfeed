@@ -1,0 +1,3882 @@
+{
+  "schema": 1,
+  "checked_on": "2026-11-22",
+  "source": "https://results.elections.europa.eu/en/tools/download-datasheets/",
+  "editions": [
+    {
+      "term": "2024-2029",
+      "total": 720,
+      "groups": [
+        {
+          "id": "EPP",
+          "seats": 188,
+          "names": {
+            "de": [
+              "EVP",
+              "Fraktion der Europäischen Volkspartei (Christdemokraten)"
+            ],
+            "en": [
+              "EPP",
+              "Group of the European People's Party (Christian Democrats)"
+            ],
+            "es": [
+              "PPE",
+              "Grupo del Partido Popular Europeo (Demócrata-Cristianos)"
+            ],
+            "fr": [
+              "PPE",
+              "Groupe du Parti populaire européen (Démocrates-Chrétiens)"
+            ]
+          }
+        },
+        {
+          "id": "SD",
+          "seats": 136,
+          "names": {
+            "de": [
+              "S&D",
+              "Fraktion der Progressiven Allianz der Sozialdemokraten im Europäischen Parlament"
+            ],
+            "en": [
+              "S&D",
+              "Group of the Progressive Alliance of Socialists and Democrats in the European Parliament"
+            ],
+            "es": [
+              "S&D",
+              "Grupo de la Alianza Progresista de Socialistas y Demócratas en el Parlamento Europeo"
+            ],
+            "fr": [
+              "S&D",
+              "Groupe de l'Alliance Progressiste des Socialistes et Démocrates au Parlement européen"
+            ]
+          }
+        },
+        {
+          "id": "ECR",
+          "seats": 78,
+          "names": {
+            "de": [
+              "EKR",
+              "Fraktion der Europäischen Konservativen und Reformer"
+            ],
+            "en": [
+              "ECR",
+              "European Conservatives and Reformists Group"
+            ],
+            "es": [
+              "CRE",
+              "Grupo de los Conservadores y Reformistas Europeos"
+            ],
+            "fr": [
+              "ECR",
+              "Groupe des Conservateurs et Réformistes européens"
+            ]
+          }
+        },
+        {
+          "id": "Renew",
+          "seats": 77,
+          "names": {
+            "de": [
+              "Renew Europe",
+              "Renew Europe Group"
+            ],
+            "en": [
+              "Renew Europe",
+              "Renew Europe Group"
+            ],
+            "es": [
+              "Renew Europe",
+              "Grupo Renew Europe"
+            ],
+            "fr": [
+              "Renew Europe",
+              "Groupe Renew Europe"
+            ]
+          }
+        },
+        {
+          "id": "Theleft",
+          "seats": 46,
+          "names": {
+            "de": [
+              "The Left",
+              "Fraktion Die Linke im Europäischen Parlament - GUE/NGL"
+            ],
+            "en": [
+              "The Left",
+              "The Left group in the European Parliament - GUE/NGL"
+            ],
+            "es": [
+              "The Left",
+              "Grupo de la Izquierda en el Parlamento Europeo - GUE/NGL "
+            ],
+            "fr": [
+              "The Left",
+              "Le groupe de la gauche au Parlement européen - GUE/NGL"
+            ]
+          }
+        },
+        {
+          "id": "GREENSEFA",
+          "seats": 53,
+          "names": {
+            "de": [
+              "Grüne/EFA",
+              "Fraktion der Grünen / Freie Europäische Allianz"
+            ],
+            "en": [
+              "Greens/EFA",
+              "Group of the Greens/European Free Alliance"
+            ],
+            "es": [
+              "Verdes/ALE",
+              "Grupo de los Verdes/Alianza Libre Europea"
+            ],
+            "fr": [
+              "Verts/ALE",
+              "Groupe des Verts/Alliance libre européenne"
+            ]
+          }
+        },
+        {
+          "id": "PfE",
+          "seats": 84,
+          "names": {
+            "de": [
+              "PfE",
+              "Patriots for Europe"
+            ],
+            "en": [
+              "PfE",
+              "Patriots for Europe"
+            ],
+            "es": [
+              "PfE",
+              "Patriots for Europe"
+            ],
+            "fr": [
+              "PfE",
+              "Patriots for Europe"
+            ]
+          }
+        },
+        {
+          "id": "ESN",
+          "seats": 25,
+          "names": {
+            "de": [
+              "ESN",
+              "Europe of Sovereign Nations"
+            ],
+            "en": [
+              "ESN",
+              "Europe of Sovereign Nations"
+            ],
+            "es": [
+              "ESN",
+              "Europe of Sovereign Nations"
+            ],
+            "fr": [
+              "ESN",
+              "Europe of Sovereign Nations"
+            ]
+          }
+        },
+        {
+          "id": "NI",
+          "seats": 33,
+          "names": {
+            "de": [
+              "NI",
+              "Fraktionslos"
+            ],
+            "en": [
+              "NI",
+              "Non-attached Members"
+            ],
+            "es": [
+              "NI",
+              "No inscritos"
+            ],
+            "fr": [
+              "NI",
+              "Non-inscrits"
+            ]
+          }
+        }
+      ],
+      "countries": {
+        "AT": {
+          "EPP": 5,
+          "SD": 5,
+          "Renew": 2,
+          "GREENSEFA": 2,
+          "PfE": 6
+        },
+        "BE": {
+          "EPP": 3,
+          "SD": 4,
+          "ECR": 3,
+          "Renew": 5,
+          "Theleft": 2,
+          "GREENSEFA": 2,
+          "PfE": 3
+        },
+        "BG": {
+          "EPP": 6,
+          "SD": 2,
+          "ECR": 1,
+          "Renew": 5,
+          "ESN": 3
+        },
+        "CY": {
+          "EPP": 2,
+          "SD": 1,
+          "ECR": 1,
+          "Theleft": 1,
+          "NI": 1
+        },
+        "CZ": {
+          "EPP": 5,
+          "ECR": 3,
+          "GREENSEFA": 1,
+          "PfE": 9,
+          "ESN": 1,
+          "NI": 2
+        },
+        "DE": {
+          "EPP": 31,
+          "SD": 14,
+          "Renew": 8,
+          "Theleft": 4,
+          "GREENSEFA": 15,
+          "ESN": 14,
+          "NI": 10
+        },
+        "DK": {
+          "EPP": 2,
+          "SD": 3,
+          "ECR": 1,
+          "Renew": 4,
+          "Theleft": 1,
+          "GREENSEFA": 3,
+          "PfE": 1
+        },
+        "EE": {
+          "EPP": 2,
+          "SD": 2,
+          "ECR": 1,
+          "Renew": 2
+        },
+        "GR": {
+          "EPP": 7,
+          "SD": 3,
+          "ECR": 2,
+          "Theleft": 4,
+          "PfE": 1,
+          "NI": 4
+        },
+        "ES": {
+          "SD": 20,
+          "EPP": 22,
+          "Renew": 1,
+          "Theleft": 4,
+          "GREENSEFA": 4,
+          "PfE": 6,
+          "NI": 4
+        },
+        "FI": {
+          "EPP": 4,
+          "SD": 2,
+          "ECR": 1,
+          "Renew": 3,
+          "Theleft": 3,
+          "GREENSEFA": 2
+        },
+        "FR": {
+          "EPP": 6,
+          "SD": 13,
+          "ECR": 4,
+          "Renew": 13,
+          "Theleft": 9,
+          "GREENSEFA": 5,
+          "PfE": 30,
+          "ESN": 1
+        },
+        "HR": {
+          "EPP": 6,
+          "SD": 4,
+          "ECR": 1,
+          "GREENSEFA": 1
+        },
+        "HU": {
+          "PfE": 11,
+          "EPP": 7,
+          "SD": 2,
+          "ESN": 1
+        },
+        "IE": {
+          "EPP": 4,
+          "SD": 1,
+          "Renew": 6,
+          "Theleft": 3
+        },
+        "IT": {
+          "EPP": 9,
+          "SD": 21,
+          "ECR": 24,
+          "Theleft": 10,
+          "GREENSEFA": 4,
+          "PfE": 8
+        },
+        "LT": {
+          "EPP": 3,
+          "SD": 2,
+          "ECR": 2,
+          "Renew": 2,
+          "GREENSEFA": 1,
+          "ESN": 1
+        },
+        "LU": {
+          "EPP": 2,
+          "SD": 1,
+          "ECR": 1,
+          "Renew": 1,
+          "GREENSEFA": 1
+        },
+        "LV": {
+          "EPP": 2,
+          "SD": 1,
+          "ECR": 3,
+          "Renew": 1,
+          "GREENSEFA": 1,
+          "PfE": 1
+        },
+        "MT": {
+          "EPP": 3,
+          "SD": 3
+        },
+        "NL": {
+          "GREENSEFA": 6,
+          "SD": 4,
+          "EPP": 6,
+          "ECR": 1,
+          "Renew": 7,
+          "Theleft": 1,
+          "PfE": 6
+        },
+        "PL": {
+          "ECR": 20,
+          "EPP": 23,
+          "SD": 3,
+          "NI": 3,
+          "ESN": 3,
+          "Renew": 1
+        },
+        "PT": {
+          "EPP": 7,
+          "SD": 8,
+          "Renew": 2,
+          "Theleft": 2,
+          "PfE": 2
+        },
+        "RO": {
+          "EPP": 10,
+          "SD": 11,
+          "ECR": 6,
+          "Renew": 3,
+          "GREENSEFA": 1,
+          "NI": 2
+        },
+        "SE": {
+          "EPP": 5,
+          "SD": 5,
+          "ECR": 3,
+          "Renew": 3,
+          "Theleft": 2,
+          "GREENSEFA": 3
+        },
+        "SI": {
+          "EPP": 5,
+          "SD": 1,
+          "Renew": 2,
+          "GREENSEFA": 1
+        },
+        "SK": {
+          "EPP": 1,
+          "Renew": 6,
+          "ESN": 1,
+          "NI": 7
+        }
+      }
+    },
+    {
+      "term": "2019-2024",
+      "total": 751,
+      "groups": [
+        {
+          "id": "EPP",
+          "seats": 182,
+          "names": {
+            "de": [
+              "EVP",
+              "Fraktion der Europäischen Volkspartei (Christdemokraten)"
+            ],
+            "en": [
+              "EPP",
+              "Group of the European People's Party (Christian Democrats)"
+            ],
+            "es": [
+              "PPE",
+              "Grupo del Partido Popular Europeo (Demócrata-Cristianos)"
+            ],
+            "fr": [
+              "PPE",
+              "Groupe du Parti populaire européen (Démocrates-Chrétiens)"
+            ]
+          }
+        },
+        {
+          "id": "SD",
+          "seats": 154,
+          "names": {
+            "de": [
+              "S&D",
+              "Fraktion der Progressiven Allianz der Sozialdemokraten im Europäischen Parlament"
+            ],
+            "en": [
+              "S&D",
+              "Group of the Progressive Alliance of Socialists and Democrats in the European Parliament"
+            ],
+            "es": [
+              "S&D",
+              "Grupo de la Alianza Progresista de Socialistas y Demócratas en el Parlamento Europeo"
+            ],
+            "fr": [
+              "S&D",
+              "Groupe de l'Alliance Progressiste des Socialistes et Démocrates au Parlement européen"
+            ]
+          }
+        },
+        {
+          "id": "ECR",
+          "seats": 62,
+          "names": {
+            "de": [
+              "EKR",
+              "Fraktion der Europäischen Konservativen und Reformer"
+            ],
+            "en": [
+              "ECR",
+              "European Conservatives and Reformists Group"
+            ],
+            "es": [
+              "CRE",
+              "Grupo de los Conservadores y Reformistas Europeos"
+            ],
+            "fr": [
+              "ECR",
+              "Groupe des Conservateurs et Réformistes européens"
+            ]
+          }
+        },
+        {
+          "id": "ALDE",
+          "seats": 108,
+          "names": {
+            "de": [
+              "Renew Europe",
+              "Fraktion Renew Europe"
+            ],
+            "en": [
+              "Renew Europe",
+              "Renew Europe Group"
+            ],
+            "es": [
+              "Renew Europe",
+              "Grupo Renew Europe"
+            ],
+            "fr": [
+              "Renew Europe",
+              "Groupe Renew Europe"
+            ]
+          }
+        },
+        {
+          "id": "GUENGL",
+          "seats": 41,
+          "names": {
+            "de": [
+              "GUE/NGL",
+              "Konföderale Fraktion der Vereinigten Europäischen Linken/Nordische Grüne Linke"
+            ],
+            "en": [
+              "GUE/NGL",
+              "Confederal Group of the European United Left - Nordic Green Left"
+            ],
+            "es": [
+              "GUE/NGL",
+              "Grupo Confederal de la Izquierda Unitaria Europea/Izquierda Verde Nórdica"
+            ],
+            "fr": [
+              "GUE/NGL",
+              "Groupe confédéral de la Gauche unitaire européenne/Gauche verte nordique"
+            ]
+          }
+        },
+        {
+          "id": "GREENSEFA",
+          "seats": 74,
+          "names": {
+            "de": [
+              "Grüne/EFA",
+              "Fraktion der Grünen / Freie Europäische Allianz"
+            ],
+            "en": [
+              "Greens/EFA",
+              "Group of the Greens/European Free Alliance"
+            ],
+            "es": [
+              "Verdes/ALE",
+              "Grupo de los Verdes/Alianza Libre Europea"
+            ],
+            "fr": [
+              "Verts/ALE",
+              "Groupe des Verts/Alliance libre européenne"
+            ]
+          }
+        },
+        {
+          "id": "ENF",
+          "seats": 73,
+          "names": {
+            "de": [
+              "ID",
+              "Identität und Demokratie"
+            ],
+            "en": [
+              "ID",
+              "Identity and Democracy"
+            ],
+            "es": [
+              "ID",
+              "Grupo Identidad y Democracia"
+            ],
+            "fr": [
+              "ID",
+              "Identité et Démocratie"
+            ]
+          }
+        },
+        {
+          "id": "NA",
+          "seats": 57,
+          "names": {
+            "de": [
+              "NI",
+              "Fraktionslos"
+            ],
+            "en": [
+              "NI",
+              "Non-attached Members"
+            ],
+            "es": [
+              "NI",
+              "No inscritos"
+            ],
+            "fr": [
+              "NI",
+              "Non-inscrits"
+            ]
+          }
+        }
+      ],
+      "countries": {
+        "AT": {
+          "EPP": 7,
+          "SD": 5,
+          "ALDE": 1,
+          "GREENSEFA": 2,
+          "ENF": 3
+        },
+        "BE": {
+          "EPP": 4,
+          "SD": 3,
+          "ECR": 3,
+          "ALDE": 4,
+          "GUENGL": 1,
+          "GREENSEFA": 3,
+          "ENF": 3
+        },
+        "BG": {
+          "EPP": 7,
+          "SD": 5,
+          "ECR": 2,
+          "ALDE": 3
+        },
+        "CY": {
+          "EPP": 2,
+          "SD": 2,
+          "GUENGL": 2
+        },
+        "CZ": {
+          "EPP": 5,
+          "ECR": 4,
+          "ALDE": 6,
+          "GUENGL": 1,
+          "GREENSEFA": 3,
+          "ENF": 2
+        },
+        "DE": {
+          "EPP": 29,
+          "SD": 16,
+          "ECR": 1,
+          "ALDE": 7,
+          "GUENGL": 6,
+          "GREENSEFA": 25,
+          "ENF": 11,
+          "NA": 1
+        },
+        "DK": {
+          "EPP": 1,
+          "SD": 3,
+          "ALDE": 5,
+          "GUENGL": 1,
+          "GREENSEFA": 2,
+          "ENF": 1
+        },
+        "EE": {
+          "SD": 2,
+          "ALDE": 3,
+          "ENF": 1
+        },
+        "GR": {
+          "EPP": 8,
+          "SD": 2,
+          "ECR": 1,
+          "GUENGL": 6,
+          "NA": 4
+        },
+        "ES": {
+          "EPP": 12,
+          "SD": 20,
+          "ECR": 3,
+          "ALDE": 8,
+          "GUENGL": 6,
+          "GREENSEFA": 2,
+          "NA": 3
+        },
+        "FI": {
+          "EPP": 3,
+          "SD": 2,
+          "ALDE": 3,
+          "GUENGL": 1,
+          "GREENSEFA": 2,
+          "ENF": 2
+        },
+        "FR": {
+          "EPP": 8,
+          "SD": 5,
+          "ALDE": 21,
+          "GUENGL": 6,
+          "GREENSEFA": 12,
+          "ENF": 22
+        },
+        "HR": {
+          "EPP": 4,
+          "SD": 3,
+          "ECR": 1,
+          "ALDE": 1,
+          "NA": 2
+        },
+        "HU": {
+          "EPP": 13,
+          "SD": 5,
+          "ALDE": 2,
+          "NA": 1
+        },
+        "IE": {
+          "EPP": 4,
+          "ALDE": 1,
+          "GUENGL": 4,
+          "GREENSEFA": 2
+        },
+        "IT": {
+          "EPP": 7,
+          "SD": 19,
+          "ECR": 5,
+          "ENF": 28,
+          "NA": 14
+        },
+        "LT": {
+          "EPP": 4,
+          "SD": 2,
+          "ECR": 1,
+          "ALDE": 2,
+          "GREENSEFA": 2
+        },
+        "LU": {
+          "EPP": 2,
+          "SD": 1,
+          "ALDE": 2,
+          "GREENSEFA": 1
+        },
+        "LV": {
+          "EPP": 2,
+          "SD": 2,
+          "ECR": 2,
+          "ALDE": 1,
+          "GREENSEFA": 1
+        },
+        "MT": {
+          "EPP": 2,
+          "SD": 4
+        },
+        "NL": {
+          "EPP": 6,
+          "SD": 6,
+          "ECR": 4,
+          "ALDE": 6,
+          "GUENGL": 1,
+          "GREENSEFA": 3
+        },
+        "PL": {
+          "EPP": 17,
+          "SD": 8,
+          "ECR": 26
+        },
+        "PT": {
+          "EPP": 7,
+          "SD": 9,
+          "GUENGL": 4,
+          "GREENSEFA": 1
+        },
+        "RO": {
+          "EPP": 14,
+          "SD": 10,
+          "ALDE": 8
+        },
+        "SE": {
+          "EPP": 6,
+          "SD": 5,
+          "ECR": 3,
+          "ALDE": 3,
+          "GUENGL": 1,
+          "GREENSEFA": 2
+        },
+        "SI": {
+          "EPP": 4,
+          "SD": 2,
+          "ALDE": 2
+        },
+        "SK": {
+          "EPP": 4,
+          "SD": 3,
+          "ECR": 2,
+          "ALDE": 2,
+          "NA": 2
+        },
+        "GB": {
+          "SD": 10,
+          "ECR": 4,
+          "ALDE": 17,
+          "GUENGL": 1,
+          "GREENSEFA": 11,
+          "NA": 30
+        }
+      }
+    },
+    {
+      "term": "2014-2019",
+      "total": 751,
+      "groups": [
+        {
+          "id": "GP1401",
+          "seats": 221,
+          "names": {
+            "de": [
+              "EVP",
+              "Fraktion der Europäischen Volkspartei (Christdemokraten)"
+            ],
+            "en": [
+              "EPP",
+              "Group of the European People's Party (Christian Democrats)"
+            ],
+            "es": [
+              "PPE",
+              "Grupo del Partido Popular Europeo (Demócrata-Cristianos)"
+            ],
+            "fr": [
+              "PPE",
+              "Groupe du Parti populaire européen (Démocrates-Chrétiens)"
+            ]
+          }
+        },
+        {
+          "id": "GP1402",
+          "seats": 191,
+          "names": {
+            "de": [
+              "S&D",
+              "Fraktion der Progressiven Allianz der Sozialdemokraten im Europäischen Parlament"
+            ],
+            "en": [
+              "S&D",
+              "Group of the Progressive Alliance of Socialists and Democrats in the European Parliament"
+            ],
+            "es": [
+              "S&D",
+              "Grupo de la Alianza Progresista de Socialistas y Demócratas en el Parlamento Europeo"
+            ],
+            "fr": [
+              "S&D",
+              "Groupe de l'Alliance Progressiste des Socialistes et Démocrates au Parlement européen"
+            ]
+          }
+        },
+        {
+          "id": "GP1403",
+          "seats": 70,
+          "names": {
+            "de": [
+              "EKR",
+              "Fraktion der Europäischen Konservativen und Reformer"
+            ],
+            "en": [
+              "ECR",
+              "European Conservatives and Reformists Group"
+            ],
+            "es": [
+              "CRE",
+              "Grupo de los Conservadores y Reformistas Europeos"
+            ],
+            "fr": [
+              "ECR",
+              "Groupe des Conservateurs et Réformistes européens"
+            ]
+          }
+        },
+        {
+          "id": "GP1404",
+          "seats": 67,
+          "names": {
+            "de": [
+              "ALDE",
+              "Fraktion der Allianz der Liberalen und Demokraten für Europa"
+            ],
+            "en": [
+              "ALDE",
+              "Group of the Alliance of Liberals and Democrats for Europe"
+            ],
+            "es": [
+              "ADLE",
+              "Grupo de la Alianza de los Demócratas y Liberales por Europa"
+            ],
+            "fr": [
+              "ADLE",
+              "Groupe Alliance des démocrates et des libéraux pour l'Europe"
+            ]
+          }
+        },
+        {
+          "id": "GP1405",
+          "seats": 52,
+          "names": {
+            "de": [
+              "GUE/NGL",
+              "Konföderale Fraktion der Vereinigten Europäischen Linken/Nordische Grüne Linke"
+            ],
+            "en": [
+              "GUE/NGL",
+              "Confederal Group of the European United Left - Nordic Green Left"
+            ],
+            "es": [
+              "GUE/NGL",
+              "Grupo Confederal de la Izquierda Unitaria Europea/Izquierda Verde Nórdica"
+            ],
+            "fr": [
+              "GUE/NGL",
+              "Groupe confédéral de la Gauche unitaire européenne/Gauche verte nordique"
+            ]
+          }
+        },
+        {
+          "id": "GP1406",
+          "seats": 50,
+          "names": {
+            "de": [
+              "Grüne/EFA",
+              "Fraktion der Grünen / Freie Europäische Allianz"
+            ],
+            "en": [
+              "Greens/EFA",
+              "Group of the Greens/European Free Alliance"
+            ],
+            "es": [
+              "Verdes/ALE",
+              "Grupo de los Verdes/Alianza Libre Europea"
+            ],
+            "fr": [
+              "Verts/ALE",
+              "Groupe des Verts/Alliance libre européenne"
+            ]
+          }
+        },
+        {
+          "id": "GP1407",
+          "seats": 48,
+          "names": {
+            "de": [
+              "EFDD",
+              "Fraktion Europa der Freiheit und der direkten Demokratie"
+            ],
+            "en": [
+              "EFDD",
+              "Europe of Freedom and Direct Democracy Group"
+            ],
+            "es": [
+              "EFDD",
+              "Grupo Europa de la Libertad y de la Democracia Directa"
+            ],
+            "fr": [
+              "EFDD",
+              "Groupe Europe de la liberté et de la démocratie directe"
+            ]
+          }
+        },
+        {
+          "id": "NA",
+          "seats": 52,
+          "names": {
+            "de": [
+              "NI",
+              "Fraktionslos"
+            ],
+            "en": [
+              "NI",
+              "Non-attached Members"
+            ],
+            "es": [
+              "NI",
+              "No inscritos"
+            ],
+            "fr": [
+              "NI",
+              "Non-inscrits"
+            ]
+          }
+        }
+      ],
+      "countries": {
+        "AT": {
+          "GP1401": 5,
+          "GP1402": 5,
+          "GP1403": 0,
+          "GP1404": 1,
+          "GP1405": 0,
+          "GP1406": 3,
+          "GP1407": 0,
+          "NA": 4
+        },
+        "BE": {
+          "GP1401": 4,
+          "GP1402": 4,
+          "GP1403": 4,
+          "GP1404": 6,
+          "GP1405": 0,
+          "GP1406": 2,
+          "GP1407": 0,
+          "NA": 1
+        },
+        "BG": {
+          "GP1401": 7,
+          "GP1402": 4,
+          "GP1403": 2,
+          "GP1404": 4,
+          "GP1405": 0,
+          "GP1406": 0,
+          "GP1407": 0,
+          "NA": 0
+        },
+        "CY": {
+          "GP1401": 2,
+          "GP1402": 2,
+          "GP1403": 0,
+          "GP1404": 0,
+          "GP1405": 2,
+          "GP1406": 0,
+          "GP1407": 0,
+          "NA": 0
+        },
+        "CZ": {
+          "GP1401": 7,
+          "GP1402": 4,
+          "GP1403": 2,
+          "GP1404": 4,
+          "GP1405": 3,
+          "GP1406": 0,
+          "GP1407": 1,
+          "NA": 0
+        },
+        "DE": {
+          "GP1401": 34,
+          "GP1402": 27,
+          "GP1403": 8,
+          "GP1404": 4,
+          "GP1405": 8,
+          "GP1406": 13,
+          "GP1407": 0,
+          "NA": 2
+        },
+        "DK": {
+          "GP1401": 1,
+          "GP1402": 3,
+          "GP1403": 4,
+          "GP1404": 3,
+          "GP1405": 1,
+          "GP1406": 1,
+          "GP1407": 0,
+          "NA": 0
+        },
+        "EE": {
+          "GP1401": 1,
+          "GP1402": 1,
+          "GP1403": 0,
+          "GP1404": 3,
+          "GP1405": 0,
+          "GP1406": 1,
+          "GP1407": 0,
+          "NA": 0
+        },
+        "GR": {
+          "GP1401": 5,
+          "GP1402": 4,
+          "GP1403": 1,
+          "GP1404": 0,
+          "GP1405": 6,
+          "GP1406": 0,
+          "GP1407": 0,
+          "NA": 5
+        },
+        "ES": {
+          "GP1401": 17,
+          "GP1402": 14,
+          "GP1403": 0,
+          "GP1404": 8,
+          "GP1405": 11,
+          "GP1406": 4,
+          "GP1407": 0,
+          "NA": 0
+        },
+        "FI": {
+          "GP1401": 3,
+          "GP1402": 2,
+          "GP1403": 2,
+          "GP1404": 4,
+          "GP1405": 1,
+          "GP1406": 1,
+          "GP1407": 0,
+          "NA": 0
+        },
+        "FR": {
+          "GP1401": 20,
+          "GP1402": 13,
+          "GP1403": 0,
+          "GP1404": 7,
+          "GP1405": 4,
+          "GP1406": 6,
+          "GP1407": 1,
+          "NA": 23
+        },
+        "HR": {
+          "GP1401": 5,
+          "GP1402": 2,
+          "GP1403": 1,
+          "GP1404": 2,
+          "GP1405": 0,
+          "GP1406": 1,
+          "GP1407": 0,
+          "NA": 0
+        },
+        "HU": {
+          "GP1401": 12,
+          "GP1402": 4,
+          "GP1403": 0,
+          "GP1404": 0,
+          "GP1405": 0,
+          "GP1406": 2,
+          "GP1407": 0,
+          "NA": 3
+        },
+        "IE": {
+          "GP1401": 4,
+          "GP1402": 1,
+          "GP1403": 1,
+          "GP1404": 1,
+          "GP1405": 4,
+          "GP1406": 0,
+          "GP1407": 0,
+          "NA": 0
+        },
+        "IT": {
+          "GP1401": 17,
+          "GP1402": 31,
+          "GP1403": 0,
+          "GP1404": 0,
+          "GP1405": 3,
+          "GP1406": 0,
+          "GP1407": 17,
+          "NA": 5
+        },
+        "LT": {
+          "GP1401": 2,
+          "GP1402": 2,
+          "GP1403": 1,
+          "GP1404": 3,
+          "GP1405": 0,
+          "GP1406": 1,
+          "GP1407": 2,
+          "NA": 0
+        },
+        "LU": {
+          "GP1401": 3,
+          "GP1402": 1,
+          "GP1403": 0,
+          "GP1404": 1,
+          "GP1405": 0,
+          "GP1406": 1,
+          "GP1407": 0,
+          "NA": 0
+        },
+        "LV": {
+          "GP1401": 4,
+          "GP1402": 1,
+          "GP1403": 1,
+          "GP1404": 0,
+          "GP1405": 0,
+          "GP1406": 1,
+          "GP1407": 1,
+          "NA": 0
+        },
+        "MT": {
+          "GP1401": 3,
+          "GP1402": 3,
+          "GP1403": 0,
+          "GP1404": 0,
+          "GP1405": 0,
+          "GP1406": 0,
+          "GP1407": 0,
+          "NA": 0
+        },
+        "NL": {
+          "GP1401": 5,
+          "GP1402": 3,
+          "GP1403": 2,
+          "GP1404": 7,
+          "GP1405": 3,
+          "GP1406": 2,
+          "GP1407": 0,
+          "NA": 4
+        },
+        "PL": {
+          "GP1401": 23,
+          "GP1402": 5,
+          "GP1403": 19,
+          "GP1404": 0,
+          "GP1405": 0,
+          "GP1406": 0,
+          "GP1407": 0,
+          "NA": 4
+        },
+        "PT": {
+          "GP1401": 7,
+          "GP1402": 8,
+          "GP1403": 0,
+          "GP1404": 2,
+          "GP1405": 4,
+          "GP1406": 0,
+          "GP1407": 0,
+          "NA": 0
+        },
+        "RO": {
+          "GP1401": 15,
+          "GP1402": 16,
+          "GP1403": 0,
+          "GP1404": 1,
+          "GP1405": 0,
+          "GP1406": 0,
+          "GP1407": 0,
+          "NA": 0
+        },
+        "SE": {
+          "GP1401": 4,
+          "GP1402": 6,
+          "GP1403": 0,
+          "GP1404": 3,
+          "GP1405": 1,
+          "GP1406": 4,
+          "GP1407": 2,
+          "NA": 0
+        },
+        "SI": {
+          "GP1401": 5,
+          "GP1402": 1,
+          "GP1403": 0,
+          "GP1404": 1,
+          "GP1405": 0,
+          "GP1406": 1,
+          "GP1407": 0,
+          "NA": 0
+        },
+        "SK": {
+          "GP1401": 6,
+          "GP1402": 4,
+          "GP1403": 2,
+          "GP1404": 1,
+          "GP1405": 0,
+          "GP1406": 0,
+          "GP1407": 0,
+          "NA": 0
+        },
+        "GB": {
+          "GP1401": 0,
+          "GP1402": 20,
+          "GP1403": 20,
+          "GP1404": 1,
+          "GP1405": 1,
+          "GP1406": 6,
+          "GP1407": 24,
+          "NA": 1
+        }
+      }
+    },
+    {
+      "term": "2009-2014",
+      "total": 736,
+      "groups": [
+        {
+          "id": "GP1201",
+          "seats": 265,
+          "names": {
+            "de": [
+              "EVP",
+              "Fraktion der Europäischen Volkspartei (Christdemokraten)"
+            ],
+            "en": [
+              "EPP",
+              "Group of the European People's Party (Christian Democrats)"
+            ],
+            "es": [
+              "PPE",
+              "Grupo del Partido Popular Europeo (Demócrata-Cristianos)"
+            ],
+            "fr": [
+              "PPE",
+              "Groupe du Parti Populaire Européen (Démocrates-Chrétiens)"
+            ]
+          }
+        },
+        {
+          "id": "GP1202",
+          "seats": 184,
+          "names": {
+            "de": [
+              "S&D",
+              "Fraktion der Progressiven Allianz der Sozialisten & Demokraten im Europäischen Parlament"
+            ],
+            "en": [
+              "S&D",
+              "Group of the Progressive Alliance of Socialists and Democrats in the European Parliament"
+            ],
+            "es": [
+              "S&D",
+              "Grupo de la Alianza Progresista de Socialistas y Demócratas en el Parlamento Europeo"
+            ],
+            "fr": [
+              "S&D",
+              "Groupe de l'Alliance Progressiste des Socialistes et Démocrates au Parlement européen"
+            ]
+          }
+        },
+        {
+          "id": "GP1203",
+          "seats": 84,
+          "names": {
+            "de": [
+              "ALDE",
+              "Fraktion der Allianz der Liberalen und Demokraten für Europa"
+            ],
+            "en": [
+              "ALDE",
+              "Group of the Alliance of Liberals and Democrats for Europe"
+            ],
+            "es": [
+              "ADLE",
+              "Grupo de la Alianza de los Demócratas y Liberales por Europa"
+            ],
+            "fr": [
+              "ADLE",
+              "Groupe Alliance des démocrates et des libéraux pour l'Europe"
+            ]
+          }
+        },
+        {
+          "id": "GP1204",
+          "seats": 55,
+          "names": {
+            "de": [
+              "Grünen/EFA",
+              "Fraktion der Grünen / Freie Europäische Allianz"
+            ],
+            "en": [
+              "Greens/EFA",
+              "Group of the Greens/European Free Alliance"
+            ],
+            "es": [
+              "Verdes/ALE",
+              "Grupo de los Verdes/Alianza Libre Europea"
+            ],
+            "fr": [
+              "Verts/ALE",
+              "Groupe des Verts/Alliance libre européenne"
+            ]
+          }
+        },
+        {
+          "id": "GP1205",
+          "seats": 54,
+          "names": {
+            "de": [
+              "EKR",
+              "Fraktion Europäische Konservative und Reformisten"
+            ],
+            "en": [
+              "ECR",
+              "European Conservatives and Reformists Group"
+            ],
+            "es": [
+              "CRE",
+              "Grupo de los Conservadores y Reformistas Europeos"
+            ],
+            "fr": [
+              "ECR",
+              "Groupe des Conservateurs et Réformistes européens"
+            ]
+          }
+        },
+        {
+          "id": "GP1206",
+          "seats": 35,
+          "names": {
+            "de": [
+              "GUE/NGL",
+              "Konföderale Fraktion der Vereinigten Europäischen Linken/Nordische Grüne Linke"
+            ],
+            "en": [
+              "GUE/NGL",
+              "Confederal Group of the European United Left - Nordic Green Left"
+            ],
+            "es": [
+              "GUE/NGL",
+              "Grupo Confederal de la Izquierda Unitaria Europea/Izquierda Verde Nórdica"
+            ],
+            "fr": [
+              "GUE/NGL",
+              "Groupe confédéral de la Gauche unitaire européenne/Gauche verte nordique"
+            ]
+          }
+        },
+        {
+          "id": "GP1207",
+          "seats": 32,
+          "names": {
+            "de": [
+              "EFD",
+              "Fraktion „Europa der Freiheit und der Demokratie“"
+            ],
+            "en": [
+              "EFD",
+              "Europe of freedom and democracy Group"
+            ],
+            "es": [
+              "EFD",
+              "Europa de la Libertad y de la Democracia"
+            ],
+            "fr": [
+              "EFD",
+              "Groupe Europe libertés démocratie"
+            ]
+          }
+        },
+        {
+          "id": "NA",
+          "seats": 27,
+          "names": {
+            "de": [
+              "NI",
+              "Fraktionslos"
+            ],
+            "en": [
+              "NI",
+              "Non-attached Members"
+            ],
+            "es": [
+              "NI",
+              "No inscritos"
+            ],
+            "fr": [
+              "NI",
+              "Non-inscrits"
+            ]
+          }
+        }
+      ],
+      "countries": {
+        "AT": {
+          "GP1201": 6,
+          "GP1202": 4,
+          "GP1203": 0,
+          "GP1204": 2,
+          "GP1205": 0,
+          "GP1206": 0,
+          "GP1207": 0,
+          "NA": 5
+        },
+        "BE": {
+          "GP1201": 5,
+          "GP1202": 5,
+          "GP1203": 5,
+          "GP1204": 4,
+          "GP1205": 1,
+          "GP1206": 0,
+          "GP1207": 0,
+          "NA": 2
+        },
+        "BG": {
+          "GP1201": 6,
+          "GP1202": 4,
+          "GP1203": 5,
+          "GP1204": 0,
+          "GP1205": 0,
+          "GP1206": 0,
+          "GP1207": 0,
+          "NA": 2
+        },
+        "CY": {
+          "GP1201": 2,
+          "GP1202": 2,
+          "GP1203": 0,
+          "GP1204": 0,
+          "GP1205": 0,
+          "GP1206": 2,
+          "GP1207": 0,
+          "NA": 0
+        },
+        "CZ": {
+          "GP1201": 2,
+          "GP1202": 7,
+          "GP1203": 0,
+          "GP1204": 0,
+          "GP1205": 9,
+          "GP1206": 4,
+          "GP1207": 0,
+          "NA": 0
+        },
+        "DE": {
+          "GP1201": 42,
+          "GP1202": 23,
+          "GP1203": 12,
+          "GP1204": 14,
+          "GP1205": 0,
+          "GP1206": 8,
+          "GP1207": 0,
+          "NA": 0
+        },
+        "DK": {
+          "GP1201": 1,
+          "GP1202": 4,
+          "GP1203": 3,
+          "GP1204": 2,
+          "GP1205": 0,
+          "GP1206": 1,
+          "GP1207": 2,
+          "NA": 0
+        },
+        "EE": {
+          "GP1201": 1,
+          "GP1202": 1,
+          "GP1203": 3,
+          "GP1204": 1,
+          "GP1205": 0,
+          "GP1206": 0,
+          "GP1207": 0,
+          "NA": 0
+        },
+        "GR": {
+          "GP1201": 8,
+          "GP1202": 8,
+          "GP1203": 0,
+          "GP1204": 1,
+          "GP1205": 0,
+          "GP1206": 3,
+          "GP1207": 2,
+          "NA": 0
+        },
+        "ES": {
+          "GP1201": 23,
+          "GP1202": 21,
+          "GP1203": 2,
+          "GP1204": 2,
+          "GP1205": 0,
+          "GP1206": 1,
+          "GP1207": 0,
+          "NA": 1
+        },
+        "FI": {
+          "GP1201": 4,
+          "GP1202": 2,
+          "GP1203": 4,
+          "GP1204": 2,
+          "GP1205": 0,
+          "GP1206": 0,
+          "GP1207": 1,
+          "NA": 0
+        },
+        "FR": {
+          "GP1201": 29,
+          "GP1202": 14,
+          "GP1203": 6,
+          "GP1204": 14,
+          "GP1205": 0,
+          "GP1206": 5,
+          "GP1207": 1,
+          "NA": 3
+        },
+        "HU": {
+          "GP1201": 14,
+          "GP1202": 4,
+          "GP1203": 0,
+          "GP1204": 0,
+          "GP1205": 1,
+          "GP1206": 0,
+          "GP1207": 0,
+          "NA": 3
+        },
+        "IE": {
+          "GP1201": 4,
+          "GP1202": 3,
+          "GP1203": 4,
+          "GP1204": 0,
+          "GP1205": 0,
+          "GP1206": 1,
+          "GP1207": 0,
+          "NA": 0
+        },
+        "IT": {
+          "GP1201": 35,
+          "GP1202": 21,
+          "GP1203": 7,
+          "GP1204": 0,
+          "GP1205": 0,
+          "GP1206": 0,
+          "GP1207": 9,
+          "NA": 0
+        },
+        "LT": {
+          "GP1201": 4,
+          "GP1202": 3,
+          "GP1203": 2,
+          "GP1204": 0,
+          "GP1205": 1,
+          "GP1206": 0,
+          "GP1207": 2,
+          "NA": 0
+        },
+        "LU": {
+          "GP1201": 3,
+          "GP1202": 1,
+          "GP1203": 1,
+          "GP1204": 1,
+          "GP1205": 0,
+          "GP1206": 0,
+          "GP1207": 0,
+          "NA": 0
+        },
+        "LV": {
+          "GP1201": 3,
+          "GP1202": 1,
+          "GP1203": 1,
+          "GP1204": 1,
+          "GP1205": 1,
+          "GP1206": 1,
+          "GP1207": 0,
+          "NA": 0
+        },
+        "MT": {
+          "GP1201": 2,
+          "GP1202": 3,
+          "GP1203": 0,
+          "GP1204": 0,
+          "GP1205": 0,
+          "GP1206": 0,
+          "GP1207": 0,
+          "NA": 0
+        },
+        "NL": {
+          "GP1201": 5,
+          "GP1202": 3,
+          "GP1203": 6,
+          "GP1204": 3,
+          "GP1205": 1,
+          "GP1206": 2,
+          "GP1207": 1,
+          "NA": 4
+        },
+        "PL": {
+          "GP1201": 28,
+          "GP1202": 7,
+          "GP1203": 0,
+          "GP1204": 0,
+          "GP1205": 15,
+          "GP1206": 0,
+          "GP1207": 0,
+          "NA": 0
+        },
+        "PT": {
+          "GP1201": 10,
+          "GP1202": 7,
+          "GP1203": 0,
+          "GP1204": 0,
+          "GP1205": 0,
+          "GP1206": 5,
+          "GP1207": 0,
+          "NA": 0
+        },
+        "RO": {
+          "GP1201": 14,
+          "GP1202": 11,
+          "GP1203": 5,
+          "GP1204": 0,
+          "GP1205": 0,
+          "GP1206": 0,
+          "GP1207": 0,
+          "NA": 3
+        },
+        "SE": {
+          "GP1201": 5,
+          "GP1202": 5,
+          "GP1203": 4,
+          "GP1204": 3,
+          "GP1205": 0,
+          "GP1206": 1,
+          "GP1207": 0,
+          "NA": 0
+        },
+        "SI": {
+          "GP1201": 3,
+          "GP1202": 2,
+          "GP1203": 2,
+          "GP1204": 0,
+          "GP1205": 0,
+          "GP1206": 0,
+          "GP1207": 0,
+          "NA": 0
+        },
+        "SK": {
+          "GP1201": 6,
+          "GP1202": 5,
+          "GP1203": 1,
+          "GP1204": 0,
+          "GP1205": 0,
+          "GP1206": 0,
+          "GP1207": 1,
+          "NA": 0
+        },
+        "GB": {
+          "GP1201": 0,
+          "GP1202": 13,
+          "GP1203": 11,
+          "GP1204": 5,
+          "GP1205": 25,
+          "GP1206": 1,
+          "GP1207": 13,
+          "NA": 4
+        }
+      }
+    },
+    {
+      "term": "2004-2009",
+      "total": 732,
+      "groups": [
+        {
+          "id": "GP1001",
+          "seats": 268,
+          "names": {
+            "de": [
+              "EVP-ED",
+              "Fraktion der Europäischen Volkspartei (Christdemokraten) und europäischer Demokraten"
+            ],
+            "en": [
+              "EPP-ED",
+              "Group of the European People's Party (Christian Democrats) and European Democrats"
+            ],
+            "es": [
+              "PPE-DE",
+              "Grupo del Partido Popular Europeo (Demócrata-Cristianos) y de los Demócratas Europeos"
+            ],
+            "fr": [
+              "PPE-DE",
+              "Groupe du Parti populaire européen (Démocrates-chrétiens) et des Démocrates européens"
+            ]
+          }
+        },
+        {
+          "id": "GP1002",
+          "seats": 200,
+          "names": {
+            "de": [
+              "PSE",
+              "Sozialdemokratische Fraktion im Europäischen Parlament"
+            ],
+            "en": [
+              "PSE",
+              "Socialist Group in the European Parliament"
+            ],
+            "es": [
+              "PSE",
+              "Grupo Socialista en el Parlamento Europeo"
+            ],
+            "fr": [
+              "PSE",
+              "Groupe socialiste au Parlement européen"
+            ]
+          }
+        },
+        {
+          "id": "GP1003",
+          "seats": 88,
+          "names": {
+            "de": [
+              "ALDE",
+              "Fraktion der Allianz der Liberalen und Demokraten für Europa"
+            ],
+            "en": [
+              "ALDE",
+              "Group of the Alliance of Liberals and Democrats for Europe"
+            ],
+            "es": [
+              "ALDE",
+              "Grupo de la Alianza de los Demócratas y Liberales por Europa"
+            ],
+            "fr": [
+              "ALDE",
+              "Groupe Alliance des démocrates et des libéraux pour l'Europe"
+            ]
+          }
+        },
+        {
+          "id": "GP1004",
+          "seats": 42,
+          "names": {
+            "de": [
+              "Verts/ALE",
+              "Fraktion der Grünen / Freie Europäische Allianz"
+            ],
+            "en": [
+              "Verts/ALE",
+              "Group of the Greens/European Free Alliance"
+            ],
+            "es": [
+              "Verts/ALE",
+              "Grupo de los Verdes/Alianza Libre Europea"
+            ],
+            "fr": [
+              "Verts/ALE",
+              "Groupe des Verts/Alliance libre européenne"
+            ]
+          }
+        },
+        {
+          "id": "GP1005",
+          "seats": 41,
+          "names": {
+            "de": [
+              "GUE/NGL",
+              "Konföderale Fraktion der Vereinigten Europäischen Linken/Nordische Grüne Linke"
+            ],
+            "en": [
+              "GUE/NGL",
+              "Confederal Group of the European United Left - Nordic Green Left"
+            ],
+            "es": [
+              "GUE/NGL",
+              "Grupo Confederal de la Izquierda Unitaria Europea/Izquierda Verde Nórdica"
+            ],
+            "fr": [
+              "GUE/NGL",
+              "Groupe confédéral de la Gauche unitaire européenne/Gauche verte nordique"
+            ]
+          }
+        },
+        {
+          "id": "GP1006",
+          "seats": 27,
+          "names": {
+            "de": [
+              "UEN",
+              "Fraktion Union für das Europa der Nationen"
+            ],
+            "en": [
+              "UEN",
+              "Union for Europe of the Nations Group"
+            ],
+            "es": [
+              "UEN",
+              "Grupo Unión por la Europa de las Naciones"
+            ],
+            "fr": [
+              "UEN",
+              "Groupe Union pour l'Europe des Nations"
+            ]
+          }
+        },
+        {
+          "id": "GP1007",
+          "seats": 37,
+          "names": {
+            "de": [
+              "IND/DEM",
+              "Fraktion Unabhängigkeit/Demokratie"
+            ],
+            "en": [
+              "IND/DEM",
+              "Independence/Democracy Group"
+            ],
+            "es": [
+              "IND/DEM",
+              "Grupo Independencia/Democracia"
+            ],
+            "fr": [
+              "IND/DEM",
+              "Groupe Indépendance/Démocratie"
+            ]
+          }
+        },
+        {
+          "id": "NA",
+          "seats": 29,
+          "names": {
+            "de": [
+              "NI",
+              "Fraktionslos"
+            ],
+            "en": [
+              "NI",
+              "Non-attached Members"
+            ],
+            "es": [
+              "NI",
+              "No inscritos"
+            ],
+            "fr": [
+              "NI",
+              "Non-inscrits"
+            ]
+          }
+        }
+      ],
+      "countries": {
+        "AT": {
+          "GP1001": 6,
+          "GP1002": 7,
+          "GP1003": 0,
+          "GP1004": 2,
+          "GP1005": 0,
+          "GP1006": 0,
+          "GP1007": 0,
+          "NA": 3
+        },
+        "BE": {
+          "GP1001": 6,
+          "GP1002": 7,
+          "GP1003": 6,
+          "GP1004": 2,
+          "GP1005": 0,
+          "GP1006": 0,
+          "GP1007": 0,
+          "NA": 3
+        },
+        "CY": {
+          "GP1001": 3,
+          "GP1002": 0,
+          "GP1003": 1,
+          "GP1004": 0,
+          "GP1005": 2,
+          "GP1006": 0,
+          "GP1007": 0,
+          "NA": 0
+        },
+        "CZ": {
+          "GP1001": 14,
+          "GP1002": 2,
+          "GP1003": 0,
+          "GP1004": 0,
+          "GP1005": 6,
+          "GP1006": 0,
+          "GP1007": 1,
+          "NA": 1
+        },
+        "DE": {
+          "GP1001": 49,
+          "GP1002": 23,
+          "GP1003": 7,
+          "GP1004": 13,
+          "GP1005": 7,
+          "GP1006": 0,
+          "GP1007": 0,
+          "NA": 0
+        },
+        "DK": {
+          "GP1001": 1,
+          "GP1002": 5,
+          "GP1003": 4,
+          "GP1004": 1,
+          "GP1005": 1,
+          "GP1006": 1,
+          "GP1007": 1,
+          "NA": 0
+        },
+        "EE": {
+          "GP1001": 1,
+          "GP1002": 3,
+          "GP1003": 2,
+          "GP1004": 0,
+          "GP1005": 0,
+          "GP1006": 0,
+          "GP1007": 0,
+          "NA": 0
+        },
+        "GR": {
+          "GP1001": 11,
+          "GP1002": 8,
+          "GP1003": 0,
+          "GP1004": 0,
+          "GP1005": 4,
+          "GP1006": 0,
+          "GP1007": 1,
+          "NA": 0
+        },
+        "ES": {
+          "GP1001": 24,
+          "GP1002": 24,
+          "GP1003": 2,
+          "GP1004": 3,
+          "GP1005": 1,
+          "GP1006": 0,
+          "GP1007": 0,
+          "NA": 0
+        },
+        "FI": {
+          "GP1001": 4,
+          "GP1002": 3,
+          "GP1003": 5,
+          "GP1004": 1,
+          "GP1005": 1,
+          "GP1006": 0,
+          "GP1007": 0,
+          "NA": 0
+        },
+        "FR": {
+          "GP1001": 17,
+          "GP1002": 31,
+          "GP1003": 11,
+          "GP1004": 6,
+          "GP1005": 3,
+          "GP1006": 0,
+          "GP1007": 3,
+          "NA": 7
+        },
+        "HU": {
+          "GP1001": 13,
+          "GP1002": 9,
+          "GP1003": 2,
+          "GP1004": 0,
+          "GP1005": 0,
+          "GP1006": 0,
+          "GP1007": 0,
+          "NA": 0
+        },
+        "IE": {
+          "GP1001": 5,
+          "GP1002": 1,
+          "GP1003": 1,
+          "GP1004": 0,
+          "GP1005": 1,
+          "GP1006": 4,
+          "GP1007": 1,
+          "NA": 0
+        },
+        "IT": {
+          "GP1001": 24,
+          "GP1002": 16,
+          "GP1003": 12,
+          "GP1004": 2,
+          "GP1005": 7,
+          "GP1006": 9,
+          "GP1007": 4,
+          "NA": 4
+        },
+        "LT": {
+          "GP1001": 2,
+          "GP1002": 2,
+          "GP1003": 7,
+          "GP1004": 0,
+          "GP1005": 0,
+          "GP1006": 2,
+          "GP1007": 0,
+          "NA": 0
+        },
+        "LU": {
+          "GP1001": 3,
+          "GP1002": 1,
+          "GP1003": 1,
+          "GP1004": 1,
+          "GP1005": 0,
+          "GP1006": 0,
+          "GP1007": 0,
+          "NA": 0
+        },
+        "LV": {
+          "GP1001": 3,
+          "GP1002": 0,
+          "GP1003": 1,
+          "GP1004": 1,
+          "GP1005": 0,
+          "GP1006": 4,
+          "GP1007": 0,
+          "NA": 0
+        },
+        "MT": {
+          "GP1001": 2,
+          "GP1002": 3,
+          "GP1003": 0,
+          "GP1004": 0,
+          "GP1005": 0,
+          "GP1006": 0,
+          "GP1007": 0,
+          "NA": 0
+        },
+        "NL": {
+          "GP1001": 7,
+          "GP1002": 7,
+          "GP1003": 5,
+          "GP1004": 4,
+          "GP1005": 2,
+          "GP1006": 0,
+          "GP1007": 2,
+          "NA": 0
+        },
+        "PL": {
+          "GP1001": 19,
+          "GP1002": 8,
+          "GP1003": 4,
+          "GP1004": 0,
+          "GP1005": 0,
+          "GP1006": 7,
+          "GP1007": 10,
+          "NA": 6
+        },
+        "PT": {
+          "GP1001": 9,
+          "GP1002": 12,
+          "GP1003": 0,
+          "GP1004": 0,
+          "GP1005": 3,
+          "GP1006": 0,
+          "GP1007": 0,
+          "NA": 0
+        },
+        "SE": {
+          "GP1001": 5,
+          "GP1002": 5,
+          "GP1003": 3,
+          "GP1004": 1,
+          "GP1005": 2,
+          "GP1006": 0,
+          "GP1007": 3,
+          "NA": 0
+        },
+        "SI": {
+          "GP1001": 4,
+          "GP1002": 1,
+          "GP1003": 2,
+          "GP1004": 0,
+          "GP1005": 0,
+          "GP1006": 0,
+          "GP1007": 0,
+          "NA": 0
+        },
+        "SK": {
+          "GP1001": 8,
+          "GP1002": 3,
+          "GP1003": 0,
+          "GP1004": 0,
+          "GP1005": 0,
+          "GP1006": 0,
+          "GP1007": 0,
+          "NA": 3
+        },
+        "GB": {
+          "GP1001": 28,
+          "GP1002": 19,
+          "GP1003": 12,
+          "GP1004": 5,
+          "GP1005": 1,
+          "GP1006": 0,
+          "GP1007": 11,
+          "NA": 2
+        }
+      }
+    },
+    {
+      "term": "1999-2004",
+      "total": 626,
+      "groups": [
+        {
+          "id": "GP0801",
+          "seats": 232,
+          "names": {
+            "de": [
+              "EVP-ED",
+              "Fraktion der Europäischen Volkspartei (Christdemokraten) und europäischer Demokraten"
+            ],
+            "en": [
+              "EPP-ED",
+              "Group of the European People's Party (Christian Democrats) and European Democrats"
+            ],
+            "es": [
+              "PPE-DE",
+              "Grupo del Partido Popular Europeo (Demócrata-Cristianos) y Demócratas Europeos"
+            ],
+            "fr": [
+              "PPE-DE",
+              "Groupe du Parti populaire européen (Démocrates-Chrétiens) et Démocrates européens"
+            ]
+          }
+        },
+        {
+          "id": "GP0802",
+          "seats": 180,
+          "names": {
+            "de": [
+              "PSE",
+              "Fraktion der Sozialdemokratischen Partei Europas"
+            ],
+            "en": [
+              "PSE",
+              "Group of the Party of European Socialists"
+            ],
+            "es": [
+              "PSE",
+              "Grupo Parlamentario del Partido Socialista Europeo"
+            ],
+            "fr": [
+              "PSE",
+              "Groupe parlementaire du Parti socialiste européen"
+            ]
+          }
+        },
+        {
+          "id": "GP0803",
+          "seats": 50,
+          "names": {
+            "de": [
+              "ELDR",
+              "Fraktion der Liberalen und Demokratischen Partei Europas"
+            ],
+            "en": [
+              "ELDR",
+              "Group of the European Liberal, Democrat and Reform Party"
+            ],
+            "es": [
+              "ELDR",
+              "Grupo del Partido Europeo de los Liberales, Demócratas y Reformistas"
+            ],
+            "fr": [
+              "ELDR",
+              "Groupe du Parti européen des libéraux, démocrates et réformateurs"
+            ]
+          }
+        },
+        {
+          "id": "GP0804",
+          "seats": 48,
+          "names": {
+            "de": [
+              "Verts/ALE",
+              "Fraktion der Grünen / Freie Europäische Allianz"
+            ],
+            "en": [
+              "Verts/ALE",
+              "Group of the Greens/European Free Alliance"
+            ],
+            "es": [
+              "Verts/ALE",
+              "Grupo de los Verdes/Alianza Libre Europea"
+            ],
+            "fr": [
+              "Verts/ALE",
+              "Groupe des Verts/Alliance libre européenne"
+            ]
+          }
+        },
+        {
+          "id": "GP0805",
+          "seats": 42,
+          "names": {
+            "de": [
+              "GUE/NGL",
+              "Konföderale Fraktion der Vereinigten Europäischen Linken/Nordische Grüne Linke"
+            ],
+            "en": [
+              "GUE/NGL",
+              "Confederal Group of the European United Left/Nordic Green Left"
+            ],
+            "es": [
+              "GUE/NGL",
+              "Grupo Confederal de la Izquierda Unitaria Europea/Izquierda Verde Nórdica"
+            ],
+            "fr": [
+              "GUE/NGL",
+              "Groupe confédéral de la Gauche unitaire européenne/Gauche verte nordique"
+            ]
+          }
+        },
+        {
+          "id": "GP0806",
+          "seats": 31,
+          "names": {
+            "de": [
+              "UEN",
+              "Fraktion Union für das Europa der Nationen"
+            ],
+            "en": [
+              "UEN",
+              "Union for Europe of the Nations Group"
+            ],
+            "es": [
+              "UEN",
+              "Grupo Unión por la Europa de las Naciones"
+            ],
+            "fr": [
+              "UEN",
+              "Groupe Union pour l'Europe des nations"
+            ]
+          }
+        },
+        {
+          "id": "GP0807",
+          "seats": 18,
+          "names": {
+            "de": [
+              "TDI",
+              "Technische Fraktion der unabhängigen Abgeordneten - gemischte Fraktion"
+            ],
+            "en": [
+              "TDI",
+              "Technical Group of Independent Members - mixed group"
+            ],
+            "es": [
+              "TDI",
+              "Grupo Técnico de Diputados Independientes - Grupo Mixto"
+            ],
+            "fr": [
+              "TDI",
+              "Groupe technique des députés indépendants - groupe mixte"
+            ]
+          }
+        },
+        {
+          "id": "GP0808",
+          "seats": 16,
+          "names": {
+            "de": [
+              "EDD",
+              "Fraktion für das Europa der Demokratien und der Unterschiede"
+            ],
+            "en": [
+              "EDD",
+              "Group for a Europe of Democracies and Diversities"
+            ],
+            "es": [
+              "EDD",
+              "Grupo por la Europa de las Democracias y las Diferencias"
+            ],
+            "fr": [
+              "EDD",
+              "Groupe pour l'Europe des démocraties et des différences"
+            ]
+          }
+        },
+        {
+          "id": "NA",
+          "seats": 9,
+          "names": {
+            "de": [
+              "NI",
+              "Fraktionslos"
+            ],
+            "en": [
+              "NI",
+              "Non-attached Members"
+            ],
+            "es": [
+              "NI",
+              "No inscritos"
+            ],
+            "fr": [
+              "NI",
+              "Non-inscrits"
+            ]
+          }
+        }
+      ],
+      "countries": {
+        "AT": {
+          "GP0801": 7,
+          "GP0802": 7,
+          "GP0803": 0,
+          "GP0804": 2,
+          "GP0805": 0,
+          "GP0806": 0,
+          "GP0807": 0,
+          "GP0808": 0,
+          "NA": 5
+        },
+        "BE": {
+          "GP0801": 6,
+          "GP0802": 5,
+          "GP0803": 5,
+          "GP0804": 7,
+          "GP0805": 0,
+          "GP0806": 0,
+          "GP0807": 2,
+          "GP0808": 0,
+          "NA": 0
+        },
+        "DE": {
+          "GP0801": 53,
+          "GP0802": 33,
+          "GP0803": 0,
+          "GP0804": 7,
+          "GP0805": 6,
+          "GP0806": 0,
+          "GP0807": 0,
+          "GP0808": 0,
+          "NA": 0
+        },
+        "DK": {
+          "GP0801": 1,
+          "GP0802": 3,
+          "GP0803": 6,
+          "GP0804": 0,
+          "GP0805": 1,
+          "GP0806": 1,
+          "GP0807": 0,
+          "GP0808": 4,
+          "NA": 0
+        },
+        "GR": {
+          "GP0801": 9,
+          "GP0802": 9,
+          "GP0803": 0,
+          "GP0804": 0,
+          "GP0805": 7,
+          "GP0806": 0,
+          "GP0807": 0,
+          "GP0808": 0,
+          "NA": 0
+        },
+        "ES": {
+          "GP0801": 28,
+          "GP0802": 24,
+          "GP0803": 3,
+          "GP0804": 4,
+          "GP0805": 4,
+          "GP0806": 0,
+          "GP0807": 0,
+          "GP0808": 0,
+          "NA": 1
+        },
+        "FI": {
+          "GP0801": 5,
+          "GP0802": 3,
+          "GP0803": 5,
+          "GP0804": 2,
+          "GP0805": 1,
+          "GP0806": 0,
+          "GP0807": 0,
+          "GP0808": 0,
+          "NA": 0
+        },
+        "FR": {
+          "GP0801": 20,
+          "GP0802": 22,
+          "GP0803": 0,
+          "GP0804": 9,
+          "GP0805": 11,
+          "GP0806": 13,
+          "GP0807": 5,
+          "GP0808": 6,
+          "NA": 1
+        },
+        "IE": {
+          "GP0801": 5,
+          "GP0802": 1,
+          "GP0803": 1,
+          "GP0804": 2,
+          "GP0805": 0,
+          "GP0806": 6,
+          "GP0807": 0,
+          "GP0808": 0,
+          "NA": 0
+        },
+        "IT": {
+          "GP0801": 34,
+          "GP0802": 17,
+          "GP0803": 7,
+          "GP0804": 2,
+          "GP0805": 6,
+          "GP0806": 9,
+          "GP0807": 11,
+          "GP0808": 0,
+          "NA": 1
+        },
+        "LU": {
+          "GP0801": 2,
+          "GP0802": 2,
+          "GP0803": 1,
+          "GP0804": 1,
+          "GP0805": 0,
+          "GP0806": 0,
+          "GP0807": 0,
+          "GP0808": 0,
+          "NA": 0
+        },
+        "NL": {
+          "GP0801": 9,
+          "GP0802": 6,
+          "GP0803": 8,
+          "GP0804": 4,
+          "GP0805": 1,
+          "GP0806": 0,
+          "GP0807": 0,
+          "GP0808": 3,
+          "NA": 0
+        },
+        "PT": {
+          "GP0801": 9,
+          "GP0802": 12,
+          "GP0803": 0,
+          "GP0804": 0,
+          "GP0805": 2,
+          "GP0806": 2,
+          "GP0807": 0,
+          "GP0808": 0,
+          "NA": 0
+        },
+        "SE": {
+          "GP0801": 7,
+          "GP0802": 6,
+          "GP0803": 4,
+          "GP0804": 2,
+          "GP0805": 3,
+          "GP0806": 0,
+          "GP0807": 0,
+          "GP0808": 0,
+          "NA": 0
+        },
+        "GB": {
+          "GP0801": 37,
+          "GP0802": 30,
+          "GP0803": 10,
+          "GP0804": 6,
+          "GP0805": 0,
+          "GP0806": 0,
+          "GP0807": 0,
+          "GP0808": 3,
+          "NA": 1
+        }
+      }
+    },
+    {
+      "term": "1994-1999",
+      "total": 567,
+      "groups": [
+        {
+          "id": "GP0601",
+          "seats": 198,
+          "names": {
+            "de": [
+              "PSE",
+              "Fraktion der Sozialdemokratischen Partei Europas"
+            ],
+            "en": [
+              "PSE",
+              "Group of the Party of European Socialists"
+            ],
+            "es": [
+              "PSE",
+              "Grupo Parlamentario del Partido Socialista Europeo"
+            ],
+            "fr": [
+              "PSE",
+              "Groupe parlementaire du Parti socialiste européen"
+            ]
+          }
+        },
+        {
+          "id": "GP0602",
+          "seats": 156,
+          "names": {
+            "de": [
+              "PPE",
+              "Fraktion der Europäischen Volkspartei (Christlich-demokratische Fraktion)"
+            ],
+            "en": [
+              "PPE",
+              "Group of the European People's Party (Christian-Democratic Group)"
+            ],
+            "es": [
+              "PPE",
+              "Grupo del Partido Popular Europeo (Grupo Demócrata Cristiano)"
+            ],
+            "fr": [
+              "PPE",
+              "Groupe du parti populaire européen (Groupe démocrate-chrétien)"
+            ]
+          }
+        },
+        {
+          "id": "GP0603",
+          "seats": 44,
+          "names": {
+            "de": [
+              "ELDR",
+              "Fraktion der Liberalen und Demokratischen Partei Europas"
+            ],
+            "en": [
+              "ELDR",
+              "Group of the European Liberal, Democrat and Reform Party"
+            ],
+            "es": [
+              "ELDR",
+              "Grupo del Partido Europeo de los Liberales, Demócratas y Reformistas"
+            ],
+            "fr": [
+              "ELDR",
+              "Groupe du Parti européen des libéraux, démocrates et réformateurs"
+            ]
+          }
+        },
+        {
+          "id": "GP0604",
+          "seats": 28,
+          "names": {
+            "de": [
+              "GUE",
+              "Konföderale Fraktion der Europäischen Unitaristischen Linken"
+            ],
+            "en": [
+              "GUE",
+              "Confederal Group of the European United Left"
+            ],
+            "es": [
+              "GUE",
+              "Grupo Confederal de la Izquierda Unitaria Europea"
+            ],
+            "fr": [
+              "GUE",
+              "Groupe confédéral de la Gauche unitaire européenne"
+            ]
+          }
+        },
+        {
+          "id": "GP0605",
+          "seats": 27,
+          "names": {
+            "de": [
+              "FE",
+              "Fraktion Forza Europa"
+            ],
+            "en": [
+              "FE",
+              "Forza Europa Group"
+            ],
+            "es": [
+              "FE",
+              "Grupo Forza Europa"
+            ],
+            "fr": [
+              "FE",
+              "Groupe Forza Europa"
+            ]
+          }
+        },
+        {
+          "id": "GP0606",
+          "seats": 26,
+          "names": {
+            "de": [
+              "RDE",
+              "Fraktion der Sammlungsbewegung der Europäischen Demokraten"
+            ],
+            "en": [
+              "RDE",
+              "Group of the European Democratic Alliance"
+            ],
+            "es": [
+              "RDE",
+              "Grupo de Alianza Democrática Europea"
+            ],
+            "fr": [
+              "RDE",
+              "Groupe du rassemblement des démocrates européens"
+            ]
+          }
+        },
+        {
+          "id": "GP0607",
+          "seats": 23,
+          "names": {
+            "de": [
+              "V",
+              "Fraktion DIE GRÜNEN im Europäischen Parlament"
+            ],
+            "en": [
+              "V",
+              "The Green Group in the European Parliament"
+            ],
+            "es": [
+              "V",
+              "Grupo de los Verdes en el Parlamento Europeo"
+            ],
+            "fr": [
+              "V",
+              "Groupe des Verts au Parlement européen"
+            ]
+          }
+        },
+        {
+          "id": "GP0608",
+          "seats": 19,
+          "names": {
+            "de": [
+              "ARE",
+              "Fraktion der Radikalen Europäischen Allianz"
+            ],
+            "en": [
+              "ARE",
+              "Group of the European Radical Alliance"
+            ],
+            "es": [
+              "ARE",
+              "Grupo de Coalición Radical Europea"
+            ],
+            "fr": [
+              "ARE",
+              "Groupe de l'Alliance radicale européenne"
+            ]
+          }
+        },
+        {
+          "id": "GP0609",
+          "seats": 19,
+          "names": {
+            "de": [
+              "EDN",
+              "Fraktion Europa der Nationen (Koordinierungsgruppe)"
+            ],
+            "en": [
+              "EDN",
+              "Europe of Nations Group (Coordination Group)"
+            ],
+            "es": [
+              "EDN",
+              "Grupo Europa de las Naciones (Grupo de Coordinación)"
+            ],
+            "fr": [
+              "EDN",
+              "Groupe Europe des Nations (Groupe de Coordination)"
+            ]
+          }
+        },
+        {
+          "id": "NA",
+          "seats": 27,
+          "names": {
+            "de": [
+              "NI",
+              "Fraktionslos"
+            ],
+            "en": [
+              "NI",
+              "Non-attached Members"
+            ],
+            "es": [
+              "NI",
+              "No inscritos"
+            ],
+            "fr": [
+              "NI",
+              "Non-inscrits"
+            ]
+          }
+        }
+      ],
+      "countries": {
+        "BE": {
+          "GP0601": 6,
+          "GP0602": 7,
+          "GP0603": 6,
+          "GP0604": 0,
+          "GP0605": 0,
+          "GP0606": 0,
+          "GP0607": 2,
+          "GP0608": 1,
+          "GP0609": 0,
+          "NA": 3
+        },
+        "DE": {
+          "GP0601": 40,
+          "GP0602": 47,
+          "GP0603": 0,
+          "GP0604": 0,
+          "GP0605": 0,
+          "GP0606": 0,
+          "GP0607": 12,
+          "GP0608": 0,
+          "GP0609": 0,
+          "NA": 0
+        },
+        "DK": {
+          "GP0601": 3,
+          "GP0602": 3,
+          "GP0603": 5,
+          "GP0604": 0,
+          "GP0605": 0,
+          "GP0606": 0,
+          "GP0607": 1,
+          "GP0608": 0,
+          "GP0609": 4,
+          "NA": 0
+        },
+        "GR": {
+          "GP0601": 10,
+          "GP0602": 9,
+          "GP0603": 0,
+          "GP0604": 4,
+          "GP0605": 0,
+          "GP0606": 2,
+          "GP0607": 0,
+          "GP0608": 0,
+          "GP0609": 0,
+          "NA": 0
+        },
+        "ES": {
+          "GP0601": 22,
+          "GP0602": 30,
+          "GP0603": 2,
+          "GP0604": 9,
+          "GP0605": 0,
+          "GP0606": 0,
+          "GP0607": 0,
+          "GP0608": 1,
+          "GP0609": 0,
+          "NA": 0
+        },
+        "FR": {
+          "GP0601": 15,
+          "GP0602": 13,
+          "GP0603": 1,
+          "GP0604": 7,
+          "GP0605": 0,
+          "GP0606": 14,
+          "GP0607": 0,
+          "GP0608": 13,
+          "GP0609": 13,
+          "NA": 11
+        },
+        "IE": {
+          "GP0601": 1,
+          "GP0602": 4,
+          "GP0603": 1,
+          "GP0604": 0,
+          "GP0605": 0,
+          "GP0606": 7,
+          "GP0607": 2,
+          "GP0608": 0,
+          "GP0609": 0,
+          "NA": 0
+        },
+        "IT": {
+          "GP0601": 18,
+          "GP0602": 12,
+          "GP0603": 7,
+          "GP0604": 5,
+          "GP0605": 27,
+          "GP0606": 0,
+          "GP0607": 4,
+          "GP0608": 2,
+          "GP0609": 0,
+          "NA": 12
+        },
+        "LU": {
+          "GP0601": 2,
+          "GP0602": 2,
+          "GP0603": 1,
+          "GP0604": 0,
+          "GP0605": 0,
+          "GP0606": 0,
+          "GP0607": 1,
+          "GP0608": 0,
+          "GP0609": 0,
+          "NA": 0
+        },
+        "NL": {
+          "GP0601": 8,
+          "GP0602": 10,
+          "GP0603": 10,
+          "GP0604": 0,
+          "GP0605": 0,
+          "GP0606": 0,
+          "GP0607": 1,
+          "GP0608": 0,
+          "GP0609": 2,
+          "NA": 0
+        },
+        "PT": {
+          "GP0601": 10,
+          "GP0602": 0,
+          "GP0603": 9,
+          "GP0604": 3,
+          "GP0605": 0,
+          "GP0606": 3,
+          "GP0607": 0,
+          "GP0608": 0,
+          "GP0609": 0,
+          "NA": 0
+        },
+        "GB": {
+          "GP0601": 63,
+          "GP0602": 19,
+          "GP0603": 2,
+          "GP0604": 0,
+          "GP0605": 0,
+          "GP0606": 0,
+          "GP0607": 0,
+          "GP0608": 2,
+          "GP0609": 0,
+          "NA": 1
+        }
+      }
+    },
+    {
+      "term": "1989-1994",
+      "total": 518,
+      "groups": [
+        {
+          "id": "GP0401",
+          "seats": 180,
+          "names": {
+            "de": [
+              "S",
+              "Sozialistische Fraktion"
+            ],
+            "en": [
+              "S",
+              "Socialist Group"
+            ],
+            "es": [
+              "S",
+              "Grupo Socialista"
+            ],
+            "fr": [
+              "S",
+              "Groupe socialiste"
+            ]
+          }
+        },
+        {
+          "id": "GP0402",
+          "seats": 121,
+          "names": {
+            "de": [
+              "PPE",
+              "Fraktion der Europäischen Volkspartei (Christlich-demokratische Fraktion)"
+            ],
+            "en": [
+              "PPE",
+              "Group of the European People's Party (Christian-Democratic Group)"
+            ],
+            "es": [
+              "PPE",
+              "Grupo del Partido Popular Europeo (Grupo Demócrata Cristiano)"
+            ],
+            "fr": [
+              "PPE",
+              "Groupe du parti populaire européen (Groupe démocrate-chrétien)"
+            ]
+          }
+        },
+        {
+          "id": "GP0403",
+          "seats": 49,
+          "names": {
+            "de": [
+              "LDR",
+              "Liberale und Demokratische Fraktion"
+            ],
+            "en": [
+              "LDR",
+              "Liberal and Democratic Reformist Group"
+            ],
+            "es": [
+              "LDR",
+              "Grupo Liberal, Democrático y Reformista"
+            ],
+            "fr": [
+              "LDR",
+              "Groupe libéral, démocratique et réformateur"
+            ]
+          }
+        },
+        {
+          "id": "GP0404",
+          "seats": 34,
+          "names": {
+            "de": [
+              "ED",
+              "Fraktion der Europäischen Demokraten"
+            ],
+            "en": [
+              "ED",
+              "European Democratic Group"
+            ],
+            "es": [
+              "ED",
+              "Grupo Demócrata Europeo"
+            ],
+            "fr": [
+              "ED",
+              "Groupe des démocrates européens"
+            ]
+          }
+        },
+        {
+          "id": "GP0405",
+          "seats": 30,
+          "names": {
+            "de": [
+              "V",
+              "Fraktion DIE GRÜNEN im Europäischen Parlament"
+            ],
+            "en": [
+              "V",
+              "The Green Group in the European Parliament"
+            ],
+            "es": [
+              "V",
+              "Grupo de los Verdes en el Parlamento Europeo"
+            ],
+            "fr": [
+              "V",
+              "Groupe des Verts au Parlement européen"
+            ]
+          }
+        },
+        {
+          "id": "GP0406",
+          "seats": 28,
+          "names": {
+            "de": [
+              "GUE",
+              "Fraktion der Vereinigten Europäischen Linken"
+            ],
+            "en": [
+              "GUE",
+              "Group for the European United Left"
+            ],
+            "es": [
+              "GUE",
+              "Grupo por la Izquierda Unitaria Europea"
+            ],
+            "fr": [
+              "GUE",
+              "Groupe pour la Gauche Unitaire Européenne"
+            ]
+          }
+        },
+        {
+          "id": "GP0407",
+          "seats": 20,
+          "names": {
+            "de": [
+              "RDE",
+              "Fraktion der Sammlungsbewegung der Europäischen Demokraten"
+            ],
+            "en": [
+              "RDE",
+              "Group of the European Democratic Alliance"
+            ],
+            "es": [
+              "RDE",
+              "Grupo de Alianza Democrática Europea"
+            ],
+            "fr": [
+              "RDE",
+              "Groupe du rassemblement des démocrates européens"
+            ]
+          }
+        },
+        {
+          "id": "GP0408",
+          "seats": 17,
+          "names": {
+            "de": [
+              "DR",
+              "Technische Fraktion der Europäischen Rechten"
+            ],
+            "en": [
+              "DR",
+              "Technical Group of the European Right"
+            ],
+            "es": [
+              "DR",
+              "Grupo Técnico de Derechas Europeas"
+            ],
+            "fr": [
+              "DR",
+              "Groupe technique des droites européennes"
+            ]
+          }
+        },
+        {
+          "id": "GP0409",
+          "seats": 14,
+          "names": {
+            "de": [
+              "CG",
+              "Koalition der Linken"
+            ],
+            "en": [
+              "CG",
+              "Left Unity"
+            ],
+            "es": [
+              "CG",
+              "Coalición de Izquierda"
+            ],
+            "fr": [
+              "CG",
+              "Coalition des Gauches"
+            ]
+          }
+        },
+        {
+          "id": "GP0410",
+          "seats": 13,
+          "names": {
+            "de": [
+              "ARC",
+              "Regenbogen-Fraktion im Europäischen Parlament"
+            ],
+            "en": [
+              "ARC",
+              "Rainbow Group in the European Parliament"
+            ],
+            "es": [
+              "ARC",
+              "Grupo Arco Iris del Parlamento Europeo"
+            ],
+            "fr": [
+              "ARC",
+              "Groupe Arc-en-Ciel au Parlement Européen"
+            ]
+          }
+        },
+        {
+          "id": "NA",
+          "seats": 12,
+          "names": {
+            "de": [
+              "NI",
+              "Fraktionslos"
+            ],
+            "en": [
+              "NI",
+              "Non-attached Members"
+            ],
+            "es": [
+              "NI",
+              "No inscritos"
+            ],
+            "fr": [
+              "NI",
+              "Non-inscrits"
+            ]
+          }
+        }
+      ],
+      "countries": {
+        "BE": {
+          "GP0401": 8,
+          "GP0402": 7,
+          "GP0403": 4,
+          "GP0404": 0,
+          "GP0405": 3,
+          "GP0406": 0,
+          "GP0407": 0,
+          "GP0408": 1,
+          "GP0409": 0,
+          "GP0410": 1,
+          "NA": 0
+        },
+        "DE": {
+          "GP0401": 31,
+          "GP0402": 32,
+          "GP0403": 4,
+          "GP0404": 0,
+          "GP0405": 8,
+          "GP0406": 0,
+          "GP0407": 0,
+          "GP0408": 6,
+          "GP0409": 0,
+          "GP0410": 0,
+          "NA": 0
+        },
+        "DK": {
+          "GP0401": 4,
+          "GP0402": 2,
+          "GP0403": 3,
+          "GP0404": 2,
+          "GP0405": 0,
+          "GP0406": 1,
+          "GP0407": 0,
+          "GP0408": 0,
+          "GP0409": 0,
+          "GP0410": 4,
+          "NA": 0
+        },
+        "GR": {
+          "GP0401": 9,
+          "GP0402": 10,
+          "GP0403": 0,
+          "GP0404": 0,
+          "GP0405": 0,
+          "GP0406": 1,
+          "GP0407": 1,
+          "GP0408": 0,
+          "GP0409": 3,
+          "GP0410": 0,
+          "NA": 0
+        },
+        "ES": {
+          "GP0401": 27,
+          "GP0402": 16,
+          "GP0403": 6,
+          "GP0404": 0,
+          "GP0405": 1,
+          "GP0406": 4,
+          "GP0407": 0,
+          "GP0408": 0,
+          "GP0409": 0,
+          "GP0410": 2,
+          "NA": 4
+        },
+        "FR": {
+          "GP0401": 22,
+          "GP0402": 6,
+          "GP0403": 13,
+          "GP0404": 0,
+          "GP0405": 8,
+          "GP0406": 0,
+          "GP0407": 13,
+          "GP0408": 10,
+          "GP0409": 7,
+          "GP0410": 1,
+          "NA": 1
+        },
+        "IE": {
+          "GP0401": 1,
+          "GP0402": 4,
+          "GP0403": 2,
+          "GP0404": 0,
+          "GP0405": 0,
+          "GP0406": 0,
+          "GP0407": 6,
+          "GP0408": 0,
+          "GP0409": 1,
+          "GP0410": 1,
+          "NA": 0
+        },
+        "IT": {
+          "GP0401": 14,
+          "GP0402": 27,
+          "GP0403": 3,
+          "GP0404": 0,
+          "GP0405": 7,
+          "GP0406": 22,
+          "GP0407": 0,
+          "GP0408": 0,
+          "GP0409": 0,
+          "GP0410": 3,
+          "NA": 5
+        },
+        "LU": {
+          "GP0401": 2,
+          "GP0402": 3,
+          "GP0403": 1,
+          "GP0404": 0,
+          "GP0405": 0,
+          "GP0406": 0,
+          "GP0407": 0,
+          "GP0408": 0,
+          "GP0409": 0,
+          "GP0410": 0,
+          "NA": 0
+        },
+        "NL": {
+          "GP0401": 8,
+          "GP0402": 10,
+          "GP0403": 4,
+          "GP0404": 0,
+          "GP0405": 2,
+          "GP0406": 0,
+          "GP0407": 0,
+          "GP0408": 0,
+          "GP0409": 0,
+          "GP0410": 0,
+          "NA": 1
+        },
+        "PT": {
+          "GP0401": 8,
+          "GP0402": 3,
+          "GP0403": 9,
+          "GP0404": 0,
+          "GP0405": 1,
+          "GP0406": 0,
+          "GP0407": 0,
+          "GP0408": 0,
+          "GP0409": 3,
+          "GP0410": 0,
+          "NA": 0
+        },
+        "GB": {
+          "GP0401": 46,
+          "GP0402": 1,
+          "GP0403": 0,
+          "GP0404": 32,
+          "GP0405": 0,
+          "GP0406": 0,
+          "GP0407": 0,
+          "GP0408": 0,
+          "GP0409": 0,
+          "GP0410": 1,
+          "NA": 1
+        }
+      }
+    },
+    {
+      "term": "1984-1989",
+      "total": 434,
+      "groups": [
+        {
+          "id": "GP0201",
+          "seats": 130,
+          "names": {
+            "de": [
+              "S",
+              "Sozialistische Fraktion"
+            ],
+            "en": [
+              "S",
+              "Socialist Group"
+            ],
+            "es": [
+              "S",
+              "Grupo Socialista"
+            ],
+            "fr": [
+              "S",
+              "Groupe socialiste"
+            ]
+          }
+        },
+        {
+          "id": "GP0202",
+          "seats": 110,
+          "names": {
+            "de": [
+              "PPE",
+              "Fraktion der Europäischen Volkspartei (Christlich-demokratische Fraktion)"
+            ],
+            "en": [
+              "PPE",
+              "Group of the European People's Party (Christian-Democratic Group)"
+            ],
+            "es": [
+              "PPE",
+              "Grupo del Partido Popular Europeo (Grupo Demócrata Cristiano)"
+            ],
+            "fr": [
+              "PPE",
+              "Groupe du parti populaire européen (Groupe démocrate-chrétien)"
+            ]
+          }
+        },
+        {
+          "id": "GP0203",
+          "seats": 50,
+          "names": {
+            "de": [
+              "ED",
+              "Fraktion der Europäischen Demokraten"
+            ],
+            "en": [
+              "ED",
+              "European Democratic Group"
+            ],
+            "es": [
+              "ED",
+              "Grupo Demócrata Europeo"
+            ],
+            "fr": [
+              "ED",
+              "Groupe des démocrates européens"
+            ]
+          }
+        },
+        {
+          "id": "GP0204",
+          "seats": 41,
+          "names": {
+            "de": [
+              "COM",
+              "Fraktion der Kommunisten und Nahestehenden"
+            ],
+            "en": [
+              "COM",
+              "Communist and Allies Group"
+            ],
+            "es": [
+              "COM",
+              "Grupo de Comunistas y afines"
+            ],
+            "fr": [
+              "COM",
+              "Groupe communiste et apparentés"
+            ]
+          }
+        },
+        {
+          "id": "GP0205",
+          "seats": 31,
+          "names": {
+            "de": [
+              "L",
+              "Liberale und Demokratische Fraktion"
+            ],
+            "en": [
+              "L",
+              "Liberal and Democratic Group"
+            ],
+            "es": [
+              "L",
+              "Grupo Democrático y Liberal"
+            ],
+            "fr": [
+              "L",
+              "Groupe libéral et démocratique"
+            ]
+          }
+        },
+        {
+          "id": "GP0206",
+          "seats": 29,
+          "names": {
+            "de": [
+              "RDE",
+              "Fraktion der Sammlungsbewegung der Europäischen Demokraten"
+            ],
+            "en": [
+              "RDE",
+              "Group of the European Democratic Alliance"
+            ],
+            "es": [
+              "RDE",
+              "Grupo de Alianza Democrática Europea"
+            ],
+            "fr": [
+              "RDE",
+              "Groupe du rassemblement des démocrates européens"
+            ]
+          }
+        },
+        {
+          "id": "GP0207",
+          "seats": 20,
+          "names": {
+            "de": [
+              "ARC",
+              "Regenbogen-Fraktion: Föderation von: Grün-Alternatives europäisches Bündnis, Agalev-Ecolo, Dänische Volksbewegung gegen die Mitgliedschaft der Europäischen Gemeinschaft, Europäische Freie Allianz im Europäischen Parlament"
+            ],
+            "en": [
+              "ARC",
+              "Rainbow Group: Federation of the Green-Alternative European Links, Agelev-Ecolo, the Danish People's Movement against Membership of the European Community and the European Free Alliance in the European Parliament"
+            ],
+            "es": [
+              "ARC",
+              "Grupo Arco Iris: Federación de la Alianza Alternativa-Verde Europea, del Agalev-Ecolo, del Movimiento Popular Danés contra la Pertenencia a la Comunidad Europea y de la Alianza Libre Europa en el seno del Parlamento Europeo"
+            ],
+            "fr": [
+              "ARC",
+              "Groupe arc-en-ciel: Fédération de l'Alliance verte-Alternative européenne, d'Agalev-Ecolo, du Mouvement poupulaire danois contre l'appartenence à la Communauté européenne, et de l'Alliance libre européenne au sein du Parlement européen"
+            ]
+          }
+        },
+        {
+          "id": "GP0208",
+          "seats": 16,
+          "names": {
+            "de": [
+              "DR",
+              "Fraktion der Europäischen Rechten"
+            ],
+            "en": [
+              "DR",
+              "Group of the European Right"
+            ],
+            "es": [
+              "DR",
+              "Grupo de Derechas Europeas"
+            ],
+            "fr": [
+              "DR",
+              "Groupe des droites européennes"
+            ]
+          }
+        },
+        {
+          "id": "NA",
+          "seats": 7,
+          "names": {
+            "de": [
+              "NI",
+              "Fraktionslos"
+            ],
+            "en": [
+              "NI",
+              "Non-attached Members"
+            ],
+            "es": [
+              "NI",
+              "No inscritos"
+            ],
+            "fr": [
+              "NI",
+              "Non-inscrits"
+            ]
+          }
+        }
+      ],
+      "countries": {
+        "BE": {
+          "GP0201": 7,
+          "GP0202": 6,
+          "GP0203": 0,
+          "GP0204": 0,
+          "GP0205": 5,
+          "GP0206": 0,
+          "GP0207": 4,
+          "GP0208": 0,
+          "NA": 2
+        },
+        "DE": {
+          "GP0201": 33,
+          "GP0202": 41,
+          "GP0203": 0,
+          "GP0204": 0,
+          "GP0205": 0,
+          "GP0206": 0,
+          "GP0207": 7,
+          "GP0208": 0,
+          "NA": 0
+        },
+        "DK": {
+          "GP0201": 4,
+          "GP0202": 1,
+          "GP0203": 4,
+          "GP0204": 1,
+          "GP0205": 2,
+          "GP0206": 0,
+          "GP0207": 4,
+          "GP0208": 0,
+          "NA": 0
+        },
+        "GR": {
+          "GP0201": 10,
+          "GP0202": 9,
+          "GP0203": 0,
+          "GP0204": 4,
+          "GP0205": 0,
+          "GP0206": 0,
+          "GP0207": 0,
+          "GP0208": 1,
+          "NA": 0
+        },
+        "FR": {
+          "GP0201": 20,
+          "GP0202": 9,
+          "GP0203": 0,
+          "GP0204": 10,
+          "GP0205": 12,
+          "GP0206": 20,
+          "GP0207": 0,
+          "GP0208": 10,
+          "NA": 0
+        },
+        "IE": {
+          "GP0201": 0,
+          "GP0202": 6,
+          "GP0203": 0,
+          "GP0204": 0,
+          "GP0205": 1,
+          "GP0206": 8,
+          "GP0207": 0,
+          "GP0208": 0,
+          "NA": 0
+        },
+        "IT": {
+          "GP0201": 12,
+          "GP0202": 27,
+          "GP0203": 0,
+          "GP0204": 26,
+          "GP0205": 5,
+          "GP0206": 0,
+          "GP0207": 3,
+          "GP0208": 5,
+          "NA": 3
+        },
+        "LU": {
+          "GP0201": 2,
+          "GP0202": 3,
+          "GP0203": 0,
+          "GP0204": 0,
+          "GP0205": 1,
+          "GP0206": 0,
+          "GP0207": 0,
+          "GP0208": 0,
+          "NA": 0
+        },
+        "NL": {
+          "GP0201": 9,
+          "GP0202": 8,
+          "GP0203": 0,
+          "GP0204": 0,
+          "GP0205": 5,
+          "GP0206": 0,
+          "GP0207": 2,
+          "GP0208": 0,
+          "NA": 1
+        },
+        "GB": {
+          "GP0201": 33,
+          "GP0202": 0,
+          "GP0203": 46,
+          "GP0204": 0,
+          "GP0205": 0,
+          "GP0206": 1,
+          "GP0207": 0,
+          "GP0208": 0,
+          "NA": 1
+        }
+      }
+    },
+    {
+      "term": "1979-1984",
+      "total": 410,
+      "groups": [
+        {
+          "id": "GP0001",
+          "seats": 112,
+          "names": {
+            "de": [
+              "S",
+              "Sozialistische Fraktion"
+            ],
+            "en": [
+              "S",
+              "Socialist Group"
+            ],
+            "es": [
+              "S",
+              "Grupo Socialista"
+            ],
+            "fr": [
+              "S",
+              "Groupe socialiste"
+            ]
+          }
+        },
+        {
+          "id": "GP0002",
+          "seats": 108,
+          "names": {
+            "de": [
+              "PPE",
+              "Fraktion der Europäischen Volkspartei (Christlich-demokratische Fraktion)"
+            ],
+            "en": [
+              "PPE",
+              "Group of the European People's Party (Christian-Democratic Group)"
+            ],
+            "es": [
+              "PPE",
+              "Grupo del Partido Popular Europeo (Grupo Demócrata Cristiano)"
+            ],
+            "fr": [
+              "PPE",
+              "Groupe du parti populaire européen (Groupe démocrate-chrétien)"
+            ]
+          }
+        },
+        {
+          "id": "GP0003",
+          "seats": 63,
+          "names": {
+            "de": [
+              "ED",
+              "Fraktion der Europäischen Demokraten"
+            ],
+            "en": [
+              "ED",
+              "European Democratic Group"
+            ],
+            "es": [
+              "ED",
+              "Grupo Demócrata Europeo"
+            ],
+            "fr": [
+              "ED",
+              "Groupe des démocrates européens"
+            ]
+          }
+        },
+        {
+          "id": "GP0004",
+          "seats": 44,
+          "names": {
+            "de": [
+              "COM",
+              "Fraktion der Kommunisten und Nahestehenden"
+            ],
+            "en": [
+              "COM",
+              "Communist and Allies Group"
+            ],
+            "es": [
+              "COM",
+              "Grupo de Comunistas y afines"
+            ],
+            "fr": [
+              "COM",
+              "Groupe communiste et apparentés"
+            ]
+          }
+        },
+        {
+          "id": "GP0005",
+          "seats": 40,
+          "names": {
+            "de": [
+              "L",
+              "Liberale und Demokratische Fraktion"
+            ],
+            "en": [
+              "L",
+              "Liberal and Democratic Group"
+            ],
+            "es": [
+              "L",
+              "Grupo Democrático y Liberal"
+            ],
+            "fr": [
+              "L",
+              "Groupe libéral et démocratique"
+            ]
+          }
+        },
+        {
+          "id": "GP0006",
+          "seats": 22,
+          "names": {
+            "de": [
+              "DEP",
+              "Fraktion der Europäischen Demokraten für den Fortschritt"
+            ],
+            "en": [
+              "DEP",
+              "Group of European Progressive Democrats"
+            ],
+            "es": [
+              "DEP",
+              "Grupo de los Demócratas Europeos de Progreso"
+            ],
+            "fr": [
+              "DEP",
+              "Groupe des démocrates européens de progrès"
+            ]
+          }
+        },
+        {
+          "id": "GP0007",
+          "seats": 11,
+          "names": {
+            "de": [
+              "CDI",
+              "Fraktion für die technische Koordinierung und Verteidigung der unabhängigen Gruppen und Abgeordneten"
+            ],
+            "en": [
+              "CDI",
+              "Group for the Technical Coordination and Defence of Independent Groups and Members"
+            ],
+            "es": [
+              "CDI",
+              "Grupo para la Coordinación Técnica y la Defensa de los Grupos y Diputados"
+            ],
+            "fr": [
+              "CDI",
+              "Groupe de coordination technique et de défense des groupes et des parlementaires indépendents"
+            ]
+          }
+        },
+        {
+          "id": "NA",
+          "seats": 10,
+          "names": {
+            "de": [
+              "NI",
+              "Fraktionslos"
+            ],
+            "en": [
+              "NI",
+              "Non-attached Members"
+            ],
+            "es": [
+              "NI",
+              "No inscritos"
+            ],
+            "fr": [
+              "NI",
+              "Non-inscrits"
+            ]
+          }
+        }
+      ],
+      "countries": {
+        "BE": {
+          "GP0001": 7,
+          "GP0002": 10,
+          "GP0003": 0,
+          "GP0004": 0,
+          "GP0005": 4,
+          "GP0006": 0,
+          "GP0007": 1,
+          "NA": 2
+        },
+        "DE": {
+          "GP0001": 35,
+          "GP0002": 42,
+          "GP0003": 0,
+          "GP0004": 0,
+          "GP0005": 4,
+          "GP0006": 0,
+          "GP0007": 0,
+          "NA": 0
+        },
+        "DK": {
+          "GP0001": 4,
+          "GP0002": 0,
+          "GP0003": 2,
+          "GP0004": 1,
+          "GP0005": 3,
+          "GP0006": 1,
+          "GP0007": 4,
+          "NA": 1
+        },
+        "FR": {
+          "GP0001": 21,
+          "GP0002": 9,
+          "GP0003": 0,
+          "GP0004": 19,
+          "GP0005": 17,
+          "GP0006": 15,
+          "GP0007": 0,
+          "NA": 0
+        },
+        "IE": {
+          "GP0001": 4,
+          "GP0002": 4,
+          "GP0003": 0,
+          "GP0004": 0,
+          "GP0005": 1,
+          "GP0006": 5,
+          "GP0007": 1,
+          "NA": 0
+        },
+        "IT": {
+          "GP0001": 13,
+          "GP0002": 30,
+          "GP0003": 0,
+          "GP0004": 24,
+          "GP0005": 5,
+          "GP0006": 0,
+          "GP0007": 5,
+          "NA": 4
+        },
+        "LU": {
+          "GP0001": 1,
+          "GP0002": 3,
+          "GP0003": 0,
+          "GP0004": 0,
+          "GP0005": 2,
+          "GP0006": 0,
+          "GP0007": 0,
+          "NA": 0
+        },
+        "NL": {
+          "GP0001": 9,
+          "GP0002": 10,
+          "GP0003": 0,
+          "GP0004": 0,
+          "GP0005": 4,
+          "GP0006": 0,
+          "GP0007": 0,
+          "NA": 2
+        },
+        "GB": {
+          "GP0001": 18,
+          "GP0002": 0,
+          "GP0003": 61,
+          "GP0004": 0,
+          "GP0005": 0,
+          "GP0006": 1,
+          "GP0007": 0,
+          "NA": 1
+        }
+      }
+    }
+  ]
+}
