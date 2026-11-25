@@ -3,40 +3,16 @@
   "countries_in_scope": 195,
   "events": [
     {
-      "id": "gov-event-fr-2026-02-26-composition",
-      "country_iso2": "FR",
-      "institution_id": "gov-fr-executive-overview",
-      "event_type": "appointment_notice",
-      "effective_on": "2026-02-26",
-      "original_title": "Nomination du gouvernement",
-      "source_url": "https://www.elysee.fr/emmanuel-macron/2026/02/26/nomination-du-gouvernement-7",
+      "id": "gov-event-jp-2026-09-17-reshuffle",
+      "country_iso2": "JP",
+      "institution_id": "gov-jp-executive-overview",
+      "event_type": "cabinet_reshuffle",
+      "effective_on": "2026-09-17",
+      "original_title": "第２次高市改造内閣",
+      "source_url": "https://japan.kantei.go.jp/105/meibo/daijin/index.html",
       "source_checked_on": "2026-11-11",
       "source_kind": "official_government_notice",
-      "scope_note": "Amtliche Ernennungsmitteilung vom 26.02.2026; kein Beleg, dass diese Besetzung heute unverändert ist."
-    },
-    {
-      "id": "gov-event-dk-2026-06-03-government",
-      "country_iso2": "DK",
-      "institution_id": "gov-dk-executive-overview",
-      "event_type": "government_formation",
-      "effective_on": "2026-06-03",
-      "original_title": "Regeringen Mette Frederiksen III",
-      "source_url": "https://stm.dk/regeringen/regeringer-siden-1848/regeringen-mette-frederiksen-iii/",
-      "source_checked_on": "2026-11-11",
-      "source_kind": "official_government_notice",
-      "scope_note": "Dänisches Staatsministerium gibt als Beginn der Regierungsperiode 03.06.2026 an; keine Einzelperson oder Koalition wird ungesichert übertragen."
-    },
-    {
-      "id": "gov-event-si-2026-06-04-government",
-      "country_iso2": "SI",
-      "institution_id": "gov-si-executive-overview",
-      "event_type": "government_formation",
-      "effective_on": "2026-06-04",
-      "original_title": "16. Vlada Republike Slovenije",
-      "source_url": "https://www.gov.si/en/state-authorities/government/about-the-government/",
-      "source_checked_on": "2026-11-11",
-      "source_kind": "official_government_notice",
-      "scope_note": "Offizielle Regierungsseite verzeichnet die Ernennung der 16. Regierung am 04.06.2026; spätere Änderungen sind nicht automatisch erfasst."
+      "scope_note": "Offizielle japanische Kabinettsliste nennt den 17.09.2026 als Beginn und Stand 02.11.2026; keine laufende Überwachung künftiger Besetzungsänderungen."
     },
     {
       "id": "gov-event-no-2026-09-11-reshuffle",
@@ -51,16 +27,52 @@
       "scope_note": "Amtliche Mitteilung vom 11.09.2026 dokumentiert Entlassungen und Ernennungen; individuelle Amtszeiten wurden nicht importiert."
     },
     {
-      "id": "gov-event-jp-2026-09-17-reshuffle",
-      "country_iso2": "JP",
-      "institution_id": "gov-jp-executive-overview",
+      "id": "gov-event-de-2026-07-29-reshuffle",
+      "country_iso2": "DE",
+      "institution_id": "gov-de-federal-cabinet",
       "event_type": "cabinet_reshuffle",
-      "effective_on": "2026-09-17",
-      "original_title": "第２次高市改造内閣",
-      "source_url": "https://japan.kantei.go.jp/105/meibo/daijin/index.html",
+      "effective_on": "2026-07-29",
+      "original_title": "Ernennung neuer Mitglieder des Bundeskabinetts",
+      "source_url": "https://www.bundesregierung.de/breg-de/suche/ernennung-neue-minister-2448632",
+      "source_checked_on": "2026-11-25",
+      "source_kind": "official_government_notice",
+      "scope_note": "Amtliche Ernennung vom 29.07.2026: Nina Warken (Kanzleramt), Carsten Linnemann (Gesundheit), Steffen Bilger (Verkehr). Ernennungsdatum, nicht Vereidigungsdatum."
+    },
+    {
+      "id": "gov-event-ua-2026-07-16-appointment",
+      "country_iso2": "UA",
+      "institution_id": "gov-ua-executive-overview",
+      "event_type": "appointment_notice",
+      "effective_on": "2026-07-16",
+      "original_title": "Verkhovna Rada appoints Sergii Koretskyi Prime Minister of Ukraine",
+      "source_url": "https://www.kmu.gov.ua/en/news/verkhovna-rada-pryznachyla-serhiia-koretskoho-premier-ministrom-ukrainy",
+      "source_checked_on": "2026-11-13",
+      "source_kind": "official_government_notice",
+      "scope_note": "Amtliche Ernennungsmitteilung vom 16.07.2026; das Ereignis belegt diesen datierten Vorgang, keine unveränderte heutige Amtsbesetzung."
+    },
+    {
+      "id": "gov-event-si-2026-06-04-government",
+      "country_iso2": "SI",
+      "institution_id": "gov-si-executive-overview",
+      "event_type": "government_formation",
+      "effective_on": "2026-06-04",
+      "original_title": "16. Vlada Republike Slovenije",
+      "source_url": "https://www.gov.si/en/state-authorities/government/about-the-government/",
       "source_checked_on": "2026-11-11",
       "source_kind": "official_government_notice",
-      "scope_note": "Offizielle japanische Kabinettsliste nennt den 17.09.2026 als Beginn und Stand 02.11.2026; keine laufende Überwachung künftiger Besetzungsänderungen."
+      "scope_note": "Offizielle Regierungsseite verzeichnet die Ernennung der 16. Regierung am 04.06.2026; spätere Änderungen sind nicht automatisch erfasst."
+    },
+    {
+      "id": "gov-event-dk-2026-06-03-government",
+      "country_iso2": "DK",
+      "institution_id": "gov-dk-executive-overview",
+      "event_type": "government_formation",
+      "effective_on": "2026-06-03",
+      "original_title": "Regeringen Mette Frederiksen III",
+      "source_url": "https://stm.dk/regeringen/regeringer-siden-1848/regeringen-mette-frederiksen-iii/",
+      "source_checked_on": "2026-11-11",
+      "source_kind": "official_government_notice",
+      "scope_note": "Dänisches Staatsministerium gibt als Beginn der Regierungsperiode 03.06.2026 an; keine Einzelperson oder Koalition wird ungesichert übertragen."
     },
     {
       "id": "gov-event-lv-2026-05-28-formation",
@@ -75,16 +87,16 @@
       "scope_note": "Amtliche Mitteilung vom 29.05.2026 zur parlamentarischen Bestätigung des Kabinetts am 28.05.2026; kein Beleg unveränderter heutiger Amtsbesetzungen."
     },
     {
-      "id": "gov-event-ua-2026-07-16-appointment",
-      "country_iso2": "UA",
-      "institution_id": "gov-ua-executive-overview",
+      "id": "gov-event-fr-2026-02-26-composition",
+      "country_iso2": "FR",
+      "institution_id": "gov-fr-executive-overview",
       "event_type": "appointment_notice",
-      "effective_on": "2026-07-16",
-      "original_title": "Verkhovna Rada appoints Sergii Koretskyi Prime Minister of Ukraine",
-      "source_url": "https://www.kmu.gov.ua/en/news/verkhovna-rada-pryznachyla-serhiia-koretskoho-premier-ministrom-ukrainy",
-      "source_checked_on": "2026-11-13",
+      "effective_on": "2026-02-26",
+      "original_title": "Nomination du gouvernement",
+      "source_url": "https://www.elysee.fr/emmanuel-macron/2026/02/26/nomination-du-gouvernement-7",
+      "source_checked_on": "2026-11-11",
       "source_kind": "official_government_notice",
-      "scope_note": "Amtliche Ernennungsmitteilung vom 16.07.2026; das Ereignis belegt diesen datierten Vorgang, keine unveränderte heutige Amtsbesetzung."
+      "scope_note": "Amtliche Ernennungsmitteilung vom 26.02.2026; kein Beleg, dass diese Besetzung heute unverändert ist."
     }
   ],
   "last_review_at": "2026-11-11",
