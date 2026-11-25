@@ -1,0 +1,4767 @@
+{
+  "schema": 1,
+  "status": "staging_only_not_verified",
+  "created_on": "2026-11-25",
+  "record_count": 122,
+  "country_count": 10,
+  "records": [
+    {
+      "id": "historic:ag:9d4d5e01d961e305",
+      "country": "AG",
+      "jurisdiction": "unknown",
+      "official_name": "Antigua and Barbuda Labour Party (ABLP)",
+      "short_name": null,
+      "aliases": [
+        "Antigua and Barbuda Labour Party (ABLP)"
+      ],
+      "search_tags": [
+        {
+          "term": "Antigua and Barbuda Labour Party (ABLP)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/AG/AG-LC01/election/AG-LC01-E20230118/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2023-01-18",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:ag:c9645bbc1666bde2",
+      "country": "AG",
+      "jurisdiction": "unknown",
+      "official_name": "Barbuda People's Movement (BPM)",
+      "short_name": null,
+      "aliases": [
+        "Barbuda People's Movement (BPM)"
+      ],
+      "search_tags": [
+        {
+          "term": "Barbuda People's Movement (BPM)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/AG/AG-LC01/election/AG-LC01-E20230118/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2023-01-18",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:ag:f64483d32e551cf7",
+      "country": "AG",
+      "jurisdiction": "unknown",
+      "official_name": "United Progressive Party (UPP)",
+      "short_name": null,
+      "aliases": [
+        "United Progressive Party (UPP)"
+      ],
+      "search_tags": [
+        {
+          "term": "United Progressive Party (UPP)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/AG/AG-LC01/election/AG-LC01-E20230118/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2023-01-18",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:bf:1178653e69ef006b",
+      "country": "BF",
+      "jurisdiction": "unknown",
+      "official_name": "People's Movement for Progress (MPP)",
+      "short_name": null,
+      "aliases": [
+        "People's Movement for Progress (MPP)"
+      ],
+      "search_tags": [
+        {
+          "term": "People's Movement for Progress (MPP)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/BF/BF-LC01/election/BF-LC01-E20201122/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-11-22",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:bf:1d895b44f773ff6c",
+      "country": "BF",
+      "jurisdiction": "unknown",
+      "official_name": "Pan-African Alliance for Reform (APR)",
+      "short_name": null,
+      "aliases": [
+        "Pan-African Alliance for Reform (APR)"
+      ],
+      "search_tags": [
+        {
+          "term": "Pan-African Alliance for Reform (APR)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/BF/BF-LC01/election/BF-LC01-E20201122/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-11-22",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:bf:21de3386966c9048",
+      "country": "BF",
+      "jurisdiction": "unknown",
+      "official_name": "New Era for Democracy (NTD)",
+      "short_name": null,
+      "aliases": [
+        "New Era for Democracy (NTD)"
+      ],
+      "search_tags": [
+        {
+          "term": "New Era for Democracy (NTD)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/BF/BF-LC01/election/BF-LC01-E20201122/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-11-22",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:bf:2ebecd6953a0a4cc",
+      "country": "BF",
+      "jurisdiction": "unknown",
+      "official_name": "Movement for Burkina of the Future (MBF)",
+      "short_name": null,
+      "aliases": [
+        "Movement for Burkina of the Future (MBF)"
+      ],
+      "search_tags": [
+        {
+          "term": "Movement for Burkina of the Future (MBF)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/BF/BF-LC01/election/BF-LC01-E20201122/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-11-22",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:bf:492395fcc7892542",
+      "country": "BF",
+      "jurisdiction": "unknown",
+      "official_name": "Party for Democracy and Socialism (PDS)",
+      "short_name": null,
+      "aliases": [
+        "Party for Democracy and Socialism (PDS)"
+      ],
+      "search_tags": [
+        {
+          "term": "Party for Democracy and Socialism (PDS)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/BF/BF-LC01/election/BF-LC01-E20201122/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-11-22",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:bf:4e1b289be21f989b",
+      "country": "BF",
+      "jurisdiction": "unknown",
+      "official_name": "Union for Rebirth / Sankarist Party (UNIR/PS)",
+      "short_name": null,
+      "aliases": [
+        "Union for Rebirth / Sankarist Party (UNIR/PS)"
+      ],
+      "search_tags": [
+        {
+          "term": "Union for Rebirth / Sankarist Party (UNIR/PS)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/BF/BF-LC01/election/BF-LC01-E20201122/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-11-22",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:bf:7e479192bf86d73e",
+      "country": "BF",
+      "jurisdiction": "unknown",
+      "official_name": "National Convention for Progress (CNP)",
+      "short_name": null,
+      "aliases": [
+        "National Convention for Progress (CNP)"
+      ],
+      "search_tags": [
+        {
+          "term": "National Convention for Progress (CNP)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/BF/BF-LC01/election/BF-LC01-E20201122/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-11-22",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:bf:94dd436af5c96dc9",
+      "country": "BF",
+      "jurisdiction": "unknown",
+      "official_name": "Convergence for Progress and Solidarity - Generation 3 (CPS-G3)",
+      "short_name": null,
+      "aliases": [
+        "Convergence for Progress and Solidarity - Generation 3 (CPS-G3)"
+      ],
+      "search_tags": [
+        {
+          "term": "Convergence for Progress and Solidarity - Generation 3 (CPS-G3)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/BF/BF-LC01/election/BF-LC01-E20201122/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-11-22",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:bf:a2183ec67a7170cb",
+      "country": "BF",
+      "jurisdiction": "unknown",
+      "official_name": "Act Together (AGIR)",
+      "short_name": null,
+      "aliases": [
+        "Act Together (AGIR)"
+      ],
+      "search_tags": [
+        {
+          "term": "Act Together (AGIR)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/BF/BF-LC01/election/BF-LC01-E20201122/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-11-22",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:bf:a7a5321552b99ad4",
+      "country": "BF",
+      "jurisdiction": "unknown",
+      "official_name": "Union for Progress and Change (UPC)",
+      "short_name": null,
+      "aliases": [
+        "Union for Progress and Change (UPC)"
+      ],
+      "search_tags": [
+        {
+          "term": "Union for Progress and Change (UPC)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/BF/BF-LC01/election/BF-LC01-E20201122/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-11-22",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:bf:d139f8a1e17c3394",
+      "country": "BF",
+      "jurisdiction": "unknown",
+      "official_name": "Patriotic Rally for Integrity (RPI)",
+      "short_name": null,
+      "aliases": [
+        "Patriotic Rally for Integrity (RPI)"
+      ],
+      "search_tags": [
+        {
+          "term": "Patriotic Rally for Integrity (RPI)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/BF/BF-LC01/election/BF-LC01-E20201122/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-11-22",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:bf:d1e3000cf449e5c7",
+      "country": "BF",
+      "jurisdiction": "unknown",
+      "official_name": "United Progressives for Renewal (PUR)",
+      "short_name": null,
+      "aliases": [
+        "United Progressives for Renewal (PUR)"
+      ],
+      "search_tags": [
+        {
+          "term": "United Progressives for Renewal (PUR)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/BF/BF-LC01/election/BF-LC01-E20201122/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-11-22",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:bf:d50f7e55aa8a3297",
+      "country": "BF",
+      "jurisdiction": "unknown",
+      "official_name": "Congress for Democracy and Progress (CDP)",
+      "short_name": null,
+      "aliases": [
+        "Congress for Democracy and Progress (CDP)"
+      ],
+      "search_tags": [
+        {
+          "term": "Congress for Democracy and Progress (CDP)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/BF/BF-LC01/election/BF-LC01-E20201122/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-11-22",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:bf:ea49c9ff8710971e",
+      "country": "BF",
+      "jurisdiction": "unknown",
+      "official_name": "Alliance for Democracy and Federation - African Democratic Rally (ADF-RDA)",
+      "short_name": null,
+      "aliases": [
+        "Alliance for Democracy and Federation - African Democratic Rally (ADF-RDA)"
+      ],
+      "search_tags": [
+        {
+          "term": "Alliance for Democracy and Federation - African Democratic Rally (ADF-RDA)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/BF/BF-LC01/election/BF-LC01-E20201122/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-11-22",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:bf:f4829062dc299984",
+      "country": "BF",
+      "jurisdiction": "unknown",
+      "official_name": "Party for Development and Change (PDC)",
+      "short_name": null,
+      "aliases": [
+        "Party for Development and Change (PDC)"
+      ],
+      "search_tags": [
+        {
+          "term": "Party for Development and Change (PDC)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/BF/BF-LC01/election/BF-LC01-E20201122/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-11-22",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:gd:2111354320a74eff",
+      "country": "GD",
+      "jurisdiction": "unknown",
+      "official_name": "National Democratic Congress (NDC)",
+      "short_name": null,
+      "aliases": [
+        "National Democratic Congress (NDC)"
+      ],
+      "search_tags": [
+        {
+          "term": "National Democratic Congress (NDC)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/GD/GD-LC01/election/GD-LC01-E20220623/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2022-06-23",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:gd:4edc3af560687633",
+      "country": "GD",
+      "jurisdiction": "unknown",
+      "official_name": "New National Party (NNP)",
+      "short_name": null,
+      "aliases": [
+        "New National Party (NNP)"
+      ],
+      "search_tags": [
+        {
+          "term": "New National Party (NNP)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/GD/GD-LC01/election/GD-LC01-E20220623/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2022-06-23",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:gn:035d94a3e494cbc2",
+      "country": "GN",
+      "jurisdiction": "unknown",
+      "official_name": "New Democratic Forces (NFD)",
+      "short_name": null,
+      "aliases": [
+        "New Democratic Forces (NFD)"
+      ],
+      "search_tags": [
+        {
+          "term": "New Democratic Forces (NFD)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/GN/GN-LC01/election/GN-LC01-E20200322/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-03-22",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:gn:04cd56baca13c8f9",
+      "country": "GN",
+      "jurisdiction": "unknown",
+      "official_name": "Guinea for Democracy and Balance (GDE)",
+      "short_name": null,
+      "aliases": [
+        "Guinea for Democracy and Balance (GDE)"
+      ],
+      "search_tags": [
+        {
+          "term": "Guinea for Democracy and Balance (GDE)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/GN/GN-LC01/election/GN-LC01-E20200322/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-03-22",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:gn:3669aa2b81e52fc4",
+      "country": "GN",
+      "jurisdiction": "unknown",
+      "official_name": "Rally of the Guinean People (RPG) Rainbow",
+      "short_name": null,
+      "aliases": [
+        "Rally of the Guinean People (RPG) Rainbow"
+      ],
+      "search_tags": [
+        {
+          "term": "Rally of the Guinean People (RPG) Rainbow",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/GN/GN-LC01/election/GN-LC01-E20200322/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-03-22",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:gn:46f6f768fc3e397c",
+      "country": "GN",
+      "jurisdiction": "unknown",
+      "official_name": "Rally for Renaissance and Development (RRD)",
+      "short_name": null,
+      "aliases": [
+        "Rally for Renaissance and Development (RRD)"
+      ],
+      "search_tags": [
+        {
+          "term": "Rally for Renaissance and Development (RRD)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/GN/GN-LC01/election/GN-LC01-E20200322/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-03-22",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:gn:507ca9bca44f31a7",
+      "country": "GN",
+      "jurisdiction": "unknown",
+      "official_name": "Union of Democratic Forces (UFD)",
+      "short_name": null,
+      "aliases": [
+        "Union of Democratic Forces (UFD)"
+      ],
+      "search_tags": [
+        {
+          "term": "Union of Democratic Forces (UFD)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/GN/GN-LC01/election/GN-LC01-E20200322/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-03-22",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:gn:55375e1288eb9024",
+      "country": "GN",
+      "jurisdiction": "unknown",
+      "official_name": "Party for Peace and Development (PPD)",
+      "short_name": null,
+      "aliases": [
+        "Party for Peace and Development (PPD)"
+      ],
+      "search_tags": [
+        {
+          "term": "Party for Peace and Development (PPD)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/GN/GN-LC01/election/GN-LC01-E20200322/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-03-22",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:gn:7082a35d1dc70827",
+      "country": "GN",
+      "jurisdiction": "unknown",
+      "official_name": "Rally for a Prosperous Guinea (RGP)",
+      "short_name": null,
+      "aliases": [
+        "Rally for a Prosperous Guinea (RGP)"
+      ],
+      "search_tags": [
+        {
+          "term": "Rally for a Prosperous Guinea (RGP)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/GN/GN-LC01/election/GN-LC01-E20200322/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-03-22",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:gn:75fbeb59ed715838",
+      "country": "GN",
+      "jurisdiction": "unknown",
+      "official_name": "New Generation for the Republic (NGR)",
+      "short_name": null,
+      "aliases": [
+        "New Generation for the Republic (NGR)"
+      ],
+      "search_tags": [
+        {
+          "term": "New Generation for the Republic (NGR)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/GN/GN-LC01/election/GN-LC01-E20200322/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-03-22",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:gn:82d99baf80683b15",
+      "country": "GN",
+      "jurisdiction": "unknown",
+      "official_name": "Guinean Popular Democratic Movement (MPDG)",
+      "short_name": null,
+      "aliases": [
+        "Guinean Popular Democratic Movement (MPDG)"
+      ],
+      "search_tags": [
+        {
+          "term": "Guinean Popular Democratic Movement (MPDG)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/GN/GN-LC01/election/GN-LC01-E20200322/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-03-22",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:gn:8b0428626938220a",
+      "country": "GN",
+      "jurisdiction": "unknown",
+      "official_name": "Rally for the Integral Development of Guinea (RDIG)",
+      "short_name": null,
+      "aliases": [
+        "Rally for the Integral Development of Guinea (RDIG)"
+      ],
+      "search_tags": [
+        {
+          "term": "Rally for the Integral Development of Guinea (RDIG)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/GN/GN-LC01/election/GN-LC01-E20200322/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-03-22",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:gn:8bc3afdf0fedab07",
+      "country": "GN",
+      "jurisdiction": "unknown",
+      "official_name": "Forces of Integrity for Development (FIDEL)",
+      "short_name": null,
+      "aliases": [
+        "Forces of Integrity for Development (FIDEL)"
+      ],
+      "search_tags": [
+        {
+          "term": "Forces of Integrity for Development (FIDEL)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/GN/GN-LC01/election/GN-LC01-E20200322/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-03-22",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:gn:9477eeb4da6dcfd7",
+      "country": "GN",
+      "jurisdiction": "unknown",
+      "official_name": "Union of the Forces of Change (UFC)",
+      "short_name": null,
+      "aliases": [
+        "Union of the Forces of Change (UFC)"
+      ],
+      "search_tags": [
+        {
+          "term": "Union of the Forces of Change (UFC)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/GN/GN-LC01/election/GN-LC01-E20200322/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-03-22",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:gn:94aa3842e583a109",
+      "country": "GN",
+      "jurisdiction": "unknown",
+      "official_name": "Civic Generation (GeCI)",
+      "short_name": null,
+      "aliases": [
+        "Civic Generation (GeCI)"
+      ],
+      "search_tags": [
+        {
+          "term": "Civic Generation (GeCI)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/GN/GN-LC01/election/GN-LC01-E20200322/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-03-22",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:gn:a46f1b56c8688178",
+      "country": "GN",
+      "jurisdiction": "unknown",
+      "official_name": "Union for Progress and Renewal (URP)",
+      "short_name": null,
+      "aliases": [
+        "Union for Progress and Renewal (URP)"
+      ],
+      "search_tags": [
+        {
+          "term": "Union for Progress and Renewal (URP)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/GN/GN-LC01/election/GN-LC01-E20200322/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-03-22",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:gn:a927be65e63ce63f",
+      "country": "GN",
+      "jurisdiction": "unknown",
+      "official_name": "Democratic Party of Guinea - African Democratic Rally (PDG-RDA)",
+      "short_name": null,
+      "aliases": [
+        "Democratic Party of Guinea - African Democratic Rally (PDG-RDA)"
+      ],
+      "search_tags": [
+        {
+          "term": "Democratic Party of Guinea - African Democratic Rally (PDG-RDA)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/GN/GN-LC01/election/GN-LC01-E20200322/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-03-22",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:gn:ac096f9d1061926c",
+      "country": "GN",
+      "jurisdiction": "unknown",
+      "official_name": "Guinean Party for Rebirth and Progress (PGRP)",
+      "short_name": null,
+      "aliases": [
+        "Guinean Party for Rebirth and Progress (PGRP)"
+      ],
+      "search_tags": [
+        {
+          "term": "Guinean Party for Rebirth and Progress (PGRP)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/GN/GN-LC01/election/GN-LC01-E20200322/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-03-22",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:gn:bc254bbdefd156b1",
+      "country": "GN",
+      "jurisdiction": "unknown",
+      "official_name": "Guinean Party for Progress and Development (PGPD)",
+      "short_name": null,
+      "aliases": [
+        "Guinean Party for Progress and Development (PGPD)"
+      ],
+      "search_tags": [
+        {
+          "term": "Guinean Party for Progress and Development (PGPD)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/GN/GN-LC01/election/GN-LC01-E20200322/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-03-22",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:gn:c7d923518c53d43c",
+      "country": "GN",
+      "jurisdiction": "unknown",
+      "official_name": "Alliance for National Renewal (ARN)",
+      "short_name": null,
+      "aliases": [
+        "Alliance for National Renewal (ARN)"
+      ],
+      "search_tags": [
+        {
+          "term": "Alliance for National Renewal (ARN)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/GN/GN-LC01/election/GN-LC01-E20200322/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-03-22",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:gn:cd26e5c9bd85d904",
+      "country": "GN",
+      "jurisdiction": "unknown",
+      "official_name": "Alliance for National Renewal (ARENA)",
+      "short_name": null,
+      "aliases": [
+        "Alliance for National Renewal (ARENA)"
+      ],
+      "search_tags": [
+        {
+          "term": "Alliance for National Renewal (ARENA)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/GN/GN-LC01/election/GN-LC01-E20200322/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-03-22",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:gn:d7e4dfa6b5bd754b",
+      "country": "GN",
+      "jurisdiction": "unknown",
+      "official_name": "AFIA Party",
+      "short_name": null,
+      "aliases": [
+        "AFIA Party"
+      ],
+      "search_tags": [
+        {
+          "term": "AFIA Party",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/GN/GN-LC01/election/GN-LC01-E20200322/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-03-22",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:gn:dbb243100adc31b3",
+      "country": "GN",
+      "jurisdiction": "unknown",
+      "official_name": "Union for the Development of Guinea (UDG)",
+      "short_name": null,
+      "aliases": [
+        "Union for the Development of Guinea (UDG)"
+      ],
+      "search_tags": [
+        {
+          "term": "Union for the Development of Guinea (UDG)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/GN/GN-LC01/election/GN-LC01-E20200322/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-03-22",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:gn:e3e6d10f65365157",
+      "country": "GN",
+      "jurisdiction": "unknown",
+      "official_name": "Democratic Alternation for Change - Constructive Opposition Bloc (ADC-BOC)",
+      "short_name": null,
+      "aliases": [
+        "Democratic Alternation for Change - Constructive Opposition Bloc (ADC-BOC)"
+      ],
+      "search_tags": [
+        {
+          "term": "Democratic Alternation for Change - Constructive Opposition Bloc (ADC-BOC)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/GN/GN-LC01/election/GN-LC01-E20200322/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-03-22",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:gn:eec4279f8dd72294",
+      "country": "GN",
+      "jurisdiction": "unknown",
+      "official_name": "Movement of Patriots for Development (MPD)",
+      "short_name": null,
+      "aliases": [
+        "Movement of Patriots for Development (MPD)"
+      ],
+      "search_tags": [
+        {
+          "term": "Movement of Patriots for Development (MPD)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/GN/GN-LC01/election/GN-LC01-E20200322/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-03-22",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:gn:f1af1ec412ea885b",
+      "country": "GN",
+      "jurisdiction": "unknown",
+      "official_name": "Guinea United for Development (GUD)",
+      "short_name": null,
+      "aliases": [
+        "Guinea United for Development (GUD)"
+      ],
+      "search_tags": [
+        {
+          "term": "Guinea United for Development (GUD)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/GN/GN-LC01/election/GN-LC01-E20200322/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-03-22",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:kg:081d65a975817a87",
+      "country": "KG",
+      "jurisdiction": "unknown",
+      "official_name": "Yntymak (Harmony)",
+      "short_name": null,
+      "aliases": [
+        "Yntymak (Harmony)"
+      ],
+      "search_tags": [
+        {
+          "term": "Yntymak (Harmony)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/KG/KG-LC01/election/KG-LC01-E20211128/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2021-11-28",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:kg:5f90bd2201eaf09d",
+      "country": "KG",
+      "jurisdiction": "unknown",
+      "official_name": "Ata-Jurt Kyrgyzstan (Fatherland)",
+      "short_name": null,
+      "aliases": [
+        "Ata-Jurt Kyrgyzstan (Fatherland)"
+      ],
+      "search_tags": [
+        {
+          "term": "Ata-Jurt Kyrgyzstan (Fatherland)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/KG/KG-LC01/election/KG-LC01-E20211128/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2021-11-28",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:kg:7422354b958e2e39",
+      "country": "KG",
+      "jurisdiction": "unknown",
+      "official_name": "Ishenim (Trust)",
+      "short_name": null,
+      "aliases": [
+        "Ishenim (Trust)"
+      ],
+      "search_tags": [
+        {
+          "term": "Ishenim (Trust)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/KG/KG-LC01/election/KG-LC01-E20211128/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2021-11-28",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:kg:ae15a585197a3583",
+      "country": "KG",
+      "jurisdiction": "unknown",
+      "official_name": "Yiman Nuru (Ray of Faith)",
+      "short_name": null,
+      "aliases": [
+        "Yiman Nuru (Ray of Faith)"
+      ],
+      "search_tags": [
+        {
+          "term": "Yiman Nuru (Ray of Faith)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/KG/KG-LC01/election/KG-LC01-E20211128/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2021-11-28",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:kg:e6d92cb32233a1dd",
+      "country": "KG",
+      "jurisdiction": "unknown",
+      "official_name": "Alyans (Alliance)",
+      "short_name": null,
+      "aliases": [
+        "Alyans (Alliance)"
+      ],
+      "search_tags": [
+        {
+          "term": "Alyans (Alliance)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/KG/KG-LC01/election/KG-LC01-E20211128/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2021-11-28",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:kg:fa27af55d80f6c0b",
+      "country": "KG",
+      "jurisdiction": "unknown",
+      "official_name": "Butun Kyrgyzstan (United)",
+      "short_name": null,
+      "aliases": [
+        "Butun Kyrgyzstan (United)"
+      ],
+      "search_tags": [
+        {
+          "term": "Butun Kyrgyzstan (United)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/KG/KG-LC01/election/KG-LC01-E20211128/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2021-11-28",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:ml:0e8f8520532c6534",
+      "country": "ML",
+      "jurisdiction": "unknown",
+      "official_name": "Malian Union for the Democratic African Rally (UM RDA)",
+      "short_name": null,
+      "aliases": [
+        "Malian Union for the Democratic African Rally (UM RDA)"
+      ],
+      "search_tags": [
+        {
+          "term": "Malian Union for the Democratic African Rally (UM RDA)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/ML/ML-LC01/election/ML-LC01-E20200329/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-03-29",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:ml:1c26206f9ffc6d4b",
+      "country": "ML",
+      "jurisdiction": "unknown",
+      "official_name": "Union of Democratic Forces for Progress (UFDP) - Samaton",
+      "short_name": null,
+      "aliases": [
+        "Union of Democratic Forces for Progress (UFDP) - Samaton"
+      ],
+      "search_tags": [
+        {
+          "term": "Union of Democratic Forces for Progress (UFDP) - Samaton",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/ML/ML-LC01/election/ML-LC01-E20200329/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-03-29",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:ml:246f65ce9c440f62",
+      "country": "ML",
+      "jurisdiction": "unknown",
+      "official_name": "Party for Economic and Social Development (PDES)",
+      "short_name": null,
+      "aliases": [
+        "Party for Economic and Social Development (PDES)"
+      ],
+      "search_tags": [
+        {
+          "term": "Party for Economic and Social Development (PDES)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/ML/ML-LC01/election/ML-LC01-E20200329/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-03-29",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:ml:283a159ee0037d1d",
+      "country": "ML",
+      "jurisdiction": "unknown",
+      "official_name": "Alliance for Solidarity in Mali (ASMA)",
+      "short_name": null,
+      "aliases": [
+        "Alliance for Solidarity in Mali (ASMA)"
+      ],
+      "search_tags": [
+        {
+          "term": "Alliance for Solidarity in Mali (ASMA)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/ML/ML-LC01/election/ML-LC01-E20200329/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-03-29",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:ml:3ae3468180b5994d",
+      "country": "ML",
+      "jurisdiction": "unknown",
+      "official_name": "Social Democratic Convention (CDS- Mogotiguiya)",
+      "short_name": null,
+      "aliases": [
+        "Social Democratic Convention (CDS- Mogotiguiya)"
+      ],
+      "search_tags": [
+        {
+          "term": "Social Democratic Convention (CDS- Mogotiguiya)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/ML/ML-LC01/election/ML-LC01-E20200329/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-03-29",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:ml:4035919304a339c6",
+      "country": "ML",
+      "jurisdiction": "unknown",
+      "official_name": "Democracy and Development Union (UDD)",
+      "short_name": null,
+      "aliases": [
+        "Democracy and Development Union (UDD)"
+      ],
+      "search_tags": [
+        {
+          "term": "Democracy and Development Union (UDD)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/ML/ML-LC01/election/ML-LC01-E20200329/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-03-29",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:ml:477a688fdffd01c5",
+      "country": "ML",
+      "jurisdiction": "unknown",
+      "official_name": "African Solidarity for Democracy and Independence (SADI)",
+      "short_name": null,
+      "aliases": [
+        "African Solidarity for Democracy and Independence (SADI)"
+      ],
+      "search_tags": [
+        {
+          "term": "African Solidarity for Democracy and Independence (SADI)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/ML/ML-LC01/election/ML-LC01-E20200329/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-03-29",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:ml:578de8c6604d09e1",
+      "country": "ML",
+      "jurisdiction": "unknown",
+      "official_name": "Republic and Democracy Union (URD)",
+      "short_name": null,
+      "aliases": [
+        "Republic and Democracy Union (URD)"
+      ],
+      "search_tags": [
+        {
+          "term": "Republic and Democracy Union (URD)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/ML/ML-LC01/election/ML-LC01-E20200329/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-03-29",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:ml:5d2bf64a6e5c9c84",
+      "country": "ML",
+      "jurisdiction": "unknown",
+      "official_name": "Socialist Party (PS) - Yelen Kura",
+      "short_name": null,
+      "aliases": [
+        "Socialist Party (PS) - Yelen Kura"
+      ],
+      "search_tags": [
+        {
+          "term": "Socialist Party (PS) - Yelen Kura",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/ML/ML-LC01/election/ML-LC01-E20200329/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-03-29",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:ml:5e558c59b2216ff9",
+      "country": "ML",
+      "jurisdiction": "unknown",
+      "official_name": "Patriotic Movement for Renewal (MPR)",
+      "short_name": null,
+      "aliases": [
+        "Patriotic Movement for Renewal (MPR)"
+      ],
+      "search_tags": [
+        {
+          "term": "Patriotic Movement for Renewal (MPR)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/ML/ML-LC01/election/ML-LC01-E20200329/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-03-29",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:ml:9e8055b57051f745",
+      "country": "ML",
+      "jurisdiction": "unknown",
+      "official_name": "Yelema",
+      "short_name": null,
+      "aliases": [
+        "Yelema"
+      ],
+      "search_tags": [
+        {
+          "term": "Yelema",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/ML/ML-LC01/election/ML-LC01-E20200329/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-03-29",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:ml:ac718823fa185f21",
+      "country": "ML",
+      "jurisdiction": "unknown",
+      "official_name": "Party for National Renewal (PARENA)",
+      "short_name": null,
+      "aliases": [
+        "Party for National Renewal (PARENA)"
+      ],
+      "search_tags": [
+        {
+          "term": "Party for National Renewal (PARENA)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/ML/ML-LC01/election/ML-LC01-E20200329/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-03-29",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:ml:ad55ef5b183d9e1b",
+      "country": "ML",
+      "jurisdiction": "unknown",
+      "official_name": "Alliance for Democracy in Mali (ADEMA) - PASJ",
+      "short_name": null,
+      "aliases": [
+        "Alliance for Democracy in Mali (ADEMA) - PASJ"
+      ],
+      "search_tags": [
+        {
+          "term": "Alliance for Democracy in Mali (ADEMA) - PASJ",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/ML/ML-LC01/election/ML-LC01-E20200329/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-03-29",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:ml:be838117c143ad9b",
+      "country": "ML",
+      "jurisdiction": "unknown",
+      "official_name": "Convergence for Mali’s Development (CODEM)",
+      "short_name": null,
+      "aliases": [
+        "Convergence for Mali’s Development (CODEM)"
+      ],
+      "search_tags": [
+        {
+          "term": "Convergence for Mali’s Development (CODEM)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/ML/ML-LC01/election/ML-LC01-E20200329/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-03-29",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:ml:ccab5096dc951b76",
+      "country": "ML",
+      "jurisdiction": "unknown",
+      "official_name": "Democratic Alliance for Peace (ADP) - Maliba",
+      "short_name": null,
+      "aliases": [
+        "Democratic Alliance for Peace (ADP) - Maliba"
+      ],
+      "search_tags": [
+        {
+          "term": "Democratic Alliance for Peace (ADP) - Maliba",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/ML/ML-LC01/election/ML-LC01-E20200329/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-03-29",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:ml:d676902a59f0cbd7",
+      "country": "ML",
+      "jurisdiction": "unknown",
+      "official_name": "Mali kanu Party (PMK)",
+      "short_name": null,
+      "aliases": [
+        "Mali kanu Party (PMK)"
+      ],
+      "search_tags": [
+        {
+          "term": "Mali kanu Party (PMK)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/ML/ML-LC01/election/ML-LC01-E20200329/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-03-29",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:ml:e9d24bca961bfcc2",
+      "country": "ML",
+      "jurisdiction": "unknown",
+      "official_name": "Rally for Mali (RPM)",
+      "short_name": null,
+      "aliases": [
+        "Rally for Mali (RPM)"
+      ],
+      "search_tags": [
+        {
+          "term": "Rally for Mali (RPM)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/ML/ML-LC01/election/ML-LC01-E20200329/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-03-29",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:ml:ee4cb63fbc429914",
+      "country": "ML",
+      "jurisdiction": "unknown",
+      "official_name": "Alliances of Patriots for Renewal (APR)",
+      "short_name": null,
+      "aliases": [
+        "Alliances of Patriots for Renewal (APR)"
+      ],
+      "search_tags": [
+        {
+          "term": "Alliances of Patriots for Renewal (APR)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/ML/ML-LC01/election/ML-LC01-E20200329/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-03-29",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:ml:f0dd2bf5211782aa",
+      "country": "ML",
+      "jurisdiction": "unknown",
+      "official_name": "Movement for Mali (MPM)",
+      "short_name": null,
+      "aliases": [
+        "Movement for Mali (MPM)"
+      ],
+      "search_tags": [
+        {
+          "term": "Movement for Mali (MPM)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/ML/ML-LC01/election/ML-LC01-E20200329/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-03-29",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:ml:fbaa9d561d467686",
+      "country": "ML",
+      "jurisdiction": "unknown",
+      "official_name": "Party for the Restoration of Values of Mali (PRVM) - FASO-KO",
+      "short_name": null,
+      "aliases": [
+        "Party for the Restoration of Values of Mali (PRVM) - FASO-KO"
+      ],
+      "search_tags": [
+        {
+          "term": "Party for the Restoration of Values of Mali (PRVM) - FASO-KO",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/ML/ML-LC01/election/ML-LC01-E20200329/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-03-29",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:ne:15f698cbbd75599a",
+      "country": "NE",
+      "jurisdiction": "unknown",
+      "official_name": "Rally for Peace and Progress (RPP-Farilla)",
+      "short_name": null,
+      "aliases": [
+        "Rally for Peace and Progress (RPP-Farilla)"
+      ],
+      "search_tags": [
+        {
+          "term": "Rally for Peace and Progress (RPP-Farilla)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/NE/NE-LC01/election/NE-LC01-E20201227/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-12-27",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:ne:16a31a6fbb9dc8d9",
+      "country": "NE",
+      "jurisdiction": "unknown",
+      "official_name": "Patriotic Movement for the Republic (MPR-JAMHURIYA)",
+      "short_name": null,
+      "aliases": [
+        "Patriotic Movement for the Republic (MPR-JAMHURIYA)"
+      ],
+      "search_tags": [
+        {
+          "term": "Patriotic Movement for the Republic (MPR-JAMHURIYA)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/NE/NE-LC01/election/NE-LC01-E20201227/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-12-27",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:ne:2d75fb3ec9b9b593",
+      "country": "NE",
+      "jurisdiction": "unknown",
+      "official_name": "Rally for Democracy and Progress (RDP-JAMA’A)",
+      "short_name": null,
+      "aliases": [
+        "Rally for Democracy and Progress (RDP-JAMA’A)"
+      ],
+      "search_tags": [
+        {
+          "term": "Rally for Democracy and Progress (RDP-JAMA’A)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/NE/NE-LC01/election/NE-LC01-E20201227/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-12-27",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:ne:3be6a22b89054a90",
+      "country": "NE",
+      "jurisdiction": "unknown",
+      "official_name": "Peace, Justice, Progress–Generation Doubara (PJP Generation Doubara)",
+      "short_name": null,
+      "aliases": [
+        "Peace, Justice, Progress–Generation Doubara (PJP Generation Doubara)"
+      ],
+      "search_tags": [
+        {
+          "term": "Peace, Justice, Progress–Generation Doubara (PJP Generation Doubara)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/NE/NE-LC01/election/NE-LC01-E20201227/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-12-27",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:ne:43a5ff16833fc4df",
+      "country": "NE",
+      "jurisdiction": "unknown",
+      "official_name": "Alliance for Democratic Renewal (ARD Mutunci-Adalci)",
+      "short_name": null,
+      "aliases": [
+        "Alliance for Democratic Renewal (ARD Mutunci-Adalci)"
+      ],
+      "search_tags": [
+        {
+          "term": "Alliance for Democratic Renewal (ARD Mutunci-Adalci)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/NE/NE-LC01/election/NE-LC01-E20201227/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-12-27",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:ne:4991b8e6e8df10a3",
+      "country": "NE",
+      "jurisdiction": "unknown",
+      "official_name": "Social Democratic Party (PSD Bassira)",
+      "short_name": null,
+      "aliases": [
+        "Social Democratic Party (PSD Bassira)"
+      ],
+      "search_tags": [
+        {
+          "term": "Social Democratic Party (PSD Bassira)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/NE/NE-LC01/election/NE-LC01-E20201227/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-12-27",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:ne:53e3b7282dfea88c",
+      "country": "NE",
+      "jurisdiction": "unknown",
+      "official_name": "Democratic and Republican Rally (RDR-Tchandji)",
+      "short_name": null,
+      "aliases": [
+        "Democratic and Republican Rally (RDR-Tchandji)"
+      ],
+      "search_tags": [
+        {
+          "term": "Democratic and Republican Rally (RDR-Tchandji)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/NE/NE-LC01/election/NE-LC01-E20201227/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-12-27",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:ne:574ed74cf6126daa",
+      "country": "NE",
+      "jurisdiction": "unknown",
+      "official_name": "National Movement for the Development of Society (MNSD) - Nassara",
+      "short_name": null,
+      "aliases": [
+        "National Movement for the Development of Society (MNSD) - Nassara"
+      ],
+      "search_tags": [
+        {
+          "term": "National Movement for the Development of Society (MNSD) - Nassara",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/NE/NE-LC01/election/NE-LC01-E20201227/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-12-27",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:ne:6fb320c42b1394ca",
+      "country": "NE",
+      "jurisdiction": "unknown",
+      "official_name": "Congress for the Republic (CPR InganciI)",
+      "short_name": null,
+      "aliases": [
+        "Congress for the Republic (CPR InganciI)"
+      ],
+      "search_tags": [
+        {
+          "term": "Congress for the Republic (CPR InganciI)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/NE/NE-LC01/election/NE-LC01-E20201227/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-12-27",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:ne:77429dd0cd5832d9",
+      "country": "NE",
+      "jurisdiction": "unknown",
+      "official_name": "Nigerien Democratic Movement for an African Federation (Moden Fa . Lumana Africa )",
+      "short_name": null,
+      "aliases": [
+        "Nigerien Democratic Movement for an African Federation (Moden Fa . Lumana Africa )"
+      ],
+      "search_tags": [
+        {
+          "term": "Nigerien Democratic Movement for an African Federation (Moden Fa . Lumana Africa )",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/NE/NE-LC01/election/NE-LC01-E20201227/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-12-27",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:ne:837fb806c34d4d15",
+      "country": "NE",
+      "jurisdiction": "unknown",
+      "official_name": "Nigerien Rally for Democracy and Peace (RNDP-Anneima Banizoubou)",
+      "short_name": null,
+      "aliases": [
+        "Nigerien Rally for Democracy and Peace (RNDP-Anneima Banizoubou)"
+      ],
+      "search_tags": [
+        {
+          "term": "Nigerien Rally for Democracy and Peace (RNDP-Anneima Banizoubou)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/NE/NE-LC01/election/NE-LC01-E20201227/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-12-27",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:ne:8b88d7bc2e98e9b9",
+      "country": "NE",
+      "jurisdiction": "unknown",
+      "official_name": "Alliance of Movements for the Emergence of Niger (AMEN-AMIN)",
+      "short_name": null,
+      "aliases": [
+        "Alliance of Movements for the Emergence of Niger (AMEN-AMIN)"
+      ],
+      "search_tags": [
+        {
+          "term": "Alliance of Movements for the Emergence of Niger (AMEN-AMIN)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/NE/NE-LC01/election/NE-LC01-E20201227/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-12-27",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:ne:a03473e32d00b4be",
+      "country": "NE",
+      "jurisdiction": "unknown",
+      "official_name": "Democratic Movement for the Emergence of Niger (MDEN-Falala)",
+      "short_name": null,
+      "aliases": [
+        "Democratic Movement for the Emergence of Niger (MDEN-Falala)"
+      ],
+      "search_tags": [
+        {
+          "term": "Democratic Movement for the Emergence of Niger (MDEN-Falala)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/NE/NE-LC01/election/NE-LC01-E20201227/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-12-27",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:ne:a1b2cb2203b7dce1",
+      "country": "NE",
+      "jurisdiction": "unknown",
+      "official_name": "National Alliance for Democracy and Progress (ANDP) - Zaman Lahiya",
+      "short_name": null,
+      "aliases": [
+        "National Alliance for Democracy and Progress (ANDP) - Zaman Lahiya"
+      ],
+      "search_tags": [
+        {
+          "term": "National Alliance for Democracy and Progress (ANDP) - Zaman Lahiya",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/NE/NE-LC01/election/NE-LC01-E20201227/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-12-27",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:ne:a4497d80a84a13a2",
+      "country": "NE",
+      "jurisdiction": "unknown",
+      "official_name": "Alliance for Democracy and the Republic (ADR-Mahita)",
+      "short_name": null,
+      "aliases": [
+        "Alliance for Democracy and the Republic (ADR-Mahita)"
+      ],
+      "search_tags": [
+        {
+          "term": "Alliance for Democracy and the Republic (ADR-Mahita)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/NE/NE-LC01/election/NE-LC01-E20201227/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-12-27",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:ne:b406729f84f2de45",
+      "country": "NE",
+      "jurisdiction": "unknown",
+      "official_name": "Niger Party for Democracy and Socialism (PNDS Tarayya)",
+      "short_name": null,
+      "aliases": [
+        "Niger Party for Democracy and Socialism (PNDS Tarayya)"
+      ],
+      "search_tags": [
+        {
+          "term": "Niger Party for Democracy and Socialism (PNDS Tarayya)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/NE/NE-LC01/election/NE-LC01-E20201227/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-12-27",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:ne:cea60dfdcadd9705",
+      "country": "NE",
+      "jurisdiction": "unknown",
+      "official_name": "Niger Patriotic Movement (MPN- KISHIN KASSA)",
+      "short_name": null,
+      "aliases": [
+        "Niger Patriotic Movement (MPN- KISHIN KASSA)"
+      ],
+      "search_tags": [
+        {
+          "term": "Niger Patriotic Movement (MPN- KISHIN KASSA)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/NE/NE-LC01/election/NE-LC01-E20201227/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-12-27",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:ne:e4b9fb2466b8eb91",
+      "country": "NE",
+      "jurisdiction": "unknown",
+      "official_name": "Social Democratic Rally (RSD Gaskiya)",
+      "short_name": null,
+      "aliases": [
+        "Social Democratic Rally (RSD Gaskiya)"
+      ],
+      "search_tags": [
+        {
+          "term": "Social Democratic Rally (RSD Gaskiya)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/NE/NE-LC01/election/NE-LC01-E20201227/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-12-27",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:ne:e4f1e97712f469d1",
+      "country": "NE",
+      "jurisdiction": "unknown",
+      "official_name": "Democratic Alternation for Equity in Niger (ADEN-Karkara)",
+      "short_name": null,
+      "aliases": [
+        "Democratic Alternation for Equity in Niger (ADEN-Karkara)"
+      ],
+      "search_tags": [
+        {
+          "term": "Democratic Alternation for Equity in Niger (ADEN-Karkara)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/NE/NE-LC01/election/NE-LC01-E20201227/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2020-12-27",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:tn:0451d5e3c697dc36",
+      "country": "TN",
+      "jurisdiction": "unknown",
+      "official_name": "Al-Karama Coalition",
+      "short_name": null,
+      "aliases": [
+        "Al-Karama Coalition"
+      ],
+      "search_tags": [
+        {
+          "term": "Al-Karama Coalition",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/TN/TN-LC01/election/TN-LC01-E20191006/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2019-10-06",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:tn:1d082de49e807003",
+      "country": "TN",
+      "jurisdiction": "unknown",
+      "official_name": "Democratic and Social Union",
+      "short_name": null,
+      "aliases": [
+        "Democratic and Social Union"
+      ],
+      "search_tags": [
+        {
+          "term": "Democratic and Social Union",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/TN/TN-LC01/election/TN-LC01-E20191006/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2019-10-06",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:tn:301ffa4228ea8f32",
+      "country": "TN",
+      "jurisdiction": "unknown",
+      "official_name": "Republican People's Union",
+      "short_name": null,
+      "aliases": [
+        "Republican People's Union"
+      ],
+      "search_tags": [
+        {
+          "term": "Republican People's Union",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/TN/TN-LC01/election/TN-LC01-E20191006/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2019-10-06",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:tn:309ef8af85f18f29",
+      "country": "TN",
+      "jurisdiction": "unknown",
+      "official_name": "Errahma",
+      "short_name": null,
+      "aliases": [
+        "Errahma"
+      ],
+      "search_tags": [
+        {
+          "term": "Errahma",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/TN/TN-LC01/election/TN-LC01-E20191006/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2019-10-06",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:tn:4168c3b6284d8266",
+      "country": "TN",
+      "jurisdiction": "unknown",
+      "official_name": "Afek Tounes",
+      "short_name": null,
+      "aliases": [
+        "Afek Tounes"
+      ],
+      "search_tags": [
+        {
+          "term": "Afek Tounes",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/TN/TN-LC01/election/TN-LC01-E20191006/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2019-10-06",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:tn:681500b431bb0e22",
+      "country": "TN",
+      "jurisdiction": "unknown",
+      "official_name": "Nidaa Tounes",
+      "short_name": null,
+      "aliases": [
+        "Nidaa Tounes"
+      ],
+      "search_tags": [
+        {
+          "term": "Nidaa Tounes",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/TN/TN-LC01/election/TN-LC01-E20191006/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2019-10-06",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:tn:945e8ddb23098237",
+      "country": "TN",
+      "jurisdiction": "unknown",
+      "official_name": "Heart of Tunisia",
+      "short_name": null,
+      "aliases": [
+        "Heart of Tunisia"
+      ],
+      "search_tags": [
+        {
+          "term": "Heart of Tunisia",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/TN/TN-LC01/election/TN-LC01-E20191006/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2019-10-06",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:tn:9a5a5dcac9d2cc65",
+      "country": "TN",
+      "jurisdiction": "unknown",
+      "official_name": "Free Destourian Party",
+      "short_name": null,
+      "aliases": [
+        "Free Destourian Party"
+      ],
+      "search_tags": [
+        {
+          "term": "Free Destourian Party",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/TN/TN-LC01/election/TN-LC01-E20191006/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2019-10-06",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:tn:ab20ae62079dc054",
+      "country": "TN",
+      "jurisdiction": "unknown",
+      "official_name": "Echaâb Movement (People's Movement)",
+      "short_name": null,
+      "aliases": [
+        "Echaâb Movement (People's Movement)"
+      ],
+      "search_tags": [
+        {
+          "term": "Echaâb Movement (People's Movement)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/TN/TN-LC01/election/TN-LC01-E20191006/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2019-10-06",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:tn:b781323afb94b652",
+      "country": "TN",
+      "jurisdiction": "unknown",
+      "official_name": "Ennahdha",
+      "short_name": null,
+      "aliases": [
+        "Ennahdha"
+      ],
+      "search_tags": [
+        {
+          "term": "Ennahdha",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/TN/TN-LC01/election/TN-LC01-E20191006/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2019-10-06",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:tn:cc3e75264bf9f1b8",
+      "country": "TN",
+      "jurisdiction": "unknown",
+      "official_name": "Al-Badil Ettounsi Party",
+      "short_name": null,
+      "aliases": [
+        "Al-Badil Ettounsi Party"
+      ],
+      "search_tags": [
+        {
+          "term": "Al-Badil Ettounsi Party",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/TN/TN-LC01/election/TN-LC01-E20191006/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2019-10-06",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:tn:d56fdd62729739c4",
+      "country": "TN",
+      "jurisdiction": "unknown",
+      "official_name": "Tahya Tounes",
+      "short_name": null,
+      "aliases": [
+        "Tahya Tounes"
+      ],
+      "search_tags": [
+        {
+          "term": "Tahya Tounes",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/TN/TN-LC01/election/TN-LC01-E20191006/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2019-10-06",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:tn:dcf7fef2b082af23",
+      "country": "TN",
+      "jurisdiction": "unknown",
+      "official_name": "Popular Front",
+      "short_name": null,
+      "aliases": [
+        "Popular Front"
+      ],
+      "search_tags": [
+        {
+          "term": "Popular Front",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/TN/TN-LC01/election/TN-LC01-E20191006/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2019-10-06",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:tn:e471a0c3cafd187f",
+      "country": "TN",
+      "jurisdiction": "unknown",
+      "official_name": "Machrou Tounes Movement",
+      "short_name": null,
+      "aliases": [
+        "Machrou Tounes Movement"
+      ],
+      "search_tags": [
+        {
+          "term": "Machrou Tounes Movement",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/TN/TN-LC01/election/TN-LC01-E20191006/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2019-10-06",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:tn:f3c4caf1b92a346d",
+      "country": "TN",
+      "jurisdiction": "unknown",
+      "official_name": "Democratic Current",
+      "short_name": null,
+      "aliases": [
+        "Democratic Current"
+      ],
+      "search_tags": [
+        {
+          "term": "Democratic Current",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/TN/TN-LC01/election/TN-LC01-E20191006/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2019-10-06",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:ws:8919f339546a025f",
+      "country": "WS",
+      "jurisdiction": "unknown",
+      "official_name": "Faatuatua ile Atua Samoa ua Tasi (FAST)",
+      "short_name": null,
+      "aliases": [
+        "Faatuatua ile Atua Samoa ua Tasi (FAST)"
+      ],
+      "search_tags": [
+        {
+          "term": "Faatuatua ile Atua Samoa ua Tasi (FAST)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/WS/WS-LC01/election/WS-LC01-E20210409/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2021-04-09",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:ws:bf5ef8a1108cae3f",
+      "country": "WS",
+      "jurisdiction": "unknown",
+      "official_name": "Human Rights Protection Party (HRPP)",
+      "short_name": null,
+      "aliases": [
+        "Human Rights Protection Party (HRPP)"
+      ],
+      "search_tags": [
+        {
+          "term": "Human Rights Protection Party (HRPP)",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://data.ipu.org/parliament/WS/WS-LC01/election/WS-LC01-E20210409/",
+        "type": "historical_election_archive",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "accessed_on": "2026-11-25",
+        "election_on": "2021-04-09",
+        "licence_basis": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:zm:0188c8fc5dbe20d6",
+      "country": "ZM",
+      "jurisdiction": "unknown",
+      "official_name": "NAREP",
+      "short_name": null,
+      "aliases": [
+        "NAREP"
+      ],
+      "search_tags": [
+        {
+          "term": "NAREP",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://www.elections.org.zm/?p=3957",
+        "type": "historical_election_archive",
+        "publisher": "Electoral Commission of Zambia",
+        "accessed_on": "2026-11-25",
+        "election_on": "2021-08-12",
+        "licence_basis": "review_required",
+        "scope_note": "Party abbreviations listed for valid presidential nominations on 10 July 2021; expansion and legal status unverified."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:zm:3356294862708051",
+      "country": "ZM",
+      "jurisdiction": "unknown",
+      "official_name": "LM",
+      "short_name": null,
+      "aliases": [
+        "LM"
+      ],
+      "search_tags": [
+        {
+          "term": "LM",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://www.elections.org.zm/?p=3957",
+        "type": "historical_election_archive",
+        "publisher": "Electoral Commission of Zambia",
+        "accessed_on": "2026-11-25",
+        "election_on": "2021-08-12",
+        "licence_basis": "review_required",
+        "scope_note": "Party abbreviations listed for valid presidential nominations on 10 July 2021; expansion and legal status unverified."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:zm:33714448628775ea",
+      "country": "ZM",
+      "jurisdiction": "unknown",
+      "official_name": "DP",
+      "short_name": null,
+      "aliases": [
+        "DP"
+      ],
+      "search_tags": [
+        {
+          "term": "DP",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://www.elections.org.zm/?p=3957",
+        "type": "historical_election_archive",
+        "publisher": "Electoral Commission of Zambia",
+        "accessed_on": "2026-11-25",
+        "election_on": "2021-08-12",
+        "licence_basis": "review_required",
+        "scope_note": "Party abbreviations listed for valid presidential nominations on 10 July 2021; expansion and legal status unverified."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:zm:33b1364862bd4215",
+      "country": "ZM",
+      "jurisdiction": "unknown",
+      "official_name": "SP",
+      "short_name": null,
+      "aliases": [
+        "SP"
+      ],
+      "search_tags": [
+        {
+          "term": "SP",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://www.elections.org.zm/?p=3957",
+        "type": "historical_election_archive",
+        "publisher": "Electoral Commission of Zambia",
+        "accessed_on": "2026-11-25",
+        "election_on": "2021-08-12",
+        "licence_basis": "review_required",
+        "scope_note": "Party abbreviations listed for valid presidential nominations on 10 July 2021; expansion and legal status unverified."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:zm:33b54e4862c153b4",
+      "country": "ZM",
+      "jurisdiction": "unknown",
+      "official_name": "PF",
+      "short_name": null,
+      "aliases": [
+        "PF"
+      ],
+      "search_tags": [
+        {
+          "term": "PF",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://www.elections.org.zm/?p=3957",
+        "type": "historical_election_archive",
+        "publisher": "Electoral Commission of Zambia",
+        "accessed_on": "2026-11-25",
+        "election_on": "2021-08-12",
+        "licence_basis": "review_required",
+        "scope_note": "Party abbreviations listed for valid presidential nominations on 10 July 2021; expansion and legal status unverified."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:zm:34a3f0931ed17904",
+      "country": "ZM",
+      "jurisdiction": "unknown",
+      "official_name": "UNIP",
+      "short_name": null,
+      "aliases": [
+        "UNIP"
+      ],
+      "search_tags": [
+        {
+          "term": "UNIP",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://www.elections.org.zm/?p=3957",
+        "type": "historical_election_archive",
+        "publisher": "Electoral Commission of Zambia",
+        "accessed_on": "2026-11-25",
+        "election_on": "2021-08-12",
+        "licence_basis": "review_required",
+        "scope_note": "Party abbreviations listed for valid presidential nominations on 10 July 2021; expansion and legal status unverified."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:zm:4637449328d7fa09",
+      "country": "ZM",
+      "jurisdiction": "unknown",
+      "official_name": "UPND",
+      "short_name": null,
+      "aliases": [
+        "UPND"
+      ],
+      "search_tags": [
+        {
+          "term": "UPND",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://www.elections.org.zm/?p=3957",
+        "type": "historical_election_archive",
+        "publisher": "Electoral Commission of Zambia",
+        "accessed_on": "2026-11-25",
+        "election_on": "2021-08-12",
+        "licence_basis": "review_required",
+        "scope_note": "Party abbreviations listed for valid presidential nominations on 10 July 2021; expansion and legal status unverified."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:zm:464b369328e88b49",
+      "country": "ZM",
+      "jurisdiction": "unknown",
+      "official_name": "UPPZ",
+      "short_name": null,
+      "aliases": [
+        "UPPZ"
+      ],
+      "search_tags": [
+        {
+          "term": "UPPZ",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://www.elections.org.zm/?p=3957",
+        "type": "historical_election_archive",
+        "publisher": "Electoral Commission of Zambia",
+        "accessed_on": "2026-11-25",
+        "election_on": "2021-08-12",
+        "licence_basis": "review_required",
+        "scope_note": "Party abbreviations listed for valid presidential nominations on 10 July 2021; expansion and legal status unverified."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:zm:4f7963788bc6e7b0",
+      "country": "ZM",
+      "jurisdiction": "unknown",
+      "official_name": "3RD LM",
+      "short_name": null,
+      "aliases": [
+        "3RD LM"
+      ],
+      "search_tags": [
+        {
+          "term": "3RD LM",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://www.elections.org.zm/?p=3957",
+        "type": "historical_election_archive",
+        "publisher": "Electoral Commission of Zambia",
+        "accessed_on": "2026-11-25",
+        "election_on": "2021-08-12",
+        "licence_basis": "review_required",
+        "scope_note": "Party abbreviations listed for valid presidential nominations on 10 July 2021; expansion and legal status unverified."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:zm:6733bcabbf34d9e1",
+      "country": "ZM",
+      "jurisdiction": "unknown",
+      "official_name": "PNUP",
+      "short_name": null,
+      "aliases": [
+        "PNUP"
+      ],
+      "search_tags": [
+        {
+          "term": "PNUP",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://www.elections.org.zm/?p=3957",
+        "type": "historical_election_archive",
+        "publisher": "Electoral Commission of Zambia",
+        "accessed_on": "2026-11-25",
+        "election_on": "2021-08-12",
+        "licence_basis": "review_required",
+        "scope_note": "Party abbreviations listed for valid presidential nominations on 10 July 2021; expansion and legal status unverified."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:zm:99c602ff3aa999f8",
+      "country": "ZM",
+      "jurisdiction": "unknown",
+      "official_name": "NHP",
+      "short_name": null,
+      "aliases": [
+        "NHP"
+      ],
+      "search_tags": [
+        {
+          "term": "NHP",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://www.elections.org.zm/?p=3957",
+        "type": "historical_election_archive",
+        "publisher": "Electoral Commission of Zambia",
+        "accessed_on": "2026-11-25",
+        "election_on": "2021-08-12",
+        "licence_basis": "review_required",
+        "scope_note": "Party abbreviations listed for valid presidential nominations on 10 July 2021; expansion and legal status unverified."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:zm:9e64b3ffce7efc86",
+      "country": "ZM",
+      "jurisdiction": "unknown",
+      "official_name": "PAC",
+      "short_name": null,
+      "aliases": [
+        "PAC"
+      ],
+      "search_tags": [
+        {
+          "term": "PAC",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://www.elections.org.zm/?p=3957",
+        "type": "historical_election_archive",
+        "publisher": "Electoral Commission of Zambia",
+        "accessed_on": "2026-11-25",
+        "election_on": "2021-08-12",
+        "licence_basis": "review_required",
+        "scope_note": "Party abbreviations listed for valid presidential nominations on 10 July 2021; expansion and legal status unverified."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:zm:9e71daffce89c927",
+      "country": "ZM",
+      "jurisdiction": "unknown",
+      "official_name": "PEP",
+      "short_name": null,
+      "aliases": [
+        "PEP"
+      ],
+      "search_tags": [
+        {
+          "term": "PEP",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://www.elections.org.zm/?p=3957",
+        "type": "historical_election_archive",
+        "publisher": "Electoral Commission of Zambia",
+        "accessed_on": "2026-11-25",
+        "election_on": "2021-08-12",
+        "licence_basis": "review_required",
+        "scope_note": "Party abbreviations listed for valid presidential nominations on 10 July 2021; expansion and legal status unverified."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:zm:b39691ff493c8e08",
+      "country": "ZM",
+      "jurisdiction": "unknown",
+      "official_name": "MMD",
+      "short_name": null,
+      "aliases": [
+        "MMD"
+      ],
+      "search_tags": [
+        {
+          "term": "MMD",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://www.elections.org.zm/?p=3957",
+        "type": "historical_election_archive",
+        "publisher": "Electoral Commission of Zambia",
+        "accessed_on": "2026-11-25",
+        "election_on": "2021-08-12",
+        "licence_basis": "review_required",
+        "scope_note": "Party abbreviations listed for valid presidential nominations on 10 July 2021; expansion and legal status unverified."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:zm:b4ae39581f85ec44",
+      "country": "ZM",
+      "jurisdiction": "unknown",
+      "official_name": "ZUSD",
+      "short_name": null,
+      "aliases": [
+        "ZUSD"
+      ],
+      "search_tags": [
+        {
+          "term": "ZUSD",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://www.elections.org.zm/?p=3957",
+        "type": "historical_election_archive",
+        "publisher": "Electoral Commission of Zambia",
+        "accessed_on": "2026-11-25",
+        "election_on": "2021-08-12",
+        "licence_basis": "review_required",
+        "scope_note": "Party abbreviations listed for valid presidential nominations on 10 July 2021; expansion and legal status unverified."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    },
+    {
+      "id": "historic:zm:f82dcdff6fe2a5c9",
+      "country": "ZM",
+      "jurisdiction": "unknown",
+      "official_name": "EFF",
+      "short_name": null,
+      "aliases": [
+        "EFF"
+      ],
+      "search_tags": [
+        {
+          "term": "EFF",
+          "match_mode": "exact_phrase",
+          "origin": "historical_electoral_label"
+        }
+      ],
+      "entity_kind": "electoral_label",
+      "party_status": "not_verified",
+      "record_status": "candidate_unverified",
+      "social_accounts": [],
+      "social_status": "not_verified",
+      "valid_from": null,
+      "valid_to": null,
+      "source": {
+        "url": "https://www.elections.org.zm/?p=3957",
+        "type": "historical_election_archive",
+        "publisher": "Electoral Commission of Zambia",
+        "accessed_on": "2026-11-25",
+        "election_on": "2021-08-12",
+        "licence_basis": "review_required",
+        "scope_note": "Party abbreviations listed for valid presidential nominations on 10 July 2021; expansion and legal status unverified."
+      },
+      "review": {
+        "last_checked_on": null,
+        "next_check_on": null,
+        "method": "pending_source_and_rights_review",
+        "manual_review_required": true
+      }
+    }
+  ]
+}
