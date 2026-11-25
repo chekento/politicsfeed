@@ -17,6 +17,9 @@ PREFIX = "PF_FEEDBACK_V1\n"
 MAX_BODY = 10000
 LOCK = threading.Lock()
 ATTEMPTS = []
+RESULT_LOCK = threading.Lock()
+RESULT_CACHE = None
+RESULT_TTL = 30
 
 def validate(data):
     if not isinstance(data, dict) or set(data) != {"schema","rating_tenths","liked","feedback"}:
@@ -85,17 +88,58 @@ def take_slot():
         ATTEMPTS.append(now)
         return True
 
+
+def public_results(token, collector):
+    """Only counts of app ratings/features; never issue bodies, identities or text."""
+    global RESULT_CACHE
+    if not collector:
+        raise RuntimeError("collector not configured")
+    with RESULT_LOCK:
+        now=time.monotonic()
+        if RESULT_CACHE and RESULT_CACHE[0]==collector and now-RESULT_CACHE[1]<RESULT_TTL:
+            return RESULT_CACHE[2]
+        # Import here to avoid a circular module import at startup.
+        from scripts.feedback_report import aggregate
+        issues=[]
+        for page in range(1,101):
+            rows=github_request(f"/repos/{REPO}/issues?state=all&per_page=100&page={page}&sort=created&direction=asc",token)
+            if not isinstance(rows,list):raise RuntimeError("unexpected issue list")
+            issues.extend(rows)
+            if len(rows)<100:break
+        else:raise RuntimeError("pagination ceiling reached")
+        result=aggregate(issues,collector)
+        # Explicit allowlist: never return free text, issue metadata or text counts.
+        public={"schema":1,"count":result["count"],"average":result["average"],
+                "scores":[result["scores"].get(i,0) for i in range(1,51)],
+                "liked":result["liked"],
+                "as_of":datetime.now(timezone.utc).isoformat()}
+        RESULT_CACHE=(collector,time.monotonic(),public)
+        return public
+
+def invalidate_results():
+    global RESULT_CACHE
+    with RESULT_LOCK:
+        RESULT_CACHE=None
+
 def application(environ,start_response):
-    def reply(status,accepted=False):
-        body=json.dumps({"accepted":accepted}).encode()
+    def reply(status,accepted=False,results=None):
+        payload={"accepted":accepted} if results is None else results
+        body=json.dumps(payload).encode()
         start_response(status,[("Content-Type","application/json"),("Cache-Control","no-store"),("X-Content-Type-Options","nosniff"),("Content-Length",str(len(body)))])
         return [body]
-    if environ.get("PATH_INFO")!="/api/feedback" or environ.get("REQUEST_METHOD")!="POST":
+    path=environ.get("PATH_INFO")
+    method=environ.get("REQUEST_METHOD")
+    if (path,method) not in (("/api/feedback","POST"),("/api/feedback/results","GET")):
         return reply("404 Not Found")
     origin=os.environ.get("PF_FEEDBACK_ORIGIN","")
     token=os.environ.get("PF_FEEDBACK_GITHUB_TOKEN","")
     if os.environ.get("PF_FEEDBACK_ENABLED")!="1" or not token or not origin.startswith("https://"):
         return reply("503 Service Unavailable")
+    if method=="GET":
+        try:
+            return reply("200 OK",results=public_results(token,os.environ.get("PF_FEEDBACK_COLLECTOR_LOGIN","").strip()))
+        except Exception:
+            return reply("503 Service Unavailable")
     if environ.get("HTTP_ORIGIN")!=origin or environ.get("CONTENT_TYPE","").split(";")[0].strip()!="application/json":
         return reply("403 Forbidden")
     try:
@@ -112,4 +156,5 @@ def application(environ,start_response):
     except Exception:
         # Do not log or return personal text or credentials. Outcome could be uncertain.
         return reply("502 Bad Gateway")
+    invalidate_results()
     return reply("201 Created",True)
