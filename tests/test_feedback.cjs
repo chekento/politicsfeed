@@ -1,6 +1,6 @@
 "use strict";
 const assert=require("node:assert/strict");
-const {payload,choices}=require("../feedback.js");
+const {payload,choices,validateResults}=require("../feedback.js");
 assert.equal(choices.length,10);
 for(let i=1;i<=50;i++)assert.equal(payload(String(i),[],"").rating_tenths,i);
 assert.deepEqual(payload("37",["design","news"]," Danke "),{schema:1,rating_tenths:37,liked:["design","news"],feedback:"Danke"});
@@ -9,3 +9,15 @@ assert.throws(()=>payload(30,["design","design"],""));
 assert.throws(()=>payload(30,["unknown"],""));
 assert.throws(()=>payload(30,[],"x".repeat(1501)));
 console.log("Feedback payload validation passed");
+
+const empty={schema:1,count:0,average:null,scores:Array(50).fill(0),liked:Object.fromEntries(choices.map(k=>[k,0])),as_of:"2026-11-25T12:00:00Z"};
+assert.equal(validateResults(empty,choices).average,null);
+const one={...empty,count:1,average:"3.70",scores:empty.scores.map((_,i)=>i===36?1:0),liked:{...empty.liked,atlas:1}};
+assert.equal(validateResults(one,choices).count,1);
+assert.throws(()=>validateResults({...one,average:"4.00"},choices));
+assert.throws(()=>validateResults({...one,count:2},choices));
+assert.throws(()=>validateResults({...one,liked:{...one.liked,atlas:2}},choices));
+assert.throws(()=>validateResults({...one,scores:[1]},choices));
+assert.throws(()=>validateResults({...one,as_of:"unknown"},choices));
+assert.equal(validateResults({...one,feedback:"private"},choices).feedback,undefined);
+console.log("Feedback aggregate validation passed");
