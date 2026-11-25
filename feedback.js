@@ -28,7 +28,9 @@
       }
     }catch{}
   }
-  trigger.addEventListener("click",()=>{dialog.showModal();config();});
+  function open(){if(!dialog.open)dialog.showModal();config();}
+  trigger.addEventListener("click",open);
+  if(location.protocol==="https:"&&location.pathname.endsWith("/feedback"))open();
   document.getElementById("pf-feedback-close").addEventListener("click",()=>dialog.close());
   function collect(){return payload(slider.value,[...form.querySelectorAll("input[name=liked]:checked")].map(x=>x.value),form.elements.feedback.value);}
   copy.addEventListener("click",async()=>{
