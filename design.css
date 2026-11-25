@@ -463,3 +463,19 @@ input::placeholder,textarea::placeholder{color:#aac5d3;opacity:1}
 .pf-result-detail[open] {max-height:26rem;overflow:auto}
 @media(prefers-reduced-motion:no-preference){.pf-result-panel,.pf-result-metrics{animation:pf-detail-arrival 220ms ease both}}
 .reduce-motion .pf-result-panel,.reduce-motion .pf-result-metrics{animation:none!important}
+
+/* Global catalogue coverage – neutral inventory and transport status. */
+.coverage-workspace {margin-block:1rem;min-width:0}
+.coverage-workspace .stats {grid-template-columns:repeat(auto-fit,minmax(min(100%,145px),1fr))}
+.coverage-list {display:grid;gap:.6rem;max-height:34rem;overflow:auto;overscroll-behavior:contain;padding:.2rem}
+.coverage-country {border:1px solid var(--muted);border-radius:12px;padding:.8rem;display:grid;gap:.65rem;min-width:0;background:var(--panel)}
+.coverage-country-heading {display:flex;align-items:baseline;justify-content:space-between;gap:.7rem}
+.coverage-country-heading small,.coverage-country-counts small {color:var(--muted);font-size:.78rem}
+.coverage-country-counts {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.4rem}
+.coverage-country-counts>div {display:grid;gap:.2rem;min-width:0;overflow-wrap:anywhere}
+.coverage-country-counts strong {font-variant-numeric:tabular-nums;color:var(--text)}
+.coverage-country-actions {display:flex;flex-wrap:wrap;gap:.4rem}
+.coverage-country-actions .btn {min-height:44px}
+@media(max-width:540px){.coverage-country-counts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(prefers-reduced-motion:no-preference){.coverage-workspace{animation:pf-detail-arrival 220ms ease both}}
+.reduce-motion .coverage-workspace{animation:none!important}
