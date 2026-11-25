@@ -2,6 +2,18 @@
 
 Im Wahlzentrum unter **Parlamentswahlen** öffnet die Suche Länder anhand des lokalisierten Namens oder des zweistelligen Ländercodes. Die Liste beginnt mit den neuesten erfassten Wahlterminen. Ein Wahlbericht zeigt den Zeitraum, die im Bericht genannten Gruppen und vorhandene Sitzangaben. Über „Parteien dieses Landes ansehen“ gelangt man in den gefilterten Parteienkatalog.
 
+## Kammerprofile vom 23. November 2026
+
+Die Schaltfläche **Parlamentskammern** am Anfang des Wahlberichts springt direkt zum Profil. Von dort öffnet sich das Regierungsregister desselben Landes. [Kammerprofil Deutschlands bei 360 Pixeln Breite](screenshots/kammerprofil-mobil.png)
+
+Die Parlamentsansicht und das Regierungsregister zeigen 278 Kammern in 193 Projektländern. Für Palästina und den Vatikan fehlt in dieser Ausgabe ein Kammerprofil. Die Kammernamen stammen aus den englischen und französischen IPU-Feldern. Für 268 Kammern liegt eine Mitgliederzahl vor. Das Datum am Wert bezeichnet den Beginn der IPU-Beobachtung. Das Datum der Gesamtausgabe steht separat im Profil. Suspendierungen und fehlende Angaben sind ausdrücklich gekennzeichnet.
+
+Der Import verbindet die vollständigen IPU-Sammlungen `parliaments` und `chambers` anhand von Länderkennung, Kammerkennung und der am Stichtag gültigen Struktur. Historische Oberhäuser von heutigen Einkammersystemen bleiben im Quellarchiv. Kammerprofile gelangen über das Regierungsdatenpaket auf vorhandene Installationen mit Unterstützung für Kammerprofile. Ältere Server können das Zusatzfeld weglassen. Für die Bearbeitung und Weiterverwendung gilt dieselbe IPU-Lizenz wie beim Wahlarchiv.
+
+```sh
+python scripts/import_legislatures.py --cache /tmp/parline-2026-11-23 --as-of 2026-11-23 --output data/legislatures.json
+```
+
 ## Ausgabe vom 22. November 2026
 
 Der Import verknüpft die beiden IPU-Parline-API-Sammlungen zu Wahlen und politischen Gruppen. Je Projektland wird die zeitlich jüngste im Datenbestand bis zum Stichtag abgeschlossene Wahl der unteren beziehungsweise einzigen Parlamentskammer ausgewählt. Der Stichtag ist das Abrufdatum. Der angezeigte Wahlzeitraum stammt aus den Datumsfeldern. Die Kennung im Quellenlink wird unverändert übernommen.

@@ -26,11 +26,13 @@ def packages():
     calendar["events"].append({**calendar["events"][0],"id":"fixture-election","area":"Testwahlgebiet A","day":"2027-02-01"})
     gov=read("data/governments.json")
     gov["entities"][0]["original_name"]="Testregierung Datenverbindung"
+    chambers=read("data/legislatures.json")
+    chambers["profiles"]["DE"]["chambers"][0]["name"]["en"]="Updated chamber fixture"
     directory=read("config/regions.json")
     next(row for row in directory["nodes"] if row.get("official_code")=="06415")["name"]="Hanau Testausgabe"
     raw={"regions":{"directory":directory,"boundaries":read("data/geo/germany-districts.geojson")},"elections":{"calendar":calendar,"parliaments":read("data/elections/parliaments.json"),"institutions":read("data/elections/institutions.json"),"europe":read("data/elections/european-parliament.json"),"europeSeries":read("data/elections/europe-series.json"),"campaign":read("data/elections/campaign.json")},"parties":{"registry":registry,"coverage":coverage},
-         "governments":{"registry":gov,"chronicle":read("data/government-events.json")}}
-    return {dataset:{"schema":1,"dataset":dataset,"published_at":"2026-11-23T11:00:00.000Z","payload":payload}
+         "governments":{"registry":gov,"chronicle":read("data/government-events.json"),"legislatures":chambers}}
+    return {dataset:{"schema":1,"dataset":dataset,"published_at":"2026-11-25T11:00:00.000Z","payload":payload}
             for dataset,payload in raw.items()}
 
 server=subprocess.Popen(["python3","-m","http.server","8785","--bind","127.0.0.1"],cwd=ROOT,
@@ -55,7 +57,7 @@ try:
             route.fulfill(json=data[dataset],headers={"access-control-allow-origin":"*"})
         page=browser.new_page(viewport={"width":390,"height":844})
         page.on("pageerror",lambda error:errors.append(str(error)))
-        page.clock.set_fixed_time("2026-11-23T12:00:00Z")
+        page.clock.set_fixed_time("2026-11-25T12:00:00Z")
         page.route(BASE+"*.json",endpoint)
         page.goto("http://127.0.0.1:8785/#settings",wait_until="networkidle")
         assert not calls,"Unconnected app must never call the live server"
@@ -65,6 +67,7 @@ try:
         assert sorted(calls)==["elections","governments","parties","regions"]
         assert page.evaluate("partyRegistry.parties.length")==len(data["parties"]["payload"]["registry"]["parties"])
         assert page.evaluate("governmentRegistry.entities[0].original_name")=="Testregierung Datenverbindung"
+        assert page.evaluate("legislatureDirectory.profiles.DE.chambers.length")==2
         page.locator("[data-destination=elections]").click()
         expect(page.locator("[data-calendar-id=fixture-election]")).to_contain_text("Testwahlgebiet A")
 
@@ -72,11 +75,13 @@ try:
         assert page.evaluate('districtLayer.districts.get("06415").name')=="Hanau Testausgabe"
         # An older server can publish a fresh calendar without re-sending both supplements.
         del data["elections"]["payload"]["campaign"],data["elections"]["payload"]["europeSeries"]
-        data["regions"]["published_at"]="2026-11-23T11:15:00.000Z"
+        del data["governments"]["payload"]["legislatures"]
+        data["governments"]["published_at"]="2026-11-25T11:15:00.000Z"
+        data["regions"]["published_at"]="2026-11-25T11:15:00.000Z"
         data["regions"]["payload"]["boundaries"]["features"].pop()
-        data["elections"]["published_at"]="2026-11-23T11:15:00.000Z"
+        data["elections"]["published_at"]="2026-11-25T11:15:00.000Z"
         data["elections"]["payload"]["calendar"]["events"][-1]["area"]="Testwahlgebiet B"
-        data["parties"]["published_at"]="2026-11-23T11:15:00.000Z"
+        data["parties"]["published_at"]="2026-11-25T11:15:00.000Z"
         data["parties"]["payload"]["coverage"]["candidate_party_entries"]=0
         page.get_by_role("button",name="Aktualisieren",exact=True).click()
         expect(page.locator("[data-calendar-id=fixture-election]")).to_contain_text("Testwahlgebiet B")
@@ -87,10 +92,11 @@ try:
         expect(page.locator("[data-live-catalog-status=regions]")).to_contain_text("Abruf fehlgeschlagen")
         assert page.evaluate('districtLayer.features.size')==401
         page.get_by_label("Automatisch bei geöffneter App prüfen",exact=False).check()
+        assert page.evaluate("legislatureDirectory.profiles.DE.chambers.length")==2
         page.locator("[data-destination=elections]").click()
-        data["elections"]["published_at"]="2026-11-23T12:15:00.000Z"
+        data["elections"]["published_at"]="2026-11-25T12:15:00.000Z"
         data["elections"]["payload"]["calendar"]["events"][-1]["area"]="Testwahlgebiet C"
-        page.clock.set_fixed_time("2026-11-23T12:31:00Z")
+        page.clock.set_fixed_time("2026-11-25T12:31:00Z")
         page.evaluate("window.dispatchEvent(new Event('online'))")
         expect(page.get_by_role("button",name="Neue Daten anzeigen")).to_be_visible()
         expect(page.locator("[data-calendar-id=fixture-election]")).to_contain_text("Testwahlgebiet B")
@@ -98,13 +104,15 @@ try:
         expect(page.locator("[data-calendar-id=fixture-election]")).to_contain_text("Testwahlgebiet C")
 
         # Older data must not replace the already accepted publication.
-        data["elections"]["published_at"]="2026-11-23T11:00:00.000Z"
+        data["elections"]["published_at"]="2026-11-25T11:00:00.000Z"
         data["elections"]["payload"]["calendar"]["events"][-1]["area"]="Alte Revision"
         page.get_by_role("button",name="Aktualisieren",exact=True).click()
         expect(page.locator("[data-live-catalog-status=elections]")).to_contain_text("neueren Stand")
         expect(page.locator("[data-calendar-id=fixture-election]")).to_contain_text("Testwahlgebiet C")
+        assert page.evaluate("legislatureDirectory.profiles.DE.chambers[0].name.en")=="Updated chamber fixture"
         offline=True
         page.reload(wait_until="networkidle")
+        assert page.evaluate("legislatureDirectory.profiles.DE.chambers[0].name.en")=="Updated chamber fixture"
         assert page.evaluate('electionCalendar.europeSeries.turnout["2024"].DE')==64.75
         assert page.evaluate('electionCalendar.campaign.elections.length')==2
         expect(page.locator("[data-calendar-id=fixture-election]")).to_contain_text("Testwahlgebiet C")
@@ -115,6 +123,8 @@ try:
         assert page.evaluate('districtLayer.districts.get("06415").name')=="Hanau Testausgabe"
         page.get_by_role("button",name="Verbindung trennen").click()
         expect(page.get_by_role("button",name="Datenstand prüfen",exact=True)).to_be_disabled()
+        assert page.evaluate("legislatureDirectory.profiles.DE.chambers[0].name.en")!="Updated chamber fixture"
+        assert page.evaluate("legislatureDirectory.profiles.DE.chambers.length")==2
         page.locator("[data-destination=elections]").click()
         expect(page.locator("[data-calendar-id=fixture-election]")).to_have_count(0)
         assert page.evaluate("partyRegistry.parties.length")==read("data/party-coverage.json")["candidate_party_entries"]

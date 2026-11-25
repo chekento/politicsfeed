@@ -3,6 +3,17 @@
   "countries_in_scope": 195,
   "entities": [
     {
+      "id": "gov-ad-official-portal",
+      "country_iso2": "AD",
+      "original_name": "Govern d’Andorra",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.govern.ad/ca/inici",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
+    },
+    {
       "id": "gov-ae-institution-overview",
       "country_iso2": "AE",
       "original_name": "United Arab Emirates — UAE Cabinet",
@@ -12,6 +23,28 @@
       "source_checked_on": "2026-11-15",
       "source_kind": "official_institutional_overview",
       "scope_note": "Amtliche Kabinettsübersicht der Vereinigten Arabischen Emirate; aktuelle Kabinettsmitgliedschaft und Ernennungsdaten werden nicht automatisch übernommen."
+    },
+    {
+      "id": "gov-af-official-portal",
+      "country_iso2": "AF",
+      "original_name": "Ministry of Foreign Affairs",
+      "role": "ministry",
+      "status": "source_verified",
+      "source_url": "https://mfa.gov.af/en/page/33204/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Institutionelle Selbstauskunft des in Kabul tätigen Außenministeriums. Der Eintrag trifft keine Aussage zur diplomatischen Anerkennung."
+    },
+    {
+      "id": "gov-ag-official-portal",
+      "country_iso2": "AG",
+      "original_name": "Government of Antigua and Barbuda",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://ab.gov.ag/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
     },
     {
       "id": "gov-al-executive-overview",
@@ -34,6 +67,17 @@
       "source_checked_on": "2026-11-16",
       "source_kind": "official_institutional_overview",
       "scope_note": "Amtliches Regierungsportal mit Verweisen auf Ministerien und nachgeordnete Behörden; keine Personen oder Amtszeiten übernommen."
+    },
+    {
+      "id": "gov-ao-official-portal",
+      "country_iso2": "AO",
+      "original_name": "Governo de Angola",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://governo.gov.ao/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
     },
     {
       "id": "gov-ar-institution-overview",
@@ -69,6 +113,17 @@
       "scope_note": "Amtliche Übersichtsseite der Ministerien/Regierungsmitglieder beim Prime Minister; keine automatische aktuelle Personenliste."
     },
     {
+      "id": "gov-az-official-portal",
+      "country_iso2": "AZ",
+      "original_name": "Cabinet of Ministers of the Republic of Azerbaijan",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://nk.gov.az/en",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
+    },
+    {
       "id": "gov-ba-executive-overview",
       "country_iso2": "BA",
       "original_name": "Council of Ministers of Bosnia and Herzegovina",
@@ -78,6 +133,28 @@
       "source_checked_on": "2026-11-16",
       "source_kind": "official_institutional_overview",
       "scope_note": "Amtliche Darstellung des gesamtstaatlichen Ministerrats und seiner Ressorts; Entitätenregierungen und konkrete Personen sind nicht als vollständig erfasst behauptet."
+    },
+    {
+      "id": "gov-bb-official-portal",
+      "country_iso2": "BB",
+      "original_name": "Government of Barbados",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.gov.bb/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
+    },
+    {
+      "id": "gov-bd-official-portal",
+      "country_iso2": "BD",
+      "original_name": "মন্ত্রিপরিষদ বিভাগ (Cabinet Division)",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://cabinet.gov.bd/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
     },
     {
       "id": "gov-be-executive-overview",
@@ -91,6 +168,17 @@
       "scope_note": "Offizielle Seite zur belgischen föderalen Regierung; Personenstatus nicht unabhängig als aktuell validiert."
     },
     {
+      "id": "gov-bf-official-portal",
+      "country_iso2": "BF",
+      "original_name": "Service d’Information du Gouvernement",
+      "role": "other_public_institution",
+      "status": "source_verified",
+      "source_url": "https://gouvernement.gov.bf/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Informationsdienst mit Veröffentlichungen der Regierung. Der Eintrag belegt den Herausgeber."
+    },
+    {
       "id": "gov-bg-executive-overview",
       "country_iso2": "BG",
       "original_name": "Council of Ministers of the Republic of Bulgaria",
@@ -100,6 +188,61 @@
       "source_checked_on": "2026-11-16",
       "source_kind": "official_institutional_overview",
       "scope_note": "Amtliches Ministerratsportal mit Kabinettsverweisen; verzeichnet ist die Institution, keine tagesaktuell eigenständig geprüfte Ministerliste."
+    },
+    {
+      "id": "gov-bh-official-portal",
+      "country_iso2": "BH",
+      "original_name": "Ministry of Finance and National Economy",
+      "role": "ministry",
+      "status": "source_verified",
+      "source_url": "https://www.mofne.gov.bh/en/about-the-ministry/organizational-structure/",
+      "source_checked_on": "2026-11-24",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliche Website eines einzelnen Ministeriums. Die Quelle deckt dieses Ressort und seine Veröffentlichungen ab."
+    },
+    {
+      "id": "gov-bi-official-portal",
+      "country_iso2": "BI",
+      "original_name": "Présidence de la République du Burundi",
+      "role": "head_of_state",
+      "status": "source_verified",
+      "source_url": "https://presidence.gov.bi/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zum Präsidialamt. Die Quelle dokumentiert das Amt und seine Veröffentlichungen."
+    },
+    {
+      "id": "gov-bj-official-portal",
+      "country_iso2": "BJ",
+      "original_name": "Gouvernement de la République du Bénin",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.gouv.bj/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
+    },
+    {
+      "id": "gov-bn-official-portal",
+      "country_iso2": "BN",
+      "original_name": "Prime Minister’s Office, Brunei Darussalam",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.pmo.gov.bn/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
+    },
+    {
+      "id": "gov-bo-official-portal",
+      "country_iso2": "BO",
+      "original_name": "Ministerio de la Presidencia",
+      "role": "ministry",
+      "status": "source_verified",
+      "source_url": "https://presidencia.gob.bo/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliche Website eines einzelnen Ministeriums. Die Quelle deckt dieses Ressort und seine Veröffentlichungen ab."
     },
     {
       "id": "gov-br-executive-overview",
@@ -113,6 +256,61 @@
       "scope_note": "Amtlicher institutioneller Quelleneinstieg. Kein vollständiges Kabinett; aktuelle Personenbesetzungen werden daraus nicht automatisch abgeleitet."
     },
     {
+      "id": "gov-bs-official-portal",
+      "country_iso2": "BS",
+      "original_name": "Office of the Prime Minister of The Bahamas",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://opm.gov.bs/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
+    },
+    {
+      "id": "gov-bt-official-portal",
+      "country_iso2": "BT",
+      "original_name": "Ministry of Foreign Affairs and External Trade",
+      "role": "ministry",
+      "status": "source_verified",
+      "source_url": "https://www.mfa.gov.bt/useful-links/government/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliche Website eines einzelnen Ministeriums. Die Quelle deckt dieses Ressort und seine Veröffentlichungen ab."
+    },
+    {
+      "id": "gov-bw-official-portal",
+      "country_iso2": "BW",
+      "original_name": "Ministry of Finance, Botswana",
+      "role": "ministry",
+      "status": "source_verified",
+      "source_url": "https://gov.bw/ministries/ministry-finance",
+      "source_checked_on": "2026-11-24",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliche Website eines einzelnen Ministeriums. Die Quelle deckt dieses Ressort und seine Veröffentlichungen ab."
+    },
+    {
+      "id": "gov-by-official-portal",
+      "country_iso2": "BY",
+      "original_name": "Ministry of Foreign Affairs of the Republic of Belarus",
+      "role": "ministry",
+      "status": "source_verified",
+      "source_url": "https://mfa.gov.by/en/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliche Website eines einzelnen Ministeriums. Die Quelle deckt dieses Ressort und seine Veröffentlichungen ab."
+    },
+    {
+      "id": "gov-bz-official-portal",
+      "country_iso2": "BZ",
+      "original_name": "Government of Belize Press Office",
+      "role": "other_public_institution",
+      "status": "source_verified",
+      "source_url": "https://www.pressoffice.gov.bz/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Informationsdienst mit Veröffentlichungen der Regierung. Der Eintrag belegt den Herausgeber."
+    },
+    {
       "id": "gov-ca-cabinet",
       "country_iso2": "CA",
       "original_name": "Cabinet of Canada",
@@ -122,6 +320,39 @@
       "source_checked_on": "2026-11-11",
       "source_kind": "official_institutional_overview",
       "scope_note": "Canada.ca beschreibt die Institution Cabinet im Regierungssystem; keine einzelne Kabinettsbesetzung oder Regierungskoalition erfasst."
+    },
+    {
+      "id": "gov-cd-official-portal",
+      "country_iso2": "CD",
+      "original_name": "Primature de la République démocratique du Congo",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.primature.gouv.cd/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
+    },
+    {
+      "id": "gov-cf-official-portal",
+      "country_iso2": "CF",
+      "original_name": "Gouvernement de la République centrafricaine",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.gouv.cf/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
+    },
+    {
+      "id": "gov-cg-official-portal",
+      "country_iso2": "CG",
+      "original_name": "Gouvernement de la République du Congo",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://gouvernement.cg/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
     },
     {
       "id": "gov-ch-executive-overview",
@@ -135,6 +366,17 @@
       "scope_note": "Schweizer Bundesrat als siebenköpfiges Kollegialorgan; keine Behauptung über aktuelle einzelne Personenstatus."
     },
     {
+      "id": "gov-ci-official-portal",
+      "country_iso2": "CI",
+      "original_name": "Gouvernement de Côte d’Ivoire",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.gouv.ci/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
+    },
+    {
       "id": "gov-cl-institution-overview",
       "country_iso2": "CL",
       "original_name": "Gobierno de Chile — Instituciones del Estado",
@@ -146,6 +388,28 @@
       "scope_note": "Offizielle Übersicht der chilenischen Ministerien und Exekutivbehörden; daraus werden noch keine Personen oder Amtszeiten importiert."
     },
     {
+      "id": "gov-cm-official-portal",
+      "country_iso2": "CM",
+      "original_name": "Services du Premier Ministre",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.spm.gov.cm/site/",
+      "source_checked_on": "2026-11-24",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
+    },
+    {
+      "id": "gov-cn-official-portal",
+      "country_iso2": "CN",
+      "original_name": "State Council of the People’s Republic of China",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://english.www.gov.cn/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
+    },
+    {
       "id": "gov-co-institution-overview",
       "country_iso2": "CO",
       "original_name": "Presidencia de la República de Colombia — Gabinete ministerial",
@@ -155,6 +419,39 @@
       "source_checked_on": "2026-11-15",
       "source_kind": "official_institutional_overview",
       "scope_note": "Amtliche Kabinettsübersicht der kolumbianischen Präsidentschaft; keine dauerhafte Personen- oder Amtszeitendatenbank übernommen."
+    },
+    {
+      "id": "gov-cr-official-portal",
+      "country_iso2": "CR",
+      "original_name": "Presidencia de la República de Costa Rica",
+      "role": "head_of_state",
+      "status": "source_verified",
+      "source_url": "https://www.presidencia.go.cr/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zum Präsidialamt. Die Quelle dokumentiert das Amt und seine Veröffentlichungen."
+    },
+    {
+      "id": "gov-cu-official-portal",
+      "country_iso2": "CU",
+      "original_name": "Presidencia y Gobierno de la República de Cuba",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.presidencia.gob.cu/es/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
+    },
+    {
+      "id": "gov-cv-official-portal",
+      "country_iso2": "CV",
+      "original_name": "Governo de Cabo Verde",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.governo.cv/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
     },
     {
       "id": "gov-cy-institution-overview",
@@ -190,6 +487,17 @@
       "scope_note": "Offizielle Übersichtsseite des Bundeskabinetts. Kein Import oder aktueller Status einzelner Amtsinhaber; nur Institutionsquelle."
     },
     {
+      "id": "gov-dj-official-portal",
+      "country_iso2": "DJ",
+      "original_name": "Présidence de la République de Djibouti",
+      "role": "head_of_state",
+      "status": "source_verified",
+      "source_url": "https://www.presidence.dj/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zum Präsidialamt. Die Quelle dokumentiert das Amt und seine Veröffentlichungen."
+    },
+    {
       "id": "gov-dk-executive-overview",
       "country_iso2": "DK",
       "original_name": "Regeringen Mette Frederiksen III",
@@ -200,6 +508,50 @@
       "source_document_date": "2026-06-03",
       "source_kind": "official_institutional_overview",
       "scope_note": "Amtlich dokumentierte Regierungsperiode ab 03.06.2026; keine Garantie, dass jede dargestellte Person weiterhin amtierend ist."
+    },
+    {
+      "id": "gov-dm-official-portal",
+      "country_iso2": "DM",
+      "original_name": "Government of Dominica",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://dominica.gov.dm/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
+    },
+    {
+      "id": "gov-do-official-portal",
+      "country_iso2": "DO",
+      "original_name": "Presidencia de la República Dominicana",
+      "role": "head_of_state",
+      "status": "source_verified",
+      "source_url": "https://presidencia.gob.do/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zum Präsidialamt. Die Quelle dokumentiert das Amt und seine Veröffentlichungen."
+    },
+    {
+      "id": "gov-dz-official-portal",
+      "country_iso2": "DZ",
+      "original_name": "Ministry of Foreign Affairs of Algeria",
+      "role": "ministry",
+      "status": "source_verified",
+      "source_url": "https://www.mfa.gov.dz/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliche Website eines einzelnen Ministeriums. Die Quelle deckt dieses Ressort und seine Veröffentlichungen ab."
+    },
+    {
+      "id": "gov-ec-official-portal",
+      "country_iso2": "EC",
+      "original_name": "Presidencia de la República del Ecuador",
+      "role": "head_of_state",
+      "status": "source_verified",
+      "source_url": "https://www.presidencia.gob.ec/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zum Präsidialamt. Die Quelle dokumentiert das Amt und seine Veröffentlichungen."
     },
     {
       "id": "gov-ee-institution-overview",
@@ -224,6 +576,17 @@
       "scope_note": "Amtliche Präsidentschaft mit Mitteilungen und Institutionsinformationen; kein vollständiges Kabinett importiert."
     },
     {
+      "id": "gov-er-official-portal",
+      "country_iso2": "ER",
+      "original_name": "Eritrea Ministry of Information",
+      "role": "ministry",
+      "status": "source_verified",
+      "source_url": "https://shabait.com/",
+      "source_checked_on": "2026-11-24",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliche Website eines einzelnen Ministeriums. Die Quelle deckt dieses Ressort und seine Veröffentlichungen ab."
+    },
+    {
       "id": "gov-es-executive-overview",
       "country_iso2": "ES",
       "original_name": "Consejo de Ministros – Composición del Gobierno",
@@ -235,6 +598,17 @@
       "scope_note": "La-Moncloa-Regierungsübersicht; keine eigenständige aktuelle Amtszeitprüfung."
     },
     {
+      "id": "gov-et-official-portal",
+      "country_iso2": "ET",
+      "original_name": "Office of the Prime Minister of Ethiopia",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.pmo.gov.et/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
+    },
+    {
       "id": "gov-fi-executive-overview",
       "country_iso2": "FI",
       "original_name": "Suomen valtioneuvosto",
@@ -244,6 +618,28 @@
       "source_checked_on": "2026-11-11",
       "source_kind": "official_institutional_overview",
       "scope_note": "Finnisches Regierungs-/Ministerienverzeichnis; Aufbau der Ministerien, keine aktuellen Ministerpersonen erfasst."
+    },
+    {
+      "id": "gov-fj-official-portal",
+      "country_iso2": "FJ",
+      "original_name": "Fiji Government",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.fiji.gov.fj/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
+    },
+    {
+      "id": "gov-fm-official-portal",
+      "country_iso2": "FM",
+      "original_name": "Government of the Federated States of Micronesia",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://gov.fm/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
     },
     {
       "id": "gov-fr-executive-overview",
@@ -258,6 +654,17 @@
       "scope_note": "Regierungszusammensetzung gemäß amtlicher Übersichtsseite; Ankündigungsstand 26.02.2026, spätere Änderungen nicht einzeln geprüft."
     },
     {
+      "id": "gov-ga-official-portal",
+      "country_iso2": "GA",
+      "original_name": "Présidence de la République gabonaise",
+      "role": "head_of_state",
+      "status": "source_verified",
+      "source_url": "https://presidence.ga/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zum Präsidialamt. Die Quelle dokumentiert das Amt und seine Veröffentlichungen."
+    },
+    {
       "id": "gov-gb-executive-overview",
       "country_iso2": "GB",
       "original_name": "Cabinet of the United Kingdom",
@@ -267,6 +674,28 @@
       "source_checked_on": "2026-11-11",
       "source_kind": "official_institutional_overview",
       "scope_note": "Amtliches Verzeichnis der Minister und Zuständigkeiten; kein dauerhaft aktueller Personal-Snapshot."
+    },
+    {
+      "id": "gov-gd-official-portal",
+      "country_iso2": "GD",
+      "original_name": "Government of Grenada",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.gov.gd/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
+    },
+    {
+      "id": "gov-ge-official-portal",
+      "country_iso2": "GE",
+      "original_name": "Ministry of Foreign Affairs of Georgia",
+      "role": "ministry",
+      "status": "source_verified",
+      "source_url": "https://www.mfa.gov.ge/en/minister",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliche Website eines einzelnen Ministeriums. Die Quelle deckt dieses Ressort und seine Veröffentlichungen ab."
     },
     {
       "id": "gov-gh-institution-overview",
@@ -280,6 +709,39 @@
       "scope_note": "Amtliche Präsidentschaft mit Kabinettsverweisen; keine Namen oder Amtszeiten als aktuell übernommen."
     },
     {
+      "id": "gov-gm-official-portal",
+      "country_iso2": "GM",
+      "original_name": "Office of the President, The Gambia",
+      "role": "head_of_state",
+      "status": "source_verified",
+      "source_url": "https://op.gov.gm/presidency",
+      "source_checked_on": "2026-11-24",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zum Präsidialamt. Die Quelle dokumentiert das Amt und seine Veröffentlichungen."
+    },
+    {
+      "id": "gov-gn-official-portal",
+      "country_iso2": "GN",
+      "original_name": "Ministère des Affaires étrangères, de l’Intégration africaine et des Guinéens établis à l’étranger",
+      "role": "ministry",
+      "status": "source_verified",
+      "source_url": "https://mae.gov.gn/",
+      "source_checked_on": "2026-11-24",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliche Website eines einzelnen Ministeriums. Die Quelle deckt dieses Ressort und seine Veröffentlichungen ab."
+    },
+    {
+      "id": "gov-gq-official-portal",
+      "country_iso2": "GQ",
+      "original_name": "Oficina de Información y Prensa de Guinea Ecuatorial",
+      "role": "other_public_institution",
+      "status": "source_verified",
+      "source_url": "https://www.guineaecuatorialpress.com/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Informationsdienst mit Veröffentlichungen der Regierung. Der Eintrag belegt den Herausgeber."
+    },
+    {
       "id": "gov-gr-institution-overview",
       "country_iso2": "GR",
       "original_name": "Ελληνική Κυβέρνηση — Σύνθεση της Κυβέρνησης",
@@ -291,6 +753,50 @@
       "scope_note": "Amtliches Verzeichnis der griechischen Regierungszusammensetzung; noch kein vollständiger versionierter Minister- oder Ernennungsdatensatz."
     },
     {
+      "id": "gov-gt-official-portal",
+      "country_iso2": "GT",
+      "original_name": "Ministerio de Finanzas Públicas",
+      "role": "ministry",
+      "status": "source_verified",
+      "source_url": "https://guatemala.gob.gt/ministerio-de-finanzas-publicas/",
+      "source_checked_on": "2026-11-24",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliche Website eines einzelnen Ministeriums. Die Quelle deckt dieses Ressort und seine Veröffentlichungen ab."
+    },
+    {
+      "id": "gov-gw-official-portal",
+      "country_iso2": "GW",
+      "original_name": "Presidência da República da Guiné-Bissau",
+      "role": "head_of_state",
+      "status": "source_verified",
+      "source_url": "https://www.presidencia.gw/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zum Präsidialamt. Die Quelle dokumentiert das Amt und seine Veröffentlichungen."
+    },
+    {
+      "id": "gov-gy-official-portal",
+      "country_iso2": "GY",
+      "original_name": "Office of the President of Guyana",
+      "role": "head_of_state",
+      "status": "source_verified",
+      "source_url": "https://op.gov.gy/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zum Präsidialamt. Die Quelle dokumentiert das Amt und seine Veröffentlichungen."
+    },
+    {
+      "id": "gov-hn-official-portal",
+      "country_iso2": "HN",
+      "original_name": "Secretaría de Finanzas de Honduras",
+      "role": "ministry",
+      "status": "source_verified",
+      "source_url": "https://www.sefin.gob.hn/",
+      "source_checked_on": "2026-11-24",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliche Website eines einzelnen Ministeriums. Die Quelle deckt dieses Ressort und seine Veröffentlichungen ab."
+    },
+    {
       "id": "gov-hr-executive-overview",
       "country_iso2": "HR",
       "original_name": "Vlada Republike Hrvatske",
@@ -300,6 +806,17 @@
       "source_checked_on": "2026-11-13",
       "source_kind": "official_institutional_overview",
       "scope_note": "Amtliche Regierungsübersicht Kroatiens mit Verweisen auf Regierungsmitglieder; keine aktuelle Personenliste oder Amtszeiten importiert."
+    },
+    {
+      "id": "gov-ht-official-portal",
+      "country_iso2": "HT",
+      "original_name": "Primature de la République d’Haïti",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.primature.gouv.ht/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
     },
     {
       "id": "gov-hu-executive-overview",
@@ -358,6 +875,28 @@
       "scope_note": "Amtlicher Einstieg des Premierministeramts mit Verweis auf Ministerportfolios; keine aktuelle Personenliste importiert."
     },
     {
+      "id": "gov-iq-official-portal",
+      "country_iso2": "IQ",
+      "original_name": "وزارة الخارجية العراقية",
+      "role": "ministry",
+      "status": "source_verified",
+      "source_url": "https://mofa.gov.iq/%d9%88%d8%b2%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d8%ae%d8%a7%d8%b1%d8%ac%d9%8a%d8%a9-%d8%a7%d9%84%d8%b9%d8%b1%d8%a7%d9%82%d9%8a%d8%a9/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliche Website eines einzelnen Ministeriums. Die Quelle deckt dieses Ressort und seine Veröffentlichungen ab."
+    },
+    {
+      "id": "gov-ir-official-portal",
+      "country_iso2": "IR",
+      "original_name": "ریاست‌جمهوری اسلامی ایران",
+      "role": "head_of_state",
+      "status": "source_verified",
+      "source_url": "https://president.ir/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zum Präsidialamt. Die Quelle dokumentiert das Amt und seine Veröffentlichungen."
+    },
+    {
       "id": "gov-is-institution-overview",
       "country_iso2": "IS",
       "original_name": "Stjórnarráð Íslands — Skipan ríkisstjórnar",
@@ -378,6 +917,17 @@
       "source_checked_on": "2026-11-11",
       "source_kind": "official_institutional_overview",
       "scope_note": "Amtliche Seite zu politischen Regierungsämtern mit zeitgebundener Regierungshistorie; keine aktuelle Vollständigkeit der Personen geprüft."
+    },
+    {
+      "id": "gov-jm-official-portal",
+      "country_iso2": "JM",
+      "original_name": "Office of the Prime Minister of Jamaica",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://opm.gov.jm/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
     },
     {
       "id": "gov-jo-institution-overview",
@@ -414,6 +964,72 @@
       "scope_note": "Amtliche Präsidentschaft mit Administration und Kabinettsverweisen; keine Kabinettsvollständigkeit oder Personenstatus behauptet."
     },
     {
+      "id": "gov-kg-official-portal",
+      "country_iso2": "KG",
+      "original_name": "Ministry of Economy and Commerce of the Kyrgyz Republic",
+      "role": "ministry",
+      "status": "source_verified",
+      "source_url": "https://egov.kg/en/ministry/economy",
+      "source_checked_on": "2026-11-24",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliche Website eines einzelnen Ministeriums. Die Quelle deckt dieses Ressort und seine Veröffentlichungen ab."
+    },
+    {
+      "id": "gov-kh-official-portal",
+      "country_iso2": "KH",
+      "original_name": "Ministry of Commerce, Cambodia",
+      "role": "ministry",
+      "status": "source_verified",
+      "source_url": "https://moc.gov.kh/en-US",
+      "source_checked_on": "2026-11-24",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliche Website eines einzelnen Ministeriums. Die Quelle deckt dieses Ressort und seine Veröffentlichungen ab."
+    },
+    {
+      "id": "gov-ki-official-portal",
+      "country_iso2": "KI",
+      "original_name": "Office of Te Beretitenti",
+      "role": "head_of_state",
+      "status": "source_verified",
+      "source_url": "https://www.president.gov.ki/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zum Präsidialamt. Die Quelle dokumentiert das Amt und seine Veröffentlichungen."
+    },
+    {
+      "id": "gov-km-official-portal",
+      "country_iso2": "KM",
+      "original_name": "Présidence de l’Union des Comores",
+      "role": "head_of_state",
+      "status": "source_verified",
+      "source_url": "https://beit-salam.km/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zum Präsidialamt. Die Quelle dokumentiert das Amt und seine Veröffentlichungen."
+    },
+    {
+      "id": "gov-kn-official-portal",
+      "country_iso2": "KN",
+      "original_name": "The Cabinet of St. Kitts-Nevis",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.gov.kn/the-cabinet-of-st-kitts-nevis/",
+      "source_checked_on": "2026-11-24",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
+    },
+    {
+      "id": "gov-kp-official-portal",
+      "country_iso2": "KP",
+      "original_name": "Maritime Administration of DPR Korea",
+      "role": "other_public_institution",
+      "status": "source_verified",
+      "source_url": "https://ma.gov.kp/index.php/home/index/en",
+      "source_checked_on": "2026-11-24",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Fachbehörde für Schifffahrt. Die Quelle dokumentiert die Behörde und ihre Aufgaben im Seeverkehr."
+    },
+    {
       "id": "gov-kr-institution-overview",
       "country_iso2": "KR",
       "original_name": "국무조정실·국무총리비서실",
@@ -447,6 +1063,17 @@
       "scope_note": "Amtliche Regierungszusammensetzung im Portal des Premierministers; nur institutioneller Quellenverweis, keine Übernahme von Personen oder Ernennungen."
     },
     {
+      "id": "gov-la-official-portal",
+      "country_iso2": "LA",
+      "original_name": "Ministry of Foreign Affairs of the Lao PDR",
+      "role": "ministry",
+      "status": "source_verified",
+      "source_url": "https://mofa.gov.la/",
+      "source_checked_on": "2026-11-24",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliche Website eines einzelnen Ministeriums. Die Quelle deckt dieses Ressort und seine Veröffentlichungen ab."
+    },
+    {
       "id": "gov-lb-institution-overview",
       "country_iso2": "LB",
       "original_name": "رئاسة مجلس الوزراء اللبناني — Cabinet Composition",
@@ -458,6 +1085,28 @@
       "scope_note": "Offizielle libanesische Ministerratsseite mit datierter Regierungsbildung; Quelle ist kein Beleg für ungeprüfte spätere Personalwechsel."
     },
     {
+      "id": "gov-lc-official-portal",
+      "country_iso2": "LC",
+      "original_name": "Cabinet of Ministers of Saint Lucia",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.govt.lc/cabinet",
+      "source_checked_on": "2026-11-24",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
+    },
+    {
+      "id": "gov-li-official-portal",
+      "country_iso2": "LI",
+      "original_name": "Regierung des Fürstentums Liechtenstein",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.regierung.li/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
+    },
+    {
       "id": "gov-lk-executive-overview",
       "country_iso2": "LK",
       "original_name": "Office of the Cabinet of Ministers — Sri Lanka",
@@ -467,6 +1116,28 @@
       "source_checked_on": "2026-11-16",
       "source_kind": "official_institutional_overview",
       "scope_note": "Amtliche Ressort- und Kabinettsübersicht des Cabinet Office; keine automatische Übernahme von Personalien oder vollständigen Amtszeiten."
+    },
+    {
+      "id": "gov-lr-official-portal",
+      "country_iso2": "LR",
+      "original_name": "Executive Mansion, Republic of Liberia",
+      "role": "head_of_state",
+      "status": "source_verified",
+      "source_url": "https://www.emansion.gov.lr/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zum Präsidialamt. Die Quelle dokumentiert das Amt und seine Veröffentlichungen."
+    },
+    {
+      "id": "gov-ls-official-portal",
+      "country_iso2": "LS",
+      "original_name": "Government of Lesotho",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.gov.ls/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
     },
     {
       "id": "gov-lt-executive-overview",
@@ -502,6 +1173,17 @@
       "scope_note": "Amtliche Kabinettsübersicht Lettlands; Quellenidentität geprüft, keine vollständige aktuelle Besetzung als Personendatensätze importiert."
     },
     {
+      "id": "gov-ly-official-portal",
+      "country_iso2": "LY",
+      "original_name": "وزارة الخارجية والتعاون الدولي",
+      "role": "ministry",
+      "status": "source_verified",
+      "source_url": "https://foreign.gov.ly/MOFA/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Veröffentlichungen des Außenministeriums in Tripolis. Der Datensatz bezieht sich auf diese Institution."
+    },
+    {
       "id": "gov-ma-institution-overview",
       "country_iso2": "MA",
       "original_name": "Head of Government, Kingdom of Morocco",
@@ -511,6 +1193,17 @@
       "source_checked_on": "2026-11-13",
       "source_kind": "official_institutional_overview",
       "scope_note": "Amtlicher Regierungschefsitz mit Regierungsaufgaben und Zusammensetzungsverweisen; keine aktuelle Kabinettsbesetzung importiert."
+    },
+    {
+      "id": "gov-mc-official-portal",
+      "country_iso2": "MC",
+      "original_name": "Gouvernement Princier de Monaco",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.gouv.mc/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
     },
     {
       "id": "gov-md-executive-overview",
@@ -524,6 +1217,39 @@
       "scope_note": "Amtliche institutionelle Strukturübersicht mit Ministerämtern. Kein automatischer Import aktueller Besetzungen oder vollständiger Amtszeiten."
     },
     {
+      "id": "gov-me-official-portal",
+      "country_iso2": "ME",
+      "original_name": "Government of Montenegro",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.gov.me/en",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
+    },
+    {
+      "id": "gov-mg-official-portal",
+      "country_iso2": "MG",
+      "original_name": "Primature de Madagascar",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://app.primature.gov.mg/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
+    },
+    {
+      "id": "gov-mh-official-portal",
+      "country_iso2": "MH",
+      "original_name": "Office of the President and Cabinet, Republic of the Marshall Islands",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://rmigov.com/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
+    },
+    {
       "id": "gov-mk-executive-overview",
       "country_iso2": "MK",
       "original_name": "Government of the Republic of North Macedonia",
@@ -533,6 +1259,50 @@
       "source_checked_on": "2026-11-16",
       "source_kind": "official_institutional_overview",
       "scope_note": "Amtliche Übersicht von Regierungsleitung und Ministerien; keine eigenständig geprüften Personen- oder Amtszeitdatensätze übernommen."
+    },
+    {
+      "id": "gov-ml-official-portal",
+      "country_iso2": "ML",
+      "original_name": "Primature du Mali",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://primature.ml/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
+    },
+    {
+      "id": "gov-mm-official-portal",
+      "country_iso2": "MM",
+      "original_name": "Ministry of Foreign Affairs of Myanmar",
+      "role": "ministry",
+      "status": "source_verified",
+      "source_url": "https://www.mofa.gov.mm/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Institutionelle Selbstauskunft des Außenministeriums in Nay Pyi Taw. Der Eintrag beschreibt diese Quelle."
+    },
+    {
+      "id": "gov-mn-official-portal",
+      "country_iso2": "MN",
+      "original_name": "Монгол Улсын Засгийн газар",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://mongolia.gov.mn/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
+    },
+    {
+      "id": "gov-mr-official-portal",
+      "country_iso2": "MR",
+      "original_name": "Primature de Mauritanie",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.primature.gov.mr/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
     },
     {
       "id": "gov-mt-institution-overview",
@@ -558,6 +1328,28 @@
       "source_document_date": "2026-05-06"
     },
     {
+      "id": "gov-mv-official-portal",
+      "country_iso2": "MV",
+      "original_name": "The President’s Office, Maldives",
+      "role": "head_of_state",
+      "status": "source_verified",
+      "source_url": "https://presidency.gov.mv/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zum Präsidialamt. Die Quelle dokumentiert das Amt und seine Veröffentlichungen."
+    },
+    {
+      "id": "gov-mw-official-portal",
+      "country_iso2": "MW",
+      "original_name": "Malawi Government",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.malawi.gov.mw/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
+    },
+    {
       "id": "gov-mx-institution-overview",
       "country_iso2": "MX",
       "original_name": "Gobierno de México — Administración Pública Federal",
@@ -580,6 +1372,39 @@
       "scope_note": "Amtliche Website des Premierministeramts mit Mitteilungen; kein vollständiges aktuelles Kabinett übernommen."
     },
     {
+      "id": "gov-mz-official-portal",
+      "country_iso2": "MZ",
+      "original_name": "Governo de Moçambique",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://portaldogoverno.gov.mz/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
+    },
+    {
+      "id": "gov-na-official-portal",
+      "country_iso2": "NA",
+      "original_name": "Ministry of Finance, Namibia",
+      "role": "ministry",
+      "status": "source_verified",
+      "source_url": "https://mof.gov.na/",
+      "source_checked_on": "2026-11-24",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliche Website eines einzelnen Ministeriums. Die Quelle deckt dieses Ressort und seine Veröffentlichungen ab."
+    },
+    {
+      "id": "gov-ne-official-portal",
+      "country_iso2": "NE",
+      "original_name": "Présidence de la République du Niger",
+      "role": "head_of_state",
+      "status": "source_verified",
+      "source_url": "https://www.presidence.ne/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zum Präsidialamt. Die Quelle dokumentiert das Amt und seine Veröffentlichungen."
+    },
+    {
       "id": "gov-ng-institution-overview",
       "country_iso2": "NG",
       "original_name": "The Presidency, State House Abuja",
@@ -589,6 +1414,17 @@
       "source_checked_on": "2026-11-13",
       "source_kind": "official_institutional_overview",
       "scope_note": "Amtliche Beschreibung der Präsidentschaftsämter und Regierungskoordination; keine Personen als aktuell importiert."
+    },
+    {
+      "id": "gov-ni-official-portal",
+      "country_iso2": "NI",
+      "original_name": "Ministerio de Hacienda y Crédito Público",
+      "role": "ministry",
+      "status": "source_verified",
+      "source_url": "https://www.hacienda.gob.ni/",
+      "source_checked_on": "2026-11-24",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliche Website eines einzelnen Ministeriums. Die Quelle deckt dieses Ressort und seine Veröffentlichungen ab."
     },
     {
       "id": "gov-nl-executive-overview",
@@ -611,6 +1447,28 @@
       "source_checked_on": "2026-11-11",
       "source_kind": "official_institutional_overview",
       "scope_note": "Norwegisches amtliches Regierungs-/Historienverzeichnis; aktuelle Ämter nur über gesonderte datierte Primärbelege."
+    },
+    {
+      "id": "gov-np-official-portal",
+      "country_iso2": "NP",
+      "original_name": "Office of the Prime Minister and Council of Ministers",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.opmcm.gov.np/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
+    },
+    {
+      "id": "gov-nr-official-portal",
+      "country_iso2": "NR",
+      "original_name": "Government of the Republic of Nauru",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.nauru.gov.nr/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
     },
     {
       "id": "gov-nz-executive-council",
@@ -658,6 +1516,17 @@
       "scope_note": "Amtliches Portal des peruanischen Ministerrats mit Ernennungsdokumenten; keine automatische aktuelle Kabinettsrekonstruktion aus historischen Meldungen."
     },
     {
+      "id": "gov-pg-official-portal",
+      "country_iso2": "PG",
+      "original_name": "Department of Prime Minister and National Executive Council",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.pmnec.gov.pg/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
+    },
+    {
       "id": "gov-ph-institution-overview",
       "country_iso2": "PH",
       "original_name": "Office of the President of the Philippines",
@@ -691,6 +1560,17 @@
       "scope_note": "Offizielle polnische Regierungszusammensetzung; ohne aktuellen automatischen Personenstatus."
     },
     {
+      "id": "gov-ps-official-portal",
+      "country_iso2": "PS",
+      "original_name": "وزارة المالية والتخطيط (Ministry of Finance and Planning)",
+      "role": "ministry",
+      "status": "source_verified",
+      "source_url": "https://www.pmof.ps/",
+      "source_checked_on": "2026-11-24",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliche Website eines einzelnen Ministeriums. Die Quelle deckt dieses Ressort und seine Veröffentlichungen ab."
+    },
+    {
       "id": "gov-pt-executive-overview",
       "country_iso2": "PT",
       "original_name": "XXV Governo Constitucional",
@@ -700,6 +1580,17 @@
       "source_checked_on": "2026-11-11",
       "source_kind": "official_institutional_overview",
       "scope_note": "Amtliche Zusammensetzung der portugiesischen Regierung mit individuellen Amtszeiten; hier nur institutioneller Einstieg."
+    },
+    {
+      "id": "gov-pw-official-portal",
+      "country_iso2": "PW",
+      "original_name": "Government of Palau, Executive Branch",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.palaugov.pw/executive-branch/",
+      "source_checked_on": "2026-11-24",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
     },
     {
       "id": "gov-py-executive-overview",
@@ -746,6 +1637,17 @@
       "scope_note": "Amtliche Kabinettsübersicht mit Ministerämtern und Biografieverweisen; nur institutioneller Einstieg, keine Übernahme von Personen oder Amtszeiten."
     },
     {
+      "id": "gov-ru-official-portal",
+      "country_iso2": "RU",
+      "original_name": "Пресс-служба Президента России",
+      "role": "other_public_institution",
+      "status": "source_verified",
+      "source_url": "https://kremlin.ru/press/service",
+      "source_checked_on": "2026-11-24",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliche Pressestelle des russischen Präsidenten. Der Geltungsbereich umfasst die Kommunikation des Präsidialamtes."
+    },
+    {
       "id": "gov-rw-executive-overview",
       "country_iso2": "RW",
       "original_name": "Government of Rwanda — Cabinet",
@@ -766,6 +1668,39 @@
       "source_checked_on": "2026-11-15",
       "source_kind": "official_institutional_overview",
       "scope_note": "Amtliches saudi-arabisches Regierungsportal zu Ministerrat und Ministerien; kein vollständiger Kabinetts-/Amtszeitendatensatz übernommen."
+    },
+    {
+      "id": "gov-sb-official-portal",
+      "country_iso2": "SB",
+      "original_name": "Office of the Prime Minister and Cabinet",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://solomons.gov.sb/office-of-the-prime-minister-and-cabinet/",
+      "source_checked_on": "2026-11-24",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
+    },
+    {
+      "id": "gov-sc-official-portal",
+      "country_iso2": "SC",
+      "original_name": "Office of the President, Seychelles",
+      "role": "head_of_state",
+      "status": "source_verified",
+      "source_url": "https://www.statehouse.gov.sc/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zum Präsidialamt. Die Quelle dokumentiert das Amt und seine Veröffentlichungen."
+    },
+    {
+      "id": "gov-sd-official-portal",
+      "country_iso2": "SD",
+      "original_name": "وزارة المالية والتخطيط الاقتصادي",
+      "role": "ministry",
+      "status": "source_verified",
+      "source_url": "https://mof.gov.sd/",
+      "source_checked_on": "2026-11-24",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliche Website eines einzelnen Ministeriums. Die Quelle deckt dieses Ressort und seine Veröffentlichungen ab."
     },
     {
       "id": "gov-se-executive-overview",
@@ -813,6 +1748,138 @@
       "scope_note": "Amtliches Regierungspersonenverzeichnis; dort erscheinende historische Namen werden nicht als heute amtierend übernommen."
     },
     {
+      "id": "gov-sl-official-portal",
+      "country_iso2": "SL",
+      "original_name": "Office of the President of Sierra Leone",
+      "role": "head_of_state",
+      "status": "source_verified",
+      "source_url": "https://statehouse.gov.sl/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zum Präsidialamt. Die Quelle dokumentiert das Amt und seine Veröffentlichungen."
+    },
+    {
+      "id": "gov-sm-official-portal",
+      "country_iso2": "SM",
+      "original_name": "Congresso di Stato di San Marino",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.congressodistato.sm/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
+    },
+    {
+      "id": "gov-sn-official-portal",
+      "country_iso2": "SN",
+      "original_name": "Primature du Sénégal",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.primature.sn/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
+    },
+    {
+      "id": "gov-so-official-portal",
+      "country_iso2": "SO",
+      "original_name": "Xafiiska Ra’iisul Wasaaraha",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://opm.gov.so/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
+    },
+    {
+      "id": "gov-sr-official-portal",
+      "country_iso2": "SR",
+      "original_name": "Overheid van de Republiek Suriname",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://gov.sr/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
+    },
+    {
+      "id": "gov-ss-official-portal",
+      "country_iso2": "SS",
+      "original_name": "Office of the President, Republic of South Sudan",
+      "role": "head_of_state",
+      "status": "source_verified",
+      "source_url": "https://op.gov.ss/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zum Präsidialamt. Die Quelle dokumentiert das Amt und seine Veröffentlichungen."
+    },
+    {
+      "id": "gov-st-official-portal",
+      "country_iso2": "ST",
+      "original_name": "Ministry of Foreign Affairs, Cooperation and Communities",
+      "role": "ministry",
+      "status": "source_verified",
+      "source_url": "https://mne.gov.st/en",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliche Website eines einzelnen Ministeriums. Die Quelle deckt dieses Ressort und seine Veröffentlichungen ab."
+    },
+    {
+      "id": "gov-sv-official-portal",
+      "country_iso2": "SV",
+      "original_name": "Ministerio de Relaciones Exteriores de El Salvador",
+      "role": "ministry",
+      "status": "source_verified",
+      "source_url": "https://rree.gob.sv/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliche Website eines einzelnen Ministeriums. Die Quelle deckt dieses Ressort und seine Veröffentlichungen ab."
+    },
+    {
+      "id": "gov-sy-official-portal",
+      "country_iso2": "SY",
+      "original_name": "وزارة الخارجية والمغتربين",
+      "role": "ministry",
+      "status": "source_verified",
+      "source_url": "https://mofaex.gov.sy/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliche Website eines einzelnen Ministeriums. Die Quelle deckt dieses Ressort und seine Veröffentlichungen ab."
+    },
+    {
+      "id": "gov-sz-official-portal",
+      "country_iso2": "SZ",
+      "original_name": "Ministry of Finance, Eswatini",
+      "role": "ministry",
+      "status": "source_verified",
+      "source_url": "https://www.gov.sz/index.php/ministries-departments/ministry-of-finance",
+      "source_checked_on": "2026-11-24",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliche Website eines einzelnen Ministeriums. Die Quelle deckt dieses Ressort und seine Veröffentlichungen ab."
+    },
+    {
+      "id": "gov-td-official-portal",
+      "country_iso2": "TD",
+      "original_name": "Primature du Tchad",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://primature.gouv.td/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
+    },
+    {
+      "id": "gov-tg-official-portal",
+      "country_iso2": "TG",
+      "original_name": "Gouvernement togolais",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://togo.gouv.tg/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
+    },
+    {
       "id": "gov-th-executive-overview",
       "country_iso2": "TH",
       "original_name": "Royal Thai Government — The Cabinet",
@@ -824,6 +1891,61 @@
       "scope_note": "Amtlicher Kabinettsbereich des Sekretariats des Premierministers; die paginierte Darstellung belegt keine vollständige importierte Personenliste."
     },
     {
+      "id": "gov-tj-official-portal",
+      "country_iso2": "TJ",
+      "original_name": "Президенти Ҷумҳурии Тоҷикистон",
+      "role": "head_of_state",
+      "status": "source_verified",
+      "source_url": "https://president.tj/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zum Präsidialamt. Die Quelle dokumentiert das Amt und seine Veröffentlichungen."
+    },
+    {
+      "id": "gov-tl-official-portal",
+      "country_iso2": "TL",
+      "original_name": "Government of Timor-Leste",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://timor-leste.gov.tl/?lang=en",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
+    },
+    {
+      "id": "gov-tm-official-portal",
+      "country_iso2": "TM",
+      "original_name": "Ministry of Foreign Affairs of Turkmenistan",
+      "role": "ministry",
+      "status": "source_verified",
+      "source_url": "https://www.mfa.gov.tm/en",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliche Website eines einzelnen Ministeriums. Die Quelle deckt dieses Ressort und seine Veröffentlichungen ab."
+    },
+    {
+      "id": "gov-tn-official-portal",
+      "country_iso2": "TN",
+      "original_name": "Présidence du Gouvernement tunisien",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://pm.gov.tn/ar",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
+    },
+    {
+      "id": "gov-to-official-portal",
+      "country_iso2": "TO",
+      "original_name": "Ministry of Finance, Tonga",
+      "role": "ministry",
+      "status": "source_verified",
+      "source_url": "https://www.finance.gov.to/contact",
+      "source_checked_on": "2026-11-24",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliche Website eines einzelnen Ministeriums. Die Quelle deckt dieses Ressort und seine Veröffentlichungen ab."
+    },
+    {
       "id": "gov-tr-institution-overview",
       "country_iso2": "TR",
       "original_name": "Türkiye Cumhuriyeti Cumhurbaşkanlığı — Kabine",
@@ -833,6 +1955,28 @@
       "source_checked_on": "2026-11-15",
       "source_kind": "official_institutional_overview",
       "scope_note": "Amtliche Kabinettsübersicht der türkischen Präsidentschaft; noch keine historisierte und laufend verifizierte Personendatei."
+    },
+    {
+      "id": "gov-tt-official-portal",
+      "country_iso2": "TT",
+      "original_name": "Office of the Prime Minister of Trinidad and Tobago",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://opm.gov.tt/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
+    },
+    {
+      "id": "gov-tv-official-portal",
+      "country_iso2": "TV",
+      "original_name": "Ministry of Finance and Economic Development",
+      "role": "ministry",
+      "status": "source_verified",
+      "source_url": "https://finance.gov.tv/",
+      "source_checked_on": "2026-11-24",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliche Website eines einzelnen Ministeriums. Die Quelle deckt dieses Ressort und seine Veröffentlichungen ab."
     },
     {
       "id": "gov-tz-executive-overview",
@@ -857,6 +2001,17 @@
       "scope_note": "Amtlicher Einstieg zu zentralen und lokalen Exekutivbehörden der Ukraine; keine aktuelle Kabinettsbesetzung als Personendatensätze importiert."
     },
     {
+      "id": "gov-ug-official-portal",
+      "country_iso2": "UG",
+      "original_name": "Office of the Prime Minister of Uganda",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://opm.go.ug/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
+    },
+    {
       "id": "gov-us-executive-overview",
       "country_iso2": "US",
       "original_name": "Cabinet of the United States",
@@ -879,6 +2034,94 @@
       "scope_note": "Amtliches Verzeichnis uruguayischer Ministerien; dokumentiert Behörden, nicht sämtliche personellen Kabinettswechsel."
     },
     {
+      "id": "gov-uz-official-portal",
+      "country_iso2": "UZ",
+      "original_name": "Government of the Republic of Uzbekistan",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://gov.uz/en",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
+    },
+    {
+      "id": "gov-va-official-portal",
+      "country_iso2": "VA",
+      "original_name": "Governatorato dello Stato della Città del Vaticano",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.vaticanstate.va/en/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliche Quelle zur staatlichen Verwaltung der Vatikanstadt. Der Geltungsbereich ist das Governatorat."
+    },
+    {
+      "id": "gov-vc-official-portal",
+      "country_iso2": "VC",
+      "original_name": "Government of Saint Vincent and the Grenadines",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.gov.vc/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
+    },
+    {
+      "id": "gov-ve-official-portal",
+      "country_iso2": "VE",
+      "original_name": "Ministerio del Poder Popular para Relaciones Exteriores y Comercio Internacional",
+      "role": "ministry",
+      "status": "source_verified",
+      "source_url": "https://mppre.gob.ve/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliche Website eines einzelnen Ministeriums. Die Quelle deckt dieses Ressort und seine Veröffentlichungen ab."
+    },
+    {
+      "id": "gov-vn-official-portal",
+      "country_iso2": "VN",
+      "original_name": "Government News, Viet Nam",
+      "role": "other_public_institution",
+      "status": "source_verified",
+      "source_url": "https://en.baochinhphu.vn/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Informationsdienst mit Veröffentlichungen der Regierung. Der Eintrag belegt den Herausgeber."
+    },
+    {
+      "id": "gov-vu-official-portal",
+      "country_iso2": "VU",
+      "original_name": "Government of Vanuatu",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.gov.vu/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
+    },
+    {
+      "id": "gov-ws-official-portal",
+      "country_iso2": "WS",
+      "original_name": "Government of Samoa",
+      "role": "national_executive",
+      "status": "source_verified",
+      "source_url": "https://www.samoagovt.ws/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtlicher Zugang zur nationalen Regierung oder ihrem Regierungsbüro. Der Link belegt die Institution und ihren Aufgabenbereich."
+    },
+    {
+      "id": "gov-ye-official-portal",
+      "country_iso2": "YE",
+      "original_name": "Ministry of Foreign Affairs and Expatriates",
+      "role": "ministry",
+      "status": "source_verified",
+      "source_url": "https://www.mofa-ye.org/Pages/minister-of-foreign-affairs/",
+      "source_checked_on": "2026-11-23",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliche Website eines einzelnen Ministeriums. Die Quelle deckt dieses Ressort und seine Veröffentlichungen ab."
+    },
+    {
       "id": "gov-za-executive-overview",
       "country_iso2": "ZA",
       "original_name": "Government of South Africa",
@@ -888,8 +2131,30 @@
       "source_checked_on": "2026-11-12",
       "source_kind": "official_institutional_overview",
       "scope_note": "Amtlicher institutioneller Quelleneinstieg. Kein vollständiges Kabinett; aktuelle Personenbesetzungen werden daraus nicht automatisch abgeleitet."
+    },
+    {
+      "id": "gov-zm-official-portal",
+      "country_iso2": "ZM",
+      "original_name": "Ministry of Finance and National Planning",
+      "role": "ministry",
+      "status": "source_verified",
+      "source_url": "https://www.mofnp.gov.zm/?page_id=4541",
+      "source_checked_on": "2026-11-24",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliche Website eines einzelnen Ministeriums. Die Quelle deckt dieses Ressort und seine Veröffentlichungen ab."
+    },
+    {
+      "id": "gov-zw-official-portal",
+      "country_iso2": "ZW",
+      "original_name": "Ministry of Finance, Economic Development and Investment Promotion",
+      "role": "ministry",
+      "status": "source_verified",
+      "source_url": "https://zimtreasury.co.zw/",
+      "source_checked_on": "2026-11-24",
+      "source_kind": "official_institutional_overview",
+      "scope_note": "Amtliche Website eines einzelnen Ministeriums. Die Quelle deckt dieses Ressort und seine Veröffentlichungen ab."
     }
   ],
-  "last_review_at": "2026-11-16",
-  "notice": "80/195 Länder mit individuell belegten amtlichen Institutions-Einstiegen. Einschließlich klar benannter Behördenverzeichnisse und Teilgremien; keine vollständigen aktuellen Kabinette, Amtsinhaber oder Amtszeiten. 115 Länder ohne verzeichnete Quelle bleiben offen. Fehlende Daten bedeuten nicht, dass dort keine Regierung existiert."
+  "last_review_at": "2026-11-24",
+  "notice": "Für jedes der 195 Projektländer ist eine staatliche Institution mit Quelle und Prüfdatum verzeichnet. Die Rolle zeigt, ob es sich um Regierung, Ministerium, Präsidialamt oder eine andere Behörde handelt. Die personelle Besetzung erfordert eigene Nachweise."
 }

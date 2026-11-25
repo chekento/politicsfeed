@@ -1,5 +1,10 @@
 # In Entwicklung nach Lab 0.1.38
 
+- Nachrichtenstand vom 25. November mit 1.309 frisch abgerufenen Titeln aus 59 erfolgreichen Feeds und 15 älteren Cache-Titeln. Beim Abruf antworteten die Feeds der rumänischen Steuerbehörde und des indonesischen Kabinettssekretariats auch im zweiten Versuch nicht rechtzeitig.
+
+- Das Regierungsregister deckt 195 Projektländer mit amtlichen Quellen ab. Länderansicht und Wahlbericht verlinken einander.
+- 278 Kammern in 193 Ländern zeigen Parlamentsstruktur, IPU-Mitgliederangaben, Suspendierungen und Quellenlinks. Der Kammerkatalog ist offline enthalten und über das Regierungsdatenpaket aktualisierbar.
+
 - Europawahlen bieten Fraktionssitze, nationale Listen sowie Zeitreihen für Wahlbeteiligung und Zusammensetzung des Parlaments. Ein Länderwechsel vergleicht die Werte mit der EU desselben Jahres.
 - Das Wahlkampfarchiv macht Bundestagswahlprogramme, Kurzfassungen, unabhängige Parteiporträts und Debattenquellen durchsuchbar. Beide neuen Bestände können im Wahlpaket aktualisiert werden.
 - Beim Start werden voneinander unabhängige Kataloge parallel eingelesen. [Daten, Quellen und Prüfungen](docs/WAHLARCHIV-ENTWICKLUNG.md).

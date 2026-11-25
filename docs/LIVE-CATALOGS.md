@@ -13,7 +13,7 @@ Die vier Dateien sind statisches JSON. Sie benötigen keine Datenbank und keinen
 | Wahlen | `v1/elections.json` | Kalender, Parline-Wahlberichte, Europawahlausgaben, Beteiligungs- und Mandatsreihen, nationale Listen, Wahlkampfmaterialien und internationale Institutionen aus `data/elections/` |
 | Parteien | `v1/parties.json` | `data/parties.json` und neu berechnete `data/party-coverage.json` |
 | Deutsche Regionen | `v1/regions.json` | `config/regions.json` und `data/geo/germany-districts.geojson` |
-| Regierungen | `v1/governments.json` | `data/governments.json` und `data/government-events.json` |
+| Regierungen | `v1/governments.json` | `data/governments.json`, `data/government-events.json` und der optionale IPU-Kammerkatalog `data/legislatures.json` |
 
 Für Änderungen im Parteienregister zuerst `python3 scripts/party_catalog.py validate` und `python3 scripts/party_catalog.py report` ausführen. Der zweite Befehl erzeugt die Übersicht passend zum Register. Zum Export den vorhandenen Ausgabebaum mit seinen bisherigen Ausgaben beibehalten und einen neuen UTC-Veröffentlichungszeitpunkt angeben.
 
@@ -38,3 +38,5 @@ Das Regionalpaket verbindet jede Kreisfläche über den amtlichen Schlüssel mit
 Version 0.1.36 enthält die Abruflogik, den Exporter und Offline-Daten. Ein Produktionsendpunkt und die regelmäßige automatische Recherche neuer amtlicher Daten stehen aus. Betreiber können einen eigenen HTTPS-Ordner bereits jetzt verbinden. Der vorhandene RSS-Abruf läuft separat weiter. Amtliche Live-Auszählungen und Google-Übersetzung sind getrennte Vorhaben.
 
 Im Entwicklungsstand nach 0.1.38 heißen die beiden Ergänzungen des Wahlpakets `europeSeries` und `campaign`. Liefert ein bisheriger Server einen neueren Kalender ohne diese Felder, bleiben die zuletzt gültigen Ergänzungen im lokalen Bestand. Nach einem Neustart wird auch diese Kombination wiederhergestellt. Explizit mitgelieferte ungültige Ergänzungen führen zur Ablehnung der Ausgabe.
+
+Das Regierungsdatenpaket unterstützt das optionale Feld `legislatures`. Jede Kammer hat eine IPU-Kennung, Quellenlinks und einen Datenstand. Ein Server ohne Kammerkatalog kann das Register und die Chronik aktualisieren. Die App behält die zuletzt geprüften Kammerprofile auch beim Offline-Neustart.

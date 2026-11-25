@@ -1,0 +1,5334 @@
+{
+  "schema": 1,
+  "checked_on": "2026-11-23",
+  "publisher": "Inter-Parliamentary Union",
+  "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "profiles": {
+    "AD": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "AD-LC01",
+          "name": {
+            "en": "Consell General (General Council)",
+            "fr": "Consell General (Conseil Général)"
+          },
+          "suspended": false,
+          "members": 28,
+          "members_from": "1993-12-01",
+          "websites": [
+            "https://www.consellgeneral.ad/"
+          ],
+          "directories": [
+            "https://www.consellgeneral.ad/ca/composicio-actual/consellers-generals"
+          ]
+        }
+      ]
+    },
+    "AE": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "AE-LC01",
+          "name": {
+            "en": "Majlis Watani Itihadi (Federal National Council)",
+            "fr": "Majlis Watani Itihadi (Conseil national de la Fédération)"
+          },
+          "suspended": false,
+          "members": 40,
+          "members_from": "2019-11-01",
+          "websites": [],
+          "directories": [
+            "https://www.almajles.gov.ae/AboutTheFNC/UndertheFNC/Pages/55Previous-Members-aspx.aspx"
+          ]
+        }
+      ]
+    },
+    "AF": {
+      "structure": "bicameral",
+      "suspended": true,
+      "chambers": [
+        {
+          "id": "AF-LC01",
+          "name": {
+            "en": "Wolesi Jirga (House of the People)",
+            "fr": "Wolesi Jirga (Chambre du peuple)"
+          },
+          "suspended": true,
+          "members": null,
+          "members_from": "2022-03-01",
+          "websites": [],
+          "directories": []
+        },
+        {
+          "id": "AF-UC01",
+          "name": {
+            "en": "Meshrano Jirga (House of Elders)",
+            "fr": "Meshrano Jirga (Conseil des anciens)"
+          },
+          "suspended": true,
+          "members": null,
+          "members_from": "2022-03-01",
+          "websites": [],
+          "directories": []
+        }
+      ]
+    },
+    "AG": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "AG-LC01",
+          "name": {
+            "en": "House of Representatives",
+            "fr": "House of Representatives (Chambre des représentants)"
+          },
+          "suspended": false,
+          "members": 18,
+          "members_from": "2026-05-18",
+          "websites": [
+            "https://ab.gov.ag/detail_page.php?page=8"
+          ],
+          "directories": []
+        },
+        {
+          "id": "AG-UC01",
+          "name": {
+            "en": "Senate",
+            "fr": "Senate (Sénat)"
+          },
+          "suspended": false,
+          "members": 16,
+          "members_from": "2026-05-20",
+          "websites": [
+            "https://ab.gov.ag/detail_page.php?page=8"
+          ],
+          "directories": []
+        }
+      ]
+    },
+    "AL": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "AL-LC01",
+          "name": {
+            "en": "Kuvendi (Parliament)",
+            "fr": "Kuvendi (Parlement)"
+          },
+          "suspended": false,
+          "members": 140,
+          "members_from": "2025-12-31",
+          "websites": [
+            "https://www.parlament.al/"
+          ],
+          "directories": [
+            "https://www.parlament.al/kuvendi/legjislaturat"
+          ]
+        }
+      ]
+    },
+    "AM": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "AM-LC01",
+          "name": {
+            "en": "Azgayin Zhoghov (National Assembly)",
+            "fr": "Azgayin Zhoghov (Assemblée nationale)"
+          },
+          "suspended": false,
+          "members": 105,
+          "members_from": "2026-06-07",
+          "websites": [],
+          "directories": [
+            "https://www.parliament.am/en/parliament-members/parliament-members/"
+          ]
+        }
+      ]
+    },
+    "AO": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "AO-LC01",
+          "name": {
+            "en": "Assembleia nacional (National Assembly)",
+            "fr": "Assembleia nacional (Assemblée nationale)"
+          },
+          "suspended": false,
+          "members": 220,
+          "members_from": "2025-12-31",
+          "websites": [
+            "https://www.parlamento.ao"
+          ],
+          "directories": [
+            "https://www.parlamento.ao/Listas_Nominais_V_Legislatura_141"
+          ]
+        }
+      ]
+    },
+    "AR": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "AR-LC01",
+          "name": {
+            "en": "Cámara de Diputados (Chamber of Deputies)",
+            "fr": "Cámara de Diputados (Chambre des députés)"
+          },
+          "suspended": false,
+          "members": 257,
+          "members_from": "2025-12-18",
+          "websites": [
+            "https://www.hcdn.gob.ar/index.html"
+          ],
+          "directories": [
+            "https://www.hcdn.gob.ar/diputados/"
+          ]
+        },
+        {
+          "id": "AR-UC01",
+          "name": {
+            "en": "Senado (Senate)",
+            "fr": "Senado (Sénat)"
+          },
+          "suspended": false,
+          "members": 72,
+          "members_from": "2011-10-01",
+          "websites": [],
+          "directories": []
+        }
+      ]
+    },
+    "AT": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "AT-LC01",
+          "name": {
+            "en": "Nationalrat (National Council)",
+            "fr": "Nationalrat (Conseil national)"
+          },
+          "suspended": false,
+          "members": 183,
+          "members_from": "2026-09-21",
+          "websites": [
+            "https://www.parlament.gv.at/"
+          ],
+          "directories": [
+            "https://www.parlament.gv.at/WWER/NR/"
+          ]
+        },
+        {
+          "id": "AT-UC01",
+          "name": {
+            "en": "Bundesrat (Federal Council)",
+            "fr": "Bundesrat (Conseil fédéral)"
+          },
+          "suspended": false,
+          "members": 60,
+          "members_from": "2025-06-26",
+          "websites": [
+            "https://www.parlament.gv.at/"
+          ],
+          "directories": [
+            "https://www.parlament.gv.at/WWER/BR/AKT/"
+          ]
+        }
+      ]
+    },
+    "AU": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "AU-LC01",
+          "name": {
+            "en": "House of Representatives",
+            "fr": "House of Representatives (Chambre des représentants)"
+          },
+          "suspended": false,
+          "members": 150,
+          "members_from": "2025-05-03",
+          "websites": [
+            "https://www.aph.gov.au/"
+          ],
+          "directories": [
+            "https://www.aph.gov.au/Senators_and_Members/Parliamentarian_Search_Results?q=&mem=1&par=-1&gen=0&ps=0"
+          ]
+        },
+        {
+          "id": "AU-UC01",
+          "name": {
+            "en": "Senate",
+            "fr": "Senate (Sénat)"
+          },
+          "suspended": false,
+          "members": 76,
+          "members_from": "2022-05-01",
+          "websites": [
+            "https://www.aph.gov.au/"
+          ],
+          "directories": [
+            "https://www.aph.gov.au/Senators_and_Members/Parliamentarian_Search_Results?q=&sen=1&par=-1&gen=0&ps=12"
+          ]
+        }
+      ]
+    },
+    "AZ": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "AZ-LC01",
+          "name": {
+            "en": "Milli Majlis (National Assembly)",
+            "fr": "Milli Majlis (Assemblée nationale)"
+          },
+          "suspended": false,
+          "members": 125,
+          "members_from": "2024-09-01",
+          "websites": [
+            "https://meclis.gov.az/"
+          ],
+          "directories": [
+            "https://meclis.gov.az/cat-dep.php?cat=51&lang=en"
+          ]
+        }
+      ]
+    },
+    "BA": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "BA-LC01",
+          "name": {
+            "en": "Predstavnicki dom (House of Representatives)",
+            "fr": "Predstavnicki dom (Chambre des représentants)"
+          },
+          "suspended": false,
+          "members": 42,
+          "members_from": "1998-09-01",
+          "websites": [
+            "https://www.parlament.ba"
+          ],
+          "directories": [
+            "https://www.parlament.ba/representative/List?page=1"
+          ]
+        },
+        {
+          "id": "BA-UC01",
+          "name": {
+            "en": "Dom Naroda (House of Peoples)",
+            "fr": "Dom Naroda (Chambre des peuples)"
+          },
+          "suspended": false,
+          "members": 15,
+          "members_from": "2025-12-31",
+          "websites": [
+            "https://www.parlament.ba"
+          ],
+          "directories": [
+            "https://www.parlament.ba/delegate/List?page=1"
+          ]
+        }
+      ]
+    },
+    "BB": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "BB-LC01",
+          "name": {
+            "en": "House of Assembly",
+            "fr": "House of Assembly (Assemblée)"
+          },
+          "suspended": false,
+          "members": 31,
+          "members_from": "2026-02-20",
+          "websites": [],
+          "directories": [
+            "https://www.barbadosparliament.com/member/listall"
+          ]
+        },
+        {
+          "id": "BB-UC01",
+          "name": {
+            "en": "Senate",
+            "fr": "Senate (Sénat)"
+          },
+          "suspended": false,
+          "members": 21,
+          "members_from": "2023-12-01",
+          "websites": [],
+          "directories": [
+            "https://www.barbadosparliament.com/page_content/show_content/22"
+          ]
+        }
+      ]
+    },
+    "BD": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "BD-LC01",
+          "name": {
+            "en": "Jatiya Sangsad (Parliament)",
+            "fr": "Jatiya Sangsad (Parlement)"
+          },
+          "suspended": false,
+          "members": 348,
+          "members_from": "2026-05-06",
+          "websites": [],
+          "directories": [
+            "https://www.parliament.gov.bd/sitting-members"
+          ]
+        }
+      ]
+    },
+    "BE": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "BE-LC01",
+          "name": {
+            "en": "Chambre des Représentants (House of Representatives)",
+            "fr": "Chambre des Représentants (Chambre des représentants)"
+          },
+          "suspended": false,
+          "members": 150,
+          "members_from": "2025-12-31",
+          "websites": [
+            "https://www.dekamer.be/kvvcr/index.cfm",
+            "https://www.lachambre.be/kvvcr/index.cfm"
+          ],
+          "directories": [
+            "https://www.dekamer.be/kvvcr/showpage.cfm?section=/depute&language=fr&cfm=/site/wwwcfm/depute/cvlist54.cfm"
+          ]
+        },
+        {
+          "id": "BE-UC01",
+          "name": {
+            "en": "Sénat - Senaat - Senat (Senate)",
+            "fr": "Sénat - Senaat - Senat"
+          },
+          "suspended": false,
+          "members": 59,
+          "members_from": "2025-12-31",
+          "websites": [
+            "https://www.senate.be/"
+          ],
+          "directories": [
+            "https://www.senate.be/www/?MIval=index_senate&MENUID=11200&LANG=fr",
+            "https://www.senate.be/www/?MIval=index_senate&MENUID=11200&LANG=nl"
+          ]
+        }
+      ]
+    },
+    "BF": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "BF-LC01",
+          "name": {
+            "en": "Assemblée législative du peuple (People’s Legislative Assembly)",
+            "fr": "Assemblée législative du peuple"
+          },
+          "suspended": false,
+          "members": 58,
+          "members_from": "2026-03-27",
+          "websites": [
+            "https://www.assembleenationale.bf/"
+          ],
+          "directories": [
+            "https://www.assembleenationale.bf/depute/depute"
+          ]
+        }
+      ]
+    },
+    "BG": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "BG-LC01",
+          "name": {
+            "en": "Narodno sabranie (National Assembly)",
+            "fr": "Narodno sabranie (Assemblée nationale)"
+          },
+          "suspended": false,
+          "members": 240,
+          "members_from": "2024-12-30",
+          "websites": [],
+          "directories": [
+            "https://www.parliament.bg/en/MP",
+            "https://www.parliament.bg/bg/MP"
+          ]
+        }
+      ]
+    },
+    "BH": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "BH-LC01",
+          "name": {
+            "en": "Majlis Al-Nuwab (Council of Representatives)",
+            "fr": "Majlis Al-Nuwab (Conseil des représentants)"
+          },
+          "suspended": false,
+          "members": 40,
+          "members_from": "2002-10-01",
+          "websites": [
+            "https://www.nuwab.bh/"
+          ],
+          "directories": [
+            "https://www.nuwab.bh/en/members-of-parliament/"
+          ]
+        },
+        {
+          "id": "BH-UC01",
+          "name": {
+            "en": "Majlis Al-Shura (Shura Council)",
+            "fr": "Majlis Al-Shura (Conseil consultatif)"
+          },
+          "suspended": false,
+          "members": 40,
+          "members_from": "2002-10-01",
+          "websites": [
+            "https://www.shura.bh/En"
+          ],
+          "directories": [
+            "https://shura.bh/en/members?lt=7&cp=23"
+          ]
+        }
+      ]
+    },
+    "BI": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "BI-LC01",
+          "name": {
+            "en": "Inama Nshingamateka (National Assembly)",
+            "fr": "Inama Nshingamateka (Assemblée nationale)"
+          },
+          "suspended": false,
+          "members": 111,
+          "members_from": "2025-06-05",
+          "websites": [],
+          "directories": [
+            "https://assemblee.bi/category/legislature-2020-2025-l/"
+          ]
+        },
+        {
+          "id": "BI-UC01",
+          "name": {
+            "en": "Inama Nkenguzamateka (Senate)",
+            "fr": "Inama Nkenguzamateka (Sénat)"
+          },
+          "suspended": false,
+          "members": 13,
+          "members_from": "2025-07-23",
+          "websites": [
+            "https://www.senat.bi/"
+          ],
+          "directories": [
+            "https://www.senat.bi/liste-des-senateurs/"
+          ]
+        }
+      ]
+    },
+    "BJ": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "BJ-LC01",
+          "name": {
+            "en": "Assemblée nationale (National Assembly)",
+            "fr": "Assemblée nationale"
+          },
+          "suspended": false,
+          "members": 109,
+          "members_from": "2023-01-01",
+          "websites": [
+            "https://assemblee-nationale.bj/"
+          ],
+          "directories": [
+            "https://assemblee-nationale.bj/index.php/depute/menu-liste-des-deputes/liste-des-deputes/"
+          ]
+        },
+        {
+          "id": "BJ-UC01",
+          "name": {
+            "en": "Sénat (Senate)",
+            "fr": "Sénat"
+          },
+          "suspended": false,
+          "members": 25,
+          "members_from": "2026-07-25",
+          "websites": [],
+          "directories": []
+        }
+      ]
+    },
+    "BN": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "BN-LC01",
+          "name": {
+            "en": "Majlis Mesyuarat Negara (Legislative Council)",
+            "fr": "Majlis Mesyuarat Negara (Conseil législatif)"
+          },
+          "suspended": false,
+          "members": 35,
+          "members_from": "2025-08-30",
+          "websites": [],
+          "directories": [
+            "https://www.councils.gov.bn/JMM%20Site%20Pages/Ahli-Ahli.aspx"
+          ]
+        }
+      ]
+    },
+    "BO": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "BO-LC01",
+          "name": {
+            "en": "Cámara de Diputados (Chamber of Deputies)",
+            "fr": "Cámara de Diputados (Chambre des députés)"
+          },
+          "suspended": false,
+          "members": 130,
+          "members_from": "1980-01-01",
+          "websites": [
+            "https://diputados.gob.bo/"
+          ],
+          "directories": [
+            "https://diputados.gob.bo/diputados-home/"
+          ]
+        },
+        {
+          "id": "BO-UC01",
+          "name": {
+            "en": "Cámara de Senadores (Chamber of Senators)",
+            "fr": "Cámara de Senadores (Chambre des Sénateurs)"
+          },
+          "suspended": false,
+          "members": 36,
+          "members_from": "2009-12-01",
+          "websites": [],
+          "directories": []
+        }
+      ]
+    },
+    "BR": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "BR-LC01",
+          "name": {
+            "en": "Câmara dos Deputados (Chamber of Deputies)",
+            "fr": "Câmara dos Deputados (Chambre des députés)"
+          },
+          "suspended": false,
+          "members": 513,
+          "members_from": "2025-12-31",
+          "websites": [],
+          "directories": [
+            "https://www.camara.leg.br/deputados/quem-sao/resultado?search=&partido=&uf=&legislatura=57&sexo="
+          ]
+        },
+        {
+          "id": "BR-UC01",
+          "name": {
+            "en": "Senado Federal (Federal Senate)",
+            "fr": "Senado Federal (Sénat fédéral)"
+          },
+          "suspended": false,
+          "members": 81,
+          "members_from": "2025-12-31",
+          "websites": [],
+          "directories": []
+        }
+      ]
+    },
+    "BS": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "BS-LC01",
+          "name": {
+            "en": "House of Assembly",
+            "fr": "House of Assembly (Assemblée)"
+          },
+          "suspended": false,
+          "members": 41,
+          "members_from": "2026-05-12",
+          "websites": [
+            "https://bahamasparliament.org/",
+            "https://www.bahamas.gov.bs/the-legislative-branch"
+          ],
+          "directories": [
+            "https://bahamasparliament.org/hoa-members/",
+            "https://www.bahamas.gov.bs/members-of-parliament"
+          ]
+        },
+        {
+          "id": "BS-UC01",
+          "name": {
+            "en": "Senate",
+            "fr": "Senate (Sénat)"
+          },
+          "suspended": false,
+          "members": 16,
+          "members_from": "2025-12-10",
+          "websites": [
+            "https://bahamasparliament.org/",
+            "https://www.bahamas.gov.bs/the-legislative-branch"
+          ],
+          "directories": [
+            "https://bahamasparliament.org/senate-members/",
+            "https://www.bahamas.gov.bs/senators"
+          ]
+        }
+      ]
+    },
+    "BT": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "BT-LC01",
+          "name": {
+            "en": "Tshogdu (National Assembly)",
+            "fr": "Tshogdu (Assemblée nationale)"
+          },
+          "suspended": false,
+          "members": 47,
+          "members_from": "2024-01-01",
+          "websites": [
+            "https://parliament.bt/"
+          ],
+          "directories": [
+            "https://nab.gov.bt/page/members-list"
+          ]
+        },
+        {
+          "id": "BT-UC01",
+          "name": {
+            "en": "Gyelyong Tshogde (National Council)",
+            "fr": "Gyelyong Tshogde (Conseil national)"
+          },
+          "suspended": false,
+          "members": 25,
+          "members_from": "2022-12-01",
+          "websites": [
+            "https://nationalcouncil.bt/",
+            "https://parliament.bt/"
+          ],
+          "directories": [
+            "https://nationalcouncil.bt/page/members-lists"
+          ]
+        }
+      ]
+    },
+    "BW": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "BW-LC01",
+          "name": {
+            "en": "National Assembly",
+            "fr": "National Assembly (Assemblée nationale)"
+          },
+          "suspended": false,
+          "members": 67,
+          "members_from": "2025-08-13",
+          "websites": [
+            "https://www.parliament.gov.bw/"
+          ],
+          "directories": [
+            "https://www.parliament.gov.bw/index.php?option=com_parliamentmember&view=members&Itemid=110"
+          ]
+        }
+      ]
+    },
+    "BY": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "BY-LC01",
+          "name": {
+            "en": "Palata Predstaviteley (House of Representatives)",
+            "fr": "Palata Predstaviteley (Chambre des représentants)"
+          },
+          "suspended": false,
+          "members": 109,
+          "members_from": "2024-12-30",
+          "websites": [],
+          "directories": []
+        },
+        {
+          "id": "BY-UC01",
+          "name": {
+            "en": "Soviet Respubliki (Council of the Republic)",
+            "fr": "Soviet Respubliki (Conseil de la République)"
+          },
+          "suspended": false,
+          "members": 56,
+          "members_from": "2025-12-31",
+          "websites": [],
+          "directories": []
+        }
+      ]
+    },
+    "BZ": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "BZ-LC01",
+          "name": {
+            "en": "House of Representatives",
+            "fr": "House of Representatives (Chambre des représentants)"
+          },
+          "suspended": false,
+          "members": 32,
+          "members_from": "2025-05-09",
+          "websites": [
+            "https://www.nationalassembly.gov.bz/"
+          ],
+          "directories": [
+            "https://www.nationalassembly.gov.bz/house-of-representatives/#members"
+          ]
+        },
+        {
+          "id": "BZ-UC01",
+          "name": {
+            "en": "Senate",
+            "fr": "Senate (Sénat)"
+          },
+          "suspended": false,
+          "members": 14,
+          "members_from": "2019-12-01",
+          "websites": [
+            "https://www.nationalassembly.gov.bz/"
+          ],
+          "directories": [
+            "https://www.nationalassembly.gov.bz/senate/#members"
+          ]
+        }
+      ]
+    },
+    "CA": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "CA-LC01",
+          "name": {
+            "en": "House of Commons",
+            "fr": "House of Commons (Chambre des communes)"
+          },
+          "suspended": false,
+          "members": 343,
+          "members_from": "2026-04-27",
+          "websites": [],
+          "directories": [
+            "https://www.ourcommons.ca/Members/en/search",
+            "https://www.noscommunes.ca/Members/fr/recherche"
+          ]
+        },
+        {
+          "id": "CA-UC01",
+          "name": {
+            "en": "Senate",
+            "fr": "Senate (Sénat)"
+          },
+          "suspended": false,
+          "members": 98,
+          "members_from": "2025-12-31",
+          "websites": [],
+          "directories": [
+            "https://sencanada.ca/en/senators/",
+            "https://sencanada.ca/fr/senateurs"
+          ]
+        }
+      ]
+    },
+    "CD": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "CD-LC01",
+          "name": {
+            "en": "Assemblée nationale (National Assembly)",
+            "fr": "Assemblée nationale"
+          },
+          "suspended": false,
+          "members": 500,
+          "members_from": "2025-07-11",
+          "websites": [],
+          "directories": [
+            "https://talatala.cd/deputes/?legislature=1"
+          ]
+        },
+        {
+          "id": "CD-UC01",
+          "name": {
+            "en": "Sénat (Senate)",
+            "fr": "Sénat"
+          },
+          "suspended": false,
+          "members": 109,
+          "members_from": "2025-12-31",
+          "websites": [
+            "https://www.senat.cd/"
+          ],
+          "directories": [
+            "https://www.senat.cd/vos-senateurs/les-109-senateurs/"
+          ]
+        }
+      ]
+    },
+    "CF": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "CF-LC01",
+          "name": {
+            "en": "Assemblée nationale (National Assembly)",
+            "fr": "Assemblée nationale"
+          },
+          "suspended": false,
+          "members": 139,
+          "members_from": "2026-05-07",
+          "websites": [],
+          "directories": [
+            "https://www.assembleenationale-rca.cf/deputes"
+          ]
+        }
+      ]
+    },
+    "CG": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "CG-LC01",
+          "name": {
+            "en": "Assemblée nationale (National Assembly)",
+            "fr": "Assemblée nationale"
+          },
+          "suspended": false,
+          "members": 151,
+          "members_from": "2017-07-01",
+          "websites": [],
+          "directories": [
+            "https://www.assemblee-nationale.cg/151-deputes-siegeant/"
+          ]
+        },
+        {
+          "id": "CG-UC01",
+          "name": {
+            "en": "Sénat (Senate)",
+            "fr": "Sénat"
+          },
+          "suspended": false,
+          "members": 72,
+          "members_from": "2023-08-01",
+          "websites": [
+            "https://www.senat.cg/"
+          ],
+          "directories": [
+            "https://www.senat.cg/senateurs/"
+          ]
+        }
+      ]
+    },
+    "CH": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "CH-LC01",
+          "name": {
+            "en": "Nationalrat - Conseil national - Consiglio nazionale (National Council)",
+            "fr": "Nationalrat - Conseil national - Consiglio nazionale"
+          },
+          "suspended": false,
+          "members": 200,
+          "members_from": "2026-09-28",
+          "websites": [
+            "https://www.parlament.ch"
+          ],
+          "directories": [
+            "https://www.parlament.ch/en/organe/national-council/members-national-council-a-z",
+            "https://www.parlament.ch/fr/organe/conseil-national/membres-conseil-national-a-z"
+          ]
+        },
+        {
+          "id": "CH-UC01",
+          "name": {
+            "en": "Ständerat - Conseil des Etats - Consiglio degli Stati (Council of States)",
+            "fr": "Ständerat - Conseil des Etats - Consiglio degli Stati"
+          },
+          "suspended": false,
+          "members": 46,
+          "members_from": "2025-12-31",
+          "websites": [
+            "https://www.parlament.ch"
+          ],
+          "directories": [
+            "https://www.parlament.ch/fr/organe/conseil-des-%C3%A9tats/menbres-conseil-des-etats-a-z",
+            "https://www.parlament.ch/fr/organe/conseil-national/membres-conseil-national-a-z"
+          ]
+        }
+      ]
+    },
+    "CI": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "CI-LC01",
+          "name": {
+            "en": "Assemblée nationale (National Assembly)",
+            "fr": "Assemblée nationale"
+          },
+          "suspended": false,
+          "members": 255,
+          "members_from": "2026-04-27",
+          "websites": [],
+          "directories": [
+            "https://www.assnat.ci/liste_des_depute_anci.pdf"
+          ]
+        },
+        {
+          "id": "CI-UC01",
+          "name": {
+            "en": "Sénat (Senate)",
+            "fr": "Sénat"
+          },
+          "suspended": false,
+          "members": 98,
+          "members_from": "2024-12-30",
+          "websites": [
+            "https://senat.ci/"
+          ],
+          "directories": [
+            "https://senat.ci/les-senateurs"
+          ]
+        }
+      ]
+    },
+    "CL": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "CL-LC01",
+          "name": {
+            "en": "Cámara de Diputados (Chamber of Deputies)",
+            "fr": "Cámara de Diputados (Chambre des députés)"
+          },
+          "suspended": false,
+          "members": 155,
+          "members_from": "2025-12-31",
+          "websites": [
+            "https://www.camara.cl/"
+          ],
+          "directories": [
+            "https://www.camara.cl/diputados/diputados.aspx#mostrarDiputados"
+          ]
+        },
+        {
+          "id": "CL-UC01",
+          "name": {
+            "en": "Senado (Senate)",
+            "fr": "Senado (Sénat)"
+          },
+          "suspended": false,
+          "members": 50,
+          "members_from": "2021-11-01",
+          "websites": [
+            "https://www.congreso.cl/",
+            "https://www.senado.cl/"
+          ],
+          "directories": [
+            "https://www.senado.cl/senadoras-y-senadores/listado-de-senadoras-y-senadores"
+          ]
+        }
+      ]
+    },
+    "CM": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "CM-LC01",
+          "name": {
+            "en": "Assemblée nationale - National Assembly (National Assembly)",
+            "fr": "Assemblée nationale - National Assembly (Assemblée nationale)"
+          },
+          "suspended": false,
+          "members": 180,
+          "members_from": "2020-03-01",
+          "websites": [
+            "https://www.assnat.cm/"
+          ],
+          "directories": [
+            "https://www.assnat.cm/index.php/fr/deputes/10eme-legislature"
+          ]
+        },
+        {
+          "id": "CM-UC01",
+          "name": {
+            "en": "Sénat - Senate (Senate)",
+            "fr": "Sénat - Senate (Sénat)"
+          },
+          "suspended": false,
+          "members": 100,
+          "members_from": "2013-04-01",
+          "websites": [
+            "https://senat.cm/"
+          ],
+          "directories": [
+            "https://senat.cm/?page_id=869"
+          ]
+        }
+      ]
+    },
+    "CN": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "CN-LC01",
+          "name": {
+            "en": "Quanguo Renmin Daibiao Dahui (National People's Congress)",
+            "fr": "Quanguo Renmin Daibiao Dahui (Assemblée populaire nationale)"
+          },
+          "suspended": false,
+          "members": 2977,
+          "members_from": "2023-03-01",
+          "websites": [],
+          "directories": []
+        }
+      ]
+    },
+    "CO": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "CO-LC01",
+          "name": {
+            "en": "Cámara de Representantes (House of Representatives)",
+            "fr": "Cámara de Representantes (Chambre des représentants)"
+          },
+          "suspended": false,
+          "members": 183,
+          "members_from": "2026-03-08",
+          "websites": [
+            "https://www.camara.gov.co/"
+          ],
+          "directories": [
+            "https://www.camara.gov.co/index.php/representantes"
+          ]
+        },
+        {
+          "id": "CO-UC01",
+          "name": {
+            "en": "Senado de la República (Senate)",
+            "fr": "Senado de la República (Sénat)"
+          },
+          "suspended": false,
+          "members": 103,
+          "members_from": "2026-03-08",
+          "websites": [
+            "https://www.senado.gov.co/"
+          ],
+          "directories": [
+            "https://www.senado.gov.co/index.php/el-senado/senadores"
+          ]
+        }
+      ]
+    },
+    "CR": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "CR-LC01",
+          "name": {
+            "en": "Asamblea Legislativa (Legislative Assembly)",
+            "fr": "Asamblea Legislativa (Assemblée législative)"
+          },
+          "suspended": false,
+          "members": 57,
+          "members_from": "2024-05-02",
+          "websites": [],
+          "directories": []
+        }
+      ]
+    },
+    "CU": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "CU-LC01",
+          "name": {
+            "en": "Asamblea nacional del Poder popular (National Assembly of the People's Power)",
+            "fr": "Asamblea nacional del Poder popular (Assemblée nationale du Pouvoir populaire)"
+          },
+          "suspended": false,
+          "members": 467,
+          "members_from": "2025-12-31",
+          "websites": [],
+          "directories": [
+            "https://www.parlamentocubano.gob.cu/diputados"
+          ]
+        }
+      ]
+    },
+    "CV": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "CV-LC01",
+          "name": {
+            "en": "Assembleia Nacional (National Assembly)",
+            "fr": "Assembleia Nacional (Assemblée nationale)"
+          },
+          "suspended": false,
+          "members": 72,
+          "members_from": "2025-12-31",
+          "websites": [
+            "https://www.parlamento.cv/"
+          ],
+          "directories": [
+            "https://www.parlamento.cv/deputados_ef.php"
+          ]
+        }
+      ]
+    },
+    "CY": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "CY-LC01",
+          "name": {
+            "en": "Vouli Antiprosopon (House of Representatives)",
+            "fr": "Vouli Antiprosopon (Chambre des représentants)"
+          },
+          "suspended": false,
+          "members": 56,
+          "members_from": "1985-01-01",
+          "websites": [
+            "https://www.parliament.cy/"
+          ],
+          "directories": [
+            "https://www.parliament.cy/en/general-information/composition/members-of-the-house"
+          ]
+        }
+      ]
+    },
+    "CZ": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "CZ-LC01",
+          "name": {
+            "en": "Poslanecka Snemovna (Chamber of Deputies)",
+            "fr": "Poslanecka Snemovna (Chambre des députés)"
+          },
+          "suspended": false,
+          "members": 200,
+          "members_from": "1993-01-01",
+          "websites": [
+            "https://www.psp.cz/"
+          ],
+          "directories": [
+            "https://www.psp.cz/sqw/hp.sqw?k=192"
+          ]
+        },
+        {
+          "id": "CZ-UC01",
+          "name": {
+            "en": "Senat (Senate)",
+            "fr": "Senat (Sénat)"
+          },
+          "suspended": false,
+          "members": 80,
+          "members_from": "2024-10-30",
+          "websites": [
+            "https://www.senat.cz/"
+          ],
+          "directories": [
+            "https://www.senat.cz/senatori/index.php?ke_dni=11.11.2024&O=15&lng=en&par_2=2"
+          ]
+        }
+      ]
+    },
+    "DE": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "DE-LC01",
+          "name": {
+            "en": "Deutscher Bundestag (German Bundestag)",
+            "fr": "Deutscher Bundestag (Bundestag allemand)"
+          },
+          "suspended": false,
+          "members": 630,
+          "members_from": "2025-12-31",
+          "websites": [
+            "https://www.bundestag.de/"
+          ],
+          "directories": [
+            "https://www.bundestag.de/en/members",
+            "https://www.bundestag.de/abgeordnete/",
+            "https://www.bundestag.de/fr/deputes"
+          ]
+        },
+        {
+          "id": "DE-UC01",
+          "name": {
+            "en": "Bundesrat",
+            "fr": "Bundesrat"
+          },
+          "suspended": false,
+          "members": 69,
+          "members_from": "2022-12-01",
+          "websites": [],
+          "directories": [
+            "https://www.bundesrat.de/DE/bundesrat/mitglieder/mitglieder-node.html;jsessionid=D9A9FAE0E6F71BD1961ED1B39ADBA36D.2_cid349"
+          ]
+        }
+      ]
+    },
+    "DJ": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "DJ-LC01",
+          "name": {
+            "en": "Assemblée nationale (National Assembly)",
+            "fr": "Assemblée nationale"
+          },
+          "suspended": false,
+          "members": 65,
+          "members_from": "2016-12-01",
+          "websites": [
+            "https://www.presidence.dj/page/assemblee-nationale"
+          ],
+          "directories": []
+        }
+      ]
+    },
+    "DK": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "DK-LC01",
+          "name": {
+            "en": "Folketinget (The Danish Parliament)",
+            "fr": "Folketinget (Parlement danois)"
+          },
+          "suspended": false,
+          "members": 179,
+          "members_from": "2025-12-31",
+          "websites": [
+            "https://www.ft.dk/",
+            "https://www.thedanishparliament.dk/"
+          ],
+          "directories": [
+            "https://www.thedanishparliament.dk/en/members",
+            "https://www.thedanishparliament.dk/en/members/members-contact-information"
+          ]
+        }
+      ]
+    },
+    "DM": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "DM-LC01",
+          "name": {
+            "en": "House of Assembly",
+            "fr": "House of Assembly (Assemblée)"
+          },
+          "suspended": false,
+          "members": 32,
+          "members_from": "2020-02-01",
+          "websites": [],
+          "directories": []
+        }
+      ]
+    },
+    "DO": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "DO-LC01",
+          "name": {
+            "en": "Cámara de Diputados (Chamber of Deputies)",
+            "fr": "Cámara de Diputados (Chambre des députés)"
+          },
+          "suspended": false,
+          "members": 190,
+          "members_from": "2016-05-01",
+          "websites": [],
+          "directories": []
+        },
+        {
+          "id": "DO-UC01",
+          "name": {
+            "en": "Senado (Senate)",
+            "fr": "Senado (Sénat)"
+          },
+          "suspended": false,
+          "members": 32,
+          "members_from": "2010-05-01",
+          "websites": [
+            "https://www.senadord.gob.do/"
+          ],
+          "directories": [
+            "https://www.senadord.gob.do/senadores/"
+          ]
+        }
+      ]
+    },
+    "DZ": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "DZ-LC01",
+          "name": {
+            "en": "Al-Majlis Al-Chaabi Al-Watani (National People's Assembly)",
+            "fr": "Al-Majlis Al-Chaabi Al-Watani (Assemblée populaire nationale)"
+          },
+          "suspended": false,
+          "members": 407,
+          "members_from": "2021-06-01",
+          "websites": [
+            "https://www.apn.dz/"
+          ],
+          "directories": [
+            "https://www.apn.dz/deputes-liste",
+            "https://www.apn.dz/documents/%D9%82%D8%A7%D8%A6%D9%85%D8%A9%20%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%A8%20%D9%84%D9%84%D8%B9%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AA%D8%A7%D8%B3%D8%B9%D8%A9.pdf"
+          ]
+        },
+        {
+          "id": "DZ-UC01",
+          "name": {
+            "en": "Majlis al-Oumma (Council of the Nation)",
+            "fr": "Majlis al-Oumma (Conseil de la nation)"
+          },
+          "suspended": false,
+          "members": 164,
+          "members_from": "2025-12-31",
+          "websites": [],
+          "directories": [
+            "https://www.majliselouma.dz/ara/%D8%A7%D9%84%D8%A3%D8%B9%D8%B6%D8%A7%D8%A1/HILO1Dbq"
+          ]
+        }
+      ]
+    },
+    "EC": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "EC-LC01",
+          "name": {
+            "en": "Asamblea Nacional (National Assembly)",
+            "fr": "Asamblea Nacional (Assemblée nationale)"
+          },
+          "suspended": false,
+          "members": 151,
+          "members_from": "2025-12-31",
+          "websites": [],
+          "directories": [
+            "https://www.asambleanacional.gob.ec/sites/default/files/private/asambleanacional/filesasambleanacionalnameuid-29/Listados%20Asambleistas/2021-05-25-Listado-asamble%C3%ADstas.pdf"
+          ]
+        }
+      ]
+    },
+    "EE": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "EE-LC01",
+          "name": {
+            "en": "Riigikogu (The Estonian Parliament)",
+            "fr": "Riigikogu (Parlement estonien)"
+          },
+          "suspended": false,
+          "members": 101,
+          "members_from": "2025-12-31",
+          "websites": [
+            "https://www.riigikogu.ee/"
+          ],
+          "directories": [
+            "https://www.riigikogu.ee/en/parliament-of-estonia/composition/members-riigikogu/"
+          ]
+        }
+      ]
+    },
+    "EG": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "EG-LC01",
+          "name": {
+            "en": "Majlis Al-Nuwab (House of Representatives)",
+            "fr": "Majlis Al-Nuwab (Chambre des représentants)"
+          },
+          "suspended": false,
+          "members": 596,
+          "members_from": "2025-11-10",
+          "websites": [],
+          "directories": [
+            "https://www.parliament.gov.eg/members.aspx"
+          ]
+        },
+        {
+          "id": "EG-UC01",
+          "name": {
+            "en": "Majlis Al-Shiyoukh (Senate)",
+            "fr": "Majlis Al-Shiyoukh (Sénat)"
+          },
+          "suspended": false,
+          "members": 300,
+          "members_from": "2025-10-18",
+          "websites": [],
+          "directories": []
+        }
+      ]
+    },
+    "ER": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "ER-LC01",
+          "name": {
+            "en": "Hagerawi Baito (National Assembly)",
+            "fr": "Hagerawi Baito (Assemblée nationale)"
+          },
+          "suspended": false,
+          "members": null,
+          "members_from": "2019-12-01",
+          "websites": [],
+          "directories": []
+        }
+      ]
+    },
+    "ES": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "ES-LC01",
+          "name": {
+            "en": "Congreso de los Diputados (Congress of Deputies)",
+            "fr": "Congreso de los Diputados (Congrès des députés)"
+          },
+          "suspended": false,
+          "members": 350,
+          "members_from": "2025-12-31",
+          "websites": [
+            "https://www.congreso.es/"
+          ],
+          "directories": [
+            "https://www.congreso.es/web/guest/busqueda-de-diputados"
+          ]
+        },
+        {
+          "id": "ES-UC01",
+          "name": {
+            "en": "Senado (Senate)",
+            "fr": "Senado (Sénat)"
+          },
+          "suspended": false,
+          "members": 265,
+          "members_from": "2025-12-31",
+          "websites": [
+            "https://www.senado.es/web/index.html",
+            "https://www.senado.es/web/index.html?lang=en"
+          ],
+          "directories": [
+            "https://www.senado.es/web/composicionorganizacion/senadores/composicionsenado/senadoresdesde1977/consultaorden/index.html?legis=14"
+          ]
+        }
+      ]
+    },
+    "ET": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "ET-LC01",
+          "name": {
+            "en": "Yehizb Tewokayoch Mekir Bete (House of Peoples' Representatives)",
+            "fr": "Yehizb Tewokayoch Mekir Bete (Chambre des représentants du peuple)"
+          },
+          "suspended": false,
+          "members": 547,
+          "members_from": "2026-06-01",
+          "websites": [],
+          "directories": [
+            "https://www.hopr.gov.et/web/guest/members"
+          ]
+        },
+        {
+          "id": "ET-UC01",
+          "name": {
+            "en": "Yefedereshein Mekir Bete (House of the Federation)",
+            "fr": "Yefedereshein Mekir Bete (Chambre de la Fédération)"
+          },
+          "suspended": false,
+          "members": 153,
+          "members_from": "2026-10-05",
+          "websites": [],
+          "directories": []
+        }
+      ]
+    },
+    "FI": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "FI-LC01",
+          "name": {
+            "en": "Eduskunta - Riksdagen (Parliament)",
+            "fr": "Eduskunta - Riksdagen (Parlement)"
+          },
+          "suspended": false,
+          "members": 200,
+          "members_from": "2024-12-30",
+          "websites": [],
+          "directories": [
+            "https://www.eduskunta.fi/EN/kansanedustajat/Pages/Kansanedustajat-aakkosjarjestyksessa.aspx"
+          ]
+        }
+      ]
+    },
+    "FJ": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "FJ-LC01",
+          "name": {
+            "en": "Parliament",
+            "fr": "Parliament (Parlement)"
+          },
+          "suspended": false,
+          "members": 55,
+          "members_from": "2022-12-01",
+          "websites": [
+            "https://www.parliament.gov.fj/"
+          ],
+          "directories": [
+            "https://www.parliament.gov.fj/members-of-parliament/"
+          ]
+        }
+      ]
+    },
+    "FM": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "FM-LC01",
+          "name": {
+            "en": "Congress",
+            "fr": "Congress (Congrès)"
+          },
+          "suspended": false,
+          "members": 14,
+          "members_from": "2024-12-30",
+          "websites": [
+            "https://www.cfsm.gov.fm/"
+          ],
+          "directories": [
+            "https://www.cfsm.gov.fm/23rd-congress/"
+          ]
+        }
+      ]
+    },
+    "FR": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "FR-LC01",
+          "name": {
+            "en": "Assemblée nationale (National Assembly)",
+            "fr": "Assemblée nationale"
+          },
+          "suspended": false,
+          "members": 575,
+          "members_from": "2024-12-30",
+          "websites": [
+            "https://www.assemblee-nationale.fr/"
+          ],
+          "directories": [
+            "https://www2.assemblee-nationale.fr/deputes/recherche-multicritere",
+            "https://www2.assemblee-nationale.fr/static/tribun/trombinoscope/trombinoscope_alpha.pdf",
+            "https://www.assemblee-nationale.fr/dyn/vos-deputes"
+          ]
+        },
+        {
+          "id": "FR-UC01",
+          "name": {
+            "en": "Sénat (Senate)",
+            "fr": "Sénat"
+          },
+          "suspended": false,
+          "members": 348,
+          "members_from": "2014-09-01",
+          "websites": [],
+          "directories": [
+            "https://www.senat.fr/vos-senateurs.html"
+          ]
+        }
+      ]
+    },
+    "GA": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "GA-LC01",
+          "name": {
+            "en": "Assemblée nationale (National Assembly)",
+            "fr": "Assemblée nationale"
+          },
+          "suspended": false,
+          "members": 139,
+          "members_from": "2025-09-27",
+          "websites": [
+            "https://www.assemblee-nationale.ga/"
+          ],
+          "directories": [
+            "https://www.assemblee-nationale.ga/liste-deputes.twg"
+          ]
+        },
+        {
+          "id": "GA-UC01",
+          "name": {
+            "en": "Senate",
+            "fr": "Sénat"
+          },
+          "suspended": false,
+          "members": 70,
+          "members_from": "2025-11-08",
+          "websites": [
+            "https://www.facebook.com/senatgabon/"
+          ],
+          "directories": []
+        }
+      ]
+    },
+    "GB": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "GB-LC01",
+          "name": {
+            "en": "House of Commons",
+            "fr": "House of Commons (Chambre des communes)"
+          },
+          "suspended": false,
+          "members": 650,
+          "members_from": "2026-10-20",
+          "websites": [
+            "https://www.parliament.uk/"
+          ],
+          "directories": [
+            "https://members.parliament.uk/members/commons"
+          ]
+        },
+        {
+          "id": "GB-UC01",
+          "name": {
+            "en": "House of Lords",
+            "fr": "House of Lords (Chambre des Lords)"
+          },
+          "suspended": false,
+          "members": 796,
+          "members_from": "2026-11-03",
+          "websites": [
+            "https://www.parliament.uk/"
+          ],
+          "directories": [
+            "https://members.parliament.uk/members/Lords",
+            "https://members.parliament.uk/parties/lords/by-gender"
+          ]
+        }
+      ]
+    },
+    "GD": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "GD-LC01",
+          "name": {
+            "en": "House of Representatives",
+            "fr": "House of Representatives (Chambre des représentants)"
+          },
+          "suspended": false,
+          "members": 16,
+          "members_from": "2022-08-01",
+          "websites": [
+            "https://grenadaparliament.gd/"
+          ],
+          "directories": [
+            "https://grenadaparliament.gd/house-of-representativies/"
+          ]
+        },
+        {
+          "id": "GD-UC01",
+          "name": {
+            "en": "Senate",
+            "fr": "Senate (Sénat)"
+          },
+          "suspended": false,
+          "members": 13,
+          "members_from": "1972-01-01",
+          "websites": [
+            "https://grenadaparliament.gd/"
+          ],
+          "directories": [
+            "https://grenadaparliament.gd/the_senate/"
+          ]
+        }
+      ]
+    },
+    "GE": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "GE-LC01",
+          "name": {
+            "en": "Sakartvelos Parlamenti (Parliament)",
+            "fr": "Sakartvelos Parlamenti (Parlement)"
+          },
+          "suspended": false,
+          "members": 101,
+          "members_from": "2025-09-02",
+          "websites": [
+            "https://parliament.ge/en/"
+          ],
+          "directories": [
+            "https://parliament.ge/en/parliament-members"
+          ]
+        }
+      ]
+    },
+    "GH": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "GH-LC01",
+          "name": {
+            "en": "Parliament",
+            "fr": "Parliament (Parlement)"
+          },
+          "suspended": false,
+          "members": 276,
+          "members_from": "2025-12-31",
+          "websites": [
+            "https://www.parliament.gh/"
+          ],
+          "directories": [
+            "https://www.parliament.gh/members"
+          ]
+        }
+      ]
+    },
+    "GM": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "GM-LC01",
+          "name": {
+            "en": "National Assembly",
+            "fr": "National Assembly (Assemblée nationale)"
+          },
+          "suspended": false,
+          "members": 58,
+          "members_from": "2017-04-01",
+          "websites": [
+            "https://www.assembly.gm"
+          ],
+          "directories": [
+            "https://assembly.gm/?page_id=264"
+          ]
+        }
+      ]
+    },
+    "GN": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "GN-LC01",
+          "name": {
+            "en": "National Assembly",
+            "fr": "Assemblée nationale"
+          },
+          "suspended": false,
+          "members": 147,
+          "members_from": "2026-05-31",
+          "websites": [
+            "https://assembleenationale.gov.gn/"
+          ],
+          "directories": []
+        }
+      ]
+    },
+    "GQ": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "GQ-LC01",
+          "name": {
+            "en": "Cámara de los Diputados (Chamber of Deputies)",
+            "fr": "Cámara de los Diputados (Chambre des députés)"
+          },
+          "suspended": false,
+          "members": 100,
+          "members_from": "2017-12-01",
+          "websites": [],
+          "directories": []
+        },
+        {
+          "id": "GQ-UC01",
+          "name": {
+            "en": "Senado (Senate)",
+            "fr": "Senado (Sénat)"
+          },
+          "suspended": false,
+          "members": 69,
+          "members_from": "2025-12-31",
+          "websites": [
+            "https://senado-gq.org/"
+          ],
+          "directories": [
+            "https://senado-gq.org/senadores?lang=es"
+          ]
+        }
+      ]
+    },
+    "GR": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "GR-LC01",
+          "name": {
+            "en": "Vouli Ton Ellinon (Hellenic Parliament)",
+            "fr": "Vouli Ton Ellinon (Parlement hellénique)"
+          },
+          "suspended": false,
+          "members": 297,
+          "members_from": "2025-12-31",
+          "websites": [
+            "https://www.hellenicparliament.gr/"
+          ],
+          "directories": [
+            "https://www.hellenicparliament.gr/Vouleftes/Viografika-Stoicheia/"
+          ]
+        }
+      ]
+    },
+    "GT": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "GT-LC01",
+          "name": {
+            "en": "Congreso de la República (Congress of the Republic)",
+            "fr": "Congreso de la República (Congrès de la République)"
+          },
+          "suspended": false,
+          "members": 160,
+          "members_from": "2020-01-01",
+          "websites": [
+            "https://www.congreso.gob.gt/"
+          ],
+          "directories": [
+            "https://www.congreso.gob.gt/diputados_distrito#gsc.tab=0"
+          ]
+        }
+      ]
+    },
+    "GW": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "GW-LC01",
+          "name": {
+            "en": "Conselho Nacional de Transição (Transitional National Council)",
+            "fr": "Conselho Nacional de Transição (Conseil national de transition)"
+          },
+          "suspended": false,
+          "members": 66,
+          "members_from": "2025-12-12",
+          "websites": [
+            "https://www.parlamento.gw/",
+            "https://www.facebook.com/assembleianacionalpopular"
+          ],
+          "directories": []
+        }
+      ]
+    },
+    "GY": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "GY-LC01",
+          "name": {
+            "en": "National Assembly",
+            "fr": "National Assembly (Assemblée nationale)"
+          },
+          "suspended": false,
+          "members": 72,
+          "members_from": "2025-11-03",
+          "websites": [],
+          "directories": [
+            "https://parliament.gov.gy/about-parliament/parliamentarian"
+          ]
+        }
+      ]
+    },
+    "HN": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "HN-LC01",
+          "name": {
+            "en": "Congreso nacional (National Congress)",
+            "fr": "Congreso nacional (Congrès national)"
+          },
+          "suspended": false,
+          "members": 128,
+          "members_from": "1989-01-01",
+          "websites": [
+            "https://congresonacional.hn/"
+          ],
+          "directories": []
+        }
+      ]
+    },
+    "HR": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "HR-LC01",
+          "name": {
+            "en": "Hrvatski Sabor (Croatian Parliament)",
+            "fr": "Hrvatski Sabor (Parlement de Croatie)"
+          },
+          "suspended": false,
+          "members": 150,
+          "members_from": "2025-12-31",
+          "websites": [],
+          "directories": [
+            "https://www.sabor.hr/en/mps"
+          ]
+        }
+      ]
+    },
+    "HT": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "HT-LC01",
+          "name": {
+            "en": "Chambre des Députés (Chamber of Deputies)",
+            "fr": "Chambre des Députés (Chambre des députés)"
+          },
+          "suspended": false,
+          "members": null,
+          "members_from": "2025-02-01",
+          "websites": [
+            "https://leparlementhaitien.info/"
+          ],
+          "directories": []
+        },
+        {
+          "id": "HT-UC01",
+          "name": {
+            "en": "Sénat (Senate)",
+            "fr": "Sénat"
+          },
+          "suspended": false,
+          "members": null,
+          "members_from": "2025-02-01",
+          "websites": [
+            "https://leparlementhaitien.info/"
+          ],
+          "directories": []
+        }
+      ]
+    },
+    "HU": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "HU-LC01",
+          "name": {
+            "en": "Orszaggyules (National Assembly)",
+            "fr": "Orszaggyules (Assemblée nationale)"
+          },
+          "suspended": false,
+          "members": 199,
+          "members_from": "2025-10-22",
+          "websites": [
+            "https://www.parlament.hu:443/"
+          ],
+          "directories": [
+            "https://www.parlament.hu/aktiv-kepviselok-listaja"
+          ]
+        }
+      ]
+    },
+    "ID": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "ID-LC01",
+          "name": {
+            "en": "Dewan Perwakilan Rakyat (House of Representatives)",
+            "fr": "Dewan Perwakilan Rakyat (Chambre des représentants)"
+          },
+          "suspended": false,
+          "members": 580,
+          "members_from": "2025-12-31",
+          "websites": [
+            "https://www.dpr.go.id/"
+          ],
+          "directories": [
+            "https://www.dpr.go.id/en/anggota"
+          ]
+        }
+      ]
+    },
+    "IE": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "IE-LC01",
+          "name": {
+            "en": "Dáil Éireann (House of Representatives)",
+            "fr": "Dáil Éireann (Chambre des représentants)"
+          },
+          "suspended": false,
+          "members": 172,
+          "members_from": "2025-12-31",
+          "websites": [
+            "https://www.oireachtas.ie/"
+          ],
+          "directories": [
+            "https://www.oireachtas.ie/en/members/",
+            "https://www.rte.ie/news/election-24/results/#/national"
+          ]
+        },
+        {
+          "id": "IE-UC01",
+          "name": {
+            "en": "Seanad Éireann - Senate (Senate)",
+            "fr": "Seanad Éireann - Senate (Sénat)"
+          },
+          "suspended": false,
+          "members": 60,
+          "members_from": "2025-01-29",
+          "websites": [
+            "https://www.oireachtas.ie/"
+          ],
+          "directories": [
+            "https://www.oireachtas.ie/en/members/senators/?term=%2Fie%2Foireachtas%2Fhouse%2Fseanad%2F27"
+          ]
+        }
+      ]
+    },
+    "IL": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "IL-LC01",
+          "name": {
+            "en": "Knesset (Parliament)",
+            "fr": "Knesset (Parlement)"
+          },
+          "suspended": false,
+          "members": 120,
+          "members_from": "2025-12-31",
+          "websites": [
+            "https://main.knesset.gov.il/EN/Pages/default.aspx",
+            "https://main.knesset.gov.il/pages/default.aspx"
+          ],
+          "directories": [
+            "https://main.knesset.gov.il/en/mk/apps/mklobby/main/current-knesset-mks/all-current-mks"
+          ]
+        }
+      ]
+    },
+    "IN": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "IN-LC01",
+          "name": {
+            "en": "Lok Sabha (House of the People)",
+            "fr": "Lok Sabha (Chambre du peuple)"
+          },
+          "suspended": false,
+          "members": 542,
+          "members_from": "2025-12-31",
+          "websites": [
+            "https://sansad.in/ls"
+          ],
+          "directories": [
+            "https://sansad.in/ls/members"
+          ]
+        },
+        {
+          "id": "IN-UC01",
+          "name": {
+            "en": "Rajya Sabha (Council of States)",
+            "fr": "Rajya Sabha (Conseil des États)"
+          },
+          "suspended": false,
+          "members": 242,
+          "members_from": "2026-03-16",
+          "websites": [
+            "https://sansad.in/rs"
+          ],
+          "directories": [
+            "https://sansad.in/rs/members"
+          ]
+        }
+      ]
+    },
+    "IQ": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "IQ-LC01",
+          "name": {
+            "en": "Council of Representatives of Iraq",
+            "fr": "Council of Representatives of Iraq (Conseil des représentants de l'Iraq)"
+          },
+          "suspended": false,
+          "members": 329,
+          "members_from": "2024-04-15",
+          "websites": [
+            "https://iq.parliament.iq/"
+          ],
+          "directories": [
+            "https://iq.parliament.iq/en/representatives/",
+            "https://iq.parliament.iq/%d8%a7%d9%84%d9%86%d9%88%d8%a7%d8%a8/"
+          ]
+        }
+      ]
+    },
+    "IR": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "IR-LC01",
+          "name": {
+            "en": "Majles Shoraye Eslami (Islamic Parliament of Iran)",
+            "fr": "Majles Shoraye Eslami (Parlement islamique d'Iran)"
+          },
+          "suspended": false,
+          "members": 285,
+          "members_from": "2024-12-02",
+          "websites": [
+            "https://en.parliran.ir/"
+          ],
+          "directories": [
+            "https://en.parliran.ir/eng/en/10th%20Term#"
+          ]
+        }
+      ]
+    },
+    "IS": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "IS-LC01",
+          "name": {
+            "en": "Althingi (Parliament)",
+            "fr": "Althingi (Parlement)"
+          },
+          "suspended": false,
+          "members": 63,
+          "members_from": "1987-01-01",
+          "websites": [
+            "https://www.althingi.is/"
+          ],
+          "directories": [
+            "https://www.althingi.is/altext/cv/en/"
+          ]
+        }
+      ]
+    },
+    "IT": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "IT-LC01",
+          "name": {
+            "en": "Camera dei Deputati (Chamber of Deputies)",
+            "fr": "Camera dei Deputati (Chambre des députés)"
+          },
+          "suspended": false,
+          "members": 400,
+          "members_from": "2022-09-01",
+          "websites": [
+            "https://www.parlamento.it/",
+            "https://www.camera.it/"
+          ],
+          "directories": [
+            "https://www.camera.it/leg19/28"
+          ]
+        },
+        {
+          "id": "IT-UC01",
+          "name": {
+            "en": "Senato della Repubblica (Senate)",
+            "fr": "Senato della Repubblica (Sénat)"
+          },
+          "suspended": false,
+          "members": 205,
+          "members_from": "2025-12-31",
+          "websites": [
+            "https://www.parlamento.it/",
+            "https://www.senato.it/"
+          ],
+          "directories": [
+            "https://www.senato.it/composizione/senatori/elenco-alfabetico"
+          ]
+        }
+      ]
+    },
+    "JM": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "JM-LC01",
+          "name": {
+            "en": "House of Representatives",
+            "fr": "House of Representatives (Chambre des représentants)"
+          },
+          "suspended": false,
+          "members": 63,
+          "members_from": "2024-12-30",
+          "websites": [
+            "https://www.japarliament.gov.jm/"
+          ],
+          "directories": [
+            "https://japarliament.gov.jm/attachments/266_Government%20Members.pdf"
+          ]
+        },
+        {
+          "id": "JM-UC01",
+          "name": {
+            "en": "Senate",
+            "fr": "Senate (Sénat)"
+          },
+          "suspended": false,
+          "members": 21,
+          "members_from": "2025-12-31",
+          "websites": [
+            "https://www.japarliament.gov.jm/"
+          ],
+          "directories": []
+        }
+      ]
+    },
+    "JO": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "JO-LC01",
+          "name": {
+            "en": "Majlis Al-Nuwaab (House of Representatives)",
+            "fr": "Majlis Al-Nuwaab (Chambre des représentants)"
+          },
+          "suspended": false,
+          "members": 138,
+          "members_from": "2024-09-10",
+          "websites": [
+            "https://representatives.jo/"
+          ],
+          "directories": []
+        },
+        {
+          "id": "JO-UC01",
+          "name": {
+            "en": "Majlis Al-Aayan (Senate)",
+            "fr": "Majlis Al-Aayan (Sénat)"
+          },
+          "suspended": false,
+          "members": 69,
+          "members_from": "2024-10-01",
+          "websites": [],
+          "directories": []
+        }
+      ]
+    },
+    "JP": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "JP-LC01",
+          "name": {
+            "en": "Shugiin (House of Representatives)",
+            "fr": "Shugiin (Chambre des représentants)"
+          },
+          "suspended": false,
+          "members": 465,
+          "members_from": "2025-12-31",
+          "websites": [
+            "https://www.shugiin.go.jp/"
+          ],
+          "directories": [
+            "https://www.shugiin.go.jp/internet/itdb_english.nsf/html/statics/member/mem_a.htm",
+            "https://www.shugiin.go.jp/internet/itdb_annai.nsf/html/statics/syu/1giin.htm"
+          ]
+        },
+        {
+          "id": "JP-UC01",
+          "name": {
+            "en": "Sangiin (Senate)",
+            "fr": "Sangiin (Sénat)"
+          },
+          "suspended": false,
+          "members": 248,
+          "members_from": "2025-12-31",
+          "websites": [],
+          "directories": [
+            "https://www.sangiin.go.jp/japanese/joho1/kousei/eng/members/index.htm"
+          ]
+        }
+      ]
+    },
+    "KE": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "KE-LC01",
+          "name": {
+            "en": "National Assembly",
+            "fr": "National Assembly (Assemblée nationale)"
+          },
+          "suspended": false,
+          "members": 348,
+          "members_from": "2025-12-31",
+          "websites": [],
+          "directories": []
+        },
+        {
+          "id": "KE-UC01",
+          "name": {
+            "en": "Senate",
+            "fr": "Senate (Sénat)"
+          },
+          "suspended": false,
+          "members": 67,
+          "members_from": "2023-05-01",
+          "websites": [],
+          "directories": []
+        }
+      ]
+    },
+    "KG": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "KG-LC01",
+          "name": {
+            "en": "Jogorku Kenesh (Supreme Council)",
+            "fr": "Jogorku Kenesh (Conseil suprême)"
+          },
+          "suspended": false,
+          "members": 90,
+          "members_from": "2026-02-13",
+          "websites": [],
+          "directories": [
+            "https://kenesh.kg/deputies"
+          ]
+        }
+      ]
+    },
+    "KH": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "KH-LC01",
+          "name": {
+            "en": "Radhsphea Ney Preah Recheanachakr Kampuchea (National Assembly)",
+            "fr": "Radhsphea Ney Preah Recheanachakr Kampuchea (Assemblée nationale)"
+          },
+          "suspended": false,
+          "members": 125,
+          "members_from": "2018-07-01",
+          "websites": [],
+          "directories": []
+        },
+        {
+          "id": "KH-UC01",
+          "name": {
+            "en": "Senate",
+            "fr": "Senate (Sénat)"
+          },
+          "suspended": false,
+          "members": 62,
+          "members_from": "2018-06-01",
+          "websites": [
+            "https://senate.gov.kh/"
+          ],
+          "directories": []
+        }
+      ]
+    },
+    "KI": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "KI-LC01",
+          "name": {
+            "en": "Maneaba Ni Maungatabu (House of Assembly)",
+            "fr": "Maneaba Ni Maungatabu (Assemblée)"
+          },
+          "suspended": false,
+          "members": 45,
+          "members_from": "2024-09-13",
+          "websites": [
+            "https://www.parliament.gov.ki/"
+          ],
+          "directories": []
+        }
+      ]
+    },
+    "KM": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "KM-LC01",
+          "name": {
+            "en": "Assemblée de l'Union (Assembly of the Union)",
+            "fr": "Assemblée de l'Union"
+          },
+          "suspended": false,
+          "members": 33,
+          "members_from": "2025-05-06",
+          "websites": [
+            "https://assemblee-comores.com/"
+          ],
+          "directories": [
+            "https://assemblee-comores.com/index.php/people/"
+          ]
+        }
+      ]
+    },
+    "KN": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "KN-LC01",
+          "name": {
+            "en": "National Assembly",
+            "fr": "National Assembly (Assemblée nationale)"
+          },
+          "suspended": false,
+          "members": 16,
+          "members_from": "2022-10-01",
+          "websites": [
+            "https://www.gov.kn/national-assembly/"
+          ],
+          "directories": [
+            "https://www.gov.kn/parliament-business/"
+          ]
+        }
+      ]
+    },
+    "KP": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "KP-LC01",
+          "name": {
+            "en": "Choe Go In Min Hoe Ui (Supreme People's Assembly)",
+            "fr": "Choe Go In Min Hoe Ui (Assemblée populaire suprême)"
+          },
+          "suspended": false,
+          "members": 687,
+          "members_from": "2014-01-01",
+          "websites": [],
+          "directories": []
+        }
+      ]
+    },
+    "KR": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "KR-LC01",
+          "name": {
+            "en": "Kuk Hoe (National Assembly)",
+            "fr": "Kuk Hoe (Assemblée nationale)"
+          },
+          "suspended": false,
+          "members": 300,
+          "members_from": "2026-06-04",
+          "websites": [],
+          "directories": []
+        }
+      ]
+    },
+    "KW": {
+      "structure": "unicameral",
+      "suspended": true,
+      "chambers": [
+        {
+          "id": "KW-LC01",
+          "name": {
+            "en": "Majles Al-Ommah (National Assembly)",
+            "fr": "Majles Al-Ommah (Assemblée nationale)"
+          },
+          "suspended": true,
+          "members": null,
+          "members_from": "2024-04-01",
+          "websites": [],
+          "directories": [
+            "https://www.kna.kw/Member/KnaMember/2/1"
+          ]
+        }
+      ]
+    },
+    "KZ": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "KZ-LC01",
+          "name": {
+            "en": "Kurultai",
+            "fr": "Kurultai"
+          },
+          "suspended": false,
+          "members": 145,
+          "members_from": "2026-07-01",
+          "websites": [
+            "https://quryltai.kz/kk/home",
+            "https://quryltai.kz/ru/home",
+            "https://quryltai.kz/en/home"
+          ],
+          "directories": [
+            "https://quryltai.kz/kk/composition-n-structure/deputies/",
+            "https://quryltai.kz/ru/composition-n-structure/deputies/",
+            "https://quryltai.kz/en/composition-n-structure/deputies/"
+          ]
+        }
+      ]
+    },
+    "LA": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "LA-LC01",
+          "name": {
+            "en": "Sapha Heng Xat (National Assembly)",
+            "fr": "Sapha Heng Xat (Assemblée nationale)"
+          },
+          "suspended": false,
+          "members": 175,
+          "members_from": "2026-02-22",
+          "websites": [
+            "https://na.gov.la/"
+          ],
+          "directories": [
+            "https://na.gov.la/%e0%ba%aa%e0%ba%b0%e0%ba%a1%e0%ba%b2%e0%ba%8a%e0%ba%b4%e0%ba%81%e0%ba%aa%e0%ba%b0%e0%ba%9e%e0%ba%b2%e0%bb%81%e0%ba%ab%e0%bb%88%e0%ba%87%e0%ba%8a%e0%ba%b2%e0%ba%94/"
+          ]
+        }
+      ]
+    },
+    "LB": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "LB-LC01",
+          "name": {
+            "en": "Majlis Al-Nuwwab (National Assembly)",
+            "fr": "Majlis Al-Nuwwab (Assemblée nationale)"
+          },
+          "suspended": false,
+          "members": 128,
+          "members_from": "2019-04-01",
+          "websites": [
+            "https://www.lp.gov.lb/"
+          ],
+          "directories": []
+        }
+      ]
+    },
+    "LC": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "LC-LC01",
+          "name": {
+            "en": "House of Assembly",
+            "fr": "House of Assembly (Assemblée)"
+          },
+          "suspended": false,
+          "members": 19,
+          "members_from": "2025-12-16",
+          "websites": [
+            "https://parliament.govt.lc/"
+          ],
+          "directories": [
+            "https://www.govt.lc/house-of-assembly-rejected"
+          ]
+        },
+        {
+          "id": "LC-UC01",
+          "name": {
+            "en": "Senate",
+            "fr": "Senate (Sénat)"
+          },
+          "suspended": false,
+          "members": 11,
+          "members_from": "2014-01-01",
+          "websites": [
+            "https://parliament.govt.lc/"
+          ],
+          "directories": []
+        }
+      ]
+    },
+    "LI": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "LI-LC01",
+          "name": {
+            "en": "Landtag (Parliament)",
+            "fr": "Landtag (Parlement)"
+          },
+          "suspended": false,
+          "members": 25,
+          "members_from": "1989-01-01",
+          "websites": [
+            "https://www.landtag.li/"
+          ],
+          "directories": [
+            "https://www.landtag.li/mitglieder",
+            "https://www.landtag.li/members-of-the-landtag"
+          ]
+        }
+      ]
+    },
+    "LK": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "LK-LC01",
+          "name": {
+            "en": "Parliament",
+            "fr": "Parliament (Parlement)"
+          },
+          "suspended": false,
+          "members": 225,
+          "members_from": "2024-12-19",
+          "websites": [
+            "https://www.parliament.lk"
+          ],
+          "directories": [
+            "https://www.parliament.lk/en/members-of-parliament/directory-of-members/?cletter=A"
+          ]
+        }
+      ]
+    },
+    "LR": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "LR-LC01",
+          "name": {
+            "en": "House of Representatives",
+            "fr": "House of Representatives (Chambre des représentants)"
+          },
+          "suspended": false,
+          "members": 73,
+          "members_from": "2018-01-01",
+          "websites": [
+            "https://archive.is/20120710073025/http://legislature.gov.lr/"
+          ],
+          "directories": []
+        },
+        {
+          "id": "LR-UC01",
+          "name": {
+            "en": "The Liberian Senate",
+            "fr": "The Liberian Senate (Sénat libérien)"
+          },
+          "suspended": false,
+          "members": 30,
+          "members_from": "2005-10-01",
+          "websites": [
+            "https://senate.gov.lr/"
+          ],
+          "directories": []
+        }
+      ]
+    },
+    "LS": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "LS-LC01",
+          "name": {
+            "en": "National Assembly",
+            "fr": "National Assembly (Assemblée nationale)"
+          },
+          "suspended": false,
+          "members": 120,
+          "members_from": "2023-12-01",
+          "websites": [
+            "https://nationalassembly.parliament.ls/"
+          ],
+          "directories": []
+        },
+        {
+          "id": "LS-UC01",
+          "name": {
+            "en": "Senate",
+            "fr": "Senate (Sénat)"
+          },
+          "suspended": false,
+          "members": 33,
+          "members_from": "2024-12-13",
+          "websites": [
+            "https://senate.parliament.ls/"
+          ],
+          "directories": [
+            "https://senate.parliament.ls/members/"
+          ]
+        }
+      ]
+    },
+    "LT": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "LT-LC01",
+          "name": {
+            "en": "Seimas (Parliament)",
+            "fr": "Seimas (Parlement)"
+          },
+          "suspended": false,
+          "members": 141,
+          "members_from": "2024-12-30",
+          "websites": [
+            "https://www.lrs.lt/"
+          ],
+          "directories": [
+            "https://www.lrs.lt/sip/portal.show?p_r=35299&p_k=2&p_kade_id=10"
+          ]
+        }
+      ]
+    },
+    "LU": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "LU-LC01",
+          "name": {
+            "en": "Chambre des députés (Chamber of Deputies)",
+            "fr": "Chambre des députés"
+          },
+          "suspended": false,
+          "members": 60,
+          "members_from": "1984-06-01",
+          "websites": [
+            "https://www.chd.lu/fr"
+          ],
+          "directories": [
+            "https://www.chd.lu/fr/deputies"
+          ]
+        }
+      ]
+    },
+    "LV": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "LV-LC01",
+          "name": {
+            "en": "Saeima (Parliament)",
+            "fr": "Saeima (Parlement)"
+          },
+          "suspended": false,
+          "members": 100,
+          "members_from": "2025-12-31",
+          "websites": [
+            "https://www.saeima.lv/"
+          ],
+          "directories": [
+            "https://titania.saeima.lv/personal/deputati/saeima14_depweb_public.nsf/deputies?OpenView&amp;lang=EN&amp;count=1000",
+            "https://titania.saeima.lv/personal/deputati/saeima14_depweb_public.nsf/deputies?openview&amp;lang=FR&amp;count=1000"
+          ]
+        }
+      ]
+    },
+    "LY": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "LY-LC01",
+          "name": {
+            "en": "Majlis Al-Nuwaab (House of Representatives)",
+            "fr": "Majlis Al-Nuwaab (Chambre des représentants)"
+          },
+          "suspended": false,
+          "members": 170,
+          "members_from": "2021-12-01",
+          "websites": [
+            "https://parliament.ly/"
+          ],
+          "directories": []
+        }
+      ]
+    },
+    "MA": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "MA-LC01",
+          "name": {
+            "en": "Majliss-annouwab (House of Representatives)",
+            "fr": "Majliss-annouwab (Chambre des représentants)"
+          },
+          "suspended": false,
+          "members": 395,
+          "members_from": "2011-11-01",
+          "websites": [
+            "https://www.parlement.ma/",
+            "https://www.chambredesrepresentants.ma"
+          ],
+          "directories": []
+        },
+        {
+          "id": "MA-UC01",
+          "name": {
+            "en": "Majlis al-Mustacharin (House of Councillors)",
+            "fr": "Majlis al-Mustacharin (Chambre des conseillers)"
+          },
+          "suspended": false,
+          "members": 120,
+          "members_from": "2015-10-01",
+          "websites": [],
+          "directories": []
+        }
+      ]
+    },
+    "MC": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "MC-LC01",
+          "name": {
+            "en": "Conseil national (National Council)",
+            "fr": "Conseil national"
+          },
+          "suspended": false,
+          "members": 24,
+          "members_from": "2023-02-01",
+          "websites": [
+            "https://www.conseil-national.mc/"
+          ],
+          "directories": [
+            "https://www.conseil-national.mc/vos-elus/les-groupes-politiques/"
+          ]
+        }
+      ]
+    },
+    "MD": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "MD-LC01",
+          "name": {
+            "en": "Parlament (Parliament)",
+            "fr": "Parlament (Parlement)"
+          },
+          "suspended": false,
+          "members": 101,
+          "members_from": "2025-10-22",
+          "websites": [
+            "https://www.parlament.md/"
+          ],
+          "directories": [
+            "https://www.parlament.md/StructuraParlamentului/Deputa%C8%9Bii/tabid/87/language/en-US/Default.aspx",
+            "https://www.parlament.md/StructuraParlamentului/Deputa%C8%9Bii/tabid/87/language/fr-FR/Default.aspx",
+            "https://www.parlament.md/StructuraParlamentului/Deputa%C8%9Bii/tabid/87/language/ro-RO/Default.aspx"
+          ]
+        }
+      ]
+    },
+    "ME": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "ME-LC01",
+          "name": {
+            "en": "Skupstina (Parliament)",
+            "fr": "Skupstina (Parlement)"
+          },
+          "suspended": false,
+          "members": 81,
+          "members_from": "2006-09-01",
+          "websites": [
+            "https://www.skupstina.me/"
+          ],
+          "directories": [
+            "https://www.skupstina.me/me/poslanice-i-poslanici/lista-poslanica-i-poslanika"
+          ]
+        }
+      ]
+    },
+    "MG": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "MG-LC01",
+          "name": {
+            "en": "Antenimierampirenena (National Assembly)",
+            "fr": "Antenimierampirenena (Assemblée nationale)"
+          },
+          "suspended": false,
+          "members": 163,
+          "members_from": "2024-05-01",
+          "websites": [
+            "https://assemblee-nationale.mg/"
+          ],
+          "directories": [
+            "https://assemblee-nationale.mg/#section-66"
+          ]
+        },
+        {
+          "id": "MG-UC01",
+          "name": {
+            "en": "Antenimierandoholona (Senate)",
+            "fr": "Antenimierandoholona (Sénat)"
+          },
+          "suspended": false,
+          "members": 0,
+          "members_from": "2026-01-19",
+          "websites": [
+            "https://senat.mg/"
+          ],
+          "directories": [
+            "https://senat.mg/vos-senateurs/"
+          ]
+        }
+      ]
+    },
+    "MH": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "MH-LC01",
+          "name": {
+            "en": "Nitijela (Parliament)",
+            "fr": "Nitijela (Parlement)"
+          },
+          "suspended": false,
+          "members": 33,
+          "members_from": "1991-01-01",
+          "websites": [],
+          "directories": [
+            "https://rmiparliament.org/cms/members.html"
+          ]
+        }
+      ]
+    },
+    "MK": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "MK-LC01",
+          "name": {
+            "en": "Sobranie (Assembly of the Republic)",
+            "fr": "Sobranie (Assemblée de la République)"
+          },
+          "suspended": false,
+          "members": 120,
+          "members_from": "2024-06-07",
+          "websites": [
+            "https://www.sobranie.mk/"
+          ],
+          "directories": [
+            "https://www.sobranie.mk/mp-s-2020-2024.nspx"
+          ]
+        }
+      ]
+    },
+    "ML": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "ML-LC01",
+          "name": {
+            "en": "Conseil national de transition  (Transitional National Council)",
+            "fr": "Conseil national de transition  (Conseil national de transition)"
+          },
+          "suspended": false,
+          "members": 133,
+          "members_from": "2025-08-04",
+          "websites": [],
+          "directories": []
+        }
+      ]
+    },
+    "MM": {
+      "structure": "bicameral",
+      "suspended": true,
+      "chambers": [
+        {
+          "id": "MM-LC01",
+          "name": {
+            "en": "Pyithu Hluttaw (House of Representatives)",
+            "fr": "Pyithu Hluttaw (Chambre des représentants)"
+          },
+          "suspended": true,
+          "members": null,
+          "members_from": "2022-03-01",
+          "websites": [
+            "https://www.pyithuhluttaw.gov.mm/",
+            "https://pyidaungsu.hluttaw.mm/"
+          ],
+          "directories": []
+        },
+        {
+          "id": "MM-UC01",
+          "name": {
+            "en": "Amyotha Hluttaw (House of Nationalities)",
+            "fr": "Amyotha Hluttaw (Chambre des nationalités)"
+          },
+          "suspended": true,
+          "members": null,
+          "members_from": "2022-03-01",
+          "websites": [
+            "https://pyidaungsu.hluttaw.mm/"
+          ],
+          "directories": []
+        }
+      ]
+    },
+    "MN": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "MN-LC01",
+          "name": {
+            "en": "Ulsiin Ih Hural (State Great Hural)",
+            "fr": "Ulsiin Ih Hural (Grand Khoural de l'État)"
+          },
+          "suspended": false,
+          "members": 126,
+          "members_from": "2024-06-01",
+          "websites": [],
+          "directories": [
+            "https://www.parliament.mn/cv/?appointmentId=86"
+          ]
+        }
+      ]
+    },
+    "MR": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "MR-LC01",
+          "name": {
+            "en": "Al Jamiya-Al-Wataniya (National Assembly)",
+            "fr": "Al Jamiya-Al-Wataniya (Assemblée nationale)"
+          },
+          "suspended": false,
+          "members": 176,
+          "members_from": "2023-05-01",
+          "websites": [
+            "https://assemblee-nationale.mr/"
+          ],
+          "directories": []
+        }
+      ]
+    },
+    "MT": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "MT-LC01",
+          "name": {
+            "en": "Il-Kamra Tad-Deputati (House of Representatives)",
+            "fr": "Il-Kamra Tad-Deputati (Chambre des représentants)"
+          },
+          "suspended": false,
+          "members": 79,
+          "members_from": "2022-03-01",
+          "websites": [],
+          "directories": [
+            "https://www.parlament.mt/en/15th-leg/political-groups/"
+          ]
+        }
+      ]
+    },
+    "MU": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "MU-LC01",
+          "name": {
+            "en": "National Assembly",
+            "fr": "National Assembly (Assemblée nationale)"
+          },
+          "suspended": false,
+          "members": 67,
+          "members_from": "2024-12-30",
+          "websites": [],
+          "directories": [
+            "https://mauritiusassembly.govmu.org/mauritiusassembly/index.php/hon-members/"
+          ]
+        }
+      ]
+    },
+    "MV": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "MV-LC01",
+          "name": {
+            "en": "Majlis (People's Majlis)",
+            "fr": "Majlis (Majlis du peuple)"
+          },
+          "suspended": false,
+          "members": 93,
+          "members_from": "2024-04-01",
+          "websites": [
+            "https://majlis.gov.mv/"
+          ],
+          "directories": [
+            "https://majlis.gov.mv/en/19-parliament/members"
+          ]
+        }
+      ]
+    },
+    "MW": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "MW-LC01",
+          "name": {
+            "en": "National Assembly",
+            "fr": "National Assembly (Assemblée nationale)"
+          },
+          "suspended": false,
+          "members": 227,
+          "members_from": "2026-04-13",
+          "websites": [
+            "https://www.parliament.gov.mw",
+            "https://www.parliament.gov.mw/parliament/reforms-strategic-plan"
+          ],
+          "directories": [
+            "https://www.parliament.gov.mw/members/all"
+          ]
+        }
+      ]
+    },
+    "MX": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "MX-LC01",
+          "name": {
+            "en": "Cámara de Diputados (Chamber of Deputies)",
+            "fr": "Cámara de Diputados (Chambre des députés)"
+          },
+          "suspended": false,
+          "members": 500,
+          "members_from": "2025-12-31",
+          "websites": [],
+          "directories": []
+        },
+        {
+          "id": "MX-UC01",
+          "name": {
+            "en": "Cámara de Senadores (Senate)",
+            "fr": "Cámara de Senadores (Sénat)"
+          },
+          "suspended": false,
+          "members": 128,
+          "members_from": "2025-12-31",
+          "websites": [],
+          "directories": [
+            "https://www.senado.gob.mx/66/senadores"
+          ]
+        }
+      ]
+    },
+    "MY": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "MY-LC01",
+          "name": {
+            "en": "Dewan Rakyat (House of Representatives)",
+            "fr": "Dewan Rakyat (Chambre des représentants)"
+          },
+          "suspended": false,
+          "members": 221,
+          "members_from": "2025-12-31",
+          "websites": [],
+          "directories": [
+            "https://www.parlimen.gov.my/ahli-dewan.html?uweb=dr&"
+          ]
+        },
+        {
+          "id": "MY-UC01",
+          "name": {
+            "en": "Dewan Negara (Senate)",
+            "fr": "Dewan Negara (Sénat)"
+          },
+          "suspended": false,
+          "members": 58,
+          "members_from": "2025-12-31",
+          "websites": [],
+          "directories": [
+            "https://www.parlimen.gov.my/ahli-dewan-dn.html?uweb=dn&"
+          ]
+        }
+      ]
+    },
+    "MZ": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "MZ-LC01",
+          "name": {
+            "en": "Assembleia da Republica (Assembly of the Republic)",
+            "fr": "Assembleia da Republica (Assemblée de la République)"
+          },
+          "suspended": false,
+          "members": 250,
+          "members_from": "2025-12-31",
+          "websites": [
+            "https://www.parlamento.mz"
+          ],
+          "directories": []
+        }
+      ]
+    },
+    "NA": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "NA-LC01",
+          "name": {
+            "en": "National Assembly",
+            "fr": "National Assembly (Assemblée nationale)"
+          },
+          "suspended": false,
+          "members": 104,
+          "members_from": "2025-03-21",
+          "websites": [
+            "https://www.parliament.na/"
+          ],
+          "directories": [
+            "https://www.parliament.na/1903-2/"
+          ]
+        },
+        {
+          "id": "NA-UC01",
+          "name": {
+            "en": "National Council",
+            "fr": "National Council (Conseil national)"
+          },
+          "suspended": false,
+          "members": 42,
+          "members_from": "2018-06-01",
+          "websites": [
+            "https://www.parliament.na/",
+            "https://www.parliament.na/national-council/"
+          ],
+          "directories": []
+        }
+      ]
+    },
+    "NE": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "NE-LC01",
+          "name": {
+            "en": "Conseil consultatif de la refondation (Advisory Council for the Refoundation)",
+            "fr": "Conseil consultatif de la refondation"
+          },
+          "suspended": false,
+          "members": 194,
+          "members_from": "2025-05-01",
+          "websites": [
+            "https://www.assemblee.ne/",
+            "https://www.facebook.com/AssembleeNationaleduNiger"
+          ],
+          "directories": []
+        }
+      ]
+    },
+    "NG": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "NG-LC01",
+          "name": {
+            "en": "House of Representatives",
+            "fr": "House of Representatives (Chambre des représentants)"
+          },
+          "suspended": false,
+          "members": 356,
+          "members_from": "2025-01-15",
+          "websites": [
+            "https://www.nass.gov.ng"
+          ],
+          "directories": [
+            "https://www.nass.gov.ng/constituency/find"
+          ]
+        },
+        {
+          "id": "NG-UC01",
+          "name": {
+            "en": "Senate",
+            "fr": "Senate (Sénat)"
+          },
+          "suspended": false,
+          "members": 107,
+          "members_from": "2025-01-16",
+          "websites": [
+            "https://nass.gov.ng"
+          ],
+          "directories": [
+            "https://nass.gov.ng/mps/senators"
+          ]
+        }
+      ]
+    },
+    "NI": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "NI-LC01",
+          "name": {
+            "en": "Asamblea Nacional (National Assembly)",
+            "fr": "Asamblea Nacional (Assemblée nationale)"
+          },
+          "suspended": false,
+          "members": 91,
+          "members_from": "2019-12-01",
+          "websites": [
+            "https://www.asamblea.gob.ni/"
+          ],
+          "directories": []
+        }
+      ]
+    },
+    "NL": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "NL-LC01",
+          "name": {
+            "en": "Tweede Kamer der Staten-Generaal (House of Representatives)",
+            "fr": "Tweede Kamer der Staten-Generaal (Chambre des représentants)"
+          },
+          "suspended": false,
+          "members": 150,
+          "members_from": "2025-10-29",
+          "websites": [
+            "https://www.houseofrepresentatives.nl/"
+          ],
+          "directories": [
+            "https://www.tweedekamer.nl/kamerleden_en_commissies/alle_kamerleden"
+          ]
+        },
+        {
+          "id": "NL-UC01",
+          "name": {
+            "en": "Eerste Kamer der Staten-Generaal (Senate)",
+            "fr": "Eerste Kamer der Staten-Generaal (Sénat)"
+          },
+          "suspended": false,
+          "members": 75,
+          "members_from": "2025-12-31",
+          "websites": [
+            "https://www.eerstekamer.nl/home"
+          ],
+          "directories": [
+            "https://www.eerstekamer.nl/alle_leden"
+          ]
+        }
+      ]
+    },
+    "NO": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "NO-LC01",
+          "name": {
+            "en": "Stortinget (Parliament)",
+            "fr": "Stortinget (Parlement)"
+          },
+          "suspended": false,
+          "members": 169,
+          "members_from": "2025-12-31",
+          "websites": [],
+          "directories": [
+            "https://www.stortinget.no/en/In-English/Members-of-the-Storting/"
+          ]
+        }
+      ]
+    },
+    "NP": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "NP-LC01",
+          "name": {
+            "en": "Pratinidhi Sabha (House of Representatives)",
+            "fr": "Pratinidhi Sabha (Chambre des représentants)"
+          },
+          "suspended": false,
+          "members": 275,
+          "members_from": "2026-03-05",
+          "websites": [
+            "https://hr.parliament.gov.np/"
+          ],
+          "directories": []
+        },
+        {
+          "id": "NP-UC01",
+          "name": {
+            "en": "Rastriya Sabha (National Assembly)",
+            "fr": "Rastriya Sabha (Assemblée nationale)"
+          },
+          "suspended": false,
+          "members": 57,
+          "members_from": "2026-01-25",
+          "websites": [
+            "https://na.parliament.gov.np/"
+          ],
+          "directories": [
+            "https://na.parliament.gov.np/np/members"
+          ]
+        }
+      ]
+    },
+    "NR": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "NR-LC01",
+          "name": {
+            "en": "Parliament",
+            "fr": "Parliament (Parlement)"
+          },
+          "suspended": false,
+          "members": 19,
+          "members_from": "2013-06-01",
+          "websites": [],
+          "directories": []
+        }
+      ]
+    },
+    "NZ": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "NZ-LC01",
+          "name": {
+            "en": "House of Representatives",
+            "fr": "House of Representatives (Chambre des représentants)"
+          },
+          "suspended": false,
+          "members": 123,
+          "members_from": "2026-02-09",
+          "websites": [
+            "https://www.parliament.nz/"
+          ],
+          "directories": [
+            "https://www.parliament.nz/en/mps-and-electorates/members-of-parliament/"
+          ]
+        }
+      ]
+    },
+    "OM": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "OM-LC01",
+          "name": {
+            "en": "Majles A'Shura (Shura Council)",
+            "fr": "Majles A'Shura (Conseil de la choura)"
+          },
+          "suspended": false,
+          "members": 90,
+          "members_from": "2023-10-01",
+          "websites": [
+            "https://www.shura.om"
+          ],
+          "directories": [
+            "https://www.shura.om/Member/Members"
+          ]
+        },
+        {
+          "id": "OM-UC01",
+          "name": {
+            "en": "Majles Addawla (State Council)",
+            "fr": "Majles Addawla (Conseil de l'Etat)"
+          },
+          "suspended": false,
+          "members": 87,
+          "members_from": "2025-12-31",
+          "websites": [
+            "https://www.statecouncil.om/"
+          ],
+          "directories": []
+        }
+      ]
+    },
+    "PA": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "PA-LC01",
+          "name": {
+            "en": "Asamblea Nacional (National Assembly)",
+            "fr": "Asamblea Nacional (Assemblée nationale)"
+          },
+          "suspended": false,
+          "members": 69,
+          "members_from": "2024-12-30",
+          "websites": [],
+          "directories": []
+        }
+      ]
+    },
+    "PE": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "PE-LC01",
+          "name": {
+            "en": "Cámara de Diputados (Chamber of Deputies)",
+            "fr": "Cámara de Diputados (Chambre des députés)"
+          },
+          "suspended": false,
+          "members": 130,
+          "members_from": "2023-12-01",
+          "websites": [
+            "https://diputados.congreso.gob.pe/",
+            "https://www.congreso.gob.pe"
+          ],
+          "directories": []
+        },
+        {
+          "id": "PE-UC01",
+          "name": {
+            "en": "Senado (Senate)",
+            "fr": "Senado (Sénat)"
+          },
+          "suspended": false,
+          "members": 60,
+          "members_from": "2026-04-12",
+          "websites": [
+            "https://senado.congreso.gob.pe/",
+            "https://www.congreso.gob.pe"
+          ],
+          "directories": []
+        }
+      ]
+    },
+    "PG": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "PG-LC01",
+          "name": {
+            "en": "National Parliament",
+            "fr": "National Parliament (Parlement national)"
+          },
+          "suspended": false,
+          "members": 111,
+          "members_from": "2023-11-01",
+          "websites": [
+            "https://www.parliament.gov.pg/"
+          ],
+          "directories": []
+        }
+      ]
+    },
+    "PH": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "PH-LC01",
+          "name": {
+            "en": "Kapulungan Ng Mga Kinatawan (House of Representatives)",
+            "fr": "Kapulungan Ng Mga Kinatawan (Chambre des représentants)"
+          },
+          "suspended": false,
+          "members": 318,
+          "members_from": "2025-12-31",
+          "websites": [
+            "https://www.congress.gov.ph/"
+          ],
+          "directories": [
+            "https://www.congress.gov.ph/members/"
+          ]
+        },
+        {
+          "id": "PH-UC01",
+          "name": {
+            "en": "Senado (Senate)",
+            "fr": "Senado (Sénat)"
+          },
+          "suspended": false,
+          "members": 24,
+          "members_from": "2025-05-12",
+          "websites": [],
+          "directories": []
+        }
+      ]
+    },
+    "PK": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "PK-LC01",
+          "name": {
+            "en": "National Assembly",
+            "fr": "National Assembly (Assemblée nationale)"
+          },
+          "suspended": false,
+          "members": 332,
+          "members_from": "2025-12-31",
+          "websites": [
+            "https://na.gov.pk/en/index.php"
+          ],
+          "directories": [
+            "https://na.gov.pk/en/all_members.php"
+          ]
+        },
+        {
+          "id": "PK-UC01",
+          "name": {
+            "en": "Senate",
+            "fr": "Senate (Sénat)"
+          },
+          "suspended": false,
+          "members": 96,
+          "members_from": "2025-12-31",
+          "websites": [
+            "https://senate.gov.pk/"
+          ],
+          "directories": [
+            "https://senate.gov.pk/en/current_members.php?id=-1&catid=261&subcatid=2&leftcatid=71&cattitle=Members%20of%20Senate?id=-1&catid=261&subcatid=2&cattitle=Members%20Senate"
+          ]
+        }
+      ]
+    },
+    "PL": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "PL-LC01",
+          "name": {
+            "en": "Sejm",
+            "fr": "Sejm"
+          },
+          "suspended": false,
+          "members": 460,
+          "members_from": "2025-12-31",
+          "websites": [],
+          "directories": [
+            "https://www.sejm.gov.pl/Sejm10.nsf/poslowie.xsp?type=A"
+          ]
+        },
+        {
+          "id": "PL-UC01",
+          "name": {
+            "en": "Senat (Senate)",
+            "fr": "Senat (Sénat)"
+          },
+          "suspended": false,
+          "members": 100,
+          "members_from": "2025-12-31",
+          "websites": [
+            "https://www.senat.gov.pl/"
+          ],
+          "directories": [
+            "https://www.senat.gov.pl/en/senators/lista-senatorow/"
+          ]
+        }
+      ]
+    },
+    "PT": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "PT-LC01",
+          "name": {
+            "en": "Assembleia da Republica (Assembly of the Republic)",
+            "fr": "Assembleia da Republica (Assemblée de la République)"
+          },
+          "suspended": false,
+          "members": 230,
+          "members_from": "2025-12-31",
+          "websites": [],
+          "directories": [
+            "https://www.parlamento.pt/DeputadoGP/Paginas/Deputados_ef.aspx"
+          ]
+        }
+      ]
+    },
+    "PW": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "PW-LC01",
+          "name": {
+            "en": "House of Delegates",
+            "fr": "House of Delegates (Chambre des délégués)"
+          },
+          "suspended": false,
+          "members": 16,
+          "members_from": "2008-11-01",
+          "websites": [],
+          "directories": []
+        },
+        {
+          "id": "PW-UC01",
+          "name": {
+            "en": "Senate",
+            "fr": "Senate (Sénat)"
+          },
+          "suspended": false,
+          "members": 15,
+          "members_from": "2024-11-01",
+          "websites": [],
+          "directories": []
+        }
+      ]
+    },
+    "PY": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "PY-LC01",
+          "name": {
+            "en": "Cámara de Diputados (Chamber of Deputies)",
+            "fr": "Cámara de Diputados (Chambre des députés)"
+          },
+          "suspended": false,
+          "members": 80,
+          "members_from": "2010-01-01",
+          "websites": [
+            "https://www.congreso.gov.py/",
+            "https://silpy.congreso.gov.py"
+          ],
+          "directories": [
+            "https://silpy.congreso.gov.py/web/legisladores?camara=D"
+          ]
+        },
+        {
+          "id": "PY-UC01",
+          "name": {
+            "en": "Cámara de Senadores (Senate)",
+            "fr": "Cámara de Senadores (Sénat)"
+          },
+          "suspended": false,
+          "members": 45,
+          "members_from": "2007-01-01",
+          "websites": [
+            "https://www.congreso.gov.py/",
+            "https://silpy.congreso.gov.py"
+          ],
+          "directories": [
+            "https://www.senado.gov.py/index.php/senado/senadores/nomina-alfabetica",
+            "https://silpy.congreso.gov.py/web/legisladores?camara=D"
+          ]
+        }
+      ]
+    },
+    "QA": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "QA-LC01",
+          "name": {
+            "en": "Majlis Al-Shura (Shura Council)",
+            "fr": "Majlis Al-Shura (Conseil de la choura)"
+          },
+          "suspended": false,
+          "members": 49,
+          "members_from": "2025-10-09",
+          "websites": [
+            "https://www.shura.qa/en",
+            "https://www.shura.qa/ar-qa"
+          ],
+          "directories": [
+            "https://www.shura.qa/en/Pages/About-Council/President-and-Members",
+            "https://www.shura.qa/ar-qa/Pages/About-Council/President-and-Members"
+          ]
+        }
+      ]
+    },
+    "RO": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "RO-LC01",
+          "name": {
+            "en": "Camera Deputatilor (Chamber of Deputies)",
+            "fr": "Camera Deputatilor (Chambre des députés)"
+          },
+          "suspended": false,
+          "members": 330,
+          "members_from": "2025-12-31",
+          "websites": [],
+          "directories": [
+            "https://www.cdep.ro/pls/parlam/structura2015.de?idl=2"
+          ]
+        },
+        {
+          "id": "RO-UC01",
+          "name": {
+            "en": "Senatul (Senate)",
+            "fr": "Senatul (Sénat)"
+          },
+          "suspended": false,
+          "members": 133,
+          "members_from": "2025-12-31",
+          "websites": [
+            "https://www.senat.ro"
+          ],
+          "directories": [
+            "https://senat.ro/FisaSenatori.aspx"
+          ]
+        }
+      ]
+    },
+    "RS": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "RS-LC01",
+          "name": {
+            "en": "Narodna skupstina (National Assembly)",
+            "fr": "Narodna skupstina (Assemblée nationale)"
+          },
+          "suspended": false,
+          "members": 250,
+          "members_from": "2025-12-31",
+          "websites": [],
+          "directories": []
+        }
+      ]
+    },
+    "RU": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "RU-LC01",
+          "name": {
+            "en": "Gossoudarstvennaya Duma (State Duma)",
+            "fr": "Gossoudarstvennaya Duma (Douma d'État)"
+          },
+          "suspended": false,
+          "members": 435,
+          "members_from": "2025-12-31",
+          "websites": [],
+          "directories": []
+        },
+        {
+          "id": "RU-UC01",
+          "name": {
+            "en": "Soviet Federatsii (Council of the Federation)",
+            "fr": "Soviet Federatsii (Conseil de la Fédération)"
+          },
+          "suspended": false,
+          "members": 164,
+          "members_from": "2025-12-31",
+          "websites": [],
+          "directories": []
+        }
+      ]
+    },
+    "RW": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "RW-LC01",
+          "name": {
+            "en": "Chambre des Députés (Chamber of Deputies)",
+            "fr": "Chambre des Députés (Chambre des députés)"
+          },
+          "suspended": false,
+          "members": 80,
+          "members_from": "2003-09-01",
+          "websites": [],
+          "directories": [
+            "https://www.parliament.gov.rw/chamber-of-deputies-2/member-profile/deputies-profiles"
+          ]
+        },
+        {
+          "id": "RW-UC01",
+          "name": {
+            "en": "Sénat (Senate)",
+            "fr": "Sénat"
+          },
+          "suspended": false,
+          "members": 26,
+          "members_from": "2025-12-31",
+          "websites": [],
+          "directories": [
+            "https://www.parliament.gov.rw/senate-2/senators-profiles/senators-profile-1"
+          ]
+        }
+      ]
+    },
+    "SA": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "SA-LC01",
+          "name": {
+            "en": "Majlis Ash-Shura (Shura Council)",
+            "fr": "Majlis Ash-Shura (Conseil consultatif)"
+          },
+          "suspended": false,
+          "members": 151,
+          "members_from": "2013-01-01",
+          "websites": [
+            "https://www.shura.gov.sa:443/"
+          ],
+          "directories": []
+        }
+      ]
+    },
+    "SB": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "SB-LC01",
+          "name": {
+            "en": "National Parliament",
+            "fr": "National Parliament (Parlement national)"
+          },
+          "suspended": false,
+          "members": 50,
+          "members_from": "2020-12-01",
+          "websites": [
+            "https://www.parliament.gov.sb/"
+          ],
+          "directories": [
+            "https://www.parliament.gov.sb/index.php?q=node/134",
+            "https://www.parliament.gov.sb/page/members-current-parliament-11th-parliament",
+            "https://www.parliament.gov.sb/members"
+          ]
+        }
+      ]
+    },
+    "SC": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "SC-LC01",
+          "name": {
+            "en": "National Assembly",
+            "fr": "National Assembly (Assemblée nationale)"
+          },
+          "suspended": false,
+          "members": 34,
+          "members_from": "2025-09-27",
+          "websites": [
+            "https://www.nationalassembly.sc/"
+          ],
+          "directories": [
+            "https://www.nationalassembly.sc/members-8th-assembly"
+          ]
+        }
+      ]
+    },
+    "SD": {
+      "structure": "bicameral",
+      "suspended": true,
+      "chambers": [
+        {
+          "id": "SD-LC01",
+          "name": {
+            "en": "Majlis Watani (National Assembly)",
+            "fr": "Majlis Watani (Assemblée nationale)"
+          },
+          "suspended": true,
+          "members": null,
+          "members_from": "2019-04-01",
+          "websites": [],
+          "directories": []
+        },
+        {
+          "id": "SD-UC01",
+          "name": {
+            "en": "Majlis Welayat (Council of States)",
+            "fr": "Majlis Welayat (Conseils des États)"
+          },
+          "suspended": true,
+          "members": null,
+          "members_from": "2019-04-01",
+          "websites": [],
+          "directories": []
+        }
+      ]
+    },
+    "SE": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "SE-LC01",
+          "name": {
+            "en": "Riksdagen (Parliament)",
+            "fr": "Riksdagen (Parlement)"
+          },
+          "suspended": false,
+          "members": 349,
+          "members_from": "2025-12-31",
+          "websites": [],
+          "directories": [
+            "https://www.riksdagen.se/en/members-and-parties/"
+          ]
+        }
+      ]
+    },
+    "SG": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "SG-LC01",
+          "name": {
+            "en": "Parliament",
+            "fr": "Parliament (Parlement)"
+          },
+          "suspended": false,
+          "members": 99,
+          "members_from": "2025-05-03",
+          "websites": [
+            "https://www.parliament.gov.sg/"
+          ],
+          "directories": [
+            "https://www.parliament.gov.sg/mps/list-of-current-mps"
+          ]
+        }
+      ]
+    },
+    "SI": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "SI-LC01",
+          "name": {
+            "en": "Drzavni Zbor (National Assembly)",
+            "fr": "Drzavni Zbor (Assemblée nationale)"
+          },
+          "suspended": false,
+          "members": 90,
+          "members_from": "2025-12-31",
+          "websites": [],
+          "directories": [
+            "https://www.dz-rs.si/wps/portal/en/Home/pos/Deputies/"
+          ]
+        },
+        {
+          "id": "SI-UC01",
+          "name": {
+            "en": "Drzavni Svet (National Council)",
+            "fr": "Drzavni Svet (Conseil national)"
+          },
+          "suspended": false,
+          "members": 40,
+          "members_from": "2018-06-01",
+          "websites": [
+            "https://www.ds-rs.si/sl"
+          ],
+          "directories": [
+            "https://www.ds-rs.si/en/current-mandate/members-national-council"
+          ]
+        }
+      ]
+    },
+    "SK": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "SK-LC01",
+          "name": {
+            "en": "Národná rada (National Council)",
+            "fr": "Národná rada (Conseil national)"
+          },
+          "suspended": false,
+          "members": 150,
+          "members_from": "2025-12-31",
+          "websites": [
+            "https://www.nrsr.sk/web/"
+          ],
+          "directories": [
+            "https://www.nrsr.sk/web/Default.aspx?sid=poslanci/zoznam_abc&ListType=0&Ci"
+          ]
+        }
+      ]
+    },
+    "SL": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "SL-LC01",
+          "name": {
+            "en": "Parliament",
+            "fr": "Parliament (Parlement)"
+          },
+          "suspended": false,
+          "members": 149,
+          "members_from": "2025-12-31",
+          "websites": [
+            "https://www.parliament.gov.sl/"
+          ],
+          "directories": [
+            "https://www.parliament.gov.sl/members-of-parliament.html"
+          ]
+        }
+      ]
+    },
+    "SM": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "SM-LC01",
+          "name": {
+            "en": "Consiglio grande e generale (Great and General Council)",
+            "fr": "Consiglio grande e generale (Conseil Grand et Général)"
+          },
+          "suspended": false,
+          "members": 60,
+          "members_from": "1945-01-01",
+          "websites": [
+            "https://www.consigliograndeegenerale.sm/"
+          ],
+          "directories": [
+            "https://www.consigliograndeegenerale.sm/on-line/home/composizione/elenco-consiglieri.html"
+          ]
+        }
+      ]
+    },
+    "SN": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "SN-LC01",
+          "name": {
+            "en": "Assemblée nationale (National Assembly)",
+            "fr": "Assemblée nationale"
+          },
+          "suspended": false,
+          "members": 165,
+          "members_from": "2022-07-01",
+          "websites": [
+            "https://www.assemblee.sn/"
+          ],
+          "directories": [
+            "https://www.assemblee.sn/fr/deputes"
+          ]
+        }
+      ]
+    },
+    "SO": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "SO-LC01",
+          "name": {
+            "en": "Golaha Shacabka (House of the People)",
+            "fr": "Golaha Shacabka (Chambre du peuple)"
+          },
+          "suspended": false,
+          "members": 274,
+          "members_from": "2024-12-30",
+          "websites": [
+            "https://parliament.gov.so/"
+          ],
+          "directories": []
+        },
+        {
+          "id": "SO-UC01",
+          "name": {
+            "en": "Aqalka Sare (Upper House)",
+            "fr": "Aqalka Sare (Chambre haute)"
+          },
+          "suspended": false,
+          "members": 54,
+          "members_from": "2021-11-01",
+          "websites": [
+            "https://senate.gov.so/"
+          ],
+          "directories": [
+            "https://senate.gov.so/11th-parliament/"
+          ]
+        }
+      ]
+    },
+    "SR": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "SR-LC01",
+          "name": {
+            "en": "Nationale Assemblee (National Assembly)",
+            "fr": "Nationale Assemblee (Assemblée nationale)"
+          },
+          "suspended": false,
+          "members": 51,
+          "members_from": "1987-01-01",
+          "websites": [
+            "https://www.dna.sr/"
+          ],
+          "directories": [
+            "https://www.dna.sr/het-politiek-college/leden-2020-2025/"
+          ]
+        }
+      ]
+    },
+    "SS": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "SS-LC01",
+          "name": {
+            "en": "Al-Majlis Al-Tachirii (Transitional National Legislative Assembly)",
+            "fr": "Al-Majlis Al-Tachirii (Assemblée législative nationale de transition)"
+          },
+          "suspended": false,
+          "members": 550,
+          "members_from": "2021-10-01",
+          "websites": [
+            "https://nla.gov.ss/"
+          ],
+          "directories": []
+        },
+        {
+          "id": "SS-UC01",
+          "name": {
+            "en": "Al-Watani (Council of States)",
+            "fr": "Al-Watani (Conseil des États)"
+          },
+          "suspended": false,
+          "members": 84,
+          "members_from": "2021-08-01",
+          "websites": [],
+          "directories": []
+        }
+      ]
+    },
+    "ST": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "ST-LC01",
+          "name": {
+            "en": "Assembleia nacional (National Assembly)",
+            "fr": "Assembleia nacional (Assemblée nationale)"
+          },
+          "suspended": false,
+          "members": 55,
+          "members_from": "1991-01-01",
+          "websites": [],
+          "directories": []
+        }
+      ]
+    },
+    "SV": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "SV-LC01",
+          "name": {
+            "en": "Asamblea legislativa (Legislative Assembly)",
+            "fr": "Asamblea legislativa (Assemblée législative)"
+          },
+          "suspended": false,
+          "members": 60,
+          "members_from": "2024-02-01",
+          "websites": [
+            "https://www.asamblea.gob.sv/"
+          ],
+          "directories": [
+            "https://www.asamblea.gob.sv/asamblea/diputados"
+          ]
+        }
+      ]
+    },
+    "SY": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "SY-LC01",
+          "name": {
+            "en": "Majlis Al-Chaab (People's Assembly)",
+            "fr": "Majlis Al-Chaab (Assemblée du peuple)"
+          },
+          "suspended": false,
+          "members": 206,
+          "members_from": "2026-07-12",
+          "websites": [
+            "https://www.parliament.gov.sy/"
+          ],
+          "directories": [
+            "https://www.parliament.gov.sy/arabic/index.php?node=210&"
+          ]
+        }
+      ]
+    },
+    "SZ": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "SZ-LC01",
+          "name": {
+            "en": "House of Assembly",
+            "fr": "House of Assembly (Assemblée)"
+          },
+          "suspended": false,
+          "members": 74,
+          "members_from": "2025-12-31",
+          "websites": [
+            "https://www.parliament.gov.sz/",
+            "https://www.gov.sz/index.php?option=com_content&view=article&id=407&Itemid=213"
+          ],
+          "directories": [
+            "https://www.parliament.gov.sz/houseofassembly/list/"
+          ]
+        },
+        {
+          "id": "SZ-UC01",
+          "name": {
+            "en": "Senate",
+            "fr": "Senate (Sénat)"
+          },
+          "suspended": false,
+          "members": 30,
+          "members_from": "1993-09-01",
+          "websites": [
+            "https://www.parliament.gov.sz/",
+            "https://www.gov.sz/index.php?option=com_content&view=article&id=407&Itemid=213"
+          ],
+          "directories": [
+            "https://www.parliament.gov.sz/senate/list/"
+          ]
+        }
+      ]
+    },
+    "TD": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "TD-LC01",
+          "name": {
+            "en": "National Assembly",
+            "fr": "Assemblée nationale"
+          },
+          "suspended": false,
+          "members": 188,
+          "members_from": "2024-12-29",
+          "websites": [],
+          "directories": [
+            "https://data.ipu.org/app/uploads/Chad_List-of-Deputies-2025-2029.pdf"
+          ]
+        },
+        {
+          "id": "TD-UC01",
+          "name": {
+            "en": "Senate",
+            "fr": "Sénat"
+          },
+          "suspended": false,
+          "members": 69,
+          "members_from": "2025-02-25",
+          "websites": [
+            "https://senat.td"
+          ],
+          "directories": [
+            "https://senat.td/index.php/les-senateurs/"
+          ]
+        }
+      ]
+    },
+    "TG": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "TG-LC01",
+          "name": {
+            "en": "Assemblée nationale (National Assembly)",
+            "fr": "Assemblée nationale"
+          },
+          "suspended": false,
+          "members": 111,
+          "members_from": "2025-12-31",
+          "websites": [
+            "https://assemblee-nationale.tg/"
+          ],
+          "directories": [
+            "https://assemblee-nationale.tg/les-deputes/les-91-deputes-elus.html"
+          ]
+        },
+        {
+          "id": "TG-UC01",
+          "name": {
+            "en": "Sénat (Senate)",
+            "fr": "Sénat"
+          },
+          "suspended": false,
+          "members": 59,
+          "members_from": "2025-12-31",
+          "websites": [],
+          "directories": []
+        }
+      ]
+    },
+    "TH": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "TH-LC01",
+          "name": {
+            "en": "Saphaphuthan Ratsadon (House of Representatives)",
+            "fr": "Saphaphuthan Ratsadon (Chambre des représentants)"
+          },
+          "suspended": false,
+          "members": 500,
+          "members_from": "2026-03-27",
+          "websites": [
+            "https://www.parliament.go.th/",
+            "https://web.parliament.go.th/view/7/nationalassembly/EN-US",
+            "https://web.parliament.go.th/view/7/nationalassembly/AR-AR",
+            "https://web.parliament.go.th/view/7/nationalassembly/KR-KR",
+            "https://web.parliament.go.th/view/7/nationalassembly/JP-JP",
+            "https://web.parliament.go.th/view/7/nationalassembly/DE-DE",
+            "https://web.parliament.go.th/view/7/nationalassembly/ES-ES"
+          ],
+          "directories": []
+        },
+        {
+          "id": "TH-UC01",
+          "name": {
+            "en": "Wuthisapha (Senate)",
+            "fr": "Wuthisapha (Sénat)"
+          },
+          "suspended": false,
+          "members": 200,
+          "members_from": "2024-06-01",
+          "websites": [
+            "https://www.senate.go.th/",
+            "https://www.senate.go.th/view/1/HOME/EN-US"
+          ],
+          "directories": [
+            "https://www.senate.go.th/view/1/HOME/EN-US"
+          ]
+        }
+      ]
+    },
+    "TJ": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "TJ-LC01",
+          "name": {
+            "en": "Majlisi namoyandogon (House of Representatives)",
+            "fr": "Majlisi namoyandogon (Chambre des représentants)"
+          },
+          "suspended": false,
+          "members": 62,
+          "members_from": "2025-12-31",
+          "websites": [
+            "https://parlament.tj:443/"
+          ],
+          "directories": [
+            "https://www.parlament.tj/en/deputats"
+          ]
+        },
+        {
+          "id": "TJ-UC01",
+          "name": {
+            "en": "Majlisi milli (National Assembly)",
+            "fr": "Majlisi milli (Assemblée nationale)"
+          },
+          "suspended": false,
+          "members": 31,
+          "members_from": "2025-12-31",
+          "websites": [
+            "https://majmilli.tj/"
+          ],
+          "directories": []
+        }
+      ]
+    },
+    "TL": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "TL-LC01",
+          "name": {
+            "en": "National Parliament",
+            "fr": "National Parliament (Parlement national)"
+          },
+          "suspended": false,
+          "members": 65,
+          "members_from": "2007-06-01",
+          "websites": [
+            "https://www.parlamento.tl/"
+          ],
+          "directories": [
+            "https://www.parlamento.tl/data-tables"
+          ]
+        }
+      ]
+    },
+    "TM": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "TM-LC01",
+          "name": {
+            "en": "Mejlis (Assembly)",
+            "fr": "Mejlis (Assemblée)"
+          },
+          "suspended": false,
+          "members": 122,
+          "members_from": "2025-12-31",
+          "websites": [
+            "https://mejlis.gov.tm/"
+          ],
+          "directories": [
+            "https://mejlis.gov.tm/deputatlar/"
+          ]
+        }
+      ]
+    },
+    "TN": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "TN-LC01",
+          "name": {
+            "en": "Majlis Nawwab ash-Sha'ab (Assembly of People's Representatives)",
+            "fr": "Majlis Nawwab ash-Sha'ab (Assemblée des représentants du peuple)"
+          },
+          "suspended": false,
+          "members": 152,
+          "members_from": "2024-12-30",
+          "websites": [],
+          "directories": [
+            "https://www.arp.tn/deputies"
+          ]
+        },
+        {
+          "id": "TN-UC01",
+          "name": {
+            "en": "Majlis Al Watani l'il Jihet W'al Akalim (National Council of Regions and Districts)",
+            "fr": "Majlis Al Watani l'il Jihet W'al Akalim (Conseil national des régions et districts)"
+          },
+          "suspended": false,
+          "members": 77,
+          "members_from": "2024-04-19",
+          "websites": [],
+          "directories": []
+        }
+      ]
+    },
+    "TO": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "TO-LC01",
+          "name": {
+            "en": "Fale Alea (Legislative Assembly)",
+            "fr": "Fale Alea (Assemblée législative)"
+          },
+          "suspended": false,
+          "members": 29,
+          "members_from": "2026-10-08",
+          "websites": [
+            "https://www.parliament.gov.to/"
+          ],
+          "directories": [
+            "https://parliament.gov.to/members-of-parliament/peoples",
+            "https://parliament.gov.to/members-of-parliament/ministers",
+            "https://parliament.gov.to/members-of-parliament/nobles"
+          ]
+        }
+      ]
+    },
+    "TR": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "TR-LC01",
+          "name": {
+            "en": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grand National Assembly of Türkiye)",
+            "fr": "Türkiye Büyük Millet Meclisi (T.B.M.M) (Grande Assemblée nationale de Türkiye)"
+          },
+          "suspended": false,
+          "members": 592,
+          "members_from": "2025-12-31",
+          "websites": [],
+          "directories": [
+            "https://www.tbmm.gov.tr/milletvekili/liste"
+          ]
+        }
+      ]
+    },
+    "TT": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "TT-LC01",
+          "name": {
+            "en": "House of Representatives",
+            "fr": "House of Representatives (Chambre des représentants)"
+          },
+          "suspended": false,
+          "members": 42,
+          "members_from": "2025-05-23",
+          "websites": [
+            "https://www.ttparliament.org/"
+          ],
+          "directories": []
+        },
+        {
+          "id": "TT-UC01",
+          "name": {
+            "en": "Senate",
+            "fr": "Senate (Sénat)"
+          },
+          "suspended": false,
+          "members": 31,
+          "members_from": "2024-12-30",
+          "websites": [
+            "https://www.ttparliament.org/"
+          ],
+          "directories": []
+        }
+      ]
+    },
+    "TV": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "TV-LC01",
+          "name": {
+            "en": "Palamene o Tuvalu (Parliament of Tuvalu)",
+            "fr": "Palamene o Tuvalu (Parlement de Tuvalu)"
+          },
+          "suspended": false,
+          "members": 16,
+          "members_from": "2019-09-01",
+          "websites": [],
+          "directories": []
+        }
+      ]
+    },
+    "TZ": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "TZ-LC01",
+          "name": {
+            "en": "Bunge (National Assembly)",
+            "fr": "Bunge (Assemblée nationale)"
+          },
+          "suspended": false,
+          "members": 391,
+          "members_from": "2025-12-31",
+          "websites": [
+            "https://www.parliament.go.tz/"
+          ],
+          "directories": [
+            "https://www.parliament.go.tz/index.php/mps-list"
+          ]
+        }
+      ]
+    },
+    "UA": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "UA-LC01",
+          "name": {
+            "en": "Verkhovna Rada (Parliament)",
+            "fr": "Verkhovna Rada (Parlement)"
+          },
+          "suspended": false,
+          "members": 393,
+          "members_from": "2025-12-31",
+          "websites": [
+            "https://www.rada.gov.ua/",
+            "https://www.rada.gov.ua/en"
+          ],
+          "directories": []
+        }
+      ]
+    },
+    "UG": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "UG-LC01",
+          "name": {
+            "en": "Parliament",
+            "fr": "Parliament (Parlement)"
+          },
+          "suspended": false,
+          "members": 529,
+          "members_from": "2026-01-15",
+          "websites": [
+            "https://www.parliament.go.ug/"
+          ],
+          "directories": [
+            "https://www.parliament.go.ug/file/members-11th-parliament-2021-2026pdf"
+          ]
+        }
+      ]
+    },
+    "US": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "US-LC01",
+          "name": {
+            "en": "House of Representatives",
+            "fr": "House of Representatives (Chambre des représentants)"
+          },
+          "suspended": false,
+          "members": 433,
+          "members_from": "2026-08-31",
+          "websites": [
+            "https://www.congress.gov/",
+            "https://clerk.house.gov/",
+            "https://docs.house.gov/"
+          ],
+          "directories": [
+            "https://clerk.house.gov/member_info/Terms_of_Service.pdf"
+          ]
+        },
+        {
+          "id": "US-UC01",
+          "name": {
+            "en": "Senate",
+            "fr": "Senate (Sénat)"
+          },
+          "suspended": false,
+          "members": 100,
+          "members_from": "2026-07-14",
+          "websites": [
+            "https://www.senate.gov/",
+            "https://www.congress.gov/"
+          ],
+          "directories": [
+            "https://www.senate.gov/general/resources/pdf/senators_phone_list.pdf"
+          ]
+        }
+      ]
+    },
+    "UY": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "UY-LC01",
+          "name": {
+            "en": "Cámara de Representantes (House of Representatives)",
+            "fr": "Cámara de Representantes (Chambre des représentants)"
+          },
+          "suspended": false,
+          "members": 99,
+          "members_from": "2025-12-31",
+          "websites": [
+            "https://parlamento.gub.uy/"
+          ],
+          "directories": [
+            "https://parlamento.gub.uy/camarasycomisiones/representantes/plenario/integracion"
+          ]
+        },
+        {
+          "id": "UY-UC01",
+          "name": {
+            "en": "Cámara de Senadores (Senate)",
+            "fr": "Cámara de Senadores (Sénat)"
+          },
+          "suspended": false,
+          "members": 31,
+          "members_from": "2019-12-01",
+          "websites": [
+            "https://parlamento.gub.uy/camarasycomisiones/senadores"
+          ],
+          "directories": [
+            "https://parlamento.gub.uy/camarasycomisiones/senadores/plenario/integracion/titulares"
+          ]
+        }
+      ]
+    },
+    "UZ": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "UZ-LC01",
+          "name": {
+            "en": "Qonunchilik palatasi (Legislative Chamber)",
+            "fr": "Qonunchilik palatasi (Chambre législative)"
+          },
+          "suspended": false,
+          "members": 148,
+          "members_from": "2025-12-31",
+          "websites": [
+            "https://parliament.gov.uz/"
+          ],
+          "directories": [
+            "https://parliament.gov.uz/deputies"
+          ]
+        },
+        {
+          "id": "UZ-UC01",
+          "name": {
+            "en": "Senat (Senate)",
+            "fr": "Senat (Sénat)"
+          },
+          "suspended": false,
+          "members": 59,
+          "members_from": "2025-12-31",
+          "websites": [],
+          "directories": [
+            "https://senat.uz/oz/senators/index"
+          ]
+        }
+      ]
+    },
+    "VC": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "VC-LC01",
+          "name": {
+            "en": "House of Assembly",
+            "fr": "House of Assembly (Assemblée)"
+          },
+          "suspended": false,
+          "members": 23,
+          "members_from": "2025-12-23",
+          "websites": [],
+          "directories": []
+        }
+      ]
+    },
+    "VE": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "VE-LC01",
+          "name": {
+            "en": "Asamblea Nacional (National Assembly)",
+            "fr": "Asamblea Nacional (Assemblée nationale)"
+          },
+          "suspended": false,
+          "members": 285,
+          "members_from": "2026-01-05",
+          "websites": [
+            "https://www.asambleanacional.gob.ve"
+          ],
+          "directories": []
+        }
+      ]
+    },
+    "VN": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "VN-LC01",
+          "name": {
+            "en": "Quoc-Hoi (National Assembly)",
+            "fr": "Quoc-Hoi (Assemblée nationale)"
+          },
+          "suspended": false,
+          "members": 500,
+          "members_from": "2026-03-15",
+          "websites": [
+            "https://quochoi.vn/"
+          ],
+          "directories": [
+            "https://dbqh.na.gov.vn/dbqh_p_0/ABC/all/type/0/Default.aspx"
+          ]
+        }
+      ]
+    },
+    "VU": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "VU-LC01",
+          "name": {
+            "en": "Parliament",
+            "fr": "Parliament (Parlement)"
+          },
+          "suspended": false,
+          "members": 52,
+          "members_from": "2025-01-16",
+          "websites": [
+            "https://parliament.gov.vu/"
+          ],
+          "directories": [
+            "https://parliament.gov.vu/index.php/memebers/members-of-13th-legislature"
+          ]
+        }
+      ]
+    },
+    "WS": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "WS-LC01",
+          "name": {
+            "en": "Fono (Legislative Assembly)",
+            "fr": "Fono (Assemblée législative)"
+          },
+          "suspended": false,
+          "members": 51,
+          "members_from": "2025-08-29",
+          "websites": [
+            "https://www.palemene.ws/"
+          ],
+          "directories": [
+            "https://www.palemene.ws/members-of-parliament/members-of-the-xvi-parliament/"
+          ]
+        }
+      ]
+    },
+    "YE": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "YE-LC01",
+          "name": {
+            "en": "Majlis Annowab (House of Representatives)",
+            "fr": "Majlis Annowab (Chambre des représentants)"
+          },
+          "suspended": false,
+          "members": 245,
+          "members_from": "2022-12-01",
+          "websites": [],
+          "directories": [
+            "https://parliament-ye.com/index.php/category/members-of-parliament/"
+          ]
+        },
+        {
+          "id": "YE-UC01",
+          "name": {
+            "en": "Majlis Alshoora (Shura Council)",
+            "fr": "Majlis Alshoora (Conseil de la choura)"
+          },
+          "suspended": false,
+          "members": 90,
+          "members_from": "2021-10-01",
+          "websites": [
+            "https://shoora.gov.ye/"
+          ],
+          "directories": []
+        }
+      ]
+    },
+    "ZA": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "ZA-LC01",
+          "name": {
+            "en": "National Assembly",
+            "fr": "National Assembly (Assemblée nationale)"
+          },
+          "suspended": false,
+          "members": 396,
+          "members_from": "2026-10-19",
+          "websites": [],
+          "directories": [
+            "https://www.parliament.gov.za/group-details/2"
+          ]
+        },
+        {
+          "id": "ZA-UC01",
+          "name": {
+            "en": "National Council of Provinces",
+            "fr": "National Council of Provinces (Conseil national des provinces)"
+          },
+          "suspended": false,
+          "members": 54,
+          "members_from": "2025-12-31",
+          "websites": [
+            "https://www.parliament.gov.za"
+          ],
+          "directories": [
+            "https://www.parliament.gov.za/group-details?chamber=3#"
+          ]
+        }
+      ]
+    },
+    "ZM": {
+      "structure": "unicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "ZM-LC01",
+          "name": {
+            "en": "National Assembly",
+            "fr": "National Assembly (Assemblée nationale)"
+          },
+          "suspended": false,
+          "members": 272,
+          "members_from": "2026-08-13",
+          "websites": [
+            "https://www.parliament.gov.zm"
+          ],
+          "directories": [
+            "https://www.parliament.gov.zm/members-of-parliament"
+          ]
+        }
+      ]
+    },
+    "ZW": {
+      "structure": "bicameral",
+      "suspended": false,
+      "chambers": [
+        {
+          "id": "ZW-LC01",
+          "name": {
+            "en": "National Assembly",
+            "fr": "National Assembly (Assemblée nationale)"
+          },
+          "suspended": false,
+          "members": 279,
+          "members_from": "2024-12-30",
+          "websites": [
+            "https://parlzim.gov.zw/"
+          ],
+          "directories": [
+            "https://parlzim.gov.zw/members/"
+          ]
+        },
+        {
+          "id": "ZW-UC01",
+          "name": {
+            "en": "Senate",
+            "fr": "Senate (Sénat)"
+          },
+          "suspended": false,
+          "members": 79,
+          "members_from": "2024-12-30",
+          "websites": [
+            "https://parlzim.gov.zw/"
+          ],
+          "directories": [
+            "https://parlzim.gov.zw/senators/"
+          ]
+        }
+      ]
+    }
+  }
+}

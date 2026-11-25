@@ -113,7 +113,9 @@ try:
             assert page.locator(".articles .item").count()>20
             go("governments")
             assert page.locator('select[aria-label="Regierungsland auswählen"]').count()==1
-            assert "Bundeskabinett" in page.locator("#view").inner_text(),"German official institutional source missing"
+            page.locator('.gov-country-chip').filter(has_text='Deutschland').click()
+            assert "Bundeskabinett" in page.locator("#view").inner_text()
+            page.locator('.government-reset').click()
             assert page.locator('.compact-gov-entry').count()==20
             assert page.locator('.gov-country-chip').count()==9
             page.locator('.gov-country-chip').filter(has_text='Schweiz').click()
@@ -128,7 +130,8 @@ try:
             page.locator('.gov-event-card').get_by_role('button',name='Land auswählen').click()
             assert page.get_by_label('Regierungsland auswählen',exact=True).input_value()=='FR'
             page.get_by_label('Regierungsland auswählen',exact=True).select_option('AD')
-            assert 'nicht, dass dieses Land keine Regierung' in page.locator('#view').inner_text()
+            assert 'Andorra' in page.locator('.gov-institution').inner_text()
+            assert page.locator('.legislature-chamber').count()==1
             page.screenshot(animations="disabled",path=str(OUT/(device+"-governments.png")),full_page=True)
             go("world")
             page.get_by_role('img',name='Interaktive politische Weltkarte',exact=True).wait_for(timeout=12000)

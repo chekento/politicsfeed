@@ -2,6 +2,7 @@
 (function(){
   const calendar=typeof module==="object"?require("./election-calendar.js"):window.PoliticsElectionCalendar;
   const governments=typeof module==="object"?require("./governments.js"):window.PoliticsGovernments;
+  const legislatures=typeof module==="object"?require("./legislatures.js"):window.PoliticsLegislatures;
   const districts=typeof module==="object"?require("./district-boundaries.js"):window.PoliticsDistricts;
   const campaign=typeof module==="object"?require("./campaign.js"):window.PoliticsCampaign;
   const europeSeries=typeof module==="object"?require("./eu-series.js"):window.PoliticsEuropeanSeries;
@@ -28,6 +29,12 @@
        /^[\d.]+$/.test(url.hostname)||/(?:^|\.)(?:localhost|local|internal)$|\.$/i.test(url.hostname)||
        !/^\/(?:[a-z0-9_.~-]+\/)*[a-z0-9_.~-]*$/i.test(url.pathname))throw Error("endpoint");
     return url.href.replace(/\/$/,"")+"/";
+  }
+  function governmentRevisions(entities,events){
+    const latest=rows=>rows.reduce((max,row)=>row.source_checked_on>max?row.source_checked_on:max,"");
+    const revisions={institutions:latest(entities)};
+    if(events.length)revisions.chronicle=latest(events);
+    return revisions;
   }
   function prepare(dataset,payload,countries){
     if(!object(payload))throw Error("payload");
@@ -119,8 +126,12 @@
         const registry=governments.load(payload.registry,countries);
         const events=governments.loadEvents(payload.chronicle,registry.entities,countries);
         if(!registry.valid||!registry.entities.length||registry.entities.length>3000||!events.valid||events.events.length>8000)throw Error("governments");
-        const date=[...registry.entities,...events.events].reduce((max,row)=>row.source_checked_on>max?row.source_checked_on:max,"");
-        return {model:{registry,events},day:date};
+        const model={registry,events}, revisions=governmentRevisions(registry.entities,events.events);
+        if(Object.hasOwn(payload,"legislatures")){
+          model.legislatures=prepareLegislatures(payload.legislatures,countries);
+          revisions.legislatures=model.legislatures.checked_on;
+        }
+        return {model,revisions,day:Object.values(revisions).sort().at(-1)};
       }
       default: throw Error("dataset");
     }
@@ -163,7 +174,8 @@
     return candidate.day<previous.day||Object.entries(previous.revisions||{}).some(
       ([series,date])=>!candidate.revisions?.[series]||candidate.revisions[series]<date);
   }
-  const api=Object.freeze({limits,directory,prepare,validate,fetchPackage,isOlder});
+  const prepareLegislatures=(data,countries)=>legislatures.validate(data,countries,{day,https});
+  const api=Object.freeze({limits,directory,prepare,prepareLegislatures,governmentRevisions,validate,fetchPackage,isOlder});
   if(typeof module==="object"&&module.exports)module.exports=api;
   else window.PoliticsLiveCatalog=api;
 })();

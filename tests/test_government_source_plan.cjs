@@ -11,7 +11,7 @@ assert.equal(queue.source_date,government.last_review_at);
 assert.equal(queue.plans.length,195);
 assert.deepEqual(queue.plans.map(row=>row.country_iso2),country.codes);
 const byCode=new Map(government.entities.map(record=>[record.country_iso2,record]));
-assert.equal(byCode.size,80);
+assert.equal(byCode.size,195);
 assert.equal(queue.countries_with_primary_institutional_link,byCode.size);
 assert.equal(queue.countries_needing_link,195-byCode.size);
 for(const row of queue.plans){
@@ -34,5 +34,5 @@ for(const row of queue.plans){
     assert.ok(row.research_queries.every(query=>query.includes(row.country_name_for_discovery)));
   }
 }
-console.log("195-country executive-source queue validated: 80 institutional links, 115 unresearched, no invented officeholders.");
+console.log("195-country executive-source queue validated: 195 institutional links, no invented officeholders.");
 

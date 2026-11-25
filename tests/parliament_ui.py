@@ -36,10 +36,11 @@ with subprocess.Popen(["python3","-m","http.server","8786","--bind","127.0.0.1"]
                 assert detail.locator("tbody tr").count()==2
                 assert detail.locator("tbody td strong").all_text_contents()==["33","8"]
                 assert detail.locator(".warning").is_visible()
-                assert detail.locator("a").get_attribute("href").endswith("/BS-LC01-E20260512/")
+                assert detail.locator("a.btn").get_attribute("href").endswith("/BS-LC01-E20260512/")
                 assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")
                 page.screenshot(path=str(OUT/f"parliaments-{width}.png"),animations="disabled")
-                detail.get_by_role("button").click()
+                expect(detail.locator(".legislature-chamber")).to_have_count(2)
+                detail.locator(".party-from-election").click()
                 expect(page.locator("#party-country")).to_have_value("BS")
                 expect(page.locator(".party-entry")).to_have_count(2)
                 page.locator(".party-parliament-link").click()
@@ -49,10 +50,25 @@ with subprocess.Popen(["python3","-m","http.server","8786","--bind","127.0.0.1"]
                 assert detail.locator("tbody strong").count()==0
                 select("AE")
                 expect(detail.locator(".empty")).to_be_visible()
-                assert detail.locator("a").count()==1
+                assert detail.locator("a.btn").count()==1
+                assert detail.locator(".legislature-chamber").count()==1
                 select("VA")
                 expect(detail.locator(".empty")).to_be_visible()
                 assert detail.locator("a").count()==0
+                expect(detail.locator(".legislature-profile")).to_contain_text(page.evaluate('L("legMissing")'))
+                select("AF")
+                expect(detail.locator(".legislature-profile .warning")).to_be_visible()
+                expect(detail.locator(".legislature-members")).to_have_text([page.evaluate('L("legUnknown")')]*2)
+                select("DE")
+                assert detail.locator('.legislature-chamber').count()==2
+                detail.locator(".jump-to-chambers").press("Enter")
+                assert page.evaluate('document.activeElement.matches(".legislature-profile h4")')
+                assert detail.locator('.legislature-chamber a[href*="bundestag.de"]').count()>0
+                if width==360:
+                    first_card=detail.locator(".legislature-chamber").first.bounding_box()
+                    assert 0 <= first_card["y"] < 450
+                    page.screenshot(path=str(OUT/"chamber-profile-phone.png"),animations="disabled")
+                assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
                 if not picker.evaluate("(e)=>e.open"):
                     picker.locator("summary").click()
                 search.fill("zzzzzzz")

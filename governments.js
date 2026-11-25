@@ -10,10 +10,10 @@
   function date(value){if(typeof value!=="string"||!ISO_DATE.test(value))return false;const d=new Date(value+"T00:00:00Z");return !Number.isNaN(d.getTime())&&d.toISOString().slice(0,10)===value;}
   function safeUrl(value){try{const u=new URL(value);return u.protocol==="https:"&&!!u.hostname&&!u.username&&!u.password&&(!u.port||u.port==="443")}catch{return false}}
   const fold=value=>String(value??"").normalize("NFKD").replace(/(\p{Script=Latin})\p{M}+/gu,"$1").toLocaleLowerCase("de").replace(/ß/g,"ss").trim();
-  function search(entities,query="",country="ALL",countryName=code=>code){
+  function search(entities,query="",country="ALL",countryName=code=>code,roleName=role=>role){
     const terms=fold(query).slice(0,500).split(/\s+/u).filter(Boolean);
     return entities.filter(e=>(country==="ALL"||e.country_iso2===country)&&terms.every(term=>
-      [e.country_iso2,countryName(e.country_iso2),e.original_name,e.source_url].some(value=>fold(value).includes(term))));
+      [e.country_iso2,countryName(e.country_iso2),roleName(e.role),e.original_name,e.source_url].some(value=>fold(value).includes(term))));
   }
   function valid(entity,countries){
     if(!entity||typeof entity!=="object"||Array.isArray(entity))return false;

@@ -23,6 +23,8 @@ REQUIRED = (
     "app.js",
     "setup.js",
     "governments.js",
+    "legislatures.js",
+    "data/legislatures.json",
     "news-filter.js",
     "live-news.js",
     "live-news-ui.js",

@@ -1,3 +1,14 @@
+# PoliticsFeed
+
+**Entwicklungsstand vom 25. November 2026 · nach Lab 0.1.38**
+
+Das Regierungsregister verlinkt für alle 195 Projektländer mindestens eine staatliche Institution. Unter **Wahlen → Parlamentswahlen** lassen sich 278 Kammern in 193 Ländern nachschlagen. Mitgliederangaben, Geltungsdaten und Wahlberichte haben eigene Quellen. Die Länderansicht verbindet Kammerprofil, Wahlergebnis und Regierungsregister. [Kammerprofil auf dem Handy](docs/screenshots/kammerprofil-mobil.png) · [Amtliche Institutionen](docs/GOVERNMENTS.md)
+
+Die internationale Auswahl umfasst 20 Institutionen in Nachrichten und Wahlen. Der mitgelieferte Nachrichtenstand vom 25. November enthält 1.309 frisch abgerufene und 15 ältere, gekennzeichnete Titel. Die letzte gebaute Lab-Testversion ist 0.1.38. Die hier beschriebenen neuen Kammerprofile gehören zum anschließenden Quellstand. [Änderungen](CHANGELOG.md) · [Entwicklungsstand nach 92 Teilzielen](docs/PROGRESS-DETAIL.md)
+
+<details>
+<summary>Frühere Lab-Stände und regulärer Alpha-Kanal</summary>
+
 > **Lab 0.1.33 · 18.11.2026.** Amtliche Wahlarchive für Deutschland, Kanada und Neuseeland. Kanada bis zu den 13 Provinzen und Territorien. [Wahldaten und Quellen](docs/INTERNATIONALES-WAHLARCHIV.md) · [Fortschritt](docs/PROGRESS-DETAIL.md).
 
 > **Entwicklung 17.11.2026 · PoliticsFeed Lab 0.1.32:** 265 zusätzliche datierte Quellennamen aus 39 zuvor leeren Ländern. Insgesamt 1.462 Namen in 115/195 Ländern. [Aufnahme und Grenzen](docs/PARTY-INTAKE-2026-11-17b.md) · [92 Teilziele: 58,2 %](docs/PROGRESS-DETAIL.md). Kein heutiger Rechtsstatus aus Wahlarchiven abgeleitet. [APK-/Prüfnachweis](docs/releases/v0.1.32-lab.md).
@@ -8,13 +19,15 @@
 
 > **Entwicklung 17.11.2026 · PoliticsFeed Lab 0.1.29:** 371 zusätzliche Namenseinträge aus 20 Ländern, insgesamt 1.197 in 76/195 Ländern. Neue Quellen-/Prüffilter und verbesserte türkische/Bengali-Suche. [Umfang und Datenherkunft](docs/PARTY-INTAKE-2026-11-17.md) · [Gesamtvision: 57,3 %](docs/PROGRESS-DETAIL.md). Lab-Testkanal; reguläre öffentliche Alpha bleibt separat.
 
-# PoliticsFeed — Global Political Intelligence
+## Regulärer Android-Alpha-Kanal
 
 **0.1.26 Alpha – Release-Kandidat in Prüfung, noch keine veröffentlichte APK.** Der Entwicklungsstand enthält 64 amtliche Regierungs-Institutionslinks, 640 quellenbelegte Namen/Parlamentsbezeichnungen in 45 Ländern, 47 amtliche Quellenverweise in 46 Ländern, 195 differenzierte Regierungsländer-Prüfslots, sichere Web-/Android-RSS-Synchronisierung und die vorbereitete Google-v3-Offline-Sprachpaketarchitektur. [Aktueller Parteien-Quellenumfang](docs/PARTY-INTAKE-2026-11-16.md) · [Regierungs-Quellenplan](data/government-source-plan.json) · [Funktionsprüfung](docs/FEATURE-VERIFICATION.md). **Keine** vollständigen 195 Kabinette, keine automatisch übersetzten weltweiten News und kein produktiver HTTPS-Snapshot-Endpunkt. Die nachstehende Download-Schaltfläche verweist bis zur tatsächlichen Veröffentlichung weiterhin auf die **letzte geprüfte 0.1.25 APK**.
 
 **0.1.25 Alpha · Live-Recherche, mehr belegte Parteien und frische APK-Snapshots.** Freiwillige Suche mit GDELT, Sitzungscache, Abbruch und externer News-Alternative; 182 belegte Parteien-Namenskandidaten in zwölf Ländern, vier weitere aktive amtliche Feeds und begrenztes RSS-Streaming. [Funktionsweise und Grenzen](docs/LIVE-SEARCH.md) · [Prüfnachweis](docs/releases/v0.1.25-alpha.md). Vollständige Weltdaten und physische Samsung-Abnahme bleiben offen.
 
 [**Download Android APK 0.1.25 Alpha**](https://github.com/chekento/politicsfeed/releases/download/v0.1.25-alpha/PoliticsFeed-0.1.25-alpha-debug.apk) · [Release and checksums](https://github.com/chekento/politicsfeed/releases/tag/v0.1.25-alpha) · [Target progress](docs/PROGRESS.md)
+
+</details>
 
 [Quellen-Ausbau und Nachweise](docs/SOURCE-EXPANSION.md) · [Prüfnachweis 0.1.25](docs/releases/v0.1.25-alpha.md) · [Amtliches Wahlarchiv 2025](docs/ELECTION-ARCHIVE.md) · [Historische Nachrichten-Zeitreihe](docs/NEWS-HISTORY.md) · [Meine YouTube-Shortcuts](docs/YOUTUBE-SHORTCUTS.md) · [News-Prioritäten](docs/PRIORITY.md) · [Quellenzuverlässigkeit](docs/RELIABILITY.md) · [YouTube-/Wikipedia-Quellen](docs/MEDIA.md) · [Globaler Parteienkatalog](docs/PARTIES.md) · [195-Länder-Erfassungsstand](docs/PARTY-COVERAGE.md) · [Nachrichten-Geografie & Quellengruppen](docs/SIGNALS.md) · [Erklärbare News-/Wahlanalytik](docs/ANALYTICS.md) · [Fortschritt & TODO mit Prozenten](docs/STATUS.md) · [Versions-Changelog](CHANGELOG.md) · [Vollständiges Commit-Protokoll](docs/COMMIT-LOG.md) · [Offene Karten-/Geodatenlizenzen](docs/MAPS.md) · [Rechtliche Freigabeliste](docs/COMPLIANCE.md) · [Roadmap](docs/ROADMAP.md)
 

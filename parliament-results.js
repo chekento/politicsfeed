@@ -8,18 +8,19 @@
   function render(archive, selected, context) {
     const {countries, countryName, t, locale, openParty} = context;
     const root = E("section", "parliament-workspace");
-    if (!archive) {
+    if (!archive && !context.legislatureDirectory) {
       root.append(E("p", "empty", t("parlUnavailable")));
       return root;
     }
-    const byCountry = new Map(archive.records.map(record => [record.country, record]));
-    const numeric = archive.records.filter(record => record.rows.some(row => row.seats !== null)).length;
+    const records = archive?.records || [];
+    const byCountry = new Map(records.map(record => [record.country, record]));
+    const numeric = records.filter(record => record.rows.some(row => row.seats !== null)).length;
     const dateFormat = new Intl.DateTimeFormat(locale, {dateStyle:"medium", timeZone:"UTC"});
     const dated = day => dateFormat.format(new Date(day + "T00:00:00Z"));
     const heading = E("header", "parliament-heading");
-    heading.append(E("h2", "", t("parlTitle")), E("p", "note", t("parlCoverage", {
+    heading.append(E("h2", "", t("parlTitle")), E("p", "note", archive ? t("parlCoverage", {
       count:byCountry.size, total:countries.length, seats:numeric, date:dated(archive.checked_on)
-    })));
+    }) : t("parlUnavailable")));
     root.append(heading);
     const picker = E("details", "panel parliament-picker");
     const wide = window.matchMedia("(min-width: 1000px)").matches;
@@ -45,6 +46,16 @@
       const title = E("h3", "", countryName(code));
       title.tabIndex = -1;
       detail.append(title);
+      const profile = window.PoliticsLegislatures.render(context.legislatureDirectory,code,{t,locale,countryName});
+      if (record && context.legislatureDirectory?.profiles[code]) {
+        const chamberHeading = profile.querySelector("h4");
+        chamberHeading.tabIndex = -1;
+        const jump = B(t("legTitle"),()=>{
+          chamberHeading.focus({preventScroll:true});
+          chamberHeading.scrollIntoView({block:"start",behavior:"instant"});
+        },"btn outline jump-to-chambers");
+        detail.append(jump);
+      }
       if (record) {
         const range = record.start === record.end ? dated(record.start) : dated(record.start) + " – " + dated(record.end);
         detail.append(E("p", "parliament-date", range));
@@ -83,7 +94,9 @@
         detail.append(method);
         detail.append(A(t("parlSource"),sourceUrl(record),"btn outline"));
       } else detail.append(E("p","empty",t("parlNoReport")));
-      detail.append(B(t("parlPartyLink"),()=>openParty(code),"btn outline"));
+      detail.append(B(t("parlPartyLink"),()=>openParty(code),"btn outline party-from-election"));
+      detail.append(profile);
+      detail.append(B(t("legGovernment"),()=>context.openGovernment(code),"btn outline government-from-election"));
       if (focus) title.focus();
     }
 
@@ -122,9 +135,11 @@
     input.addEventListener("input", () => {limit=8;list()});
     list();
     if (selected) showCountry(selected,false);
-    const attribution = E("p","note parliament-credit");
-    attribution.append("Inter-Parliamentary Union · Parline · ",A("CC BY-NC-SA 4.0",archive.licence,"external"));
-    root.append(attribution);
+    if (archive) {
+      const attribution = E("p","note parliament-credit");
+      attribution.append("Inter-Parliamentary Union · Parline · ",A("CC BY-NC-SA 4.0",archive.licence,"external"));
+      heading.append(attribution);
+    }
     return root;
   }
   window.PoliticsParliamentResults = {render};

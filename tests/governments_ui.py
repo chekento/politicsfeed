@@ -32,7 +32,7 @@ try:
             assert cards.first.locator('details').evaluate('(el)=>el.open')
             assert cards.nth(20).locator('h3').evaluate('(el)=>el===document.activeElement')
             while page.locator('.more-governments button').is_visible():page.locator('.more-governments button').click()
-            assert cards.count()==80
+            assert cards.count()==195
             ids=cards.evaluate_all('(els)=>els.map(el=>el.dataset.governmentId)')
             assert len(ids)==len(set(ids))
             search=page.get_by_role('searchbox',name='Regierungsquellen durchsuchen',exact=True)
@@ -44,19 +44,28 @@ try:
             assert cards.count()==20 and search.input_value()==''
             assert search.evaluate('(el)=>el===document.activeElement')
             # Accent-insensitive and multiple fields, not only an entire literal substring.
+            search.fill('Laos Ministerium')
+            search.press('Enter')
+            assert cards.count()==1 and 'Lao' in cards.inner_text()
             search.fill('cote')
             search.press('Enter')
-            assert cards.count()==0
+            assert cards.count()==1 and 'Ivoire' in cards.inner_text()
             page.locator('.government-reset').click()
             page.get_by_label('Regierungsland auswählen',exact=True).select_option('AM')
             assert cards.count()==1 and 'Government of the Republic of Armenia' in cards.inner_text()
             assert page.get_by_label('Regierungsland auswählen',exact=True).evaluate('(el)=>el===document.activeElement')
             page.get_by_label('Regierungsland auswählen',exact=True).select_option('AD')
+            assert cards.count()==1 and 'Andorra' in cards.inner_text()
+            page.locator('.legislature-elections').click()
+            assert page.locator('.parliament-detail .legislature-chamber').count()==1
+            page.locator('.government-from-election').click()
+            assert page.get_by_label('Regierungsland auswählen',exact=True).input_value()=='AD'
+            page.evaluate("governmentRegistry.entities=governmentRegistry.entities.filter(e=>e.country_iso2!=='AD');render()")
             assert cards.count()==0 and 'keine Regierung' in page.locator('.government-register').inner_text()
             page.locator('.government-reset').click()
             page.get_by_label('Regierungsquellen sortieren',exact=True).select_option('checked')
             assert cards.count()==20
-            assert '2026-11-16' in cards.first.inner_text()
+            assert '2026-11-24' in cards.first.inner_text()
             assert page.get_by_label('Regierungsquellen sortieren',exact=True).evaluate('(el)=>el===document.activeElement')
             assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
             page.screenshot(path=str(OUT/f'governments-{width}.png'),animations='disabled')

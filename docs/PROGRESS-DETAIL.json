@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "as_of": "2026-11-23",
+  "as_of": "2026-11-25",
   "build": "0.1.38-lab",
   "method": "Gewichtete Umsetzungsschätzung der vereinbarten Gesamtvision, aus einzeln benannten Teilzielen. Keine Messung vollständiger Datenqualität oder Fehlerfreiheit. 100 % gilt nur für den ausdrücklich benannten Umfang. Unbewertete Abnahmen erhalten keine Fertigstellungsgutschrift, ohne eine schlechte visuelle Qualität zu behaupten.",
   "historical_baseline": {
@@ -16,19 +16,19 @@
     "fully_audited_party_countries": 0,
     "party_source_links": 151,
     "party_source_countries": 149,
-    "government_source_countries": 80,
+    "government_source_countries": 195,
     "verified_complete_cabinets": 0,
     "national_feed_countries": 18,
     "feeds_active": 61,
-    "feeds_ok": 60,
-    "snapshot_checked_at": "2026-11-23T04:12:52.168040Z",
-    "snapshot_titles": 1331,
-    "snapshot_stale": 20,
+    "feeds_ok": 59,
+    "snapshot_checked_at": "2026-11-25T00:03:55.392052Z",
+    "snapshot_titles": 1324,
+    "snapshot_stale": 15,
     "germany_states": 16,
     "germany_districts": 401,
     "germany_municipalities": 10747,
     "germany_directory_edition": "2026-01-31",
-    "ui_keys": 559,
+    "ui_keys": 583,
     "ui_languages": [
       "de",
       "en",
@@ -56,7 +56,9 @@
     "eu_turnout_values": 212,
     "eu_turnout_years": 16,
     "campaign_materials": 56,
-    "campaign_elections": 2
+    "campaign_elections": 2,
+    "legislature_countries": 193,
+    "legislature_chambers": 278
   },
   "targets": [
     {
@@ -402,9 +404,9 @@
         {
           "task": "Länder mit amtlichem Regierungs-Institutionseinstieg",
           "weight": 15,
-          "percent": 41.02564102564102,
+          "percent": 100,
           "basis": "gezählte Abdeckung",
-          "next": "115 Lücken; bestehende Einträge sind keine vollständigen Kabinette.",
+          "next": "195 Länder mit einem staatlichen Einstieg. Bei Fachbehörden ist das Ressort ausgewiesen. Kabinettsbesetzung und regelmäßige Nachprüfung bleiben eigene Aufgaben.",
           "evidence": "data/governments.json"
         },
         {
@@ -862,5 +864,5 @@
       ]
     }
   ],
-  "source_stage": "Entwicklungsstand nach 0.1.38"
+  "source_stage": "Entwicklung nach Lab 0.1.38 mit Kammerprofilen und erweitertem Regierungsregister"
 }
