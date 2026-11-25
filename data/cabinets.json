@@ -301,6 +301,255 @@
           "valid_to": null
         }
       ]
+    },
+    {
+      "country": "LU",
+      "name": "Gouvernement du Luxembourg",
+      "source_url": "https://gouvernement.lu/fr/gouvernement.html",
+      "source_checked_on": "2026-11-25",
+      "scope": "national_cabinet_members_listed",
+      "members": [
+        {
+          "office_id": "lu-prime-minister",
+          "person": "Luc Frieden",
+          "portfolio": "Premierminister",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "lu-foreign",
+          "person": "Xavier Bettel",
+          "portfolio": "Vizepremier; Außenhandel, Außenpolitik, Entwicklung und humanitäre Hilfe",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "lu-labour",
+          "person": "Marc Spautz",
+          "portfolio": "Arbeit",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "lu-agriculture",
+          "person": "Martine Hansen",
+          "portfolio": "Landwirtschaft, Ernährung, Weinbau, Verbraucherschutz und Sport",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "lu-education",
+          "person": "Claude Meisch",
+          "portfolio": "Bildung, Kinder, Jugend, Wohnen und Raumplanung",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "lu-economy",
+          "person": "Lex Delles",
+          "portfolio": "Wirtschaft, KMU, Energie und Tourismus",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "lu-defence",
+          "person": "Yuriko Backes",
+          "portfolio": "Verteidigung, Mobilität, öffentliche Bauten, Gleichstellung und Vielfalt",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "lu-family",
+          "person": "Max Hahn",
+          "portfolio": "Familie, Solidarität, Zusammenleben und Aufnahme",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "lu-finance",
+          "person": "Gilles Roth",
+          "portfolio": "Finanzen",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "lu-health",
+          "person": "Martine Deprez",
+          "portfolio": "Gesundheit und soziale Sicherheit",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "lu-interior",
+          "person": "Léon Gloden",
+          "portfolio": "Inneres",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "lu-digital",
+          "person": "Stéphanie Obertin",
+          "portfolio": "Digitalisierung, Forschung und Hochschulen",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "lu-environment",
+          "person": "Serge Wilmes",
+          "portfolio": "Umwelt, Klima, Biodiversität und öffentlicher Dienst",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "lu-justice",
+          "person": "Elisabeth Margue",
+          "portfolio": "Justiz; Medien, Konnektivität und Parlamentsbeziehungen",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "lu-culture",
+          "person": "Eric Thill",
+          "portfolio": "Kultur; delegiertes Tourismusressort",
+          "valid_from": null,
+          "valid_to": null
+        }
+      ]
+    },
+    {
+      "country": "NL",
+      "name": "Jetten cabinet",
+      "source_url": "https://www.government.nl/government/members-of-cabinet",
+      "source_checked_on": "2026-11-25",
+      "scope": "national_cabinet_members_listed",
+      "members": [
+        {
+          "office_id": "nl-prime-minister",
+          "person": "Rob Jetten",
+          "portfolio": "Ministerpräsident und allgemeine Angelegenheiten",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "nl-defence",
+          "person": "Dilan Yeşilgöz-Zegerius",
+          "portfolio": "Verteidigung; stellvertretende Ministerpräsidentin",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "nl-migration",
+          "person": "Bart van den Brink",
+          "portfolio": "Asyl und Migration; stellvertretender Ministerpräsident",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "nl-foreign",
+          "person": "Tom Berendsen",
+          "portfolio": "Auswärtiges",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "nl-trade-development",
+          "person": "Sjoerd Sjoerdsma",
+          "portfolio": "Außenhandel und Entwicklungszusammenarbeit",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "nl-justice",
+          "person": "David van Weel",
+          "portfolio": "Justiz und Sicherheit",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "nl-interior",
+          "person": "Pieter Heerma",
+          "portfolio": "Inneres und Königreichsbeziehungen",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "nl-housing",
+          "person": "Elanor Boekholt-O’Sullivan",
+          "portfolio": "Wohnen und Raumplanung",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "nl-education",
+          "person": "Rianne Letschert",
+          "portfolio": "Bildung, Kultur und Wissenschaft",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "nl-finance",
+          "person": "Eelco Heinen",
+          "portfolio": "Finanzen",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "nl-infrastructure",
+          "person": "Vincent Karremans",
+          "portfolio": "Infrastruktur und Wasserwirtschaft",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "nl-economy",
+          "person": "Heleen Herbert",
+          "portfolio": "Wirtschaft und Klima",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "nl-climate",
+          "person": "Stientje van Veldhoven-van der Meer",
+          "portfolio": "Klima und grünes Wachstum",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "nl-agriculture",
+          "person": "Jaimi van Essen",
+          "portfolio": "Landwirtschaft, Fischerei, Ernährungssicherheit und Natur",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "nl-social",
+          "person": "Hans Vijlbrief",
+          "portfolio": "Soziales und Beschäftigung",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "nl-work",
+          "person": "Thierry Aartsen",
+          "portfolio": "Arbeit und Teilhabe",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "nl-health",
+          "person": "Sophie Hermans",
+          "portfolio": "Gesundheit, Wohlfahrt und Sport",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "nl-care",
+          "person": "Mirjam Sterk",
+          "portfolio": "Langzeitpflege, Jugend und Sport",
+          "valid_from": null,
+          "valid_to": null
+        }
+      ]
     }
   ]
 }
