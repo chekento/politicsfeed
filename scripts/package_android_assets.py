@@ -10,6 +10,9 @@ ROOT = Path(__file__).resolve().parents[1]
 FILES = ("index.html", "styles.css", "design.css", "live-news.css", "extensions.css", "manifest.webmanifest", "CHANGELOG.md")
 DIRS = ("assets", "config", "data", "docs", "locales")
 REQUIRED = (
+    "feedback.js",
+    "config/feedback.json",
+    "docs/FEEDBACK.md",
     "osm-map.js",
     "district-boundaries.js",
     "data/geo/germany-districts.geojson",
