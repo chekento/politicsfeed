@@ -303,6 +303,148 @@
       ]
     },
     {
+      "country": "FI",
+      "name": "Regierung Orpo",
+      "source_url": "https://valtioneuvosto.fi/en/governments/-/gov/orpo",
+      "source_checked_on": "2026-11-25",
+      "scope": "national_cabinet_members_listed",
+      "members": [
+        {
+          "office_id": "fi-prime-minister",
+          "person": "Petteri Orpo",
+          "portfolio": "Ministerpräsident",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "fi-finance",
+          "person": "Riikka Purra",
+          "portfolio": "Finanzen",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "fi-europe",
+          "person": "Joakim Strand",
+          "portfolio": "Europa und staatliche Beteiligungen",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "fi-foreign",
+          "person": "Elina Valtonen",
+          "portfolio": "Auswärtiges",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "fi-trade",
+          "person": "Ville Tavio",
+          "portfolio": "Außenhandel und Entwicklung",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "fi-justice",
+          "person": "Leena Meri",
+          "portfolio": "Justiz",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "fi-interior",
+          "person": "Mari Rantanen",
+          "portfolio": "Inneres",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "fi-transport",
+          "person": "Lulu Ranne",
+          "portfolio": "Verkehr und Kommunikation",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "fi-defence",
+          "person": "Antti Häkkänen",
+          "portfolio": "Verteidigung",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "fi-local",
+          "person": "Anna-Kaisa Ikonen",
+          "portfolio": "Kommunal- und Regionalverwaltung",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "fi-education",
+          "person": "Anders Adlercreutz",
+          "portfolio": "Bildung",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "fi-science",
+          "person": "Mari-Leena Talvitie",
+          "portfolio": "Wissenschaft und Kultur",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "fi-youth",
+          "person": "Mika Poutala",
+          "portfolio": "Jugend und Sport",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "fi-agriculture",
+          "person": "Sari Essayah",
+          "portfolio": "Land- und Forstwirtschaft",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "fi-employment",
+          "person": "Matias Marttinen",
+          "portfolio": "Beschäftigung",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "fi-economy",
+          "person": "Sakari Puisto",
+          "portfolio": "Wirtschaft",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "fi-health",
+          "person": "Wille Rydman",
+          "portfolio": "Soziales und Gesundheit",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "fi-social-security",
+          "person": "Karoliina Partanen",
+          "portfolio": "Soziale Sicherheit",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "fi-climate",
+          "person": "Sari Multala",
+          "portfolio": "Klima und Umwelt",
+          "valid_from": null,
+          "valid_to": null
+        }
+      ]
+    },
+    {
       "country": "LU",
       "name": "Gouvernement du Luxembourg",
       "source_url": "https://gouvernement.lu/fr/gouvernement.html",
