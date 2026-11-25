@@ -8,7 +8,7 @@ Basis: development/election-archives-source-20261123, Stand 25.11.2026 nach Lab 
 3. Quellenrechte, Datenschutz, Store-Unterlagen, Produktionssignatur abschließen. Vor Veröffentlichung physisches Samsung und TalkBack testen. Alte Alpha-Installation nicht durch inkompatibel signiertes Lab ersetzen.
 
 ## P1 – Daten
-- config/source-discovery-20261125.json enthält 8 nationale Recherchekandidaten und 4 übergreifende Adapteransätze. Keine Aktivierung ohne exakten Endpoint, erfolgreiche Parserprüfung, Rechteprüfung und korrektes Ressortlabel. Ziel zuerst Länder ohne aktive nationale Quelle. Amtliche Quellen durch zulässige unabhängige Medien ergänzen.
+- config/source-discovery-20261125.json enthält 19 Recherchekandidaten insgesamt, einschließlich nationaler, regionaler und globaler Ansätze. Keine Aktivierung ohne exakten Endpoint, erfolgreiche Parserprüfung, Rechteprüfung und korrektes Ressortlabel. Ziel zuerst Länder ohne aktive nationale Quelle. Amtliche Quellen durch zulässige unabhängige Medien ergänzen.
 - Parteien: 46 Länder ohne Namensbestand; vorhandene 149 Länder nach Rechtsstatus, Gültigkeit, Alias, Region und Primärbeleg prüfen. Historische Wahlbezeichnungen nie als aktuell registrierte Partei umdeuten.
 - Regierung: Amtsinhaber, Ernennung, Amtsende, Ressort und offizielle Quellen getrennt vom Institutionseintrag; keine Vermutung bei fehlenden Daten.
 - Wahlkalender: IFES nur nach Zugangs-/Nutzungsprüfung als Recherchehilfe, Wahlbehörde für Bestätigung. Getrennte Zustände angekündigt, bestätigt, verschoben, abgesagt, durchgeführt. Live-Zahlen nur aus geeigneter Quelle; vorläufig, amtlich, korrigiert, Hochrechnung und Umfrage getrennt; keine synthetischen Werte.
@@ -25,3 +25,11 @@ Weiter: animierte Kartenübergänge auf ausdrückliche Navigation begrenzen, Dia
 - python3 scripts/check_local.py gemäß Repository-Anleitung; CI separat; neue Motion- und Provider-Tests hinzufügen.
 - Echte Datenabdeckung und Softwareumsetzung getrennt zählen; nicht bestandene oder nicht durchgeführte Tests ausdrücklich kennzeichnen.
 - APK erst nach Integrationsprüfung bauen, Quellcommit, Hash und Signatur dokumentieren; keine automatische Produktionsfreigabe.
+
+## Ergänzung: automatischer Lückenaudit
+
+`node scripts/coverage_audit.cjs` berechnet die Länderzeilen und Abdeckungszahlen direkt aus den vorhandenen vier Katalogdateien. Der Audit schreibt keine Produktionsdaten und kontaktiert keine Provider. `node tests/test_coverage_audit.cjs` prüft zwölf Assertions; die bestehende lokale Prüfroutine erkennt die Datei über test_*.cjs. Die Funktionslogik wurde mit Testfixtures und echten Katalogdaten ausgeführt, nicht jedoch der gesamte Node-/Browser-/Android-Build.
+
+Stand vor Aktivierung weiterer Quellen: 195 Länder, 18 mit aktiv konfigurierten nationalen Feeds, 149 mit Parteikandidaten, 46 ohne beides, 0 vollständig auditierte Parteienregister. Die Discovery-Warteschlange ist keine Abdeckungsverbesserung, solange keine geprüften Datensätze aktiviert sind. Für Abu Dhabi liegt ein vom Anbieter dokumentierter RSS-Endpunkt vor; regionale Abdeckung nicht mit Bundesabdeckung gleichsetzen.
+
+Nächster Schritt: Länder mit beiden Lücken zuerst prüfen; in Ländern ohne registriertes Parteiensystem einen amtlich belegten Sonderstatus erfassen statt fiktive Parteien anzulegen. Quellen mit exaktem Endpunkt in isoliertem Testabruf auf gültiges RSS/Atom, Datum, Attribution, Größenlimits und Nutzungsrechte prüfen. Keine Aktivierung allein aufgrund dieser Warteschlange.
