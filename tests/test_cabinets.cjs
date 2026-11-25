@@ -38,3 +38,18 @@ for(const [checked,today,state,ageDays] of [
  ["2026-11-26","2026-11-25","unknown",null],
  ["2026-02-30","2026-11-25","unknown",null]
 ])assert.deepEqual(governments.cabinetFreshness(checked,today),{state,ageDays});
+
+const sweden=data.snapshots.find(s=>s.country==="SE");
+assert.equal(sweden.government_status,"caretaker");
+assert.equal(sweden.members.length,24);
+for(const change of [
+ s=>s.government_status="invented",
+ s=>delete s.status_source_url,
+ s=>s.status_since="2026-11-26",
+ s=>s.status_checked_on="2026-11-26",
+ s=>s.government_status="unknown"
+]){
+ const bad=JSON.parse(JSON.stringify(data));
+ change(bad.snapshots.find(s=>s.country==="SE"));
+ assert.throws(()=>governments.loadCabinets(bad,codes));
+}
