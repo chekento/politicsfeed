@@ -198,6 +198,46 @@
       "enabled": false,
       "rights_status": "review_required",
       "documentation_checked_on": "2026-11-25"
+    },
+    {
+      "id": "prep-20261125-17",
+      "country": "AE",
+      "name": "Abu Dhabi Media Office",
+      "scope": "regional_government_news",
+      "transport": "rss",
+      "documentation": "https://www.mediaoffice.abudhabi/en/rss-news-feeds-abu-dhabi-media-office/",
+      "candidate_endpoint": "https://www.mediaoffice.abudhabi/en/government-affairs/rss/",
+      "next_step": "Provider lists exact RSS endpoint; validate XML and rights. Abu Dhabi regional coverage only, not federal coverage.",
+      "status": "discovery",
+      "enabled": false,
+      "rights_status": "review_required",
+      "documentation_checked_on": "2026-11-25"
+    },
+    {
+      "id": "prep-20261125-18",
+      "country": "EG",
+      "name": "State Information Service",
+      "scope": "state_news",
+      "transport": "html_discovery",
+      "documentation": "https://sis.gov.eg/en/media-center/",
+      "next_step": "Discover supported machine-readable interface; label as state source.",
+      "status": "discovery",
+      "enabled": false,
+      "rights_status": "review_required",
+      "documentation_checked_on": "2026-11-25"
+    },
+    {
+      "id": "prep-20261125-19",
+      "country": "SA",
+      "name": "Saudi Press Agency",
+      "scope": "state_news",
+      "transport": "html_discovery",
+      "documentation": "https://spa.gov.sa/en",
+      "next_step": "Discover supported machine-readable interface and rights; label as state source.",
+      "status": "discovery",
+      "enabled": false,
+      "rights_status": "review_required",
+      "documentation_checked_on": "2026-11-25"
     }
   ]
 }
