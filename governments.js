@@ -78,7 +78,7 @@
     if(!data||data.schema!==1||!date(data.checked_on)||!Array.isArray(data.snapshots)||data.snapshots.length>countries.length)throw Error("cabinet schema");
     const seen=new Set();
     for(const s of data.snapshots){
-      if(!s||!countries.includes(s.country)||seen.has(s.country)||!text(s.name,180)||!safeUrl(s.source_url)||!date(s.source_checked_on)||s.source_checked_on>data.checked_on||s.scope!=="national_cabinet_members_listed"||!Array.isArray(s.members)||!s.members.length||s.members.length>200)throw Error("cabinet snapshot");
+      if(!s||!countries.includes(s.country)||seen.has(s.country)||!text(s.name,180)||!safeUrl(s.source_url)||!date(s.source_checked_on)||s.source_checked_on>data.checked_on||(s.source_document_date!=null&&(!date(s.source_document_date)||s.source_document_date>s.source_checked_on))||s.scope!=="national_cabinet_members_listed"||!Array.isArray(s.members)||!s.members.length||s.members.length>200)throw Error("cabinet snapshot");
       seen.add(s.country);
       const ids=new Set();
       for(const m of s.members){
