@@ -1,0 +1,11 @@
+"use strict";
+const assert=require("node:assert/strict");
+const {payload,choices}=require("../feedback.js");
+assert.equal(choices.length,10);
+for(let i=1;i<=50;i++)assert.equal(payload(String(i),[],"").rating_tenths,i);
+assert.deepEqual(payload("37",["design","news"]," Danke "),{schema:1,rating_tenths:37,liked:["design","news"],feedback:"Danke"});
+for(const n of [0,51,3.7,"bad"])assert.throws(()=>payload(n,[],""));
+assert.throws(()=>payload(30,["design","design"],""));
+assert.throws(()=>payload(30,["unknown"],""));
+assert.throws(()=>payload(30,[],"x".repeat(1501)));
+console.log("Feedback payload validation passed");
