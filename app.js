@@ -1741,9 +1741,41 @@ function editUserSource(item){
   dialog.addEventListener("close",()=>{dialog.remove();const row=[...view.querySelectorAll('.user-source-item')].find(el=>el.dataset.sourceUrl===target);row?.querySelector('.source-edit')?.focus()},{once:true});
   dialog.append(title,info(L("sourceEditNote")),form);document.body.append(dialog);dialog.showModal();name.focus();name.select();
 }
+
+function globalCoveragePanel(){
+  const data=window.PoliticsSourceAnalytics?.coverageMatrix(ISO,catalog,news,partyCoverage);
+  if(!data)return E("div","panel","Länderabdeckung nicht verfügbar.");
+  const panel=E("section","panel coverage-workspace");
+  panel.append(E("div","eyebrow","GLOBAL COVERAGE · DATENBESTAND"),E("h3","","Weltweite Datenabdeckung"));
+  panel.append(info("Die Übersicht zeigt den tatsächlich geladenen Katalog, nicht die politische Vielfalt oder Vollständigkeit eines Landes. Globale Feeds werden nicht als nationale Quellen gezählt."));
+  const metrics=E("div","stats");
+  metrics.append(stat("Nationale Feeds",data.nationalFeedCountries+"/"+ISO.length,"Länder mit aktiven Quellen"),stat("Erfolgreicher Abruf",data.observedCountries+"/"+ISO.length,"Länder im letzten Snapshot"),stat("Parteibezeichnungen",data.partyCountries+"/"+ISO.length,"Länder mit Einträgen"),stat("Doppelte Datenlücken",data.dualGaps,"Ohne aktive Feeds und Parteieinträge"));
+  panel.append(metrics,info("Internationale Feeds: "+data.international+" · Parteien-Abdeckung erfasst: "+data.partyKnownCountries+" von "+ISO.length+" Ländern."));
+  const controls=E("div","registry-extra-filters"),filter=E("select","field"),query=E("input","field");filter.setAttribute("aria-label","Länderabdeckung filtern");
+  for(const [v,t] of [["all","Alle Länder"],["both","Doppelte Datenlücken"],["news","Ohne aktive nationale Feeds"],["parties","Ohne Parteibezeichnungen"],["unknown","Parteidaten nicht geladen"],["ok","Erfolgreicher Feed-Abruf"]])filter.append(new Option(t,v));
+  query.type="search";query.placeholder="Land suchen …";query.setAttribute("aria-label","Länderabdeckung durchsuchen");controls.append(filter,query);panel.append(controls);
+  const result=E("p","note");result.setAttribute("role","status");panel.append(result);
+  const body=E("div","coverage-list");panel.append(body);
+  function paint(){
+    const term=query.value.trim().toLocaleLowerCase(uiLocale()),mode=filter.value;
+    const rows=data.rows.filter(r=>(mode==="all"||mode==="both"&&r.newsGap&&r.partyGap===true||mode==="news"&&r.newsGap||mode==="parties"&&r.partyGap===true||mode==="unknown"&&r.partyGap===null||mode==="ok"&&r.observedOk>0)&&(!term||[r.country,countryName(r.country)].some(x=>x.toLocaleLowerCase(uiLocale()).includes(term)))).sort((a,b)=>countryName(a.country).localeCompare(countryName(b.country),uiLocale()));
+    result.textContent=rows.length+" von "+ISO.length+" Ländern";body.replaceChildren();
+    if(!rows.length){body.append(info("Keine Länder für diese Auswahl."));return;}
+    for(const r of rows){
+      const row=E("article","coverage-country"),head=E("div","coverage-country-heading");
+      head.append(E("strong","",countryName(r.country)),E("small","",r.country));row.append(head);
+      const counts=E("div","coverage-country-counts");
+      for(const [label,value] of [["Aktive Feeds",r.enabled],["Erfolgreiche Abrufe",r.observedOk],["Abrufprobleme",r.observedProblems],["Parteibezeichnungen",r.partyCandidates===null?"–":r.partyCandidates]]){const cell=E("div");cell.append(E("small","",label),E("strong","",value));counts.append(cell);}
+      row.append(counts);const buttons=E("div","coverage-country-actions");
+      buttons.append(B("Quellen",()=>{state.sourceRegistryCountry=r.country;state.sourceRegistrySearch="";state.sourceRegistryStatus="all";render();document.querySelector(".registry-controls")?.scrollIntoView({block:"start"});},"btn outline"),B("Parteien",()=>{state.partyCountry=r.country;state.partySearch="";state.partyEvidenceKind="all";state.partyReview="all";changeView("parties");},"btn outline"));row.append(buttons);body.append(row);
+    }
+  }
+  filter.addEventListener("change",paint);query.addEventListener("input",paint);paint();return panel;
+}
+
 function sources(){
   view.append(hero("SOURCE CONTROL","Quellenanalyse","Eine kuratierte Liste ohne kommerzielle Nachrichten-APIs. Die automatisierte Pipeline ruft ausschließlich explizit konfigurierte öffentliche RSS-/Atom-Feeds ab. Individuelle Ausschlüsse bleiben im Browser."));
-  const stats=E("div","stats");append(stats,stat("Registriert",catalog.sources.length,"Quellenkatalog"),stat("Aktiv konfiguriert",catalog.sources.filter(s=>s.enabled).length,"Server-Pipeline"),stat("Aktuell erreichbar",news.sources.filter(s=>s.state==="ok").length,"Letzter Abruf"),stat("Fehlgeschlagen",news.sources.filter(s=>["failed","blocked","rate_limited","invalid"].includes(s.state)).length,"Inkl. Sperren und Rate-Limits"));view.append(stats,sourceReliabilityPanel());
+  const stats=E("div","stats");append(stats,stat("Registriert",catalog.sources.length,"Quellenkatalog"),stat("Aktiv konfiguriert",catalog.sources.filter(s=>s.enabled).length,"Server-Pipeline"),stat("Aktuell erreichbar",news.sources.filter(s=>s.state==="ok").length,"Letzter Abruf"),stat("Fehlgeschlagen",news.sources.filter(s=>["failed","blocked","rate_limited","invalid"].includes(s.state)).length,"Inkl. Sperren und Rate-Limits"));view.append(stats,sourceReliabilityPanel(),globalCoveragePanel());
   const p=E("div","panel");append(p,E("h3","","Quellen und Abrufstatus"),info("Deaktivieren wirkt nur auf Ihre persönliche Ansicht, nicht auf die serverseitige Aggregation. Die Quellenrechte müssen vor öffentlicher Nutzung im Einzelfall geprüft werden."));
   const controls=E("div","registry-controls"),searchForm=E("form","inline-form"),search=E("input","field");search.type="search";search.value=state.sourceRegistrySearch||"";search.setAttribute("aria-label","Quellenregister durchsuchen");search.placeholder="Quelle oder Land suchen …";
   const submit=E("button","btn outline","Filtern");submit.type="submit";searchForm.append(search,submit);searchForm.addEventListener("submit",event=>{event.preventDefault();state.sourceRegistrySearch=search.value.trim();render()});controls.append(searchForm);
@@ -1754,7 +1786,7 @@ function sources(){
     const count=catalog.sources.filter(s=>key==="all"||(key==="problem"?isProblem(statusOf(s)):statusOf(s)===key)).length;
     const b=B(label+" ("+count+")",()=>{state.sourceRegistryStatus=key;render()},"pill"+(state.sourceRegistryStatus===key?" selected":""));b.setAttribute("aria-pressed",String(state.sourceRegistryStatus===key));b.dataset.sourceStatus=key;quick.append(b);
   }controls.append(quick);p.append(controls);
-  const extras=E("div","registry-extra-filters"),countrySelect=E("select","field"),sortSelect=E("select","field");countrySelect.setAttribute("aria-label","Quellen nach Land filtern");countrySelect.append(new Option("Alle Quellengebiete","ALL"),new Option("International","GLOBAL"));for(const code of [...new Set(catalog.sources.map(s=>s.country))].filter(c=>ISO.includes(c)).sort())countrySelect.append(new Option(countryName(code),code));countrySelect.value=state.sourceRegistryCountry;countrySelect.addEventListener("change",()=>{state.sourceRegistryCountry=countrySelect.value;render()});sortSelect.setAttribute("aria-label","Quellen sortieren");for(const [value,label] of [["name","Name A–Z"],["volume","Titelanzahl"],["success","Letzter Erfolg"]])sortSelect.append(new Option(label,value));sortSelect.value=state.sourceRegistrySort;sortSelect.addEventListener("change",()=>{state.sourceRegistrySort=sortSelect.value;render()});extras.append(countrySelect,sortSelect,B(L("reset"),()=>{state.sourceRegistrySearch="";state.sourceRegistryStatus="all";state.sourceRegistryCountry="ALL";state.sourceRegistrySort="name";render()},"btn outline"));controls.append(extras);
+  const extras=E("div","registry-extra-filters"),countrySelect=E("select","field"),sortSelect=E("select","field");countrySelect.setAttribute("aria-label","Quellen nach Land filtern");countrySelect.append(new Option("Alle Quellengebiete","ALL"),new Option("International","GLOBAL"));for(const code of [...ISO].sort((a,b)=>countryName(a).localeCompare(countryName(b),uiLocale())))countrySelect.append(new Option(countryName(code),code));countrySelect.value=state.sourceRegistryCountry;countrySelect.addEventListener("change",()=>{state.sourceRegistryCountry=countrySelect.value;render()});sortSelect.setAttribute("aria-label","Quellen sortieren");for(const [value,label] of [["name","Name A–Z"],["volume","Titelanzahl"],["success","Letzter Erfolg"]])sortSelect.append(new Option(label,value));sortSelect.value=state.sourceRegistrySort;sortSelect.addEventListener("change",()=>{state.sourceRegistrySort=sortSelect.value;render()});extras.append(countrySelect,sortSelect,B(L("reset"),()=>{state.sourceRegistrySearch="";state.sourceRegistryStatus="all";state.sourceRegistryCountry="ALL";state.sourceRegistrySort="name";render()},"btn outline"));controls.append(extras);
   const query=(state.sourceRegistrySearch||"").toLocaleLowerCase("de");
   const selected=catalog.sources.filter(source=>{
     const status=statusOf(source),key=state.sourceRegistryStatus||"all";
