@@ -416,3 +416,28 @@ input::placeholder,textarea::placeholder{color:#aac5d3;opacity:1}
     transform: none !important;
   }
 }
+
+/* Voluntary feedback easter egg, shares the existing theme. */
+.pf-imprint {margin-block: .75rem; text-align:start}
+.pf-imprint summary {cursor:pointer;min-height:44px;align-content:center}
+.pf-feedback-icon {display:inline-flex;align-items:center;gap:.55rem;padding:.6rem .85rem;min-height:44px;border:1px solid var(--accent);border-radius:14px;background:var(--panel);color:var(--text);cursor:pointer}
+.pf-feedback-dialog {box-sizing:border-box;width:min(580px,calc(100% - 24px));max-height:calc(100dvh - 32px);overflow:auto;padding:clamp(16px,4vw,28px);border:1px solid var(--accent);border-radius:20px;background:var(--panel);color:var(--text);box-shadow:0 20px 60px #0007}
+.pf-feedback-dialog::backdrop {background:#00111bcc}
+.pf-feedback-heading {display:flex;justify-content:space-between;align-items:start;gap:1rem}
+.pf-feedback-heading h2 {margin:.4rem 0;font-size:clamp(20px,4vw,26px)}
+.pf-feedback-heading small {color:var(--accent);letter-spacing:.12em}
+.pf-feedback-dialog form {display:grid;gap:.85rem}
+.pf-feedback-dialog output {font-size:2.2rem;font-weight:700;font-variant-numeric:tabular-nums;color:var(--accent);text-align:center}
+.pf-feedback-dialog input[type=range] {width:100%;min-height:44px;accent-color:var(--accent)}
+.pf-feedback-range {display:flex;justify-content:space-between;font-size:.85rem}
+.pf-feedback-dialog fieldset {min-width:0;border:1px solid var(--muted);border-radius:12px;padding:12px}
+.pf-feedback-options {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:.4rem}
+.pf-feedback-options label {display:flex;align-items:center;gap:.5rem;min-height:44px;cursor:pointer}
+.pf-feedback-options input {width:20px;height:20px;flex-shrink:0;accent-color:var(--accent)}
+.pf-feedback-dialog textarea {width:100%;box-sizing:border-box;resize:vertical;min-height:100px;border:1px solid var(--muted);border-radius:12px;padding:.7rem;background:var(--bg);color:var(--text);font:inherit}
+.pf-feedback-privacy,#pf-feedback-status {font-size:.83rem;line-height:1.5;margin:0;color:var(--muted)}
+.pf-feedback-actions {display:flex;flex-wrap:wrap;justify-content:flex-end;gap:.5rem}
+.pf-feedback-actions button {min-height:44px}
+.pf-feedback-actions button:disabled {opacity:.55;cursor:not-allowed}
+@media(prefers-reduced-motion:no-preference){.pf-feedback-dialog[open]{animation:pf-detail-arrival 220ms ease both}.pf-feedback-icon{transition:transform 140ms ease}.pf-feedback-icon:active{transform:scale(.97)}}
+[data-reduced-motion=true] .pf-feedback-dialog,[data-reduced-motion=true] .pf-feedback-icon {animation:none!important;transition:none!important;transform:none!important}
