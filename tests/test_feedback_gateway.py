@@ -48,4 +48,23 @@ class FeedbackTest(unittest.TestCase):
             send.side_effect=RuntimeError("failure")
             self.assertEqual(self.call(self.data),("502 Bad Gateway",{"accepted":False}))
 
+    def test_public_results(self):
+        issue={"title":g.TITLE,"number":1,"user":{"login":"collector"},"body":g.issue_body(self.data)}
+        g.invalidate_results()
+        try:
+            with patch.object(g,"github_request",return_value=[issue]) as req:
+                result=g.public_results("dummy","collector")
+                self.assertEqual(result["count"],1)
+                self.assertEqual(result["average"],"3.70")
+                self.assertEqual(result["scores"][36],1)
+                self.assertEqual(result["liked"]["atlas"],1)
+                self.assertEqual(set(result),{"schema","count","average","scores","liked","as_of"})
+                self.assertEqual(g.public_results("dummy","collector"),result)
+                req.assert_called_once()
+                g.invalidate_results()
+                g.public_results("dummy","collector")
+                self.assertEqual(req.call_count,2)
+        finally:
+            g.invalidate_results()
+
 if __name__=="__main__":unittest.main()
