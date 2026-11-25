@@ -321,7 +321,7 @@ public final class MainActivity extends Activity {
         try{endpoint=LiveCatalogFetch.directory(value);}
         catch(Exception error){Toast.makeText(this,"Ungültige HTTPS-Adresse für Live-Daten",Toast.LENGTH_LONG).show();return;}
         new AlertDialog.Builder(this).setTitle("Datenserver verbinden?")
-            .setMessage(endpoint+"\nDie Adresse wird gespeichert. Der Server erhält beim Abruf deine IP-Adresse.")
+            .setMessage(endpoint+"\nDie Adresse wird gespeichert. Der Server erhält beim Abruf Ihre IP-Adresse.")
             .setPositiveButton("Verbinden",(dialog,which)->setCatalogEndpoint(endpoint))
             .setNegativeButton("Abbrechen",null).show();
     }
@@ -335,12 +335,12 @@ public final class MainActivity extends Activity {
     private void confirmSync() {
         if (BuildConfig.SNAPSHOT_URL.isEmpty()) {
             new AlertDialog.Builder(this).setTitle("Online-Abgleich noch nicht eingerichtet")
-                .setMessage("Für dieses private Repository ist kein öffentlicher Snapshot-Endpunkt konfiguriert. Du kannst einen aktuellen news.json-Snapshot als Datei importieren.")
+                .setMessage("Für dieses private Repository ist kein öffentlicher Snapshot-Endpunkt konfiguriert. Sie können einen aktuellen news.json-Snapshot als Datei importieren.")
                 .setPositiveButton("Datei auswählen",(d,w)->chooseSnapshot()).setNegativeButton("Abbrechen",null).show();
             return;
         }
         new AlertDialog.Builder(this).setTitle("Nachrichten-Snapshot aktualisieren?")
-            .setMessage("Einmaliger HTTPS-Abruf von " + BuildConfig.SNAPSHOT_URL + ". Dabei erhält der Server deine IP-Adresse. Standort und Einstellungen werden nicht gesendet. Bei Fehlern bleibt der letzte Snapshot erhalten.")
+            .setMessage("Einmaliger HTTPS-Abruf von " + BuildConfig.SNAPSHOT_URL + ". Dabei erhält der Server Ihre IP-Adresse. Standort und Einstellungen werden nicht gesendet. Bei Fehlern bleibt der letzte Snapshot erhalten.")
             .setPositiveButton("Jetzt abrufen",(d,w)->refreshSnapshot()).setNegativeButton("Abbrechen",null).show();
     }
 
@@ -369,13 +369,13 @@ public final class MainActivity extends Activity {
     private void confirmDirectFeedRefresh() {
         if (snapshotBusy) {Toast.makeText(this,"Ein Nachrichten-Abgleich läuft bereits",Toast.LENGTH_SHORT).show();return;}
         new AlertDialog.Builder(this).setTitle("Amtliche und journalistische Feeds jetzt abrufen?")
-            .setMessage("Einmaliger direkter HTTPS-Abruf der aktivierten Feeds im eingebauten Quellenkatalog. Die Anbieter sehen deine IP-Adresse. Standort, Suchbegriffe, Merklisten und persönliche Quellenlinks werden nicht übertragen. Der Abruf kann mobiles Datenvolumen verwenden und bis zu einigen Minuten dauern. Fehler einzelner Quellen bleiben sichtbar; bei vollständigem Ausfall bleibt der bisherige Snapshot erhalten. Kein automatischer Hintergrundabruf.")
+            .setMessage("Einmaliger direkter HTTPS-Abruf der aktivierten Feeds im eingebauten Quellenkatalog. Die Anbieter sehen Ihre IP-Adresse. Standort, Suchbegriffe, Merklisten und persönliche Quellenlinks werden nicht übertragen. Der Abruf kann mobiles Datenvolumen verwenden und bis zu einigen Minuten dauern. Fehler einzelner Quellen bleiben sichtbar; bei vollständigem Ausfall bleibt der bisherige Snapshot erhalten. Kein automatischer Hintergrundabruf.")
             .setPositiveButton("Jetzt Feeds abrufen",(d,w)->refreshDirectFeeds()).setNegativeButton("Abbrechen",null).show();
     }
 
     private void refreshDirectFeeds() {
         if(snapshotBusy)return;snapshotBusy=true;
-        Toast.makeText(this,"Feeds werden abgerufen. Du kannst die App weiter bedienen.",Toast.LENGTH_LONG).show();
+        Toast.makeText(this,"Feeds werden abgerufen. Sie können die App weiter bedienen.",Toast.LENGTH_LONG).show();
         new Thread(()->{
             boolean success=false,changed=false;
             try {
@@ -416,7 +416,7 @@ public final class MainActivity extends Activity {
         }
         new AlertDialog.Builder(this).setTitle("Nachrichten im Vordergrund aktualisieren?")
             .setMessage("Du aktivierst den optionalen HTTPS-Abruf von " + BuildConfig.SNAPSHOT_URL
-                + ". Der Server sieht dabei deine IP-Adresse und Zeitpunkt des Abrufs. Keine Standortdaten, Suchbegriffe oder politischen Einstellungen werden übertragen. "
+                + ". Der Server sieht dabei Ihre IP-Adresse und Zeitpunkt des Abrufs. Keine Standortdaten, Suchbegriffe oder politischen Einstellungen werden übertragen. "
                 + "Die App prüft bei Verwendung frühestens alle 30 Minuten; bei geschlossener App erfolgt kein regelmäßiger Hintergrundabruf. "
                 + "Dies kann mobiles Datenvolumen verwenden. Jederzeit hier deaktivierbar.")
             .setPositiveButton("Aktivieren", (dialog, which) -> {
