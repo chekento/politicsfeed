@@ -862,6 +862,9 @@ function cabinetPanel(code){
   if(!selected.length){p.append(info(cabinetDirectory?"Für diese Auswahl ist noch keine Kabinettsbesetzung erfasst.":"Kabinettsdaten sind derzeit nicht verfügbar."));return p;}
   for(const s of selected){
     const d=E("details","cabinet-country"),heading=E("summary","",flag(s.country)+" "+countryName(s.country)+" · "+s.members.length+" Amtszuordnungen");d.open=code!=="ALL";d.append(heading,E("h3","",s.name),info("Geprüft am "+s.source_checked_on),A("Amtliche Kabinettsübersicht öffnen ↗",s.source_url,"btn outline"));
+    const freshness=window.PoliticsGovernments.cabinetFreshness(s.source_checked_on);
+    if(freshness.state==="review_due")d.append(E("p","warning","Erneute Quellenprüfung erforderlich. Die angezeigte Besetzung kann sich inzwischen geändert haben."));
+    else if(freshness.state==="unknown")d.append(E("p","warning","Aktualität des Prüfdatums nicht bestimmbar."));
     const grid=E("div","cabinet-members");
     for(const m of s.members){const card=E("article","cabinet-member");card.append(E("small","",m.portfolio),E("strong","",m.person));grid.append(card);}
     d.append(grid);p.append(d);
