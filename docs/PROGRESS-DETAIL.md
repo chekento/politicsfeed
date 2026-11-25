@@ -45,7 +45,7 @@ Designabgleich: 34 von 50 Kriterien erreicht. Vorlagen für 9 von zehn Ansichten
 | Wahlkampfmaterial | 56 Quellen in 2 Wahlen | Programme, Porträts und Debatten |
 | Internationale Institutionen | 20 Profile, 11 Ereignisse, 49 Pressemitteilungen | Kuratierte Auswahl mit getrennten Ereignistypen und Quellenlinks |
 | Amtlicher Wahlkalender | 11 Termine in 5 Ländern | Geprüfte Auswahl mit Quellen, automatischer Import offen |
-| Offline-UI | 585 eigene Schlüssel je DE/EN/FR/ES | Vier teilweise lokalisierte Sprachen, kein Anteil aller Sprachen der Welt |
+| Offline-UI | 588 eigene Schlüssel je DE/EN/FR/ES | Vier teilweise lokalisierte Sprachen, kein Anteil aller Sprachen der Welt |
 
 ## Alle Teilziele
 

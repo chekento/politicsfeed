@@ -32,7 +32,8 @@ const base=readFixture("data/geo/world-110m.geojson").features;
 const world={features:[...detail,...base]};
 const included=world.features.map(f=>f.properties.iso_a2).filter(c=>codes.includes(c));
 assert.deepEqual(included.sort(),[...codes].sort(),"Each project country needs one selectable shape");
-for(const [lat,lon,expected] of [[41.9034,12.4533,"VA"],[41.89,12.49,"IT"],
+assert.equal(geo.countryFromCoordinates(41.9034,12.4533,{features:base,detailMissing:true},codes),null);
+for(const [lat,lon,expected] of [[41.9034,12.4533,"VA"],[41.9022,12.4539,"VA"],[41.9055,12.4533,"VA"],[41.89,12.49,"IT"],
   [1.35,103.82,"SG"],[35.9,14.45,"MT"],[0,0,null]]){
   assert.equal(geo.countryFromCoordinates(lat,lon,world,codes),expected);
 }

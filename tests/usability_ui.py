@@ -4,7 +4,7 @@ import os
 from pathlib import Path
 import subprocess
 import time
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import sync_playwright, expect
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'artifacts/visual'
@@ -103,7 +103,7 @@ try:
             assert float(svg.get_attribute('viewBox').split()[2]) < 1
             assert vatican.evaluate("""path => {
                 const box=path.getBoundingClientRect(), map=path.ownerSVGElement.getBoundingClientRect();
-                return box.width > 10 && box.height > 10 && box.left >= map.left-1 &&
+                return box.width > map.width * .16 && box.height > map.height * .4 && box.left >= map.left-1 &&
                        box.right <= map.right+1 && box.top >= map.top-1 && box.bottom <= map.bottom+1;
             }""")
             controls.get_by_role('button', name='Kartenausschnitt zurücksetzen').click()
@@ -116,6 +116,33 @@ try:
             results.append({'width':width,'cpu_throttle':4,'news_render_ms':round(elapsed,1),'pagination_preserves_nodes':True,'map_controls':True})
             print(json.dumps(results[-1]), flush=True)
             page.close()
+        # A missing detail file must not hide the base map. Retry without reloading the app.
+        page = browser.new_page(viewport={'width':360,'height':844})
+        pattern = '**/data/geo/world-details.geojson'
+        page.route(pattern, lambda route: route.fulfill(status=503, body='Unavailable'))
+        page.goto('http://127.0.0.1:8769/#world', wait_until='networkidle')
+        atlas = page.locator('.atlas-workspace')
+        picker = atlas.locator('select')
+        picker.select_option('VA')
+        expect(atlas.locator('.geo-map path.interactive')).to_have_count(166)
+        retry = atlas.get_by_role('button',name='Karte erneut laden')
+        expect(retry).to_be_visible()
+        assert picker.input_value() == 'VA'
+        page.unroute(pattern)
+        retry.click()
+        expect(atlas.locator('.geo-map path.interactive')).to_have_count(195)
+        expect(retry).to_have_count(0)
+        expect(atlas.locator('path.selected[data-id=VA]')).to_have_count(1)
+        # Also recover when the base map fails to load.
+        base = '**/data/geo/world-110m.geojson'
+        page.route(base, lambda route: route.fulfill(status=503, body='Unavailable'))
+        page.reload(wait_until='networkidle')
+        expect(retry).to_be_visible()
+        expect(picker.locator('option')).to_have_count(196)
+        page.unroute(base)
+        retry.click()
+        expect(atlas.locator('.geo-map path.interactive')).to_have_count(195)
+        page.close()
         browser.close()
     (OUT/'usability-metrics.json').write_text(json.dumps(results,indent=2)+'\n')
     print(json.dumps(results,indent=2))

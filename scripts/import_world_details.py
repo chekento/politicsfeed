@@ -1,4 +1,4 @@
-"""Generate missing project country shapes from the Natural Earth 1:10m archive."""
+"""Generate missing project country shapes from reviewed Natural Earth and geoBoundaries editions."""
 import argparse
 import hashlib
 import json
@@ -12,7 +12,23 @@ EDITION = '5.1.1'
 SHA256 = 'ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6'
 
 
-def build(archive):
+VATICAN_SOURCE = 'https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/9469f09/releaseData/gbOpen/VAT/ADM0/geoBoundaries-VAT-ADM0.geojson'
+VATICAN_SHA256 = '7deb521dbc378d5bce40dda500caca3addc1adcaea0d56658f4121a13bad7def'
+
+
+def vatican_outline(path):
+    raw = path.read_bytes()
+    if hashlib.sha256(raw).hexdigest() != VATICAN_SHA256:
+        raise ValueError('Unexpected geoBoundaries Vatican edition')
+    feature, = json.loads(raw)['features']
+    geometry = feature['geometry']
+    if feature['properties']['shapeISO'] != 'VAT' or geometry['type'] != 'Polygon':
+        raise ValueError('Expected the Vatican City boundary')
+    rings = [[[round(lon, 5), round(lat, 5)] for lon, lat in ring] for ring in geometry['coordinates']]
+    return {'type': 'Polygon', 'coordinates': rings}
+
+
+def build(archive, vatican):
     if hashlib.sha256(archive.read_bytes()).hexdigest() != SHA256:
         raise ValueError('Archive differs from the reviewed Natural Earth edition')
     with zipfile.ZipFile(archive) as package:
@@ -34,6 +50,11 @@ def build(archive):
             raise ValueError(f'Missing polygon for {code}')
         features.append({'type': 'Feature', 'properties': {'iso_a2': code, 'name': f['properties']['NAME'],
                                                            'detail_scale': '10m'}, 'geometry': f['geometry']})
+    for f in features:
+        if f['properties']['iso_a2'] == 'VA':
+            f['geometry'] = vatican_outline(vatican)
+            f['properties'].update(detail_scale='ADM0', source=VATICAN_SOURCE, source_year=2017,
+                                   attribution='geoBoundaries gbOpen / Wikimedia Commons')
     if {f['properties']['iso_a2'] for f in features} != missing or len(features) != len(missing):
         raise ValueError('Expected exactly one feature per missing country')
     return {'type': 'FeatureCollection', 'source': SOURCE, 'edition': EDITION,
@@ -43,6 +64,7 @@ def build(archive):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('archive', type=Path)
+    parser.add_argument('--vatican', type=Path, required=True, help='Pinned geoBoundaries VAT ADM0 GeoJSON')
     parser.add_argument('--output', type=Path, default=ROOT / 'data/geo/world-details.geojson')
     args = parser.parse_args()
-    args.output.write_text(json.dumps(build(args.archive), ensure_ascii=False, separators=(',', ':'))+'\n')
+    args.output.write_text(json.dumps(build(args.archive, args.vatican), ensure_ascii=False, separators=(',', ':'))+'\n')

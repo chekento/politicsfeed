@@ -28,7 +28,7 @@ th{color:var(--muted)}pre{background:var(--bg);padding:.8em;white-space:pre-wrap
 .geo-heading{font-weight:bold}.geo-info,.geo-footer,.geo-zoom-level{font-size:.88rem}.geo-footer{justify-content:space-between}.geo-scroller{background:#0c2532;border-radius:6px}
 .geo-map{display:block;width:100%;max-height:420px;overflow:hidden}.geo-grid{stroke:#41545f;stroke-width:.5}
 .geo-region{fill:#45515a;stroke:#9baebb;stroke-width:.75;vector-effect:non-scaling-stroke}.geo-region.interactive{fill:#276578;cursor:pointer}
-.geo-region.interactive:is(.selected,:hover,:focus-visible){fill:#3bc7af;stroke:#fff;stroke-width:1.6}.geo-drag-enabled{touch-action:none;cursor:grab}
+.geo-region.interactive:is(.selected,:hover,:focus-visible){fill:#3bc7af;stroke:#fff;stroke-width:1.6}.geo-detail-focus .geo-region.interactive:not(.selected){fill:#276578}.geo-drag-enabled{touch-action:none;cursor:grab}
 .preview-sources h3{margin-bottom:0}.preview-sources ul{margin-top:.3em}.institution-list{padding-left:1.2em}.institution-list li{margin:.6em 0}
 """
 IMAGES = re.compile(r'(<img\b[^>]*?\bsrc=")(docs/repository/[a-z]+\.webp)(")')

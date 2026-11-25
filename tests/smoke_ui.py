@@ -134,7 +134,7 @@ try:
             assert page.locator('.legislature-chamber').count()==1
             page.screenshot(animations="disabled",path=str(OUT/(device+"-governments.png")),full_page=True)
             go("world")
-            page.get_by_role('img',name='Interaktive politische Weltkarte',exact=True).wait_for(timeout=12000)
+            page.get_by_role('group',name='Interaktive politische Weltkarte',exact=True).wait_for(timeout=12000)
             page.screenshot(animations="disabled",path=str(OUT/(device+"-worldmap.png")),full_page=True)
             assert "aktivierten, direkt national zugeordneten" in page.locator(".country-source-summary").inner_text()
             no_feed=page.locator(".country-option").filter(has_text="Andorra")

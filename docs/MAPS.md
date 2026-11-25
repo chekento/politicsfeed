@@ -2,12 +2,14 @@
 
 Das Projekt verbindet 177 vorhandene Länder- und Gebietsgeometrien mit 29 zusätzlichen Polygon- oder Multipolygon-Features. Damit besitzen alle 195 Projektländer mindestens eine auswählbare Fläche. Die beiden lokalen GeoJSON-Dateien versorgen die Weltkarte, den Startausschnitt der optionalen Straßenkarte und die freiwillige Länderbestimmung. Bei überlappenden, unterschiedlich generalisierten Grenzen erhält für den Punktvergleich die höher aufgelöste Ergänzung Vorrang. Die manuelle Länderwahl bleibt verfügbar.
 
-Die Ergänzung verwendet die Länderausgabe von **Natural Earth 1:10m, Version 5.1.1**. Der Import wählt die in der Grundkarte fehlenden ISO-Länder, vereinfacht die Geometrien mit GDAL um 0,0005 Grad und speichert fünf Nachkommastellen. Die Git-Version der ergänzten Datei ist offline lesbar. Nach der Länderwahl vergrößert „Größte Landesfläche zeigen“ den Ausschnitt um das größte zusammenhängende Außenpolygon. Bei Inselgruppen können weitere Inseln außerhalb des Ausschnitts liegen. Die Schaltfläche zum Zurücksetzen zeigt wieder die Weltansicht. Grenzen sind kartografische Annäherungen.
+28 zusätzliche Länderflächen stammen aus **Natural Earth 1:10m, Version 5.1.1**. GDAL vereinfacht diese Geometrien um 0,0005 Grad. Für den Vatikan verwendet der Import die 154 Stützpunkte der Ausgabe **geoBoundaries gbOpen VAT ADM0**, Gebietsstand 2017, auf fünf Nachkommastellen gerundet. Der Herausgeber nennt geoBoundaries und Wikimedia Commons als Quellen und Public Domain als Ursprungslizenz. Das Importskript prüft beide Eingaben per SHA-256. Das Kartenbild eignet sich zur Orientierung. [Natural Earth](https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/) · [geoBoundaries, Herkunft und Ausgabe](https://www.geoboundaries.org/api/current/gbOpen/VAT/ADM0/) · [Fixierte VAT-Quelldatei](https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/9469f09/releaseData/gbOpen/VAT/ADM0/geoBoundaries-VAT-ADM0.geojson)
+
+Nach der Länderwahl vergrößert „Größte Landesfläche zeigen“ den Ausschnitt um das größte zusammenhängende Außenpolygon. Bei Inselgruppen können weitere Inseln außerhalb des Ausschnitts liegen. Zurücksetzen zeigt wieder die Weltansicht.
 
 [Quelldatensatz](https://naturalearth.s3.amazonaws.com/10m_cultural/ne_10m_admin_0_countries.zip) · [Nutzungsbedingungen](https://www.naturalearthdata.com/about/terms-of-use/)
 
 ```sh
-python3 scripts/import_world_details.py ne_10m_admin_0_countries.zip
+python3 scripts/import_world_details.py ne_10m_admin_0_countries.zip --vatican geoBoundaries-VAT-ADM0.geojson
 ```
 
 # Deutschlandkarte der Kreise · Lab 0.1.36

@@ -587,7 +587,10 @@
     "govRoleRegional": "Regionalregierung",
     "govRoleLegislature": "Parlament",
     "mapCountryFit": "Größte Landesfläche zeigen",
-    "atlasElectionResults": "Wahlergebnisse"
+    "atlasElectionResults": "Wahlergebnisse",
+    "atlasRetry": "Karte erneut laden",
+    "atlasDetailMissing": "Die Übersicht ist verfügbar. Die Detailflächen für kleine Staaten und Inseln fehlen.",
+    "atlasBaseMissing": "Die Karte konnte nicht geladen werden. Die Länderauswahl bleibt verfügbar."
   },
   "en": {
     "dashboard": "Dashboard",
@@ -1174,7 +1177,10 @@
     "govRoleRegional": "Regional executive",
     "govRoleLegislature": "Legislature",
     "mapCountryFit": "Zoom to largest land area",
-    "atlasElectionResults": "Election results"
+    "atlasElectionResults": "Election results",
+    "atlasRetry": "Reload map",
+    "atlasDetailMissing": "The overview is available. Detailed shapes for small states and islands are missing.",
+    "atlasBaseMissing": "The map could not be loaded. You can still select a country."
   },
   "fr": {
     "dashboard": "Tableau de bord",
@@ -1761,7 +1767,10 @@
     "govRoleRegional": "Exécutif régional",
     "govRoleLegislature": "Parlement",
     "mapCountryFit": "Agrandir la principale zone terrestre",
-    "atlasElectionResults": "Résultats électoraux"
+    "atlasElectionResults": "Résultats électoraux",
+    "atlasRetry": "Recharger la carte",
+    "atlasDetailMissing": "La vue générale reste disponible. Les contours détaillés des petits États et des îles sont absents.",
+    "atlasBaseMissing": "Le chargement de la carte a échoué. La sélection de pays reste disponible."
   },
   "es": {
     "dashboard": "Panel",
@@ -2348,7 +2357,10 @@
     "govRoleRegional": "Gobierno regional",
     "govRoleLegislature": "Parlamento",
     "mapCountryFit": "Ampliar la mayor zona terrestre",
-    "atlasElectionResults": "Resultados electorales"
+    "atlasElectionResults": "Resultados electorales",
+    "atlasRetry": "Volver a cargar el mapa",
+    "atlasDetailMissing": "La vista general está disponible. Faltan los contornos detallados de los pequeños Estados y las islas.",
+    "atlasBaseMissing": "No se ha podido cargar el mapa. Puedes seguir seleccionando un país."
   }
 };
  for(const value of Object.values(strings))Object.freeze(value);

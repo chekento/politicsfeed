@@ -197,10 +197,10 @@ input::placeholder,textarea::placeholder{color:#aac5d3;opacity:1}
 .atlas-layers .ui-icon { width:17px; height:17px; }
 .atlas-workspace .geo-card { margin:0; }
 .atlas-workspace .geo-map { max-height:min(57vh,620px); }
-.geo-region[data-coverage-band=none] { fill:#194862; }
-.geo-region[data-coverage-band=low] { fill:#137888; }
-.geo-region[data-coverage-band=mid] { fill:#15a29d; }
-.geo-region[data-coverage-band=high] { fill:#2bd3a2; }
+.geo-region[data-coverage-band=none] { --atlas-band:#194862; fill:var(--atlas-band); }
+.geo-region[data-coverage-band=low] { --atlas-band:#137888; fill:var(--atlas-band); }
+.geo-region[data-coverage-band=mid] { --atlas-band:#15a29d; fill:var(--atlas-band); }
+.geo-region[data-coverage-band=high] { --atlas-band:#2bd3a2; fill:var(--atlas-band); }
 .geo-region[data-coverage-band].selected,.geo-region[data-coverage-band].interactive:focus { stroke:#f3fff9; stroke-width:2; filter:drop-shadow(0 0 5px #17e7bd); }
 .coverage-map-legend { padding:8px 0; font-size:11px; color:var(--muted); }
 .coverage-map-scale { display:flex; flex-wrap:wrap; gap:7px 13px; margin-top:7px; }
@@ -226,7 +226,7 @@ input::placeholder,textarea::placeholder{color:#aac5d3;opacity:1}
 .region-metrics .num { font-size:clamp(18px,3vw,26px); overflow-wrap:anywhere; }.region-authorities .btn { margin:0 0 7px; }
 .region-workspace .region-stories { grid-column:1; grid-row:1; }.region-workspace .region-authorities { grid-column:2; grid-row:1; }
 .hyperlocal-picker .region-picker { margin:0; }
-[data-theme=light] .geo-region[data-coverage-band=none] { fill:#bccfd9; }
+[data-theme=light] .geo-region[data-coverage-band=none] { --atlas-band:#bccfd9; fill:var(--atlas-band); }
 [data-theme=light] .geo-region[data-coverage-band].selected,[data-theme=light] .geo-region[data-coverage-band].interactive:focus { stroke:#003344; }
 @media(max-width:700px){
  .calendar-grid,.region-workspace { grid-template-columns:minmax(0,1fr); }
@@ -372,3 +372,7 @@ input::placeholder,textarea::placeholder{color:#aac5d3;opacity:1}
 
 .atlas-country-select { flex: 0 1 auto; width: auto; max-width: 100%; min-height: 44px }
 .atlas-workspace .geo-region.selected { filter: none }
+
+.atlas-workspace .geo-map.geo-detail-focus .geo-region.interactive:not(.selected):hover { fill:var(--atlas-band); filter:none }
+.atlas-workspace .geo-map.geo-detail-focus .geo-region.selected { fill:#efbf70; stroke:#fff3dd }
+[data-theme=light] .atlas-workspace .geo-map.geo-detail-focus .geo-region.selected { fill:#c98b2f; stroke:#563711 }

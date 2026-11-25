@@ -15,6 +15,8 @@
       &&!rings.slice(1).some(r=>ringContains(point,r));
   }
   function countryFromCoordinates(latitude,longitude,geo,allowed=[]){
+    // A coarse outline may cover an enclave whose detailed polygon failed to load.
+    if(geo?.detailMissing)return null;
     if(!Number.isFinite(latitude)||!Number.isFinite(longitude)||latitude<-90||latitude>90||longitude<-180||longitude>180)return null;
     for(const feature of geo?.features||[]){
       const geometry=feature.geometry||{},code=feature.properties?.iso_a2;

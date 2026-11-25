@@ -587,6 +587,9 @@
     "govRoleRegional": "Gobierno regional",
     "govRoleLegislature": "Parlamento",
     "mapCountryFit": "Ampliar la mayor zona terrestre",
-    "atlasElectionResults": "Resultados electorales"
+    "atlasElectionResults": "Resultados electorales",
+    "atlasRetry": "Volver a cargar el mapa",
+    "atlasDetailMissing": "La vista general está disponible. Faltan los contornos detallados de los pequeños Estados y las islas.",
+    "atlasBaseMissing": "No se ha podido cargar el mapa. Puedes seguir seleccionando un país."
   }
 }

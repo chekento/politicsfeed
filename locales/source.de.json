@@ -587,6 +587,9 @@
     "govRoleRegional": "Regionalregierung",
     "govRoleLegislature": "Parlament",
     "mapCountryFit": "Größte Landesfläche zeigen",
-    "atlasElectionResults": "Wahlergebnisse"
+    "atlasElectionResults": "Wahlergebnisse",
+    "atlasRetry": "Karte erneut laden",
+    "atlasDetailMissing": "Die Übersicht ist verfügbar. Die Detailflächen für kleine Staaten und Inseln fehlen.",
+    "atlasBaseMissing": "Die Karte konnte nicht geladen werden. Die Länderauswahl bleibt verfügbar."
   }
 }

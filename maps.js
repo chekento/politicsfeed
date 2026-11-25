@@ -32,10 +32,10 @@
      collection("data/geo/world-details.geojson").catch(()=>null)
    ]);
    // More detailed outlines win local point-in-polygon lookups at enclaves.
-   return {type:"FeatureCollection",features:[...(detail?.features||[]),...base.features]};
+   return {type:"FeatureCollection",detailMissing:!detail,features:[...(detail?.features||[]),...base.features]};
  }
  function link(label,url){const a=document.createElement("a");a.textContent=label;a.href=url;a.target="_blank";a.rel="noopener noreferrer";return a}
- function navigation(svg,scroller,header,de,bounds,translate,focusBox){
+ function navigation(svg,scroller,header,de,bounds,translate,focusBox,onFit){
    const width=bounds?.width||(de?750:1000),height=bounds?.height||(de?790:520);
    const left=bounds?.x||0,top=bounds?.y||0;
    const t=(key,fallback)=>translate?translate(key):fallback;
@@ -43,7 +43,7 @@
    const controls=div("geo-controls"),level=div("geo-zoom-level","100 %");
    controls.setAttribute("role","group");controls.setAttribute("aria-label",t("mapNav","Kartenausschnitt steuern"));
    function button(label,text,action){const b=document.createElement("button");b.type="button";b.className="geo-control";b.textContent=text;b.setAttribute("aria-label",label);b.addEventListener("click",action);controls.append(b);return b}
-   function draw(){x=Math.max(0,Math.min(width-width/zoom,x));y=Math.max(0,Math.min(height-height/zoom,y));svg.setAttribute("viewBox",[left+x,top+y,width/zoom,height/zoom].join(" "));level.textContent=Math.round(zoom*100)+" %";plus.disabled=zoom>=maxZoom;minus.disabled=zoom<=1;}
+   function draw(){x=Math.max(0,Math.min(width-width/zoom,x));y=Math.max(0,Math.min(height-height/zoom,y));svg.setAttribute("viewBox",[left+x,top+y,width/zoom,height/zoom].join(" "));svg.classList.toggle("geo-detail-focus",zoom>8);level.textContent=zoom>100?new Intl.NumberFormat(document.documentElement.lang||"de").format(Math.round(zoom))+"×":Math.round(zoom*100)+" %";plus.disabled=zoom>=maxZoom;minus.disabled=zoom<=1;}
    function schedule(){if(!frame)frame=requestAnimationFrame(()=>{frame=0;draw()})}
    function scale(factor){const next=Math.min(maxZoom,Math.max(1,zoom*factor));x+=width/zoom/2-width/next/2;y+=height/zoom/2-height/next/2;zoom=next;draw()}
    const plus=button(t("mapZoomIn","Karte vergrößern"),"+",()=>scale(1.5));
@@ -60,6 +60,7 @@
        x=(x0+x1-width/zoom)/2;
        y=(y0+y1-height/zoom)/2;
        draw();
+       onFit?.();
      });
    }
    level.setAttribute("aria-live","polite");controls.append(level);header.append(controls);
@@ -76,13 +77,29 @@
  async function mount(host,opts){
    const de=opts.mode==="germany",election=de&&opts.dataKind==="election";host.classList.add("geo-card");host.replaceChildren();
    const request={};latestMount.set(host,request);
+   function offerRetry(key,german) {
+     if(!opts.allowCountryFit)return;
+     const notice=div("geo-recovery"),note=div("geo-note",opts.t?opts.t(key):german);
+     note.setAttribute("role","status");
+     const retry=document.createElement("button");
+     retry.className="geo-control geo-retry";retry.type="button";
+     retry.textContent=opts.t?opts.t("atlasRetry"):"Karte erneut laden";
+     retry.addEventListener("click",async()=>{
+       await mount(host,opts);
+       if(host.isConnected&&document.activeElement===document.body){
+         host.querySelector(".geo-retry,.geo-scroller")?.focus({preventScroll:true});
+       }
+     });
+     notice.append(note,retry);header.append(notice);
+   }
    const coverage=opts.coverage,peak=coverage?Math.max(1,...coverage.counts.values()):1;
    const header=div("geo-card-header"),status=div("geo-info","Karte wird geladen …");
    header.append(div("geo-heading",opts.heading||(de?"Deutschland · Bundesländer":"Interaktive Weltkarte")),status);host.append(header);
    const scroller=div("geo-scroller");scroller.setAttribute("role","region");scroller.setAttribute("aria-label",de?"Deutschlandkarte":"Weltkarte");host.append(scroller);
    const footer=div("geo-footer");
    footer.append(link("Natural Earth · Public Domain ↗","https://www.naturalearthdata.com/about/terms-of-use/"));
-   footer.append(div("geo-note",opts.note||(de?"Titel-Ortsnennungen in regionalen Schlagzeilen; keine tatsächlichen Ereignisorte, keine Wahlwerte.":"Generalisierte Länder- und Gebietsflächen von Natural Earth. Grenzen und Küsten sind maßstabsabhängig.")));
+   if(!de)footer.append(link("Vatikan · geoBoundaries / Wikimedia Commons ↗","https://www.geoboundaries.org/api/current/gbOpen/VAT/ADM0/"));
+   footer.append(div("geo-note",opts.note||(de?"Titel-Ortsnennungen in regionalen Schlagzeilen; keine tatsächlichen Ereignisorte, keine Wahlwerte.":"Generalisierte Länder- und Gebietsflächen. Grenzen und Küsten sind maßstabsabhängig.")));
    if(de&&!election){
      const legend=div("geo-mention-legend");
      for(const [key,label] of [["none","0"],["low","1–3"],["mid","4–9"],["high","10+"]]){
@@ -101,15 +118,15 @@
    host.append(footer);
    try{
      const geo=de?await collection("data/geo/germany-states.geojson"):(opts.worldGeometry||await worldData());if(!host.isConnected||latestMount.get(host)!==request)return;
-     const svg=el("svg",{viewBox:de?"0 0 750 790":"0 0 1000 520",role:"img","aria-label":de?"Interaktive Karte der Bundesländer":"Interaktive politische Weltkarte",preserveAspectRatio:"xMidYMid meet",class:"geo-map"});
+     const svg=el("svg",{viewBox:de?"0 0 750 790":"0 0 1000 520",role:"group","aria-label":de?"Interaktive Karte der Bundesländer":"Interaktive politische Weltkarte",preserveAspectRatio:"xMidYMid meet",class:"geo-map"});
      svg.append(el("desc",{},"Die fokussierbaren Flächen lassen sich mit Enter auswählen. Alternativ steht die Textauswahl bereit."));
      grid(svg,de);
-     let count=0,focusBox=null;
+     let count=0,focusBox=null,selectedLabel="";
      const details=document.createDocumentFragment();
-     for(const feature of geo.features){const props=feature.properties||{},code=de?props.iso_3166_2:props.iso_a2,name=(!de && opts.nameCountry && opts.codes.includes(code) && opts.nameCountry(code))||props.name||code||"Gebiet";const d=path(feature.geometry,de,proj,props.detail_scale?3:1);if(!d)continue;
+     for(const feature of geo.features){const props=feature.properties||{},code=de?props.iso_3166_2:props.iso_a2,name=(!de && opts.nameCountry && opts.codes.includes(code) && opts.nameCountry(code))||props.name||code||"Gebiet";const d=path(feature.geometry,de,proj,props.detail_scale?5:1);if(!d)continue;
        const valid=de?Boolean(code):opts.codes.includes(code);
        const selected=opts.selected===(de?name:code);
-       if(selected && opts.allowCountryFit)focusBox=window.PoliticsOSM.bounds(feature);
+       if(selected && opts.allowCountryFit){focusBox=window.PoliticsOSM.bounds(feature);selectedLabel=name;}
        const n=de?Math.max(0,Math.floor(Number(opts.mentionCounts?.[code]||0))):0;
        const intensity=de&&!election?(n>=10?" high":n>=4?" mid":n>0?" low":" none"):"";
        const observed=coverage?.counts.get(code)||0;
@@ -124,13 +141,20 @@
          p.addEventListener("click",()=>opts.onSelect?.(de?name:code));
          p.addEventListener("keydown",ev=>{if(ev.key==="Enter"||ev.key===" "){ev.preventDefault();opts.onSelect?.(de?name:code)}});
          p.addEventListener("focus",()=>{status.textContent=mapLabel+" · Enter drücken"});
-         p.addEventListener("mouseenter",()=>{status.textContent=mapLabel});count++}
+         p.addEventListener("pointerenter",ev=>{if(ev.pointerType==="mouse"&&!svg.classList.contains("geo-detail-focus"))status.textContent=mapLabel});count++}
        (props.detail_scale?details:svg).append(p);
      }
      // Do not mark Ahrensburg (or any other city) as a default "current location".
      // A future municipal geometry layer must resolve consented user locations to verified coordinates.
-     svg.append(details);scroller.append(svg);navigation(svg,scroller,header,de,null,opts.t,focusBox);status.textContent=String(count)+(de?" Bundesländer":" Länder-/Gebietsflächen")+" auswählbar";
-   }catch(err){status.textContent="Karte nicht verfügbar";scroller.append(div("empty","Lokale GeoJSON-Datei konnte nicht geladen werden. Die Gebietslisten bleiben verfügbar."));console.warn("Map load:",err)}
+     svg.append(details);scroller.append(svg);navigation(svg,scroller,header,de,null,opts.t,focusBox,()=>{status.textContent=selectedLabel});status.textContent=String(count)+(de?" Bundesländer":" Länder-/Gebietsflächen")+" auswählbar";
+     if(geo.detailMissing)offerRetry("atlasDetailMissing","Die Übersicht ist verfügbar. Die Detailflächen für kleine Staaten und Inseln fehlen.");
+   }catch(err){
+     if(!host.isConnected||latestMount.get(host)!==request)return;
+     status.textContent="Karte nicht verfügbar";
+     if(opts.allowCountryFit)offerRetry("atlasBaseMissing","Die Karte konnte nicht geladen werden. Die Länderauswahl bleibt verfügbar.");
+     else scroller.append(div("empty","Lokale GeoJSON-Datei konnte nicht geladen werden. Die Gebietslisten bleiben verfügbar."));
+     console.warn("Map load:",err);
+   }
  }
  const districtPaths=new WeakMap();
  // Local equirectangular projection with a standard parallel of 51 degrees north.

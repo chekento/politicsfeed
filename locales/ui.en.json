@@ -587,6 +587,9 @@
     "govRoleRegional": "Regional executive",
     "govRoleLegislature": "Legislature",
     "mapCountryFit": "Zoom to largest land area",
-    "atlasElectionResults": "Election results"
+    "atlasElectionResults": "Election results",
+    "atlasRetry": "Reload map",
+    "atlasDetailMissing": "The overview is available. Detailed shapes for small states and islands are missing.",
+    "atlasBaseMissing": "The map could not be loaded. You can still select a country."
   }
 }
