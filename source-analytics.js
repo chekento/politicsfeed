@@ -33,7 +33,28 @@
    return {day,success:checks?100*ok/checks:null,checks};
   });
  }
- const api=Object.freeze({summarize,history,healthDays});
+function coverageMatrix(codes,catalog,snapshot,partyCoverage){
+ const countries=[...new Set(codes)],known=new Set(countries);
+ const rows=new Map(countries.map(country=>[country,{country,configured:0,enabled:0,observedOk:0,observedProblems:0,partyCandidates:null}]));
+ const sources=Array.isArray(catalog?.sources)?catalog.sources:[];
+ const observed=new Map((Array.isArray(snapshot?.sources)?snapshot.sources:[]).map(row=>[row.id,row.state]));
+ const parties=Array.isArray(partyCoverage?.country_rows)?partyCoverage.country_rows:[];
+ let international=0;
+ for(const s of sources){
+  if(s.country==="GLOBAL"){if(s.enabled===true)international++;continue;}
+  const r=rows.get(s.country);if(!r)continue;
+  r.configured++;
+  if(s.enabled!==true)continue;
+  r.enabled++;
+  const status=observed.get(s.id);
+  if(status==="ok")r.observedOk++;
+  else if(["failed","blocked","rate_limited","invalid"].includes(status))r.observedProblems++;
+ }
+ for(const p of parties){if(known.has(p.country)&&Number.isSafeInteger(p.candidate_records)&&p.candidate_records>=0)rows.get(p.country).partyCandidates=p.candidate_records;}
+ const result=[...rows.values()].map(r=>({...r,newsGap:r.enabled===0,partyGap:r.partyCandidates===null?null:r.partyCandidates===0}));
+ return {rows:result,international,nationalFeedCountries:result.filter(r=>!r.newsGap).length,observedCountries:result.filter(r=>r.observedOk>0).length,partyCountries:result.filter(r=>r.partyCandidates>0).length,partyKnownCountries:result.filter(r=>r.partyCandidates!==null).length,dualGaps:result.filter(r=>r.newsGap&&r.partyGap===true).length};
+}
+ const api=Object.freeze({summarize,history,healthDays,coverageMatrix});
  if(typeof window!=="undefined")window.PoliticsSourceAnalytics=api;
  if(typeof module!=="undefined"&&module.exports)module.exports=api;
 })();
