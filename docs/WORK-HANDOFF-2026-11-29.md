@@ -1,0 +1,27 @@
+# PoliticsFeed – Work-Handoff ab 29.11.2026
+
+Basis: development/election-archives-source-20261123, Stand 25.11.2026 nach Lab 0.1.38. Die Schätzung 65,5 % aus 92 Teilzielen bleibt bis zur erneuten Abnahme unverändert. Dieser Prep-Zweig enthält eine neue Discovery-Warteschlange und CSS-Motion-Vorbereitung, keine neue APK.
+
+## P0 – Release und Betrieb
+1. Aktuellen Entwicklungszweig und Prep-Diff vergleichen; vorhandene PRs nicht überschreiben. CI-Joblogs lesen, Ursachen der schnellen Abbrüche belegen; lokale Tests unabhängig ausführen.
+2. Bestehende vier v1-Datenpakete und RSS-Snapshot über einen freigegebenen HTTPS-Host anbieten. Keine Zugangsdaten im Client. Atomare Publikation, ETag/Cache-Control, täglicher Healthcheck, Backups und Rollback über eine neue monotone Version. Fehler eines Providers dürfen keine anderen Pakete blockieren. Web-CORS und Android prüfen. Nicht öffentlich deployen ohne Betreiberfreigabe.
+3. Quellenrechte, Datenschutz, Store-Unterlagen, Produktionssignatur abschließen. Vor Veröffentlichung physisches Samsung und TalkBack testen. Alte Alpha-Installation nicht durch inkompatibel signiertes Lab ersetzen.
+
+## P1 – Daten
+- config/source-discovery-20261125.json enthält 8 nationale Recherchekandidaten und 4 übergreifende Adapteransätze. Keine Aktivierung ohne exakten Endpoint, erfolgreiche Parserprüfung, Rechteprüfung und korrektes Ressortlabel. Ziel zuerst Länder ohne aktive nationale Quelle. Amtliche Quellen durch zulässige unabhängige Medien ergänzen.
+- Parteien: 46 Länder ohne Namensbestand; vorhandene 149 Länder nach Rechtsstatus, Gültigkeit, Alias, Region und Primärbeleg prüfen. Historische Wahlbezeichnungen nie als aktuell registrierte Partei umdeuten.
+- Regierung: Amtsinhaber, Ernennung, Amtsende, Ressort und offizielle Quellen getrennt vom Institutionseintrag; keine Vermutung bei fehlenden Daten.
+- Wahlkalender: IFES nur nach Zugangs-/Nutzungsprüfung als Recherchehilfe, Wahlbehörde für Bestätigung. Getrennte Zustände angekündigt, bestätigt, verschoben, abgesagt, durchgeführt. Live-Zahlen nur aus geeigneter Quelle; vorläufig, amtlich, korrigiert, Hochrechnung und Umfrage getrennt; keine synthetischen Werte.
+- Kommunal: OParl-Endpunkte prüfen, AGS-Zuordnung einzeln belegen, nur öffentliche Sitzungen und Dokumente; bei fehlenden Daten ehrlicher Leerzustand.
+- Internationale Institutionen: vorhandene 20 Profile pflegen; Termine, Sitzungen und Gipfel getrennt von Wahlen. Keine falsche Zuordnung als nationale Partei.
+- i18n: bestehendes Google-Translation-Staging nutzen; serverseitige Schlüssel, Quoten, Cache, Sprachliste dynamisch vom Anbieter, BCP 47 und RTL. Keine Behauptung aller Weltsprachen ohne Anbieterabdeckung.
+
+## P2 – modernes Interface
+Designbasis: neun dokumentierte Referenzansichten, zehnte Vorlage fehlt in bisherigem Audit. Navy/Teal, klare Datenhierarchie, responsive Karten; keine erfundenen Kennzahlen. Motion: 140 ms Eingabereaktion, 220 ms Detail-Einblendung, nur transform/opacity für Bewegung; kein künstlicher Live-Puls, keine Endlosschleifen; prefers-reduced-motion respektieren. CSS-Änderung auf diesem Zweig ist eine erste Vorbereitung, nicht visuell abgenommen.
+Weiter: animierte Kartenübergänge auf ausdrückliche Navigation begrenzen, Diagramme nur beim belegten Datenwechsel aktualisieren, Nachrichten ohne Verlust von Leseposition nachladen, Wahlergebnisstatus mit Zeitstempel. Tests 360/390/834/1440 px, Landscape, RTL, Tastatur, reduced motion, offline, Fehlerzustände und große Kataloge. Animation darf weder Fokus noch Klickbarkeit verändern.
+
+## Abnahme
+- Vorher/Nachher-Screenshots je Ansicht, bestehende 50 Designkriterien einzeln bewerten.
+- python3 scripts/check_local.py gemäß Repository-Anleitung; CI separat; neue Motion- und Provider-Tests hinzufügen.
+- Echte Datenabdeckung und Softwareumsetzung getrennt zählen; nicht bestandene oder nicht durchgeführte Tests ausdrücklich kennzeichnen.
+- APK erst nach Integrationsprüfung bauen, Quellcommit, Hash und Signatur dokumentieren; keine automatische Produktionsfreigabe.
