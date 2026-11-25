@@ -53,3 +53,19 @@ for(const change of [
  change(bad.snapshots.find(s=>s.country==="SE"));
  assert.throws(()=>governments.loadCabinets(bad,codes));
 }
+
+const copy=()=>JSON.parse(JSON.stringify(data));
+assert.equal(governments.compareCabinets(data,copy()).rows.length,0);
+const changed=copy();changed.snapshots[0].members[0].person="Synthetic test";
+assert.equal(governments.compareCabinets(data,changed).rows[0].changes[0].kind,"office_holder_difference");
+const missing=copy();missing.snapshots.pop();
+assert.equal(governments.compareCabinets(data,missing).rows[0].kind,"coverage_missing");
+const holder=data.snapshots.find(s=>s.country==="DE").members.find(m=>m.office_id==="de-health");
+assert.equal(holder.appointment.on,"2026-07-29");
+const party={id:"fixture",country:"DE",short_name:"CDU"};
+assert.equal(governments.resolveCabinetParty(holder,"DE",[party]),party);
+assert.equal(governments.resolveCabinetParty(holder,"DE",[party,{...party,id:"duplicate"}]),null);
+assert.equal(governments.resolveCabinetParty(holder,"DE",[{...party,country:"AT"}]),null);
+assert.equal(governments.resolveCabinetParty(holder,"DE",[{...party,entity_kind:"electoral_label"}]),null);
+const invalid=copy();invalid.snapshots.find(s=>s.country==="DE").members.find(m=>m.office_id==="de-health").appointment.on="2099-01-01";
+assert.throws(()=>governments.loadCabinets(invalid,codes));
