@@ -427,7 +427,17 @@
           "person": "Steffen Bilger",
           "portfolio": "Verkehr",
           "valid_from": null,
-          "valid_to": null
+          "valid_to": null,
+          "appointment": {
+            "on": "2026-07-29",
+            "source_url": "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskabinett/steffen-bilger-2448424"
+          },
+          "party_evidence": {
+            "label": "CDU",
+            "kind": "public_official_biography",
+            "source_url": "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskabinett/steffen-bilger-2448424",
+            "checked_on": "2026-11-25"
+          }
         },
         {
           "office_id": "de-environment",
@@ -441,7 +451,17 @@
           "person": "Carsten Linnemann",
           "portfolio": "Gesundheit",
           "valid_from": null,
-          "valid_to": null
+          "valid_to": null,
+          "appointment": {
+            "on": "2026-07-29",
+            "source_url": "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskabinett/carsten-linnemann-2448406"
+          },
+          "party_evidence": {
+            "label": "CDU",
+            "kind": "public_official_biography",
+            "source_url": "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskabinett/carsten-linnemann-2448406",
+            "checked_on": "2026-11-25"
+          }
         },
         {
           "office_id": "de-agriculture",
@@ -469,7 +489,17 @@
           "person": "Nina Warken",
           "portfolio": "Besondere Aufgaben / Bundeskanzleramt",
           "valid_from": null,
-          "valid_to": null
+          "valid_to": null,
+          "appointment": {
+            "on": "2026-07-29",
+            "source_url": "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskabinett/nina-warken-2342850"
+          },
+          "party_evidence": {
+            "label": "CDU",
+            "kind": "public_official_biography",
+            "source_url": "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskabinett/nina-warken-2342850",
+            "checked_on": "2026-11-25"
+          }
         }
       ]
     },
