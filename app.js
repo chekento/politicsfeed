@@ -872,7 +872,17 @@ function cabinetPanel(code){
     if(freshness.state==="review_due")d.append(E("p","warning","Erneute Quellenprüfung erforderlich. Die angezeigte Besetzung kann sich inzwischen geändert haben."));
     else if(freshness.state==="unknown")d.append(E("p","warning","Aktualität des Prüfdatums nicht bestimmbar."));
     const grid=E("div","cabinet-members");
-    for(const m of s.members){const card=E("article","cabinet-member");card.append(E("small","",m.portfolio),E("strong","",m.person));grid.append(card);}
+    for(const m of s.members){
+      const card=E("article","cabinet-member");card.append(E("small","",m.portfolio),E("strong","",m.person));
+      if(m.appointment)card.append(info("Ernennung: "+m.appointment.on),A("Amtlichen Ernennungsbeleg öffnen ↗",m.appointment.source_url));
+      if(m.party_evidence){
+        card.append(info("Öffentlich dokumentierte Parteizuordnung: "+m.party_evidence.label+" · geprüft am "+m.party_evidence.checked_on),A("Amtlichen Beleg öffnen ↗",m.party_evidence.source_url));
+        const party=window.PoliticsGovernments.resolveCabinetParty(m,s.country,partyRegistry.parties);
+        if(party)card.append(B("Zum Parteieintrag",()=>{Object.assign(state,{partyCountry:s.country,partySearch:party.official_name,partyFocus:party.id,partySubtab:"catalog",partyEvidenceKind:"all",partyReview:"all"});changeView("parties");},"btn outline"));
+        else card.append(info("Kein eindeutiger Katalogeintrag verknüpft."));
+      }
+      grid.append(card);
+    }
     d.append(grid);p.append(d);
   }
   return p;
