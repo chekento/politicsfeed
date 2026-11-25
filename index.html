@@ -102,14 +102,14 @@
     </div>
   </div>
 <dialog id="pf-feedback-dialog" class="pf-feedback-dialog" aria-labelledby="pf-feedback-title">
-  <header class="pf-feedback-heading"><div><small>POLITICSFEED · COMMUNITY</small><h2 id="pf-feedback-title">Wie gefällt dir PoliticsFeed?</h2></div><button id="pf-feedback-close" type="button" class="btn" aria-label="Umfrage schließen">×</button></header>
-  <p>Deine freiwillige Rückmeldung hilft uns, die App zu verbessern.</p>
-  <form>
-    <label for="pf-feedback-rating"><strong>1. Wie bewertest du die App insgesamt?</strong></label>
+  <header class="pf-feedback-heading"><div><small>POLITICSFEED · COMMUNITY</small><h2 id="pf-feedback-title">Wie gefällt Ihnen PoliticsFeed?</h2></div><button id="pf-feedback-close" type="button" class="btn" aria-label="Umfrage schließen">×</button></header>
+  <p>Ihre freiwillige Rückmeldung hilft uns, die App zu verbessern.</p>
+  <form id="pf-feedback-form">
+    <label for="pf-feedback-rating"><strong>1. Wie bewerten Sie die App insgesamt?</strong></label>
     <output id="pf-feedback-value" for="pf-feedback-rating">3,0 / 5,0</output>
     <input id="pf-feedback-rating" name="rating" type="range" min="1" max="50" step="1" value="30">
     <div class="pf-feedback-range"><span>0,1</span><span>5,0</span></div>
-    <fieldset><legend>2. Was gefällt dir besonders gut? (Mehrfachauswahl)</legend><div class="pf-feedback-options">
+    <fieldset><legend>2. Was gefällt Ihnen besonders gut? (Mehrfachauswahl)</legend><div class="pf-feedback-options">
       <label><input type="checkbox" name="liked" value="design"><span>Design &amp; Animationen</span></label>
       <label><input type="checkbox" name="liked" value="navigation"><span>Bedienung &amp; Navigation</span></label>
       <label><input type="checkbox" name="liked" value="news"><span>Nachrichten &amp; Quellen</span></label>
@@ -121,13 +121,19 @@
       <label><input type="checkbox" name="liked" value="speed"><span>Geschwindigkeit</span></label>
       <label><input type="checkbox" name="liked" value="privacy"><span>Datenschutz</span></label>
     </div></fieldset>
-    <label for="pf-feedback-text"><strong>3. Was möchtest du uns noch sagen? (optional)</strong></label>
+    <label for="pf-feedback-text"><strong>3. Was möchten Sie uns noch sagen? (optional)</strong></label>
     <textarea id="pf-feedback-text" name="feedback" maxlength="1500" rows="4" placeholder="Ideen, Verbesserungen oder Lob …"></textarea>
-    <p class="pf-feedback-privacy">Bitte keine Namen, Kontaktdaten, politischen Einstellungen oder sonstigen sensiblen Daten eingeben. Bei aktiviertem Versand wird deine Antwort als privater GitHub-Issue gespeichert. Kein GitHub-Konto nötig. Beim Serveraufruf können technische Verbindungsdaten verarbeitet werden.</p>
-    <p id="pf-feedback-status" role="status" aria-live="polite">Online-Sammlung noch nicht freigeschaltet. Du kannst deine Antwort kopieren.</p>
+    <p class="pf-feedback-privacy">Bitte keine Namen, Kontaktdaten, politischen Einstellungen oder sonstigen sensiblen Daten eingeben. Bei aktiviertem Versand wird Ihre Antwort als privater GitHub-Issue gespeichert. Kein GitHub-Konto nötig. Beim Serveraufruf können technische Verbindungsdaten verarbeitet werden.</p>
+    <p id="pf-feedback-status" role="status" aria-live="polite">Online-Sammlung noch nicht freigeschaltet. Sie können Ihre Antwort kopieren.</p>
     <div class="pf-feedback-actions"><button type="button" class="btn" id="pf-feedback-copy">Antwort kopieren</button><button type="submit" class="btn primary" disabled>Feedback senden</button></div>
     <a id="pf-feedback-hosted" href="#" target="_blank" rel="noopener noreferrer" hidden>Online-Umfrage im Browser öffnen</a>
   </form>
+  <section class="pf-feedback-results" aria-labelledby="pf-feedback-results-title">
+    <div class="heading"><h2 id="pf-feedback-results-title" tabindex="-1">Gesamtergebnis der Community</h2><button id="pf-feedback-refresh" type="button" class="btn" disabled>Ergebnisse aktualisieren</button></div>
+    <p id="pf-feedback-results-status" role="status">Die Online-Auswertung ist noch nicht freigeschaltet.</p>
+    <div id="pf-feedback-results-content" hidden></div>
+    <p class="note">Die Auswertung umfasst alle gültigen erfassten Antworten. Mehrfachauswahl-Anteile können zusammen über 100 % ergeben. Die freiwillige Umfrage ist nicht repräsentativ. Einzelantworten und Freitexte werden nicht veröffentlicht.</p>
+  </section>
 </dialog>
 </body>
 </html>
