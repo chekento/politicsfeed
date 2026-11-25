@@ -3,6 +3,171 @@
   "checked_on": "2026-11-25",
   "snapshots": [
     {
+      "country": "AT",
+      "name": "Österreichische Bundesregierung",
+      "source_url": "https://www.bundeskanzleramt.gv.at/bundeskanzleramt/die-bundesregierung/bundesministerinnen-und-bundesminister.html?lang=en",
+      "source_checked_on": "2026-11-25",
+      "scope": "national_cabinet_members_listed",
+      "members": [
+        {
+          "office_id": "at-chancellor",
+          "person": "Christian Stocker",
+          "portfolio": "Bundeskanzler",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "at-housing-culture",
+          "person": "Andreas Babler",
+          "portfolio": "Vizekanzler; Wohnen, Kunst, Kultur, Medien und Sport",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "at-europe-family",
+          "person": "Claudia Bauer",
+          "portfolio": "Europa, Integration und Familie",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "at-infrastructure",
+          "person": "Peter Hanke",
+          "portfolio": "Innovation, Mobilität und Infrastruktur",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "at-economy",
+          "person": "Wolfgang Hattmannsdorfer",
+          "portfolio": "Wirtschaft, Energie und Tourismus",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "at-science",
+          "person": "Eva-Maria Holzleitner",
+          "portfolio": "Frauen, Wissenschaft und Forschung",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "at-interior",
+          "person": "Gerhard Karner",
+          "portfolio": "Inneres",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "at-finance",
+          "person": "Markus Marterbauer",
+          "portfolio": "Finanzen",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "at-foreign",
+          "person": "Beate Meinl-Reisinger",
+          "portfolio": "Europäische und internationale Angelegenheiten",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "at-social-health",
+          "person": "Korinna Schumann",
+          "portfolio": "Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "at-justice",
+          "person": "Anna Sporrer",
+          "portfolio": "Justiz",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "at-defence",
+          "person": "Klaudia Tanner",
+          "portfolio": "Landesverteidigung",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "at-agriculture",
+          "person": "Norbert Totschnig",
+          "portfolio": "Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "at-education",
+          "person": "Christoph Wiederkehr",
+          "portfolio": "Bildung",
+          "valid_from": null,
+          "valid_to": null
+        }
+      ]
+    },
+    {
+      "country": "CH",
+      "name": "Schweizer Bundesrat",
+      "source_url": "https://www.admin.ch/de/bundesrat-mitglieder",
+      "source_checked_on": "2026-11-25",
+      "scope": "national_cabinet_members_listed",
+      "members": [
+        {
+          "office_id": "ch-wbf",
+          "person": "Guy Parmelin",
+          "portfolio": "Wirtschaft, Bildung und Forschung",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "ch-eda",
+          "person": "Ignazio Cassis",
+          "portfolio": "Auswärtige Angelegenheiten",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "ch-efd",
+          "person": "Karin Keller-Sutter",
+          "portfolio": "Finanzen",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "ch-uvek",
+          "person": "Albert Rösti",
+          "portfolio": "Umwelt, Verkehr, Energie und Kommunikation",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "ch-edi",
+          "person": "Elisabeth Baume-Schneider",
+          "portfolio": "Inneres",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "ch-ejpd",
+          "person": "Beat Jans",
+          "portfolio": "Justiz und Polizei",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "ch-vbs",
+          "person": "Martin Pfister",
+          "portfolio": "Verteidigung, Bevölkerungsschutz und Sport",
+          "valid_from": null,
+          "valid_to": null
+        }
+      ]
+    },
+    {
       "country": "DE",
       "name": "Bundeskabinett",
       "source_url": "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskabinett",
@@ -132,64 +297,6 @@
           "office_id": "de-chancellery",
           "person": "Nina Warken",
           "portfolio": "Besondere Aufgaben / Bundeskanzleramt",
-          "valid_from": null,
-          "valid_to": null
-        }
-      ]
-    },
-    {
-      "country": "CH",
-      "name": "Schweizer Bundesrat",
-      "source_url": "https://www.admin.ch/de/bundesrat-mitglieder",
-      "source_checked_on": "2026-11-25",
-      "scope": "national_cabinet_members_listed",
-      "members": [
-        {
-          "office_id": "ch-wbf",
-          "person": "Guy Parmelin",
-          "portfolio": "Wirtschaft, Bildung und Forschung",
-          "valid_from": null,
-          "valid_to": null
-        },
-        {
-          "office_id": "ch-eda",
-          "person": "Ignazio Cassis",
-          "portfolio": "Auswärtige Angelegenheiten",
-          "valid_from": null,
-          "valid_to": null
-        },
-        {
-          "office_id": "ch-efd",
-          "person": "Karin Keller-Sutter",
-          "portfolio": "Finanzen",
-          "valid_from": null,
-          "valid_to": null
-        },
-        {
-          "office_id": "ch-uvek",
-          "person": "Albert Rösti",
-          "portfolio": "Umwelt, Verkehr, Energie und Kommunikation",
-          "valid_from": null,
-          "valid_to": null
-        },
-        {
-          "office_id": "ch-edi",
-          "person": "Elisabeth Baume-Schneider",
-          "portfolio": "Inneres",
-          "valid_from": null,
-          "valid_to": null
-        },
-        {
-          "office_id": "ch-ejpd",
-          "person": "Beat Jans",
-          "portfolio": "Justiz und Polizei",
-          "valid_from": null,
-          "valid_to": null
-        },
-        {
-          "office_id": "ch-vbs",
-          "person": "Martin Pfister",
-          "portfolio": "Verteidigung, Bevölkerungsschutz und Sport",
           "valid_from": null,
           "valid_to": null
         }
