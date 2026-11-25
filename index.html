@@ -51,6 +51,7 @@
   <script src="election-ui.js" defer></script>
   <script src="app.js" defer></script>
   <script src="design.js" defer></script>
+  <script src="feedback.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#content">Zum Inhalt springen</a>
@@ -97,9 +98,37 @@
         <noscript><p>PoliticsFeed benötigt JavaScript, um lokale JSON-Daten und Einstellungen darzustellen. Nachrichtenquellen können direkt über die Websites von Bundestag, Bundesregierung, Tagesschau und UN News abgerufen werden.</p></noscript>
         <div id="view" aria-live="polite"><section class="splash" role="status" aria-label="PoliticsFeed startet"><div class="splash-bg" aria-hidden="true"></div><div class="splash-content"><div class="splash-logo-frame"><img src="assets/icon.svg" width="100" height="100" alt="PoliticsFeed Logo"></div><div class="eyebrow">GLOBAL POLITICAL INTELLIGENCE</div><h1 class="splash-title">Politics<span>Feed</span></h1><p>PoliticsFeed initialisiert den quellenbasierten Newsroom.</p><div class="splash-track" aria-hidden="true"><span></span></div><small>PRIVACY FIRST · SOURCE VERIFIED · v0.1.38-dev</small></div></section></div>
       </main>
-      <footer class="footer"><span>PoliticsFeed · Quellen zuerst · Keine Werbung · Kein Tracking</span><span><a href="docs/NEWS-HISTORY.md" target="_blank" rel="noopener noreferrer">News-Historie</a> · <a href="docs/YOUTUBE-SHORTCUTS.md" target="_blank" rel="noopener noreferrer">YouTube-Shortcuts</a> · <a href="docs/PRIORITY.md" target="_blank" rel="noopener noreferrer">News-Prioritäten</a> · <a href="docs/RELIABILITY.md" target="_blank" rel="noopener noreferrer">Quellenzuverlässigkeit</a> · <a href="docs/SIGNALS.md" target="_blank" rel="noopener noreferrer">Nachrichten-Geografie</a> · <a href="docs/ANALYTICS.md" target="_blank" rel="noopener noreferrer">Diagramme & Daten</a> · <a href="docs/STATUS.md" target="_blank" rel="noopener noreferrer">Fortschritt</a> · <a href="CHANGELOG.md" target="_blank" rel="noopener noreferrer">Changelog</a> · <a href="docs/COMMIT-LOG.md" target="_blank" rel="noopener noreferrer">Commit-Protokoll</a> · <a href="docs/COMPLIANCE.md" target="_blank" rel="noopener noreferrer">Compliance</a> · <a href="https://github.com/chekento/politicsfeed" target="_blank" rel="noopener noreferrer">GitHub</a></span></footer>
+      <footer class="footer"><span>PoliticsFeed · Quellen zuerst · Keine Werbung · Kein Tracking</span><span><a href="docs/NEWS-HISTORY.md" target="_blank" rel="noopener noreferrer">News-Historie</a> · <a href="docs/YOUTUBE-SHORTCUTS.md" target="_blank" rel="noopener noreferrer">YouTube-Shortcuts</a> · <a href="docs/PRIORITY.md" target="_blank" rel="noopener noreferrer">News-Prioritäten</a> · <a href="docs/RELIABILITY.md" target="_blank" rel="noopener noreferrer">Quellenzuverlässigkeit</a> · <a href="docs/SIGNALS.md" target="_blank" rel="noopener noreferrer">Nachrichten-Geografie</a> · <a href="docs/ANALYTICS.md" target="_blank" rel="noopener noreferrer">Diagramme & Daten</a> · <a href="docs/STATUS.md" target="_blank" rel="noopener noreferrer">Fortschritt</a> · <a href="CHANGELOG.md" target="_blank" rel="noopener noreferrer">Changelog</a> · <a href="docs/COMMIT-LOG.md" target="_blank" rel="noopener noreferrer">Commit-Protokoll</a> · <a href="docs/COMPLIANCE.md" target="_blank" rel="noopener noreferrer">Compliance</a> · <a href="https://github.com/chekento/politicsfeed" target="_blank" rel="noopener noreferrer">GitHub</a></span><details class="pf-imprint"><summary>Impressum &amp; Feedback</summary><p>Betreiberangaben und rechtliche Hinweise: <a href="docs/COMPLIANCE.md" target="_blank" rel="noopener noreferrer">Veröffentlichungshinweise</a>. Vollständige Betreiberangaben werden vor der öffentlichen Freigabe ergänzt.</p><button id="pf-feedback-open" class="pf-feedback-icon" type="button" aria-label="App bewerten – freiwillige Umfrage"><svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="m7 8 1.5 1.5L11 7m2 1h4m-10 6 1.5 1.5L11 13m2 1h4"/></svg><span>App bewerten</span></button></details></footer>
     </div>
   </div>
+<dialog id="pf-feedback-dialog" class="pf-feedback-dialog" aria-labelledby="pf-feedback-title">
+  <header class="pf-feedback-heading"><div><small>POLITICSFEED · COMMUNITY</small><h2 id="pf-feedback-title">Wie gefällt dir PoliticsFeed?</h2></div><button id="pf-feedback-close" type="button" class="btn" aria-label="Umfrage schließen">×</button></header>
+  <p>Deine freiwillige Rückmeldung hilft uns, die App zu verbessern.</p>
+  <form>
+    <label for="pf-feedback-rating"><strong>1. Wie bewertest du die App insgesamt?</strong></label>
+    <output id="pf-feedback-value" for="pf-feedback-rating">3,0 / 5,0</output>
+    <input id="pf-feedback-rating" name="rating" type="range" min="1" max="50" step="1" value="30">
+    <div class="pf-feedback-range"><span>0,1</span><span>5,0</span></div>
+    <fieldset><legend>2. Was gefällt dir besonders gut? (Mehrfachauswahl)</legend><div class="pf-feedback-options">
+      <label><input type="checkbox" name="liked" value="design"><span>Design &amp; Animationen</span></label>
+      <label><input type="checkbox" name="liked" value="navigation"><span>Bedienung &amp; Navigation</span></label>
+      <label><input type="checkbox" name="liked" value="news"><span>Nachrichten &amp; Quellen</span></label>
+      <label><input type="checkbox" name="liked" value="atlas"><span>Weltatlas &amp; Karten</span></label>
+      <label><input type="checkbox" name="liked" value="elections"><span>Wahlen &amp; Diagramme</span></label>
+      <label><input type="checkbox" name="liked" value="parties"><span>Parteienübersicht</span></label>
+      <label><input type="checkbox" name="liked" value="governments"><span>Regierungen &amp; Institutionen</span></label>
+      <label><input type="checkbox" name="liked" value="local"><span>Regionale Informationen</span></label>
+      <label><input type="checkbox" name="liked" value="speed"><span>Geschwindigkeit</span></label>
+      <label><input type="checkbox" name="liked" value="privacy"><span>Datenschutz</span></label>
+    </div></fieldset>
+    <label for="pf-feedback-text"><strong>3. Was möchtest du uns noch sagen? (optional)</strong></label>
+    <textarea id="pf-feedback-text" name="feedback" maxlength="1500" rows="4" placeholder="Ideen, Verbesserungen oder Lob …"></textarea>
+    <p class="pf-feedback-privacy">Bitte keine Namen, Kontaktdaten, politischen Einstellungen oder sonstigen sensiblen Daten eingeben. Bei aktiviertem Versand wird deine Antwort als privater GitHub-Issue gespeichert. Kein GitHub-Konto nötig. Beim Serveraufruf können technische Verbindungsdaten verarbeitet werden.</p>
+    <p id="pf-feedback-status" role="status" aria-live="polite">Online-Sammlung noch nicht freigeschaltet. Du kannst deine Antwort kopieren.</p>
+    <div class="pf-feedback-actions"><button type="button" class="btn" id="pf-feedback-copy">Antwort kopieren</button><button type="submit" class="btn primary" disabled>Feedback senden</button></div>
+    <a id="pf-feedback-hosted" href="#" target="_blank" rel="noopener noreferrer" hidden>Online-Umfrage im Browser öffnen</a>
+  </form>
+</dialog>
 </body>
 </html>
 
