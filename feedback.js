@@ -8,26 +8,74 @@
     if(typeof feedback!=="string"||Array.from(feedback).length>1500)throw Error("feedback");
     return {schema:1,rating_tenths:score,liked:selected,feedback:feedback.trim()};
   }
-  if(typeof module!=="undefined"&&module.exports){module.exports={payload,choices};return;}
+  function validateResults(d, choices) {
+  const integer=x=>Number.isSafeInteger(x)&&x>=0;
+  if(!d||d.schema!==1||!integer(d.count)||!Array.isArray(d.scores)||d.scores.length!==50||!d.scores.every(integer)||d.scores.reduce((a,b)=>a+b,0)!==d.count||!d.liked||Object.keys(d.liked).length!==choices.length||!choices.every(k=>integer(d.liked[k])&&d.liked[k]<=d.count)||typeof d.as_of!=="string"||!Number.isFinite(Date.parse(d.as_of)))throw Error("results");
+  const average=d.count?d.scores.reduce((a,b,i)=>a+b*(i+1),0)/d.count/10:null;
+  if(average===null?d.average!==null:typeof d.average!=="string"||!/^\d\.\d{2}$/.test(d.average)||Math.abs(Number(d.average)-average)>.005000001)throw Error("average");
+  return {count:d.count,average:d.average,scores:d.scores.slice(),liked:Object.fromEntries(choices.map(k=>[k,d.liked[k]])),as_of:d.as_of};
+}
+  if(typeof module!=="undefined"&&module.exports){module.exports={payload,choices,validateResults};return;}
   const trigger=document.getElementById("pf-feedback-open"),dialog=document.getElementById("pf-feedback-dialog");
   if(!trigger||!dialog)return;
   const form=dialog.querySelector("form"),slider=form.elements.rating,output=document.getElementById("pf-feedback-value"),status=document.getElementById("pf-feedback-status"),submit=form.querySelector("[type=submit]"),copy=document.getElementById("pf-feedback-copy");
   const score=()=>new Intl.NumberFormat(document.documentElement.lang||"de",{minimumFractionDigits:1,maximumFractionDigits:1}).format(Number(slider.value)/10);
   const refresh=()=>{output.textContent=score()+" / 5,0";slider.setAttribute("aria-valuetext",score()+" von 5");};
   slider.addEventListener("input",refresh);refresh();
-  let endpoint=null,busy=false;
+  let endpoint=null,busy=false,resultsBusy=false;
   async function config(){
     try{
       const r=await fetch("config/feedback.json",{cache:"no-store",credentials:"omit",redirect:"error"});
       if(!r.ok)return;
       const c=await r.json();
-      if(c.enabled===true&&c.endpoint==="/api/feedback"&&location.protocol==="https:"&&location.hostname!=="appassets.androidplatform.net"){endpoint=c.endpoint;submit.disabled=false;status.textContent="Bereit zum freiwilligen Absenden.";}
+      if(c.enabled===true&&c.endpoint==="/api/feedback"&&location.protocol==="https:"&&location.hostname!=="appassets.androidplatform.net"){endpoint=c.endpoint;submit.disabled=false;document.getElementById("pf-feedback-refresh").disabled=false;status.textContent="Bereit zum freiwilligen Absenden.";loadResults();}
       if(c.enabled===true&&typeof c.hosted_url==="string"){
         const u=new URL(c.hosted_url);
         if(u.protocol==="https:"&&!u.username&&!u.password&&!u.search&&!u.hash){const link=document.getElementById("pf-feedback-hosted");link.href=u.href;link.hidden=false;}
       }
     }catch{}
   }
+
+  const resultsStatus=document.getElementById("pf-feedback-results-status"),resultsContent=document.getElementById("pf-feedback-results-content"),refreshResults=document.getElementById("pf-feedback-refresh");
+  const labels=Object.fromEntries([...form.querySelectorAll("input[name=liked]")].map(el=>[el.value,el.closest("label").textContent.trim()]));
+  function node(tag,cls,text){const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n;}
+  const num=n=>new Intl.NumberFormat("de-DE",{maximumFractionDigits:1}).format(n);
+  function bar(label,count,total){
+    const row=node("div","pf-result-bar");
+    const heading=node("div","pf-result-label");heading.append(node("span","",label),node("strong","",num(count)+" · "+(total?num(100*count/total)+" %":"–")));
+    const p=node("progress","");p.max=total||1;p.value=count;p.setAttribute("aria-label",label);row.append(heading,p);return row;
+  }
+  function renderResults(d){
+    resultsContent.replaceChildren();resultsContent.hidden=false;
+    const cards=node("div","pf-result-metrics");
+    for(const [name,value] of [["Antworten",num(d.count)],["Durchschnitt",d.average===null?"–":d.average.replace(".",",")+" / 5,0"],["Funktionsstimmen",num(Object.values(d.liked).reduce((a,b)=>a+b,0))]]){
+      const card=node("div","stat");card.append(node("div","label",name),node("strong","num",value));cards.append(card);
+    }
+    resultsContent.append(cards);
+    if(!d.count){resultsContent.append(node("p","note","Es liegen noch keine Bewertungen vor."));return;}
+    const distribution=node("section","panel pf-result-panel");distribution.append(node("h3","","Bewertungsverteilung"));
+    for(let i=0;i<5;i++){const count=d.scores.slice(i*10,i*10+10).reduce((a,b)=>a+b,0);distribution.append(bar(num(i+.1)+"–"+(i+1)+",0 Punkte",count,d.count));}
+    const detail=node("details","pf-result-detail");detail.append(node("summary","","Alle 50 Bewertungsstufen anzeigen"));
+    for(let i=0;i<50;i++)detail.append(bar(((i+1)/10).toFixed(1).replace(".",",")+" Punkte",d.scores[i],d.count));
+    distribution.append(detail);resultsContent.append(distribution);
+    const features=node("section","panel pf-result-panel");features.append(node("h3","","Beliebte Funktionen"));
+    for(const k of [...choices].sort((a,b)=>d.liked[b]-d.liked[a]||choices.indexOf(a)-choices.indexOf(b)))features.append(bar(labels[k],d.liked[k],d.count));
+    resultsContent.append(features);
+  }
+  async function loadResults(){
+    if(!endpoint||resultsBusy)return;
+    resultsBusy=true;refreshResults.disabled=true;
+    resultsStatus.textContent="Gesamtergebnis wird abgerufen …";
+    const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),18000);
+    try{
+      const response=await fetch(endpoint+"/results",{cache:"no-store",credentials:"omit",redirect:"error",referrerPolicy:"no-referrer",signal:controller.signal});
+      if(!response.ok)throw Error("unavailable");
+      const d=validateResults(await response.json(),choices);
+      renderResults(d);resultsStatus.textContent="Datenstand: "+new Date(d.as_of).toLocaleString("de-DE");
+    }catch{resultsStatus.textContent=resultsContent.hidden?"Gesamtergebnis derzeit nicht verfügbar.":"Aktualisierung fehlgeschlagen. Die zuletzt angezeigten Ergebnisse bleiben sichtbar.";}
+    finally{clearTimeout(timer);resultsBusy=false;refreshResults.disabled=!endpoint;}
+  }
+  refreshResults.addEventListener("click",loadResults);
   function open(){if(!dialog.open)dialog.showModal();config();}
   trigger.addEventListener("click",open);
   if(location.protocol==="https:"&&location.pathname.endsWith("/feedback"))open();
@@ -35,7 +83,7 @@
   function collect(){return payload(slider.value,[...form.querySelectorAll("input[name=liked]:checked")].map(x=>x.value),form.elements.feedback.value);}
   copy.addEventListener("click",async()=>{
     try{await navigator.clipboard.writeText(JSON.stringify(collect(),null,2));status.textContent="Feedback kopiert – noch nicht gesendet.";}
-    catch{status.textContent="Kopieren nicht verfügbar. Deine Eingaben bleiben erhalten.";}
+    catch{status.textContent="Kopieren nicht verfügbar. Ihre Eingaben bleiben erhalten.";}
   });
   form.addEventListener("submit",async e=>{
     e.preventDefault();if(!endpoint||busy)return;
@@ -47,8 +95,8 @@
       if(!response.ok)throw Error("not accepted");
       const result=await response.json();
       if(result.accepted!==true)throw Error("not confirmed");
-      form.reset();refresh();status.textContent="Danke! Dein Feedback wurde gespeichert.";
-    }catch{status.textContent="Speicherung nicht bestätigt. Deine Eingaben bleiben erhalten. Bitte nicht sofort erneut senden.";}
+      form.reset();refresh();status.textContent="Vielen Dank! Ihre Rückmeldung wurde gespeichert.";document.getElementById("pf-feedback-results-title").focus();await loadResults();
+    }catch{status.textContent="Speicherung nicht bestätigt. Ihre Eingaben bleiben erhalten. Bitte nicht sofort erneut senden.";}
     finally{busy=false;submit.disabled=!endpoint;}
   });
 })();
