@@ -131,6 +131,11 @@
           model.legislatures=prepareLegislatures(payload.legislatures,countries);
           revisions.legislatures=model.legislatures.checked_on;
         }
+        if(Object.hasOwn(payload,"cabinets")){
+          model.cabinets=governments.loadCabinets(payload.cabinets,countries);
+          revisions.cabinets=model.cabinets.checked_on;
+          for(const s of model.cabinets.snapshots)revisions["cabinet:"+s.country]=s.source_checked_on;
+        }
         return {model,revisions,day:Object.values(revisions).sort().at(-1)};
       }
       default: throw Error("dataset");
