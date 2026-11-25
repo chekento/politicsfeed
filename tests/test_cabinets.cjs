@@ -5,8 +5,8 @@ const live=require("../live-catalog.js");
 const data=require("../data/cabinets.json");
 const {codes}=require("../config/countries.json");
 assert.equal(governments.loadCabinets(data,codes),data);
-assert.equal(data.snapshots.length,2);
-assert.equal(data.snapshots.reduce((n,s)=>n+s.members.length,0),25);
+assert.equal(data.snapshots.length,5);
+assert.equal(data.snapshots.reduce((n,s)=>n+s.members.length,0),72);
 for(const mutate of [
  d=>d.snapshots.push(d.snapshots[0]),
  d=>d.snapshots[0].members.push(d.snapshots[0].members[0]),
@@ -19,9 +19,10 @@ for(const mutate of [
 ]){const bad=JSON.parse(JSON.stringify(data));mutate(bad);assert.throws(()=>governments.loadCabinets(bad,codes));}
 const payload={registry:require("../data/governments.json"),chronicle:require("../data/government-events.json"),legislatures:require("../data/legislatures.json"),cabinets:data};
 const current=live.prepare("governments",payload,codes);
-assert.equal(current.model.cabinets.snapshots.length,2);
+assert.equal(current.model.cabinets.snapshots.length,5);
 assert.equal(current.revisions["cabinet:DE"],"2026-11-25");
 assert.equal(current.revisions["cabinet:CH"],"2026-11-25");
+for(const code of ["AT","LU","NL"])assert.equal(current.revisions["cabinet:"+code],"2026-11-25");
 const older=JSON.parse(JSON.stringify(payload));
 older.cabinets.snapshots[0].source_checked_on="2026-11-24";
 assert.equal(live.isOlder(live.prepare("governments",older,codes),current),true);
