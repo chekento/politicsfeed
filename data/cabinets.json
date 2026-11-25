@@ -863,6 +863,187 @@
           "valid_to": null
         }
       ]
+    },
+    {
+      "country": "SE",
+      "name": "Geschäftsführende Regierung Kristersson",
+      "source_url": "https://www.government.se/government-of-sweden/",
+      "source_checked_on": "2026-11-25",
+      "scope": "national_cabinet_members_listed",
+      "government_status": "caretaker",
+      "status_source_url": "https://www.government.se/articles/2026/09/prime-minister-to-lead-caretaker-government/",
+      "status_checked_on": "2026-11-25",
+      "status_since": "2026-09-17",
+      "members": [
+        {
+          "office_id": "se-prime-minister",
+          "person": "Ulf Kristersson",
+          "portfolio": "Ministerpräsident",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "se-eu",
+          "person": "Jessica Rosencrantz",
+          "portfolio": "EU-Angelegenheiten",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "se-energy-industry",
+          "person": "Ebba Busch",
+          "portfolio": "Energie, Wirtschaft und Industrie; Vizepremierministerin",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "se-climate",
+          "person": "Romina Pourmokhtari",
+          "portfolio": "Klima und Umwelt",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "se-culture",
+          "person": "Parisa Liljestrand",
+          "portfolio": "Kultur",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "se-defence",
+          "person": "Pål Jonson",
+          "portfolio": "Verteidigung",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "se-civil-defence",
+          "person": "Carl-Oskar Bohlin",
+          "portfolio": "Zivilschutz",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "se-education",
+          "person": "Simona Mohamsson",
+          "portfolio": "Bildung und Integration",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "se-higher-education",
+          "person": "Lotta Edholm",
+          "portfolio": "Sekundarstufe II, Hochschulen und Forschung",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "se-employment",
+          "person": "Johan Britz",
+          "portfolio": "Beschäftigung",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "se-equality",
+          "person": "Nina Larsson",
+          "portfolio": "Gleichstellung",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "se-finance",
+          "person": "Elisabeth Svantesson",
+          "portfolio": "Finanzen",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "se-administration",
+          "person": "Erik Slottner",
+          "portfolio": "Öffentliche Verwaltung",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "se-financial-markets",
+          "person": "Niklas Wykman",
+          "portfolio": "Finanzmärkte; stellvertretender Finanzminister",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "se-foreign",
+          "person": "Maria Malmer Stenergard",
+          "portfolio": "Auswärtiges",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "se-development-trade",
+          "person": "Benjamin Dousa",
+          "portfolio": "Entwicklungszusammenarbeit und Außenhandel",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "se-social-health",
+          "person": "Jakob Forssmed",
+          "portfolio": "Soziales und öffentliche Gesundheit",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "se-social-security",
+          "person": "Anna Tenje",
+          "portfolio": "Ältere Menschen und soziale Sicherheit",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "se-social-services",
+          "person": "Camilla Waltersson Grönvall",
+          "portfolio": "Soziale Dienste",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "se-health-care",
+          "person": "Elisabet Lann",
+          "portfolio": "Gesundheitsversorgung",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "se-justice",
+          "person": "Gunnar Strömmer",
+          "portfolio": "Justiz",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "se-migration",
+          "person": "Johan Forssell",
+          "portfolio": "Migration",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "se-rural",
+          "person": "Peter Kullgren",
+          "portfolio": "Ländliche Angelegenheiten",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "se-infrastructure",
+          "person": "Andreas Carlson",
+          "portfolio": "Infrastruktur und Wohnen",
+          "valid_from": null,
+          "valid_to": null
+        }
+      ]
     }
   ]
 }
