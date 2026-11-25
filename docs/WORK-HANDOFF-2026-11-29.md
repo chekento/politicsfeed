@@ -48,3 +48,15 @@ Nächster Schritt: Länder mit beiden Lücken zuerst prüfen; in Ländern ohne r
 - Quellenanalyse enthält nun einen interaktiven Länderabdeckungsbereich mit Filter, Suche und Sprüngen zu Quellen und Parteien. Die Matrix wird beim Rendern aus geladenem Katalog, letztem Snapshot und Parteienabdeckung berechnet, nicht aus einer statischen Schätzung. Aktueller Test der tatsächlichen Repository-Daten: 195 Länder, 18 mit aktiven national zugeordneten Feeds, 16 mit mindestens einem erfolgreichen Feed im Snapshot, 14 aktive internationale Feeds, 149 Länder mit Parteikandidaten und 46 doppelte Lücken. Fehlende Parteidaten werden als unbekannt, nicht als null Einträge dargestellt.
 - Elf Assertions der exakt aus dem Repository bestätigten Matrixfunktion mit Testfixtures bestanden. Browser-/Android-Komplettlauf ausstehend. Neu: Android-Assetpaket schließt data/staging ausdrücklich aus; Packaging-Regressionstest ergänzt, nicht vollständig ausgeführt. Der Web-Deployment-Prozess muss Staging ebenfalls ausschließen.
 - Fortschritt bleibt bis erneuter Prüfung der 92 gewichteten Teilziele unverändert. Datenvorbereitung zählt nicht als aktivierter Bestand. Nächste Schritte: UI-Browser- und Realgerätetest, Rechtefreigabe historischer Datensätze, dann kontrollierter Katalogimport und produktive Live-Feeds.
+
+## Erweiterung: technische Prüfung dokumentierter RSS-Kandidaten
+
+Die Recherchewarteschlange enthält jetzt 42 Kandidaten, davon zwölf mit konkretem, vom Anbieter dokumentiertem Feed-Endpunkt: zehn Abu-Dhabi-Fachfeeds (regionale Quelle), japanische Auslandsreisehinweise und Meldungen der singapurischen Umweltbehörde. Quellenbelege: [ADMO](https://www.mediaoffice.abudhabi/en/rss-news-feeds-abu-dhabi-media-office/), [MOFA](https://www.anzen.mofa.go.jp/c_info/oshirase_rss.html), [NEA](https://www.nea.gov.sg/rss/rss-feeds). Der Webabruf der drei exemplarischen Feed-URLs meldete nicht unterstützten XML-/RSS-Inhaltstyp; kein Nachweis erfolgreicher Parser-Verarbeitung. Weitere Schnittstellen: [Österreichisches Parlament](https://www.parlament.gv.at/services/hilfe/website-funktionen/rss-feeds), [Schweizer News Service Bund](https://www.admin.ch/de/nsb-schnittstellen), [Government.nl](https://www.government.nl/service/rss).
+
+```sh
+python3 scripts/probe_feed_candidates.py
+python3 scripts/probe_feed_candidates.py --probe --id prep-20261125-5 --id prep-20261125-7 --id prep-20261125-17
+python3 -m unittest discover -s tests -p test_feed_candidates.py
+```
+
+Standardmäßig offline; Netzprüfung nur nach expliziter ID-Auswahl, maximal zwölf Kandidaten je Lauf. Verwendet den bestehenden begrenzten RSS-Parser, überprüft HTTPS-Hostzuordnung, berichtet Status, Anzahl datierter Metadaten und jüngstes Veröffentlichungsdatum, speichert keine Titel und verändert keinen Produktivbestand. Rechteprüfung bleibt obligatorisch. Neue Unit-Tests hinterlegt, nicht ausgeführt. Kein neuer APK-Build, keine Produktionsaktivierung, keine Änderung der 65,5-%-Bewertung ohne erneute Abnahme.
