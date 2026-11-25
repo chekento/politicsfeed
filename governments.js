@@ -88,7 +88,13 @@
     }
     return data;
   }
-  const api=Object.freeze({valid,load,coverage,search,validEvent,loadEvents,timeline,loadCabinets});
+function cabinetFreshness(checkedOn,today=new Date().toISOString().slice(0,10)){
+ const day=v=>typeof v==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(v)&&Number.isFinite(Date.parse(v))&&new Date(v).toISOString().slice(0,10)===v;
+ if(!day(checkedOn)||!day(today)||checkedOn>today)return {state:"unknown",ageDays:null};
+ const ageDays=Math.round((Date.parse(today)-Date.parse(checkedOn))/86400000);
+ return {state:ageDays>=30?"review_due":"recently_checked",ageDays};
+}
+  const api=Object.freeze({valid,load,coverage,search,validEvent,loadEvents,timeline,loadCabinets,cabinetFreshness});
   if(typeof window!=="undefined")window.PoliticsGovernments=api;
   if(typeof module!=="undefined"&&module.exports)module.exports=api;
 })();
