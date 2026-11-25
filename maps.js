@@ -4,34 +4,64 @@
  function el(tag,attrs={},text){const x=document.createElementNS(SVG,tag);for(const [k,v] of Object.entries(attrs))x.setAttribute(k,String(v));if(text!==undefined)x.textContent=text;return x}
  function div(cls,s){const e=document.createElement("div");e.className=cls;if(s)e.textContent=s;return e}
  function proj(lon,lat,de){return de?[(lon-5.2)*73,(55.7-lat)*90]:[(lon+180)*1000/360,(89-lat)*520/180]}
- function path(g,de,project=proj){if(!g)return "";const polygons=g.type==="Polygon"?[g.coordinates]:g.coordinates;const parts=[];
+ function path(g,de,project=proj,precision=1){if(!g)return "";const polygons=g.type==="Polygon"?[g.coordinates]:g.coordinates;const parts=[];
    for(const poly of polygons)for(const ring of poly){let d="",lastX=null;for(const coord of ring){
       const [x,y]=project(Number(coord[0]),Number(coord[1]),de);
       if(!Number.isFinite(x)||!Number.isFinite(y))continue;
       const jump=lastX!==null&&Math.abs(x-lastX)>(de?450:350);
-      d+=(d===""||jump?"M":"L")+x.toFixed(1)+" "+y.toFixed(1)+" ";lastX=x;
+      d+=(d===""||jump?"M":"L")+x.toFixed(precision)+" "+y.toFixed(precision)+" ";lastX=x;
    }if(d)parts.push(d+"Z")}return parts.join(" ")}
  function grid(svg,de){if(de)return;const g=el("g",{class:"geo-grid"});
    for(let lon=-150;lon<=150;lon+=30)g.append(el("line",{x1:proj(lon,-80,false)[0],x2:proj(lon,80,false)[0],y1:25,y2:495}));
    for(let lat=-60;lat<=60;lat+=30)g.append(el("line",{x1:0,x2:1000,y1:proj(0,lat,false)[1],y2:proj(0,lat,false)[1]}));svg.append(g)}
- async function getData(de){const key=de?"de":"world";if(cache.has(key))return cache.get(key);
-   const request=fetch(de?"data/geo/germany-states.geojson":"data/geo/world-110m.geojson").then(r=>{if(!r.ok)throw Error("GeoJSON HTTP "+r.status);return r.json()}).then(j=>{if(!Array.isArray(j.features))throw Error("GeoJSON invalid");return j}).catch(e=>{cache.delete(key);throw e});cache.set(key,request);return request}
+ function collection(file){
+   if(cache.has(file))return cache.get(file);
+   const request=fetch(file).then(response=>{
+     if(!response.ok)throw Error("GeoJSON HTTP "+response.status);
+     return response.json();
+   }).then(data=>{
+     if(!Array.isArray(data.features))throw Error("Invalid GeoJSON collection");
+     return data;
+   }).catch(error=>{cache.delete(file);throw error});
+   cache.set(file,request);
+   return request;
+ }
+ async function worldData(){
+   const [base,detail]=await Promise.all([
+     collection("data/geo/world-110m.geojson"),
+     collection("data/geo/world-details.geojson").catch(()=>null)
+   ]);
+   // More detailed outlines win local point-in-polygon lookups at enclaves.
+   return {type:"FeatureCollection",features:[...(detail?.features||[]),...base.features]};
+ }
  function link(label,url){const a=document.createElement("a");a.textContent=label;a.href=url;a.target="_blank";a.rel="noopener noreferrer";return a}
- function navigation(svg,scroller,header,de,bounds,translate){
+ function navigation(svg,scroller,header,de,bounds,translate,focusBox){
    const width=bounds?.width||(de?750:1000),height=bounds?.height||(de?790:520);
    const left=bounds?.x||0,top=bounds?.y||0;
    const t=(key,fallback)=>translate?translate(key):fallback;
-   let zoom=1,x=0,y=0,dragging=false,gesture=null,frame=0;
+   let zoom=1,maxZoom=8,x=0,y=0,dragging=false,gesture=null,frame=0;
    const controls=div("geo-controls"),level=div("geo-zoom-level","100 %");
    controls.setAttribute("role","group");controls.setAttribute("aria-label",t("mapNav","Kartenausschnitt steuern"));
    function button(label,text,action){const b=document.createElement("button");b.type="button";b.className="geo-control";b.textContent=text;b.setAttribute("aria-label",label);b.addEventListener("click",action);controls.append(b);return b}
-   function draw(){x=Math.max(0,Math.min(width-width/zoom,x));y=Math.max(0,Math.min(height-height/zoom,y));svg.setAttribute("viewBox",[left+x,top+y,width/zoom,height/zoom].join(" "));level.textContent=Math.round(zoom*100)+" %";plus.disabled=zoom>=8;minus.disabled=zoom<=1;}
+   function draw(){x=Math.max(0,Math.min(width-width/zoom,x));y=Math.max(0,Math.min(height-height/zoom,y));svg.setAttribute("viewBox",[left+x,top+y,width/zoom,height/zoom].join(" "));level.textContent=Math.round(zoom*100)+" %";plus.disabled=zoom>=maxZoom;minus.disabled=zoom<=1;}
    function schedule(){if(!frame)frame=requestAnimationFrame(()=>{frame=0;draw()})}
-   function scale(factor){const next=Math.min(8,Math.max(1,zoom*factor));x+=width/zoom/2-width/next/2;y+=height/zoom/2-height/next/2;zoom=next;draw()}
+   function scale(factor){const next=Math.min(maxZoom,Math.max(1,zoom*factor));x+=width/zoom/2-width/next/2;y+=height/zoom/2-height/next/2;zoom=next;draw()}
    const plus=button(t("mapZoomIn","Karte vergrößern"),"+",()=>scale(1.5));
    const minus=button(t("mapZoomOut","Karte verkleinern"),"−",()=>scale(1/1.5));
-   button(t("mapReset","Kartenausschnitt zurücksetzen"),"↺",()=>{zoom=1;x=0;y=0;gesture=null;dragging=false;drag.setAttribute("aria-pressed","false");scroller.classList.remove("geo-drag-enabled");draw()});
+   button(t("mapReset","Kartenausschnitt zurücksetzen"),"↺",()=>{zoom=1;maxZoom=8;x=0;y=0;gesture=null;dragging=false;drag.setAttribute("aria-pressed","false");scroller.classList.remove("geo-drag-enabled");draw()});
    const drag=button(t("mapPanEnable","Karte verschieben aktivieren"),t("mapPan","Verschieben"),()=>{dragging=!dragging;drag.setAttribute("aria-pressed",String(dragging));scroller.classList.toggle("geo-drag-enabled",dragging)});drag.setAttribute("aria-pressed","false");
+   if(focusBox){
+     const fitLabel=t("mapCountryFit","Größte Landesfläche zeigen");
+     button(fitLabel,fitLabel,()=>{
+       const [west,south,east,north]=focusBox;
+       const [x0,y0]=proj(west,north,false),[x1,y1]=proj(east,south,false);
+       zoom=Math.min(24000,Math.max(1,.72*Math.min(width/Math.max(.001,x1-x0),height/Math.max(.001,y1-y0))));
+       maxZoom=Math.max(8,zoom);
+       x=(x0+x1-width/zoom)/2;
+       y=(y0+y1-height/zoom)/2;
+       draw();
+     });
+   }
    level.setAttribute("aria-live","polite");controls.append(level);header.append(controls);
    scroller.tabIndex=0;scroller.setAttribute("aria-description",t("mapNavHelp","Plus und Minus zoomen. Pfeiltasten verschieben bei Vergrößerung. Escape setzt zurück. Verschieben aktiviert das Ziehen auf Touchscreens."));
    scroller.addEventListener("keydown",event=>{if(event.target!==scroller)return;const steps={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]};if(event.key==='+'||event.key==='='){event.preventDefault();scale(1.5)}else if(event.key==='-'){event.preventDefault();scale(1/1.5)}else if(event.key==='Escape'){event.preventDefault();controls.children[2].click()}else if(steps[event.key]&&zoom>1){event.preventDefault();const [dx,dy]=steps[event.key];x+=dx*width/zoom*.15;y+=dy*height/zoom*.15;draw()}});
@@ -52,7 +82,7 @@
    const scroller=div("geo-scroller");scroller.setAttribute("role","region");scroller.setAttribute("aria-label",de?"Deutschlandkarte":"Weltkarte");host.append(scroller);
    const footer=div("geo-footer");
    footer.append(link("Natural Earth · Public Domain ↗","https://www.naturalearthdata.com/about/terms-of-use/"));
-   footer.append(div("geo-note",opts.note||(de?"Titel-Ortsnennungen in regionalen Schlagzeilen; keine tatsächlichen Ereignisorte, keine Wahlwerte.":"177 generalisierte Länder-/Gebietspolygone; Grenzdarstellungen können umstritten sein.")));
+   footer.append(div("geo-note",opts.note||(de?"Titel-Ortsnennungen in regionalen Schlagzeilen; keine tatsächlichen Ereignisorte, keine Wahlwerte.":"Generalisierte Länder- und Gebietsflächen von Natural Earth. Grenzen und Küsten sind maßstabsabhängig.")));
    if(de&&!election){
      const legend=div("geo-mention-legend");
      for(const [key,label] of [["none","0"],["low","1–3"],["mid","4–9"],["high","10+"]]){
@@ -70,14 +100,16 @@
    }
    host.append(footer);
    try{
-     const geo=await getData(de);if(!host.isConnected||latestMount.get(host)!==request)return;
+     const geo=de?await collection("data/geo/germany-states.geojson"):(opts.worldGeometry||await worldData());if(!host.isConnected||latestMount.get(host)!==request)return;
      const svg=el("svg",{viewBox:de?"0 0 750 790":"0 0 1000 520",role:"img","aria-label":de?"Interaktive Karte der Bundesländer":"Interaktive politische Weltkarte",preserveAspectRatio:"xMidYMid meet",class:"geo-map"});
      svg.append(el("desc",{},"Die fokussierbaren Flächen lassen sich mit Enter auswählen. Alternativ steht die Textauswahl bereit."));
      grid(svg,de);
-     let count=0;
-     for(const feature of geo.features){const props=feature.properties||{},code=de?props.iso_3166_2:props.iso_a2,name=props.name||code||"Gebiet";const d=path(feature.geometry,de);if(!d)continue;
+     let count=0,focusBox=null;
+     const details=document.createDocumentFragment();
+     for(const feature of geo.features){const props=feature.properties||{},code=de?props.iso_3166_2:props.iso_a2,name=(!de && opts.nameCountry && opts.codes.includes(code) && opts.nameCountry(code))||props.name||code||"Gebiet";const d=path(feature.geometry,de,proj,props.detail_scale?3:1);if(!d)continue;
        const valid=de?Boolean(code):opts.codes.includes(code);
        const selected=opts.selected===(de?name:code);
+       if(selected && opts.allowCountryFit)focusBox=window.PoliticsOSM.bounds(feature);
        const n=de?Math.max(0,Math.floor(Number(opts.mentionCounts?.[code]||0))):0;
        const intensity=de&&!election?(n>=10?" high":n>=4?" mid":n>0?" low":" none"):"";
        const observed=coverage?.counts.get(code)||0;
@@ -93,11 +125,11 @@
          p.addEventListener("keydown",ev=>{if(ev.key==="Enter"||ev.key===" "){ev.preventDefault();opts.onSelect?.(de?name:code)}});
          p.addEventListener("focus",()=>{status.textContent=mapLabel+" · Enter drücken"});
          p.addEventListener("mouseenter",()=>{status.textContent=mapLabel});count++}
-       svg.append(p);
+       (props.detail_scale?details:svg).append(p);
      }
      // Do not mark Ahrensburg (or any other city) as a default "current location".
      // A future municipal geometry layer must resolve consented user locations to verified coordinates.
-     scroller.append(svg);navigation(svg,scroller,header,de);status.textContent=String(count)+(de?" Bundesländer":" Länder-/Gebietsflächen")+" auswählbar";
+     svg.append(details);scroller.append(svg);navigation(svg,scroller,header,de,null,opts.t,focusBox);status.textContent=String(count)+(de?" Bundesländer":" Länder-/Gebietsflächen")+" auswählbar";
    }catch(err){status.textContent="Karte nicht verfügbar";scroller.append(div("empty","Lokale GeoJSON-Datei konnte nicht geladen werden. Die Gebietslisten bleiben verfügbar."));console.warn("Map load:",err)}
  }
  const districtPaths=new WeakMap();
@@ -160,6 +192,6 @@
    footer.append(div("geo-note",t("districtEdition",{date:layer.edition})),credit);
    host.append(footer);
  }
- window.PoliticsMaps=Object.freeze({mount,mountDistricts});
+ window.PoliticsMaps=Object.freeze({mount,mountDistricts,worldData});
 })();
 

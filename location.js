@@ -22,7 +22,7 @@
       const shapes=geometry.type==="Polygon"?[geometry.coordinates]:geometry.type==="MultiPolygon"?geometry.coordinates:[];
       if(shapes.some(poly=>polygonContains([longitude,latitude],poly)))return code;
     }
-    return null; // coarse map excludes some microstates/islands; manual fallback is mandatory
+    return null; // Water, unresolved borders or positions outside the supplied features
   }
   function cleanCity(city){
     return typeof city==="string"?city.trim().replace(/\s+/g," ").slice(0,80):"";

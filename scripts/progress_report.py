@@ -51,7 +51,7 @@ def render(data):
     for category,value in rows:lines.append(f"| {category['target']} | {category['weight']} % | {percent(value)} |")
     lines+=['','## Gezählt statt geschätzt','', '| Bestand | Aktueller Wert | Bedeutung |','| --- | ---: | --- |',
             f"| Länderwahl | {m['country_picker']}/{m['country_scope']} | {percent(m['country_picker']/m['country_scope']*100)} des definierten Auswahlumfangs |",
-            f"| Eigene Weltkarten-Geometrie | {m['world_countries_with_geometry']}/195 Länder | {m['world_geo_features']} Geofeatures insgesamt; nicht jede kleine Nation besitzt eine Form |",
+            f"| Eigene Weltkarten-Geometrie | {m['world_countries_with_geometry']}/195 Länder | {m['world_geo_features']} Länder- und Gebietsgeometrien insgesamt, einschließlich zusätzlicher Gebiete außerhalb des Projektkatalogs |",
             f"| Namensbestand | {m['party_names']} Namen in {m['party_countries']}/195 Ländern | {percent(m['party_countries']/195*100)} Länder mit mindestens einem Namen; keine Vollerfassung |",
             f"| Vollständig auditierte Parteienländer | {m['fully_audited_party_countries']}/195 | Rechtsstatus und Vollständigkeit separat offen |",
             f"| Regierungs-Institutionsquellen | {m['government_source_countries']}/195 Länder | {percent(m['government_source_countries']/195*100)} Quellenabdeckung; keine Kabinettsvollständigkeit |",

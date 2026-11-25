@@ -55,6 +55,7 @@ REQUIRED = (
     "data/governments.json",
     "data/government-events.json",
     "data/geo/world-110m.geojson",
+    "data/geo/world-details.geojson",
     "assets/icon.svg",
     "locales/manifest.json",
 )
@@ -71,7 +72,7 @@ def package(output: Path):
     for js in ROOT.glob("*.js"):
         shutil.copy2(js, output / js.name)
     for directory in DIRS:
-        ignore = (shutil.ignore_patterns("screenshots", "__pycache__") if directory == "docs"
+        ignore = (shutil.ignore_patterns("screenshots", "repository", "__pycache__") if directory == "docs"
                   else shutil.ignore_patterns("review") if directory == "locales" else None)
         shutil.copytree(ROOT / directory, output / directory, ignore=ignore)
     for needed in REQUIRED:

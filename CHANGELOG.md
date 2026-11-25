@@ -1,5 +1,7 @@
 # In Entwicklung nach Lab 0.1.38
 
+- Der Weltatlas enthält Polygone für alle 195 Projektländer. 29 zusätzliche Länderflächen, eine Länderauswahl direkt an der Karte und ein Detailzoom machen kleine Staaten und Inseln erreichbar. Der Export der Projektübersicht enthält die Galerie, den bedienbaren Weltatlas mit Regierungsquellen, die Quellen der 20 internationalen Institutionen und die 92 Teilziele.
+
 - Nachrichtenstand vom 25. November mit 1.309 frisch abgerufenen Titeln aus 59 erfolgreichen Feeds und 15 älteren Cache-Titeln. Beim Abruf antworteten die Feeds der rumänischen Steuerbehörde und des indonesischen Kabinettssekretariats auch im zweiten Versuch nicht rechtzeitig.
 
 - Das Regierungsregister deckt 195 Projektländer mit amtlichen Quellen ab. Länderansicht und Wahlbericht verlinken einander.

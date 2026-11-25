@@ -1,6 +1,6 @@
 # PoliticsFeed · detaillierter Entwicklungsstand 2026-11-25
 
-**Gewichtete Gesamt-Umsetzungsschätzung: 65,3 %**, berechnet aus **92 Teilzielen**. Quellstand: Entwicklung nach Lab 0.1.38 mit Kammerprofilen und erweitertem Regierungsregister. Letzte Test-APK: `0.1.38-lab`.
+**Gewichtete Gesamt-Umsetzungsschätzung: 65,5 %**, berechnet aus **92 Teilzielen**. Quellstand: Entwicklung nach Lab 0.1.38 mit Kammerprofilen und Weltatlas für alle 195 Projektländer. Letzte Test-APK: `0.1.38-lab`.
 
 Gewichtete Umsetzungsschätzung der vereinbarten Gesamtvision, aus einzeln benannten Teilzielen. Keine Messung vollständiger Datenqualität oder Fehlerfreiheit. 100 % gilt nur für den ausdrücklich benannten Umfang. Unbewertete Abnahmen erhalten keine Fertigstellungsgutschrift, ohne eine schlechte visuelle Qualität zu behaupten.
 
@@ -11,7 +11,7 @@ Designabgleich: 34 von 50 Kriterien erreicht. Vorlagen für 9 von zehn Ansichten
 | Bereich | Gewicht | Umsetzungsstand |
 | --- | ---: | ---: |
 | Nachrichten und weltweite Quellen | 20 % | 64,3 % |
-| Interaktive Karten | 15 % | 77,5 % |
+| Interaktive Karten | 15 % | 79,0 % |
 | Deutschland bis zur Kommune | 12 % | 69,0 % |
 | Weltweites Wahlzentrum | 12 % | 55,2 % |
 | Parteien und Regierungsverzeichnisse | 10 % | 47,3 % |
@@ -27,7 +27,7 @@ Designabgleich: 34 von 50 Kriterien erreicht. Vorlagen für 9 von zehn Ansichten
 | Bestand | Aktueller Wert | Bedeutung |
 | --- | ---: | --- |
 | Länderwahl | 195/195 | 100,0 % des definierten Auswahlumfangs |
-| Eigene Weltkarten-Geometrie | 166/195 Länder | 177 Geofeatures insgesamt; nicht jede kleine Nation besitzt eine Form |
+| Eigene Weltkarten-Geometrie | 195/195 Länder | 206 Länder- und Gebietsgeometrien insgesamt, einschließlich zusätzlicher Gebiete außerhalb des Projektkatalogs |
 | Namensbestand | 1672 Namen in 149/195 Ländern | 76,4 % Länder mit mindestens einem Namen; keine Vollerfassung |
 | Vollständig auditierte Parteienländer | 0/195 | Rechtsstatus und Vollständigkeit separat offen |
 | Regierungs-Institutionsquellen | 195/195 Länder | 100,0 % Quellenabdeckung; keine Kabinettsvollständigkeit |
@@ -45,7 +45,7 @@ Designabgleich: 34 von 50 Kriterien erreicht. Vorlagen für 9 von zehn Ansichten
 | Wahlkampfmaterial | 56 Quellen in 2 Wahlen | Programme, Porträts und Debatten |
 | Internationale Institutionen | 20 Profile, 11 Ereignisse, 49 Pressemitteilungen | Kuratierte Auswahl mit getrennten Ereignistypen und Quellenlinks |
 | Amtlicher Wahlkalender | 11 Termine in 5 Ländern | Geprüfte Auswahl mit Quellen, automatischer Import offen |
-| Offline-UI | 583 eigene Schlüssel je DE/EN/FR/ES | Vier teilweise lokalisierte Sprachen, kein Anteil aller Sprachen der Welt |
+| Offline-UI | 585 eigene Schlüssel je DE/EN/FR/ES | Vier teilweise lokalisierte Sprachen, kein Anteil aller Sprachen der Welt |
 
 ## Alle Teilziele
 
@@ -66,12 +66,12 @@ Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und A
 | Quellenzustand, Verlauf und Einzel-Ausschlüsse | 100,0 % | Umsetzungsschätzung · 5 % | Produktiver Dauerbetrieb separat offen. | [source-analytics.js](../source-analytics.js) |
 | Parteinamenfilter und Newsroom-Übergabe | 100,0 % | Umsetzungsschätzung · 4 % | Wörtliche Namenszuordnung; keine Ereignis- oder Verantwortungsbestätigung. | [parties.js](../parties.js) |
 
-### Interaktive Karten · 77,5 %
+### Interaktive Karten · 79,0 %
 
 | Teilziel | Stand | Art / Untergewicht | Noch offen beziehungsweise Geltung | Beleg |
 | --- | ---: | --- | --- | --- |
 | Interaktion der vorhandenen Weltkarte und Länderwahl | 100,0 % | Umsetzungsschätzung · 15 % | Vorhandene Vektorkarte; keine komplette politische Geodatenbank. | [maps.js](../maps.js) |
-| Länder im 195er-Katalog mit eigener Weltkarten-Geometrie | 85,1 % | gezählte Abdeckung · 10 % | 166/195 Länder mit eigener Geometrie in der gebündelten 177-Feature-Datei; fehlende kleine Staaten/Geometrien ergänzen. | [data/geo/world-110m.geojson](../data/geo/world-110m.geojson) |
+| Länder im 195er-Katalog mit eigener Weltkarten-Geometrie | 100,0 % | gezählte Abdeckung · 10 % | 195 Länder mit Polygonen. Küsten und Grenzen sind generalisiert. Bei Inselstaaten zeigt der Detailzoom die größte einzelne Landfläche. | [data/geo/world-details.geojson](../data/geo/world-details.geojson) |
 | Alle 16 deutschen Bundesländer als Kartenebene | 100,0 % | Abnahme des benannten Umfangs · 15 % | Länderkarte implementiert und lokal geprüft. | [tests/election_ui.py](../tests/election_ui.py) |
 | Zoom, Verschieben, Touch und Tastatur | 100,0 % | Abnahme des benannten Umfangs · 15 % | Physische Samsung-Bedienung separat offen. | [tests/usability_ui.py](../tests/usability_ui.py) |
 | Amtliche Kreisgrenzen als eigene Kartenebene | 100,0 % | Abnahme der Ausgabe vom 01.01.2026 · 15 % | 401 von 401 Kreisen verknüpft. Flächenauswahl, Bundesland-Zoom, Tastatur und Ausweichbedienung vorhanden. | [tests/district_map_ui.py](../tests/district_map_ui.py) |

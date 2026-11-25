@@ -585,7 +585,9 @@
     "govRolePresident": "Staatsoberhaupt",
     "govRoleInstitution": "Öffentliche Institution",
     "govRoleRegional": "Regionalregierung",
-    "govRoleLegislature": "Parlament"
+    "govRoleLegislature": "Parlament",
+    "mapCountryFit": "Größte Landesfläche zeigen",
+    "atlasElectionResults": "Wahlergebnisse"
   },
   "en": {
     "dashboard": "Dashboard",
@@ -1170,7 +1172,9 @@
     "govRolePresident": "Head of state",
     "govRoleInstitution": "Public institution",
     "govRoleRegional": "Regional executive",
-    "govRoleLegislature": "Legislature"
+    "govRoleLegislature": "Legislature",
+    "mapCountryFit": "Zoom to largest land area",
+    "atlasElectionResults": "Election results"
   },
   "fr": {
     "dashboard": "Tableau de bord",
@@ -1755,7 +1759,9 @@
     "govRolePresident": "Chef de l’État",
     "govRoleInstitution": "Institution publique",
     "govRoleRegional": "Exécutif régional",
-    "govRoleLegislature": "Parlement"
+    "govRoleLegislature": "Parlement",
+    "mapCountryFit": "Agrandir la principale zone terrestre",
+    "atlasElectionResults": "Résultats électoraux"
   },
   "es": {
     "dashboard": "Panel",
@@ -2340,7 +2346,9 @@
     "govRolePresident": "Jefatura del Estado",
     "govRoleInstitution": "Institución pública",
     "govRoleRegional": "Gobierno regional",
-    "govRoleLegislature": "Parlamento"
+    "govRoleLegislature": "Parlamento",
+    "mapCountryFit": "Ampliar la mayor zona terrestre",
+    "atlasElectionResults": "Resultados electorales"
   }
 };
  for(const value of Object.values(strings))Object.freeze(value);

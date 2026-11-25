@@ -92,6 +92,26 @@ try:
             assert controls.locator('[aria-pressed=false]').count()==1
             assert page.evaluate('document.documentElement.scrollWidth')<=width+2
             page.screenshot(path=str(OUT/f'usability-{width}-map.png'),animations='disabled')
+            picker = page.locator('.atlas-country-select')
+            assert picker.locator('option').count() == 196
+            picker.select_option('VA')
+            vatican = svg.locator('path.selected[data-id=VA]')
+            vatican.wait_for(state='attached')
+            assert svg.locator('path.interactive').count() == 195
+            assert vatican.get_attribute('role') == 'button'
+            controls.get_by_role('button', name='Größte Landesfläche zeigen').click()
+            assert float(svg.get_attribute('viewBox').split()[2]) < 1
+            assert vatican.evaluate("""path => {
+                const box=path.getBoundingClientRect(), map=path.ownerSVGElement.getBoundingClientRect();
+                return box.width > 10 && box.height > 10 && box.left >= map.left-1 &&
+                       box.right <= map.right+1 && box.top >= map.top-1 && box.bottom <= map.bottom+1;
+            }""")
+            controls.get_by_role('button', name='Kartenausschnitt zurücksetzen').click()
+            assert svg.get_attribute('viewBox') == initial
+            page.locator('.world-country-detail').get_by_role('button', name=page.evaluate('L("parlTab")'), exact=True).click()
+            page.locator('.parliament-detail').wait_for()
+            assert page.evaluate('state.parliamentCountry') == 'VA'
+            assert page.evaluate('document.documentElement.scrollWidth') <= width+2
             assert not errors, errors
             results.append({'width':width,'cpu_throttle':4,'news_render_ms':round(elapsed,1),'pagination_preserves_nodes':True,'map_controls':True})
             print(json.dumps(results[-1]), flush=True)

@@ -30,6 +30,7 @@ with TemporaryDirectory() as directory:
     assert (output / "docs/GOVERNMENTS.md").exists()
     assert not (output / ".github").exists()
     assert not (output / "tests").exists()
+    assert not (output / "docs/repository").exists()
     assert not (output / "docs/screenshots").exists(), "Documentation screenshots must not inflate the APK"
 
 for protected in [ROOT, ROOT.parent, ROOT / "data", ROOT / "assets", ROOT / "android", ROOT / "tests"]:

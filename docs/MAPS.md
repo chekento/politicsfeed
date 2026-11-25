@@ -1,3 +1,15 @@
+# Weltatlas · Stand 25. November 2026
+
+Das Projekt verbindet 177 vorhandene Länder- und Gebietsgeometrien mit 29 zusätzlichen Polygon- oder Multipolygon-Features. Damit besitzen alle 195 Projektländer mindestens eine auswählbare Fläche. Die beiden lokalen GeoJSON-Dateien versorgen die Weltkarte, den Startausschnitt der optionalen Straßenkarte und die freiwillige Länderbestimmung. Bei überlappenden, unterschiedlich generalisierten Grenzen erhält für den Punktvergleich die höher aufgelöste Ergänzung Vorrang. Die manuelle Länderwahl bleibt verfügbar.
+
+Die Ergänzung verwendet die Länderausgabe von **Natural Earth 1:10m, Version 5.1.1**. Der Import wählt die in der Grundkarte fehlenden ISO-Länder, vereinfacht die Geometrien mit GDAL um 0,0005 Grad und speichert fünf Nachkommastellen. Die Git-Version der ergänzten Datei ist offline lesbar. Nach der Länderwahl vergrößert „Größte Landesfläche zeigen“ den Ausschnitt um das größte zusammenhängende Außenpolygon. Bei Inselgruppen können weitere Inseln außerhalb des Ausschnitts liegen. Die Schaltfläche zum Zurücksetzen zeigt wieder die Weltansicht. Grenzen sind kartografische Annäherungen.
+
+[Quelldatensatz](https://naturalearth.s3.amazonaws.com/10m_cultural/ne_10m_admin_0_countries.zip) · [Nutzungsbedingungen](https://www.naturalearthdata.com/about/terms-of-use/)
+
+```sh
+python3 scripts/import_world_details.py ne_10m_admin_0_countries.zip
+```
+
 # Deutschlandkarte der Kreise · Lab 0.1.36
 
 Unter **Karte → Hyperlokal** zeigt die App die Kreisgrenzen aller 16 Bundesländer. Die Bundesansicht umfasst 401 Kreise und kreisfreie Städte. Die Auswahl eines Bundeslandes passt den Kartenausschnitt an. Ein Klick auf eine Kreisfläche öffnet den Gebietsweg und die zugehörigen Quellen. Bei einer Gemeindeauswahl markiert die Karte ihren übergeordneten Kreis. Kreisflächen lassen sich mit Pfeiltasten durchlaufen und mit Eingabe oder Leertaste auswählen. Die Textauswahl funktioniert eigenständig.

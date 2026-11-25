@@ -202,9 +202,8 @@ function requestDeviceCountry(target=state){
   // This call ONLY follows a user's click. Coordinates remain volatile, are never saved or sent.
   navigator.geolocation.getCurrentPosition(async pos=>{
     try{
-      const r=await fetch("data/geo/world-110m.geojson");
-      if(!r.ok)throw Error("Lokale Geometrie nicht verfügbar");
-      const code=window.PoliticsLocation.countryFromCoordinates(pos.coords.latitude,pos.coords.longitude,await r.json(),ISO);
+      const world=await window.PoliticsMaps.worldData();
+      const code=window.PoliticsLocation.countryFromCoordinates(pos.coords.latitude,pos.coords.longitude,world,ISO);
       if(!code){if(status)status.textContent="Dein Land ist in dieser vereinfachten Karte nicht eindeutig bestimmbar. Bitte manuell wählen.";return}
       target.country=code;target.region="DE";target.city="";
       if(target===state){state.locationCity="";state.locationMethod="device";persist()}
@@ -1040,21 +1039,33 @@ function world(){
     button.dataset.atlasFocus=key;button.setAttribute("aria-pressed",String(state.country===key));controls.append(button);
   }
   controls.append(B(L("mapLocalFocus"),()=>changeView("germany"),"pill"));
+  const countryPicker=E("select","field atlas-country-select");
+  countryPicker.setAttribute("aria-label",L("chooseCountry"));
+  countryPicker.append(new Option(L("mapWorldFocus"),"ALL"));
+  for(const code of [...ISO].sort((a,b)=>countryName(a).localeCompare(countryName(b),uiLocale()))){
+    countryPicker.append(new Option(countryName(code),code));
+  }
+  countryPicker.value=state.country;
+  countryPicker.addEventListener("change",()=>{
+    selectCountry(countryPicker.value);
+    view.querySelector(".atlas-country-select")?.focus({preventScroll:true});
+  });
+  controls.prepend(countryPicker);
   function activateLayer(key){
     const [id,,description,codes]=definitions.find(row=>row[0]===key)||definitions[0];
     state.atlasLayer=id;
     for(const button of layers.children){const selected=button.dataset.atlasLayer===id;button.classList.toggle("selected",selected);button.setAttribute("aria-pressed",String(selected))}
-    window.PoliticsMaps.mount(wm,{mode:"world",codes:ISO,selected:state.country,onSelect:selectCountry,coverage:{counts:countCountries(codes),label:description}});
+    window.PoliticsMaps.mount(wm,{mode:"world",codes:ISO,selected:state.country,onSelect:selectCountry,t:L,nameCountry:countryName,allowCountryFit:true,coverage:{counts:countCountries(codes),label:description}});
   }
   for(const [id,label] of definitions){
     const button=B("",()=>activateLayer(id),"pill");button.dataset.atlasLayer=id;button.append(window.PoliticsDesign.icon(id),E("span","",label));layers.append(button);
   }
   atlas.append(controls,layers,wm);view.append(atlas);activateLayer(state.atlasLayer);
-  view.append(worldCountryDetail());
+  view.append(worldCountryDetail(selectCountry));
   if(state.country==="DE"&&state.region!=="DE"&&regionRegistry.nodes.some(n=>n.country===state.country&&n.feed_region===state.region))view.append(verifiedRegionPanel());
   const osmHost=E("div","osm-host");view.append(osmHost);
   const osmCountry=state.country,osmLand=state.land;
-  Promise.all([fetch("data/geo/world-110m.geojson").then(r=>r.json()),osmCountry==="DE"&&osmLand?fetch("data/geo/germany-states.geojson").then(r=>r.json()):Promise.resolve(null)])
+  Promise.all([window.PoliticsMaps.worldData(),osmCountry==="DE"&&osmLand?fetch("data/geo/germany-states.geojson").then(r=>r.json()):Promise.resolve(null)])
     .then(([world,states])=>{if(!osmHost.isConnected)return;const feature=states?.features.find(f=>f.properties.name===osmLand)||world.features.find(f=>f.properties.iso_a2===osmCountry);window.PoliticsOSM?.mount(osmHost,{locale:state.locale,bounds:window.PoliticsOSM.bounds(feature)})})
     .catch(()=>{if(osmHost.isConnected)window.PoliticsOSM?.mount(osmHost,{locale:state.locale})});
   if(state.country==="DE"){
@@ -1077,17 +1088,19 @@ function world(){
   if(!state.countryWatch.length)chips.append(info("Noch keine Länder vorgemerkt."));focused.append(chips);view.append(focused);
   const list=E("div","country-list");
   const countryCodes=ISO.filter(c=>countryName(c).toLocaleLowerCase("de").includes(state.worldSearch.toLocaleLowerCase("de"))).sort((a,b)=>countryName(a).localeCompare(countryName(b),uiLocale()));
-  for(const code of countryCodes){const box=E("div","country-option");const b=B(countryName(code),()=>{state.country=code;state.region="DE";state.land="";persist();render()},"country-button");if(state.country===code)b.classList.add("chosen");const star=B(state.countryWatch.includes(code)?"★":"☆",()=>{if(state.countryWatch.includes(code))state.countryWatch=state.countryWatch.filter(v=>v!==code);else state.countryWatch.push(code);persist();render()},"country-star");star.setAttribute("aria-label",(state.countryWatch.includes(code)?"Land aus Fokus entfernen: ":"Land zum Fokus hinzufügen: ")+countryName(code));const feedCount=enabledCountryFeeds(code).length;const coverage=E("span","country-coverage "+(feedCount?"available":"missing"),feedCount?feedCount+" aktivierte nationale RSS-Feeds":"Keine nationale RSS-Quelle");append(box,b,star,coverage);list.append(box)}
+  for(const code of countryCodes){const box=E("div","country-option");const b=B(countryName(code),()=>selectCountry(code),"country-button");if(state.country===code)b.classList.add("chosen");const star=B(state.countryWatch.includes(code)?"★":"☆",()=>{if(state.countryWatch.includes(code))state.countryWatch=state.countryWatch.filter(v=>v!==code);else state.countryWatch.push(code);persist();render()},"country-star");star.setAttribute("aria-label",(state.countryWatch.includes(code)?"Land aus Fokus entfernen: ":"Land zum Fokus hinzufügen: ")+countryName(code));const feedCount=enabledCountryFeeds(code).length;const coverage=E("span","country-coverage "+(feedCount?"available":"missing"),feedCount?feedCount+" aktivierte nationale RSS-Feeds":"Keine nationale RSS-Quelle");append(box,b,star,coverage);list.append(box)}
   p.append(list);view.append(p);
   view.append(headline("Unabhängig recherchieren","Externe Suchanfragen nur nach Klick"));
   view.append(createResearch(state.country==="ALL"?"internationale Wahlen Parteien Politik":countryName(state.country)+" Wahl Parteien Parlament"));
 }
-function worldCountryDetail(){
+function worldCountryDetail(selectCountry){
   const panel=E("section","panel world-country-detail");
   if(state.country==="ALL"){panel.append(headline("Land auf der Karte auswählen"),info("Ein Klick zeigt erfasste Quellen, Parteien, Regierungsquellen und passende Nachrichten. Der weltweite Einstieg bleibt ohne voreingestellten Wohnort."));return panel;}
   const code=state.country,feeds=enabledCountryFeeds(code),gov=governmentRegistry.entities.filter(g=>g.country_iso2===code),parties=partyRegistry.parties.filter(p=>p.country===code),items=visibleNews().filter(a=>a.country===code);
   panel.append(headline(flag(code)+" "+countryName(code),"Ausgewähltes Rechercheland"));const stats=E("div","stats");stats.append(stat("Nationale Feeds",feeds.length,"Aktiviert im Katalog"),stat("Regierungsquellen",gov.length,"Belegte Institutionen"),stat("Parteiennamen",parties.length,"Erfasste Namenskandidaten"));panel.append(stats);
-  const tools=E("div","hero-actions");tools.append(B(L("news"),()=>changeView("news"),"btn outline"),B("Regierungsquellen",()=>{state.governmentCountry=code;state.governmentSearch="";changeView("governments")},"btn outline"),B(L("parties"),()=>{state.partyCountry=code;state.partySearch="";changeView("parties")},"btn outline"),B("Wahlergebnisse",()=>{state.electionTab="results";Object.assign(electionSelection,{country:code,state:"DE",constituency:"",search:""});changeView("elections")},"btn outline"),B("Weltweiten Fokus wiederherstellen",()=>{state.country="ALL";state.region="DE";state.land="";persist();render()},"btn outline"));panel.append(tools);
+  const tools=E("div","hero-actions");tools.append(B(L("news"),()=>changeView("news"),"btn outline"),B("Regierungsquellen",()=>{state.governmentCountry=code;state.governmentSearch="";changeView("governments")},"btn outline"),B(L("parties"),()=>{state.partyCountry=code;state.partySearch="";changeView("parties")},"btn outline"),B(L("parlTab"),()=>{state.electionTab="parliaments";state.parliamentCountry=code;changeView("elections")},"btn outline"),B("Weltweiten Fokus wiederherstellen",()=>selectCountry("ALL"),"btn outline"));if(code==="DE"||internationalElections.has(code))tools.append(B(L("atlasElectionResults"),()=>{
+    state.electionTab="results";Object.assign(electionSelection,{country:code,state:"DE",constituency:"",search:""});changeView("elections");
+  },"btn outline"));panel.append(tools);
   if(items.length){panel.append(headline("Meldungen aus nationalen Quellen",items.length+" Titel für den aktuellen Filter"));for(const a of items.slice(0,3))panel.append(articleItem(a));}else panel.append(info("Keine passenden Titel aus nationalen Quellen vorhanden. Das bedeutet nicht, dass in diesem Land keine politischen Nachrichten existieren."));return panel;
 }
 function installRegions(model){

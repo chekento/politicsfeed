@@ -28,15 +28,15 @@
     "germany_districts": 401,
     "germany_municipalities": 10747,
     "germany_directory_edition": "2026-01-31",
-    "ui_keys": 583,
+    "ui_keys": 585,
     "ui_languages": [
       "de",
       "en",
       "fr",
       "es"
     ],
-    "world_geo_features": 177,
-    "world_countries_with_geometry": 166,
+    "world_geo_features": 206,
+    "world_countries_with_geometry": 195,
     "wikipedia_links": 27,
     "wikipedia_party_ids": 23,
     "election_calendar_dates": 11,
@@ -162,10 +162,10 @@
         {
           "task": "Länder im 195er-Katalog mit eigener Weltkarten-Geometrie",
           "weight": 10,
-          "percent": 85.12820512820512,
+          "percent": 100,
           "basis": "gezählte Abdeckung",
-          "next": "166/195 Länder mit eigener Geometrie in der gebündelten 177-Feature-Datei; fehlende kleine Staaten/Geometrien ergänzen.",
-          "evidence": "data/geo/world-110m.geojson"
+          "next": "195 Länder mit Polygonen. Küsten und Grenzen sind generalisiert. Bei Inselstaaten zeigt der Detailzoom die größte einzelne Landfläche.",
+          "evidence": "data/geo/world-details.geojson"
         },
         {
           "task": "Alle 16 deutschen Bundesländer als Kartenebene",
@@ -864,5 +864,5 @@
       ]
     }
   ],
-  "source_stage": "Entwicklung nach Lab 0.1.38 mit Kammerprofilen und erweitertem Regierungsregister"
+  "source_stage": "Entwicklung nach Lab 0.1.38 mit Kammerprofilen und Weltatlas für alle 195 Projektländer"
 }

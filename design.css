@@ -369,3 +369,6 @@ input::placeholder,textarea::placeholder{color:#aac5d3;opacity:1}
 .legislature-links { display: flex; flex-wrap: wrap; align-items: center; gap: 0 .85rem }
 .legislature-links a { display: inline-flex; align-items: center; min-height: 44px }
 .legislature-profile h4 { scroll-margin-block-start: 1rem }
+
+.atlas-country-select { flex: 0 1 auto; width: auto; max-width: 100%; min-height: 44px }
+.atlas-workspace .geo-region.selected { filter: none }
