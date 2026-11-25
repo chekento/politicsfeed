@@ -146,6 +146,58 @@
       "status": "discovery",
       "enabled": false,
       "rights_status": "review_required"
+    },
+    {
+      "id": "prep-20261125-13",
+      "country": "PL",
+      "name": "Office of Competition and Consumer Protection",
+      "scope": "consumer_policy_news",
+      "transport": "rss",
+      "documentation": "https://uokik.gov.pl/public/rss",
+      "next_step": "Verify exact endpoint, parser, scope and reuse rights; no automatic activation.",
+      "status": "discovery",
+      "enabled": false,
+      "rights_status": "review_required",
+      "documentation_checked_on": "2026-11-25"
+    },
+    {
+      "id": "prep-20261125-14",
+      "country": "PL",
+      "name": "Statistics Poland",
+      "scope": "official_statistics",
+      "transport": "rss",
+      "documentation": "https://stat.gov.pl/rss/",
+      "next_step": "Verify exact endpoint, parser, scope and reuse rights; no automatic activation.",
+      "status": "discovery",
+      "enabled": false,
+      "rights_status": "review_required",
+      "documentation_checked_on": "2026-11-25"
+    },
+    {
+      "id": "prep-20261125-15",
+      "country": "PT",
+      "name": "Government of Portugal",
+      "scope": "government_news",
+      "transport": "html_discovery",
+      "documentation": "https://portugal.gov.pt/pt/gc25/comunicacao/noticias",
+      "next_step": "Verify exact endpoint, parser, scope and reuse rights; no automatic activation.",
+      "status": "discovery",
+      "enabled": false,
+      "rights_status": "review_required",
+      "documentation_checked_on": "2026-11-25"
+    },
+    {
+      "id": "prep-20261125-16",
+      "country": "PT",
+      "name": "Azores regional government",
+      "scope": "regional_government_agenda",
+      "transport": "rss",
+      "documentation": "https://portal.azores.gov.pt/web/comunicacao/rss",
+      "next_step": "Verify exact endpoint, parser, scope and reuse rights; no automatic activation.",
+      "status": "discovery",
+      "enabled": false,
+      "rights_status": "review_required",
+      "documentation_checked_on": "2026-11-25"
     }
   ]
 }
