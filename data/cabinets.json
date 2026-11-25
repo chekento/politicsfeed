@@ -110,6 +110,177 @@
       ]
     },
     {
+      "country": "AU",
+      "name": "Albanese Cabinet",
+      "source_url": "https://www.pmc.gov.au/resources/ministerial-offices-departments-state-and-guide-responsibilities-6-november-2026",
+      "source_checked_on": "2026-11-25",
+      "source_document_date": "2026-11-06",
+      "scope": "national_cabinet_members_listed",
+      "members": [
+        {
+          "office_id": "au-prime-minister",
+          "person": "Anthony Albanese",
+          "portfolio": "Premierminister",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "au-defence",
+          "person": "Richard Marles",
+          "portfolio": "Verteidigung; Vizepremier",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "au-foreign",
+          "person": "Penny Wong",
+          "portfolio": "Auswärtiges",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "au-treasury",
+          "person": "Jim Chalmers",
+          "portfolio": "Schatzamt",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "au-finance",
+          "person": "Katy Gallagher",
+          "portfolio": "Finanzen, Frauen, öffentlicher Dienst, Verwaltungsdienste",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "au-trade",
+          "person": "Don Farrell",
+          "portfolio": "Handel, Tourismus und besondere Staatsaufgaben",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "au-home",
+          "person": "Tony Burke",
+          "portfolio": "Inneres, Einwanderung, Cybersicherheit und Kunst",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "au-health",
+          "person": "Mark Butler",
+          "portfolio": "Gesundheit, Alter und Teilhabe von Menschen mit Behinderungen",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "au-energy",
+          "person": "Chris Bowen",
+          "portfolio": "Klima und Energie",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "au-infrastructure",
+          "person": "Catherine King",
+          "portfolio": "Infrastruktur, Verkehr, Regionalentwicklung und Kommunen",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "au-employment",
+          "person": "Amanda Rishworth",
+          "portfolio": "Beschäftigung und Arbeitsbeziehungen",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "au-education",
+          "person": "Jason Clare",
+          "portfolio": "Bildung",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "au-justice",
+          "person": "Michelle Rowland",
+          "portfolio": "Generalstaatsanwältin",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "au-social",
+          "person": "Tanya Plibersek",
+          "portfolio": "Soziale Dienste",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "au-agriculture",
+          "person": "Julie Collins",
+          "portfolio": "Landwirtschaft, Fischerei und Forstwirtschaft",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "au-housing",
+          "person": "Clare O’Neil",
+          "portfolio": "Wohnen, Wohnungslosigkeit und Städte",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "au-resources",
+          "person": "Madeleine King",
+          "portfolio": "Rohstoffe und Nordaustralien",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "au-environment",
+          "person": "Murray Watt",
+          "portfolio": "Umwelt und Wasser",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "au-indigenous",
+          "person": "Malarndirri McCarthy",
+          "portfolio": "Angelegenheiten der indigenen Bevölkerung",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "au-communications",
+          "person": "Anika Wells",
+          "portfolio": "Kommunikation und Sport",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "au-defence-industry",
+          "person": "Pat Conroy",
+          "portfolio": "Verteidigungsindustrie und pazifische Inselstaaten",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "au-development",
+          "person": "Anne Aly",
+          "portfolio": "Internationale Entwicklung, Kleinunternehmen und Multikulturalität",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "au-industry",
+          "person": "Tim Ayres",
+          "portfolio": "Industrie, Innovation und Wissenschaft",
+          "valid_from": null,
+          "valid_to": null
+        }
+      ]
+    },
+    {
       "country": "CH",
       "name": "Schweizer Bundesrat",
       "source_url": "https://www.admin.ch/de/bundesrat-mitglieder",
