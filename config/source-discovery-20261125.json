@@ -1,0 +1,151 @@
+{
+  "schema": 1,
+  "reviewed_on": "2026-11-25",
+  "policy": "Research queue only. No automatic activation, no coverage credit, no assumption of endpoint reachability or redistribution rights. Never treat an institution's remit as comprehensive national coverage.",
+  "candidates": [
+    {
+      "id": "prep-20261125-1",
+      "country": "AT",
+      "name": "Austrian Parliament",
+      "scope": "parliament_news",
+      "transport": "rss_or_open_data",
+      "documentation": "https://www.parlament.gv.at/recherchieren/open-data/daten-und-lizenz/parlamentskorrespondenz",
+      "next_step": "Discover documented query/export; preserve original attribution.",
+      "status": "discovery",
+      "enabled": false,
+      "rights_status": "review_required"
+    },
+    {
+      "id": "prep-20261125-2",
+      "country": "CH",
+      "name": "Swiss federal administration",
+      "scope": "government_news",
+      "transport": "rss_or_rest",
+      "documentation": "https://www.admin.ch/de/nsb-schnittstellen",
+      "next_step": "Use documented production API or feed parameters; verify actual output.",
+      "status": "discovery",
+      "enabled": false,
+      "rights_status": "review_required"
+    },
+    {
+      "id": "prep-20261125-3",
+      "country": "NL",
+      "name": "Government of the Netherlands",
+      "scope": "government_news",
+      "transport": "rss",
+      "documentation": "https://www.government.nl/service/rss",
+      "next_step": "Discover exact subscription URL from official page.",
+      "status": "discovery",
+      "enabled": false,
+      "rights_status": "review_required"
+    },
+    {
+      "id": "prep-20261125-4",
+      "country": "PL",
+      "name": "National Security Bureau",
+      "scope": "security_news",
+      "transport": "rss",
+      "documentation": "https://en.bbn.gov.pl/en/rss",
+      "next_step": "Limited security remit; do not count as comprehensive national news.",
+      "status": "discovery",
+      "enabled": false,
+      "rights_status": "review_required"
+    },
+    {
+      "id": "prep-20261125-5",
+      "country": "JP",
+      "name": "Ministry of Foreign Affairs",
+      "scope": "travel_advisories",
+      "transport": "rss",
+      "documentation": "https://www.anzen.mofa.go.jp/c_info/oshirase_rss.html",
+      "next_step": "Travel advisories only; recheck endpoint and publication dates.",
+      "status": "discovery",
+      "enabled": false,
+      "rights_status": "review_required"
+    },
+    {
+      "id": "prep-20261125-6",
+      "country": "AU",
+      "name": "Prime Minister of Australia",
+      "scope": "government_news",
+      "transport": "html_discovery",
+      "documentation": "https://www.pm.gov.au/media",
+      "next_step": "Find supported feed or API; no automated HTML extraction without review.",
+      "status": "discovery",
+      "enabled": false,
+      "rights_status": "review_required"
+    },
+    {
+      "id": "prep-20261125-7",
+      "country": "SG",
+      "name": "National Environment Agency",
+      "scope": "environment_news",
+      "transport": "rss",
+      "documentation": "https://www.nea.gov.sg/rss/rss-feeds",
+      "next_step": "Agency-specific coverage; verify feed and terms.",
+      "status": "discovery",
+      "enabled": false,
+      "rights_status": "review_required"
+    },
+    {
+      "id": "prep-20261125-8",
+      "country": "IN",
+      "name": "Ministry of External Affairs",
+      "scope": "foreign_affairs",
+      "transport": "rss_discovery",
+      "documentation": "https://www.mea.gov.in/help-mea.htm",
+      "next_step": "Verify that a current feed is actually provided; help page alone is insufficient.",
+      "status": "discovery",
+      "enabled": false,
+      "rights_status": "review_required"
+    },
+    {
+      "id": "prep-20261125-9",
+      "country": "GLOBAL",
+      "name": "IPU Parline",
+      "scope": "parliaments_elections",
+      "transport": "api",
+      "documentation": "https://data.ipu.org/data-tools/api/",
+      "next_step": "Extend existing Parline import; verify API access and reuse terms.",
+      "status": "discovery",
+      "enabled": false,
+      "rights_status": "review_required"
+    },
+    {
+      "id": "prep-20261125-10",
+      "country": "GLOBAL",
+      "name": "IFES ElectionGuide",
+      "scope": "election_calendar_discovery",
+      "transport": "api",
+      "documentation": "https://www.electionguide.org/p/access/",
+      "next_step": "Use only after access and reuse review; confirm proposed dates against election authority.",
+      "status": "discovery",
+      "enabled": false,
+      "rights_status": "review_required"
+    },
+    {
+      "id": "prep-20261125-11",
+      "country": "DE",
+      "name": "OParl",
+      "scope": "municipal_councils",
+      "transport": "api_directory",
+      "documentation": "https://github.com/OParl/resources/blob/main/endpoints.yml",
+      "next_step": "Validate publisher endpoints, map municipality AGS; no assumed national completeness.",
+      "status": "discovery",
+      "enabled": false,
+      "rights_status": "review_required"
+    },
+    {
+      "id": "prep-20261125-12",
+      "country": "GLOBAL",
+      "name": "Wikidata",
+      "scope": "entity_link_discovery",
+      "transport": "sparql",
+      "documentation": "https://www.wikidata.org/wiki/Wikidata:SPARQL_query_service",
+      "next_step": "Discovery only; validate official party identifiers and logo licenses independently.",
+      "status": "discovery",
+      "enabled": false,
+      "rights_status": "review_required"
+    }
+  ]
+}
