@@ -1,0 +1,115 @@
+"""Server-only PoliticsFeed feedback collection; not deployed by this module.
+Mount application behind HTTPS, request limits, abuse protection and privacy review.
+No client GitHub token; no user account, IP, cookies or app profile in issue body.
+"""
+import json
+import os
+import threading
+import time
+import urllib.request
+from urllib.error import HTTPError
+from datetime import datetime, timezone
+
+CHOICES = frozenset(("design","navigation","news","atlas","elections","parties","governments","local","speed","privacy"))
+REPO = "chekento/politicsfeed"
+TITLE = "PoliticsFeed feedback v1"
+PREFIX = "PF_FEEDBACK_V1\n"
+MAX_BODY = 10000
+LOCK = threading.Lock()
+ATTEMPTS = []
+
+def validate(data):
+    if not isinstance(data, dict) or set(data) != {"schema","rating_tenths","liked","feedback"}:
+        raise ValueError("invalid fields")
+    if type(data["schema"]) is not int or data["schema"] != 1:
+        raise ValueError("schema")
+    score = data["rating_tenths"]
+    if type(score) is not int or not 1 <= score <= 50:
+        raise ValueError("rating")
+    liked = data["liked"]
+    if not isinstance(liked,list) or len(liked)>len(CHOICES) or any(not isinstance(x,str) or x not in CHOICES for x in liked) or len(set(liked))!=len(liked):
+        raise ValueError("choices")
+    feedback=data["feedback"]
+    if not isinstance(feedback,str) or len(feedback)>1500:
+        raise ValueError("feedback")
+    return {"schema":1,"rating_tenths":score,"liked":sorted(liked),"feedback":feedback.strip()}
+
+def issue_body(data):
+    # Plain JSON in a code fence. Escape markdown delimiter and HTML characters.
+    # Escaping @ additionally avoids notifying people mentioned by visitors.
+    encoded=json.dumps(validate(data),ensure_ascii=True).replace(chr(96),"\\u0060").replace("@","\\u0040").replace("<","\\u003c").replace(">","\\u003e")
+    return PREFIX+"\x60\x60\x60json\n"+encoded+"\n\x60\x60\x60"
+
+def parse_issue_body(body):
+    start=PREFIX+"\x60\x60\x60json\n"
+    end="\n\x60\x60\x60"
+    if not isinstance(body,str) or not body.startswith(start) or not body.endswith(end) or len(body)>MAX_BODY*2:
+        raise ValueError("invalid issue body")
+    return validate(json.loads(body[len(start):-len(end)]))
+
+class NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self,*args,**kwargs):
+        return None
+
+def github_request(path,token,method="GET",payload=None):
+    if not path.startswith("/repos/"+REPO+"/"):
+        raise ValueError("unexpected API path")
+    body=None if payload is None else json.dumps(payload).encode("utf-8")
+    request=urllib.request.Request("https://api.github.com"+path,data=body,method=method,headers={
+        "Authorization":"Bearer "+token,"Accept":"application/vnd.github+json",
+        "Content-Type":"application/json","User-Agent":"PoliticsFeed-Feedback"
+    })
+    with urllib.request.build_opener(NoRedirect()).open(request,timeout=10) as response:
+        if method=="POST" and response.status!=201:
+            raise RuntimeError("issue creation not confirmed")
+        return json.loads(response.read(4_000_001))
+
+def collect(data,token):
+    # Refuse if the collection repository is no longer private.
+    # Verify privacy via an operator deployment check AND the API before each write.
+    request=urllib.request.Request("https://api.github.com/repos/"+REPO,headers={
+        "Authorization":"Bearer "+token,"Accept":"application/vnd.github+json","User-Agent":"PoliticsFeed-Feedback"})
+    with urllib.request.build_opener(NoRedirect()).open(request,timeout=6) as response:
+        repo=json.loads(response.read(100000))
+    if repo.get("private") is not True or repo.get("full_name","").lower()!=REPO:
+        raise RuntimeError("private repository required")
+    result=github_request("/repos/"+REPO+"/issues",token,"POST",{"title":TITLE,"body":issue_body(data)})
+    if type(result.get("number")) is not int:
+        raise RuntimeError("issue not confirmed")
+
+def take_slot():
+    now=time.monotonic()
+    with LOCK:
+        ATTEMPTS[:]=[x for x in ATTEMPTS if now-x<60]
+        if len(ATTEMPTS)>=12:return False
+        ATTEMPTS.append(now)
+        return True
+
+def application(environ,start_response):
+    def reply(status,accepted=False):
+        body=json.dumps({"accepted":accepted}).encode()
+        start_response(status,[("Content-Type","application/json"),("Cache-Control","no-store"),("X-Content-Type-Options","nosniff"),("Content-Length",str(len(body)))])
+        return [body]
+    if environ.get("PATH_INFO")!="/api/feedback" or environ.get("REQUEST_METHOD")!="POST":
+        return reply("404 Not Found")
+    origin=os.environ.get("PF_FEEDBACK_ORIGIN","")
+    token=os.environ.get("PF_FEEDBACK_GITHUB_TOKEN","")
+    if os.environ.get("PF_FEEDBACK_ENABLED")!="1" or not token or not origin.startswith("https://"):
+        return reply("503 Service Unavailable")
+    if environ.get("HTTP_ORIGIN")!=origin or environ.get("CONTENT_TYPE","").split(";")[0].strip()!="application/json":
+        return reply("403 Forbidden")
+    try:
+        size=int(environ.get("CONTENT_LENGTH",""))
+        if not 1<=size<=MAX_BODY:raise ValueError("size")
+        raw=environ["wsgi.input"].read(size)
+        if len(raw)!=size:raise ValueError("short body")
+        data=validate(json.loads(raw))
+    except (ValueError,TypeError,UnicodeError,KeyError):
+        return reply("400 Bad Request")
+    if not take_slot():return reply("429 Too Many Requests")
+    try:
+        collect(data,token)
+    except Exception:
+        # Do not log or return personal text or credentials. Outcome could be uncertain.
+        return reply("502 Bad Gateway")
+    return reply("201 Created",True)
