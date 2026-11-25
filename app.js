@@ -863,6 +863,11 @@ function cabinetPanel(code){
   for(const s of selected){
     const d=E("details","cabinet-country"),heading=E("summary","",flag(s.country)+" "+countryName(s.country)+" · "+s.members.length+" Amtszuordnungen");d.open=code!=="ALL";d.append(heading,E("h3","",s.name),info("Geprüft am "+s.source_checked_on),A("Amtliche Kabinettsübersicht öffnen ↗",s.source_url,"btn outline"));
     if(s.source_document_date)d.append(info("Dokumentstand: "+s.source_document_date));
+    const statusLabels={regular:"Reguläre Regierung",caretaker:"Geschäftsführende Regierung",interim:"Übergangsregierung",unknown:"Regierungsstatus nicht gesondert geprüft"};
+    const status=s.government_status||"unknown";
+    d.append(E("p",status==="caretaker"||status==="interim"?"warning":"note",statusLabels[status]+(s.status_since?" · seit "+s.status_since:"")));
+    if(s.status_source_url)d.append(A("Amtlichen Statusbeleg öffnen ↗",s.status_source_url,"btn outline"),info("Status geprüft am "+s.status_checked_on));
+    if(s.status_checked_on&&window.PoliticsGovernments.cabinetFreshness(s.status_checked_on).state!=="recently_checked")d.append(info("Regierungsstatus erneut prüfen."));
     const freshness=window.PoliticsGovernments.cabinetFreshness(s.source_checked_on);
     if(freshness.state==="review_due")d.append(E("p","warning","Erneute Quellenprüfung erforderlich. Die angezeigte Besetzung kann sich inzwischen geändert haben."));
     else if(freshness.state==="unknown")d.append(E("p","warning","Aktualität des Prüfdatums nicht bestimmbar."));
