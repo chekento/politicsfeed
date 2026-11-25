@@ -89,6 +89,8 @@
       const ids=new Set();
       for(const m of s.members){
         if(!m||!text(m.office_id,90)||!m.office_id.startsWith(s.country.toLowerCase()+"-")||!/^[a-z0-9-]+$/.test(m.office_id)||ids.has(m.office_id)||!text(m.person,180)||!text(m.portfolio,220)||m.valid_from!==null||m.valid_to!==null)throw Error("cabinet member");
+        if(m.appointment!=null&&(!date(m.appointment.on)||m.appointment.on>s.source_checked_on||!safeUrl(m.appointment.source_url)))throw Error("appointment evidence");
+        if(m.party_evidence!=null&&(!text(m.party_evidence.label,100)||!safeUrl(m.party_evidence.source_url)||!date(m.party_evidence.checked_on)||m.party_evidence.checked_on>s.source_checked_on||m.party_evidence.kind!=="public_official_biography"))throw Error("party evidence");
         ids.add(m.office_id);
       }
     }
@@ -125,7 +127,14 @@ function compareCabinets(previous,next){
  for(const s of old.values())result.push({country:s.country,kind:"coverage_missing",previous_checked_on:s.source_checked_on});
  return {schema:1,status:"review_only_not_verified_events",rows:result.sort((a,b)=>a.country.localeCompare(b.country))};
 }
-  const api=Object.freeze({valid,load,coverage,search,validEvent,loadEvents,timeline,loadCabinets,cabinetFreshness,compareCabinets});
+function resolveCabinetParty(member,country,parties){
+ const e=member.party_evidence;
+ if(!e||!Array.isArray(parties))return null;
+ const norm=s=>String(s||"").normalize("NFKC").trim().toLowerCase().replace(/\s+/gu," ");
+ const hits=parties.filter(p=>p.country===country&&p.entity_kind!=="electoral_label"&&[p.official_name,p.short_name].some(n=>norm(n)===norm(e.label)));
+ return hits.length===1?hits[0]:null;
+}
+  const api=Object.freeze({valid,load,coverage,search,validEvent,loadEvents,timeline,loadCabinets,cabinetFreshness,compareCabinets,resolveCabinetParty});
   if(typeof window!=="undefined")window.PoliticsGovernments=api;
   if(typeof module!=="undefined"&&module.exports)module.exports=api;
 })();
