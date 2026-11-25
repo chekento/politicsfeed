@@ -60,3 +60,18 @@ python3 -m unittest discover -s tests -p test_feed_candidates.py
 ```
 
 Standardmäßig offline; Netzprüfung nur nach expliziter ID-Auswahl, maximal zwölf Kandidaten je Lauf. Verwendet den bestehenden begrenzten RSS-Parser, überprüft HTTPS-Hostzuordnung, berichtet Status, Anzahl datierter Metadaten und jüngstes Veröffentlichungsdatum, speichert keine Titel und verändert keinen Produktivbestand. Rechteprüfung bleibt obligatorisch. Neue Unit-Tests hinterlegt, nicht ausgeführt. Kein neuer APK-Build, keine Produktionsaktivierung, keine Änderung der 65,5-%-Bewertung ohne erneute Abnahme.
+
+## Erweiterung: historischer Parteiimport in das eigentliche Katalogformat
+
+122 Namenskandidaten in zehn Ländern liegen jetzt zusätzlich in `data/staging/historical-party-delta-20261125.json` im bestehenden Parteidatensatzformat vor: eindeutige stabile IDs, Originalbezeichnungen, Wahl- und Abrufdatum, Quellenbeleg, Lizenzhinweis, Such-Tags; kein bestätigter Rechtsstatus und keine unbelegten Social-Konten. 106 IPU-Einträge mit CC BY-NC-SA-Hinweis und 16 sambische Einträge mit offener Rechteprüfung.
+
+```sh
+node scripts/build_historical_party_delta.cjs > /tmp/historical-party-delta.json
+node scripts/create_historical_review_manifest.cjs noncommercial > /tmp/party-review.json
+# Tatsächliche Quellen- und Rechteprüfung durch zuständigen Reviewer; keine Blankofreigabe.
+node scripts/preview_reviewed_party_merge.cjs /tmp/party-review.json YYYY-MM-DD noncommercial > /tmp/party-merge-preview.json
+```
+
+Freigabedatei an SHA-256 der exakten Staging-Datei gebunden, einzeln geprüfte Quell- und Rechtebelege obligatorisch. Kommerzielle IPU-Nutzung erfordert separate Erlaubnis. Dubletten anhand ID und normalisiertem Namen/Alias im selben Land werden abgelehnt. Die Vorschau schreibt ausschließlich stdout, aktualisiert weder den produktiven Katalog noch seine Statistik. Nach tatsächlicher Freigabe die Vorschau im isolierten Arbeitszweig übernehmen, mit scripts/party_catalog.py validate und report alle abhängigen Dateien regenerieren, Live-Catalog-Validator und Browser-/Android-Tests ausführen. Kein aktueller Parteirechtsstatus wird aus historischen Wahldaten abgeleitet.
+
+22 Assertions der Konvertierungs- und Freigabefunktionen in isolierter JS-Ausführung bestanden (einschließlich synthetischer Freigabe, nicht real). Kein tatsächlicher Freigabedatensatz, kein produktiver Import, kein vollständiger Node-/CI-Lauf. Potenzieller Bestand 1794 Kandidaten in 159 Ländern, aktiver Bestand unverändert 1672 in 149. Keine neue Gesamtbewertung.
