@@ -125,12 +125,12 @@ function confirmPreferenceImport(p){
  const feedback=E("p","note profile-import-status");feedback.setAttribute("role","status");
  const accept=B("Datei übernehmen",async()=>{accept.disabled=true;feedback.textContent="";try{if(await applyProfile(p,{isCurrent:()=>dialog.open}))dialog.close();else if(dialog.open)feedback.textContent=L("languageUnavailable")}catch{if(dialog.open)feedback.textContent=L("importFailed")}finally{accept.disabled=false}},"btn primary");
  actions.append(B("Abbrechen",()=>dialog.close(),"btn outline"),accept);
- dialog.append(title,info("Ersetzt Themen, Filter, Merklisten und persönliche Quellen durch die Datei. "+p.userSources.length+" Quellen · "+p.youtubeShortcuts.length+" YouTube-Shortcuts · Fokus: "+(p.country==="ALL"?L("worldwide"):countryName(p.country))+"."),info("Lokale Speicher-Einwilligung wird nicht aus der Datei übernommen. "+(state.persist?"Deine bestehende Einwilligung gilt auf diesem Gerät weiter.":"Die Auswahl bleibt nur für diese Sitzung.")),actions);
+ dialog.append(title,info("Ersetzt Themen, Filter, Merklisten und persönliche Quellen durch die Datei. "+p.userSources.length+" Quellen · "+p.youtubeShortcuts.length+" YouTube-Shortcuts · Fokus: "+(p.country==="ALL"?L("worldwide"):countryName(p.country))+"."),info("Lokale Speicher-Einwilligung wird nicht aus der Datei übernommen. "+(state.persist?"Ihre bestehende Einwilligung gilt auf diesem Gerät weiter.":"Die Auswahl bleibt nur für diese Sitzung.")),actions);
  dialog.append(feedback);
  dialog.addEventListener("close",()=>{dialog.remove();if(opener?.isConnected)opener.focus({preventScroll:true});else focusViewHeading()},{once:true});document.body.append(dialog);dialog.showModal();actions.firstChild.focus();
 }
 function profileTransfer(){
- const panel=E("section","panel profile-transfer");panel.append(headline("Import / Export"),info("Einstellungen, Filter, persönliche Quellen und Shortcuts lokal als JSON sichern oder übernehmen. Die Datei enthält deine gewählten Interessen; teile sie bewusst."));
+ const panel=E("section","panel profile-transfer");panel.append(headline("Import / Export"),info("Einstellungen, Filter, persönliche Quellen und Shortcuts lokal als JSON sichern oder übernehmen. Die Datei enthält Ihre gewählten Interessen; teilen Sie sie bewusst."));
  const tools=E("div","profile-transfer-actions"),feedback=E("p","note profile-feedback");feedback.setAttribute("role","status");
  const input=E("input","profile-file");input.type="file";input.accept="application/json,.json";input.setAttribute("aria-label","Einstellungsdatei auswählen");
  input.addEventListener("change",async()=>{const file=input.files?.[0];if(!file)return;feedback.textContent="";try{if(file.size>window.PoliticsProfiles.MAX_BYTES)throw Error("Die Datei darf höchstens 64 KB groß sein.");const profile=window.PoliticsProfiles.decode(await file.text(),profileContext());confirmPreferenceImport(profile)}catch(err){feedback.textContent=err.message}finally{input.value=""}});
@@ -204,7 +204,7 @@ function requestDeviceCountry(target=state){
     try{
       const world=await window.PoliticsMaps.worldData();
       const code=window.PoliticsLocation.countryFromCoordinates(pos.coords.latitude,pos.coords.longitude,world,ISO);
-      if(!code){if(status)status.textContent="Dein Land ist in dieser vereinfachten Karte nicht eindeutig bestimmbar. Bitte manuell wählen.";return}
+      if(!code){if(status)status.textContent="Ihr Land ist in dieser vereinfachten Karte nicht eindeutig bestimmbar. Bitte manuell wählen.";return}
       target.country=code;target.region="DE";target.city="";
       if(target===state){state.locationCity="";state.locationMethod="device";persist()}
       else target.locationMethod="device";
@@ -212,14 +212,14 @@ function requestDeviceCountry(target=state){
     }catch(err){if(status)status.textContent="Lokale Länderzuordnung fehlgeschlagen. Bitte Land manuell auswählen."}
   },error=>{
     if(status)status.textContent=(error.code===1?"Standortzugriff abgelehnt":"Standort nicht verfügbar")+
-      ". Die App bleibt weltweit nutzbar; wähle dein Land manuell.";
+      ". Die App bleibt weltweit nutzbar; wählen Sie Ihr Land manuell.";
   },{enableHighAccuracy:false,timeout:12000,maximumAge:300000});
 }
 function locationPanel(){
   const panel=E("section","location-card");
   append(panel,E("span","eyebrow","STANDORT · FREIWILLIG · LOKAL"),
-    E("h2","","Deine Region bestimmen"),
-    info("Kein vorausgewählter Wohnort. Du kannst weltweit starten, ein Land und eine Stadt manuell eingeben oder einmalig nach Freigabe dein Land auf diesem Gerät erkennen lassen. Der Standort wird nicht an einen Geocoding-Dienst übertragen."));
+    E("h2","","Ihre Region bestimmen"),
+    info("Kein vorausgewählter Wohnort. Sie können weltweit starten, ein Land und eine Stadt manuell eingeben oder einmalig nach Freigabe Ihr Land auf diesem Gerät erkennen lassen. Der Standort wird nicht an einen Geocoding-Dienst übertragen."));
   const form=E("form","location-form");
   const select=E("select","field");
   select.setAttribute("aria-label","Standort-Land manuell auswählen");
@@ -377,8 +377,8 @@ function priorityControls(){
   panel.hidden=!state.priorityOpen;
   panel.setAttribute("aria-label","Prioritätensortierung konfigurieren");
   const desc=E("p","priority-explanation",
-    "Neueste: Veröffentlichungszeit. Allgemein: Aktualität, Themenvielfalt über verschiedene Publisher und amtlicher Quellentyp. Meine Priorität: ausschließlich deine ausdrücklich gewählten Themen, Begriffe und Länder plus einstellbare Gewichte. Keine KI-Meinungsanalyse, keine politische Vorhersage und kein Wahrheitsranking.");
-  append(panel,E("h3","","Was soll in deinem Newsfeed oben stehen?"),desc);
+    "Neueste: Veröffentlichungszeit. Allgemein: Aktualität, Themenvielfalt über verschiedene Publisher und amtlicher Quellentyp. Meine Priorität: ausschließlich Ihre ausdrücklich gewählten Themen, Begriffe und Länder plus einstellbare Gewichte. Keine KI-Meinungsanalyse, keine politische Vorhersage und kein Wahrheitsranking.");
+  append(panel,E("h3","","Was soll in Ihrem Newsfeed oben stehen?"),desc);
   const draft={
     topics:[...state.priorityTopics],
     keywords:[...state.priorityKeywords],
@@ -759,7 +759,7 @@ function dashboard(){
   if(electionRegistry.valid&&(state.country==="ALL"||state.country==="DE"))view.append(electionPreview());
   const quick=E("div","quick-filters");quick.append(E("strong","","Schnellfilter"));for(const [code,label] of [["ALL","Alle"],["DE","🇩🇪 Deutschland"],["FR","🇫🇷 Frankreich"],["US","🇺🇸 USA"]])quick.append(B(label,()=>{if(state.country!==code){state.region="DE";state.land="";state.locationCity=""}state.country=code;persist();render()},"pill"+(state.country===code?" selected":"")));view.append(quick);
   const configuration=E("details","dashboard-configuration");configuration.open=Boolean(state.dashboardConfigureOpen);configuration.addEventListener("toggle",()=>{if(configuration.isConnected)state.dashboardConfigureOpen=configuration.open});configuration.append(E("summary","","Standort & Dashboard einrichten"),locationPanel());
-  if(!state.setupComplete)configuration.append(setupWizard());else {const done=E("section","panel setup-complete");done.append(info("Dein Dashboard ist eingerichtet · "+state.newsDensity),B("Dashboard neu konfigurieren",()=>{state.setupComplete=false;state.setupStep=0;state.setupDraft=null;render()},"btn outline"));configuration.append(done)}view.append(configuration);
+  if(!state.setupComplete)configuration.append(setupWizard());else {const done=E("section","panel setup-complete");done.append(info("Ihr Dashboard ist eingerichtet · "+state.newsDensity),B("Dashboard neu konfigurieren",()=>{state.setupComplete=false;state.setupStep=0;state.setupDraft=null;render()},"btn outline"));configuration.append(done)}view.append(configuration);
 }
 function electionPreview(){
   const api=window.PoliticsElections,panel=E("section","panel dashboard-election-preview"),area=electionRegistry.data.areas.find(a=>a.id==="DE");panel.append(headline("Wahlarchiv · Deutschland 2025","Amtliches Endergebnis"));
@@ -812,7 +812,7 @@ function setupWizard(){
     size.value=draft.density;size.addEventListener("change",()=>{draft.density=size.value});depth.append(size);content.append(depth);
     content.append(info("Dies sind Anzeige- und Quellenfilter, keine politische Bewertung. Weitere Meldungen bleiben über „Weitere Meldungen anzeigen“ zugänglich, und Filter können jederzeit zurückgesetzt werden."));
   }else{
-    content.append(info("Nur ausdrücklich markierte Themen verändern die Reihenfolge der Treffer. Keine News werden dadurch automatisch ausgeblendet. Ohne Auswahl bleibt deine bisherige Sortierart erhalten."));
+    content.append(info("Nur ausdrücklich markierte Themen verändern die Reihenfolge der Treffer. Keine News werden dadurch automatisch ausgeblendet. Ohne Auswahl bleibt Ihre bisherige Sortierart erhalten."));
     const chips=E("div","setup-topics");
     for(const item of window.PoliticsRanking?.TOPICS||[]){
       const label=E("label","setup-topic");const check=E("input");check.type="checkbox";
@@ -826,7 +826,7 @@ function setupWizard(){
     check.addEventListener("change",()=>{draft.consent=check.checked});
     append(consent,check,E("span","","Ich möchte meine Auswahl ausdrücklich nur auf diesem Gerät speichern."));
     content.append(consent);
-    content.append(info("Ohne dieses Häkchen gelten deine Einstellungen nur während dieser Sitzung. Es gibt keine serverseitige Profilbildung oder automatische Auswertung deines politischen Verhaltens."));
+    content.append(info("Ohne dieses Häkchen gelten Ihre Einstellungen nur während dieser Sitzung. Es gibt keine serverseitige Profilbildung oder automatische Auswertung Ihres politischen Verhaltens."));
   }
   panel.append(content);
   const actions=E("div","setup-actions");
@@ -1368,10 +1368,10 @@ function youtubeShortcutsView(){
   append(consent,checkbox,E("span","","Shortcuts und weitere Einstellungen lokal speichern"));
   append(toolrow,counter,consent);view.append(toolrow);
   view.append(E("p","shortcut-privacy",state.persist?
-    "Lokale Speicherung ist ausdrücklich aktiviert. Du kannst sie unter Einstellungen jederzeit löschen.":
+    "Lokale Speicherung ist ausdrücklich aktiviert. Sie können sie unter Einstellungen jederzeit löschen.":
     "Ohne diese Zustimmung gelten eigene Shortcuts nur für die laufende Sitzung; nach einem neuen App-Start stehen wieder die drei Beispiele bereit."));
   const list=E("div","shortcut-grid");
-  if(!state.youtubeShortcuts.length)list.append(E("p","empty","Du hast alle Shortcuts entfernt. Du kannst eigene hinzufügen oder die drei Beispiele wiederherstellen."));
+  if(!state.youtubeShortcuts.length)list.append(E("p","empty","Sie haben alle Shortcuts entfernt. Sie können eigene hinzufügen oder die drei Beispiele wiederherstellen."));
   const showError=(node,text)=>{node.textContent=text;node.hidden=!text};
   for(let index=0;index<state.youtubeShortcuts.length;index++){
     const item=state.youtubeShortcuts[index];
@@ -1444,7 +1444,7 @@ function youtubeShortcutsView(){
   },"btn outline");
   const resetHint=E("p","shortcut-reset-hint","Setzt die gesamte Shortcut-Liste zurück. Eigene Einträge werden dabei entfernt.");
   append(composer,reset,resetHint);view.append(composer);
-  view.append(info("Jeder Shortcut öffnet nur eine YouTube-Suchergebnisseite nach deinem Klick. Es werden keine Suchergebnisse, Trends, Views oder politischen Profile erfasst oder vorab abgerufen."));
+  view.append(info("Jeder Shortcut öffnet nur eine YouTube-Suchergebnisseite nach Ihrem Klick. Es werden keine Suchergebnisse, Trends, Views oder politischen Profile erfasst oder vorab abgerufen."));
 }
 
 function parties(){
@@ -1635,7 +1635,7 @@ function sourceReliabilityPanel(){
 function confirmSourceAction(name,onConfirm,onCancel=()=>{}){
   const dialog=E("dialog","confirm-source");
   const title=E("h2","","Quelle wirklich entfernen?");title.id="confirm-source-title";dialog.setAttribute("aria-labelledby",title.id);
-  const explanation=E("p","",name+" wird ausschließlich aus deiner persönlichen Ansicht entfernt. Das zentrale Quellenregister bleibt unverändert.");
+  const explanation=E("p","",name+" wird ausschließlich aus Ihrer persönlichen Ansicht entfernt. Das zentrale Quellenregister bleibt unverändert.");
   const buttons=E("div","confirm-buttons");
   const dismiss=B("Abbrechen",()=>{dialog.close();onCancel()},"btn outline");
   const approve=B("Ja, Quelle entfernen",()=>{onConfirm();dialog.close()},"btn warn");
@@ -1744,7 +1744,7 @@ function editUserSource(item){
 function sources(){
   view.append(hero("SOURCE CONTROL","Quellenanalyse","Eine kuratierte Liste ohne kommerzielle Nachrichten-APIs. Die automatisierte Pipeline ruft ausschließlich explizit konfigurierte öffentliche RSS-/Atom-Feeds ab. Individuelle Ausschlüsse bleiben im Browser."));
   const stats=E("div","stats");append(stats,stat("Registriert",catalog.sources.length,"Quellenkatalog"),stat("Aktiv konfiguriert",catalog.sources.filter(s=>s.enabled).length,"Server-Pipeline"),stat("Aktuell erreichbar",news.sources.filter(s=>s.state==="ok").length,"Letzter Abruf"),stat("Fehlgeschlagen",news.sources.filter(s=>["failed","blocked","rate_limited","invalid"].includes(s.state)).length,"Inkl. Sperren und Rate-Limits"));view.append(stats,sourceReliabilityPanel());
-  const p=E("div","panel");append(p,E("h3","","Quellen und Abrufstatus"),info("Deaktivieren wirkt nur auf deine persönliche Ansicht, nicht auf die serverseitige Aggregation. Die Quellenrechte müssen vor öffentlicher Nutzung im Einzelfall geprüft werden."));
+  const p=E("div","panel");append(p,E("h3","","Quellen und Abrufstatus"),info("Deaktivieren wirkt nur auf Ihre persönliche Ansicht, nicht auf die serverseitige Aggregation. Die Quellenrechte müssen vor öffentlicher Nutzung im Einzelfall geprüft werden."));
   const controls=E("div","registry-controls"),searchForm=E("form","inline-form"),search=E("input","field");search.type="search";search.value=state.sourceRegistrySearch||"";search.setAttribute("aria-label","Quellenregister durchsuchen");search.placeholder="Quelle oder Land suchen …";
   const submit=E("button","btn outline","Filtern");submit.type="submit";searchForm.append(search,submit);searchForm.addEventListener("submit",event=>{event.preventDefault();state.sourceRegistrySearch=search.value.trim();render()});controls.append(searchForm);
   const statusOf=source=>!source.enabled?"disabled":(news.sources.find(n=>n.id===source.id)?.state||"unknown");
@@ -1857,7 +1857,7 @@ function newsSyncSettings(){
   section.append(info(state.persist
     ?"Bei bestehender Speichereinwilligung gilt die Wahl auch bei späteren Starts. Abschaltbar und durch Zurücksetzen löschbar."
     :"Ohne zusätzliche lokale Speichereinwilligung gilt die Auswahl nur in dieser Sitzung."));
-  section.append(info("Der Betreiber dieses Hosts erhält bei einem Abruf deine IP-Adresse. Standort, Suchbegriffe und ausgewählte Parteien werden nicht übermittelt. Neue Ergebnisse sind Quellenmetadaten, kein Faktencheck und kein Live-Wahlticker."));
+  section.append(info("Der Betreiber dieses Hosts erhält bei einem Abruf Ihre IP-Adresse. Standort, Suchbegriffe und ausgewählte Parteien werden nicht übermittelt. Neue Ergebnisse sind Quellenmetadaten, kein Faktencheck und kein Live-Wahlticker."));
   if(rssRefreshMessage)section.append(info(rssRefreshMessage));
   return section;
 }
@@ -1907,7 +1907,7 @@ function paintLiveCatalog(){
 }
 function liveCatalogControls(){
   const panel=E("section","panel live-catalog-settings");
-  panel.append(headline("Live-Datenverbindung"),info("Wahltermine, Parteien, Regierungsquellen und deutsche Verwaltungsgebiete werden unabhängig von der App-Version aktualisiert. Verbinde den HTTPS-Ordner deines Datenservers. Beim Abruf sieht der Anbieter deine IP-Adresse. Die geprüften Daten bleiben für Offline-Nutzung auf diesem Gerät."));
+  panel.append(headline("Live-Datenverbindung"),info("Wahltermine, Parteien, Regierungsquellen und deutsche Verwaltungsgebiete werden unabhängig von der App-Version aktualisiert. Verbinden Sie den HTTPS-Ordner Ihres Datenservers. Beim Abruf sieht der Anbieter Ihre IP-Adresse. Die geprüften Daten bleiben für Offline-Nutzung auf diesem Gerät."));
   const native=location.hostname==="appassets.androidplatform.net",form=E("form","toolbar");
   const endpoint=E("input","field");endpoint.type="url";endpoint.required=true;endpoint.maxLength=460;
   endpoint.setAttribute("aria-label","HTTPS-Ordner für Live-Daten");
