@@ -100,7 +100,32 @@ function cabinetFreshness(checkedOn,today=new Date().toISOString().slice(0,10)){
  const ageDays=Math.round((Date.parse(today)-Date.parse(checkedOn))/86400000);
  return {state:ageDays>=30?"review_due":"recently_checked",ageDays};
 }
-  const api=Object.freeze({valid,load,coverage,search,validEvent,loadEvents,timeline,loadCabinets,cabinetFreshness});
+function compareCabinets(previous,next){
+ const old=new Map(previous.snapshots.map(s=>[s.country,s]));
+ const result=[];
+ for(const s of next.snapshots){
+  const before=old.get(s.country);
+  if(!before){result.push({country:s.country,kind:"coverage_added",checked_on:s.source_checked_on});continue}
+  if(s.source_checked_on<before.source_checked_on)throw Error("Older cabinet snapshot: "+s.country);
+  const changes=[],prior=new Map(before.members.map(m=>[m.office_id,m]));
+  for(const m of s.members){
+   const p=prior.get(m.office_id);
+   if(!p)changes.push({kind:"office_added_to_snapshot",office_id:m.office_id,after:m.person});
+   else{
+    if(p.person!==m.person)changes.push({kind:"office_holder_difference",office_id:m.office_id,before:p.person,after:m.person});
+    if(p.portfolio!==m.portfolio)changes.push({kind:"portfolio_label_difference",office_id:m.office_id,before:p.portfolio,after:m.portfolio});
+    prior.delete(m.office_id);
+   }
+  }
+  for(const p of prior.values())changes.push({kind:"office_missing_from_snapshot",office_id:p.office_id,before:p.person});
+  if((before.government_status||"unknown")!==(s.government_status||"unknown"))changes.push({kind:"status_difference",before:before.government_status||"unknown",after:s.government_status||"unknown"});
+  if(changes.length)result.push({country:s.country,kind:"review_required",previous_checked_on:before.source_checked_on,checked_on:s.source_checked_on,source_url:s.source_url,changes});
+  old.delete(s.country);
+ }
+ for(const s of old.values())result.push({country:s.country,kind:"coverage_missing",previous_checked_on:s.source_checked_on});
+ return {schema:1,status:"review_only_not_verified_events",rows:result.sort((a,b)=>a.country.localeCompare(b.country))};
+}
+  const api=Object.freeze({valid,load,coverage,search,validEvent,loadEvents,timeline,loadCabinets,cabinetFreshness,compareCabinets});
   if(typeof window!=="undefined")window.PoliticsGovernments=api;
   if(typeof module!=="undefined"&&module.exports)module.exports=api;
 })();
