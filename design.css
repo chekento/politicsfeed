@@ -441,3 +441,25 @@ input::placeholder,textarea::placeholder{color:#aac5d3;opacity:1}
 .pf-feedback-actions button:disabled {opacity:.55;cursor:not-allowed}
 @media(prefers-reduced-motion:no-preference){.pf-feedback-dialog[open]{animation:pf-detail-arrival 220ms ease both}.pf-feedback-icon{transition:transform 140ms ease}.pf-feedback-icon:active{transform:scale(.97)}}
 .reduce-motion .pf-feedback-dialog,.reduce-motion .pf-feedback-icon {animation:none!important;transition:none!important;transform:none!important}
+
+/* Community statistics use the party-analysis panel and metric visual language. */
+.pf-feedback-dialog {width:min(820px,calc(100% - 24px))}
+.pf-feedback-results {margin-block-start:1.5rem;padding-block-start:1rem;border-block-start:1px solid var(--muted)}
+.pf-feedback-results .heading {display:flex;align-items:center;justify-content:space-between;gap:.6rem;flex-wrap:wrap}
+.pf-feedback-results .heading h2 {margin:0}
+.pf-result-metrics {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,145px),1fr));gap:.65rem;margin:.8rem 0}
+.pf-result-metrics .stat {min-width:0;min-height:0}
+.pf-result-metrics .num {font-size:clamp(18px,4vw,26px);overflow-wrap:anywhere}
+.pf-result-panel {padding:1rem;margin-block:.8rem}
+.pf-result-panel h3 {margin:0 0 .85rem}
+.pf-result-bar {margin:.65rem 0;min-width:0}
+.pf-result-label {display:flex;align-items:baseline;justify-content:space-between;gap:.5rem;flex-wrap:wrap;font-size:.88rem}
+.pf-result-label strong {font-variant-numeric:tabular-nums;white-space:nowrap}
+.pf-result-bar progress {display:block;width:100%;height:.65rem;margin-top:.35rem;accent-color:var(--accent);appearance:none;border:0;border-radius:8px;overflow:hidden;background:var(--bg)}
+.pf-result-bar progress::-webkit-progress-bar {background:var(--bg)}
+.pf-result-bar progress::-webkit-progress-value {background:linear-gradient(90deg,#138b9e,#24d9b0);border-radius:8px}
+.pf-result-bar progress::-moz-progress-bar {background:linear-gradient(90deg,#138b9e,#24d9b0);border-radius:8px}
+.pf-result-detail summary {cursor:pointer;min-height:44px;align-content:center;color:var(--accent)}
+.pf-result-detail[open] {max-height:26rem;overflow:auto}
+@media(prefers-reduced-motion:no-preference){.pf-result-panel,.pf-result-metrics{animation:pf-detail-arrival 220ms ease both}}
+.reduce-motion .pf-result-panel,.reduce-motion .pf-result-metrics{animation:none!important}
