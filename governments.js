@@ -72,7 +72,23 @@
     return (events||[]).filter(e=>!country||e.country_iso2===country)
       .slice().sort((a,b)=>b.effective_on.localeCompare(a.effective_on)||a.id.localeCompare(b.id));
   }
-  const api=Object.freeze({valid,load,coverage,search,validEvent,loadEvents,timeline});
+
+  function loadCabinets(data,countries){
+    const text=(v,max)=>typeof v==="string"&&v.trim().length>0&&v.length<=max;
+    if(!data||data.schema!==1||!date(data.checked_on)||!Array.isArray(data.snapshots)||data.snapshots.length>countries.length)throw Error("cabinet schema");
+    const seen=new Set();
+    for(const s of data.snapshots){
+      if(!s||!countries.includes(s.country)||seen.has(s.country)||!text(s.name,180)||!safeUrl(s.source_url)||!date(s.source_checked_on)||s.source_checked_on>data.checked_on||s.scope!=="national_cabinet_members_listed"||!Array.isArray(s.members)||!s.members.length||s.members.length>200)throw Error("cabinet snapshot");
+      seen.add(s.country);
+      const ids=new Set();
+      for(const m of s.members){
+        if(!m||!text(m.office_id,90)||!m.office_id.startsWith(s.country.toLowerCase()+"-")||!/^[a-z0-9-]+$/.test(m.office_id)||ids.has(m.office_id)||!text(m.person,180)||!text(m.portfolio,220)||m.valid_from!==null||m.valid_to!==null)throw Error("cabinet member");
+        ids.add(m.office_id);
+      }
+    }
+    return data;
+  }
+  const api=Object.freeze({valid,load,coverage,search,validEvent,loadEvents,timeline,loadCabinets});
   if(typeof window!=="undefined")window.PoliticsGovernments=api;
   if(typeof module!=="undefined"&&module.exports)module.exports=api;
 })();
