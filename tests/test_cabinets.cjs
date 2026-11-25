@@ -29,3 +29,11 @@ assert.equal(live.isOlder(live.prepare("governments",older,codes),current),true)
 const removed=JSON.parse(JSON.stringify(payload));removed.cabinets.snapshots.pop();
 assert.equal(live.isOlder(live.prepare("governments",removed,codes),current),true);
 console.log("Cabinet snapshot and revision regression checks passed");
+
+for(const [checked,today,state,ageDays] of [
+ ["2026-11-25","2026-11-25","recently_checked",0],
+ ["2026-10-27","2026-11-25","recently_checked",29],
+ ["2026-10-26","2026-11-25","review_due",30],
+ ["2026-11-26","2026-11-25","unknown",null],
+ ["2026-02-30","2026-11-25","unknown",null]
+])assert.deepEqual(governments.cabinetFreshness(checked,today),{state,ageDays});
