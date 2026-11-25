@@ -29,6 +29,7 @@ let regionRegistry={nodes:[],issues:[]};
 let legislatureDirectory=null;
 let governmentRegistry={entities:[],loaded:false,issues:[]};
 let governmentEvents={events:[],loaded:false,issues:[]};
+let cabinetDirectory=null;
 let electionRegistry={data:null,valid:false,issues:[]};
 let internationalElections=new Map();
 let electionCalendar={checkedOn:null,events:[]};
@@ -852,6 +853,22 @@ const governmentRoleKeys={
   national_executive:"govRoleExecutive",ministry:"govRoleMinistry",head_of_state:"govRolePresident",
   other_public_institution:"govRoleInstitution",subnational_executive:"govRoleRegional",legislature:"govRoleLegislature"
 };
+function cabinetPanel(code){
+  const p=E("section","panel cabinet-workspace"),rows=cabinetDirectory?.snapshots||[];
+  p.append(E("div","eyebrow","CABINET REGISTER · AMTSINHABER"),E("h2","","Kabinettsübersicht"));
+  p.append(info("Amtlich belegte Besetzung zum jeweiligen Prüfdatum. Amtsbeginn und Amtsende werden nur mit gesondertem Nachweis ergänzt. Fehlende Länder sind nicht recherchiert."));
+  const metrics=E("div","stats");metrics.append(stat("Erfasste Kabinette",rows.length+"/"+ISO.length,"Nationale Übersichten"),stat("Amtszuordnungen",rows.reduce((n,s)=>n+s.members.length,0),"Zum Quellenprüfdatum"));p.append(metrics);
+  const selected=rows.filter(s=>code==="ALL"||s.country===code);
+  if(!selected.length){p.append(info(cabinetDirectory?"Für diese Auswahl ist noch keine Kabinettsbesetzung erfasst.":"Kabinettsdaten sind derzeit nicht verfügbar."));return p;}
+  for(const s of selected){
+    const d=E("details","cabinet-country"),heading=E("summary","",flag(s.country)+" "+countryName(s.country)+" · "+s.members.length+" Amtszuordnungen");d.open=code!=="ALL";d.append(heading,E("h3","",s.name),info("Geprüft am "+s.source_checked_on),A("Amtliche Kabinettsübersicht öffnen ↗",s.source_url,"btn outline"));
+    const grid=E("div","cabinet-members");
+    for(const m of s.members){const card=E("article","cabinet-member");card.append(E("small","",m.portfolio),E("strong","",m.person));grid.append(card);}
+    d.append(grid);p.append(d);
+  }
+  return p;
+}
+
 function governments(){
   view.append(hero("GLOBAL GOVERNMENT REGISTRY",L("governmentTitle"),L("governmentLead")));
   view.append(liveCatalogBar("governments"));
@@ -894,6 +911,7 @@ function governments(){
     const more=B(L("governmentShowMore"),()=>{const start=list.children.length,end=Math.min(start+20,found.length);appendCards(start,end);governmentVisibleCount=end;status.textContent=L("governmentPageCount",{shown:end,total:found.length});more.hidden=end>=found.length;const heading=list.children[start]?.querySelector('h3');if(heading){heading.tabIndex=-1;heading.focus({preventScroll:true})}},"btn outline");more.hidden=governmentVisibleCount>=found.length;paging.append(status,more);country.append(paging);
   }
   view.append(country);
+  view.append(cabinetPanel(state.governmentCountry));
   if(state.governmentCountry!=="ALL"){
     const code=state.governmentCountry;
     const profile=window.PoliticsLegislatures.render(legislatureDirectory,code,{t:L,locale:uiLocale(),countryName});
@@ -1914,6 +1932,7 @@ function applyLiveCatalog(dataset,model){
   }
   if(dataset==="governments"){
     legislatureDirectory=model?.legislatures||null;
+    cabinetDirectory=model?.cabinets||null;
     governmentRegistry={entities:model?.registry.entities||[],loaded:Boolean(model?.registry.valid),issues:model?.registry.issues||[]};
     governmentEvents={events:model?.events.events||[],loaded:Boolean(model?.events.valid),issues:model?.events.issues||[]};
   }
@@ -2183,6 +2202,10 @@ async function loadBundledLegislatures(){
   }catch(err){console.warn("PoliticsFeed chamber directory:",err)}
 }
 
+async function loadBundledCabinets(){
+  try{const r=await fetch("data/cabinets.json",{cache:"no-store"});if(!r.ok)throw Error("Cabinet data missing");cabinetDirectory=window.PoliticsGovernments.loadCabinets(await r.json(),ISO);}
+  catch(err){cabinetDirectory=null;console.warn("PoliticsFeed cabinet data:",err);}
+}
 async function loadBundledGovernments(){
   try{
     const response=await fetch("data/governments.json",{cache:"no-store"});
@@ -2272,7 +2295,7 @@ async function boot(){
   await Promise.allSettled([
     loadBundledNews(), loadBundledParties(), loadMediaLinks(),
     loadPartyRegisters(), loadSourceHistory(), loadNewsHistory(),
-    loadBundledGovernments(), loadBundledLegislatures(), loadBundledRegions(), loadBundestagResults(),
+    loadBundledGovernments(), loadBundledCabinets(), loadBundledLegislatures(), loadBundledRegions(), loadBundestagResults(),
     loadStartingLocale(), loadBundledElectionArchives()
   ]);
   window.PoliticsFeedSubscriptions.load(state.userSources,state.persist);
@@ -2284,8 +2307,10 @@ async function boot(){
   window.PoliticsFeedSubscriptions.tick();
   const governmentRevisions=window.PoliticsLiveCatalog.governmentRevisions(governmentRegistry.entities,governmentEvents.events);
   if(legislatureDirectory)governmentRevisions.legislatures=legislatureDirectory.checked_on;
+  if(cabinetDirectory){governmentRevisions.cabinets=cabinetDirectory.checked_on;for(const s of cabinetDirectory.snapshots)governmentRevisions["cabinet:"+s.country]=s.source_checked_on;}
   liveCatalog.setBundled("governments",{
     legislatures:legislatureDirectory,
+    ...(cabinetDirectory?{cabinets:cabinetDirectory}:{}),
     registry:{entities:governmentRegistry.entities,valid:governmentRegistry.loaded,issues:governmentRegistry.issues},
     events:{events:governmentEvents.events,valid:governmentEvents.loaded,issues:governmentEvents.issues}
   },Object.values(governmentRevisions).sort().at(-1),governmentRevisions);
