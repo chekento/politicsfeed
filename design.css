@@ -479,3 +479,14 @@ input::placeholder,textarea::placeholder{color:#aac5d3;opacity:1}
 @media(max-width:540px){.coverage-country-counts{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(prefers-reduced-motion:no-preference){.coverage-workspace{animation:pf-detail-arrival 220ms ease both}}
 .reduce-motion .coverage-workspace{animation:none!important}
+
+/* Source-dated cabinet membership cards */
+.cabinet-workspace{margin-block:1rem;min-width:0}
+.cabinet-country{border:1px solid var(--muted);border-radius:12px;padding:.8rem;margin-block:.6rem}
+.cabinet-country summary{min-height:44px;align-content:center;cursor:pointer;font-weight:700}
+.cabinet-members{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:.6rem;margin-block:.8rem}
+.cabinet-member{min-width:0;display:grid;gap:.35rem;border:1px solid var(--muted);border-radius:12px;padding:.8rem;background:var(--panel);overflow-wrap:anywhere}
+.cabinet-member small{color:var(--muted)}
+.cabinet-member strong{color:var(--text)}
+@media(prefers-reduced-motion:no-preference){.cabinet-workspace{animation:pf-detail-arrival 220ms ease both}}
+.reduce-motion .cabinet-workspace{animation:none!important}
