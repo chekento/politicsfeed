@@ -1,0 +1,17 @@
+name: PoliticsFeed feedback report
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: read
+jobs:
+  report:
+    if: ${{ github.event.repository.private }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Aggregate private survey responses
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PF_FEEDBACK_COLLECTOR_LOGIN: ${{ vars.PF_FEEDBACK_COLLECTOR_LOGIN }}
+        run: python3 scripts/feedback_report.py
