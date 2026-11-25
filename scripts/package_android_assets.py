@@ -57,6 +57,7 @@ REQUIRED = (
     "data/news.json",
     "data/governments.json",
     "data/government-events.json",
+    "data/cabinets.json",
     "data/geo/world-110m.geojson",
     "data/geo/world-details.geojson",
     "assets/icon.svg",
