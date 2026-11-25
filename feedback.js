@@ -41,7 +41,7 @@
     e.preventDefault();if(!endpoint||busy)return;
     busy=true;submit.disabled=true;status.textContent="Feedback wird übertragen …";
     try{
-      const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),12000);
+      const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),22000);
       let response;
       try{response=await fetch(endpoint,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(collect()),credentials:"omit",referrerPolicy:"no-referrer",redirect:"error",signal:controller.signal});}finally{clearTimeout(timer);}
       if(!response.ok)throw Error("not accepted");
