@@ -440,4 +440,4 @@ input::placeholder,textarea::placeholder{color:#aac5d3;opacity:1}
 .pf-feedback-actions button {min-height:44px}
 .pf-feedback-actions button:disabled {opacity:.55;cursor:not-allowed}
 @media(prefers-reduced-motion:no-preference){.pf-feedback-dialog[open]{animation:pf-detail-arrival 220ms ease both}.pf-feedback-icon{transition:transform 140ms ease}.pf-feedback-icon:active{transform:scale(.97)}}
-[data-reduced-motion=true] .pf-feedback-dialog,[data-reduced-motion=true] .pf-feedback-icon {animation:none!important;transition:none!important;transform:none!important}
+.reduce-motion .pf-feedback-dialog,.reduce-motion .pf-feedback-icon {animation:none!important;transition:none!important;transform:none!important}
