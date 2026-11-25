@@ -22,7 +22,7 @@
   const score=()=>new Intl.NumberFormat(document.documentElement.lang||"de",{minimumFractionDigits:1,maximumFractionDigits:1}).format(Number(slider.value)/10);
   const refresh=()=>{output.textContent=score()+" / 5,0";slider.setAttribute("aria-valuetext",score()+" von 5");};
   slider.addEventListener("input",refresh);refresh();
-  let endpoint=null,busy=false,resultsBusy=false;
+  let endpoint=null,busy=false,resultsBusy=false,resultsQueued=false;
   async function config(){
     try{
       const r=await fetch("config/feedback.json",{cache:"no-store",credentials:"omit",redirect:"error"});
@@ -62,8 +62,9 @@
     for(const k of [...choices].sort((a,b)=>d.liked[b]-d.liked[a]||choices.indexOf(a)-choices.indexOf(b)))features.append(bar(labels[k],d.liked[k],d.count));
     resultsContent.append(features);
   }
-  async function loadResults(){
-    if(!endpoint||resultsBusy)return;
+  async function loadResults(force=false){
+    if(!endpoint)return;
+    if(resultsBusy){if(force===true)resultsQueued=true;return;}
     resultsBusy=true;refreshResults.disabled=true;
     resultsStatus.textContent="Gesamtergebnis wird abgerufen …";
     const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),18000);
@@ -73,7 +74,7 @@
       const d=validateResults(await response.json(),choices);
       renderResults(d);resultsStatus.textContent="Datenstand: "+new Date(d.as_of).toLocaleString("de-DE");
     }catch{resultsStatus.textContent=resultsContent.hidden?"Gesamtergebnis derzeit nicht verfügbar.":"Aktualisierung fehlgeschlagen. Die zuletzt angezeigten Ergebnisse bleiben sichtbar.";}
-    finally{clearTimeout(timer);resultsBusy=false;refreshResults.disabled=!endpoint;}
+    finally{clearTimeout(timer);resultsBusy=false;refreshResults.disabled=!endpoint;if(resultsQueued){resultsQueued=false;loadResults();}}
   }
   refreshResults.addEventListener("click",loadResults);
   function open(){if(!dialog.open)dialog.showModal();config();}
@@ -95,7 +96,7 @@
       if(!response.ok)throw Error("not accepted");
       const result=await response.json();
       if(result.accepted!==true)throw Error("not confirmed");
-      form.reset();refresh();status.textContent="Vielen Dank! Ihre Rückmeldung wurde gespeichert.";document.getElementById("pf-feedback-results-title").focus();await loadResults();
+      form.reset();refresh();status.textContent="Vielen Dank! Ihre Rückmeldung wurde gespeichert.";document.getElementById("pf-feedback-results-title").focus();await loadResults(true);
     }catch{status.textContent="Speicherung nicht bestätigt. Ihre Eingaben bleiben erhalten. Bitte nicht sofort erneut senden.";}
     finally{busy=false;submit.disabled=!endpoint;}
   });
