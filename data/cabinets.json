@@ -1,0 +1,199 @@
+{
+  "schema": 1,
+  "checked_on": "2026-11-25",
+  "snapshots": [
+    {
+      "country": "DE",
+      "name": "Bundeskabinett",
+      "source_url": "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskabinett",
+      "source_checked_on": "2026-11-25",
+      "scope": "national_cabinet_members_listed",
+      "members": [
+        {
+          "office_id": "de-chancellor",
+          "person": "Friedrich Merz",
+          "portfolio": "Bundeskanzler",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "de-finance",
+          "person": "Lars Klingbeil",
+          "portfolio": "Finanzen",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "de-interior",
+          "person": "Alexander Dobrindt",
+          "portfolio": "Inneres",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "de-foreign",
+          "person": "Johann Wadephul",
+          "portfolio": "Auswärtiges",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "de-defence",
+          "person": "Boris Pistorius",
+          "portfolio": "Verteidigung",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "de-economy",
+          "person": "Katherina Reiche",
+          "portfolio": "Wirtschaft und Energie",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "de-research",
+          "person": "Dorothee Bär",
+          "portfolio": "Forschung, Technologie und Raumfahrt",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "de-justice",
+          "person": "Stefanie Hubig",
+          "portfolio": "Justiz und Verbraucherschutz",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "de-education",
+          "person": "Karin Prien",
+          "portfolio": "Bildung, Familie, Senioren, Frauen und Jugend",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "de-labour",
+          "person": "Alexander Schweitzer",
+          "portfolio": "Arbeit und Soziales",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "de-digital",
+          "person": "Karsten Wildberger",
+          "portfolio": "Digitales und Staatsmodernisierung",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "de-transport",
+          "person": "Steffen Bilger",
+          "portfolio": "Verkehr",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "de-environment",
+          "person": "Carsten Schneider",
+          "portfolio": "Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "de-health",
+          "person": "Carsten Linnemann",
+          "portfolio": "Gesundheit",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "de-agriculture",
+          "person": "Alois Rainer",
+          "portfolio": "Landwirtschaft, Ernährung und Heimat",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "de-development",
+          "person": "Reem Alabali Radovan",
+          "portfolio": "Wirtschaftliche Zusammenarbeit und Entwicklung",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "de-housing",
+          "person": "Verena Hubertz",
+          "portfolio": "Wohnen, Stadtentwicklung und Bauwesen",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "de-chancellery",
+          "person": "Nina Warken",
+          "portfolio": "Besondere Aufgaben / Bundeskanzleramt",
+          "valid_from": null,
+          "valid_to": null
+        }
+      ]
+    },
+    {
+      "country": "CH",
+      "name": "Schweizer Bundesrat",
+      "source_url": "https://www.admin.ch/de/bundesrat-mitglieder",
+      "source_checked_on": "2026-11-25",
+      "scope": "national_cabinet_members_listed",
+      "members": [
+        {
+          "office_id": "ch-wbf",
+          "person": "Guy Parmelin",
+          "portfolio": "Wirtschaft, Bildung und Forschung",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "ch-eda",
+          "person": "Ignazio Cassis",
+          "portfolio": "Auswärtige Angelegenheiten",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "ch-efd",
+          "person": "Karin Keller-Sutter",
+          "portfolio": "Finanzen",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "ch-uvek",
+          "person": "Albert Rösti",
+          "portfolio": "Umwelt, Verkehr, Energie und Kommunikation",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "ch-edi",
+          "person": "Elisabeth Baume-Schneider",
+          "portfolio": "Inneres",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "ch-ejpd",
+          "person": "Beat Jans",
+          "portfolio": "Justiz und Polizei",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "ch-vbs",
+          "person": "Martin Pfister",
+          "portfolio": "Verteidigung, Bevölkerungsschutz und Sport",
+          "valid_from": null,
+          "valid_to": null
+        }
+      ]
+    }
+  ]
+}
