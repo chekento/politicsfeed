@@ -376,3 +376,43 @@ input::placeholder,textarea::placeholder{color:#aac5d3;opacity:1}
 .atlas-workspace .geo-map.geo-detail-focus .geo-region.interactive:not(.selected):hover { fill:var(--atlas-band); filter:none }
 .atlas-workspace .geo-map.geo-detail-focus .geo-region.selected { fill:#efbf70; stroke:#fff3dd }
 [data-theme=light] .atlas-workspace .geo-map.geo-detail-focus .geo-region.selected { fill:#c98b2f; stroke:#563711 }
+
+
+/* Motion preparation 2026-11-25: short, non-blocking, input-driven transitions.
+   No perpetual animation, layout animation or movement of chart values. */
+:root {
+  --pf-motion-fast: 140ms;
+  --pf-motion-normal: 220ms;
+  --pf-motion-ease: cubic-bezier(.2,.75,.25,1);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .section-link, .sidebar .nav-link, .pill, .parliament-country,
+  .gov-country-chip, .atlas-country-select, .btn {
+    transition: background-color var(--pf-motion-fast) ease,
+      border-color var(--pf-motion-fast) ease,
+      color var(--pf-motion-fast) ease,
+      transform var(--pf-motion-fast) var(--pf-motion-ease);
+  }
+  .section-link:active, .sidebar .nav-link:active, .pill:active,
+  .parliament-country:active, .btn:active { transform: scale(.98); }
+  .inst-event, .legislature-chamber {
+    animation: pf-detail-arrival var(--pf-motion-normal) var(--pf-motion-ease) both;
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .parliament-country:hover, .section-link:hover, .gov-country-chip:hover {
+      border-color: var(--accent);
+    }
+  }
+}
+@keyframes pf-detail-arrival {
+  from { opacity: .85; transform: translateY(3px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .inst-event, .legislature-chamber { animation: none !important; }
+  .section-link, .sidebar .nav-link, .pill, .parliament-country,
+  .gov-country-chip, .atlas-country-select, .btn {
+    transition: none !important;
+    transform: none !important;
+  }
+}
