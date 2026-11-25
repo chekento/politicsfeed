@@ -79,6 +79,12 @@
     const seen=new Set();
     for(const s of data.snapshots){
       if(!s||!countries.includes(s.country)||seen.has(s.country)||!text(s.name,180)||!safeUrl(s.source_url)||!date(s.source_checked_on)||s.source_checked_on>data.checked_on||(s.source_document_date!=null&&(!date(s.source_document_date)||s.source_document_date>s.source_checked_on))||s.scope!=="national_cabinet_members_listed"||!Array.isArray(s.members)||!s.members.length||s.members.length>200)throw Error("cabinet snapshot");
+      // Legacy records have no confirmed constitutional status.
+      if(s.government_status!=null&&!["regular","caretaker","interim","unknown"].includes(s.government_status))throw Error("government status");
+      if(["regular","caretaker","interim"].includes(s.government_status)){
+        if(!safeUrl(s.status_source_url)||!date(s.status_checked_on)||s.status_checked_on>s.source_checked_on||
+          (s.status_since!=null&&(!date(s.status_since)||s.status_since>s.status_checked_on)))throw Error("government status evidence");
+      }else if(s.status_source_url!=null||s.status_checked_on!=null||s.status_since!=null)throw Error("status evidence without known status");
       seen.add(s.country);
       const ids=new Set();
       for(const m of s.members){
