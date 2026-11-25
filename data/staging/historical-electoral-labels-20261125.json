@@ -1,0 +1,262 @@
+{
+  "schema": 1,
+  "created_on": "2026-11-25",
+  "status": "staged_not_published",
+  "policy": "Historical source labels for previously empty country catalogues. Do not auto-merge, infer current legal status or treat acronyms as full legal names. IPU attribution and non-commercial share-alike terms must be preserved. Zambia rights review pending.",
+  "country_count": 10,
+  "label_count": 122,
+  "countries": [
+    {
+      "country": "WS",
+      "election_on": "2021-04-09",
+      "source": {
+        "url": "https://data.ipu.org/parliament/WS/WS-LC01/election/WS-LC01-E20210409/",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "rights": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "accessed_on": "2026-11-25",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "labels": [
+        "Faatuatua ile Atua Samoa ua Tasi (FAST)",
+        "Human Rights Protection Party (HRPP)"
+      ]
+    },
+    {
+      "country": "GD",
+      "election_on": "2022-06-23",
+      "source": {
+        "url": "https://data.ipu.org/parliament/GD/GD-LC01/election/GD-LC01-E20220623/",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "rights": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "accessed_on": "2026-11-25",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "labels": [
+        "National Democratic Congress (NDC)",
+        "New National Party (NNP)"
+      ]
+    },
+    {
+      "country": "KG",
+      "election_on": "2021-11-28",
+      "source": {
+        "url": "https://data.ipu.org/parliament/KG/KG-LC01/election/KG-LC01-E20211128/",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "rights": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "accessed_on": "2026-11-25",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "labels": [
+        "Alyans (Alliance)",
+        "Ata-Jurt Kyrgyzstan (Fatherland)",
+        "Butun Kyrgyzstan (United)",
+        "Ishenim (Trust)",
+        "Yiman Nuru (Ray of Faith)",
+        "Yntymak (Harmony)"
+      ]
+    },
+    {
+      "country": "TN",
+      "election_on": "2019-10-06",
+      "source": {
+        "url": "https://data.ipu.org/parliament/TN/TN-LC01/election/TN-LC01-E20191006/",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "rights": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "accessed_on": "2026-11-25",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "labels": [
+        "Afek Tounes",
+        "Al-Badil Ettounsi Party",
+        "Al-Karama Coalition",
+        "Democratic and Social Union",
+        "Democratic Current",
+        "Echaâb Movement (People's Movement)",
+        "Ennahdha",
+        "Errahma",
+        "Free Destourian Party",
+        "Heart of Tunisia",
+        "Machrou Tounes Movement",
+        "Nidaa Tounes",
+        "Popular Front",
+        "Republican People's Union",
+        "Tahya Tounes"
+      ]
+    },
+    {
+      "country": "AG",
+      "election_on": "2023-01-18",
+      "source": {
+        "url": "https://data.ipu.org/parliament/AG/AG-LC01/election/AG-LC01-E20230118/",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "rights": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "accessed_on": "2026-11-25",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "labels": [
+        "Antigua and Barbuda Labour Party (ABLP)",
+        "Barbuda People's Movement (BPM)",
+        "United Progressive Party (UPP)"
+      ]
+    },
+    {
+      "country": "NE",
+      "election_on": "2020-12-27",
+      "source": {
+        "url": "https://data.ipu.org/parliament/NE/NE-LC01/election/NE-LC01-E20201227/",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "rights": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "accessed_on": "2026-11-25",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "labels": [
+        "Alliance for Democracy and the Republic (ADR-Mahita)",
+        "Alliance for Democratic Renewal (ARD Mutunci-Adalci)",
+        "Alliance of Movements for the Emergence of Niger (AMEN-AMIN)",
+        "Congress for the Republic (CPR InganciI)",
+        "Democratic Alternation for Equity in Niger (ADEN-Karkara)",
+        "Democratic and Republican Rally (RDR-Tchandji)",
+        "Democratic Movement for the Emergence of Niger (MDEN-Falala)",
+        "National Alliance for Democracy and Progress (ANDP) - Zaman Lahiya",
+        "National Movement for the Development of Society (MNSD) - Nassara",
+        "Niger Party for Democracy and Socialism (PNDS Tarayya)",
+        "Niger Patriotic Movement (MPN- KISHIN KASSA)",
+        "Nigerien Democratic Movement for an African Federation (Moden Fa . Lumana Africa )",
+        "Nigerien Rally for Democracy and Peace (RNDP-Anneima Banizoubou)",
+        "Patriotic Movement for the Republic (MPR-JAMHURIYA)",
+        "Peace, Justice, Progress–Generation Doubara (PJP Generation Doubara)",
+        "Rally for Democracy and Progress (RDP-JAMA’A)",
+        "Rally for Peace and Progress (RPP-Farilla)",
+        "Social Democratic Party (PSD Bassira)",
+        "Social Democratic Rally (RSD Gaskiya)"
+      ]
+    },
+    {
+      "country": "BF",
+      "election_on": "2020-11-22",
+      "source": {
+        "url": "https://data.ipu.org/parliament/BF/BF-LC01/election/BF-LC01-E20201122/",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "rights": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "accessed_on": "2026-11-25",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "labels": [
+        "Act Together (AGIR)",
+        "Alliance for Democracy and Federation - African Democratic Rally (ADF-RDA)",
+        "Congress for Democracy and Progress (CDP)",
+        "Convergence for Progress and Solidarity - Generation 3 (CPS-G3)",
+        "Movement for Burkina of the Future (MBF)",
+        "National Convention for Progress (CNP)",
+        "New Era for Democracy (NTD)",
+        "Pan-African Alliance for Reform (APR)",
+        "Party for Democracy and Socialism (PDS)",
+        "Party for Development and Change (PDC)",
+        "Patriotic Rally for Integrity (RPI)",
+        "People's Movement for Progress (MPP)",
+        "Union for Progress and Change (UPC)",
+        "Union for Rebirth / Sankarist Party (UNIR/PS)",
+        "United Progressives for Renewal (PUR)"
+      ]
+    },
+    {
+      "country": "ML",
+      "election_on": "2020-03-29",
+      "source": {
+        "url": "https://data.ipu.org/parliament/ML/ML-LC01/election/ML-LC01-E20200329/",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "rights": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "accessed_on": "2026-11-25",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "labels": [
+        "African Solidarity for Democracy and Independence (SADI)",
+        "Alliance for Democracy in Mali (ADEMA) - PASJ",
+        "Alliance for Solidarity in Mali (ASMA)",
+        "Alliances of Patriots for Renewal (APR)",
+        "Convergence for Mali’s Development (CODEM)",
+        "Democracy and Development Union (UDD)",
+        "Democratic Alliance for Peace (ADP) - Maliba",
+        "Mali kanu Party (PMK)",
+        "Malian Union for the Democratic African Rally (UM RDA)",
+        "Movement for Mali (MPM)",
+        "Party for Economic and Social Development (PDES)",
+        "Party for National Renewal (PARENA)",
+        "Party for the Restoration of Values of Mali (PRVM) - FASO-KO",
+        "Patriotic Movement for Renewal (MPR)",
+        "Rally for Mali (RPM)",
+        "Republic and Democracy Union (URD)",
+        "Social Democratic Convention (CDS- Mogotiguiya)",
+        "Socialist Party (PS) - Yelen Kura",
+        "Union of Democratic Forces for Progress (UFDP) - Samaton",
+        "Yelema"
+      ]
+    },
+    {
+      "country": "GN",
+      "election_on": "2020-03-22",
+      "source": {
+        "url": "https://data.ipu.org/parliament/GN/GN-LC01/election/GN-LC01-E20200322/",
+        "publisher": "Inter-Parliamentary Union, Parline",
+        "rights": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+        "accessed_on": "2026-11-25",
+        "scope_note": "Historical electoral group labels, including possible coalitions, not verified contemporary legal parties. Generic independent groups omitted."
+      },
+      "labels": [
+        "AFIA Party",
+        "Alliance for National Renewal (ARENA)",
+        "Alliance for National Renewal (ARN)",
+        "Civic Generation (GeCI)",
+        "Democratic Alternation for Change - Constructive Opposition Bloc (ADC-BOC)",
+        "Democratic Party of Guinea - African Democratic Rally (PDG-RDA)",
+        "Forces of Integrity for Development (FIDEL)",
+        "Guinea for Democracy and Balance (GDE)",
+        "Guinea United for Development (GUD)",
+        "Guinean Party for Progress and Development (PGPD)",
+        "Guinean Party for Rebirth and Progress (PGRP)",
+        "Guinean Popular Democratic Movement (MPDG)",
+        "Movement of Patriots for Development (MPD)",
+        "New Democratic Forces (NFD)",
+        "New Generation for the Republic (NGR)",
+        "Party for Peace and Development (PPD)",
+        "Rally for a Prosperous Guinea (RGP)",
+        "Rally for Renaissance and Development (RRD)",
+        "Rally for the Integral Development of Guinea (RDIG)",
+        "Rally of the Guinean People (RPG) Rainbow",
+        "Union for Progress and Renewal (URP)",
+        "Union for the Development of Guinea (UDG)",
+        "Union of Democratic Forces (UFD)",
+        "Union of the Forces of Change (UFC)"
+      ]
+    },
+    {
+      "country": "ZM",
+      "election_on": "2021-08-12",
+      "source": {
+        "url": "https://www.elections.org.zm/?p=3957",
+        "publisher": "Electoral Commission of Zambia",
+        "rights": "review_required",
+        "accessed_on": "2026-11-25",
+        "scope_note": "Party abbreviations listed for valid presidential nominations on 10 July 2021; expansion and legal status unverified."
+      },
+      "labels": [
+        "3RD LM",
+        "DP",
+        "EFF",
+        "LM",
+        "MMD",
+        "NAREP",
+        "NHP",
+        "PAC",
+        "PEP",
+        "PF",
+        "PNUP",
+        "SP",
+        "UNIP",
+        "UPND",
+        "UPPZ",
+        "ZUSD"
+      ]
+    }
+  ]
+}
