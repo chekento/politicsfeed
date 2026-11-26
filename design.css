@@ -427,6 +427,10 @@ input::placeholder,textarea::placeholder{color:#aac5d3;opacity:1}
 .pf-feedback-heading h2 {margin:.4rem 0;font-size:clamp(20px,4vw,26px)}
 .pf-feedback-heading small {color:var(--accent);letter-spacing:.12em}
 .pf-feedback-dialog form {display:grid;gap:.85rem}
+.pf-feedback-stepper {display:grid;grid-template-columns:44px minmax(0,auto) 44px;justify-content:center;align-items:center;gap:clamp(.4rem,3vw,1rem)}
+.pf-feedback-stepper .btn {min-width:44px;min-height:44px;padding:0;font-size:1.35rem}
+.pf-feedback-stepper .btn[aria-disabled="true"] {opacity:.55;cursor:default}
+#pf-feedback-show-results {min-height:44px;margin-block-end:1rem}
 .pf-feedback-dialog output {font-size:2.2rem;font-weight:700;font-variant-numeric:tabular-nums;color:var(--accent);text-align:center}
 .pf-feedback-dialog input[type=range] {width:100%;min-height:44px;accent-color:var(--accent)}
 .pf-feedback-range {display:flex;justify-content:space-between;font-size:.85rem}
@@ -447,6 +451,7 @@ input::placeholder,textarea::placeholder{color:#aac5d3;opacity:1}
 .pf-feedback-results {margin-block-start:1.5rem;padding-block-start:1rem;border-block-start:1px solid var(--muted)}
 .pf-feedback-results .heading {display:flex;align-items:center;justify-content:space-between;gap:.6rem;flex-wrap:wrap}
 .pf-feedback-results .heading h2 {margin:0}
+.pf-feedback-results .heading .btn {min-height:44px}
 .pf-result-metrics {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,145px),1fr));gap:.65rem;margin:.8rem 0}
 .pf-result-metrics .stat {min-width:0;min-height:0}
 .pf-result-metrics .num {font-size:clamp(18px,4vw,26px);overflow-wrap:anywhere}

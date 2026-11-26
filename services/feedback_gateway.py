@@ -7,7 +7,6 @@ import os
 import threading
 import time
 import urllib.request
-from urllib.error import HTTPError
 from datetime import datetime, timezone
 
 CHOICES = frozenset(("design","navigation","news","atlas","elections","parties","governments","local","speed","privacy"))
@@ -18,7 +17,9 @@ MAX_BODY = 10000
 LOCK = threading.Lock()
 ATTEMPTS = []
 RESULT_LOCK = threading.Lock()
+RESULT_REFRESH_LOCK = threading.Lock()
 RESULT_CACHE = None
+RESULT_GENERATION = 0
 RESULT_TTL = 30
 
 def validate(data):
@@ -94,10 +95,13 @@ def public_results(token, collector):
     global RESULT_CACHE
     if not collector:
         raise RuntimeError("collector not configured")
-    with RESULT_LOCK:
-        now=time.monotonic()
-        if RESULT_CACHE and RESULT_CACHE[0]==collector and now-RESULT_CACHE[1]<RESULT_TTL:
-            return RESULT_CACHE[2]
+    # Coalesce reads without holding the cache lock during the GitHub request.
+    with RESULT_REFRESH_LOCK:
+        with RESULT_LOCK:
+            now = time.monotonic()
+            if RESULT_CACHE and RESULT_CACHE[0] == collector and now - RESULT_CACHE[1] < RESULT_TTL:
+                return RESULT_CACHE[2]
+            generation = RESULT_GENERATION
         # Import here to avoid a circular module import at startup.
         from scripts.feedback_report import aggregate
         issues=[]
@@ -113,13 +117,17 @@ def public_results(token, collector):
                 "scores":[result["scores"].get(i,0) for i in range(1,51)],
                 "liked":result["liked"],
                 "as_of":datetime.now(timezone.utc).isoformat()}
-        RESULT_CACHE=(collector,time.monotonic(),public)
+        with RESULT_LOCK:
+            # An overlapping submission may already have invalidated this snapshot.
+            if RESULT_GENERATION == generation:
+                RESULT_CACHE = (collector, time.monotonic(), public)
         return public
 
 def invalidate_results():
-    global RESULT_CACHE
+    global RESULT_CACHE, RESULT_GENERATION
     with RESULT_LOCK:
-        RESULT_CACHE=None
+        RESULT_CACHE = None
+        RESULT_GENERATION += 1
 
 def application(environ,start_response):
     def reply(status,accepted=False,results=None):

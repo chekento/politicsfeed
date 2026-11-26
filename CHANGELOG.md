@@ -1,5 +1,7 @@
 # In Entwicklung nach Lab 0.1.38
 
+- In der Umfrage im Impressum lässt sich die Bewertung mit Plus und Minus in Zehntelpunkten einstellen. Das Gesamtergebnis ist direkt erreichbar. Eine laufende Ergebnisabfrage verzögert die Bestätigung der gespeicherten Stimme nicht.
+
 - Der Weltatlas enthält Polygone für alle 195 Projektländer. 29 zusätzliche Länderflächen, eine Länderauswahl direkt an der Karte und ein Detailzoom machen kleine Staaten und Inseln erreichbar. Der Export der Projektübersicht enthält die Galerie, den bedienbaren Weltatlas mit Regierungsquellen, die Quellen der 20 internationalen Institutionen und die 92 Teilziele.
 
 - Bei einem Ladefehler lässt sich die Atlas-Karte direkt erneut laden. Fehlen die Detailgrenzen, bleibt die Länderliste verfügbar und die freiwillige Standortzuordnung übernimmt keinen möglicherweise falschen Nachbarstaat.

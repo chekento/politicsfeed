@@ -19,9 +19,19 @@
   const trigger=document.getElementById("pf-feedback-open"),dialog=document.getElementById("pf-feedback-dialog");
   if(!trigger||!dialog)return;
   const form=dialog.querySelector("form"),slider=form.elements.rating,output=document.getElementById("pf-feedback-value"),status=document.getElementById("pf-feedback-status"),submit=form.querySelector("[type=submit]"),copy=document.getElementById("pf-feedback-copy");
-  const score=()=>new Intl.NumberFormat(document.documentElement.lang||"de",{minimumFractionDigits:1,maximumFractionDigits:1}).format(Number(slider.value)/10);
-  const refresh=()=>{output.textContent=score()+" / 5,0";slider.setAttribute("aria-valuetext",score()+" von 5");};
-  slider.addEventListener("input",refresh);refresh();
+  const decrease=document.getElementById("pf-feedback-decrease"),increase=document.getElementById("pf-feedback-increase");
+  const resultsTitle=document.getElementById("pf-feedback-results-title");
+  function refresh(){
+    const score=num(Number(slider.value)/10,1);
+    output.textContent=score+" / 5,0";
+    slider.setAttribute("aria-valuetext",score+" von 5");
+    decrease.setAttribute("aria-disabled",String(slider.value===slider.min));
+    increase.setAttribute("aria-disabled",String(slider.value===slider.max));
+  }
+  decrease.addEventListener("click",()=>{slider.stepDown();refresh();});
+  increase.addEventListener("click",()=>{slider.stepUp();refresh();});
+  slider.addEventListener("input",refresh);
+  document.getElementById("pf-feedback-show-results").addEventListener("click",()=>resultsTitle.focus());
   let endpoint=null,busy=false,resultsBusy=false,resultsQueued=false;
   async function config(){
     try{
@@ -39,7 +49,10 @@
   const resultsStatus=document.getElementById("pf-feedback-results-status"),resultsContent=document.getElementById("pf-feedback-results-content"),refreshResults=document.getElementById("pf-feedback-refresh");
   const labels=Object.fromEntries([...form.querySelectorAll("input[name=liked]")].map(el=>[el.value,el.closest("label").textContent.trim()]));
   function node(tag,cls,text){const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n;}
-  const num=n=>new Intl.NumberFormat("de-DE",{maximumFractionDigits:1}).format(n);
+  function num(n,minimumFractionDigits=0){
+    return new Intl.NumberFormat("de-DE",{minimumFractionDigits,maximumFractionDigits:1}).format(n);
+  }
+  refresh();
   function bar(label,count,total){
     const row=node("div","pf-result-bar");
     const heading=node("div","pf-result-label");heading.append(node("span","",label),node("strong","",num(count)+" · "+(total?num(100*count/total)+" %":"–")));
@@ -72,7 +85,9 @@
       const response=await fetch(endpoint+"/results",{cache:"no-store",credentials:"omit",redirect:"error",referrerPolicy:"no-referrer",signal:controller.signal});
       if(!response.ok)throw Error("unavailable");
       const d=validateResults(await response.json(),choices);
-      renderResults(d);resultsStatus.textContent="Datenstand: "+new Date(d.as_of).toLocaleString("de-DE");
+      if(!resultsQueued){
+        renderResults(d);resultsStatus.textContent="Datenstand: "+new Date(d.as_of).toLocaleString("de-DE");
+      }
     }catch{resultsStatus.textContent=resultsContent.hidden?"Gesamtergebnis derzeit nicht verfügbar.":"Aktualisierung fehlgeschlagen. Die zuletzt angezeigten Ergebnisse bleiben sichtbar.";}
     finally{clearTimeout(timer);resultsBusy=false;refreshResults.disabled=!endpoint;if(resultsQueued){resultsQueued=false;loadResults();}}
   }
@@ -91,12 +106,11 @@
     busy=true;submit.disabled=true;status.textContent="Feedback wird übertragen …";
     try{
       const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),22000);
-      let response;
-      try{response=await fetch(endpoint,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(collect()),credentials:"omit",referrerPolicy:"no-referrer",redirect:"error",signal:controller.signal});}finally{clearTimeout(timer);}
-      if(!response.ok)throw Error("not accepted");
-      const result=await response.json();
-      if(result.accepted!==true)throw Error("not confirmed");
-      form.reset();refresh();status.textContent="Vielen Dank! Ihre Rückmeldung wurde gespeichert.";document.getElementById("pf-feedback-results-title").focus();await loadResults(true);
+      try{
+        const response=await fetch(endpoint,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(collect()),credentials:"omit",referrerPolicy:"no-referrer",redirect:"error",signal:controller.signal});
+        if(!response.ok||(await response.json()).accepted!==true)throw Error("not confirmed");
+      }finally{clearTimeout(timer);}
+      form.reset();refresh();status.textContent="Vielen Dank! Ihre Rückmeldung wurde gespeichert.";resultsTitle.focus();loadResults(true);
     }catch{status.textContent="Speicherung nicht bestätigt. Ihre Eingaben bleiben erhalten. Bitte nicht sofort erneut senden.";}
     finally{busy=false;submit.disabled=!endpoint;}
   });

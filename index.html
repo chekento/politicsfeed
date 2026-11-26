@@ -107,9 +107,14 @@
 <dialog id="pf-feedback-dialog" class="pf-feedback-dialog" aria-labelledby="pf-feedback-title">
   <header class="pf-feedback-heading"><div><small>POLITICSFEED · COMMUNITY</small><h2 id="pf-feedback-title">Wie gefällt Ihnen PoliticsFeed?</h2></div><button id="pf-feedback-close" type="button" class="btn" aria-label="Umfrage schließen">×</button></header>
   <p>Ihre freiwillige Rückmeldung hilft uns, die App zu verbessern.</p>
+  <button id="pf-feedback-show-results" type="button" class="btn">Gesamtergebnis ansehen</button>
   <form id="pf-feedback-form">
     <label for="pf-feedback-rating"><strong>1. Wie bewerten Sie die App insgesamt?</strong></label>
-    <output id="pf-feedback-value" for="pf-feedback-rating">3,0 / 5,0</output>
+    <div class="pf-feedback-stepper">
+      <button id="pf-feedback-decrease" type="button" class="btn" aria-label="Bewertung um 0,1 Punkte senken">−</button>
+      <output id="pf-feedback-value" for="pf-feedback-rating">3,0 / 5,0</output>
+      <button id="pf-feedback-increase" type="button" class="btn" aria-label="Bewertung um 0,1 Punkte erhöhen">+</button>
+    </div>
     <input id="pf-feedback-rating" name="rating" type="range" min="1" max="50" step="1" value="30">
     <div class="pf-feedback-range"><span>0,1</span><span>5,0</span></div>
     <fieldset><legend>2. Was gefällt Ihnen besonders gut? (Mehrfachauswahl)</legend><div class="pf-feedback-options">

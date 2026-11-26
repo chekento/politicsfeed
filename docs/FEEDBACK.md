@@ -1,7 +1,7 @@
 # PoliticsFeed Community Feedback (Easter Egg)
 
 ## App
-Impressum & Feedback im Footer öffnen, dann das Umfrage-Icon. 0,1–5,0 Punkte (50 Schritte), zehn optionale Mehrfachauswahl-Merkmale und ein optionaler Freitext bis 1500 Zeichen. Kein Login, keine Standort-, Such- oder Partei-/Profilübernahme, kein automatischer Versand. Deutsch ist die erste Fassung; UI-Lokalisierung steht aus.
+Impressum & Feedback im Footer öffnen, dann das Umfrage-Icon. 0,1–5,0 Punkte (50 Schritte), zehn optionale Mehrfachauswahl-Merkmale und ein optionaler Freitext bis 1500 Zeichen. Plus und Minus ändern die Bewertung um je 0,1 Punkte. Der Regler lässt sich auch über die Tastatur bedienen. Über „Gesamtergebnis ansehen“ gelangen Sie direkt zur Auswertung. Kein Login, keine Standort-, Such- oder Partei-/Profilübernahme, kein automatischer Versand. Deutsch ist die erste Fassung. Die UI-Lokalisierung steht aus.
 
 Die Auslieferung ist absichtlich mit config/feedback.json enabled=false gesperrt. Solange kein freigegebener Dienst existiert, wird nichts versandt; freiwilliges Kopieren ist möglich, wenn der Browser Clipboard erlaubt. Keine dauerhafte Speicherung im Client. Keine Teststimmen in echten Issues. Bei einem nicht bestätigten Versand wird die Eingabe erhalten; unklarer Netzwerkfehler kann bereits eine Speicherung ausgelöst haben, daher kein automatischer Retry.
 
@@ -25,5 +25,6 @@ Interne Ausgabe: Anzahl, Durchschnitt mit zwei Dezimalstellen, 50 Bewertungsstuf
 ```sh
 python3 -m unittest discover -s tests -p test_feedback_gateway.py
 node tests/test_feedback.cjs
+python3 tests/feedback_ui.py
 ```
-End-to-End in isolierter Testumgebung mit Fake-Collector testen; anschließend bewusst freigegebener Test-Issue mit separater Testkennung, nicht als reale Bewertung zählen. Kein öffentlicher Start, bevor die Betreiber-/Impressumsangaben vervollständigt sind.
+Der Browser-Test nutzt Playwright und Chromium (bei Bedarf über `CHROMIUM_PATH` wählen). Er prüft den Einstieg, die Bewertung, den Versandfehler und die gemeinsame Auswertung am Test-Gateway mit simuliertem GitHub. Für die Betriebsabnahme einen freigegebenen Test-Issue mit separater Testkennung verwenden und aus der Live-Auswertung heraushalten. Kein öffentlicher Start, bevor die Betreiber-/Impressumsangaben vervollständigt sind.

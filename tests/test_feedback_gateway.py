@@ -2,6 +2,8 @@ import io
 import json
 import os
 import unittest
+from concurrent.futures import ThreadPoolExecutor
+from threading import Event
 from unittest.mock import patch
 from services import feedback_gateway as g
 from scripts.feedback_report import aggregate
@@ -64,6 +66,47 @@ class FeedbackTest(unittest.TestCase):
                 g.invalidate_results()
                 g.public_results("dummy","collector")
                 self.assertEqual(req.call_count,2)
+        finally:
+            g.invalidate_results()
+
+    def test_submission_does_not_wait_for_results_or_recache_outdated_snapshot(self):
+        read_started = Event()
+        release_read = Event()
+        issue = {
+            "title": g.TITLE, "number": 1, "user": {"login": "collector"},
+            "body": g.issue_body(self.data),
+        }
+        issues = []
+
+        def github_request(*args):
+            snapshot = list(issues)
+            read_started.set()
+            if not release_read.wait(5):
+                raise TimeoutError("test did not release results request")
+            return snapshot
+
+        g.invalidate_results()
+        config = {
+            "PF_FEEDBACK_ENABLED": "1", "PF_FEEDBACK_ORIGIN": "https://example.org",
+            "PF_FEEDBACK_GITHUB_TOKEN": "dummy",
+        }
+        try:
+            with (
+                patch.dict(os.environ, config, clear=True),
+                patch.object(g, "github_request", side_effect=github_request),
+                patch.object(g, "collect", side_effect=lambda *_: issues.append(issue)),
+                patch.object(g, "take_slot", return_value=True),
+                ThreadPoolExecutor(max_workers=2) as executor,
+            ):
+                read = executor.submit(g.public_results, "dummy", "collector")
+                try:
+                    self.assertTrue(read_started.wait(2))
+                    write = executor.submit(self.call, self.data)
+                    self.assertEqual(write.result(timeout=2), ("201 Created", {"accepted": True}))
+                finally:
+                    release_read.set()
+                self.assertEqual(read.result(timeout=2)["count"], 0)
+                self.assertEqual(g.public_results("dummy", "collector")["count"], 1)
         finally:
             g.invalidate_results()
 
