@@ -1,7 +1,7 @@
 "use strict";
 const assert=require("node:assert/strict");
 const g=require("../governments.js"),live=require("../live-catalog.js");
-const data=require("../data/coalitions.json"),archive=require("../data/elections/parliaments.json"),{codes}=require("../config/countries.json");
+const data=require("../data/coalitions.json"),archive=require("../data/elections/history/parliaments-2026-11-22.json"),{codes}=require("../config/countries.json");
 assert.equal(g.loadCoalitions(data,codes),data);
 for(const [country,expected,total] of [["DE",328,630],["AT",110,183],["LU",35,60],["FI",108,200],["NL",66,150]]){
  const r=data.records.find(x=>x.country===country),e=archive.records.find(x=>x.id===r.election.id);
