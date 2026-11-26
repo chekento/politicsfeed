@@ -43,6 +43,8 @@ REQUIRED = (
     "election-archive.js",
     "election-calendar.js",
     "parliament-results.js",
+    "election-history.js",
+    "election-history-ui.js",
     "institution-ui.js",
     "institutions.js",
     "eu-series.js",
