@@ -134,7 +134,29 @@ function resolveCabinetParty(member,country,parties){
  const hits=parties.filter(p=>p.country===country&&p.entity_kind!=="electoral_label"&&[p.official_name,p.short_name].some(n=>norm(n)===norm(e.label)));
  return hits.length===1?hits[0]:null;
 }
-  const api=Object.freeze({valid,load,coverage,search,validEvent,loadEvents,timeline,loadCabinets,cabinetFreshness,compareCabinets,resolveCabinetParty});
+
+  // Historical observations are separate from current membership and verified events.
+  function loadCabinetHistory(data,countries){
+    if(!data||data.schema!==1||!date(data.checked_on)||!Array.isArray(data.entries)||data.entries.length>6000)throw Error("cabinet history schema");
+    const ids=new Set(),counts=new Map();
+    for(const e of data.entries){
+      if(!e||!e.snapshot||!date(e.archived_on)||e.archived_on>data.checked_on||e.snapshot.source_checked_on>e.archived_on||
+        typeof e.archive_id!=="string"||!/^([a-z]{2})-\d{4}-\d{2}-\d{2}-r[1-9]\d{0,5}$/.test(e.archive_id)||
+        !e.archive_id.startsWith(e.snapshot.country.toLowerCase()+"-"+e.snapshot.source_checked_on+"-r")||ids.has(e.archive_id))throw Error("cabinet archive identity");
+      loadCabinets({schema:1,checked_on:e.archived_on,snapshots:[e.snapshot]},countries);
+      ids.add(e.archive_id);
+      counts.set(e.snapshot.country,(counts.get(e.snapshot.country)||0)+1);
+      if(counts.get(e.snapshot.country)>60)throw Error("cabinet archive window exceeds country limit");
+    }
+    return data;
+  }
+  function cabinetHistoryFor(history,country){
+    return (history?.entries||[]).filter(e=>e.snapshot.country===country).slice().sort((a,b)=>
+      b.snapshot.source_checked_on.localeCompare(a.snapshot.source_checked_on)||
+      b.archived_on.localeCompare(a.archived_on)||
+      Number(b.archive_id.split("-r").at(-1))-Number(a.archive_id.split("-r").at(-1)));
+  }
+  const api=Object.freeze({valid,load,coverage,search,validEvent,loadEvents,timeline,loadCabinets,cabinetFreshness,compareCabinets,resolveCabinetParty,loadCabinetHistory,cabinetHistoryFor});
   if(typeof window!=="undefined")window.PoliticsGovernments=api;
   if(typeof module!=="undefined"&&module.exports)module.exports=api;
 })();
