@@ -1269,6 +1269,7 @@ function elections(){
   if(state.electionTab==="parliaments"){
     view.append(window.PoliticsParliamentResults.render(electionCalendar.parliaments,state.parliamentCountry,{
       countries:ISO,countryName,t:L,locale:uiLocale(),
+      historyEndpoint:()=>liveCatalog.endpoint(),
       legislatureDirectory,
       openGovernment:code=>{
         state.governmentCountry=code;state.governmentSearch="";changeView("governments");
