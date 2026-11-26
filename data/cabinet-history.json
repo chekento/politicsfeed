@@ -1,0 +1,1112 @@
+{
+  "schema": 1,
+  "checked_on": "2026-11-26",
+  "policy": "Archived repository snapshots, not independent verification or proof of uninterrupted tenure.",
+  "entries": [
+    {
+      "archive_id": "at-2026-11-25-r1",
+      "archived_on": "2026-11-26",
+      "snapshot": {
+        "country": "AT",
+        "name": "Österreichische Bundesregierung",
+        "source_url": "https://www.bundeskanzleramt.gv.at/bundeskanzleramt/die-bundesregierung/bundesministerinnen-und-bundesminister.html?lang=en",
+        "source_checked_on": "2026-11-25",
+        "scope": "national_cabinet_members_listed",
+        "members": [
+          {
+            "office_id": "at-chancellor",
+            "person": "Christian Stocker",
+            "portfolio": "Bundeskanzler",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "at-housing-culture",
+            "person": "Andreas Babler",
+            "portfolio": "Vizekanzler; Wohnen, Kunst, Kultur, Medien und Sport",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "at-europe-family",
+            "person": "Claudia Bauer",
+            "portfolio": "Europa, Integration und Familie",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "at-infrastructure",
+            "person": "Peter Hanke",
+            "portfolio": "Innovation, Mobilität und Infrastruktur",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "at-economy",
+            "person": "Wolfgang Hattmannsdorfer",
+            "portfolio": "Wirtschaft, Energie und Tourismus",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "at-science",
+            "person": "Eva-Maria Holzleitner",
+            "portfolio": "Frauen, Wissenschaft und Forschung",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "at-interior",
+            "person": "Gerhard Karner",
+            "portfolio": "Inneres",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "at-finance",
+            "person": "Markus Marterbauer",
+            "portfolio": "Finanzen",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "at-foreign",
+            "person": "Beate Meinl-Reisinger",
+            "portfolio": "Europäische und internationale Angelegenheiten",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "at-social-health",
+            "person": "Korinna Schumann",
+            "portfolio": "Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "at-justice",
+            "person": "Anna Sporrer",
+            "portfolio": "Justiz",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "at-defence",
+            "person": "Klaudia Tanner",
+            "portfolio": "Landesverteidigung",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "at-agriculture",
+            "person": "Norbert Totschnig",
+            "portfolio": "Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "at-education",
+            "person": "Christoph Wiederkehr",
+            "portfolio": "Bildung",
+            "valid_from": null,
+            "valid_to": null
+          }
+        ]
+      }
+    },
+    {
+      "archive_id": "au-2026-11-25-r1",
+      "archived_on": "2026-11-26",
+      "snapshot": {
+        "country": "AU",
+        "name": "Albanese Cabinet",
+        "source_url": "https://www.pmc.gov.au/resources/ministerial-offices-departments-state-and-guide-responsibilities-6-november-2026",
+        "source_checked_on": "2026-11-25",
+        "source_document_date": "2026-11-06",
+        "scope": "national_cabinet_members_listed",
+        "members": [
+          {
+            "office_id": "au-prime-minister",
+            "person": "Anthony Albanese",
+            "portfolio": "Premierminister",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "au-defence",
+            "person": "Richard Marles",
+            "portfolio": "Verteidigung; Vizepremier",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "au-foreign",
+            "person": "Penny Wong",
+            "portfolio": "Auswärtiges",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "au-treasury",
+            "person": "Jim Chalmers",
+            "portfolio": "Schatzamt",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "au-finance",
+            "person": "Katy Gallagher",
+            "portfolio": "Finanzen, Frauen, öffentlicher Dienst, Verwaltungsdienste",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "au-trade",
+            "person": "Don Farrell",
+            "portfolio": "Handel, Tourismus und besondere Staatsaufgaben",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "au-home",
+            "person": "Tony Burke",
+            "portfolio": "Inneres, Einwanderung, Cybersicherheit und Kunst",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "au-health",
+            "person": "Mark Butler",
+            "portfolio": "Gesundheit, Alter und Teilhabe von Menschen mit Behinderungen",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "au-energy",
+            "person": "Chris Bowen",
+            "portfolio": "Klima und Energie",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "au-infrastructure",
+            "person": "Catherine King",
+            "portfolio": "Infrastruktur, Verkehr, Regionalentwicklung und Kommunen",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "au-employment",
+            "person": "Amanda Rishworth",
+            "portfolio": "Beschäftigung und Arbeitsbeziehungen",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "au-education",
+            "person": "Jason Clare",
+            "portfolio": "Bildung",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "au-justice",
+            "person": "Michelle Rowland",
+            "portfolio": "Generalstaatsanwältin",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "au-social",
+            "person": "Tanya Plibersek",
+            "portfolio": "Soziale Dienste",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "au-agriculture",
+            "person": "Julie Collins",
+            "portfolio": "Landwirtschaft, Fischerei und Forstwirtschaft",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "au-housing",
+            "person": "Clare O’Neil",
+            "portfolio": "Wohnen, Wohnungslosigkeit und Städte",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "au-resources",
+            "person": "Madeleine King",
+            "portfolio": "Rohstoffe und Nordaustralien",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "au-environment",
+            "person": "Murray Watt",
+            "portfolio": "Umwelt und Wasser",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "au-indigenous",
+            "person": "Malarndirri McCarthy",
+            "portfolio": "Angelegenheiten der indigenen Bevölkerung",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "au-communications",
+            "person": "Anika Wells",
+            "portfolio": "Kommunikation und Sport",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "au-defence-industry",
+            "person": "Pat Conroy",
+            "portfolio": "Verteidigungsindustrie und pazifische Inselstaaten",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "au-development",
+            "person": "Anne Aly",
+            "portfolio": "Internationale Entwicklung, Kleinunternehmen und Multikulturalität",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "au-industry",
+            "person": "Tim Ayres",
+            "portfolio": "Industrie, Innovation und Wissenschaft",
+            "valid_from": null,
+            "valid_to": null
+          }
+        ]
+      }
+    },
+    {
+      "archive_id": "ch-2026-11-25-r1",
+      "archived_on": "2026-11-26",
+      "snapshot": {
+        "country": "CH",
+        "name": "Schweizer Bundesrat",
+        "source_url": "https://www.admin.ch/de/bundesrat-mitglieder",
+        "source_checked_on": "2026-11-25",
+        "scope": "national_cabinet_members_listed",
+        "members": [
+          {
+            "office_id": "ch-wbf",
+            "person": "Guy Parmelin",
+            "portfolio": "Wirtschaft, Bildung und Forschung",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "ch-eda",
+            "person": "Ignazio Cassis",
+            "portfolio": "Auswärtige Angelegenheiten",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "ch-efd",
+            "person": "Karin Keller-Sutter",
+            "portfolio": "Finanzen",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "ch-uvek",
+            "person": "Albert Rösti",
+            "portfolio": "Umwelt, Verkehr, Energie und Kommunikation",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "ch-edi",
+            "person": "Elisabeth Baume-Schneider",
+            "portfolio": "Inneres",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "ch-ejpd",
+            "person": "Beat Jans",
+            "portfolio": "Justiz und Polizei",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "ch-vbs",
+            "person": "Martin Pfister",
+            "portfolio": "Verteidigung, Bevölkerungsschutz und Sport",
+            "valid_from": null,
+            "valid_to": null
+          }
+        ]
+      }
+    },
+    {
+      "archive_id": "de-2026-11-25-r1",
+      "archived_on": "2026-11-26",
+      "snapshot": {
+        "country": "DE",
+        "name": "Bundeskabinett",
+        "source_url": "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskabinett",
+        "source_checked_on": "2026-11-25",
+        "scope": "national_cabinet_members_listed",
+        "members": [
+          {
+            "office_id": "de-chancellor",
+            "person": "Friedrich Merz",
+            "portfolio": "Bundeskanzler",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "de-finance",
+            "person": "Lars Klingbeil",
+            "portfolio": "Finanzen",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "de-interior",
+            "person": "Alexander Dobrindt",
+            "portfolio": "Inneres",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "de-foreign",
+            "person": "Johann Wadephul",
+            "portfolio": "Auswärtiges",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "de-defence",
+            "person": "Boris Pistorius",
+            "portfolio": "Verteidigung",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "de-economy",
+            "person": "Katherina Reiche",
+            "portfolio": "Wirtschaft und Energie",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "de-research",
+            "person": "Dorothee Bär",
+            "portfolio": "Forschung, Technologie und Raumfahrt",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "de-justice",
+            "person": "Stefanie Hubig",
+            "portfolio": "Justiz und Verbraucherschutz",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "de-education",
+            "person": "Karin Prien",
+            "portfolio": "Bildung, Familie, Senioren, Frauen und Jugend",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "de-labour",
+            "person": "Alexander Schweitzer",
+            "portfolio": "Arbeit und Soziales",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "de-digital",
+            "person": "Karsten Wildberger",
+            "portfolio": "Digitales und Staatsmodernisierung",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "de-transport",
+            "person": "Steffen Bilger",
+            "portfolio": "Verkehr",
+            "valid_from": null,
+            "valid_to": null,
+            "appointment": {
+              "on": "2026-07-29",
+              "source_url": "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskabinett/steffen-bilger-2448424"
+            },
+            "party_evidence": {
+              "label": "CDU",
+              "kind": "public_official_biography",
+              "source_url": "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskabinett/steffen-bilger-2448424",
+              "checked_on": "2026-11-25"
+            }
+          },
+          {
+            "office_id": "de-environment",
+            "person": "Carsten Schneider",
+            "portfolio": "Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "de-health",
+            "person": "Carsten Linnemann",
+            "portfolio": "Gesundheit",
+            "valid_from": null,
+            "valid_to": null,
+            "appointment": {
+              "on": "2026-07-29",
+              "source_url": "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskabinett/carsten-linnemann-2448406"
+            },
+            "party_evidence": {
+              "label": "CDU",
+              "kind": "public_official_biography",
+              "source_url": "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskabinett/carsten-linnemann-2448406",
+              "checked_on": "2026-11-25"
+            }
+          },
+          {
+            "office_id": "de-agriculture",
+            "person": "Alois Rainer",
+            "portfolio": "Landwirtschaft, Ernährung und Heimat",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "de-development",
+            "person": "Reem Alabali Radovan",
+            "portfolio": "Wirtschaftliche Zusammenarbeit und Entwicklung",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "de-housing",
+            "person": "Verena Hubertz",
+            "portfolio": "Wohnen, Stadtentwicklung und Bauwesen",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "de-chancellery",
+            "person": "Nina Warken",
+            "portfolio": "Besondere Aufgaben / Bundeskanzleramt",
+            "valid_from": null,
+            "valid_to": null,
+            "appointment": {
+              "on": "2026-07-29",
+              "source_url": "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskabinett/nina-warken-2342850"
+            },
+            "party_evidence": {
+              "label": "CDU",
+              "kind": "public_official_biography",
+              "source_url": "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskabinett/nina-warken-2342850",
+              "checked_on": "2026-11-25"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "archive_id": "fi-2026-11-25-r1",
+      "archived_on": "2026-11-26",
+      "snapshot": {
+        "country": "FI",
+        "name": "Regierung Orpo",
+        "source_url": "https://valtioneuvosto.fi/en/governments/-/gov/orpo",
+        "source_checked_on": "2026-11-25",
+        "scope": "national_cabinet_members_listed",
+        "members": [
+          {
+            "office_id": "fi-prime-minister",
+            "person": "Petteri Orpo",
+            "portfolio": "Ministerpräsident",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "fi-finance",
+            "person": "Riikka Purra",
+            "portfolio": "Finanzen",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "fi-europe",
+            "person": "Joakim Strand",
+            "portfolio": "Europa und staatliche Beteiligungen",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "fi-foreign",
+            "person": "Elina Valtonen",
+            "portfolio": "Auswärtiges",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "fi-trade",
+            "person": "Ville Tavio",
+            "portfolio": "Außenhandel und Entwicklung",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "fi-justice",
+            "person": "Leena Meri",
+            "portfolio": "Justiz",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "fi-interior",
+            "person": "Mari Rantanen",
+            "portfolio": "Inneres",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "fi-transport",
+            "person": "Lulu Ranne",
+            "portfolio": "Verkehr und Kommunikation",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "fi-defence",
+            "person": "Antti Häkkänen",
+            "portfolio": "Verteidigung",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "fi-local",
+            "person": "Anna-Kaisa Ikonen",
+            "portfolio": "Kommunal- und Regionalverwaltung",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "fi-education",
+            "person": "Anders Adlercreutz",
+            "portfolio": "Bildung",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "fi-science",
+            "person": "Mari-Leena Talvitie",
+            "portfolio": "Wissenschaft und Kultur",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "fi-youth",
+            "person": "Mika Poutala",
+            "portfolio": "Jugend und Sport",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "fi-agriculture",
+            "person": "Sari Essayah",
+            "portfolio": "Land- und Forstwirtschaft",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "fi-employment",
+            "person": "Matias Marttinen",
+            "portfolio": "Beschäftigung",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "fi-economy",
+            "person": "Sakari Puisto",
+            "portfolio": "Wirtschaft",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "fi-health",
+            "person": "Wille Rydman",
+            "portfolio": "Soziales und Gesundheit",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "fi-social-security",
+            "person": "Karoliina Partanen",
+            "portfolio": "Soziale Sicherheit",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "fi-climate",
+            "person": "Sari Multala",
+            "portfolio": "Klima und Umwelt",
+            "valid_from": null,
+            "valid_to": null
+          }
+        ]
+      }
+    },
+    {
+      "archive_id": "lu-2026-11-25-r1",
+      "archived_on": "2026-11-26",
+      "snapshot": {
+        "country": "LU",
+        "name": "Gouvernement du Luxembourg",
+        "source_url": "https://gouvernement.lu/fr/gouvernement.html",
+        "source_checked_on": "2026-11-25",
+        "scope": "national_cabinet_members_listed",
+        "members": [
+          {
+            "office_id": "lu-prime-minister",
+            "person": "Luc Frieden",
+            "portfolio": "Premierminister",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "lu-foreign",
+            "person": "Xavier Bettel",
+            "portfolio": "Vizepremier; Außenhandel, Außenpolitik, Entwicklung und humanitäre Hilfe",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "lu-labour",
+            "person": "Marc Spautz",
+            "portfolio": "Arbeit",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "lu-agriculture",
+            "person": "Martine Hansen",
+            "portfolio": "Landwirtschaft, Ernährung, Weinbau, Verbraucherschutz und Sport",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "lu-education",
+            "person": "Claude Meisch",
+            "portfolio": "Bildung, Kinder, Jugend, Wohnen und Raumplanung",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "lu-economy",
+            "person": "Lex Delles",
+            "portfolio": "Wirtschaft, KMU, Energie und Tourismus",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "lu-defence",
+            "person": "Yuriko Backes",
+            "portfolio": "Verteidigung, Mobilität, öffentliche Bauten, Gleichstellung und Vielfalt",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "lu-family",
+            "person": "Max Hahn",
+            "portfolio": "Familie, Solidarität, Zusammenleben und Aufnahme",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "lu-finance",
+            "person": "Gilles Roth",
+            "portfolio": "Finanzen",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "lu-health",
+            "person": "Martine Deprez",
+            "portfolio": "Gesundheit und soziale Sicherheit",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "lu-interior",
+            "person": "Léon Gloden",
+            "portfolio": "Inneres",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "lu-digital",
+            "person": "Stéphanie Obertin",
+            "portfolio": "Digitalisierung, Forschung und Hochschulen",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "lu-environment",
+            "person": "Serge Wilmes",
+            "portfolio": "Umwelt, Klima, Biodiversität und öffentlicher Dienst",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "lu-justice",
+            "person": "Elisabeth Margue",
+            "portfolio": "Justiz; Medien, Konnektivität und Parlamentsbeziehungen",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "lu-culture",
+            "person": "Eric Thill",
+            "portfolio": "Kultur; delegiertes Tourismusressort",
+            "valid_from": null,
+            "valid_to": null
+          }
+        ]
+      }
+    },
+    {
+      "archive_id": "nl-2026-11-25-r1",
+      "archived_on": "2026-11-26",
+      "snapshot": {
+        "country": "NL",
+        "name": "Jetten cabinet",
+        "source_url": "https://www.government.nl/government/members-of-cabinet",
+        "source_checked_on": "2026-11-25",
+        "scope": "national_cabinet_members_listed",
+        "members": [
+          {
+            "office_id": "nl-prime-minister",
+            "person": "Rob Jetten",
+            "portfolio": "Ministerpräsident und allgemeine Angelegenheiten",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "nl-defence",
+            "person": "Dilan Yeşilgöz-Zegerius",
+            "portfolio": "Verteidigung; stellvertretende Ministerpräsidentin",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "nl-migration",
+            "person": "Bart van den Brink",
+            "portfolio": "Asyl und Migration; stellvertretender Ministerpräsident",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "nl-foreign",
+            "person": "Tom Berendsen",
+            "portfolio": "Auswärtiges",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "nl-trade-development",
+            "person": "Sjoerd Sjoerdsma",
+            "portfolio": "Außenhandel und Entwicklungszusammenarbeit",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "nl-justice",
+            "person": "David van Weel",
+            "portfolio": "Justiz und Sicherheit",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "nl-interior",
+            "person": "Pieter Heerma",
+            "portfolio": "Inneres und Königreichsbeziehungen",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "nl-housing",
+            "person": "Elanor Boekholt-O’Sullivan",
+            "portfolio": "Wohnen und Raumplanung",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "nl-education",
+            "person": "Rianne Letschert",
+            "portfolio": "Bildung, Kultur und Wissenschaft",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "nl-finance",
+            "person": "Eelco Heinen",
+            "portfolio": "Finanzen",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "nl-infrastructure",
+            "person": "Vincent Karremans",
+            "portfolio": "Infrastruktur und Wasserwirtschaft",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "nl-economy",
+            "person": "Heleen Herbert",
+            "portfolio": "Wirtschaft und Klima",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "nl-climate",
+            "person": "Stientje van Veldhoven-van der Meer",
+            "portfolio": "Klima und grünes Wachstum",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "nl-agriculture",
+            "person": "Jaimi van Essen",
+            "portfolio": "Landwirtschaft, Fischerei, Ernährungssicherheit und Natur",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "nl-social",
+            "person": "Hans Vijlbrief",
+            "portfolio": "Soziales und Beschäftigung",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "nl-work",
+            "person": "Thierry Aartsen",
+            "portfolio": "Arbeit und Teilhabe",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "nl-health",
+            "person": "Sophie Hermans",
+            "portfolio": "Gesundheit, Wohlfahrt und Sport",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "nl-care",
+            "person": "Mirjam Sterk",
+            "portfolio": "Langzeitpflege, Jugend und Sport",
+            "valid_from": null,
+            "valid_to": null
+          }
+        ]
+      }
+    },
+    {
+      "archive_id": "se-2026-11-25-r1",
+      "archived_on": "2026-11-26",
+      "snapshot": {
+        "country": "SE",
+        "name": "Geschäftsführende Regierung Kristersson",
+        "source_url": "https://www.government.se/government-of-sweden/",
+        "source_checked_on": "2026-11-25",
+        "scope": "national_cabinet_members_listed",
+        "government_status": "caretaker",
+        "status_source_url": "https://www.government.se/articles/2026/09/prime-minister-to-lead-caretaker-government/",
+        "status_checked_on": "2026-11-25",
+        "status_since": "2026-09-17",
+        "members": [
+          {
+            "office_id": "se-prime-minister",
+            "person": "Ulf Kristersson",
+            "portfolio": "Ministerpräsident",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "se-eu",
+            "person": "Jessica Rosencrantz",
+            "portfolio": "EU-Angelegenheiten",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "se-energy-industry",
+            "person": "Ebba Busch",
+            "portfolio": "Energie, Wirtschaft und Industrie; Vizepremierministerin",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "se-climate",
+            "person": "Romina Pourmokhtari",
+            "portfolio": "Klima und Umwelt",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "se-culture",
+            "person": "Parisa Liljestrand",
+            "portfolio": "Kultur",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "se-defence",
+            "person": "Pål Jonson",
+            "portfolio": "Verteidigung",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "se-civil-defence",
+            "person": "Carl-Oskar Bohlin",
+            "portfolio": "Zivilschutz",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "se-education",
+            "person": "Simona Mohamsson",
+            "portfolio": "Bildung und Integration",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "se-higher-education",
+            "person": "Lotta Edholm",
+            "portfolio": "Sekundarstufe II, Hochschulen und Forschung",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "se-employment",
+            "person": "Johan Britz",
+            "portfolio": "Beschäftigung",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "se-equality",
+            "person": "Nina Larsson",
+            "portfolio": "Gleichstellung",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "se-finance",
+            "person": "Elisabeth Svantesson",
+            "portfolio": "Finanzen",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "se-administration",
+            "person": "Erik Slottner",
+            "portfolio": "Öffentliche Verwaltung",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "se-financial-markets",
+            "person": "Niklas Wykman",
+            "portfolio": "Finanzmärkte; stellvertretender Finanzminister",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "se-foreign",
+            "person": "Maria Malmer Stenergard",
+            "portfolio": "Auswärtiges",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "se-development-trade",
+            "person": "Benjamin Dousa",
+            "portfolio": "Entwicklungszusammenarbeit und Außenhandel",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "se-social-health",
+            "person": "Jakob Forssmed",
+            "portfolio": "Soziales und öffentliche Gesundheit",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "se-social-security",
+            "person": "Anna Tenje",
+            "portfolio": "Ältere Menschen und soziale Sicherheit",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "se-social-services",
+            "person": "Camilla Waltersson Grönvall",
+            "portfolio": "Soziale Dienste",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "se-health-care",
+            "person": "Elisabet Lann",
+            "portfolio": "Gesundheitsversorgung",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "se-justice",
+            "person": "Gunnar Strömmer",
+            "portfolio": "Justiz",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "se-migration",
+            "person": "Johan Forssell",
+            "portfolio": "Migration",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "se-rural",
+            "person": "Peter Kullgren",
+            "portfolio": "Ländliche Angelegenheiten",
+            "valid_from": null,
+            "valid_to": null
+          },
+          {
+            "office_id": "se-infrastructure",
+            "person": "Andreas Carlson",
+            "portfolio": "Infrastruktur und Wohnen",
+            "valid_from": null,
+            "valid_to": null
+          }
+        ]
+      }
+    }
+  ]
+}
