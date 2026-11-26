@@ -1,0 +1,149 @@
+{
+  "schema": 1,
+  "checked_on": "2026-11-27",
+  "scope": "historical_events_only",
+  "records": [
+    {
+      "id": "party-event-de-1993-05-merger",
+      "country": "DE",
+      "event_on": "1993-05",
+      "precision": "month",
+      "kind": "merger",
+      "before": [
+        "Bündnis 90",
+        "Die Grünen"
+      ],
+      "after": [
+        "Bündnis 90/Die Grünen"
+      ],
+      "source": {
+        "url": "https://www.bpb.de/themen/zeit-kulturgeschichte/deutschland-chronik/132450/15-16-mai-1993/",
+        "authority": "Bundeszentrale für politische Bildung",
+        "kind": "public_history",
+        "checked_on": "2026-11-27"
+      },
+      "scope_note": "Historische Namens- und Ereignisangaben; kein Nachweis gegenwärtiger Registrierung oder rechtlicher Gesamtrechtsnachfolge."
+    },
+    {
+      "id": "party-event-de-2005-07-17-rename",
+      "country": "DE",
+      "event_on": "2005-07-17",
+      "precision": "day",
+      "kind": "rename",
+      "before": [
+        "Partei des Demokratischen Sozialismus (PDS)"
+      ],
+      "after": [
+        "Linkspartei.PDS"
+      ],
+      "source": {
+        "url": "https://www.bpb.de/kurz-knapp/lexika/handwoerterbuch-politisches-system/202012/die-linke/?p=all",
+        "authority": "Bundeszentrale für politische Bildung",
+        "kind": "public_history",
+        "checked_on": "2026-11-27"
+      },
+      "scope_note": "Historische Namens- und Ereignisangaben; kein Nachweis gegenwärtiger Registrierung oder rechtlicher Gesamtrechtsnachfolge."
+    },
+    {
+      "id": "party-event-de-2007-06-16-merger",
+      "country": "DE",
+      "event_on": "2007-06-16",
+      "precision": "day",
+      "kind": "merger",
+      "before": [
+        "Linkspartei.PDS",
+        "WASG"
+      ],
+      "after": [
+        "Die Linke"
+      ],
+      "source": {
+        "url": "https://www.mdr.de/geschichte/zeitgeschichte-gegenwart/politik-gesellschaft/die-linke-linkspartei-pds-wasg-vereinigung-100.html",
+        "authority": "Mitteldeutscher Rundfunk",
+        "kind": "public_broadcaster_history",
+        "checked_on": "2026-11-27"
+      },
+      "scope_note": "Historische Namens- und Ereignisangaben; kein Nachweis gegenwärtiger Registrierung oder rechtlicher Gesamtrechtsnachfolge."
+    },
+    {
+      "id": "party-event-de-2024-01-foundation",
+      "country": "DE",
+      "event_on": "2024-01",
+      "precision": "month",
+      "kind": "foundation",
+      "before": [],
+      "after": [
+        "Bündnis Sahra Wagenknecht – Vernunft und Gerechtigkeit (BSW)"
+      ],
+      "source": {
+        "url": "https://www.bundesverfassungsgericht.de/SharedDocs/Pressemitteilungen/DE/2025/bvg25-048.html",
+        "authority": "Bundesverfassungsgericht",
+        "kind": "court_notice",
+        "checked_on": "2026-11-27"
+      },
+      "scope_note": "Historische Namens- und Ereignisangaben; kein Nachweis gegenwärtiger Registrierung oder rechtlicher Gesamtrechtsnachfolge."
+    },
+    {
+      "id": "party-event-ca-2003-12-07-merger",
+      "country": "CA",
+      "event_on": "2003-12-07",
+      "precision": "day",
+      "kind": "merger",
+      "before": [
+        "Canadian Reform Conservative Alliance",
+        "Progressive Conservative Party of Canada"
+      ],
+      "after": [
+        "Conservative Party of Canada"
+      ],
+      "source": {
+        "url": "https://www.ourcommons.ca/procedure-and-practice-3/App08-e.html",
+        "authority": "House of Commons of Canada",
+        "kind": "parliament_history",
+        "checked_on": "2026-11-27"
+      },
+      "scope_note": "Datum der amtlichen Registrierung nach Fusion; nicht Datum beider interner Zustimmungsbeschlüsse."
+    },
+    {
+      "id": "party-event-gb-1988-03-03-merger",
+      "country": "GB",
+      "event_on": "1988-03-03",
+      "precision": "day",
+      "kind": "merger",
+      "before": [
+        "Liberal Party",
+        "Social Democratic Party"
+      ],
+      "after": [
+        "Social and Liberal Democrats"
+      ],
+      "source": {
+        "url": "https://liberalhistory.org.uk/history/the-liberal-democrats/",
+        "authority": "Liberal Democrat History Group",
+        "kind": "party_history",
+        "checked_on": "2026-11-27"
+      },
+      "scope_note": "Historische Namens- und Ereignisangaben; kein Nachweis gegenwärtiger Registrierung oder rechtlicher Gesamtrechtsnachfolge."
+    },
+    {
+      "id": "party-event-gb-1989-10-rename",
+      "country": "GB",
+      "event_on": "1989-10",
+      "precision": "month",
+      "kind": "rename",
+      "before": [
+        "Social and Liberal Democrats"
+      ],
+      "after": [
+        "Liberal Democrats"
+      ],
+      "source": {
+        "url": "https://liberalhistory.org.uk/history/the-liberal-democrats/",
+        "authority": "Liberal Democrat History Group",
+        "kind": "party_history",
+        "checked_on": "2026-11-27"
+      },
+      "scope_note": "Historische Namens- und Ereignisangaben; kein Nachweis gegenwärtiger Registrierung oder rechtlicher Gesamtrechtsnachfolge."
+    }
+  ]
+}
