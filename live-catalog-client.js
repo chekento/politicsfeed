@@ -39,7 +39,7 @@
         const retained=current?.supplements||fallback.get(dataset)?.model||{};
         const payload={...envelope.payload};
         supplements={};
-        for(const key of (dataset==="elections" ? ["europeSeries","campaign"] : ["legislatures","cabinets"])){
+        for(const key of (dataset==="elections" ? ["europeSeries","campaign"] : ["legislatures","cabinets","cabinetHistory"])){
           if(!Object.hasOwn(payload,key) && retained[key])payload[key]=retained[key];
           if(Object.hasOwn(payload,key))supplements[key]=payload[key];
         }
