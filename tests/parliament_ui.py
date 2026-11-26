@@ -31,7 +31,7 @@ with subprocess.Popen(["python3","-m","http.server","8786","--bind","127.0.0.1"]
                         picker.locator("summary").click()
                     search.fill(code)
                     picker.locator(f"[data-country={code}]").press("Enter")
-                    assert detail.locator("h3").evaluate("el=>el===document.activeElement")
+                    expect(detail.locator(":scope > h3")).to_be_focused()
                 select("BS")
                 assert detail.locator("tbody tr").count()==2
                 assert detail.locator("tbody td strong").all_text_contents()==["33","8"]
