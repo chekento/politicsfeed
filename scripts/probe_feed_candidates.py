@@ -17,6 +17,8 @@ QUEUE=ROOT/"config/source-discovery-20261125.json"
 def prepare(candidate):
     if candidate.get("enabled") is not False or candidate.get("status")!="discovery" or candidate.get("rights_status")!="review_required":
         raise ValueError("Not an inactive review candidate")
+    if candidate.get("endpoint_verification")!="provider_link_confirmed":
+        raise ValueError("Provider link has not been confirmed")
     url=candidate.get("candidate_endpoint")
     doc=candidate.get("documentation")
     if not isinstance(url,str) or not isinstance(doc,str):
@@ -34,6 +36,7 @@ def prepare(candidate):
 def inspect_candidate(candidate, *, probe=False, fetcher=fetch_source):
     row={"id":candidate["id"],"country":candidate["country"],
          "scope":candidate["scope"],"status":"not_probed","rights_status":"review_required",
+         "endpoint_verification":candidate.get("endpoint_verification","unverified"),
          "eligible_for_activation":False}
     try:
         source=prepare(candidate)
