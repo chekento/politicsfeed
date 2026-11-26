@@ -1,0 +1,157 @@
+{
+  "schema": 1,
+  "checked_on": "2026-11-27",
+  "notice": "Historical official coalition milestones; not evidence of current participation. Seat linkage refers only to the dated parliamentary election source, not current chamber membership.",
+  "records": [
+    {
+      "id": "coalition-de-2025-05-05",
+      "country": "DE",
+      "event_on": "2025-05-05",
+      "event_kind": "agreement_signed",
+      "name": "Koalitionsvertrag 2025",
+      "source_url": "https://www.bundesregierung.de/breg-de/aktuelles/koalitionsvertrag-2025-2340970",
+      "source_checked_on": "2026-11-27",
+      "members": [
+        {
+          "label": "CDU",
+          "role": "coalition_partner",
+          "election_label": "Christian Democratic Union (CDU)"
+        },
+        {
+          "label": "CSU",
+          "role": "coalition_partner",
+          "election_label": "Christian Social Union of Bavaria (CSU)"
+        },
+        {
+          "label": "SPD",
+          "role": "coalition_partner",
+          "election_label": "Social Democratic Party (SPD)"
+        }
+      ],
+      "election": {
+        "id": "DE-LC01-E20250223",
+        "expected_seats": 630
+      }
+    },
+    {
+      "id": "coalition-at-2025-03-03",
+      "country": "AT",
+      "event_on": "2025-03-03",
+      "event_kind": "government_formed",
+      "name": "Bundesregierung Stocker",
+      "source_url": "https://www.bundeskanzleramt.gv.at/bundeskanzleramt/geschichte/regierungen-seit-1945.html?lang=en",
+      "source_checked_on": "2026-11-27",
+      "members": [
+        {
+          "label": "ÖVP",
+          "role": "coalition_partner",
+          "election_label": "People's Party (ÖVP)"
+        },
+        {
+          "label": "SPÖ",
+          "role": "coalition_partner",
+          "election_label": "Social Democratic Party (SPÖ)"
+        },
+        {
+          "label": "NEOS",
+          "role": "coalition_partner",
+          "election_label": "NEOS (“New Austria”)"
+        }
+      ],
+      "election": {
+        "id": "AT-LC01-E20240929",
+        "expected_seats": 183
+      }
+    },
+    {
+      "id": "coalition-lu-2023-11-17",
+      "country": "LU",
+      "event_on": "2023-11-17",
+      "event_kind": "government_formed",
+      "name": "Regierung Frieden",
+      "source_url": "https://gouvernement.lu/en/dossiers/2023/formation-gouvernement-2023.html",
+      "source_checked_on": "2026-11-27",
+      "members": [
+        {
+          "label": "CSV",
+          "role": "coalition_partner",
+          "election_label": "Christian Social People's Party (CSV)"
+        },
+        {
+          "label": "DP",
+          "role": "coalition_partner",
+          "election_label": "Democratic Party (PD/DP)"
+        }
+      ],
+      "election": {
+        "id": "LU-LC01-E20231008",
+        "expected_seats": 60
+      }
+    },
+    {
+      "id": "coalition-fi-2023-06-20",
+      "country": "FI",
+      "event_on": "2023-06-20",
+      "event_kind": "government_formed",
+      "name": "Regierung Orpo",
+      "source_url": "https://valtioneuvosto.fi/-/10616/paaministeri-orpon-hallitus-nimitettiin?languageId=en_US",
+      "source_checked_on": "2026-11-27",
+      "members": [
+        {
+          "label": "KOK",
+          "role": "coalition_partner",
+          "election_label": "National Coalition Party (KOK)"
+        },
+        {
+          "label": "PS",
+          "role": "coalition_partner",
+          "election_label": "The Finns Party (PS)"
+        },
+        {
+          "label": "SFP/RKP",
+          "role": "coalition_partner",
+          "election_label": "Swedish People’s Party of Finland"
+        },
+        {
+          "label": "KD",
+          "role": "coalition_partner",
+          "election_label": "Christian Democrats (KD)"
+        }
+      ],
+      "election": {
+        "id": "FI-LC01-E20230402",
+        "expected_seats": 200
+      }
+    },
+    {
+      "id": "coalition-nl-2026-02-23",
+      "country": "NL",
+      "event_on": "2026-02-23",
+      "event_kind": "government_formed",
+      "name": "Regierung Jetten",
+      "source_url": "https://www.government.nl/latest/news/2026/02/23/jetten-government-sworn-in",
+      "source_checked_on": "2026-11-27",
+      "members": [
+        {
+          "label": "D66",
+          "role": "coalition_partner",
+          "election_label": "Democrats 66 (D66)"
+        },
+        {
+          "label": "VVD",
+          "role": "coalition_partner",
+          "election_label": "People's Party for Freedom and Democracy (VVD)"
+        },
+        {
+          "label": "CDA",
+          "role": "coalition_partner",
+          "election_label": "Christian Democratic Appeal (CDA)"
+        }
+      ],
+      "election": {
+        "id": "NL-LC01-E20251029",
+        "expected_seats": 150
+      }
+    }
+  ]
+}
