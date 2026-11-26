@@ -35,11 +35,11 @@
     function install(dataset,envelope,via){
       const current=latest.get(dataset);
       let supplements;
-      if((dataset==="elections" || dataset==="governments") && envelope?.payload){
+      if((dataset==="elections" || dataset==="governments" || dataset==="parties") && envelope?.payload){
         const retained=current?.supplements||fallback.get(dataset)?.model||{};
         const payload={...envelope.payload};
         supplements={};
-        for(const key of (dataset==="elections" ? ["europeSeries","campaign"] : ["legislatures","cabinets","cabinetHistory","coalitions"])){
+        for(const key of (dataset==="elections" ? ["europeSeries","campaign"] : dataset==="parties"?["history"]:["legislatures","cabinets","cabinetHistory","coalitions"])){
           if(!Object.hasOwn(payload,key) && retained[key])payload[key]=retained[key];
           if(Object.hasOwn(payload,key))supplements[key]=payload[key];
         }
