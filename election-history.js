@@ -38,6 +38,31 @@ function compareResults(before,after){
  });
  return {kind:before.id===after.id?"same_election_revision":"different_elections_exact_labels_only",rows};
 }
-  const api=Object.freeze({validateManifest,validateCountry,compareResults});
+
+  async function readBytes(url,max,signal,fetcher){
+    const r=await fetcher(url,{signal,cache:"no-store",credentials:"omit",redirect:"error",referrerPolicy:"no-referrer",headers:{Accept:"application/json"}});
+    if(!r.ok||!/^application\/(?:[\w.+-]+\+)?json(?:\s*;|$)/i.test(r.headers.get("content-type")||"")||Number(r.headers.get("content-length"))>max||!r.body?.getReader)throw Error("archive response");
+    const reader=r.body.getReader(),chunks=[];let n=0;
+    try{for(;;){const {done,value}=await reader.read();if(done)break;n+=value.byteLength;if(n>max)throw Error("archive size");chunks.push(value)}}
+    catch(e){await reader.cancel().catch(()=>{});throw e}
+    const bytes=new Uint8Array(n);let i=0;for(const chunk of chunks){bytes.set(chunk,i);i+=chunk.byteLength}return bytes;
+  }
+  async function fetchCountry(endpoint,country,codes,{fetcher=fetch,digest=globalThis.crypto?.subtle,signal}={}){
+    if(!codes.includes(country)||!digest)throw Error("archive unavailable");
+    // Caller must supply the already configured, validated live-catalog endpoint.
+    const base=new URL(endpoint);
+    if(base.protocol!=="https:"||base.username||base.password||base.port||base.search||base.hash||!base.pathname.endsWith("/"))throw Error("archive endpoint");
+    const directory=new URL("election-history/",base);
+    const parse=b=>JSON.parse(new TextDecoder("utf-8",{fatal:true}).decode(b));
+    const manifest=validateManifest(parse(await readBytes(new URL("manifest.json",directory),256*1024,signal,fetcher)),codes);
+    const entry=manifest.countries.find(r=>r.country===country);
+    if(!entry)return null;
+    const bytes=await readBytes(new URL(entry.file,directory),entry.bytes,signal,fetcher);
+    if(bytes.byteLength!==entry.bytes)throw Error("archive length");
+    const hash=Array.from(new Uint8Array(await digest.digest("SHA-256",bytes)),v=>v.toString(16).padStart(2,"0")).join("");
+    if(hash!==entry.sha256)throw Error("archive integrity");
+    return validateCountry(parse(bytes),entry,manifest);
+  }
+  const api=Object.freeze({validateManifest,validateCountry,compareResults,fetchCountry});
   if(typeof module==="object"&&module.exports)module.exports=api;else window.PoliticsElectionHistory=api;
 })();
