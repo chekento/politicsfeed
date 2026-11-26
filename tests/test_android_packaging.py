@@ -31,6 +31,7 @@ with TemporaryDirectory() as directory:
     assert not (output / ".github").exists()
     assert not (output / "tests").exists()
     assert not (output / "data/staging").exists(), "Unreviewed staged data must not ship in APK"
+    assert not (output / "data/elections/history").exists(), "Historical source snapshots must remain separate from APK"
     assert not (output / "docs/repository").exists()
     assert not (output / "docs/screenshots").exists(), "Documentation screenshots must not inflate the APK"
 
