@@ -75,3 +75,15 @@ node scripts/preview_reviewed_party_merge.cjs /tmp/party-review.json YYYY-MM-DD 
 Freigabedatei an SHA-256 der exakten Staging-Datei gebunden, einzeln geprüfte Quell- und Rechtebelege obligatorisch. Kommerzielle IPU-Nutzung erfordert separate Erlaubnis. Dubletten anhand ID und normalisiertem Namen/Alias im selben Land werden abgelehnt. Die Vorschau schreibt ausschließlich stdout, aktualisiert weder den produktiven Katalog noch seine Statistik. Nach tatsächlicher Freigabe die Vorschau im isolierten Arbeitszweig übernehmen, mit scripts/party_catalog.py validate und report alle abhängigen Dateien regenerieren, Live-Catalog-Validator und Browser-/Android-Tests ausführen. Kein aktueller Parteirechtsstatus wird aus historischen Wahldaten abgeleitet.
 
 22 Assertions der Konvertierungs- und Freigabefunktionen in isolierter JS-Ausführung bestanden (einschließlich synthetischer Freigabe, nicht real). Kein tatsächlicher Freigabedatensatz, kein produktiver Import, kein vollständiger Node-/CI-Lauf. Potenzieller Bestand 1794 Kandidaten in 159 Ländern, aktiver Bestand unverändert 1672 in 149. Keine neue Gesamtbewertung.
+
+## Historisches Parlamentswahlarchiv – 27.11.2026
+
+Der vorhandene IPU-Katalog vom 22.11.2026 wurde im privaten Zweig unverändert als Referenzdatei `data/elections/history/parliaments-2026-11-22.json` gesichert. Er enthält 193 Länderberichte, 142 Länder mit mindestens einer numerischen Sitzangabe, 1071 Ergebniszeilen (8 explizite null-Sitzwerte), Wahlzeitraum 01.02.1994 bis 05.11.2026. Das ist ein Ausgangsbestand mit höchstens einem Wahlbericht pro Land und keine vollständige historische Wahlserie. Kein neuer externer Quellenabruf. IPU CC BY-NC-SA 4.0; kommerzielle Nutzung nur nach separater Genehmigung. Die Quelle und Lizenz bleiben in jedem generierten Länderpaket erhalten.
+
+```sh
+node scripts/collect_election_history.cjs data/elections/history/parliaments-2026-11-22.json > /tmp/election-history.json
+node scripts/export_election_history.cjs /tmp/politicsfeed-history-new data/elections/history/parliaments-2026-11-22.json
+node tests/test_election_history.cjs
+```
+
+Mehrere datierte Katalogstände werden anhand der Wahl-ID und normalisierter Ergebnisdaten zu einzelnen Beobachtungen zusammengeführt, nicht zu scheinbar neuen Wahlen. Abweichende Fassungen bleiben getrennt; fehlende oder unbekannte Sitzangaben werden nicht als Nullsitze interpretiert. Export erzeugt neue lokale Verzeichnisse mit Länderdateien, SHA-256 und einem Index; keine Veröffentlichung oder Überschreibung vorhandener Verzeichnisse. Pro Land derzeit 512 KiB Grenze; vor Überschreitung in Zeitabschnitte teilen. Archivquellen werden nicht in die APK eingebettet. Zwölf isolierte Assertions der Kollektionsfunktion mit tatsächlichem Repository-Referenzbestand bestanden. Vollständige Node-Export-/Packaging-/CI-/Browser-/Android-Tests nicht ausgeführt. Keine UI- oder Netz-Anbindung des Langzeit-Wahlarchivs in diesem Schritt, keine neue APK, kein Fortschrittswert ohne Neubewertung. Vor Deployment Rechte prüfen, autorisierten Host einrichten und Abruf mit Hash-/Schema-/Größenvalidierung sowie explizitem Offline-Verhalten implementieren.
