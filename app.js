@@ -31,6 +31,7 @@ let governmentRegistry={entities:[],loaded:false,issues:[]};
 let governmentEvents={events:[],loaded:false,issues:[]};
 let cabinetDirectory=null;
 let cabinetHistory=null;
+let coalitionDirectory=null;
 let electionRegistry={data:null,valid:false,issues:[]};
 let internationalElections=new Map();
 let electionCalendar={checkedOn:null,events:[]};
@@ -883,6 +884,33 @@ function cabinetHistoryPanel(current){
   select.addEventListener("change",paint);paint();return p;
 }
 
+function coalitionPanel(code){
+  const p=E("section","panel coalition-workspace");
+  p.append(E("h2","","Koalitionsgeschichte"),info("Amtlich dokumentierte Ereignisse. Die berechneten Sitzanteile beziehen sich auf das verknüpfte Wahlergebnis, nicht auf die heutige Parlamentsbesetzung oder gesicherte Unterstützung bei Abstimmungen."));
+  const rows=(coalitionDirectory?.records||[]).filter(r=>code==="ALL"||r.country===code).slice().sort((a,b)=>b.event_on.localeCompare(a.event_on)||a.id.localeCompare(b.id));
+  if(!rows.length){p.append(info(coalitionDirectory?"Für diese Auswahl sind noch keine Koalitionsereignisse erfasst.":"Koalitionsdaten sind nicht verfügbar."));return p;}
+  const labels={agreement_signed:"Koalitionsvertrag unterzeichnet",government_formed:"Regierung gebildet",membership_changed:"Beteiligung geändert",agreement_ended:"Koalitionsvereinbarung beendet"};
+  for(const r of rows){
+    const d=E("details","coalition-entry");d.open=code!=="ALL";
+    d.append(E("summary","",flag(r.country)+" "+countryName(r.country)+" · "+r.event_on),E("h3","",r.name),info(labels[r.event_kind]),info("Quellenprüfung: "+r.source_checked_on));
+    const partners=E("div","coalition-partners");
+    for(const m of r.members){const x=E("span","badge",m.label+(m.role==="external_support"?" · externe Unterstützung":""));partners.append(x);}
+    d.append(partners,A("Amtlichen Ereignisbeleg öffnen ↗",r.source_url,"btn outline"));
+    const election=(electionCalendar.parliaments?.records||[]).find(e=>e.country===r.country&&e.id===r.election?.id);
+    const seats=window.PoliticsGovernments.coalitionSeats(r,election);
+    if(seats){
+      const metrics=E("div","stats");metrics.append(stat("Koalitionssitze",seats.seats+"/"+seats.total,"Wahlstand "+election.start),stat("Absolute Mehrheit",seats.threshold,"Rechnerische Schwelle"));
+      d.append(metrics);
+      const bar=E("progress");bar.max=seats.total;bar.value=seats.seats;bar.setAttribute("aria-label","Koalitionssitze zum Wahlergebnis: "+seats.seats+" von "+seats.total);d.append(bar,info(seats.majority?"Rechnerisch absolute Mehrheit im referenzierten Wahlergebnis.":"Rechnerisch keine absolute Mehrheit im referenzierten Wahlergebnis."));
+      const breakdown=E("div","coalition-partner-seats");for(const group of seats.groups)breakdown.append(E("p","note",group.label+" · "+group.seats+" Sitze"));d.append(breakdown);
+      const chamber=election.id.split("-").slice(0,2).join("-");
+      d.append(A("Historischen Wahlbericht öffnen ↗","https://data.ipu.org/parliament/"+r.country+"/"+chamber+"/election/"+election.id+"/","btn outline"),info("Wahldaten: Inter-Parliamentary Union · Parline · CC BY-NC-SA 4.0"));
+    }else d.append(info("Keine belastbare Sitzberechnung: Das passende vollständige und nicht vorläufige Wahlergebnis ist nicht verfügbar."));
+    p.append(d);
+  }
+  return p;
+}
+
 function cabinetPanel(code){
   const p=E("section","panel cabinet-workspace"),rows=cabinetDirectory?.snapshots||[];
   p.append(E("div","eyebrow","CABINET REGISTER · AMTSINHABER"),E("h2","","Kabinettsübersicht"));
@@ -960,7 +988,7 @@ function governments(){
     const more=B(L("governmentShowMore"),()=>{const start=list.children.length,end=Math.min(start+20,found.length);appendCards(start,end);governmentVisibleCount=end;status.textContent=L("governmentPageCount",{shown:end,total:found.length});more.hidden=end>=found.length;const heading=list.children[start]?.querySelector('h3');if(heading){heading.tabIndex=-1;heading.focus({preventScroll:true})}},"btn outline");more.hidden=governmentVisibleCount>=found.length;paging.append(status,more);country.append(paging);
   }
   view.append(country);
-  view.append(cabinetPanel(state.governmentCountry));
+  view.append(cabinetPanel(state.governmentCountry),coalitionPanel(state.governmentCountry));
   if(state.governmentCountry!=="ALL"){
     const code=state.governmentCountry;
     const profile=window.PoliticsLegislatures.render(legislatureDirectory,code,{t:L,locale:uiLocale(),countryName});
@@ -1270,6 +1298,7 @@ function elections(){
     view.append(window.PoliticsParliamentResults.render(electionCalendar.parliaments,state.parliamentCountry,{
       countries:ISO,countryName,t:L,locale:uiLocale(),
       historyEndpoint:()=>liveCatalog.endpoint(),
+      coalitionPanel:code=>coalitionPanel(code),
       legislatureDirectory,
       openGovernment:code=>{
         state.governmentCountry=code;state.governmentSearch="";changeView("governments");
@@ -1984,6 +2013,7 @@ function applyLiveCatalog(dataset,model){
     legislatureDirectory=model?.legislatures||null;
     cabinetDirectory=model?.cabinets||null;
     cabinetHistory=model?.cabinetHistory||null;
+    coalitionDirectory=model?.coalitions||null;
     governmentRegistry={entities:model?.registry.entities||[],loaded:Boolean(model?.registry.valid),issues:model?.registry.issues||[]};
     governmentEvents={events:model?.events.events||[],loaded:Boolean(model?.events.valid),issues:model?.events.issues||[]};
   }
@@ -2253,6 +2283,10 @@ async function loadBundledLegislatures(){
   }catch(err){console.warn("PoliticsFeed chamber directory:",err)}
 }
 
+async function loadBundledCoalitions(){
+  try{const r=await fetch("data/coalitions.json",{cache:"no-store"});if(!r.ok)throw Error("Coalition data missing");coalitionDirectory=window.PoliticsGovernments.loadCoalitions(await r.json(),ISO);}
+  catch(err){coalitionDirectory=null;console.warn("PoliticsFeed coalition data:",err);}
+}
 async function loadBundledCabinetHistory(){
   try{const r=await fetch("data/cabinet-history.json",{cache:"no-store"});if(!r.ok)throw Error("Cabinet history missing");cabinetHistory=window.PoliticsGovernments.loadCabinetHistory(await r.json(),ISO);}
   catch(err){cabinetHistory=null;console.warn("PoliticsFeed cabinet history:",err);}
@@ -2350,7 +2384,7 @@ async function boot(){
   await Promise.allSettled([
     loadBundledNews(), loadBundledParties(), loadMediaLinks(),
     loadPartyRegisters(), loadSourceHistory(), loadNewsHistory(),
-    loadBundledGovernments(), loadBundledCabinets(), loadBundledCabinetHistory(), loadBundledLegislatures(), loadBundledRegions(), loadBundestagResults(),
+    loadBundledGovernments(), loadBundledCabinets(), loadBundledCabinetHistory(), loadBundledCoalitions(), loadBundledLegislatures(), loadBundledRegions(), loadBundestagResults(),
     loadStartingLocale(), loadBundledElectionArchives()
   ]);
   window.PoliticsFeedSubscriptions.load(state.userSources,state.persist);
@@ -2364,10 +2398,12 @@ async function boot(){
   if(legislatureDirectory)governmentRevisions.legislatures=legislatureDirectory.checked_on;
   if(cabinetDirectory){governmentRevisions.cabinets=cabinetDirectory.checked_on;for(const s of cabinetDirectory.snapshots)governmentRevisions["cabinet:"+s.country]=s.source_checked_on;}
   if(cabinetHistory){governmentRevisions.cabinetHistory=cabinetHistory.checked_on;for(const e of cabinetHistory.entries)governmentRevisions["cabinet-archive:"+e.archive_id]=e.archived_on;}
+  if(coalitionDirectory){governmentRevisions.coalitions=coalitionDirectory.checked_on;for(const r of coalitionDirectory.records)governmentRevisions["coalition:"+r.id]=r.source_checked_on;}
   liveCatalog.setBundled("governments",{
     legislatures:legislatureDirectory,
     ...(cabinetDirectory?{cabinets:cabinetDirectory}:{}),
     ...(cabinetHistory?{cabinetHistory}:{}),
+    ...(coalitionDirectory?{coalitions:coalitionDirectory}:{}),
     registry:{entities:governmentRegistry.entities,valid:governmentRegistry.loaded,issues:governmentRegistry.issues},
     events:{events:governmentEvents.events,valid:governmentEvents.loaded,issues:governmentEvents.issues}
   },Object.values(governmentRevisions).sort().at(-1),governmentRevisions);
