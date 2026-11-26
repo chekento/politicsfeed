@@ -1,6 +1,7 @@
 "use strict";
 (function(){
   const calendar=typeof module==="object"?require("./election-calendar.js"):window.PoliticsElectionCalendar;
+  const partyHistory=typeof module==="object"?require("./party-history.js"):window.PoliticsPartyHistory;
   const governments=typeof module==="object"?require("./governments.js"):window.PoliticsGovernments;
   const legislatures=typeof module==="object"?require("./legislatures.js"):window.PoliticsLegislatures;
   const districts=typeof module==="object"?require("./district-boundaries.js"):window.PoliticsDistricts;
@@ -120,7 +121,13 @@
         if(coverage.countries_in_scope!==countries.length||coverage.candidate_party_entries!==ids.size||
            coverage.countries_with_candidate_entries!==started||coverage.countries_without_entries!==countries.length-started||
            coverage.reviewed_party_entries!==reviews||coverage.fully_covered_countries!==0)throw Error("party totals");
-        return {model:{registry,coverage},day:registry.generated_on};
+        const model={registry,coverage},revisions={registry:registry.generated_on};
+        if(Object.hasOwn(payload,"history")){
+          model.history=partyHistory.validate(payload.history,countries);
+          revisions.history=model.history.checked_on;
+          for(const event of model.history.records)revisions["party-event:"+event.id]=event.source.checked_on;
+        }
+        return {model,revisions,day:Object.values(revisions).sort().at(-1)};
       }
       case "governments": {
         const registry=governments.load(payload.registry,countries);
