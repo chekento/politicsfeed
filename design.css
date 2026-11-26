@@ -496,3 +496,21 @@ input::placeholder,textarea::placeholder{color:#aac5d3;opacity:1}
 .cabinet-history summary{min-height:44px;cursor:pointer}
 .cabinet-history .field{width:100%;max-width:100%;margin-block:.5rem}
 .cabinet-history-content{display:grid;gap:.5rem;min-width:0;overflow-wrap:anywhere}
+
+/* Historical election comparison */
+.election-history-panel{min-width:0;margin-block:.8rem}
+.election-history-panel>summary{min-height:44px;cursor:pointer;align-content:center;font-weight:700}
+.election-history-content,.election-history-diff{display:grid;gap:.75rem;min-width:0}
+.election-history-controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:.6rem}
+.election-history-controls label{display:grid;gap:.4rem;min-width:0}
+.election-history-controls select{width:100%;min-width:0}
+.election-history-table{width:100%;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.election-history-table th:first-child{text-align:start}
+.election-history-table td{text-align:end}
+.election-history-bars{display:grid;gap:.6rem;min-width:0}
+.election-history-bar{display:grid;grid-template-columns:minmax(0,2fr) minmax(45px,1fr) auto;align-items:center;gap:.45rem;overflow-wrap:anywhere}
+.election-history-bar progress{width:100%;accent-color:var(--accent,#19b6a0)}
+.election-history-bar strong{grid-column:3;text-align:end;font-variant-numeric:tabular-nums}
+@media(max-width:480px){.election-history-table{font-size:.8rem}.election-history-table th,.election-history-table td{padding:.35rem .2rem}}
+@media(prefers-reduced-motion:no-preference){.election-history-diff{animation:pf-detail-arrival 220ms ease both}}
+.reduce-motion .election-history-diff{animation:none!important}
