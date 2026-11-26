@@ -10,6 +10,22 @@ from playwright.sync_api import sync_playwright, expect
 
 ROOT=Path(__file__).resolve().parents[1]
 BASE="https://catalog.example.org/live-data/v1/"
+
+# The client retains bundled supplements that an older server omits.
+# The synthetic release must therefore be dated at least as late as those supplements.
+FIXTURE_DAY=subprocess.check_output(
+    ["node", "-e", """
+        const live=require('./live-catalog.js');
+        const {loadPayload}=require('./scripts/publish_live_catalogs.cjs');
+        const {codes}=require('./config/countries.json');
+        const days=Object.keys(live.limits).map(name=>live.prepare(name,loadPayload(name),codes).day);
+        console.log(days.sort().at(-1));
+    """], cwd=ROOT, text=True,
+).strip()
+
+def edition_time(time_of_day):
+    return f"{FIXTURE_DAY}T{time_of_day}:00.000Z"
+
 def read(name):
     return json.loads((ROOT/name).read_text())
 
@@ -32,7 +48,7 @@ def packages():
     next(row for row in directory["nodes"] if row.get("official_code")=="06415")["name"]="Hanau Testausgabe"
     raw={"regions":{"directory":directory,"boundaries":read("data/geo/germany-districts.geojson")},"elections":{"calendar":calendar,"parliaments":read("data/elections/parliaments.json"),"institutions":read("data/elections/institutions.json"),"europe":read("data/elections/european-parliament.json"),"europeSeries":read("data/elections/europe-series.json"),"campaign":read("data/elections/campaign.json")},"parties":{"registry":registry,"coverage":coverage},
          "governments":{"registry":gov,"chronicle":read("data/government-events.json"),"legislatures":chambers}}
-    return {dataset:{"schema":1,"dataset":dataset,"published_at":"2026-11-25T11:00:00.000Z","payload":payload}
+    return {dataset:{"schema":1,"dataset":dataset,"published_at":edition_time("11:00"),"payload":payload}
             for dataset,payload in raw.items()}
 
 server=subprocess.Popen(["python3","-m","http.server","8785","--bind","127.0.0.1"],cwd=ROOT,
@@ -57,7 +73,7 @@ try:
             route.fulfill(json=data[dataset],headers={"access-control-allow-origin":"*"})
         page=browser.new_page(viewport={"width":390,"height":844})
         page.on("pageerror",lambda error:errors.append(str(error)))
-        page.clock.set_fixed_time("2026-11-25T12:00:00Z")
+        page.clock.set_fixed_time(edition_time("12:00"))
         page.route(BASE+"*.json",endpoint)
         page.goto("http://127.0.0.1:8785/#settings",wait_until="networkidle")
         assert not calls,"Unconnected app must never call the live server"
@@ -76,12 +92,12 @@ try:
         # An older server can publish a fresh calendar without re-sending both supplements.
         del data["elections"]["payload"]["campaign"],data["elections"]["payload"]["europeSeries"]
         del data["governments"]["payload"]["legislatures"]
-        data["governments"]["published_at"]="2026-11-25T11:15:00.000Z"
-        data["regions"]["published_at"]="2026-11-25T11:15:00.000Z"
+        data["governments"]["published_at"]=edition_time("11:15")
+        data["regions"]["published_at"]=edition_time("11:15")
         data["regions"]["payload"]["boundaries"]["features"].pop()
-        data["elections"]["published_at"]="2026-11-25T11:15:00.000Z"
+        data["elections"]["published_at"]=edition_time("11:15")
         data["elections"]["payload"]["calendar"]["events"][-1]["area"]="Testwahlgebiet B"
-        data["parties"]["published_at"]="2026-11-25T11:15:00.000Z"
+        data["parties"]["published_at"]=edition_time("11:15")
         data["parties"]["payload"]["coverage"]["candidate_party_entries"]=0
         page.get_by_role("button",name="Aktualisieren",exact=True).click()
         expect(page.locator("[data-calendar-id=fixture-election]")).to_contain_text("Testwahlgebiet B")
@@ -94,9 +110,9 @@ try:
         page.get_by_label("Automatisch bei geöffneter App prüfen",exact=False).check()
         assert page.evaluate("legislatureDirectory.profiles.DE.chambers.length")==2
         page.locator("[data-destination=elections]").click()
-        data["elections"]["published_at"]="2026-11-25T12:15:00.000Z"
+        data["elections"]["published_at"]=edition_time("12:15")
         data["elections"]["payload"]["calendar"]["events"][-1]["area"]="Testwahlgebiet C"
-        page.clock.set_fixed_time("2026-11-25T12:31:00Z")
+        page.clock.set_fixed_time(edition_time("12:31"))
         page.evaluate("window.dispatchEvent(new Event('online'))")
         expect(page.get_by_role("button",name="Neue Daten anzeigen")).to_be_visible()
         expect(page.locator("[data-calendar-id=fixture-election]")).to_contain_text("Testwahlgebiet B")
@@ -104,7 +120,7 @@ try:
         expect(page.locator("[data-calendar-id=fixture-election]")).to_contain_text("Testwahlgebiet C")
 
         # Older data must not replace the already accepted publication.
-        data["elections"]["published_at"]="2026-11-25T11:00:00.000Z"
+        data["elections"]["published_at"]=edition_time("11:00")
         data["elections"]["payload"]["calendar"]["events"][-1]["area"]="Alte Revision"
         page.get_by_role("button",name="Aktualisieren",exact=True).click()
         expect(page.locator("[data-live-catalog-status=elections]")).to_contain_text("neueren Stand")
