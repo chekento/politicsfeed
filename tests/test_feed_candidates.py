@@ -7,7 +7,7 @@ from probe_feed_candidates import inspect_candidate, prepare
 
 class FeedProbeTest(unittest.TestCase):
     def setUp(self):
-        self.c={"id":"candidate","country":"AA","name":"Example","scope":"regional_news","transport":"rss","documentation":"https://example.org/docs","candidate_endpoint":"https://example.org/rss","enabled":False,"status":"discovery","rights_status":"review_required"}
+        self.c={"id":"candidate","country":"AA","name":"Example","scope":"regional_news","transport":"rss","documentation":"https://example.org/docs","candidate_endpoint":"https://example.org/rss","endpoint_verification":"provider_link_confirmed","enabled":False,"status":"discovery","rights_status":"review_required"}
     def test_inventory_does_not_contact_provider(self):
         fetch=Mock()
         row=inspect_candidate(self.c,fetcher=fetch)
@@ -22,7 +22,7 @@ class FeedProbeTest(unittest.TestCase):
         self.assertNotIn("title",row)
         self.assertFalse(fetch.call_args.args[0]["enabled"])
     def test_unsafe_or_unreviewed(self):
-        for changes in ({"enabled":True},{"candidate_endpoint":"http://example.org/rss"},{"candidate_endpoint":"https://other.org/rss"},{"candidate_endpoint":"https://example.org@other.org/rss"},{"transport":"api"},{"candidate_endpoint":None}):
+        for changes in ({"endpoint_verification":"unverified"},{"enabled":True},{"candidate_endpoint":"http://example.org/rss"},{"candidate_endpoint":"https://other.org/rss"},{"candidate_endpoint":"https://example.org@other.org/rss"},{"transport":"api"},{"candidate_endpoint":None}):
             fetch=Mock()
             row=inspect_candidate(dict(self.c,**changes),probe=True,fetcher=fetch)
             self.assertEqual(row["status"],"needs_endpoint_review")
