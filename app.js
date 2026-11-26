@@ -30,6 +30,7 @@ let legislatureDirectory=null;
 let governmentRegistry={entities:[],loaded:false,issues:[]};
 let governmentEvents={events:[],loaded:false,issues:[]};
 let cabinetDirectory=null;
+let cabinetHistory=null;
 let electionRegistry={data:null,valid:false,issues:[]};
 let internationalElections=new Map();
 let electionCalendar={checkedOn:null,events:[]};
@@ -853,6 +854,35 @@ const governmentRoleKeys={
   national_executive:"govRoleExecutive",ministry:"govRoleMinistry",head_of_state:"govRolePresident",
   other_public_institution:"govRoleInstitution",subnational_executive:"govRoleRegional",legislature:"govRoleLegislature"
 };
+function cabinetHistoryPanel(current){
+  const p=E("details","cabinet-history");
+  const entries=window.PoliticsGovernments.cabinetHistoryFor(cabinetHistory,current.country);
+  p.append(E("summary","","Historische Datenstände · "+entries.length),info("Archivierte Quellenstände belegen weder eine lückenlose Amtszeit noch automatisch eine Ernennung oder Entlassung."));
+  if(!entries.length){p.append(info("Für dieses Land ist noch kein Archivstand verfügbar."));return p;}
+  const select=E("select","field");select.setAttribute("aria-label","Historischen Kabinettsstand auswählen");
+  for(const e of entries)select.append(new Option("Quellenstand "+e.snapshot.source_checked_on+" · Revision "+e.archive_id.split("-r").at(-1),e.archive_id));
+  const body=E("div","cabinet-history-content");p.append(select,body);
+  function paint(){
+    const e=entries.find(row=>row.archive_id===select.value);if(!e)return;
+    const s=e.snapshot;body.replaceChildren();
+    body.append(info("Archiviert am "+e.archived_on+" · "+s.members.length+" Amtszuordnungen"),A("Historische Quellenadresse öffnen ↗",s.source_url,"btn outline"));
+    if(s.source_checked_on<=current.source_checked_on){
+      const report=window.PoliticsGovernments.compareCabinets({snapshots:[s]},{snapshots:[current]});
+      const changes=report.rows[0]?.changes||[];
+      body.append(E("h3","","Vergleich mit dem geladenen Stand"));
+      if(!changes.length)body.append(info("Keine Unterschiede bei Amtsinhabern, Ressortbezeichnungen oder Regierungsstatus festgestellt."));
+      else{
+        const labels={office_added_to_snapshot:"Zusätzlich erfasstes Amt",office_missing_from_snapshot:"Nicht mehr im Datenstand enthalten",office_holder_difference:"Abweichender Amtsinhaber",portfolio_label_difference:"Abweichende Ressortbezeichnung",status_difference:"Abweichender Regierungsstatus"};
+        for(const change of changes)body.append(E("p","note",(labels[change.kind]||"Unterschied")+" · "+[change.before,change.after].filter(Boolean).join(" → ")));
+      }
+    }else body.append(info("Archivstand jünger als der geladene Kabinettsstand; Vergleich nicht verfügbar."));
+    const list=E("div","cabinet-members");
+    for(const m of s.members){const card=E("article","cabinet-member");card.append(E("small","",m.portfolio),E("strong","",m.person));list.append(card);}
+    body.append(list);
+  }
+  select.addEventListener("change",paint);paint();return p;
+}
+
 function cabinetPanel(code){
   const p=E("section","panel cabinet-workspace"),rows=cabinetDirectory?.snapshots||[];
   p.append(E("div","eyebrow","CABINET REGISTER · AMTSINHABER"),E("h2","","Kabinettsübersicht"));
@@ -883,7 +913,7 @@ function cabinetPanel(code){
       }
       grid.append(card);
     }
-    d.append(grid);p.append(d);
+    d.append(grid,cabinetHistoryPanel(s));p.append(d);
   }
   return p;
 }
@@ -1952,6 +1982,7 @@ function applyLiveCatalog(dataset,model){
   if(dataset==="governments"){
     legislatureDirectory=model?.legislatures||null;
     cabinetDirectory=model?.cabinets||null;
+    cabinetHistory=model?.cabinetHistory||null;
     governmentRegistry={entities:model?.registry.entities||[],loaded:Boolean(model?.registry.valid),issues:model?.registry.issues||[]};
     governmentEvents={events:model?.events.events||[],loaded:Boolean(model?.events.valid),issues:model?.events.issues||[]};
   }
@@ -2221,6 +2252,10 @@ async function loadBundledLegislatures(){
   }catch(err){console.warn("PoliticsFeed chamber directory:",err)}
 }
 
+async function loadBundledCabinetHistory(){
+  try{const r=await fetch("data/cabinet-history.json",{cache:"no-store"});if(!r.ok)throw Error("Cabinet history missing");cabinetHistory=window.PoliticsGovernments.loadCabinetHistory(await r.json(),ISO);}
+  catch(err){cabinetHistory=null;console.warn("PoliticsFeed cabinet history:",err);}
+}
 async function loadBundledCabinets(){
   try{const r=await fetch("data/cabinets.json",{cache:"no-store"});if(!r.ok)throw Error("Cabinet data missing");cabinetDirectory=window.PoliticsGovernments.loadCabinets(await r.json(),ISO);}
   catch(err){cabinetDirectory=null;console.warn("PoliticsFeed cabinet data:",err);}
@@ -2314,7 +2349,7 @@ async function boot(){
   await Promise.allSettled([
     loadBundledNews(), loadBundledParties(), loadMediaLinks(),
     loadPartyRegisters(), loadSourceHistory(), loadNewsHistory(),
-    loadBundledGovernments(), loadBundledCabinets(), loadBundledLegislatures(), loadBundledRegions(), loadBundestagResults(),
+    loadBundledGovernments(), loadBundledCabinets(), loadBundledCabinetHistory(), loadBundledLegislatures(), loadBundledRegions(), loadBundestagResults(),
     loadStartingLocale(), loadBundledElectionArchives()
   ]);
   window.PoliticsFeedSubscriptions.load(state.userSources,state.persist);
@@ -2327,9 +2362,11 @@ async function boot(){
   const governmentRevisions=window.PoliticsLiveCatalog.governmentRevisions(governmentRegistry.entities,governmentEvents.events);
   if(legislatureDirectory)governmentRevisions.legislatures=legislatureDirectory.checked_on;
   if(cabinetDirectory){governmentRevisions.cabinets=cabinetDirectory.checked_on;for(const s of cabinetDirectory.snapshots)governmentRevisions["cabinet:"+s.country]=s.source_checked_on;}
+  if(cabinetHistory){governmentRevisions.cabinetHistory=cabinetHistory.checked_on;for(const e of cabinetHistory.entries)governmentRevisions["cabinet-archive:"+e.archive_id]=e.archived_on;}
   liveCatalog.setBundled("governments",{
     legislatures:legislatureDirectory,
     ...(cabinetDirectory?{cabinets:cabinetDirectory}:{}),
+    ...(cabinetHistory?{cabinetHistory}:{}),
     registry:{entities:governmentRegistry.entities,valid:governmentRegistry.loaded,issues:governmentRegistry.issues},
     events:{events:governmentEvents.events,valid:governmentEvents.loaded,issues:governmentEvents.issues}
   },Object.values(governmentRevisions).sort().at(-1),governmentRevisions);
