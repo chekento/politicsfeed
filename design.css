@@ -514,3 +514,12 @@ input::placeholder,textarea::placeholder{color:#aac5d3;opacity:1}
 @media(max-width:480px){.election-history-table{font-size:.8rem}.election-history-table th,.election-history-table td{padding:.35rem .2rem}}
 @media(prefers-reduced-motion:no-preference){.election-history-diff{animation:pf-detail-arrival 220ms ease both}}
 .reduce-motion .election-history-diff{animation:none!important}
+
+/* Historical coalition analysis */
+.coalition-workspace{min-width:0;margin-block:.8rem}
+.coalition-entry{border-top:1px solid var(--muted);padding:.65rem 0;overflow-wrap:anywhere}
+.coalition-entry summary{min-height:44px;cursor:pointer;font-weight:700}
+.coalition-partners,.coalition-partner-seats{display:flex;flex-wrap:wrap;gap:.5rem;margin-block:.6rem}
+.coalition-entry progress{width:100%;accent-color:var(--accent,#19b6a0)}
+@media(prefers-reduced-motion:no-preference){.coalition-entry[open]{animation:pf-detail-arrival 220ms ease both}}
+.reduce-motion .coalition-entry{animation:none!important}
