@@ -8,6 +8,7 @@ import subprocess
 import time
 from playwright.sync_api import sync_playwright
 ROOT=Path(__file__).resolve().parents[1]
+GOVERNMENT_EVENTS=json.loads((ROOT/'data/government-events.json').read_text())['events']
 OUT=ROOT/'artifacts'/'visual';OUT.mkdir(parents=True,exist_ok=True)
 server=subprocess.Popen(['python3','-m','http.server','8766','--bind','127.0.0.1'],cwd=ROOT,stdout=subprocess.DEVNULL,stderr=subprocess.STDOUT)
 try:
@@ -142,10 +143,10 @@ try:
      assert page.locator('.hero h1').inner_text()=='Regierungs-Chronik'
      assert page.locator('.sidebar [data-view="governments"]').get_attribute('aria-current')=='page'
      page.get_by_label('Chronik nach Land filtern',exact=True).select_option('FR')
-     assert page.locator('.gov-event-grid .gov-event-card').count()==1
+     assert page.locator('.gov-event-grid .gov-event-card').count()==sum(event['country_iso2']=='FR' for event in GOVERNMENT_EVENTS)
      page.get_by_label('Chronik nach Land filtern',exact=True).select_option('ALL')
      page.evaluate('window.scrollTo(0,0)')
-     assert page.locator('.gov-event-grid .gov-event-card').count()==7
+     assert page.locator('.gov-event-grid .gov-event-card').count()==len(GOVERNMENT_EVENTS)
      assert page.locator('.gov-event-grid .gov-event-card').first.bounding_box()['y']<height-80
      assert page.evaluate('document.documentElement.scrollWidth')<=width+2
      page.screenshot(animations="disabled",path=str(OUT/f'design-{device}-chronicle.png'))

@@ -3,11 +3,13 @@ const assert=require("node:assert/strict");
 const fs=require("node:fs");
 const os=require("node:os");
 const path=require("node:path");
+const {mock}=require("node:test");
 const live=require("../live-catalog.js");
-const {publish}=require("../scripts/publish_live_catalogs.cjs");
+const {publish,loadPayload}=require("../scripts/publish_live_catalogs.cjs");
 const {codes}=require("../config/countries.json");
-const issued=new Date().toISOString();
-const earlier="2026-11-17T12:00:00.000Z";
+const sourceDays=Object.keys(live.limits).map(name=>live.prepare(name,loadPayload(name),codes).day);
+const issued=sourceDays.sort().at(-1)+"T12:00:00.000Z";
+const clock=mock.method(Date,"now",()=>Date.parse(issued));
 const dir=fs.mkdtempSync(path.join(os.tmpdir(),"catalog-"));
 try{
   publish(dir,issued);
@@ -22,8 +24,9 @@ try{
   assert.deepEqual(live.validate(parties,"parties",codes).model.history,parties.payload.history);
   assert.throws(()=>live.validate(elections,"governments",codes),/format/);
   assert.throws(()=>live.validate({...elections,schema:2},"elections",codes),/format/);
-  assert.throws(()=>live.validate({...elections,published_at:earlier},"elections",codes),/source date/);
   const edition=live.validate(elections,"elections",codes);
+  const earlier=new Date(Date.parse(edition.day)-86_400_000).toISOString();
+  assert.throws(()=>live.validate({...elections,published_at:earlier},"elections",codes),/source date/);
   assert.equal(edition.model.parliaments.records.length,elections.payload.parliaments.records.length);
   const legacy=live.prepare("elections",{calendar:elections.payload.calendar},codes);
   assert.ok(live.isOlder(legacy,edition));
@@ -52,7 +55,10 @@ try{
   assert.equal(live.directory("https://example.org/live-data/v1"),"https://example.org/live-data/v1/");
   for(const url of ["http://example.org/","https://127.0.0.1/","https://a.local/","https://example.org/path?token=x","https://name@example.org/"])
     assert.throws(()=>live.directory(url),/endpoint/);
-}finally{fs.rmSync(dir,{recursive:true,force:true})}
+}finally{
+  clock.mock.restore();
+  fs.rmSync(dir,{recursive:true,force:true});
+}
 (async()=>{
   const replaced=await live.fetchPackage("https://example.org/elections.json","elections",{fetcher:async(_,opts)=>{
     assert.equal(opts.credentials,"omit");assert.equal(opts.redirect,"error");assert.equal(opts.referrerPolicy,"no-referrer");

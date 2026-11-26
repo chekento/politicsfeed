@@ -8,17 +8,22 @@ const {codes}=require("../config/countries.json");
 const root=path.resolve(__dirname,"..");
 const json=file=>JSON.parse(fs.readFileSync(path.join(root,file),"utf8"));
 
-function publish(output,issuedAt, selected=Object.keys(live.limits)){
-  const payloads={
+const payloads={
     regions:()=>({directory:json("config/regions.json"),boundaries:json("data/geo/germany-districts.geojson")}),
     elections:()=>({calendar:json("data/elections/calendar.json"),parliaments:json("data/elections/parliaments.json"),institutions:json("data/elections/institutions.json"),europe:json("data/elections/european-parliament.json"),europeSeries:json("data/elections/europe-series.json"),campaign:json("data/elections/campaign.json")}),
     parties:()=>({registry:json("data/parties.json"),coverage:json("data/party-coverage.json"),history:json("data/party-history.json")}),
     governments:()=>({registry:json("data/governments.json"),chronicle:json("data/government-events.json"),legislatures:json("data/legislatures.json"),cabinets:json("data/cabinets.json"),cabinetHistory:json("data/cabinet-history.json"),coalitions:json("data/coalitions.json")})
-  };
+};
+
+function loadPayload(dataset){
+  if(!Object.hasOwn(payloads,dataset))throw Error("Unknown dataset: "+dataset);
+  return payloads[dataset]();
+}
+
+function publish(output,issuedAt, selected=Object.keys(live.limits)){
   const directory=path.join(output,"v1");
   const files=selected.map(dataset=>{
-    if(!Object.hasOwn(payloads,dataset))throw Error("Unknown dataset: "+dataset);
-    const payload=payloads[dataset]();
+    const payload=loadPayload(dataset);
     const envelope={schema:1,dataset,published_at:issuedAt,payload};
     live.validate(envelope,dataset,codes);
     const file=path.join(directory,dataset+".json");
@@ -51,4 +56,4 @@ if(require.main===module){
     catch(error){console.error(error.message);process.exitCode=1}
   }
 }
-module.exports={publish};
+module.exports={publish,loadPayload};

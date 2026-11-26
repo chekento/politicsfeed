@@ -9,8 +9,10 @@ assert.equal(entries.valid,true);
 const events=JSON.parse(fs.readFileSync("data/government-events.json","utf8"));
 const result=gov.loadEvents(events,entries.entities,ISO);
 assert.equal(result.valid,true);
-assert.equal(result.events.length,7);
-assert.deepEqual(new Set(result.events.map(x=>x.country_iso2)),new Set(["FR","DK","SI","NO","JP","LV","UA"]));
+assert.equal(result.events.length,events.events.length);
+for(const country of ["FR","DK","SI","NO","JP","LV","UA","DE"]){
+  assert.ok(result.events.some(event=>event.country_iso2===country), country);
+}
 for(const event of result.events){
   assert.equal(gov.validEvent(event,entries.entities,ISO),true);
   assert.ok(entries.entities.some(x=>x.id===event.institution_id&&x.country_iso2===event.country_iso2));
@@ -25,11 +27,13 @@ assert.equal(gov.validEvent({...sample,scope_note:"no"},entries.entities,ISO),fa
 assert.equal(gov.validEvent({...sample,source_kind:"rss_guess"},entries.entities,ISO),false);
 assert.equal(gov.validEvent({...sample,event_type:"election_result"},entries.entities,ISO),false);
 assert.equal(gov.loadEvents({...events,events:[sample,sample]},entries.entities,ISO).valid,false);
-assert.equal(gov.timeline(result.events,"NO").length,1);
-const all=gov.timeline(result.events);
-assert.equal(all[0].country_iso2,"JP");
-assert.equal(all[all.length-1].country_iso2,"FR");
+assert.deepEqual(gov.timeline(result.events,"NO").map(event=>event.id).sort(),
+  result.events.filter(event=>event.country_iso2==="NO").map(event=>event.id).sort());
+const days=gov.timeline(result.events).map(event=>event.effective_on);
+assert.deepEqual(days,[...days].sort().reverse());
 assert.equal(gov.timeline(result.events,"AD").length,0);
-assert.equal(result.events.filter(x=>x.event_type==="cabinet_reshuffle").length,2);
+const germanReshuffle=result.events.find(event=>event.id==="gov-event-de-2026-07-29-reshuffle");
+assert.equal(germanReshuffle?.event_type,"cabinet_reshuffle");
+assert.equal(germanReshuffle.effective_on,"2026-07-29");
 console.log("Official government notice evidence, timing, references and chronology passed.");
 
