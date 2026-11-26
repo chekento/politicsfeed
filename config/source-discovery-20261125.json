@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "reviewed_on": "2026-11-25",
-  "policy": "Research queue only. No automatic activation, no coverage credit, no assumption of endpoint reachability or redistribution rights. Never treat an institution's remit as comprehensive national coverage.",
+  "reviewed_on": "2026-11-27",
+  "policy": "Research queue only. No automatic activation, no coverage credit, no assumption of endpoint reachability or redistribution rights. Never treat an institution's remit as comprehensive national coverage. Endpoint discovery is not XML import or rights approval. Missing verification means unverified.",
   "candidates": [
     {
       "id": "prep-20261125-1",
@@ -42,14 +42,19 @@
     {
       "id": "prep-20261125-4",
       "country": "PL",
-      "name": "National Security Bureau",
+      "name": "National Security Bureau · News",
       "scope": "security_news",
       "transport": "rss",
       "documentation": "https://en.bbn.gov.pl/en/rss",
-      "next_step": "Limited security remit; do not count as comprehensive national news.",
+      "next_step": "Run bounded XML import; separately review reuse rights and freshness.",
       "status": "discovery",
       "enabled": false,
-      "rights_status": "review_required"
+      "rights_status": "review_required",
+      "candidate_endpoint": "https://en.bbn.gov.pl/dokumenty/rss/3-rss-1.rss",
+      "endpoint_verification": "provider_link_confirmed",
+      "documentation_checked_on": "2026-11-27",
+      "web_observation": "rss_mime_observed",
+      "import_status": "not_tested"
     },
     {
       "id": "prep-20261125-5",
@@ -63,7 +68,8 @@
       "enabled": false,
       "rights_status": "review_required",
       "candidate_endpoint": "https://www.anzen.mofa.go.jp/rss/news.xml",
-      "documentation_checked_on": "2026-11-25"
+      "documentation_checked_on": "2026-11-25",
+      "endpoint_verification": "unverified"
     },
     {
       "id": "prep-20261125-6",
@@ -89,7 +95,8 @@
       "enabled": false,
       "rights_status": "review_required",
       "candidate_endpoint": "https://www.nea.gov.sg/rss/news_update",
-      "documentation_checked_on": "2026-11-25"
+      "documentation_checked_on": "2026-11-25",
+      "endpoint_verification": "unverified"
     },
     {
       "id": "prep-20261125-8",
@@ -154,15 +161,19 @@
     {
       "id": "prep-20261125-13",
       "country": "PL",
-      "name": "Office of Competition and Consumer Protection",
-      "scope": "consumer_policy_news",
+      "name": "Office of Competition and Consumer Protection · News",
+      "scope": "regulator_news",
       "transport": "rss",
       "documentation": "https://uokik.gov.pl/public/rss",
-      "next_step": "Verify exact endpoint, parser, scope and reuse rights; no automatic activation.",
+      "next_step": "Run bounded XML import; separately review reuse rights and freshness.",
       "status": "discovery",
       "enabled": false,
       "rights_status": "review_required",
-      "documentation_checked_on": "2026-11-25"
+      "documentation_checked_on": "2026-11-27",
+      "candidate_endpoint": "https://uokik.gov.pl/feed",
+      "endpoint_verification": "provider_link_confirmed",
+      "web_observation": "xml_mime_observed",
+      "import_status": "not_tested"
     },
     {
       "id": "prep-20261125-14",
@@ -215,7 +226,8 @@
       "status": "discovery",
       "enabled": false,
       "rights_status": "review_required",
-      "documentation_checked_on": "2026-11-25"
+      "documentation_checked_on": "2026-11-25",
+      "endpoint_verification": "unverified"
     },
     {
       "id": "prep-20261125-18",
@@ -437,7 +449,8 @@
       "status": "discovery",
       "enabled": false,
       "rights_status": "review_required",
-      "documentation_checked_on": "2026-11-25"
+      "documentation_checked_on": "2026-11-25",
+      "endpoint_verification": "unverified"
     },
     {
       "id": "prep-20261125-35",
@@ -451,7 +464,8 @@
       "status": "discovery",
       "enabled": false,
       "rights_status": "review_required",
-      "documentation_checked_on": "2026-11-25"
+      "documentation_checked_on": "2026-11-25",
+      "endpoint_verification": "unverified"
     },
     {
       "id": "prep-20261125-36",
@@ -465,7 +479,8 @@
       "status": "discovery",
       "enabled": false,
       "rights_status": "review_required",
-      "documentation_checked_on": "2026-11-25"
+      "documentation_checked_on": "2026-11-25",
+      "endpoint_verification": "unverified"
     },
     {
       "id": "prep-20261125-37",
@@ -479,7 +494,8 @@
       "status": "discovery",
       "enabled": false,
       "rights_status": "review_required",
-      "documentation_checked_on": "2026-11-25"
+      "documentation_checked_on": "2026-11-25",
+      "endpoint_verification": "unverified"
     },
     {
       "id": "prep-20261125-38",
@@ -493,7 +509,8 @@
       "status": "discovery",
       "enabled": false,
       "rights_status": "review_required",
-      "documentation_checked_on": "2026-11-25"
+      "documentation_checked_on": "2026-11-25",
+      "endpoint_verification": "unverified"
     },
     {
       "id": "prep-20261125-39",
@@ -507,7 +524,8 @@
       "status": "discovery",
       "enabled": false,
       "rights_status": "review_required",
-      "documentation_checked_on": "2026-11-25"
+      "documentation_checked_on": "2026-11-25",
+      "endpoint_verification": "unverified"
     },
     {
       "id": "prep-20261125-40",
@@ -521,7 +539,8 @@
       "status": "discovery",
       "enabled": false,
       "rights_status": "review_required",
-      "documentation_checked_on": "2026-11-25"
+      "documentation_checked_on": "2026-11-25",
+      "endpoint_verification": "unverified"
     },
     {
       "id": "prep-20261125-41",
@@ -535,7 +554,8 @@
       "status": "discovery",
       "enabled": false,
       "rights_status": "review_required",
-      "documentation_checked_on": "2026-11-25"
+      "documentation_checked_on": "2026-11-25",
+      "endpoint_verification": "unverified"
     },
     {
       "id": "prep-20261125-42",
@@ -549,7 +569,161 @@
       "status": "discovery",
       "enabled": false,
       "rights_status": "review_required",
-      "documentation_checked_on": "2026-11-25"
+      "documentation_checked_on": "2026-11-25",
+      "endpoint_verification": "unverified"
+    },
+    {
+      "id": "prep-20261127-1",
+      "country": "PL",
+      "name": "National Security Bureau · Publications",
+      "scope": "security_publications",
+      "transport": "rss",
+      "documentation": "https://en.bbn.gov.pl/en/rss",
+      "candidate_endpoint": "https://en.bbn.gov.pl/dokumenty/rss/3-rss-4.rss",
+      "endpoint_verification": "provider_link_confirmed",
+      "documentation_checked_on": "2026-11-27",
+      "web_observation": "rss_mime_observed",
+      "import_status": "not_tested",
+      "next_step": "Run bounded XML import; separately review reuse rights and freshness.",
+      "status": "discovery",
+      "enabled": false,
+      "rights_status": "review_required"
+    },
+    {
+      "id": "prep-20261127-2",
+      "country": "PL",
+      "name": "National Security Bureau · Events",
+      "scope": "security_events",
+      "transport": "rss",
+      "documentation": "https://en.bbn.gov.pl/en/rss",
+      "candidate_endpoint": "https://en.bbn.gov.pl/dokumenty/rss/3-rss-o-11.rss",
+      "endpoint_verification": "provider_link_confirmed",
+      "documentation_checked_on": "2026-11-27",
+      "web_observation": "rss_mime_observed",
+      "import_status": "not_tested",
+      "next_step": "Run bounded XML import; separately review reuse rights and freshness.",
+      "status": "discovery",
+      "enabled": false,
+      "rights_status": "review_required"
+    },
+    {
+      "id": "prep-20261127-3",
+      "country": "PL",
+      "name": "Office of Competition and Consumer Protection · English news",
+      "scope": "regulator_news",
+      "transport": "rss",
+      "documentation": "https://uokik.gov.pl/public/rss",
+      "candidate_endpoint": "https://uokik.gov.pl/en/feed",
+      "endpoint_verification": "provider_link_confirmed",
+      "documentation_checked_on": "2026-11-27",
+      "web_observation": "challenge_page",
+      "import_status": "not_tested",
+      "next_step": "Run bounded XML import; separately review reuse rights and freshness.",
+      "status": "discovery",
+      "enabled": false,
+      "rights_status": "review_required"
+    },
+    {
+      "id": "prep-20261127-4",
+      "country": "PL",
+      "name": "Office of Competition and Consumer Protection · Draft legislation",
+      "scope": "draft_legislation",
+      "transport": "rss",
+      "documentation": "https://uokik.gov.pl/public/rss",
+      "candidate_endpoint": "https://uokik.gov.pl/feed/category/22",
+      "endpoint_verification": "provider_link_confirmed",
+      "documentation_checked_on": "2026-11-27",
+      "web_observation": "xml_mime_observed",
+      "import_status": "not_tested",
+      "next_step": "Run bounded XML import; separately review reuse rights and freshness.",
+      "status": "discovery",
+      "enabled": false,
+      "rights_status": "review_required"
+    },
+    {
+      "id": "prep-20261127-5",
+      "country": "SI",
+      "name": "Government of Slovenia · News",
+      "scope": "government_news",
+      "transport": "rss",
+      "documentation": "https://www.gov.si/en/news/",
+      "candidate_endpoint": "https://www.gov.si/en/news/rss/",
+      "endpoint_verification": "provider_link_confirmed",
+      "documentation_checked_on": "2026-11-27",
+      "web_observation": "rss_mime_observed",
+      "import_status": "not_tested",
+      "next_step": "Run bounded XML import; separately review reuse rights and freshness.",
+      "status": "discovery",
+      "enabled": false,
+      "rights_status": "review_required"
+    },
+    {
+      "id": "prep-20261127-6",
+      "country": "SI",
+      "name": "Ministry of Defence · News",
+      "scope": "defence_news",
+      "transport": "rss",
+      "documentation": "https://www.gov.si/drzavni-organi/ministrstva/ministrstvo-za-obrambo/novice/",
+      "candidate_endpoint": "https://www.gov.si/novice/rss/?orgID%5B0%5D=30",
+      "endpoint_verification": "provider_link_confirmed",
+      "documentation_checked_on": "2026-11-27",
+      "web_observation": "rss_mime_observed",
+      "import_status": "not_tested",
+      "next_step": "Run bounded XML import; separately review reuse rights and freshness.",
+      "status": "discovery",
+      "enabled": false,
+      "rights_status": "review_required"
+    },
+    {
+      "id": "prep-20261127-7",
+      "country": "GLOBAL",
+      "name": "UN Geneva · Press releases",
+      "scope": "international_press",
+      "transport": "rss",
+      "documentation": "https://www.ungeneva.org/en/news-media/rss",
+      "candidate_endpoint": "https://www.ungeneva.org/news-media/press-releases-list/rss.xml",
+      "endpoint_verification": "provider_link_confirmed",
+      "documentation_checked_on": "2026-11-27",
+      "web_observation": "rss_mime_observed",
+      "import_status": "not_tested",
+      "next_step": "Run bounded XML import; separately review reuse rights and freshness.",
+      "status": "discovery",
+      "enabled": false,
+      "rights_status": "review_required"
+    },
+    {
+      "id": "prep-20261127-8",
+      "country": "GLOBAL",
+      "name": "UN Geneva · Meeting summaries",
+      "scope": "international_meetings",
+      "transport": "rss",
+      "documentation": "https://www.ungeneva.org/en/news-media/rss",
+      "candidate_endpoint": "https://www.ungeneva.org/news-media/meeting-summaries-list/rss.xml",
+      "endpoint_verification": "provider_link_confirmed",
+      "documentation_checked_on": "2026-11-27",
+      "web_observation": "rss_mime_observed",
+      "import_status": "not_tested",
+      "next_step": "Run bounded XML import; separately review reuse rights and freshness.",
+      "status": "discovery",
+      "enabled": false,
+      "rights_status": "review_required"
+    },
+    {
+      "id": "prep-20261127-9",
+      "country": "GLOBAL",
+      "name": "UN Geneva · Press conferences",
+      "scope": "international_press",
+      "transport": "rss",
+      "documentation": "https://www.ungeneva.org/en/news-media/rss",
+      "candidate_endpoint": "https://www.ungeneva.org/news-media/press-conferences-list/rss.xml",
+      "endpoint_verification": "provider_link_confirmed",
+      "documentation_checked_on": "2026-11-27",
+      "web_observation": "rss_mime_observed",
+      "import_status": "not_tested",
+      "next_step": "Run bounded XML import; separately review reuse rights and freshness.",
+      "status": "discovery",
+      "enabled": false,
+      "rights_status": "review_required"
     }
   ]
 }
