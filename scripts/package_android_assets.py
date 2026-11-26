@@ -79,7 +79,7 @@ def package(output: Path):
     for directory in DIRS:
         ignore = (shutil.ignore_patterns("screenshots", "repository", "__pycache__") if directory == "docs"
                   else shutil.ignore_patterns("review") if directory == "locales"
-                  else shutil.ignore_patterns("staging") if directory == "data" else None)
+                  else shutil.ignore_patterns("staging", "history") if directory == "data" else None)
         shutil.copytree(ROOT / directory, output / directory, ignore=ignore)
     for needed in REQUIRED:
         assert (output / needed).is_file(), f"Missing Android-embedded PWA resource: {needed}"
