@@ -17,6 +17,7 @@ function countryName(code){try{const locale=uiLocale();if(!COUNTRY_NAMES.has(loc
 let news={schema:1,status:"not_yet_fetched",articles:[],sources:[],errors:[],last_success_at:null,checked_at:null};
 let catalog={sources:[]};
 let partyRegistry={parties:[]};
+let partyHistoryDirectory=null;
 let mediaSearch={terms:[],time_scopes:[]};
 let wikipediaLinks={direct_article_links:[]};
 let wikiLinkHealth={checks:[],checked_at:null};
@@ -1544,6 +1545,39 @@ function youtubeShortcutsView(){
   view.append(info("Jeder Shortcut öffnet nur eine YouTube-Suchergebnisseite nach Ihrem Klick. Es werden keine Suchergebnisse, Trends, Views oder politischen Profile erfasst oder vorab abgerufen."));
 }
 
+function partyHistoryPanel(country,query){
+  const p=E("details","panel party-history-panel");
+  const data=partyHistoryDirectory,labels={foundation:"Gründung",merger:"Zusammenschluss",split:"Abspaltung",rename:"Namenswechsel",dissolution:"Auflösung"};
+  p.append(E("summary","","Historische Parteienentwicklung"),info("Historische Ereignisse und damalige Namen mit Quellenbeleg. Eine Namensähnlichkeit begründet keine rechtliche Nachfolge, aktuelle Parteizulassung oder Identität mit einem Katalogeintrag."));
+  if(!data){p.append(info("Historische Parteidaten sind derzeit nicht verfügbar."));return p;}
+  const filter=E("select","field");filter.setAttribute("aria-label","Historischen Ereignistyp auswählen");
+  filter.append(new Option("Alle Ereignistypen","ALL"));for(const [kind,label] of Object.entries(labels))filter.append(new Option(label,kind));
+  const status=E("p","note");status.setAttribute("role","status");const list=E("div","party-history-list");p.append(filter,status,list);
+  function paint(){
+    const rows=window.PoliticsPartyHistory.search(data,{country,query,kind:filter.value});
+    status.textContent=rows.length+" dokumentierte Ereignisse · Datenstand "+data.checked_on;list.replaceChildren();
+    if(!rows.length){list.append(info("Für diese Auswahl sind noch keine historischen Ereignisse erfasst."));return;}
+    let shown=0;
+    function add(){
+      const part=rows.slice(shown,shown+20),more=list.querySelector(".party-history-more");if(more)more.remove();
+      for(const r of part){
+        const card=E("article","party-history-event");
+        card.append(E("h3","",countryName(r.country)+" · "+labels[r.kind]),info(r.event_on+(r.precision==="month"?" · Monatsangabe":r.precision==="year"?" · Jahresangabe":"")));
+        const flow=E("div","party-history-flow");
+        const before=E("div","party-history-side");for(const name of r.before)before.append(E("p","",name));
+        const after=E("div","party-history-side");for(const name of r.after)after.append(E("p","",name));
+        if(r.before.length)flow.append(before);
+        if(r.before.length&&r.after.length)flow.append(E("span","party-history-arrow","→"));
+        if(r.after.length)flow.append(after);
+        card.append(flow,info(r.scope_note),A(r.source.authority+" ↗",r.source.url,"btn outline"),info("Quellenprüfung: "+r.source.checked_on));list.append(card);
+      }
+      shown+=part.length;if(shown<rows.length)list.append(B("Weitere Ereignisse anzeigen",add,"btn outline party-history-more"));
+    }
+    add();
+  }
+  filter.addEventListener("change",paint);paint();return p;
+}
+
 function parties(){
   const tabs=E("nav","party-subtabs");tabs.setAttribute("aria-label",L("partyTabs"));
   for(const [id,label] of [["catalog",L("partyCatalogTab")],["shortcuts","YouTube-Shortcuts"]]){
@@ -1599,7 +1633,7 @@ function parties(){
       state.parliamentCountry=state.partyCountry;state.electionTab="parliaments";changeView("elections");
     },"btn outline party-parliament-link"));
   }
-  view.append(coverage);
+  view.append(coverage,partyHistoryPanel(state.partyCountry,state.partySearch));
   const primary=E("details","registry-panel");primary.open=state.partyCountry!=="ALL";
   const relevantRegisters=partyRegisters.registries.filter(x=>state.partyCountry==="ALL"||x.country===state.partyCountry);
   primary.append(E("summary","registry-summary",L("partyAuthorities",{count:relevantRegisters.length})));
@@ -2004,6 +2038,7 @@ function applyLiveCatalog(dataset,model){
   }
   if(dataset==="parties"){
     partyRegistry=model?.registry||{parties:[]};
+    partyHistoryDirectory=model?.history||null;
     partyCoverage=model?.coverage||{country_rows:[],countries_with_candidate_entries:0,reviewed_party_entries:0};
     for(const key of ["partyFocus","newsParty"]){
       if(state[key]&&!partyRegistry.parties.some(row=>row.id===state[key]))state[key]="";
@@ -2231,9 +2266,12 @@ async function loadBundledParties(){
     ]);
     if(responses.some(r=>!r.ok))throw Error("Partei-Katalogdaten nicht erreichbar");
     const [registry,coverage]=await Promise.all(responses.map(response=>response.json()));
-    const ready=window.PoliticsLiveCatalog.prepare("parties",{registry,coverage},ISO);
-    partyRegistry=ready.model.registry;partyCoverage=ready.model.coverage;
-    liveCatalog.setBundled("parties",ready.model,ready.day);
+    let history=null;
+    try{const r=await fetch("data/party-history.json",{cache:"no-store"});if(r.ok)history=window.PoliticsPartyHistory.validate(await r.json(),ISO);}
+    catch(err){console.warn("Optional party history not loaded:",err);}
+    const ready=window.PoliticsLiveCatalog.prepare("parties",{registry,coverage,...(history?{history}:{})},ISO);
+    partyRegistry=ready.model.registry;partyCoverage=ready.model.coverage;partyHistoryDirectory=ready.model.history||null;
+    liveCatalog.setBundled("parties",ready.model,ready.day,ready.revisions);
   }catch(err){console.warn("PoliticsFeed party coverage not loaded:",err);}
 }
 
