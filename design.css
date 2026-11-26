@@ -490,3 +490,9 @@ input::placeholder,textarea::placeholder{color:#aac5d3;opacity:1}
 .cabinet-member strong{color:var(--text)}
 @media(prefers-reduced-motion:no-preference){.cabinet-workspace{animation:pf-detail-arrival 220ms ease both}}
 .reduce-motion .cabinet-workspace{animation:none!important}
+
+/* Historical cabinet observations */
+.cabinet-history{border-top:1px solid var(--muted);padding-top:.65rem;margin-top:.7rem;min-width:0}
+.cabinet-history summary{min-height:44px;cursor:pointer}
+.cabinet-history .field{width:100%;max-width:100%;margin-block:.5rem}
+.cabinet-history-content{display:grid;gap:.5rem;min-width:0;overflow-wrap:anywhere}
