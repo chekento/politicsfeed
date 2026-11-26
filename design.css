@@ -523,3 +523,16 @@ input::placeholder,textarea::placeholder{color:#aac5d3;opacity:1}
 .coalition-entry progress{width:100%;accent-color:var(--accent,#19b6a0)}
 @media(prefers-reduced-motion:no-preference){.coalition-entry[open]{animation:pf-detail-arrival 220ms ease both}}
 .reduce-motion .coalition-entry{animation:none!important}
+
+/* Historical party chronology */
+.party-history-panel{min-width:0;margin-block:.8rem}
+.party-history-panel>summary{min-height:44px;cursor:pointer;align-content:center;font-weight:700}
+.party-history-list{display:grid;gap:.7rem;margin-top:.5rem}
+.party-history-event{border-top:1px solid var(--muted);padding-block:.7rem;min-width:0;overflow-wrap:anywhere}
+.party-history-flow{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;margin-block:.6rem}
+.party-history-side{flex:1 1 160px;min-width:0;border:1px solid var(--muted);border-radius:10px;padding:.6rem}
+.party-history-side p{margin:.25rem 0}
+.party-history-arrow{font-size:1.3rem;color:var(--accent,#19b6a0)}
+@media(max-width:480px){.party-history-flow{flex-direction:column;align-items:stretch}.party-history-side{flex:auto}.party-history-arrow{text-align:center;transform:rotate(90deg)}}
+@media(prefers-reduced-motion:no-preference){.party-history-event{animation:pf-detail-arrival 220ms ease both}}
+.reduce-motion .party-history-event{animation:none!important}
