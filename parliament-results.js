@@ -94,6 +94,7 @@
         detail.append(method);
         detail.append(A(t("parlSource"),sourceUrl(record),"btn outline"));
       } else detail.append(E("p","empty",t("parlNoReport")));
+      detail.append(window.PoliticsElectionHistoryUI.render(code,record,context));
       detail.append(B(t("parlPartyLink"),()=>openParty(code),"btn outline party-from-election"));
       detail.append(profile);
       detail.append(B(t("legGovernment"),()=>context.openGovernment(code),"btn outline government-from-election"));
