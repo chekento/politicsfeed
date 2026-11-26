@@ -136,6 +136,11 @@
           revisions.cabinets=model.cabinets.checked_on;
           for(const s of model.cabinets.snapshots)revisions["cabinet:"+s.country]=s.source_checked_on;
         }
+        if(Object.hasOwn(payload,"cabinetHistory")){
+          model.cabinetHistory=governments.loadCabinetHistory(payload.cabinetHistory,countries);
+          revisions.cabinetHistory=model.cabinetHistory.checked_on;
+          for(const e of model.cabinetHistory.entries)revisions["cabinet-archive:"+e.archive_id]=e.archived_on;
+        }
         return {model,revisions,day:Object.values(revisions).sort().at(-1)};
       }
       default: throw Error("dataset");
