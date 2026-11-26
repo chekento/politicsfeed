@@ -141,6 +141,11 @@
           revisions.cabinetHistory=model.cabinetHistory.checked_on;
           for(const e of model.cabinetHistory.entries)revisions["cabinet-archive:"+e.archive_id]=e.archived_on;
         }
+        if(Object.hasOwn(payload,"coalitions")){
+          model.coalitions=governments.loadCoalitions(payload.coalitions,countries);
+          revisions.coalitions=model.coalitions.checked_on;
+          for(const r of model.coalitions.records)revisions["coalition:"+r.id]=r.source_checked_on;
+        }
         return {model,revisions,day:Object.values(revisions).sort().at(-1)};
       }
       default: throw Error("dataset");
