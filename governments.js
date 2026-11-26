@@ -156,7 +156,35 @@ function resolveCabinetParty(member,country,parties){
       b.archived_on.localeCompare(a.archived_on)||
       Number(b.archive_id.split("-r").at(-1))-Number(a.archive_id.split("-r").at(-1)));
   }
-  const api=Object.freeze({valid,load,coverage,search,validEvent,loadEvents,timeline,loadCabinets,cabinetFreshness,compareCabinets,resolveCabinetParty,loadCabinetHistory,cabinetHistoryFor});
+function loadCoalitions(data,countries){
+ const day=x=>typeof x==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(x)&&Number.isFinite(Date.parse(x))&&new Date(x).toISOString().slice(0,10)===x;
+ const text=(x,max)=>typeof x==="string"&&x.trim().length>0&&x.length<=max;
+ const url=x=>typeof x==="string"&&x.length<=2000&&/^https:\/\/[a-z0-9]+(?:[a-z0-9-]*[a-z0-9])?(?:\.[a-z0-9]+(?:[a-z0-9-]*[a-z0-9])?)+\/[^\s\\<>]*$/i.test(x);
+ if(data?.schema!==1||!day(data.checked_on)||!Array.isArray(data.records)||data.records.length>4000)throw Error("coalition schema");
+ const ids=new Set();
+ for(const r of data.records){
+  if(!r||!countries.includes(r.country)||!text(r.id,100)||!r.id.startsWith("coalition-"+r.country.toLowerCase()+"-")||!/^[a-z0-9-]+$/.test(r.id)||ids.has(r.id)||!day(r.event_on)||!day(r.source_checked_on)||r.event_on>r.source_checked_on||r.source_checked_on>data.checked_on||!["agreement_signed","government_formed","membership_changed","agreement_ended"].includes(r.event_kind)||!text(r.name,180)||!url(r.source_url)||!Array.isArray(r.members)||!r.members.length||r.members.length>50)throw Error("coalition record");
+  ids.add(r.id);const labels=new Set(),mapped=new Set();
+  for(const m of r.members){
+   if(!m||!text(m.label,100)||labels.has(m.label.normalize("NFKC").toLowerCase())||!["coalition_partner","external_support"].includes(m.role)||(m.election_label!==null&&!text(m.election_label,300))||(m.election_label!==null&&mapped.has(m.election_label)))throw Error("coalition member");
+   labels.add(m.label.normalize("NFKC").toLowerCase());if(m.election_label!==null)mapped.add(m.election_label);
+  }
+  if(r.election!==null&&(!r.election||!new RegExp("^"+r.country+"-LC[0-9]{2}-E[0-9]{8}$").test(r.election.id)||!Number.isSafeInteger(r.election.expected_seats)||r.election.expected_seats<1||r.election.expected_seats>99999))throw Error("coalition election");
+ }
+ return data;
+}
+function coalitionSeats(record,election){
+ if(!election||election.country!==record.country||election.id!==record.election?.id||election.provisional||election.end>record.event_on||!Array.isArray(election.rows)||!election.rows.length||record.event_kind==="agreement_ended")return null;
+ const rows=new Map();
+ for(const row of election.rows){if(rows.has(row.name)||!Number.isSafeInteger(row.seats)||row.seats<0)return null;rows.set(row.name,row.seats)}
+ const total=[...rows.values()].reduce((a,b)=>a+b,0);
+ if(total!==record.election.expected_seats||!total)return null;
+ const partners=record.members.filter(m=>m.role==="coalition_partner");
+ if(!partners.length||partners.some(m=>!rows.has(m.election_label))||new Set(partners.map(m=>m.election_label)).size!==partners.length)return null;
+ const seats=partners.reduce((n,m)=>n+rows.get(m.election_label),0),threshold=Math.floor(total/2)+1;
+ return {seats,total,threshold,margin:seats-threshold,majority:seats>=threshold,groups:partners.map(m=>({label:m.label,seats:rows.get(m.election_label)}))};
+}
+  const api=Object.freeze({valid,load,coverage,search,validEvent,loadEvents,timeline,loadCabinets,cabinetFreshness,compareCabinets,resolveCabinetParty,loadCabinetHistory,cabinetHistoryFor,loadCoalitions,coalitionSeats});
   if(typeof window!=="undefined")window.PoliticsGovernments=api;
   if(typeof module!=="undefined"&&module.exports)module.exports=api;
 })();
