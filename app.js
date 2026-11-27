@@ -757,10 +757,11 @@ function newsCollectionHistory(){
 function dashboard(){
   view.append(hero("GLOBAL POLITICAL INTELLIGENCE",L("dashboard"),L("dashboardLead")));
   const cards=E("section","dashboard-grid");cards.setAttribute("aria-label","Interaktive Datenübersicht");
+  const archiveEditions=[...internationalElections.values()].reduce((total,record)=>total+record.editions.length,0);
   const rows=[["Nachrichtenquellen",catalog.sources.filter(s=>s.enabled).length,"Aktiv konfigurierte Feeds","news"],
     ["Regierungsquellen",governmentRegistry.entities.length,"Belegte Institutionen","governments"],
     [L("parties"),partyRegistry.parties.length,"Quellenbelegte Namenskandidaten","parties"],
-    ["Wahlarchiv",Number(electionRegistry.valid)+internationalElections.size,L("archiveDashboard"),"elections"]];
+    ["Wahlarchiv",Number(electionRegistry.valid)+archiveEditions,L("archiveDashboard"),"elections"]];
   for(const [label,value,detail,dest] of rows){const c=B("",()=>changeView(dest),"dash-card");c.setAttribute("aria-label",label+" öffnen");
     c.title=label+" · "+detail;
     const shortLabel={news:"Newsquellen",governments:"Reg.-Quellen",parties:L("parties"),elections:"Wahlarchiv"}[dest];

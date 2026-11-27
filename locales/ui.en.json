@@ -128,7 +128,7 @@
     "governmentPlaceholder": "Country, institution or source …",
     "cabinetSearchLabel": "Search cabinets",
     "cabinetSearchPlaceholder": "Name, portfolio or country …",
-    "cabinetSearchResults": "{count} matching office assignments",
+    "cabinetSearchResults": "Matching office assignments · {count}",
     "cabinetSearchEmpty": "No matching office assignments in this selection.",
     "chooseGovernmentCountry": "Select government country",
     "noData": "No data loaded",

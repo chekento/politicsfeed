@@ -71,7 +71,7 @@ try:
             cabinet_search=cabinet.get_by_role('searchbox',name='Kabinette durchsuchen')
             cabinet_search.fill('Babis Prime')
             assert cabinet.locator('.cabinet-country[open] > .cabinet-members > .cabinet-member strong').all_text_contents()==['Andrej Babiš']
-            assert cabinet.get_by_role('status').inner_text()=='1 passende Amtszuordnungen'
+            assert cabinet.get_by_role('status').inner_text()=='Gefundene Amtszuordnungen · 1'
             assert cabinet_search.evaluate('(el)=>el===document.activeElement')
             assert cards.count()==20
             cabinet_search.fill('kein-treffer')
