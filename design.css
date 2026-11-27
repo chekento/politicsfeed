@@ -543,3 +543,5 @@ input::placeholder,textarea::placeholder{color:#aac5d3;opacity:1}
 @media(max-width:480px){.party-history-flow{flex-direction:column;align-items:stretch}.party-history-side{flex:auto}.party-history-arrow{text-align:center;transform:rotate(90deg)}}
 @media(prefers-reduced-motion:no-preference){.party-history-event{animation:pf-detail-arrival 220ms ease both}}
 .reduce-motion .party-history-event{animation:none!important}
+.source-provenance { display:flex; flex-wrap:wrap; gap:.35rem .8rem; }
+.source-provenance a { font-size:11px; overflow-wrap:anywhere; }

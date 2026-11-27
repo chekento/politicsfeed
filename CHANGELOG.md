@@ -1,4 +1,7 @@
-# In Entwicklung nach Lab 0.1.39
+# Lab 0.1.40 · 27.11.2026
+
+- Drei amtliche Feeds ergänzen den Newsroom. Die Reserve Bank of Australia liefert nationale Pressemitteilungen. Die UN in Genf liefert zusätzlich Sitzungszusammenfassungen und Pressekonferenzen.
+- Das Quellenregister verlinkt vorhandene Herausgeberbelege und Nutzungsbedingungen. Bei Titeln der australischen Zentralbank steht die vorgeschriebene Quellenangabe mit Veröffentlichungsjahr.
 
 - Der Wahlkalender enthält 21 amtlich belegte Termine aus 12 Ländern. Die Auswahl lässt sich nach Monat, Land und Wahltyp filtern sowie nach Region oder Wahlbehörde durchsuchen.
 - Im Newsroom lassen sich die Schlagzeilen auf einen frei gewählten Veröffentlichungszeitraum eingrenzen. Beide Datumsgrenzen zählen zum Zeitraum.

@@ -1,3 +1,17 @@
+# Quellen-Ausbau in Lab 0.1.40
+
+Drei zusätzliche amtliche Feeds lieferten beim Abruf am 27. November Titel. Australien kommt als 19. Land mit nationaler RSS-Quelle hinzu. Die beiden UN-Feeds sind als international gekennzeichnet.
+
+| Quelle | Abrufbare Titel im Snapshot | Herausgeberbeleg |
+| --- | ---: | --- |
+| Reserve Bank of Australia · Media Releases | 1 | [RSS-Verzeichnis](https://www.rba.gov.au/updates/rss-feeds.html) · [Nutzungsbedingungen](https://www.rba.gov.au/copyright/index.html) |
+| UN Genf · Sitzungszusammenfassungen | 10 | [RSS-Verzeichnis](https://www.ungeneva.org/en/news-media/rss) |
+| UN Genf · Pressekonferenzen | 10 | [RSS-Verzeichnis](https://www.ungeneva.org/en/news-media/rss) |
+
+Die App übernimmt Überschrift, Veröffentlichungszeitpunkt, Herausgeber und Originallink. Bei Pressemitteilungen der australischen Zentralbank kennzeichnet sie die Quelle mit Veröffentlichungsjahr. Die Feeds der polnischen Wettbewerbsbehörde, des polnischen Sicherheitsbüros und der slowenischen Regierung wurden technisch gelesen. Ihre Nutzungsbedingungen stehen zur Prüfung aus. Der dokumentierte Feed von Statistics Poland antwortete beim Test mit HTTP 500.
+
+Der Gesamtabruf lieferte 1.351 Titel aus 63 von 64 aktiven Feeds. Die rumänische Steuerbehörde antwortete auch nach dem Wiederholungsversuch mit HTTP 503. Ihre fünf älteren Titel sind als Cache-Einträge gekennzeichnet.
+
 # Quellen-Ausbau 0.1.23
 
 Geprüfter Abruf: 2026-11-14T01:38:32.572343Z. Nationale Zuordnung meint den Quellenbereich, nicht den Ereignisort. International ausgerichtete Feeds zählen nicht als nationale Abdeckung.

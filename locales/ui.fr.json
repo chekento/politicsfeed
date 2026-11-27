@@ -606,6 +606,9 @@
     "newsDateTo": "Publié jusqu’au (UTC)",
     "newsDateNote": "Les deux dates sont incluses et se combinent aux autres filtres. La date de publication est calculée en UTC.",
     "newsDateInvalid": "La date de fin doit être égale ou postérieure à la date de début.",
-    "newsDateActive": "Publication : du {from} au {to}"
+    "newsDateActive": "Publication : du {from} au {to}",
+    "sourceOpenFeed": "Ouvrir le flux d’origine",
+    "sourcePublisherEvidence": "Documentation de l’éditeur",
+    "sourceUsageTerms": "Conditions d’utilisation"
   }
 }

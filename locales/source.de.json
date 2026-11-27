@@ -606,6 +606,9 @@
     "newsDateTo": "Veröffentlicht bis (UTC)",
     "newsDateNote": "Die Datumsgrenzen gelten einschließlich und lassen sich mit den übrigen Filtern kombinieren. Maßgeblich ist das Veröffentlichungsdatum in UTC.",
     "newsDateInvalid": "Das Enddatum muss am oder nach dem Startdatum liegen.",
-    "newsDateActive": "Veröffentlichung: {from} bis {to}"
+    "newsDateActive": "Veröffentlichung: {from} bis {to}",
+    "sourceOpenFeed": "Originalfeed öffnen",
+    "sourcePublisherEvidence": "Herausgeberbeleg",
+    "sourceUsageTerms": "Nutzungsbedingungen"
   }
 }

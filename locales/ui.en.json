@@ -606,6 +606,9 @@
     "newsDateTo": "Published through (UTC)",
     "newsDateNote": "Both dates are inclusive and work alongside the other filters. Publication dates are evaluated in UTC.",
     "newsDateInvalid": "The end date must be on or after the start date.",
-    "newsDateActive": "Published: {from} to {to}"
+    "newsDateActive": "Published: {from} to {to}",
+    "sourceOpenFeed": "Open original feed",
+    "sourcePublisherEvidence": "Publisher documentation",
+    "sourceUsageTerms": "Terms of use"
   }
 }

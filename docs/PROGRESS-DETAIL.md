@@ -1,6 +1,6 @@
 # PoliticsFeed · detaillierter Entwicklungsstand 2026-11-27
 
-**Gewichtete Gesamt-Umsetzungsschätzung: 65,8 %**, berechnet aus **92 Teilzielen**. Quellstand: Entwicklung nach Lab 0.1.39 mit erweiterten Wahlkalender- und Newsroom-Filtern. Letzte Test-APK: `0.1.39-lab`.
+**Gewichtete Gesamt-Umsetzungsschätzung: 65,9 %**, berechnet aus **92 Teilzielen**. Quellstand: Lab 0.1.40 mit 21 Wahlterminen, Newsroom-Datumsfiltern und drei zusätzlichen amtlichen Feeds. Letzte Test-APK: `0.1.40-lab`.
 
 Gewichtete Umsetzungsschätzung der vereinbarten Gesamtvision, aus einzeln benannten Teilzielen. Keine Messung vollständiger Datenqualität oder Fehlerfreiheit. 100 % gilt nur für den ausdrücklich benannten Umfang. Unbewertete Abnahmen erhalten keine Fertigstellungsgutschrift, ohne eine schlechte visuelle Qualität zu behaupten.
 
@@ -10,7 +10,7 @@ Designabgleich: 34 von 50 Kriterien erreicht. Vorlagen für 9 von zehn Ansichten
 
 | Bereich | Gewicht | Umsetzungsstand |
 | --- | ---: | ---: |
-| Nachrichten und weltweite Quellen | 20 % | 64,3 % |
+| Nachrichten und weltweite Quellen | 20 % | 64,4 % |
 | Interaktive Karten | 15 % | 79,0 % |
 | Deutschland bis zur Kommune | 12 % | 69,0 % |
 | Weltweites Wahlzentrum | 12 % | 57,5 % |
@@ -34,9 +34,9 @@ Designabgleich: 34 von 50 Kriterien erreicht. Vorlagen für 9 von zehn Ansichten
 | Vollständig verifizierte aktuelle Kabinette | 0 | Keine vollständigen Amtsinhaber-/Amtszeitbestände |
 | Kabinettsdaten und Koalitionen | 8 Mitgliederlisten, 8 Archivstände, 5 Koalitionsbelege | Datierte Quellenstände. Vollständige Amtszeitverläufe sind offen. |
 | Direkte Wikipedia-Verknüpfungen | 27 Artikellinks für 23 Partei-IDs | Sprachvarianten zählen nicht als weitere Partei |
-| Nationale aktive Feedländer | 18/195 | 9,2 %; globale Feeds nicht umgedeutet |
-| Erfolgreiche aktive Feeds | 59/61 | 96,7 % in diesem Abruf, keine Dauerverfügbarkeitsquote |
-| RSS-Snapshot | 1324 Titel, davon 15 älterer Cache | Geprüft: 2026-11-25T00:03:55.392052Z |
+| Nationale aktive Feedländer | 19/195 | 9,7 %; globale Feeds nicht umgedeutet |
+| Erfolgreiche aktive Feeds | 63/64 | 98,4 % in diesem Abruf, keine Dauerverfügbarkeitsquote |
+| RSS-Snapshot | 1356 Titel, davon 5 älterer Cache | Geprüft: 2026-11-27T01:06:58.931927Z |
 | Deutschland-Verzeichnis | 16 Länder, 401 Kreise, 10747 Gemeinden | Ausgabe 2026-01-31; spätere Gebietsänderungen nicht zugesichert |
 | Kreisgrenzen | 401/401 Kreise | Kartenausgabe 2026-01-01, deutschlandweiter Schlüsselabgleich |
 | Nationale Kammerprofile | 278 Kammern in 193 Ländern | Einkammer- und Zweikammersysteme, IPU-Status und datierte Mitgliederangaben |
@@ -46,20 +46,20 @@ Designabgleich: 34 von 50 Kriterien erreicht. Vorlagen für 9 von zehn Ansichten
 | Wahlkampfmaterial | 56 Quellen in 2 Wahlen | Programme, Porträts und Debatten |
 | Internationale Institutionen | 20 Profile, 11 Ereignisse, 49 Pressemitteilungen | Kuratierte Auswahl mit getrennten Ereignistypen und Quellenlinks |
 | Amtlicher Wahlkalender | 21 Termine in 12 Ländern | Quellenprüfung per Skript für zwei Behörden |
-| Offline-UI | 604 eigene Schlüssel je DE/EN/FR/ES | Vier teilweise lokalisierte Sprachen, kein Anteil aller Sprachen der Welt |
+| Offline-UI | 607 eigene Schlüssel je DE/EN/FR/ES | Vier teilweise lokalisierte Sprachen, kein Anteil aller Sprachen der Welt |
 
 ## Alle Teilziele
 
 Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und Abnahme eines konkret benannten Umfangs. Die Untergewichte werden innerhalb eines Bereichs zu 100 % summiert; Bereichsgewichte stehen oben. 100 % einer Prüfsuite bedeutet ausschließlich: die angeforderten vorhandenen Fälle bestehen.
 
-### Nachrichten und weltweite Quellen · 64,3 %
+### Nachrichten und weltweite Quellen · 64,4 %
 
 | Teilziel | Stand | Art / Untergewicht | Noch offen beziehungsweise Geltung | Beleg |
 | --- | ---: | --- | --- | --- |
 | RSS-/Atom-/RDF-Metadatenimport | 100,0 % | Umsetzungsschätzung · 10 % | Vorhandener begrenzter Import; weitere Quellformate bei Bedarf. | [scripts/refresh.py](../scripts/refresh.py) |
 | Timeout, Retry, 429 und Cache-Fallback | 100,0 % | Umsetzungsschätzung · 8 % | Fehler einzelner Anbieter bleiben sichtbar; keine Erreichbarkeitsgarantie. | [tests/test_refresh.py](../tests/test_refresh.py) |
 | Zeitstempel und Kennzeichnung älterer Titel | 100,0 % | Umsetzungsschätzung · 8 % | Cache-Titel werden ausdrücklich getrennt. | [snapshot-sync.js](../snapshot-sync.js) |
-| Nationale aktive Feedländer | 9,2 % | gezählte Abdeckung · 25 % | 177 Länder ohne aktivierte nationale Quelle. Neu: BE/CZ/FR/GR/ID/RO/ZA; Einträge sind amtliche Quellen, keine ausgewogene Medienvollabdeckung. | [config/sources.json](../config/sources.json) |
+| Nationale aktive Feedländer | 9,7 % | gezählte Abdeckung · 25 % | Australien ist mit amtlichen Pressemitteilungen der Zentralbank neu abgedeckt. Die internationalen UN-Feeds zählen separat. 176 Länder ohne aktivierte nationale Quelle. | [config/sources.json](../config/sources.json) |
 | Kombinierte RSS-Suche mit AND/OR/Phrasen/Ausschlüssen | 100,0 % | Umsetzungsschätzung · 10 % | Stichwortsyntax und kombinierbarer Veröffentlichungsbereich mit einschließlichen UTC-Grenzen geprüft. | [news-filter.js](../news-filter.js) |
 | Bewusst gestartete Live-Recherche | 90,0 % | Umsetzungsschätzung · 10 % | Provider-Verfügbarkeit und Rate-Limits bleiben offen. | [live-news.js](../live-news.js) |
 | Persönliche Themen-/Begriffs-/Frischepriorität | 100,0 % | Umsetzungsschätzung · 8 % | Vorhandene Regeln und Gewichte; kein politisches Inferenzprofil. | [ranking.js](../ranking.js) |
@@ -133,7 +133,7 @@ Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und A
 | Navigation, Browserhistorie und Ansichtsfokus | 100,0 % | Abnahme des benannten Umfangs · 10 % | Weitere Assistenztechnologie-Abnahme bleibt offen. | [tests/interaction_audit_ui.py](../tests/interaction_audit_ui.py) |
 | Nachladen ohne Verlust vorhandener Karten/Details | 100,0 % | Abnahme des benannten Umfangs · 10 % | News, Parteien und Regierungsquellen geprüft. | [tests/governments_ui.py](../tests/governments_ui.py) |
 | Tastaturbedienung über alle Detailbereiche | 90,0 % | Umsetzungsschätzung · 10 % | Kernabläufe geprüft; vollständiger manueller Audit offen. | [tests/interaction_audit_ui.py](../tests/interaction_audit_ui.py) |
-| Vollständige UI-Lokalisierung der vier eingebauten Sprachen | 62,0 % | Umsetzungsschätzung · 15 % | 604 eigene Schlüssel in DE/EN/FR/ES. Ergänzt wurden Filterbeschriftungen im Wahlkalender und Newsroom sowie weitere Kalenderstatusmeldungen. Detailtexte bleiben teilweise deutsch. | [locales/source.de.json](../locales/source.de.json) |
+| Vollständige UI-Lokalisierung der vier eingebauten Sprachen | 62,0 % | Umsetzungsschätzung · 15 % | 607 eigene Schlüssel in DE/EN/FR/ES. Ergänzt wurden Beschriftungen für Kalender- und Newsroom-Filter, Kalenderstatus und Quellenbelege. Detailtexte bleiben teilweise deutsch. | [locales/source.de.json](../locales/source.de.json) |
 | Alle zusätzlich gewünschten Sprachpakete | 0,0 % | Umsetzungsschätzung · 10 % | Google-Staging vorhanden; produktive weltweite Sprachpakete fehlen. Neue Funktionen besitzen geprüfte DE/EN/FR/ES-Texte. | [docs/TRANSLATION.md](../docs/TRANSLATION.md) |
 | Direkter Abgleich gegen die zehn ursprünglichen Screenshots | 68,0 % | Abnahme des benannten Umfangs · 15 % | 34 von 50 Prüfpunkten erreicht. Neun Vorlagen abgenommen. Die zehnte Vorlage und elf Punkte der gelieferten Vorlagen bleiben offen. | [docs/VISUAL-REVIEW-0.1.34.md](../docs/VISUAL-REVIEW-0.1.34.md) |
 

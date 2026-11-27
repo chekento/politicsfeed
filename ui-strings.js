@@ -606,7 +606,10 @@
     "newsDateTo": "Veröffentlicht bis (UTC)",
     "newsDateNote": "Die Datumsgrenzen gelten einschließlich und lassen sich mit den übrigen Filtern kombinieren. Maßgeblich ist das Veröffentlichungsdatum in UTC.",
     "newsDateInvalid": "Das Enddatum muss am oder nach dem Startdatum liegen.",
-    "newsDateActive": "Veröffentlichung: {from} bis {to}"
+    "newsDateActive": "Veröffentlichung: {from} bis {to}",
+    "sourceOpenFeed": "Originalfeed öffnen",
+    "sourcePublisherEvidence": "Herausgeberbeleg",
+    "sourceUsageTerms": "Nutzungsbedingungen"
   },
   "en": {
     "dashboard": "Dashboard",
@@ -1212,7 +1215,10 @@
     "newsDateTo": "Published through (UTC)",
     "newsDateNote": "Both dates are inclusive and work alongside the other filters. Publication dates are evaluated in UTC.",
     "newsDateInvalid": "The end date must be on or after the start date.",
-    "newsDateActive": "Published: {from} to {to}"
+    "newsDateActive": "Published: {from} to {to}",
+    "sourceOpenFeed": "Open original feed",
+    "sourcePublisherEvidence": "Publisher documentation",
+    "sourceUsageTerms": "Terms of use"
   },
   "fr": {
     "dashboard": "Tableau de bord",
@@ -1818,7 +1824,10 @@
     "newsDateTo": "Publié jusqu’au (UTC)",
     "newsDateNote": "Les deux dates sont incluses et se combinent aux autres filtres. La date de publication est calculée en UTC.",
     "newsDateInvalid": "La date de fin doit être égale ou postérieure à la date de début.",
-    "newsDateActive": "Publication : du {from} au {to}"
+    "newsDateActive": "Publication : du {from} au {to}",
+    "sourceOpenFeed": "Ouvrir le flux d’origine",
+    "sourcePublisherEvidence": "Documentation de l’éditeur",
+    "sourceUsageTerms": "Conditions d’utilisation"
   },
   "es": {
     "dashboard": "Panel",
@@ -2424,7 +2433,10 @@
     "newsDateTo": "Publicado hasta (UTC)",
     "newsDateNote": "Ambas fechas son inclusivas y se combinan con los demás filtros. Se utiliza la fecha de publicación en UTC.",
     "newsDateInvalid": "La fecha de fin debe ser igual o posterior a la de inicio.",
-    "newsDateActive": "Publicación: del {from} al {to}"
+    "newsDateActive": "Publicación: del {from} al {to}",
+    "sourceOpenFeed": "Abrir el canal original",
+    "sourcePublisherEvidence": "Documentación del editor",
+    "sourceUsageTerms": "Condiciones de uso"
   }
 };
  for(const value of Object.values(strings))Object.freeze(value);

@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "as_of": "2026-11-27",
-  "build": "0.1.39-lab",
+  "build": "0.1.40-lab",
   "method": "Gewichtete Umsetzungsschätzung der vereinbarten Gesamtvision, aus einzeln benannten Teilzielen. Keine Messung vollständiger Datenqualität oder Fehlerfreiheit. 100 % gilt nur für den ausdrücklich benannten Umfang. Unbewertete Abnahmen erhalten keine Fertigstellungsgutschrift, ohne eine schlechte visuelle Qualität zu behaupten.",
   "historical_baseline": {
     "estimate": 49.38,
@@ -18,17 +18,17 @@
     "party_source_countries": 149,
     "government_source_countries": 195,
     "verified_complete_cabinets": 0,
-    "national_feed_countries": 18,
-    "feeds_active": 61,
-    "feeds_ok": 59,
-    "snapshot_checked_at": "2026-11-25T00:03:55.392052Z",
-    "snapshot_titles": 1324,
-    "snapshot_stale": 15,
+    "national_feed_countries": 19,
+    "feeds_active": 64,
+    "feeds_ok": 63,
+    "snapshot_checked_at": "2026-11-27T01:06:58.931927Z",
+    "snapshot_titles": 1356,
+    "snapshot_stale": 5,
     "germany_states": 16,
     "germany_districts": 401,
     "germany_municipalities": 10747,
     "germany_directory_edition": "2026-01-31",
-    "ui_keys": 604,
+    "ui_keys": 607,
     "ui_languages": [
       "de",
       "en",
@@ -95,9 +95,9 @@
         {
           "task": "Nationale aktive Feedländer",
           "weight": 25,
-          "percent": 9.230769230769232,
+          "percent": 9.743589743589745,
           "basis": "gezählte Abdeckung",
-          "next": "177 Länder ohne aktivierte nationale Quelle. Neu: BE/CZ/FR/GR/ID/RO/ZA; Einträge sind amtliche Quellen, keine ausgewogene Medienvollabdeckung.",
+          "next": "Australien ist mit amtlichen Pressemitteilungen der Zentralbank neu abgedeckt. Die internationalen UN-Feeds zählen separat. 176 Länder ohne aktivierte nationale Quelle.",
           "evidence": "config/sources.json"
         },
         {
@@ -519,7 +519,7 @@
           "weight": 15,
           "percent": 62,
           "basis": "Umsetzungsschätzung",
-          "next": "604 eigene Schlüssel in DE/EN/FR/ES. Ergänzt wurden Filterbeschriftungen im Wahlkalender und Newsroom sowie weitere Kalenderstatusmeldungen. Detailtexte bleiben teilweise deutsch.",
+          "next": "607 eigene Schlüssel in DE/EN/FR/ES. Ergänzt wurden Beschriftungen für Kalender- und Newsroom-Filter, Kalenderstatus und Quellenbelege. Detailtexte bleiben teilweise deutsch.",
           "evidence": "locales/source.de.json"
         },
         {
@@ -867,5 +867,5 @@
       ]
     }
   ],
-  "source_stage": "Entwicklung nach Lab 0.1.39 mit erweiterten Wahlkalender- und Newsroom-Filtern"
+  "source_stage": "Lab 0.1.40 mit 21 Wahlterminen, Newsroom-Datumsfiltern und drei zusätzlichen amtlichen Feeds"
 }
