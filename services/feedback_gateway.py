@@ -8,6 +8,7 @@ import threading
 import time
 import urllib.request
 from datetime import datetime, timezone
+from urllib.parse import urlsplit
 
 CHOICES = frozenset(("design","navigation","news","atlas","elections","parties","governments","local","speed","privacy"))
 REPO = "chekento/politicsfeed"
@@ -130,6 +131,26 @@ def invalidate_results():
         RESULT_CACHE = None
         RESULT_GENERATION += 1
 
+def configuration():
+    origin = os.environ.get("PF_FEEDBACK_ORIGIN", "")
+    token = os.environ.get("PF_FEEDBACK_GITHUB_TOKEN", "").strip()
+    collector = os.environ.get("PF_FEEDBACK_COLLECTOR_LOGIN", "").strip()
+    if os.environ.get("PF_FEEDBACK_ENABLED") != "1" or not token or not collector:
+        return None
+    try:
+        url = urlsplit(origin)
+        host = url.hostname
+        port = url.port
+    except ValueError:
+        return None
+    authority = f"{host}:{port}" if port is not None else host
+    if (
+        not host or url.scheme != "https" or origin != f"https://{authority}"
+        or port == 443 or any(char.isspace() for char in origin)
+    ):
+        return None
+    return origin, token, collector
+
 def application(environ,start_response):
     request_origin = environ.get("HTTP_ORIGIN")
     android = os.environ.get("PF_FEEDBACK_ANDROID") == "1" and request_origin == ANDROID_ORIGIN
@@ -146,10 +167,10 @@ def application(environ,start_response):
     method=environ.get("REQUEST_METHOD")
     if (path,method) not in (("/api/feedback","POST"),("/api/feedback","OPTIONS"),("/api/feedback/results","GET")):
         return reply("404 Not Found")
-    origin=os.environ.get("PF_FEEDBACK_ORIGIN","")
-    token=os.environ.get("PF_FEEDBACK_GITHUB_TOKEN","")
-    if os.environ.get("PF_FEEDBACK_ENABLED")!="1" or not token or not origin.startswith("https://"):
+    config = configuration()
+    if config is None:
         return reply("503 Service Unavailable")
+    origin, token, collector = config
     if method == "OPTIONS":
         requested_headers = environ.get("HTTP_ACCESS_CONTROL_REQUEST_HEADERS", "").strip().lower()
         if not android or environ.get("HTTP_ACCESS_CONTROL_REQUEST_METHOD") != "POST" or requested_headers != "content-type":
@@ -161,7 +182,7 @@ def application(environ,start_response):
         return [b""]
     if method=="GET":
         try:
-            return reply("200 OK",results=public_results(token,os.environ.get("PF_FEEDBACK_COLLECTOR_LOGIN","").strip()))
+            return reply("200 OK",results=public_results(token,collector))
         except Exception:
             return reply("503 Service Unavailable")
     if (request_origin != origin and not android) or environ.get("CONTENT_TYPE","").split(";")[0].strip()!="application/json":

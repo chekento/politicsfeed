@@ -1,5 +1,6 @@
 # In Entwicklung nach Lab 0.1.39
 
+- Web-App und Feedback-API können unter derselben HTTPS-Adresse betrieben werden. Der Dienst liefert den Umfragestatus aus seiner Konfiguration und öffnet den Dialog direkt unter `/feedback`.
 - Android kann die Umfrage im Impressum direkt absenden und die Gesamtauswertung im selben Dialog laden. Die Online-Funktion setzt einen konfigurierten und freigegebenen Feedback-Dienst voraus.
 
 # Lab 0.1.39 · 27.11.2026

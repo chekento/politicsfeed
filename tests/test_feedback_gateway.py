@@ -45,7 +45,7 @@ class FeedbackTest(unittest.TestCase):
         with patch.dict(os.environ,{"PF_FEEDBACK_ENABLED":"0"},clear=True),patch.object(g,"collect") as send:
             self.assertEqual(self.call(self.data)[0],"503 Service Unavailable")
             send.assert_not_called()
-        with patch.dict(os.environ,{"PF_FEEDBACK_ENABLED":"1","PF_FEEDBACK_ORIGIN":"https://example.org","PF_FEEDBACK_GITHUB_TOKEN":"dummy"},clear=True),patch.object(g,"collect") as send,patch.object(g,"take_slot",return_value=True):
+        with patch.dict(os.environ,{"PF_FEEDBACK_ENABLED":"1","PF_FEEDBACK_ORIGIN":"https://example.org","PF_FEEDBACK_GITHUB_TOKEN":"dummy","PF_FEEDBACK_COLLECTOR_LOGIN":"test-collector"},clear=True),patch.object(g,"collect") as send,patch.object(g,"take_slot",return_value=True):
             self.assertEqual(self.call(self.data,"https://other.org")[0],"403 Forbidden")
             self.assertEqual(self.call(dict(self.data,rating_tenths=51))[0],"400 Bad Request")
             send.assert_not_called()
@@ -57,7 +57,7 @@ class FeedbackTest(unittest.TestCase):
     def test_android_requires_opt_in_and_only_grants_the_expected_cors_request(self):
         config = {
             "PF_FEEDBACK_ENABLED": "1", "PF_FEEDBACK_ORIGIN": "https://example.org",
-            "PF_FEEDBACK_GITHUB_TOKEN": "dummy",
+            "PF_FEEDBACK_GITHUB_TOKEN": "dummy", "PF_FEEDBACK_COLLECTOR_LOGIN": "test-collector",
         }
         preflight = {
             "HTTP_ACCESS_CONTROL_REQUEST_METHOD": "POST",
@@ -132,7 +132,7 @@ class FeedbackTest(unittest.TestCase):
         g.invalidate_results()
         config = {
             "PF_FEEDBACK_ENABLED": "1", "PF_FEEDBACK_ORIGIN": "https://example.org",
-            "PF_FEEDBACK_GITHUB_TOKEN": "dummy",
+            "PF_FEEDBACK_GITHUB_TOKEN": "dummy", "PF_FEEDBACK_COLLECTOR_LOGIN": "collector",
         }
         try:
             with (
