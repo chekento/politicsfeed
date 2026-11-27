@@ -68,6 +68,7 @@ REQUIRED = (
     "data/geo/world-details.geojson",
     "assets/icon.svg",
     "locales/manifest.json",
+    "data/geo/germany-municipalities.meta.json",
 ) + tuple(f"data/geo/germany-municipalities/{state:02}.json" for state in range(1, 17))
 
 def package(output: Path):

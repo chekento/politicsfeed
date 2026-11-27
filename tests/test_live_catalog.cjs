@@ -16,6 +16,26 @@ try{
   const file=dataset=>path.join(dir,"v1",dataset+".json");
   const read=dataset=>JSON.parse(fs.readFileSync(file(dataset)));
   const parties=read("parties"),elections=read("elections"),governments=read("governments");
+  const regions=read("regions");
+  const regionModel=live.validate(regions,"regions",codes);
+  assert.equal(regionModel.revisions.municipalityBoundaries,"2026-01-01");
+  assert.equal(Object.keys(regions.payload.municipalities).length,16);
+  assert.ok(fs.statSync(file("regions")).size<live.limits.regions);
+  const districtOnly={directory:regions.payload.directory,boundaries:regions.payload.boundaries};
+  assert.ok(live.isOlder(live.prepare("regions",districtOnly,codes),regionModel));
+  const mixed={...regions.payload.municipalities,"11":{
+    ...regions.payload.municipalities["11"],source_sha256:"e".repeat(64)
+  }};
+  assert.throws(()=>live.prepare("regions",{...districtOnly,municipalities:mixed},codes),/mixed municipality editions/);
+  const missing={...regions.payload.municipalities,"11":{...regions.payload.municipalities["11"],geometries:{}}};
+  assert.throws(()=>live.prepare("regions",{...districtOnly,municipalities:missing},codes),/coverage/);
+  const mismatched={...regions.payload.municipalities,"11":{...regions.payload.municipalities["11"],
+    geometries:{"11000999":regions.payload.municipalities["11"].geometries["11000000"]}
+  }};
+  assert.throws(()=>live.prepare("regions",{...districtOnly,municipalities:mismatched},codes),/municipality directory join/);
+  const uniformOlder=Object.fromEntries(Object.entries(regions.payload.municipalities)
+    .map(([state,value])=>[state,{...value,edition:"2025-01-01"}]));
+  assert.ok(live.isOlder(live.prepare("regions",{...districtOnly,municipalities:uniformOlder},codes),regionModel));
   assert.equal(live.validate(parties,"parties",codes).model.registry.parties.length,JSON.parse(fs.readFileSync("data/party-coverage.json")).candidate_party_entries);
   assert.equal(live.validate(elections,"elections",codes).model.events.length,elections.payload.calendar.events.length);
   const governmentModel=live.validate(governments,"governments",codes).model;

@@ -9,7 +9,14 @@ const root=path.resolve(__dirname,"..");
 const json=file=>JSON.parse(fs.readFileSync(path.join(root,file),"utf8"));
 
 const payloads={
-    regions:()=>({directory:json("config/regions.json"),boundaries:json("data/geo/germany-districts.geojson")}),
+    regions:()=>({
+      directory:json("config/regions.json"),
+      boundaries:json("data/geo/germany-districts.geojson"),
+      municipalities:Object.fromEntries(Array.from({length:16},(_,index)=>{
+        const state=String(index+1).padStart(2,"0");
+        return [state,json("data/geo/germany-municipalities/"+state+".json")];
+      }))
+    }),
     elections:()=>({calendar:json("data/elections/calendar.json"),parliaments:json("data/elections/parliaments.json"),institutions:json("data/elections/institutions.json"),europe:json("data/elections/european-parliament.json"),europeSeries:json("data/elections/europe-series.json"),campaign:json("data/elections/campaign.json")}),
     parties:()=>({registry:json("data/parties.json"),coverage:json("data/party-coverage.json"),history:json("data/party-history.json")}),
     governments:()=>({registry:json("data/governments.json"),chronicle:json("data/government-events.json"),legislatures:json("data/legislatures.json"),cabinets:json("data/cabinets.json"),cabinetHistory:json("data/cabinet-history.json"),coalitions:json("data/coalitions.json")})

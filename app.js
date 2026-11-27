@@ -1262,7 +1262,8 @@ function hyperlocal(){
     view.append(detail);
   }else view.append(map);
   const api=window.PoliticsRegions;
-  const path=api.chain(regionRegistry.nodes,api.byFeed(regionRegistry.nodes,region)?.id);
+  const directory=regionRegistry.nodes;
+  const path=api.chain(directory,api.byFeed(directory,region)?.id);
   const stateNode=path.find(node=>node.level==="state");
   const district=path.find(node=>node.level==="district");
   const municipality=path.find(node=>node.level==="municipality");
@@ -1301,13 +1302,15 @@ function hyperlocal(){
     restoreFocus();
   };
   if(regionalMapMode==="municipalities"&&district&&stateNode){
+    const load=layer?.loadMunicipalities||window.PoliticsDistricts.loadMunicipalities;
+    const children=api.children(directory,district.id);
     const draw=()=>{
       const loading=info(L("municipalityLoading"));loading.setAttribute("role","status");
       canvas.replaceChildren(loading);
-      window.PoliticsDistricts.loadMunicipalities(stateNode.official_code).then(model=>{
+      load(stateNode.official_code).then(model=>{
         if(!canvas.isConnected)return;
         canvas.replaceChildren();
-        window.PoliticsMaps.mountMunicipalities(canvas,model,api.children(regionRegistry.nodes,district.id),district,municipality,mapChoose,L);
+        window.PoliticsMaps.mountMunicipalities(canvas,model,children,district,municipality,mapChoose,L);
         restoreFocus();
       }).catch(()=>{
         if(!canvas.isConnected)return;
@@ -2114,7 +2117,7 @@ function newsSyncSettings(){
   return section;
 }
 
-const catalogLabels={elections:"Wahlkalender und Parlamentswahlen",parties:"Parteienregister",governments:"Regierungsquellen und Chronik",regions:"Deutschland · Gebietsverzeichnis und Kreisgrenzen"};
+const catalogLabels={elections:"Wahlkalender und Parlamentswahlen",parties:"Parteienregister",governments:"Regierungsquellen und Chronik",regions:"Deutschland · Gebietsverzeichnis und Grenzen"};
 function applyLiveCatalog(dataset,model){
   if(dataset==="elections"){
     electionCalendar=model||{checkedOn:null,events:[]};
@@ -2439,14 +2442,18 @@ async function loadBundledGovernments(){
 
 async function loadBundledRegions(){
   try{
-    const [directoryResponse,metadata]=await Promise.all([
+    const [directoryResponse,metadata,municipalMetadata]=await Promise.all([
       fetch("config/regions.json"),
-      fetch("data/geo/germany-districts.meta.json").then(r=>r.ok?r.json():null).catch(()=>null)
+      fetch("data/geo/germany-districts.meta.json").then(r=>r.ok?r.json():null).catch(()=>null),
+      fetch("data/geo/germany-municipalities.meta.json").then(r=>r.ok?r.json():null).catch(()=>null)
     ]);
     if(!directoryResponse.ok)throw Error("Regional directory missing");
     const directory=await directoryResponse.json();
     const registry=window.PoliticsRegions.load(directory);
-    const bundled={registry};
+    const districts=window.PoliticsDistricts;
+    const municipalityMetadata=districts.validEdition(municipalMetadata)?municipalMetadata:null;
+    const bundled={registry,municipalityMetadata,
+      loadMunicipalities:state=>districts.loadMunicipalities(state,fetch,municipalityMetadata)};
     let loading;
     bundled.loadGeometry=()=>{
       if(!loading)loading=fetch("data/geo/germany-districts.geojson").then(async response=>{
@@ -2454,7 +2461,7 @@ async function loadBundledRegions(){
         const boundaries=await response.json();
         if(metadata&&["edition","retrieved_on","source_sha256"].some(key=>boundaries[key]!==metadata[key]))
           throw Error("District geometry edition mismatch");
-        const ready=window.PoliticsDistricts.prepare({directory,boundaries},registry);
+        const ready=districts.prepare({directory,boundaries},registry);
         Object.assign(bundled,ready.model);
         return bundled;
       }).catch(error=>{loading=null;throw error});

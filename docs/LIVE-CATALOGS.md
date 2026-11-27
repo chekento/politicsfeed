@@ -12,7 +12,7 @@ Die vier Dateien sind statisches JSON. Sie benötigen keine Datenbank und keinen
 | --- | --- | --- |
 | Wahlen | `v1/elections.json` | Kalender, Parline-Wahlberichte, Europawahlausgaben, Beteiligungs- und Mandatsreihen, nationale Listen, Wahlkampfmaterialien und internationale Institutionen aus `data/elections/` |
 | Parteien | `v1/parties.json` | `data/parties.json` und neu berechnete `data/party-coverage.json` |
-| Deutsche Regionen | `v1/regions.json` | `config/regions.json` und `data/geo/germany-districts.geojson` |
+| Deutsche Regionen | `v1/regions.json` | `config/regions.json`, `data/geo/germany-districts.geojson` und die 16 Gemeindegeometrie-Dateien in `data/geo/germany-municipalities/` |
 | Regierungen | `v1/governments.json` | `data/governments.json`, `data/government-events.json` und der optionale IPU-Kammerkatalog `data/legislatures.json` |
 
 Für Änderungen im Parteienregister zuerst `python3 scripts/party_catalog.py validate` und `python3 scripts/party_catalog.py report` ausführen. Der zweite Befehl erzeugt die Übersicht passend zum Register. Zum Export den vorhandenen Ausgabebaum mit seinen bisherigen Ausgaben beibehalten und einen neuen UTC-Veröffentlichungszeitpunkt angeben.
@@ -32,6 +32,10 @@ Der JSON-Umschlag enthält `schema: 1`, einen unveränderlichen Paketnamen, `pub
 Kompatible Ergänzungen können unter `v1/` bleiben. Bei einem inkompatiblen Modell liefern Betreiber `v1/` und `v2/` parallel aus, solange ältere App-Versionen unterstützt werden. Ein Hostwechsel ist in den Einstellungen möglich. Die aktuelle Fassung begrenzt einen Download auf 512 KiB für Wahltermine, 8 MiB für Parteien, 1 MiB für Regierungen und 6 MiB für das gemeinsame Regionalpaket. Wenn ein Register diese Grenze erreicht, kann ein neuer Vertrag Länderpakete ausliefern und die alte Schnittstelle im Übergang erhalten.
 
 Das Regionalpaket verbindet jede Kreisfläche über den amtlichen Schlüssel mit genau einem Kreis im Verzeichnis. Gebietsstand des Verzeichnisses und Stichtag der Grenzen werden einzeln auf Rückschritte geprüft. Ein fehlerhaftes Regionalpaket lässt die zuvor geladene Ausgabe weiterhin nutzbar. Betreiber älterer Datenserver können `regions.json` nachreichen. Bis dahin nutzt die App ihre mitgelieferten regionalen Daten.
+
+Ab Lab 0.1.42 kann das Feld `municipalities` die Karten für alle 16 Bundesländer im gleichen Regionalpaket enthalten. Die App prüft vor der Übernahme jede Fläche und die vollständige Übereinstimmung der Gemeindeschlüssel mit dem Ortsverzeichnis. Alle 16 Dateien müssen denselben Stichtag, Abrufstand und Archiv-Hash angeben. Der Stichtag der Gemeindegrenzen kann unabhängig vom Kreisstand fortgeschrieben werden. Der Offline-Speicher behält die gesamte zuletzt gültige Ausgabe.
+
+Ein bisheriger Server ohne das neue Feld kann weiterhin eine Regionalausgabe liefern. Hat die App bereits Gemeindegrenzen vom Server übernommen, prüft sie, ob diese weiterhin zu den Schlüsseln des neuen Verzeichnisses passen. Ändern sich die Schlüssel, sind passende Gemeindegrenzen im selben Paket erforderlich. Vor der ersten Live-Gemeindeausgabe dient die mitgelieferte Ebene weiterhin als Rückfallstufe. Stammen Daten aus verschiedenen Verzeichnisständen, zeigt die App nur die übereinstimmenden Flächen und weist auf fehlende Geometrien hin. [Import und Quelle](MAPS.md)
 
 ## Betriebsstand
 

@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "as_of": "2026-11-27",
-  "build": "0.1.41-lab",
+  "build": "0.1.42-lab",
   "method": "Gewichtete Umsetzungsschätzung der vereinbarten Gesamtvision, aus einzeln benannten Teilzielen. Keine Messung vollständiger Datenqualität oder Fehlerfreiheit. 100 % gilt nur für den ausdrücklich benannten Umfang. Unbewertete Abnahmen erhalten keine Fertigstellungsgutschrift, ohne eine schlechte visuelle Qualität zu behaupten.",
   "historical_baseline": {
     "estimate": 49.38,
@@ -199,9 +199,9 @@
         {
           "task": "Gemeinde-/Stimmbezirks-Grenzebenen",
           "weight": 15,
-          "percent": 50,
+          "percent": 65,
           "basis": "Umsetzungsschätzung",
-          "next": "Alle 10.747 Gemeindegrenzen der Ausgabe sind mit dem Ortsverzeichnis verknüpft und auswählbar. Stimmbezirke und automatische Geometrie-Updates stehen aus.",
+          "next": "Alle 10.747 Gemeindegrenzen sind mit dem Ortsverzeichnis verknüpft und auswählbar. Verbundene Geräte können geprüfte Ausgaben ohne APK-Wechsel beziehen. Stimmbezirke und ein Produktionsendpunkt stehen aus.",
           "evidence": "tests/district_map_ui.py"
         },
         {
@@ -285,9 +285,9 @@
         {
           "task": "Automatische Übernahme neuer amtlicher Gebietsausgaben",
           "weight": 10,
-          "percent": 40,
+          "percent": 55,
           "basis": "Umsetzungsschätzung",
-          "next": "Der Client übernimmt veröffentlichte Verzeichnisse und Kreisgrenzen als gemeinsames Paket. Automatische Beschaffung, redaktionelle Prüfung neuer Amtsausgaben und zentraler Betrieb stehen aus.",
+          "next": "Der Client übernimmt veröffentlichte Verzeichnisse, Kreisgrenzen und Gemeindegrenzen gemeinsam und hält die letzte gültige Ausgabe offline vor. Automatische Beschaffung, redaktionelle Prüfung neuer Amtsausgaben und zentraler Betrieb stehen aus.",
           "evidence": "docs/LIVE-CATALOGS.md"
         },
         {
@@ -869,5 +869,5 @@
       ]
     }
   ],
-  "source_stage": "Lab 0.1.41 mit 10.747 auswählbaren Gemeindegrenzen"
+  "source_stage": "Lab 0.1.42 mit geprüfter Live-Aktualisierung für Gemeindegrenzen"
 }

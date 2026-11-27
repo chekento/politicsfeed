@@ -1,6 +1,6 @@
 # PoliticsFeed · detaillierter Entwicklungsstand 2026-11-27
 
-**Gewichtete Gesamt-Umsetzungsschätzung: 67,0 %**, berechnet aus **92 Teilzielen**. Quellstand: Lab 0.1.41 mit 10.747 auswählbaren Gemeindegrenzen. Letzte Test-APK: `0.1.41-lab`.
+**Gewichtete Gesamt-Umsetzungsschätzung: 67,5 %**, berechnet aus **92 Teilzielen**. Quellstand: Lab 0.1.42 mit geprüfter Live-Aktualisierung für Gemeindegrenzen. Letzte Test-APK: `0.1.42-lab`.
 
 Gewichtete Umsetzungsschätzung der vereinbarten Gesamtvision, aus einzeln benannten Teilzielen. Keine Messung vollständiger Datenqualität oder Fehlerfreiheit. 100 % gilt nur für den ausdrücklich benannten Umfang. Unbewertete Abnahmen erhalten keine Fertigstellungsgutschrift, ohne eine schlechte visuelle Qualität zu behaupten.
 
@@ -11,8 +11,8 @@ Designabgleich: 34 von 50 Kriterien erreicht. Vorlagen für 9 von zehn Ansichten
 | Bereich | Gewicht | Umsetzungsstand |
 | --- | ---: | ---: |
 | Nachrichten und weltweite Quellen | 20 % | 64,4 % |
-| Interaktive Karten | 15 % | 86,5 % |
-| Deutschland bis zur Kommune | 12 % | 69,0 % |
+| Interaktive Karten | 15 % | 88,8 % |
+| Deutschland bis zur Kommune | 12 % | 70,5 % |
 | Weltweites Wahlzentrum | 12 % | 57,5 % |
 | Parteien und Regierungsverzeichnisse | 10 % | 47,3 % |
 | Responsive App und Bedienung | 8 % | 78,5 % |
@@ -68,7 +68,7 @@ Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und A
 | Quellenzustand, Verlauf und Einzel-Ausschlüsse | 100,0 % | Umsetzungsschätzung · 5 % | Produktiver Dauerbetrieb separat offen. | [source-analytics.js](../source-analytics.js) |
 | Parteinamenfilter und Newsroom-Übergabe | 100,0 % | Umsetzungsschätzung · 4 % | Wörtliche Namenszuordnung; keine Ereignis- oder Verantwortungsbestätigung. | [parties.js](../parties.js) |
 
-### Interaktive Karten · 86,5 %
+### Interaktive Karten · 88,8 %
 
 | Teilziel | Stand | Art / Untergewicht | Noch offen beziehungsweise Geltung | Beleg |
 | --- | ---: | --- | --- | --- |
@@ -77,11 +77,11 @@ Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und A
 | Alle 16 deutschen Bundesländer als Kartenebene | 100,0 % | Abnahme des benannten Umfangs · 15 % | Länderkarte implementiert und lokal geprüft. | [tests/election_ui.py](../tests/election_ui.py) |
 | Zoom, Verschieben, Touch und Tastatur | 100,0 % | Abnahme des benannten Umfangs · 15 % | Physische Samsung-Bedienung separat offen. | [tests/usability_ui.py](../tests/usability_ui.py) |
 | Amtliche Kreisgrenzen als eigene Kartenebene | 100,0 % | Abnahme der Ausgabe vom 01.01.2026 · 15 % | 401 von 401 Kreisen verknüpft. Flächenauswahl, Bundesland-Zoom, Tastatur und Ausweichbedienung vorhanden. | [tests/district_map_ui.py](../tests/district_map_ui.py) |
-| Gemeinde-/Stimmbezirks-Grenzebenen | 50,0 % | Umsetzungsschätzung · 15 % | Alle 10.747 Gemeindegrenzen der Ausgabe sind mit dem Ortsverzeichnis verknüpft und auswählbar. Stimmbezirke und automatische Geometrie-Updates stehen aus. | [tests/district_map_ui.py](../tests/district_map_ui.py) |
+| Gemeinde-/Stimmbezirks-Grenzebenen | 65,0 % | Umsetzungsschätzung · 15 % | Alle 10.747 Gemeindegrenzen sind mit dem Ortsverzeichnis verknüpft und auswählbar. Verbundene Geräte können geprüfte Ausgaben ohne APK-Wechsel beziehen. Stimmbezirke und ein Produktionsendpunkt stehen aus. | [tests/district_map_ui.py](../tests/district_map_ui.py) |
 | OSM-Karten-/Kachelebenen | 90,0 % | Umsetzungsschätzung · 10 % | Zuschaltbare Straßenkarte mit Herkunft, Touch-/Tastatursteuerung und normalem HTTP-Cache implementiert. Physische Android-Abnahme und langfristiger Anbieterbetrieb offen. | [tests/extensions_ui.py](../tests/extensions_ui.py) |
 | Verifizierte lokale Ereignismarker/Overlays | 0,0 % | Umsetzungsschätzung · 5 % | Ereignisort nicht aus bloßer Ortsnennung ableiten. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
 
-### Deutschland bis zur Kommune · 69,0 %
+### Deutschland bis zur Kommune · 70,5 %
 
 | Teilziel | Stand | Art / Untergewicht | Noch offen beziehungsweise Geltung | Beleg |
 | --- | ---: | --- | --- | --- |
@@ -92,7 +92,7 @@ Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und A
 | Strikter Regionsfilter für Quellenmeldungen | 100,0 % | Umsetzungsschätzung · 10 % | Quellengebiet bleibt von Ereignisort getrennt. | [regions.js](../regions.js) |
 | Flächendeckende kommunale Nachrichtenquellen | 0,0 % | Umsetzungsschätzung · 10 % | Noch keine deutschlandweite Zuordnung lokaler Feeds. | [docs/REGIONS-2026-11-16.md](../docs/REGIONS-2026-11-16.md) |
 | Rats-/Ausschuss-/Sitzungsdaten flächendeckend | 0,0 % | Umsetzungsschätzung · 10 % | Einzelne institutionelle Links ersetzen keinen vollständigen Datenbestand. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
-| Automatische Übernahme neuer amtlicher Gebietsausgaben | 40,0 % | Umsetzungsschätzung · 10 % | Der Client übernimmt veröffentlichte Verzeichnisse und Kreisgrenzen als gemeinsames Paket. Automatische Beschaffung, redaktionelle Prüfung neuer Amtsausgaben und zentraler Betrieb stehen aus. | [docs/LIVE-CATALOGS.md](../docs/LIVE-CATALOGS.md) |
+| Automatische Übernahme neuer amtlicher Gebietsausgaben | 55,0 % | Umsetzungsschätzung · 10 % | Der Client übernimmt veröffentlichte Verzeichnisse, Kreisgrenzen und Gemeindegrenzen gemeinsam und hält die letzte gültige Ausgabe offline vor. Automatische Beschaffung, redaktionelle Prüfung neuer Amtsausgaben und zentraler Betrieb stehen aus. | [docs/LIVE-CATALOGS.md](../docs/LIVE-CATALOGS.md) |
 | Entsprechende Gebietshierarchien anderer Staaten | 0,0 % | Umsetzungsschätzung · 5 % | Länderspezifische amtliche Modelle und Quellen ergänzen. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
 
 ### Weltweites Wahlzentrum · 57,5 %

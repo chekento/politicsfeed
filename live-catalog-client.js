@@ -2,6 +2,12 @@
 (function(){
   const api=window.PoliticsLiveCatalog;
   const datasets=Object.keys(api.limits);
+  const supplementKeys={
+    elections:["europeSeries","campaign"],
+    parties:["history"],
+    governments:["legislatures","cabinets","cabinetHistory","coalitions"],
+    regions:["municipalities"]
+  };
   const key="politicsfeed-live-catalog-v1";
   const interval=30*60*1000;
   let database;
@@ -34,20 +40,26 @@
     function status(dataset){return {record:latest.get(dataset),result:results.get(dataset),checking};}
     function install(dataset,envelope,via){
       const current=latest.get(dataset);
+      const baseline=fallback.get(dataset);
       let supplements;
-      if((dataset==="elections" || dataset==="governments" || dataset==="parties") && envelope?.payload){
-        const retained=current?.supplements||fallback.get(dataset)?.model||{};
+      if(supplementKeys[dataset]&&envelope?.payload){
+        const retained=current?.supplements||baseline?.model||{};
         const payload={...envelope.payload};
         supplements={};
-        for(const key of (dataset==="elections" ? ["europeSeries","campaign"] : dataset==="parties"?["history"]:["legislatures","cabinets","cabinetHistory","coalitions"])){
+        for(const key of supplementKeys[dataset]){
           if(!Object.hasOwn(payload,key) && retained[key])payload[key]=retained[key];
           if(Object.hasOwn(payload,key))supplements[key]=payload[key];
         }
         envelope={...envelope,payload};
       }
       const ready=api.validate(envelope,dataset,countries);
-      if(api.isOlder(ready,current||fallback.get(dataset))||
+      const municipalEdition=ready.revisions.municipalityBoundaries;
+      const bundledEdition=baseline?.model?.municipalityMetadata?.edition;
+      if(municipalEdition&&bundledEdition&&municipalEdition<bundledEdition)return false;
+      if(api.isOlder(ready,current||baseline)||
          current&&envelope.published_at<=current.publishedAt)return false;
+      if(dataset==="regions"&&!ready.model.loadMunicipalities)
+        ready.model.loadMunicipalities=baseline?.model?.loadMunicipalities;
       latest.set(dataset,{day:ready.day,revisions:ready.revisions,publishedAt:envelope.published_at,via,supplements});
       apply(dataset,ready.model);
       return envelope;

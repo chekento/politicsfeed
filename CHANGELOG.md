@@ -1,3 +1,8 @@
+# Lab 0.1.42 · 27.11.2026
+
+- Das Live-Regionalpaket aktualisiert Gebietsverzeichnis, Kreisgrenzen und Gemeindegrenzen gemeinsam. Die App prüft alle Gemeindeschlüssel und Stichtage vor der Übernahme.
+- Nach einem Neustart bleiben heruntergeladene Kartenstände offline verfügbar. Die App akzeptiert kompatible Daten älterer Server und behält dabei die geprüfte Gemeindeausgabe.
+
 # Lab 0.1.41 · 27.11.2026
 
 - Unter **Karte → Hyperlokal** lassen sich alle 10.747 Gemeinden aus dem amtlichen Verzeichnis als Flächen auswählen. Die App lädt die eingebetteten Daten je Bundesland erst bei Bedarf. Kreis- und Gemeindekarte funktionieren offline.

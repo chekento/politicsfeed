@@ -107,13 +107,20 @@ def main():
     states = convert(args.archive, directory, args.sha256, args.retrieved_on)
     args.output.mkdir(parents=True, exist_ok=True)
     for state, data in states.items():
-        with tempfile.NamedTemporaryFile("w", dir=args.output, encoding="utf-8", delete=False) as temp:
-            json.dump(data, temp, separators=(",", ":"))
-            temp.write("\n")
-        path = Path(temp.name)
-        path.chmod(0o644)
-        path.replace(args.output / f"{state}.json")
+        write_json(args.output / f"{state}.json", data)
+    example = next(iter(states.values()))
+    metadata = {key: example[key] for key in ("edition", "retrieved_on", "source_sha256")}
+    write_json(args.output.with_suffix(".meta.json"), metadata, indent=2)
     print(f"{sum(len(s['geometries']) for s in states.values())} municipalities in {len(states)} state files")
+
+
+def write_json(target, data, indent=None):
+    with tempfile.NamedTemporaryFile("w", dir=target.parent, encoding="utf-8", delete=False) as temp:
+        json.dump(data, temp, indent=indent, separators=(",", ":") if indent is None else None)
+        temp.write("\n")
+    path = Path(temp.name)
+    path.chmod(0o644)
+    path.replace(target)
 
 
 if __name__ == "__main__":

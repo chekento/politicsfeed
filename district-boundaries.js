@@ -4,6 +4,10 @@
   const municipalityCache=new Map();
   const validDay=value=>typeof value==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(value)&&
     Number.isFinite(Date.parse(value))&&new Date(value).toISOString().slice(0,10)===value;
+  const editionKeys=["edition","retrieved_on","source_sha256"];
+  const validEdition=data=>validDay(data?.edition)&&validDay(data.retrieved_on)&&data.retrieved_on>=data.edition&&
+    /^[a-f0-9]{64}$/.test(data.source_sha256);
+  const sameEdition=(data,metadata)=>editionKeys.every(key=>data?.[key]===metadata[key]);
   function publicLink(value){
     try{const url=new URL(value);return url.protocol==="https:"&&!url.username&&!url.password&&!url.port}
     catch{return false}
@@ -27,14 +31,13 @@
       }
     }
   }
-  function prepare({directory,boundaries},loadedRegistry){
+  function prepare({directory,boundaries,municipalities:municipalAreas},loadedRegistry){
     const edition=directory?.provenance?.dataset_date;
     if(directory?.schema!==2||!Array.isArray(directory.nodes)||directory.nodes.length>25000||
        !validDay(edition)||edition!==directory.defaults?.territorial_date||
        !validDay(directory.defaults.checked_on)||directory.defaults.checked_on<edition||!publicLink(directory.defaults.source_url)||
-       !validDay(boundaries?.edition)||!validDay(boundaries.retrieved_on)||boundaries.retrieved_on<boundaries.edition||
-       boundaries.type!=="FeatureCollection"||!Array.isArray(boundaries.features)||!boundaries.features.length||
-       !/^[a-f0-9]{64}$/.test(boundaries.source_sha256))throw Error("regional edition");
+       !validEdition(boundaries)||boundaries.type!=="FeatureCollection"||!Array.isArray(boundaries.features)||
+       !boundaries.features.length)throw Error("regional edition");
     const registry=loadedRegistry||regions.load(directory),states=new Set(),districts=new Map(),municipalities=new Set();
     if(registry.issues.length||!regions.byId(registry.nodes,"DE"))throw Error("regional directory");
     for(const node of registry.nodes){
@@ -66,9 +69,41 @@
       inspectGeometry(feature.geometry);
       features.set(code,feature);
     }
-    return {model:{registry,features,districts,edition:boundaries.edition,year:boundaries.retrieved_on.slice(0,4)},
-      revisions:{directory:edition,boundaries:boundaries.edition},
-      day:[directory.defaults.checked_on,boundaries.retrieved_on].sort().at(-1)};
+    const model={registry,features,districts,edition:boundaries.edition,year:boundaries.retrieved_on.slice(0,4)};
+    const revisions={directory:edition,boundaries:boundaries.edition};
+    const dates=[directory.defaults.checked_on,boundaries.retrieved_on];
+    if(municipalAreas!==undefined){
+      const prepared=prepareMunicipalityEdition(municipalAreas,states,municipalities);
+      model.loadMunicipalities=prepared.load;
+      revisions.municipalityBoundaries=prepared.edition;
+      dates.push(prepared.retrieved_on);
+    }
+    return {model,revisions,day:dates.sort().at(-1)};
+  }
+  function prepareMunicipalityEdition(data,states,codes){
+    if(!data||typeof data!=="object"||Array.isArray(data)||Object.keys(data).length!==states.size)
+      throw Error("municipality states");
+    const metadata=data[[...states][0]];
+    if(!validEdition(metadata))throw Error("municipality edition");
+    let count=0;
+    for(const state of states){
+      if(!sameEdition(data[state],metadata))throw Error("mixed municipality editions");
+      const {features}=prepareMunicipalities(data[state],state);
+      for(const code of features.keys()){
+        if(!codes.has(code))throw Error("municipality directory join");
+      }
+      count+=features.size;
+    }
+    if(count!==codes.size)throw Error("incomplete municipality coverage");
+    let currentState,currentModel;
+    async function load(state){
+      if(state!==currentState){
+        currentModel=prepareMunicipalities(data[state],state);
+        currentState=state;
+      }
+      return currentModel;
+    }
+    return {load,edition:metadata.edition,retrieved_on:metadata.retrieved_on};
   }
   function decodeRing(encoded){
     if(typeof encoded!=="string"||!encoded.length||encoded.length>500000)throw Error("municipality ring");
@@ -89,8 +124,7 @@
   }
   function prepareMunicipalities(data,state){
     if(!/^(0[1-9]|1[0-6])$/.test(state)||data?.schema!==1||data.state!==state||
-       !validDay(data.edition)||!validDay(data.retrieved_on)||data.retrieved_on<data.edition||
-       !/^[a-f0-9]{64}$/.test(data.source_sha256)||!data.geometries||
+       !validEdition(data)||!data.geometries||
        typeof data.geometries!=="object"||Array.isArray(data.geometries))throw Error("municipality edition");
     const entries=Object.entries(data.geometries),features=new Map();
     if(!entries.length||entries.length>4000)throw Error("municipality coverage");
@@ -104,9 +138,9 @@
       inspectGeometry(geometry);
       features.set(code,{geometry});
     }
-    return {features,edition:data.edition,year:data.retrieved_on.slice(0,4)};
+    return {features,edition:data.edition,year:data.edition.slice(0,4)};
   }
-  async function loadMunicipalities(state,fetcher=fetch){
+  async function loadMunicipalities(state,fetcher=fetch,metadata){
     if(!/^(0[1-9]|1[0-6])$/.test(state))throw Error("municipality state");
     const cached=municipalityCache.get(state);
     if(cached){
@@ -116,7 +150,9 @@
     }
     const request=fetcher("data/geo/germany-municipalities/"+state+".json").then(async response=>{
       if(!response.ok)throw Error("municipality geometry unavailable");
-      return prepareMunicipalities(await response.json(),state);
+      const data=await response.json();
+      if(metadata&&!sameEdition(data,metadata))throw Error("municipality edition mismatch");
+      return prepareMunicipalities(data,state);
     }).catch(error=>{
       if(municipalityCache.get(state)===request)municipalityCache.delete(state);
       throw error;
@@ -125,6 +161,6 @@
     if(municipalityCache.size>2)municipalityCache.delete(municipalityCache.keys().next().value);
     return request;
   }
-  const api=Object.freeze({prepare,prepareMunicipalities,loadMunicipalities});
+  const api=Object.freeze({prepare,prepareMunicipalities,loadMunicipalities,validEdition});
   if(typeof module==="object")module.exports=api;else window.PoliticsDistricts=api;
 })();

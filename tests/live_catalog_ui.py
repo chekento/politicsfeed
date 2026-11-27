@@ -10,6 +10,7 @@ from playwright.sync_api import sync_playwright, expect
 
 ROOT=Path(__file__).resolve().parents[1]
 BASE="https://catalog.example.org/live-data/v1/"
+NEW_MUNICIPAL_EDITION="2026-02-01"
 
 # The client retains bundled supplements that an older server omits.
 # The synthetic release must therefore be dated at least as late as those supplements.
@@ -46,10 +47,29 @@ def packages():
     chambers["profiles"]["DE"]["chambers"][0]["name"]["en"]="Updated chamber fixture"
     directory=read("config/regions.json")
     next(row for row in directory["nodes"] if row.get("official_code")=="06415")["name"]="Hanau Testausgabe"
-    raw={"regions":{"directory":directory,"boundaries":read("data/geo/germany-districts.geojson")},"elections":{"calendar":calendar,"parliaments":read("data/elections/parliaments.json"),"institutions":read("data/elections/institutions.json"),"europe":read("data/elections/european-parliament.json"),"europeSeries":read("data/elections/europe-series.json"),"campaign":read("data/elections/campaign.json")},"parties":{"registry":registry,"coverage":coverage},
+    municipalities={
+        f"{state:02}":{**read(f"data/geo/germany-municipalities/{state:02}.json"),"edition":NEW_MUNICIPAL_EDITION}
+        for state in range(1,17)
+    }
+    raw={"regions":{"directory":directory,"boundaries":read("data/geo/germany-districts.geojson"),"municipalities":municipalities},"elections":{"calendar":calendar,"parliaments":read("data/elections/parliaments.json"),"institutions":read("data/elections/institutions.json"),"europe":read("data/elections/european-parliament.json"),"europeSeries":read("data/elections/europe-series.json"),"campaign":read("data/elections/campaign.json")},"parties":{"registry":registry,"coverage":coverage},
          "governments":{"registry":gov,"chronicle":read("data/government-events.json"),"legislatures":chambers}}
     return {dataset:{"schema":1,"dataset":dataset,"published_at":edition_time("11:00"),"payload":payload}
             for dataset,payload in raw.items()}
+
+
+def select_hanau_map(page, edition):
+    page.locator('.sidebar [data-view="world"]').click()
+    page.get_by_role("button",name="Hyperlokal",exact=True).click()
+    area=page.locator(".district-map")
+    if page.locator(".hyperlocal-picker details").get_attribute("open") is None:
+        page.locator(".hyperlocal-picker summary").click()
+    page.locator(".hyperlocal-picker").get_by_label("Bundesland",exact=True).select_option("HE")
+    area.locator('[data-id="06415"]').press("Enter")
+    area.get_by_role("button",name="Gemeindegrenzen",exact=True).click()
+    expect(area.locator(".district-credit .geo-note")).to_contain_text(edition)
+    area.locator('[data-id="06415000"]').press("Enter")
+    expect(page.locator(".region-metrics")).to_contain_text("06415000")
+
 
 server=subprocess.Popen(["python3","-m","http.server","8785","--bind","127.0.0.1"],cwd=ROOT,
                         stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
@@ -59,6 +79,11 @@ try:
         options={"executable_path":os.environ["CHROMIUM_PATH"]} if os.environ.get("CHROMIUM_PATH") else {}
         browser=p.chromium.launch(**options)
         data=packages()
+        newer_edition=data["regions"]["payload"]["municipalities"]
+        old_edition={state:{**value,"edition":"2025-01-01"} for state,value in newer_edition.items()}
+        data["regions"]["payload"]["municipalities"]=old_edition
+        data["regions"]["published_at"]=edition_time("10:00")
+        municipal_requests=[]
         data["elections"]["payload"]["europeSeries"]["turnout"]["2024"]["DE"]=64.75
         errors=[]
         calls=[]
@@ -73,6 +98,7 @@ try:
             route.fulfill(json=data[dataset],headers={"access-control-allow-origin":"*"})
         page=browser.new_page(viewport={"width":390,"height":844})
         page.on("pageerror",lambda error:errors.append(str(error)))
+        page.on("request",lambda request:municipal_requests.append(request.url) if "/germany-municipalities/" in request.url else None)
         page.clock.set_fixed_time(edition_time("12:00"))
         page.route(BASE+"*.json",endpoint)
         page.goto("http://127.0.0.1:8785/#settings",wait_until="networkidle")
@@ -81,6 +107,11 @@ try:
         page.get_by_role("button",name="Verbinden",exact=True).click()
         expect(page.locator("[data-live-catalog-status=parties]")).to_contain_text("Aktualisiert")
         assert sorted(calls)==["elections","governments","parties","regions"]
+        expect(page.locator("[data-live-catalog-status=regions]")).to_contain_text("neueren Stand")
+        data["regions"]["payload"]["municipalities"]=newer_edition
+        data["regions"]["published_at"]=edition_time("11:00")
+        page.get_by_role("button",name="Datenstand prüfen",exact=True).click()
+        expect(page.locator("[data-live-catalog-status=regions]")).to_contain_text("Aktualisiert")
         assert page.evaluate("partyRegistry.parties.length")==len(data["parties"]["payload"]["registry"]["parties"])
         assert page.evaluate("governmentRegistry.entities[0].original_name")=="Testregierung Datenverbindung"
         assert page.evaluate("legislatureDirectory.profiles.DE.chambers.length")==2
@@ -89,12 +120,17 @@ try:
 
         expect(page.locator("[data-calendar-id=fixture-election]")).to_be_visible()
         assert page.evaluate('districtLayer.districts.get("06415").name')=="Hanau Testausgabe"
+        select_hanau_map(page,NEW_MUNICIPAL_EDITION)
+        assert not municipal_requests
+        page.locator("[data-destination=elections]").click()
         # An older server can publish a fresh calendar without re-sending both supplements.
         del data["elections"]["payload"]["campaign"],data["elections"]["payload"]["europeSeries"]
         del data["governments"]["payload"]["legislatures"]
         data["governments"]["published_at"]=edition_time("11:15")
         data["regions"]["published_at"]=edition_time("11:15")
-        data["regions"]["payload"]["boundaries"]["features"].pop()
+        del data["regions"]["payload"]["municipalities"]
+        next(row for row in data["regions"]["payload"]["directory"]["nodes"]
+            if row.get("official_code")=="06415")["name"]="Hanau Testausgabe B"
         data["elections"]["published_at"]=edition_time("11:15")
         data["elections"]["payload"]["calendar"]["events"][-1]["area"]="Testwahlgebiet B"
         data["parties"]["published_at"]=edition_time("11:15")
@@ -105,8 +141,20 @@ try:
 
         page.locator(".sidebar [data-view=settings]").click()
         expect(page.locator("[data-live-catalog-status=parties]")).to_contain_text("Abruf fehlgeschlagen")
-        expect(page.locator("[data-live-catalog-status=regions]")).to_contain_text("Abruf fehlgeschlagen")
+        expect(page.locator("[data-live-catalog-status=regions]")).to_contain_text("Aktualisiert")
+        assert page.evaluate('districtLayer.districts.get("06415").name')=="Hanau Testausgabe B"
         assert page.evaluate('districtLayer.features.size')==401
+        # A new publication time cannot roll the municipality edition back.
+        data["regions"]["published_at"]=edition_time("11:20")
+        data["regions"]["payload"]["municipalities"]=old_edition
+        page.get_by_role("button",name="Datenstand prüfen",exact=True).click()
+        expect(page.locator("[data-live-catalog-status=regions]")).to_contain_text("neueren Stand")
+        # Equally reject a non-matching set of district geometries.
+        data["regions"]["published_at"]=edition_time("11:25")
+        data["regions"]["payload"]["municipalities"]=newer_edition
+        data["regions"]["payload"]["boundaries"]["features"].pop()
+        page.get_by_role("button",name="Datenstand prüfen",exact=True).click()
+        expect(page.locator("[data-live-catalog-status=regions]")).to_contain_text("Abruf fehlgeschlagen")
         page.get_by_label("Automatisch bei geöffneter App prüfen",exact=False).check()
         assert page.evaluate("legislatureDirectory.profiles.DE.chambers.length")==2
         page.locator("[data-destination=elections]").click()
@@ -134,9 +182,11 @@ try:
         expect(page.locator("[data-calendar-id=fixture-election]")).to_contain_text("Testwahlgebiet C")
         assert page.evaluate("partyRegistry.parties.length")==len(data["parties"]["payload"]["registry"]["parties"])
         assert page.evaluate("governmentRegistry.entities[0].original_name")=="Testregierung Datenverbindung"
+        select_hanau_map(page,NEW_MUNICIPAL_EDITION)
+        assert not municipal_requests
 
         page.locator(".sidebar [data-view=settings]").click()
-        assert page.evaluate('districtLayer.districts.get("06415").name')=="Hanau Testausgabe"
+        assert page.evaluate('districtLayer.districts.get("06415").name')=="Hanau Testausgabe B"
         page.get_by_role("button",name="Verbindung trennen").click()
         expect(page.get_by_role("button",name="Datenstand prüfen",exact=True)).to_be_disabled()
         assert page.evaluate("legislatureDirectory.profiles.DE.chambers[0].name.en")!="Updated chamber fixture"
@@ -144,10 +194,12 @@ try:
         page.locator("[data-destination=elections]").click()
         expect(page.locator("[data-calendar-id=fixture-election]")).to_have_count(0)
         assert page.evaluate("partyRegistry.parties.length")==read("data/party-coverage.json")["candidate_party_entries"]
-        assert page.evaluate('PoliticsRegions.byId(regionRegistry.nodes,"DE-06415").name')!="Hanau Testausgabe"
+        assert page.evaluate('PoliticsRegions.byId(regionRegistry.nodes,"DE-06415").name')=="Hanau, Brüder-Grimm-Stadt"
+        select_hanau_map(page,"2026-01-01")
+        assert [url.rsplit("/",1)[-1] for url in municipal_requests]==["06.json"]
         assert not errors,errors
         browser.close()
-    print("Live catalogs: no unapproved calls, updated all 4 datasets, isolated malformed data, auto refresh, rollback and offline restart passed")
+    print("Live catalogs: all 4 datasets, municipality update and fallback, rollback and offline restart passed")
 finally:
     server.terminate()
     server.wait(timeout=5)
