@@ -590,6 +590,22 @@
     "atlasElectionResults": "Election results",
     "atlasRetry": "Reload map",
     "atlasDetailMissing": "The overview is available. Detailed shapes for small states and islands are missing.",
-    "atlasBaseMissing": "The map could not be loaded. You can still select a country."
+    "atlasBaseMissing": "The map could not be loaded. You can still select a country.",
+    "calendarMonth": "Month",
+    "calendarAllMonths": "All months",
+    "calendarSearch": "Search country, region or electoral authority",
+    "calendarMatch": "{count} event",
+    "calendarMatches": "{count} events",
+    "calendarRecorded": "Listed in the calendar",
+    "calendarLocalDays": "Based on the date in the electoral area",
+    "calendarSourced": "Official source for each event",
+    "calendarChecked": "Sources checked on {date}. Selected official announcements.",
+    "calendarUnavailable": "The election calendar could not be loaded.",
+    "calendarMapUpcoming": "Upcoming events in the election calendar",
+    "newsDateFrom": "Published from (UTC)",
+    "newsDateTo": "Published through (UTC)",
+    "newsDateNote": "Both dates are inclusive and work alongside the other filters. Publication dates are evaluated in UTC.",
+    "newsDateInvalid": "The end date must be on or after the start date.",
+    "newsDateActive": "Published: {from} to {to}"
   }
 }

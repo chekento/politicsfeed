@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "as_of": "2026-11-25",
-  "build": "0.1.38-lab",
+  "as_of": "2026-11-27",
+  "build": "0.1.39-lab",
   "method": "Gewichtete Umsetzungsschätzung der vereinbarten Gesamtvision, aus einzeln benannten Teilzielen. Keine Messung vollständiger Datenqualität oder Fehlerfreiheit. 100 % gilt nur für den ausdrücklich benannten Umfang. Unbewertete Abnahmen erhalten keine Fertigstellungsgutschrift, ohne eine schlechte visuelle Qualität zu behaupten.",
   "historical_baseline": {
     "estimate": 49.38,
@@ -28,7 +28,7 @@
     "germany_districts": 401,
     "germany_municipalities": 10747,
     "germany_directory_edition": "2026-01-31",
-    "ui_keys": 588,
+    "ui_keys": 604,
     "ui_languages": [
       "de",
       "en",
@@ -39,8 +39,8 @@
     "world_countries_with_geometry": 195,
     "wikipedia_links": 27,
     "wikipedia_party_ids": 23,
-    "election_calendar_dates": 11,
-    "election_calendar_countries": 5,
+    "election_calendar_dates": 21,
+    "election_calendar_countries": 12,
     "reference_screens_available": 9,
     "reference_checks_passed": 34,
     "district_boundaries": 401,
@@ -58,7 +58,10 @@
     "campaign_materials": 56,
     "campaign_elections": 2,
     "legislature_countries": 193,
-    "legislature_chambers": 278
+    "legislature_chambers": 278,
+    "cabinet_snapshots": 8,
+    "cabinet_archives": 8,
+    "coalition_records": 5
   },
   "targets": [
     {
@@ -102,7 +105,7 @@
           "weight": 10,
           "percent": 100,
           "basis": "Umsetzungsschätzung",
-          "next": "Vorhandene Syntax und Leerzustände geprüft.",
+          "next": "Stichwortsyntax und kombinierbarer Veröffentlichungsbereich mit einschließlichen UTC-Grenzen geprüft.",
           "evidence": "news-filter.js"
         },
         {
@@ -326,10 +329,10 @@
         {
           "task": "Automatisch gepflegter Wahlkalender",
           "weight": 15,
-          "percent": 50,
+          "percent": 65,
           "basis": "Umsetzungsschätzung",
-          "next": "Elf amtliche Termine. Unabhängige HTTPS-Datenpakete, Abruf und Offline-Stand vorhanden. Automatische Beschaffung und produktiver Datenserver fehlen.",
-          "evidence": "docs/LIVE-CATALOGS.md"
+          "next": "21 belegte Termine in zwölf Ländern. Monatsfilter, Suche und Quellenprüfer für die Niederlande und die Schweiz vorhanden. Weitere Quellen, geplante Läufe und produktiver Datenserver stehen aus.",
+          "evidence": "scripts/refresh_election_calendar.cjs"
         },
         {
           "task": "Amtliche Live-Auszählung",
@@ -414,15 +417,15 @@
           "weight": 10,
           "percent": 0,
           "basis": "gezählte Abdeckung",
-          "next": "Personen, Ernennungen, Entlassungen und Amtszeiten noch nicht vollständig importiert.",
+          "next": "Acht quellenbelegte Mitgliederlisten und acht archivierte Fassungen sind verfügbar. Vollständige Amtszeiten und laufende Verifikation pro Land stehen aus.",
           "evidence": "docs/GOVERNMENTS.md"
         },
         {
           "task": "Länder mit mindestens einer datierten Regierungsmitteilung",
           "weight": 5,
-          "percent": 3.5897435897435894,
+          "percent": 4.102564102564102,
           "basis": "gezählte Abdeckung",
-          "next": "Sieben Mitteilungen sind keine lückenlose Regierungshistorie.",
+          "next": "8 datierte Mitteilungen aus 8 Ländern sind erfasst. Eine durchgehende Chronik pro Land steht aus.",
           "evidence": "data/government-events.json"
         },
         {
@@ -514,9 +517,9 @@
         {
           "task": "Vollständige UI-Lokalisierung der vier eingebauten Sprachen",
           "weight": 15,
-          "percent": 60,
+          "percent": 62,
           "basis": "Umsetzungsschätzung",
-          "next": "443 eigene Schlüssel in DE/EN/FR/ES. Neue Kalender- und Karten-Bedienelemente lokalisiert. Detailtexte bleiben teilweise deutsch.",
+          "next": "604 eigene Schlüssel in DE/EN/FR/ES. Ergänzt wurden Filterbeschriftungen im Wahlkalender und Newsroom sowie weitere Kalenderstatusmeldungen. Detailtexte bleiben teilweise deutsch.",
           "evidence": "locales/source.de.json"
         },
         {
@@ -864,5 +867,5 @@
       ]
     }
   ],
-  "source_stage": "Entwicklung nach Lab 0.1.38 mit Kammerprofilen und Weltatlas für alle 195 Projektländer"
+  "source_stage": "Entwicklung nach Lab 0.1.39 mit erweiterten Wahlkalender- und Newsroom-Filtern"
 }

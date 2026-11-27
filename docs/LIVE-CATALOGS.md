@@ -40,3 +40,17 @@ Version 0.1.36 enthält die Abruflogik, den Exporter und Offline-Daten. Ein Prod
 Im Entwicklungsstand nach 0.1.38 heißen die beiden Ergänzungen des Wahlpakets `europeSeries` und `campaign`. Liefert ein bisheriger Server einen neueren Kalender ohne diese Felder, bleiben die zuletzt gültigen Ergänzungen im lokalen Bestand. Nach einem Neustart wird auch diese Kombination wiederhergestellt. Explizit mitgelieferte ungültige Ergänzungen führen zur Ablehnung der Ausgabe.
 
 Das Regierungsdatenpaket unterstützt das optionale Feld `legislatures`. Jede Kammer hat eine IPU-Kennung, Quellenlinks und einen Datenstand. Ein Server ohne Kammerkatalog kann das Register und die Chronik aktualisieren. Die App behält die zuletzt geprüften Kammerprofile auch beim Offline-Neustart.
+
+## Amtliche Termine gezielt nachpflegen
+
+Der Wahlkalender enthält 21 Termine aus zwölf Ländern. Die App filtert nach Land, Wahltyp und Zeitraum. Monatsauswahl und Textsuche nach Land, Region oder Wahlbehörde lassen sich damit kombinieren. Jeder Termin verlinkt seinen amtlichen Beleg.
+
+Für die Niederlande (Kiesraad) und die Schweiz (Bundeskanzlei) kann ein redaktioneller Lauf die veröffentlichten Termine prüfen.
+
+```sh
+node scripts/refresh_election_calendar.cjs
+node scripts/refresh_election_calendar.cjs --write
+node tests/test_election_calendar_refresh.cjs
+```
+
+Der erste Aufruf zeigt die beiden gefundenen Termine und vorgeschlagene Änderungen. `--write` übernimmt Änderungen erst, wenn beide Quellseiten je einen eindeutigen Termin liefern. Ein neuer Wahljahrgang bleibt neben älteren Datensätzen erhalten. Wechselt eine Behörde die URL oder das Veröffentlichungsformat, muss die betroffene Regel geprüft werden. Die übrigen Behörden bleiben in redaktioneller Pflege. Das Datenpaket für verbundene Clients wird über den vorhandenen Live-Katalog veröffentlicht.

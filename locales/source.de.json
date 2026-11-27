@@ -590,6 +590,22 @@
     "atlasElectionResults": "Wahlergebnisse",
     "atlasRetry": "Karte erneut laden",
     "atlasDetailMissing": "Die Übersicht ist verfügbar. Die Detailflächen für kleine Staaten und Inseln fehlen.",
-    "atlasBaseMissing": "Die Karte konnte nicht geladen werden. Die Länderauswahl bleibt verfügbar."
+    "atlasBaseMissing": "Die Karte konnte nicht geladen werden. Die Länderauswahl bleibt verfügbar.",
+    "calendarMonth": "Monat",
+    "calendarAllMonths": "Alle Monate",
+    "calendarSearch": "Land, Region oder Wahlbehörde suchen",
+    "calendarMatch": "{count} Termin",
+    "calendarMatches": "{count} Termine",
+    "calendarRecorded": "Im Kalender erfasst",
+    "calendarLocalDays": "Nach Ortsdatum des Wahlgebiets",
+    "calendarSourced": "Amtlicher Beleg je Termin",
+    "calendarChecked": "Quellen geprüft am {date}. Auswahl aus amtlichen Veröffentlichungen.",
+    "calendarUnavailable": "Der Wahlkalender konnte nicht geladen werden.",
+    "calendarMapUpcoming": "Anstehende Termine im Wahlkalender",
+    "newsDateFrom": "Veröffentlicht ab (UTC)",
+    "newsDateTo": "Veröffentlicht bis (UTC)",
+    "newsDateNote": "Die Datumsgrenzen gelten einschließlich und lassen sich mit den übrigen Filtern kombinieren. Maßgeblich ist das Veröffentlichungsdatum in UTC.",
+    "newsDateInvalid": "Das Enddatum muss am oder nach dem Startdatum liegen.",
+    "newsDateActive": "Veröffentlichung: {from} bis {to}"
   }
 }

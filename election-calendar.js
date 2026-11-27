@@ -26,10 +26,18 @@
     const sort=(a,b)=>a.day.localeCompare(b.day)||a.id.localeCompare(b.id);
     return {checkedOn:data.checked_on,events:events.sort(sort)};
   }
+  const fold=value=>String(value??"").normalize("NFKD").replace(/\p{M}/gu,"").toLowerCase();
   function rows(events,options={},now=new Date()){
-    const {country="ALL",kind="ALL",period="upcoming"}=options,today=new Map(),matches=[];
+    const {country="ALL",kind="ALL",period="upcoming",month="",query="",countryLabel=code=>code}=options;
+    const terms=fold(String(query).slice(0,160)).trim().split(/\s+/).filter(Boolean);
+    const today=new Map(),matches=[];
     for(const row of events){
       if(country!=="ALL"&&country!==row.country||kind!=="ALL"&&kind!==row.kind)continue;
+      if(month&&!row.day.startsWith(month+"-"))continue;
+      if(terms.length){
+        const searchable=fold([row.country,countryLabel(row.country),row.area,row.authority,row.note].join(" "));
+        if(!terms.every(term=>searchable.includes(term)))continue;
+      }
       if(!today.has(row.zone))today.set(row.zone,localDay(now,row.zone));
       const delta=Math.round((Date.parse(row.day)-Date.parse(today.get(row.zone)))/86400000);
       if(period==="past"?delta>=0:period==="upcoming"&&delta<0)continue;

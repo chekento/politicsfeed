@@ -2,9 +2,9 @@
 
 Mit PoliticsFeed kannst du politische Nachrichten bis zum ursprünglichen Herausgeber verfolgen, Wahlergebnisse vergleichen und nachsehen, welche Institution für ein Land zuständig ist. Die App läuft auf Android und im Browser.
 
-**[Android-APK herunterladen · Alpha 0.1.25](https://github.com/chekento/politicsfeed/releases/download/v0.1.25-alpha/PoliticsFeed-0.1.25-alpha-debug.apk)** · [Prüfsummen und Release-Dateien](https://github.com/chekento/politicsfeed/releases/tag/v0.1.25-alpha) · [Entwicklungszweig öffnen](https://github.com/chekento/politicsfeed/tree/development/election-archives-source-20261123)
+**[Android-APK herunterladen · Alpha 0.1.25](https://github.com/chekento/politicsfeed/releases/download/v0.1.25-alpha/PoliticsFeed-0.1.25-alpha-debug.apk)** · [Prüfsummen und Release-Dateien](https://github.com/chekento/politicsfeed/releases/tag/v0.1.25-alpha) · [Entwicklungszweig öffnen](https://github.com/chekento/politicsfeed/tree/prep/live-data-motion-20261125)
 
-Für den APK-Download brauchst du Zugriff auf dieses private Repository. Die zuletzt separat gebaute Testversion ist **Lab 0.1.38**. Die folgenden Bilder zeigen den neueren **Entwicklungsstand vom 25. November 2026**.
+Für den APK-Download brauchst du Zugriff auf dieses private Repository. Die zuletzt separat gebaute Testversion ist **Lab 0.1.39**. Die Bilder zeigen den Stand vom 25. November 2026. Neuere Web-Funktionen stehen im Entwicklungszweig.
 
 ## Ein Blick in die App
 
@@ -20,21 +20,21 @@ Vom **Dashboard** gelangst du in den Newsroom oder zur Karte. Im **Wahlzentrum**
 
 | Bereich | Was du im Entwicklungsstand findest |
 | --- | --- |
-| Nachrichten | Suche nach Land, Quelle und Stichwort. Jeder Titel führt zum Herausgeber. Der Abruf vom 25. November lieferte 1.309 Titel aus 59 von 61 aktiven Feeds. 15 weitere Titel sind als ältere Cache-Einträge gekennzeichnet. |
+| Nachrichten | Suche nach Land, Quelle, Stichwort und frei wählbarem Veröffentlichungsdatum. Jeder Titel führt zum Herausgeber. Der Abruf vom 25. November lieferte 1.309 Titel aus 59 von 61 aktiven Feeds. 15 weitere Titel sind als ältere Cache-Einträge gekennzeichnet. |
 | Parlamente und Regierungen | Amtliche Institutionsquellen in 195 Projektländern, dazu 278 Kammern in 193 Ländern. Bei Mitgliederzahlen stehen Quelle und Datenstand. Die Bezeichnung der Behörde zeigt, ob ein Link etwa zum Kabinett, zum Präsidialamt oder zu einem Ministerium führt. |
-| Wahlen und Parteien | Zehn Europawahlen seit 1979, nationale Parlamentswahlberichte für 193 Länder und 1.672 quellenbelegte Einträge im Parteienkatalog aus 149 Ländern. Historische Wahlbezeichnungen bleiben als solche erkennbar. |
+| Wahlen und Parteien | Zehn Europawahlen seit 1979, nationale Parlamentswahlberichte für 193 Länder und 1.672 quellenbelegte Einträge im Parteienkatalog aus 149 Ländern. Der Wahlkalender umfasst 21 belegte Termine in zwölf Ländern. Historische Wahlbezeichnungen bleiben als solche erkennbar. |
 | Internationale Institutionen | 20 Profile in Nachrichten und Wahlzentrum, darunter EU-Parlament, UNO, NATO, G7, G20, G24 und G77. Wahlen, Sitzungen und Gipfel lassen sich getrennt auswählen. |
 | Weltatlas | Alle 195 Projektländer besitzen eine Kartenfläche. Ein Detailzoom macht auch kleine Staaten wie Malta oder den Vatikan sichtbar. |
 | Deutschland vor Ort | Vom Bundesland über den Kreis bis zur Gemeinde. Das Verzeichnis umfasst 16 Länder, 401 Kreise und 10.747 Gemeinden. Die Region lässt sich manuell wählen. |
 
-Die mitgelieferten Register und Wahlarchive lassen sich offline lesen. Über einen verbundenen Datenserver kann die App neuere Datenpakete übernehmen. Zur Veröffentlichungsreife gehören noch der produktive Datenserver, die Quellenfreigaben und die Prüfung auf einem physischen Android-Gerät. [Fortschritt aller 92 Teilziele](https://github.com/chekento/politicsfeed/blob/development/election-archives-source-20261123/docs/PROGRESS-DETAIL.md) · [Datenherkunft der Kammerprofile](https://github.com/chekento/politicsfeed/blob/113366ba63a6c4aed7ab2b1d7c287089d64013b7/docs/PARLINE.md)
+Die mitgelieferten Register und Wahlarchive lassen sich offline lesen. Über einen verbundenen Datenserver kann die App neuere Datenpakete übernehmen. Zur Veröffentlichungsreife gehören noch der produktive Datenserver, die Quellenfreigaben und die Prüfung auf einem physischen Android-Gerät. [Fortschritt aller 92 Teilziele](https://github.com/chekento/politicsfeed/blob/prep/live-data-motion-20261125/docs/PROGRESS-DETAIL.md) · [Datenherkunft der Kammerprofile](https://github.com/chekento/politicsfeed/blob/113366ba63a6c4aed7ab2b1d7c287089d64013b7/docs/PARLINE.md)
 
 ## Entwicklungsstand lokal öffnen
 
 In einem Klon des Repositorys den Entwicklungszweig wählen und den Webserver im Projektordner starten.
 
 ```sh
-git switch development/election-archives-source-20261123
+git switch prep/live-data-motion-20261125
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
@@ -42,4 +42,4 @@ Eine eigenständige Projektseite mit Galerie, bedienbarem Weltatlas, Quellenverz
 
 Im Browser [127.0.0.1:8000](http://127.0.0.1:8000/) öffnen. Der erste Start verwendet die mitgelieferten Daten.
 
-[Alle Releases](https://github.com/chekento/politicsfeed/releases) · [Änderungen im Entwicklungszweig](https://github.com/chekento/politicsfeed/blob/development/election-archives-source-20261123/CHANGELOG.md) · [Commitverlauf auf main](https://github.com/chekento/politicsfeed/commits/main/) · [Frühere Projektübersicht](https://github.com/chekento/politicsfeed/blob/113366ba63a6c4aed7ab2b1d7c287089d64013b7/README.md)
+[Alle Releases](https://github.com/chekento/politicsfeed/releases) · [Änderungen im Entwicklungszweig](https://github.com/chekento/politicsfeed/blob/prep/live-data-motion-20261125/CHANGELOG.md) · [Commitverlauf auf main](https://github.com/chekento/politicsfeed/commits/main/) · [Frühere Projektübersicht](https://github.com/chekento/politicsfeed/blob/113366ba63a6c4aed7ab2b1d7c287089d64013b7/README.md)

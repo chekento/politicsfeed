@@ -48,3 +48,14 @@ assert.equal(filters.compileSearch('KI')({}),false);
 assert.equal(filters.compileSearch('Künstliche')({title:"Ku\u0308nstliche"}),true);
 console.log("Combined search, OR groups, phrases, exclusions, Unicode and literal input passed.");
 
+
+const inRange=(from,to)=>filters.filter(articles,{filters:{from,to},nowMs:now}).map(item=>item.id);
+assert.deepEqual(inRange("2026-11-08","2026-11-11"),["a","b"]);
+assert.deepEqual(inRange("2026-11-08","2026-11-08"),["b"]);
+assert.deepEqual(inRange("","2026-10-01"),["c"]);
+assert.deepEqual(inRange("2026-11-01",""),["a","b"]);
+assert.deepEqual(inRange("2026-11-11","2026-11-08"),[]);
+assert.deepEqual(inRange("2026-02-30",""),[]);
+assert.deepEqual(inRange("2026-11-12","2026-11-12"),[]);
+assert.equal(filters.matches({published_at:"2026-11-10T23:30:00-02:00"},{filters:{from:"2026-11-11",to:"2026-11-11"},nowMs:now}),true);
+assert.equal(filters.matches(articles[2],{filters:{from:"2026-10-01",to:"2026-10-01",period:"7d"},nowMs:now}),false);

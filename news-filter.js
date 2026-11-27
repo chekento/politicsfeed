@@ -32,6 +32,16 @@
     const topic=typeof input.topic==="string"&&topicIds.includes(input.topic)?input.topic:"ALL";
     return {source,period,freshness,topic};
   }
+  function dateRange(from="",to=""){
+    for(const day of [from,to]){
+      if(day==="")continue;
+      if(typeof day!=="string"||!/^\d{4}-\d{2}-\d{2}$/.test(day))return null;
+      const parsed=new Date(day+"T00:00:00Z");
+      if(!Number.isFinite(+parsed)||parsed.toISOString().slice(0,10)!==day)return null;
+    }
+    if(from&&to&&from>to)return null;
+    return {from,to};
+  }
   function matches(article,opts={}){
     const f=opts.filters||{};
     if(f.source&&f.source!=="ALL"&&article.source_id!==f.source)return false;
@@ -39,6 +49,13 @@
     if(f.freshness==="stale"&&!article.stale)return false;
     if(f.topic&&f.topic!=="ALL"){
       if(typeof opts.topicFn!=="function"||!opts.topicFn(article).includes(f.topic))return false;
+    }
+    if(f.from||f.to){
+      const range=dateRange(f.from,f.to),published=Date.parse(article.published_at||"");
+      const now=Number.isFinite(opts.nowMs)?opts.nowMs:Date.now();
+      if(!range||!Number.isFinite(published)||published>now)return false;
+      const day=new Date(published).toISOString().slice(0,10);
+      if((range.from&&day<range.from)||(range.to&&day>range.to))return false;
     }
     if(f.period&&f.period!=="any"){
       const span=PERIOD_MS[f.period];
@@ -50,7 +67,7 @@
     return true;
   }
   function filter(items,opts){return items.filter(x=>matches(x,opts))}
-  const api=Object.freeze({PERIODS,FRESHNESS,normalize,matches,filter,compileSearch});
+  const api=Object.freeze({PERIODS,FRESHNESS,normalize,dateRange,matches,filter,compileSearch});
   if(typeof window!=="undefined")window.PoliticsNewsFilters=api;
   if(typeof module!=="undefined"&&module.exports)module.exports=api;
 })();

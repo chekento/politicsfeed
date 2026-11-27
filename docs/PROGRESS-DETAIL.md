@@ -1,6 +1,6 @@
-# PoliticsFeed · detaillierter Entwicklungsstand 2026-11-25
+# PoliticsFeed · detaillierter Entwicklungsstand 2026-11-27
 
-**Gewichtete Gesamt-Umsetzungsschätzung: 65,5 %**, berechnet aus **92 Teilzielen**. Quellstand: Entwicklung nach Lab 0.1.38 mit Kammerprofilen und Weltatlas für alle 195 Projektländer. Letzte Test-APK: `0.1.38-lab`.
+**Gewichtete Gesamt-Umsetzungsschätzung: 65,8 %**, berechnet aus **92 Teilzielen**. Quellstand: Entwicklung nach Lab 0.1.39 mit erweiterten Wahlkalender- und Newsroom-Filtern. Letzte Test-APK: `0.1.39-lab`.
 
 Gewichtete Umsetzungsschätzung der vereinbarten Gesamtvision, aus einzeln benannten Teilzielen. Keine Messung vollständiger Datenqualität oder Fehlerfreiheit. 100 % gilt nur für den ausdrücklich benannten Umfang. Unbewertete Abnahmen erhalten keine Fertigstellungsgutschrift, ohne eine schlechte visuelle Qualität zu behaupten.
 
@@ -13,9 +13,9 @@ Designabgleich: 34 von 50 Kriterien erreicht. Vorlagen für 9 von zehn Ansichten
 | Nachrichten und weltweite Quellen | 20 % | 64,3 % |
 | Interaktive Karten | 15 % | 79,0 % |
 | Deutschland bis zur Kommune | 12 % | 69,0 % |
-| Weltweites Wahlzentrum | 12 % | 55,2 % |
+| Weltweites Wahlzentrum | 12 % | 57,5 % |
 | Parteien und Regierungsverzeichnisse | 10 % | 47,3 % |
-| Responsive App und Bedienung | 8 % | 78,2 % |
+| Responsive App und Bedienung | 8 % | 78,5 % |
 | Diagramme und Datenauswertung | 6 % | 97,0 % |
 | Betrieb und Quellenfreigaben | 8 % | 25,0 % |
 | Qualitätssicherung | 4 % | 80,0 % |
@@ -32,6 +32,7 @@ Designabgleich: 34 von 50 Kriterien erreicht. Vorlagen für 9 von zehn Ansichten
 | Vollständig auditierte Parteienländer | 0/195 | Rechtsstatus und Vollständigkeit separat offen |
 | Regierungs-Institutionsquellen | 195/195 Länder | 100,0 % Quellenabdeckung; keine Kabinettsvollständigkeit |
 | Vollständig verifizierte aktuelle Kabinette | 0 | Keine vollständigen Amtsinhaber-/Amtszeitbestände |
+| Kabinettsdaten und Koalitionen | 8 Mitgliederlisten, 8 Archivstände, 5 Koalitionsbelege | Datierte Quellenstände. Vollständige Amtszeitverläufe sind offen. |
 | Direkte Wikipedia-Verknüpfungen | 27 Artikellinks für 23 Partei-IDs | Sprachvarianten zählen nicht als weitere Partei |
 | Nationale aktive Feedländer | 18/195 | 9,2 %; globale Feeds nicht umgedeutet |
 | Erfolgreiche aktive Feeds | 59/61 | 96,7 % in diesem Abruf, keine Dauerverfügbarkeitsquote |
@@ -44,8 +45,8 @@ Designabgleich: 34 von 50 Kriterien erreicht. Vorlagen für 9 von zehn Ansichten
 | Europäische Wahlstatistik | 1711 nationale Listenergebnisse | 212 Beteiligungswerte in 16 Wahljahren |
 | Wahlkampfmaterial | 56 Quellen in 2 Wahlen | Programme, Porträts und Debatten |
 | Internationale Institutionen | 20 Profile, 11 Ereignisse, 49 Pressemitteilungen | Kuratierte Auswahl mit getrennten Ereignistypen und Quellenlinks |
-| Amtlicher Wahlkalender | 11 Termine in 5 Ländern | Geprüfte Auswahl mit Quellen, automatischer Import offen |
-| Offline-UI | 588 eigene Schlüssel je DE/EN/FR/ES | Vier teilweise lokalisierte Sprachen, kein Anteil aller Sprachen der Welt |
+| Amtlicher Wahlkalender | 21 Termine in 12 Ländern | Quellenprüfung per Skript für zwei Behörden |
+| Offline-UI | 604 eigene Schlüssel je DE/EN/FR/ES | Vier teilweise lokalisierte Sprachen, kein Anteil aller Sprachen der Welt |
 
 ## Alle Teilziele
 
@@ -59,7 +60,7 @@ Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und A
 | Timeout, Retry, 429 und Cache-Fallback | 100,0 % | Umsetzungsschätzung · 8 % | Fehler einzelner Anbieter bleiben sichtbar; keine Erreichbarkeitsgarantie. | [tests/test_refresh.py](../tests/test_refresh.py) |
 | Zeitstempel und Kennzeichnung älterer Titel | 100,0 % | Umsetzungsschätzung · 8 % | Cache-Titel werden ausdrücklich getrennt. | [snapshot-sync.js](../snapshot-sync.js) |
 | Nationale aktive Feedländer | 9,2 % | gezählte Abdeckung · 25 % | 177 Länder ohne aktivierte nationale Quelle. Neu: BE/CZ/FR/GR/ID/RO/ZA; Einträge sind amtliche Quellen, keine ausgewogene Medienvollabdeckung. | [config/sources.json](../config/sources.json) |
-| Kombinierte RSS-Suche mit AND/OR/Phrasen/Ausschlüssen | 100,0 % | Umsetzungsschätzung · 10 % | Vorhandene Syntax und Leerzustände geprüft. | [news-filter.js](../news-filter.js) |
+| Kombinierte RSS-Suche mit AND/OR/Phrasen/Ausschlüssen | 100,0 % | Umsetzungsschätzung · 10 % | Stichwortsyntax und kombinierbarer Veröffentlichungsbereich mit einschließlichen UTC-Grenzen geprüft. | [news-filter.js](../news-filter.js) |
 | Bewusst gestartete Live-Recherche | 90,0 % | Umsetzungsschätzung · 10 % | Provider-Verfügbarkeit und Rate-Limits bleiben offen. | [live-news.js](../live-news.js) |
 | Persönliche Themen-/Begriffs-/Frischepriorität | 100,0 % | Umsetzungsschätzung · 8 % | Vorhandene Regeln und Gewichte; kein politisches Inferenzprofil. | [ranking.js](../ranking.js) |
 | Produktiver automatischer Snapshot-Dienst | 0,0 % | Umsetzungsschätzung · 12 % | Zentraler Dienst bleibt offen. Android besitzt jetzt einen gesonderten manuell gestarteten Direktabruf kuratierter Feeds; kein automatischer Hintergrunddienst. | [docs/SNAPSHOT-SYNC.md](../docs/SNAPSHOT-SYNC.md) |
@@ -93,14 +94,14 @@ Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und A
 | Automatische Übernahme neuer amtlicher Gebietsausgaben | 40,0 % | Umsetzungsschätzung · 10 % | Der Client übernimmt veröffentlichte Verzeichnisse und Kreisgrenzen als gemeinsames Paket. Automatische Beschaffung, redaktionelle Prüfung neuer Amtsausgaben und zentraler Betrieb stehen aus. | [docs/LIVE-CATALOGS.md](../docs/LIVE-CATALOGS.md) |
 | Entsprechende Gebietshierarchien anderer Staaten | 0,0 % | Umsetzungsschätzung · 5 % | Länderspezifische amtliche Modelle und Quellen ergänzen. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
 
-### Weltweites Wahlzentrum · 55,2 %
+### Weltweites Wahlzentrum · 57,5 %
 
 | Teilziel | Stand | Art / Untergewicht | Noch offen beziehungsweise Geltung | Beleg |
 | --- | ---: | --- | --- | --- |
 | Amtliches Bundestagswahlarchiv 2025 | 100,0 % | Abnahme des benannten Umfangs · 25 % | Bund, 16 Länder und 299 Wahlkreise importiert. | [data/elections/btw2025.json](../data/elections/btw2025.json) |
 | Erst-/Zweitstimme, Vergleich und Wahlbeteiligung | 100,0 % | Abnahme des benannten Umfangs · 15 % | Vorhandene Zahlen-/Nullwertdarstellung geprüft. | [tests/test_elections.cjs](../tests/test_elections.cjs) |
 | Internationaler Bestand amtlicher Wahlarchive | 35,0 % | Umsetzungsschätzung · 15 % | Zusätzlich liegen nationale Listensitze für alle zehn regulären Europawahlen vor. Weitere nationale Primärarchive bleiben offen. | [docs/WAHLARCHIV-ENTWICKLUNG.md](../docs/WAHLARCHIV-ENTWICKLUNG.md) |
-| Automatisch gepflegter Wahlkalender | 50,0 % | Umsetzungsschätzung · 15 % | Elf amtliche Termine. Unabhängige HTTPS-Datenpakete, Abruf und Offline-Stand vorhanden. Automatische Beschaffung und produktiver Datenserver fehlen. | [docs/LIVE-CATALOGS.md](../docs/LIVE-CATALOGS.md) |
+| Automatisch gepflegter Wahlkalender | 65,0 % | Umsetzungsschätzung · 15 % | 21 belegte Termine in zwölf Ländern. Monatsfilter, Suche und Quellenprüfer für die Niederlande und die Schweiz vorhanden. Weitere Quellen, geplante Läufe und produktiver Datenserver stehen aus. | [scripts/refresh_election_calendar.cjs](../scripts/refresh_election_calendar.cjs) |
 | Amtliche Live-Auszählung | 0,0 % | Umsetzungsschätzung · 15 % | Datenlieferung, Auszählungsstand, Korrekturen und Zeitstempel fehlen. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
 | Hochrechnungen | 0,0 % | Umsetzungsschätzung · 5 % | Belastbare Datenquelle und klare Status-/Methodenkennzeichnung fehlen. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
 | Reale Umfrage-Zeitreihen | 0,0 % | Umsetzungsschätzung · 5 % | RSS-Titelzählungen sind keine Wähleranteile. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
@@ -115,15 +116,15 @@ Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und A
 | Namenssuche, Aliase und nachladbarer Parteienkatalog | 100,0 % | Abnahme des benannten Umfangs · 5 % | 1.672 Namen mit Suchbegriffen. Direkter Wechsel von einer Parlamentswahl ins Länderregister und zurück. | [tests/test_party_filters.cjs](../tests/test_party_filters.cjs) |
 | Vollständig auditierte nationale Parteienregister | 0,0 % | gezählte Abdeckung · 15 % | Rechtsstatus, Regionalität und Aktualität pro Land separat prüfen. | [data/party-coverage.json](../data/party-coverage.json) |
 | Länder mit amtlichem Regierungs-Institutionseinstieg | 100,0 % | gezählte Abdeckung · 15 % | 195 Länder mit einem staatlichen Einstieg. Bei Fachbehörden ist das Ressort ausgewiesen. Kabinettsbesetzung und regelmäßige Nachprüfung bleiben eigene Aufgaben. | [data/governments.json](../data/governments.json) |
-| Vollständige aktuelle Kabinette/Amtsinhaber | 0,0 % | gezählte Abdeckung · 10 % | Personen, Ernennungen, Entlassungen und Amtszeiten noch nicht vollständig importiert. | [docs/GOVERNMENTS.md](../docs/GOVERNMENTS.md) |
-| Länder mit mindestens einer datierten Regierungsmitteilung | 3,6 % | gezählte Abdeckung · 5 % | Sieben Mitteilungen sind keine lückenlose Regierungshistorie. | [data/government-events.json](../data/government-events.json) |
+| Vollständige aktuelle Kabinette/Amtsinhaber | 0,0 % | gezählte Abdeckung · 10 % | Acht quellenbelegte Mitgliederlisten und acht archivierte Fassungen sind verfügbar. Vollständige Amtszeiten und laufende Verifikation pro Land stehen aus. | [docs/GOVERNMENTS.md](../docs/GOVERNMENTS.md) |
+| Länder mit mindestens einer datierten Regierungsmitteilung | 4,1 % | gezählte Abdeckung · 5 % | 8 datierte Mitteilungen aus 8 Ländern sind erfasst. Eine durchgehende Chronik pro Land steht aus. | [data/government-events.json](../data/government-events.json) |
 | Automatisch gepflegte offizielle Parteiwebseiten/-feeds | 0,0 % | Umsetzungsschätzung · 5 % | Aktuell Recherche-Rezepte, keine verifizierten Feeds je Partei. | [data/party-source-plan.json](../data/party-source-plan.json) |
 | Direkte Wikipedia-Parteiverknüpfungen | 1,4 % | gezählte Abdeckung · 3 % | 27 Artikellinks für 23 verschiedene Partei-IDs von 1.672 Einträgen. Weitere Links prüfen. | [data/wikipedia-links.json](../data/wikipedia-links.json) |
 | Modulare YouTube-/Wikipedia-Recherchelinks | 100,0 % | Umsetzungsschätzung · 3 % | Bewusste externe Suche; keine automatisierte Social-Media-Sammlung. | [media.js](../media.js) |
 | Echte belegte Parteienlogos | 0,0 % | Umsetzungsschätzung · 4 % | Aktuell Monogramme/Flaggen statt flächendeckender Original-Logos. | [app.js](../app.js) |
 | Verifizierte offizielle Social-Media-Konten | 0,0 % | gezählte Abdeckung · 5 % | Noch keine geprüften Konten importiert. | [data/parties.json](../data/parties.json) |
 
-### Responsive App und Bedienung · 78,2 %
+### Responsive App und Bedienung · 78,5 %
 
 | Teilziel | Stand | Art / Untergewicht | Noch offen beziehungsweise Geltung | Beleg |
 | --- | ---: | --- | --- | --- |
@@ -132,7 +133,7 @@ Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und A
 | Navigation, Browserhistorie und Ansichtsfokus | 100,0 % | Abnahme des benannten Umfangs · 10 % | Weitere Assistenztechnologie-Abnahme bleibt offen. | [tests/interaction_audit_ui.py](../tests/interaction_audit_ui.py) |
 | Nachladen ohne Verlust vorhandener Karten/Details | 100,0 % | Abnahme des benannten Umfangs · 10 % | News, Parteien und Regierungsquellen geprüft. | [tests/governments_ui.py](../tests/governments_ui.py) |
 | Tastaturbedienung über alle Detailbereiche | 90,0 % | Umsetzungsschätzung · 10 % | Kernabläufe geprüft; vollständiger manueller Audit offen. | [tests/interaction_audit_ui.py](../tests/interaction_audit_ui.py) |
-| Vollständige UI-Lokalisierung der vier eingebauten Sprachen | 60,0 % | Umsetzungsschätzung · 15 % | 443 eigene Schlüssel in DE/EN/FR/ES. Neue Kalender- und Karten-Bedienelemente lokalisiert. Detailtexte bleiben teilweise deutsch. | [locales/source.de.json](../locales/source.de.json) |
+| Vollständige UI-Lokalisierung der vier eingebauten Sprachen | 62,0 % | Umsetzungsschätzung · 15 % | 604 eigene Schlüssel in DE/EN/FR/ES. Ergänzt wurden Filterbeschriftungen im Wahlkalender und Newsroom sowie weitere Kalenderstatusmeldungen. Detailtexte bleiben teilweise deutsch. | [locales/source.de.json](../locales/source.de.json) |
 | Alle zusätzlich gewünschten Sprachpakete | 0,0 % | Umsetzungsschätzung · 10 % | Google-Staging vorhanden; produktive weltweite Sprachpakete fehlen. Neue Funktionen besitzen geprüfte DE/EN/FR/ES-Texte. | [docs/TRANSLATION.md](../docs/TRANSLATION.md) |
 | Direkter Abgleich gegen die zehn ursprünglichen Screenshots | 68,0 % | Abnahme des benannten Umfangs · 15 % | 34 von 50 Prüfpunkten erreicht. Neun Vorlagen abgenommen. Die zehnte Vorlage und elf Punkte der gelieferten Vorlagen bleiben offen. | [docs/VISUAL-REVIEW-0.1.34.md](../docs/VISUAL-REVIEW-0.1.34.md) |
 

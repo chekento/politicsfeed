@@ -39,3 +39,6 @@ Die Auswahl beeinflusst die sichtbaren RSS-Titel und die darauf basierenden **ak
 ## Verifikation
 `news-filter.js` ist deterministisch bei vorgegebener Referenzzeit; `tests/test_news_filter.cjs` prüft Zeitgrenzen, Quellen, Themen, alten Cache, Veröffentlichungszeiten ohne Datum und zukünftige Termine. Die echten Chromium-Desktop-/390px-Browserprüfungen testen alle vier Auswahlfelder, Rücksetzen und Nichtpersistenz ohne Einwilligung. Ein vollständiges langfristiges Sucharchiv, mehrsprachige NLP-Analyse, Eigentümergruppen- und politische Ereigniszuordnung erfordern eigenständige Daten-/Rechte-/Faktenprüfungen (Issue #22).
 
+## Eigener Veröffentlichungszeitraum
+
+Im Newsroom unter **Erweiterte Suche** können Sie einen Starttag, einen Endtag oder beide eingeben. Die Grenztage zählen mit. Das Vergleichsdatum ist UTC. Bei einem aktiven Datumsfilter fallen Titel ohne gültigen Veröffentlichungszeitpunkt sowie Datierungen in der Zukunft aus der Auswahl. Der Datumsbereich lässt sich mit Quelle, Thema, Stichwort und den relativen Zeitfenstern kombinieren. Löschen Sie die Datumsauswahl über den entsprechenden Filterchip oder über das Zurücksetzen der Filter. Der Bereich gilt innerhalb der laufenden Sitzung.

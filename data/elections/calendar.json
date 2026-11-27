@@ -1,17 +1,224 @@
 {
   "schema": 1,
-  "checked_on": "2026-11-18",
+  "checked_on": "2026-11-27",
   "events": [
-    {"id":"nz-2026","country":"NZ","kind":"parliament","area":"","day":"2026-11-07","zone":"Pacific/Auckland","authority":"Electoral Commission","url":"https://elections.nz/media-and-news/2026/key-dates-for-2026-general-election"},
-    {"id":"au-vic-2026","country":"AU","kind":"regional","area":"Victoria","day":"2026-11-28","zone":"Australia/Melbourne","authority":"Victorian Electoral Commission","url":"https://www.vec.vic.gov.au/voting/2026-state-election"},
-    {"id":"au-nsw-2027","country":"AU","kind":"regional","area":"New South Wales","day":"2027-03-13","zone":"Australia/Sydney","authority":"NSW Electoral Commission","url":"https://elections.nsw.gov.au/elections/state-elections/2027-nsw-state-election"},
-    {"id":"de-sh-2027","country":"DE","kind":"regional","area":"Schleswig-Holstein","day":"2027-04-18","zone":"Europe/Berlin","authority":"Die Bundeswahlleiterin","url":"https://www.bundeswahlleiterin.de/service/wahltermine.html"},
-    {"id":"de-sl-2027","country":"DE","kind":"regional","area":"Saarland","day":"2027-04-18","zone":"Europe/Berlin","authority":"Die Bundeswahlleiterin","url":"https://www.bundeswahlleiterin.de/service/wahltermine.html"},
-    {"id":"de-nw-2027","country":"DE","kind":"regional","area":"Nordrhein-Westfalen","day":"2027-04-25","zone":"Europe/Berlin","authority":"Die Bundeswahlleiterin","url":"https://www.bundeswahlleiterin.de/service/wahltermine.html"},
-    {"id":"de-hb-2027","country":"DE","kind":"regional","area":"Bremen","day":"2027-05-30","zone":"Europe/Berlin","authority":"Die Bundeswahlleiterin","url":"https://www.bundeswahlleiterin.de/service/wahltermine.html"},
-    {"id":"de-ni-2027","country":"DE","kind":"regional","area":"Niedersachsen","day":"2027-09-26","zone":"Europe/Berlin","authority":"Die Bundeswahlleiterin","url":"https://www.bundeswahlleiterin.de/service/wahltermine.html"},
-    {"id":"fr-2027-first","country":"FR","kind":"president","area":"","day":"2027-04-18","zone":"Europe/Paris","round":1,"note":"In Teilen der Überseegebiete gilt der 17. April. Details stehen in der amtlichen Quelle.","authority":"Service Public","url":"https://www.service-public.gouv.fr/particuliers/actualites/A15053"},
-    {"id":"fr-2027-second","country":"FR","kind":"president","area":"","day":"2027-05-02","zone":"Europe/Paris","round":2,"note":"Zweiter Wahlgang, falls erforderlich. In Teilen der Überseegebiete gilt der 1. Mai.","authority":"Service Public","url":"https://www.service-public.gouv.fr/particuliers/actualites/A15053"},
-    {"id":"no-2027","country":"NO","kind":"local","area":"","day":"2027-09-13","zone":"Europe/Oslo","note":"Gemeinden können zusätzlich am 12. September wählen lassen.","authority":"Valgdirektoratet","url":"https://www.valg.no/en/news/latest-news/valgdagen-blir-13.-september-2027"}
+    {
+      "id": "nz-2026",
+      "country": "NZ",
+      "kind": "parliament",
+      "area": "",
+      "day": "2026-11-07",
+      "zone": "Pacific/Auckland",
+      "authority": "Electoral Commission",
+      "url": "https://elections.nz/media-and-news/2026/key-dates-for-2026-general-election"
+    },
+    {
+      "id": "au-vic-2026",
+      "country": "AU",
+      "kind": "regional",
+      "area": "Victoria",
+      "day": "2026-11-28",
+      "zone": "Australia/Melbourne",
+      "authority": "Victorian Electoral Commission",
+      "url": "https://www.vec.vic.gov.au/voting/2026-state-election"
+    },
+    {
+      "id": "ee-riigikogu-2027",
+      "country": "EE",
+      "kind": "parliament",
+      "area": "",
+      "day": "2027-03-07",
+      "zone": "Europe/Tallinn",
+      "authority": "State Electoral Office",
+      "url": "https://www.valimised.ee/en/riigikogu-elections-2027"
+    },
+    {
+      "id": "au-nsw-2027",
+      "country": "AU",
+      "kind": "regional",
+      "area": "New South Wales",
+      "day": "2027-03-13",
+      "zone": "Australia/Sydney",
+      "authority": "NSW Electoral Commission",
+      "url": "https://elections.nsw.gov.au/elections/state-elections/2027-nsw-state-election"
+    },
+    {
+      "id": "nl-provinciale-staten-2027",
+      "country": "NL",
+      "kind": "regional",
+      "area": "Provinciale Staten",
+      "day": "2027-03-17",
+      "zone": "Europe/Amsterdam",
+      "authority": "Kiesraad",
+      "url": "https://www.kiesraad.nl/verkiezingen/provinciale-staten"
+    },
+    {
+      "id": "de-sh-2027",
+      "country": "DE",
+      "kind": "regional",
+      "area": "Schleswig-Holstein",
+      "day": "2027-04-18",
+      "zone": "Europe/Berlin",
+      "authority": "Die Bundeswahlleiterin",
+      "url": "https://www.bundeswahlleiterin.de/service/wahltermine.html"
+    },
+    {
+      "id": "de-sl-2027",
+      "country": "DE",
+      "kind": "regional",
+      "area": "Saarland",
+      "day": "2027-04-18",
+      "zone": "Europe/Berlin",
+      "authority": "Die Bundeswahlleiterin",
+      "url": "https://www.bundeswahlleiterin.de/service/wahltermine.html"
+    },
+    {
+      "id": "fi-eduskunta-2027",
+      "country": "FI",
+      "kind": "parliament",
+      "area": "",
+      "day": "2027-04-18",
+      "zone": "Europe/Helsinki",
+      "authority": "Helsingin kaupunki",
+      "url": "https://www.hel.fi/fi/paatoksenteko-ja-hallinto/osallistu-ja-vaikuta/vaalit-ja-aanestaminen"
+    },
+    {
+      "id": "fr-2027-first",
+      "country": "FR",
+      "kind": "president",
+      "area": "",
+      "day": "2027-04-18",
+      "zone": "Europe/Paris",
+      "round": 1,
+      "note": "In Teilen der Überseegebiete gilt der 17. April. Details stehen in der amtlichen Quelle.",
+      "authority": "Service Public",
+      "url": "https://www.service-public.gouv.fr/particuliers/actualites/A15053"
+    },
+    {
+      "id": "de-nw-2027",
+      "country": "DE",
+      "kind": "regional",
+      "area": "Nordrhein-Westfalen",
+      "day": "2027-04-25",
+      "zone": "Europe/Berlin",
+      "authority": "Die Bundeswahlleiterin",
+      "url": "https://www.bundeswahlleiterin.de/service/wahltermine.html"
+    },
+    {
+      "id": "fr-2027-second",
+      "country": "FR",
+      "kind": "president",
+      "area": "",
+      "day": "2027-05-02",
+      "zone": "Europe/Paris",
+      "round": 2,
+      "note": "Zweiter Wahlgang, falls erforderlich. In Teilen der Überseegebiete gilt der 1. Mai.",
+      "authority": "Service Public",
+      "url": "https://www.service-public.gouv.fr/particuliers/actualites/A15053"
+    },
+    {
+      "id": "gb-england-local-2027",
+      "country": "GB",
+      "kind": "local",
+      "area": "England",
+      "day": "2027-05-06",
+      "zone": "Europe/London",
+      "note": "Erfasst sind die regulär für diesen Tag angesetzten Kommunalwahlen.",
+      "authority": "Electoral Commission",
+      "url": "https://www.electoralcommission.org.uk/guidance-returning-officers-administering-local-government-elections-england/starting-election-timetable"
+    },
+    {
+      "id": "gb-ni-assembly-2027",
+      "country": "GB",
+      "kind": "regional",
+      "area": "Northern Ireland Assembly",
+      "day": "2027-05-06",
+      "zone": "Europe/London",
+      "authority": "UK Parliament",
+      "url": "https://commonsbusiness.parliament.uk/Document/109286/Pdf?subType=Standard"
+    },
+    {
+      "id": "gb-ni-local-2027",
+      "country": "GB",
+      "kind": "local",
+      "area": "Northern Ireland",
+      "day": "2027-05-06",
+      "zone": "Europe/London",
+      "authority": "UK Parliament",
+      "url": "https://commonsbusiness.parliament.uk/Document/109286/Pdf?subType=Standard"
+    },
+    {
+      "id": "de-hb-2027",
+      "country": "DE",
+      "kind": "regional",
+      "area": "Bremen",
+      "day": "2027-05-30",
+      "zone": "Europe/Berlin",
+      "authority": "Die Bundeswahlleiterin",
+      "url": "https://www.bundeswahlleiterin.de/service/wahltermine.html"
+    },
+    {
+      "id": "mx-diputados-2027",
+      "country": "MX",
+      "kind": "parliament",
+      "area": "Cámara de Diputados",
+      "day": "2027-06-06",
+      "zone": "America/Mexico_City",
+      "authority": "Instituto Nacional Electoral",
+      "url": "https://ine.mx/voto-y-elecciones/elecciones-2027/"
+    },
+    {
+      "id": "no-2027",
+      "country": "NO",
+      "kind": "local",
+      "area": "",
+      "day": "2027-09-13",
+      "zone": "Europe/Oslo",
+      "note": "Gemeinden können zusätzlich am 12. September wählen lassen.",
+      "authority": "Valgdirektoratet",
+      "url": "https://www.valg.no/en/news/latest-news/valgdagen-blir-13.-september-2027"
+    },
+    {
+      "id": "de-ni-2027",
+      "country": "DE",
+      "kind": "regional",
+      "area": "Niedersachsen",
+      "day": "2027-09-26",
+      "zone": "Europe/Berlin",
+      "authority": "Die Bundeswahlleiterin",
+      "url": "https://www.bundeswahlleiterin.de/service/wahltermine.html"
+    },
+    {
+      "id": "ca-manitoba-2027",
+      "country": "CA",
+      "kind": "regional",
+      "area": "Manitoba",
+      "day": "2027-10-05",
+      "zone": "America/Winnipeg",
+      "note": "Gesetzlicher Regeltermin. Eine vorgezogene Wahl ist möglich.",
+      "authority": "Elections Manitoba",
+      "url": "https://www.electionsmanitoba.ca/en/voting"
+    },
+    {
+      "id": "ca-alberta-2027",
+      "country": "CA",
+      "kind": "regional",
+      "area": "Alberta",
+      "day": "2027-10-18",
+      "zone": "America/Edmonton",
+      "note": "Gesetzlicher Regeltermin. Eine vorgezogene Wahl ist möglich.",
+      "authority": "Elections Alberta",
+      "url": "https://www.elections.ab.ca/elections/albertas-next-election/"
+    },
+    {
+      "id": "ch-nationalrat-2027",
+      "country": "CH",
+      "kind": "parliament",
+      "area": "Nationalrat",
+      "day": "2027-10-24",
+      "zone": "Europe/Zurich",
+      "authority": "Schweizerische Bundeskanzlei",
+      "url": "https://www.bk.admin.ch/de/nationalratswahlen-2027"
+    }
   ]
 }

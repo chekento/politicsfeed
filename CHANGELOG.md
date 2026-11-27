@@ -1,5 +1,8 @@
 # In Entwicklung nach Lab 0.1.39
 
+- Der Wahlkalender enthält 21 amtlich belegte Termine aus 12 Ländern. Die Auswahl lässt sich nach Monat, Land und Wahltyp filtern sowie nach Region oder Wahlbehörde durchsuchen.
+- Im Newsroom lassen sich die Schlagzeilen auf einen frei gewählten Veröffentlichungszeitraum eingrenzen. Beide Datumsgrenzen zählen zum Zeitraum.
+
 - Web-App und Feedback-API können unter derselben HTTPS-Adresse betrieben werden. Der Dienst liefert den Umfragestatus aus seiner Konfiguration und öffnet den Dialog direkt unter `/feedback`.
 - Android kann die Umfrage im Impressum direkt absenden und die Gesamtauswertung im selben Dialog laden. Die Online-Funktion setzt einen konfigurierten und freigegebenen Feedback-Dienst voraus.
 

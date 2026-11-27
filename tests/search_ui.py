@@ -20,9 +20,9 @@ try:
             page.evaluate("""() => {
                 const base=news.articles.find(a=>allowedSource(a.source_id));
                 news.articles=[
-                    {...base,id:'search-1',title:'KI verändert Jobs im Parlament'},
-                    {...base,id:'search-2',title:'Künstliche Intelligenz und Arbeitsmarkt'},
-                    {...base,id:'search-3',title:'KI im Sport'}
+                    {...base,id:'search-1',published_at:'2025-11-21T12:00:00Z',title:'KI verändert Jobs im Parlament'},
+                    {...base,id:'search-2',published_at:'2025-11-22T12:00:00Z',title:'Künstliche Intelligenz und Arbeitsmarkt'},
+                    {...base,id:'search-3',published_at:'2025-11-23T12:00:00Z',title:'KI im Sport'}
                 ];
                 state.country='ALL';state.region='DE';state.newsVisibleCount=300;
                 changeView('news');
@@ -44,6 +44,14 @@ try:
             assert page.locator('.news-main .item').count()==3
             assert search.evaluate('(el)=>el===document.activeElement')
             assert not page.locator('.news-search-status').count()
+            page.locator('.news-filter-summary').click()
+            page.locator('.news-date-from').fill('2025-11-22')
+            page.locator('.news-date-to').fill('2025-11-22')
+            assert page.locator('.news-main .item h3').all_text_contents()==['Künstliche Intelligenz und Arbeitsmarkt']
+            page.locator('.news-date-to').fill('2025-11-21')
+            assert page.locator('.news-filter-panel [role="alert"]').is_visible()
+            page.locator('.filter-chip[data-filter="date-range"]').click()
+            assert page.locator('.news-main .item').count()==3
             assert page.evaluate('document.documentElement.scrollWidth<=innerWidth'), 'horizontal overflow'
             assert not errors, errors
             print(f'Combined newsroom search, empty state, clear/focus, no overflow: {width}px passed')

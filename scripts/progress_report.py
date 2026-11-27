@@ -56,6 +56,7 @@ def render(data):
             f"| Vollständig auditierte Parteienländer | {m['fully_audited_party_countries']}/195 | Rechtsstatus und Vollständigkeit separat offen |",
             f"| Regierungs-Institutionsquellen | {m['government_source_countries']}/195 Länder | {percent(m['government_source_countries']/195*100)} Quellenabdeckung; keine Kabinettsvollständigkeit |",
             f"| Vollständig verifizierte aktuelle Kabinette | {m['verified_complete_cabinets']} | Keine vollständigen Amtsinhaber-/Amtszeitbestände |",
+            f"| Kabinettsdaten und Koalitionen | {m['cabinet_snapshots']} Mitgliederlisten, {m['cabinet_archives']} Archivstände, {m['coalition_records']} Koalitionsbelege | Datierte Quellenstände. Vollständige Amtszeitverläufe sind offen. |",
             f"| Direkte Wikipedia-Verknüpfungen | {m['wikipedia_links']} Artikellinks für {m['wikipedia_party_ids']} Partei-IDs | Sprachvarianten zählen nicht als weitere Partei |",
             f"| Nationale aktive Feedländer | {m['national_feed_countries']}/195 | {percent(m['national_feed_countries']/195*100)}; globale Feeds nicht umgedeutet |",
             f"| Erfolgreiche aktive Feeds | {m['feeds_ok']}/{m['feeds_active']} | {percent(m['feeds_ok']/m['feeds_active']*100)} in diesem Abruf, keine Dauerverfügbarkeitsquote |",
@@ -68,7 +69,7 @@ def render(data):
             f"| Europäische Wahlstatistik | {m['eu_list_results']} nationale Listenergebnisse | {m['eu_turnout_values']} Beteiligungswerte in {m['eu_turnout_years']} Wahljahren |",
             f"| Wahlkampfmaterial | {m['campaign_materials']} Quellen in {m['campaign_elections']} Wahlen | Programme, Porträts und Debatten |",
             f"| Internationale Institutionen | {m['international_institutions']} Profile, {m['international_events']} Ereignisse, {m['international_bulletins']} Pressemitteilungen | Kuratierte Auswahl mit getrennten Ereignistypen und Quellenlinks |",
-            f"| Amtlicher Wahlkalender | {m['election_calendar_dates']} Termine in {m['election_calendar_countries']} Ländern | Geprüfte Auswahl mit Quellen, automatischer Import offen |",
+            f"| Amtlicher Wahlkalender | {m['election_calendar_dates']} Termine in {m['election_calendar_countries']} Ländern | Quellenprüfung per Skript für zwei Behörden |",
             f"| Offline-UI | {m['ui_keys']} eigene Schlüssel je DE/EN/FR/ES | Vier teilweise lokalisierte Sprachen, kein Anteil aller Sprachen der Welt |",'',
             '## Alle Teilziele','', 'Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und Abnahme eines konkret benannten Umfangs. Die Untergewichte werden innerhalb eines Bereichs zu 100 % summiert; Bereichsgewichte stehen oben. 100 % einer Prüfsuite bedeutet ausschließlich: die angeforderten vorhandenen Fälle bestehen.']
     for category,value in rows:

@@ -590,6 +590,22 @@
     "atlasElectionResults": "Résultats électoraux",
     "atlasRetry": "Recharger la carte",
     "atlasDetailMissing": "La vue générale reste disponible. Les contours détaillés des petits États et des îles sont absents.",
-    "atlasBaseMissing": "Le chargement de la carte a échoué. La sélection de pays reste disponible."
+    "atlasBaseMissing": "Le chargement de la carte a échoué. La sélection de pays reste disponible.",
+    "calendarMonth": "Mois",
+    "calendarAllMonths": "Tous les mois",
+    "calendarSearch": "Rechercher un pays, une région ou une autorité électorale",
+    "calendarMatch": "{count} scrutin",
+    "calendarMatches": "{count} scrutins",
+    "calendarRecorded": "Inscrits au calendrier",
+    "calendarLocalDays": "Selon la date locale de la circonscription",
+    "calendarSourced": "Une source officielle par scrutin",
+    "calendarChecked": "Sources vérifiées le {date}. Sélection d’annonces officielles.",
+    "calendarUnavailable": "Impossible de charger le calendrier électoral.",
+    "calendarMapUpcoming": "Scrutins à venir dans le calendrier électoral",
+    "newsDateFrom": "Publié depuis (UTC)",
+    "newsDateTo": "Publié jusqu’au (UTC)",
+    "newsDateNote": "Les deux dates sont incluses et se combinent aux autres filtres. La date de publication est calculée en UTC.",
+    "newsDateInvalid": "La date de fin doit être égale ou postérieure à la date de début.",
+    "newsDateActive": "Publication : du {from} au {to}"
   }
 }

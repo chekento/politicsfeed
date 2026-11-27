@@ -26,6 +26,16 @@ try:
    page.locator('[data-calendar-filter="country"]').select_option('FR')
    assert page.locator('.calendar-date').count()==2
    assert 'falls erforderlich' in page.locator('.calendar-date').last.inner_text()
+   page.locator('[data-calendar-filter="month"]').select_option('2027-05')
+   assert page.locator('.calendar-date[data-calendar-id="fr-2027-second"]').is_visible()
+   page.locator('[data-calendar-filter="month"]').select_option('')
+   page.locator('[data-calendar-filter="country"]').select_option('ALL')
+   query=page.locator('[data-calendar-filter="query"]')
+   query.fill('Kiesraad')
+   assert page.locator('.calendar-date[data-calendar-id="nl-provinciale-staten-2027"]').is_visible()
+   assert page.locator('.calendar-date').count()==1
+   query.fill('')
+   page.locator('[data-calendar-filter="country"]').select_option('FR')
    page.locator('[data-calendar-filter="kind"]').select_option('regional')
    assert page.locator('.calendar-dates .empty').is_visible()
    page.locator('[data-calendar-filter="kind"]').select_option('ALL')
