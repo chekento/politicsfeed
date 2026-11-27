@@ -145,7 +145,7 @@
        (props.detail_scale?details:svg).append(p);
      }
      // Do not mark Ahrensburg (or any other city) as a default "current location".
-     // A future municipal geometry layer must resolve consented user locations to verified coordinates.
+     // Only verified coordinates may place a consented user location on the map.
      svg.append(details);scroller.append(svg);navigation(svg,scroller,header,de,null,opts.t,focusBox,()=>{status.textContent=selectedLabel});status.textContent=String(count)+(de?" Bundesländer":" Länder-/Gebietsflächen")+" auswählbar";
      if(geo.detailMissing)offerRetry("atlasDetailMissing","Die Übersicht ist verfügbar. Die Detailflächen für kleine Staaten und Inseln fehlen.");
    }catch(err){
@@ -210,7 +210,7 @@
    credit.append("© ",link("BKG","https://www.bkg.bund.de")," ("+layer.year+") · ",
      link("dl-de/by-2-0","https://www.govdata.de/dl-de/by-2-0")," · "+t("regionGeometryModified")+" · ",
      link(t("districtSources"),"https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_vg_nuts.pdf"));
-   footer.append(div("geo-note",t("districtEdition",{date:layer.edition})),credit);
+   footer.append(div("geo-note",t(municipal?"municipalityEdition":"districtEdition",{date:layer.edition})),credit);
    host.append(footer);
  }
  function mountDistricts(host,layer,chain,choose,t){

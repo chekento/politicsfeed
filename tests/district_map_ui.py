@@ -75,6 +75,7 @@ with server() as address, sync_playwright() as playwright:
         area.get_by_role('button', name='Gemeindegrenzen', exact=True).click()
         expect(shapes).to_have_count(1)
         expect(area.locator('[data-id="06415000"]')).to_have_attribute('aria-pressed', 'true')
+        expect(area.locator('.district-credit .geo-note')).to_contain_text('Gemeindegrenzen · Stand 2026-01-01')
         assert [url.rsplit('/', 1)[1] for url in municipality_loads] == ['06.json']
         assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
         # City-state + click selection checks that the fitted viewport works for a single feature.

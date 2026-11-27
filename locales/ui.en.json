@@ -613,6 +613,7 @@
     "regionMapModes": "Choose map layer",
     "regionMapDistricts": "District boundaries",
     "regionMapMunicipalities": "Municipal boundaries",
+    "municipalityEdition": "Municipal boundaries · edition {date} · simplified, reprojected and rounded for display.",
     "municipalityDistrict": "Municipalities · {name}",
     "municipalityCount": "{count} municipal boundaries",
     "municipalityKeys": "Use the arrow keys to navigate between municipalities. Press Enter or Space to select.",
