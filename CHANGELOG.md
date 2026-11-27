@@ -1,3 +1,8 @@
+# Lab 0.1.41 · 27.11.2026
+
+- Unter **Karte → Hyperlokal** lassen sich alle 10.747 Gemeinden aus dem amtlichen Verzeichnis als Flächen auswählen. Die App lädt die eingebetteten Daten je Bundesland erst bei Bedarf. Kreis- und Gemeindekarte funktionieren offline.
+- Die Auswahl per Kartenfläche aktualisiert den vorhandenen Gebietsweg und die Ortsquellen. Die Karte lässt sich mit der Tastatur bedienen. Falls die Geometrie nicht lädt, bleiben Textauswahl und ein erneuter Ladeversuch verfügbar.
+
 # Lab 0.1.40 · 27.11.2026
 
 - Drei amtliche Feeds ergänzen den Newsroom. Die Reserve Bank of Australia liefert nationale Pressemitteilungen. Die UN in Genf liefert zusätzlich Sitzungszusammenfassungen und Pressekonferenzen.

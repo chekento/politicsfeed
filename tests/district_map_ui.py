@@ -36,6 +36,8 @@ with server() as address, sync_playwright() as playwright:
         page.on('pageerror', lambda error: errors.append(str(error)))
         page.goto(address + '/#world', wait_until='networkidle')
         assert not page.evaluate("performance.getEntriesByType('resource').some(r=>r.name.endsWith('germany-districts.geojson'))")
+        municipality_loads = []
+        page.on('request', lambda request: municipality_loads.append(request.url) if '/germany-municipalities/' in request.url else None)
         page.get_by_role("button", name="Hyperlokal", exact=True).click()
         area = page.locator('.district-map')
         shapes = area.locator('path[role=button]')
@@ -69,6 +71,11 @@ with server() as address, sync_playwright() as playwright:
         picker.locator('.region-result').click()
         expect(hanau).to_have_attribute('aria-pressed', 'true')
         expect(page.locator('.region-metrics')).to_contain_text('06415000')
+        assert not municipality_loads
+        area.get_by_role('button', name='Gemeindegrenzen', exact=True).click()
+        expect(shapes).to_have_count(1)
+        expect(area.locator('[data-id="06415000"]')).to_have_attribute('aria-pressed', 'true')
+        assert [url.rsplit('/', 1)[1] for url in municipality_loads] == ['06.json']
         assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
         # City-state + click selection checks that the fitted viewport works for a single feature.
         picker.get_by_label('Bundesland', exact=True).select_option('BE')
@@ -76,6 +83,33 @@ with server() as address, sync_playwright() as playwright:
         shapes.click()
         expect(shapes).to_have_attribute('aria-pressed', 'true')
         expect(page.locator('.region-metrics')).to_contain_text('11000')
+        area.get_by_role('button', name='Gemeindegrenzen', exact=True).click()
+        expect(shapes).to_have_count(1)
+        area.locator('[data-id="11000000"]').press('Enter')
+        expect(area.locator('[data-id="11000000"]')).to_be_focused()
+        expect(page.locator('.region-metrics')).to_contain_text('11000000')
+        if width == 390:
+            picker.get_by_label('Bundesland', exact=True).select_option('SH')
+            area.locator('[data-id="01062"]').press('Enter')
+            page.route('**/germany-municipalities/01.json', lambda route: route.abort())
+            area.get_by_role('button', name='Gemeindegrenzen', exact=True).click()
+            expect(area.get_by_role('status')).to_contain_text('nicht verfügbar')
+            expect(picker.get_by_role('searchbox')).to_be_visible()
+            page.unroute('**/germany-municipalities/01.json')
+            area.get_by_role('button', name='Karte erneut laden').click()
+            first = area.locator('[data-id="01062001"]')
+            expect(first).to_be_visible()
+            assert shapes.count() > 30
+            first.focus()
+            first.press('ArrowRight')
+            assert not first.evaluate('el=>document.activeElement===el')
+            area.locator('path:focus').press('ArrowLeft')
+            expect(first).to_be_focused()
+            first.press('Enter')
+            expect(first).to_have_attribute('aria-pressed', 'true')
+            expect(first).to_be_focused()
+            expect(page.locator('.region-metrics')).to_contain_text('01062001')
+            assert [url.rsplit('/', 1)[1] for url in municipality_loads].count('01.json') == 2
         assert not errors, errors
         print(f'{width}px: district selection, keyboard, zoom, municipality and city-state passed', flush=True)
         page.close()

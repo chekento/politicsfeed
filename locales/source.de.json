@@ -609,6 +609,16 @@
     "newsDateActive": "Veröffentlichung: {from} bis {to}",
     "sourceOpenFeed": "Originalfeed öffnen",
     "sourcePublisherEvidence": "Herausgeberbeleg",
-    "sourceUsageTerms": "Nutzungsbedingungen"
+    "sourceUsageTerms": "Nutzungsbedingungen",
+    "regionMapModes": "Kartenebene wählen",
+    "regionMapDistricts": "Kreisgrenzen",
+    "regionMapMunicipalities": "Gemeindegrenzen",
+    "municipalityDistrict": "Gemeinden · {name}",
+    "municipalityCount": "{count} Gemeindegrenzen",
+    "municipalityKeys": "Wechseln Sie mit den Pfeiltasten zwischen Gemeinden. Öffnen Sie die Auswahl mit Eingabe oder Leertaste.",
+    "municipalityLoading": "Amtliche Gemeindegrenzen werden geladen …",
+    "municipalityUnavailable": "Die Gemeindegrenzen sind nicht verfügbar. Die Gebietsauswahl bleibt bedienbar.",
+    "municipalityPartial": "Für {count} Gemeinden im aktuellen Verzeichnis fehlt eine Fläche dieser Kartenausgabe.",
+    "regionGeometryModified": "Daten verändert"
   }
 }

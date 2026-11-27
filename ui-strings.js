@@ -609,7 +609,17 @@
     "newsDateActive": "Veröffentlichung: {from} bis {to}",
     "sourceOpenFeed": "Originalfeed öffnen",
     "sourcePublisherEvidence": "Herausgeberbeleg",
-    "sourceUsageTerms": "Nutzungsbedingungen"
+    "sourceUsageTerms": "Nutzungsbedingungen",
+    "regionMapModes": "Kartenebene wählen",
+    "regionMapDistricts": "Kreisgrenzen",
+    "regionMapMunicipalities": "Gemeindegrenzen",
+    "municipalityDistrict": "Gemeinden · {name}",
+    "municipalityCount": "{count} Gemeindegrenzen",
+    "municipalityKeys": "Wechseln Sie mit den Pfeiltasten zwischen Gemeinden. Öffnen Sie die Auswahl mit Eingabe oder Leertaste.",
+    "municipalityLoading": "Amtliche Gemeindegrenzen werden geladen …",
+    "municipalityUnavailable": "Die Gemeindegrenzen sind nicht verfügbar. Die Gebietsauswahl bleibt bedienbar.",
+    "municipalityPartial": "Für {count} Gemeinden im aktuellen Verzeichnis fehlt eine Fläche dieser Kartenausgabe.",
+    "regionGeometryModified": "Daten verändert"
   },
   "en": {
     "dashboard": "Dashboard",
@@ -1218,7 +1228,17 @@
     "newsDateActive": "Published: {from} to {to}",
     "sourceOpenFeed": "Open original feed",
     "sourcePublisherEvidence": "Publisher documentation",
-    "sourceUsageTerms": "Terms of use"
+    "sourceUsageTerms": "Terms of use",
+    "regionMapModes": "Choose map layer",
+    "regionMapDistricts": "District boundaries",
+    "regionMapMunicipalities": "Municipal boundaries",
+    "municipalityDistrict": "Municipalities · {name}",
+    "municipalityCount": "{count} municipal boundaries",
+    "municipalityKeys": "Use the arrow keys to navigate between municipalities. Press Enter or Space to select.",
+    "municipalityLoading": "Loading official municipal boundaries…",
+    "municipalityUnavailable": "Municipal boundaries are unavailable. The area picker remains available.",
+    "municipalityPartial": "This map edition has no boundary for {count} municipalities in the current directory.",
+    "regionGeometryModified": "Modified data"
   },
   "fr": {
     "dashboard": "Tableau de bord",
@@ -1827,7 +1847,17 @@
     "newsDateActive": "Publication : du {from} au {to}",
     "sourceOpenFeed": "Ouvrir le flux d’origine",
     "sourcePublisherEvidence": "Documentation de l’éditeur",
-    "sourceUsageTerms": "Conditions d’utilisation"
+    "sourceUsageTerms": "Conditions d’utilisation",
+    "regionMapModes": "Choisir la couche cartographique",
+    "regionMapDistricts": "Limites des districts",
+    "regionMapMunicipalities": "Limites des communes",
+    "municipalityDistrict": "Communes · {name}",
+    "municipalityCount": "{count} limites communales",
+    "municipalityKeys": "Parcourez les communes avec les flèches. Appuyez sur Entrée ou Espace pour sélectionner.",
+    "municipalityLoading": "Chargement des limites communales officielles…",
+    "municipalityUnavailable": "Les limites communales sont indisponibles. Le sélecteur de territoires reste accessible.",
+    "municipalityPartial": "Cette édition de la carte ne contient pas les limites de {count} communes du répertoire actuel.",
+    "regionGeometryModified": "Données modifiées"
   },
   "es": {
     "dashboard": "Panel",
@@ -2436,7 +2466,17 @@
     "newsDateActive": "Publicación: del {from} al {to}",
     "sourceOpenFeed": "Abrir el canal original",
     "sourcePublisherEvidence": "Documentación del editor",
-    "sourceUsageTerms": "Condiciones de uso"
+    "sourceUsageTerms": "Condiciones de uso",
+    "regionMapModes": "Elegir capa del mapa",
+    "regionMapDistricts": "Límites de distritos",
+    "regionMapMunicipalities": "Límites municipales",
+    "municipalityDistrict": "Municipios · {name}",
+    "municipalityCount": "{count} límites municipales",
+    "municipalityKeys": "Use las flechas para recorrer los municipios. Pulse Intro o Espacio para seleccionar.",
+    "municipalityLoading": "Cargando los límites municipales oficiales…",
+    "municipalityUnavailable": "Los límites municipales no están disponibles. El selector de territorios sigue disponible.",
+    "municipalityPartial": "Esta edición del mapa no incluye los límites de {count} municipios del directorio actual.",
+    "regionGeometryModified": "Datos modificados"
   }
 };
  for(const value of Object.values(strings))Object.freeze(value);

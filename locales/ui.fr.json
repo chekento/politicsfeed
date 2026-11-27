@@ -609,6 +609,16 @@
     "newsDateActive": "Publication : du {from} au {to}",
     "sourceOpenFeed": "Ouvrir le flux d’origine",
     "sourcePublisherEvidence": "Documentation de l’éditeur",
-    "sourceUsageTerms": "Conditions d’utilisation"
+    "sourceUsageTerms": "Conditions d’utilisation",
+    "regionMapModes": "Choisir la couche cartographique",
+    "regionMapDistricts": "Limites des districts",
+    "regionMapMunicipalities": "Limites des communes",
+    "municipalityDistrict": "Communes · {name}",
+    "municipalityCount": "{count} limites communales",
+    "municipalityKeys": "Parcourez les communes avec les flèches. Appuyez sur Entrée ou Espace pour sélectionner.",
+    "municipalityLoading": "Chargement des limites communales officielles…",
+    "municipalityUnavailable": "Les limites communales sont indisponibles. Le sélecteur de territoires reste accessible.",
+    "municipalityPartial": "Cette édition de la carte ne contient pas les limites de {count} communes du répertoire actuel.",
+    "regionGeometryModified": "Données modifiées"
   }
 }

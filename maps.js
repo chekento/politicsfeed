@@ -156,12 +156,10 @@
      console.warn("Map load:",err);
    }
  }
- const districtPaths=new WeakMap();
+ const regionalPaths=new WeakMap();
  // Local equirectangular projection with a standard parallel of 51 degrees north.
  const districtProjection=(lon,lat)=>[(lon-5)*100*Math.cos(51*Math.PI/180),(56-lat)*100];
- function mountDistricts(host,layer,chain,choose,t){
-   const state=chain.find(node=>node.level==="state"),district=chain.find(node=>node.level==="district");
-   const title=state?t("districtState",{name:state.name}):t("districtTitle");
+ function mountRegions(host,layer,{title,entries,selected,municipal=false},choose,t){
    const header=div("geo-card-header"),status=div("geo-info");
    header.append(div("geo-heading",title),status);
    const scroller=div("geo-scroller");
@@ -169,22 +167,21 @@
    scroller.setAttribute("aria-label",title);
    const svg=el("svg",{role:"group","aria-label":title,class:"geo-map",preserveAspectRatio:"xMidYMid meet"});
    const group=el("g");
-   svg.append(el("desc",{},t("districtKeys")),group);
+   svg.append(el("desc",{},t(municipal?"municipalityKeys":"districtKeys")),group);
    scroller.append(svg);
    host.append(header,scroller);
-   const entries=[...layer.districts.values()].filter(node=>!state||node.parent_id===state.id);
    entries.sort((a,b)=>a.name.localeCompare(b.name,"de"));
-   const active=district||entries[0];
+   const active=selected||entries[0];
    let tabStop;
    for(const [index,node] of entries.entries()){
      const feature=layer.features.get(node.official_code);
-     if(!districtPaths.has(feature))districtPaths.set(feature,path(feature.geometry,true,districtProjection));
+     if(!regionalPaths.has(feature))regionalPaths.set(feature,path(feature.geometry,true,districtProjection,municipal?2:1));
      const label=node.name+" · "+node.official_code;
-     const selected=node===district;
-     const shape=el("path",{d:districtPaths.get(feature),"fill-rule":"evenodd",
-       class:"geo-region interactive"+(selected?" selected":""),"data-id":node.official_code,
-       role:"button","aria-label":label,"aria-pressed":selected,tabindex:node===active?0:-1});
-     shape.dataset.stateTone=Number(node.official_code.slice(0,2))%4;
+     const pressed=node===selected;
+     const shape=el("path",{d:regionalPaths.get(feature),"fill-rule":"evenodd",
+       class:"geo-region interactive"+(pressed?" selected":""),"data-id":node.official_code,
+       role:"button","aria-label":label,"aria-pressed":pressed,tabindex:node===active?0:-1});
+     shape.dataset.stateTone=(municipal?index:Number(node.official_code.slice(0,2)))%4;
      shape.append(el("title",{},label));
      shape.addEventListener("click",()=>choose(node));
      shape.addEventListener("focus",()=>{
@@ -207,15 +204,28 @@
    const box=group.getBBox(),padding=Math.max(box.width,box.height)*.045;
    const bounds={x:box.x-padding,y:box.y-padding,width:box.width+2*padding,height:box.height+2*padding};
    navigation(svg,scroller,header,true,bounds,t);
-   status.textContent=district?district.name+" · "+district.official_code:t("districtCount",{count:entries.length});
+   status.textContent=selected?selected.name+" · "+selected.official_code:t(municipal?"municipalityCount":"districtCount",{count:entries.length});
    const footer=div("geo-footer district-credit");
    const credit=div("district-credit-links");
    credit.append("© ",link("BKG","https://www.bkg.bund.de")," ("+layer.year+") · ",
-     link("dl-de/by-2-0","https://www.govdata.de/dl-de/by-2-0")," · ",
+     link("dl-de/by-2-0","https://www.govdata.de/dl-de/by-2-0")," · "+t("regionGeometryModified")+" · ",
      link(t("districtSources"),"https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_vg_nuts.pdf"));
    footer.append(div("geo-note",t("districtEdition",{date:layer.edition})),credit);
    host.append(footer);
  }
- window.PoliticsMaps=Object.freeze({mount,mountDistricts,worldData});
+ function mountDistricts(host,layer,chain,choose,t){
+   const state=chain.find(node=>node.level==="state"),district=chain.find(node=>node.level==="district");
+   const entries=[...layer.districts.values()].filter(node=>!state||node.parent_id===state.id);
+   mountRegions(host,layer,{title:state?t("districtState",{name:state.name}):t("districtTitle"),
+     entries,selected:entries.find(node=>node.id===district?.id)},choose,t);
+ }
+ function mountMunicipalities(host,layer,nodes,district,selected,choose,t){
+   const entries=nodes.filter(node=>layer.features.has(node.official_code));
+   if(!entries.length){host.append(div("geo-note",t("municipalityUnavailable")));return;}
+   mountRegions(host,layer,{title:t("municipalityDistrict",{name:district.name}),entries,
+     selected:entries.find(node=>node.id===selected?.id),municipal:true},choose,t);
+   if(entries.length<nodes.length)host.append(div("geo-note region-coverage-note",t("municipalityPartial",{count:nodes.length-entries.length})));
+ }
+ window.PoliticsMaps=Object.freeze({mount,mountDistricts,mountMunicipalities,worldData});
 })();
 

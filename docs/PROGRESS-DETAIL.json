@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "as_of": "2026-11-27",
-  "build": "0.1.40-lab",
+  "build": "0.1.41-lab",
   "method": "Gewichtete Umsetzungsschätzung der vereinbarten Gesamtvision, aus einzeln benannten Teilzielen. Keine Messung vollständiger Datenqualität oder Fehlerfreiheit. 100 % gilt nur für den ausdrücklich benannten Umfang. Unbewertete Abnahmen erhalten keine Fertigstellungsgutschrift, ohne eine schlechte visuelle Qualität zu behaupten.",
   "historical_baseline": {
     "estimate": 49.38,
@@ -28,7 +28,7 @@
     "germany_districts": 401,
     "germany_municipalities": 10747,
     "germany_directory_edition": "2026-01-31",
-    "ui_keys": 607,
+    "ui_keys": 617,
     "ui_languages": [
       "de",
       "en",
@@ -45,6 +45,8 @@
     "reference_checks_passed": 34,
     "district_boundaries": 401,
     "boundary_edition": "2026-01-01",
+    "municipality_boundaries": 10747,
+    "municipality_boundary_edition": "2026-01-01",
     "parliament_elections": 193,
     "parliament_seat_countries": 142,
     "international_institutions": 20,
@@ -197,10 +199,10 @@
         {
           "task": "Gemeinde-/Stimmbezirks-Grenzebenen",
           "weight": 15,
-          "percent": 0,
+          "percent": 50,
           "basis": "Umsetzungsschätzung",
-          "next": "Geometrie, zeitliche Änderungen und Schlüssel verbinden.",
-          "evidence": "docs/ROADMAP.md"
+          "next": "Alle 10.747 Gemeindegrenzen der Ausgabe sind mit dem Ortsverzeichnis verknüpft und auswählbar. Stimmbezirke und automatische Geometrie-Updates stehen aus.",
+          "evidence": "tests/district_map_ui.py"
         },
         {
           "task": "OSM-Karten-/Kachelebenen",
@@ -867,5 +869,5 @@
       ]
     }
   ],
-  "source_stage": "Lab 0.1.40 mit 21 Wahlterminen, Newsroom-Datumsfiltern und drei zusätzlichen amtlichen Feeds"
+  "source_stage": "Lab 0.1.41 mit 10.747 auswählbaren Gemeindegrenzen"
 }

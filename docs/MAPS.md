@@ -16,7 +16,7 @@ python3 scripts/import_world_details.py ne_10m_admin_0_countries.zip --vatican g
 
 Unter **Karte → Hyperlokal** zeigt die App die Kreisgrenzen aller 16 Bundesländer. Die Bundesansicht umfasst 401 Kreise und kreisfreie Städte. Die Auswahl eines Bundeslandes passt den Kartenausschnitt an. Ein Klick auf eine Kreisfläche öffnet den Gebietsweg und die zugehörigen Quellen. Bei einer Gemeindeauswahl markiert die Karte ihren übergeordneten Kreis. Kreisflächen lassen sich mit Pfeiltasten durchlaufen und mit Eingabe oder Leertaste auswählen. Die Textauswahl funktioniert eigenständig.
 
-Die Geometrien stammen aus der Sonderaufbereitung VG2500 vom 1. Januar 2026. Hanau hat darin den Kreisschlüssel 06415. Das Gebietsverzeichnis der Statistischen Ämter trägt den Stand 31. Januar 2026. Alle 401 fünfstelligen Schlüssel stimmen überein. Die App verwendet den Stand der jeweiligen Veröffentlichung. Gemeinde- und Wahlbezirksgrenzen stehen noch aus. [Produkt und Sonderausgabe](https://gdz.bkg.bund.de/index.php/default/verwaltungsgebiete-1-2-500-000-stand-31-12-vg2500-12-31.html)
+Die Geometrien stammen aus der Sonderaufbereitung VG2500 vom 1. Januar 2026. Hanau hat darin den Kreisschlüssel 06415. Das Gebietsverzeichnis der Statistischen Ämter trägt den Stand 31. Januar 2026. Alle 401 fünfstelligen Schlüssel stimmen überein. Die App verwendet den Stand der jeweiligen Veröffentlichung. [Produkt und Sonderausgabe](https://gdz.bkg.bund.de/index.php/default/verwaltungsgebiete-1-2-500-000-stand-31-12-vg2500-12-31.html)
 
 © [BKG](https://www.bkg.bund.de) (2026) [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0). Die Bearbeitung übernimmt die Kreisflächen aus dem GeoPackage, projiziert sie in geografische Koordinaten um, rundet die Koordinaten auf vier Nachkommastellen und verknüpft sie über den amtlichen Schlüssel mit dem Verzeichnis. Die Anzeige verwendet eine für Deutschland zentrierte Breitenkreisskalierung. [Datenquellen](https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_vg_nuts.pdf)
 
@@ -27,7 +27,20 @@ python scripts/import_district_boundaries.py vg2500_01-01-2026.utm32s.gpkg.zip -
 node tests/test_district_boundaries.cjs
 ```
 
-# Aktueller Kartenstand 0.1.21
+# Deutschlandkarte der Gemeinden · Lab 0.1.41
+
+Nach der Auswahl eines Kreises steht unter **Karte → Hyperlokal** die Ebene **Gemeindegrenzen** zur Verfügung. Sie zeigt die Gemeinden des Kreises. Die Auswahl einer Fläche übernimmt die Gemeinde in den Gebietsweg und lädt die verknüpften Quellen. Die Pfeiltasten bewegen den Fokus zwischen den Flächen. Eingabe und Leertaste wählen die fokussierte Gemeinde aus.
+
+Alle 10.747 Gemeindeschlüssel im Verzeichnis vom 31. Januar 2026 sind mit den amtlichen Landflächen (`GF=4`) der VG250-Ausgabe vom 1. Januar 2026 verknüpft. Die App lädt eine von 16 lokal mitgelieferten Bundeslanddateien erst beim Wechsel auf die Ebene. Künftige Geometrieausgaben können mit dem Importskript erzeugt werden. Ein automatischer Bezug für installierte Apps und Wahlbezirksgrenzen stehen aus.
+
+© [BKG](https://www.bkg.bund.de) (2026) [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0). Jede Gemeindegeometrie wird mit 65 Metern Toleranz vereinfacht, auf WGS 84 umprojiziert, auf vier Nachkommastellen gerundet und kompakt gespeichert. Die Darstellung dient der Orientierung. An gemeinsam genutzten Grenzen können durch die flächenweise Vereinfachung kleine Spalten oder Überlappungen entstehen. [Quelldatei](https://daten.gdz.bkg.bund.de/produkte/vg/vg250_ebenen_0101/aktuell/vg250_01-01.utm32s.gpkg.ebenen.zip) · [Datenquellen](https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_vg_nuts.pdf)
+
+```sh
+python3 scripts/import_municipality_boundaries.py vg250_01-01.utm32s.gpkg.ebenen.zip --retrieved-on 2026-11-27
+node tests/test_municipality_boundaries.cjs
+```
+
+# Kartenstand 0.1.21
 
 Der Atlas öffnet nach der Landesauswahl einen verknüpften Länderüberblick. Alle 16 deutschen Bundesländer sind über die Nachrichten-Ortsnennungskarte auswählbar. Das separate [Wahlarchiv](ELECTION-ARCHIVE.md) bietet Landesfarben für amtliche Stimmenmehrheiten und Wahlbeteiligung der Bundestagswahl 2025. Die Grenzflächen bleiben vereinfachte Natural-Earth-Geometrien; keine Wahlkreis- oder Gemeindegrenzen.
 

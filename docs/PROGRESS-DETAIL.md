@@ -1,6 +1,6 @@
 # PoliticsFeed · detaillierter Entwicklungsstand 2026-11-27
 
-**Gewichtete Gesamt-Umsetzungsschätzung: 65,9 %**, berechnet aus **92 Teilzielen**. Quellstand: Lab 0.1.40 mit 21 Wahlterminen, Newsroom-Datumsfiltern und drei zusätzlichen amtlichen Feeds. Letzte Test-APK: `0.1.40-lab`.
+**Gewichtete Gesamt-Umsetzungsschätzung: 67,0 %**, berechnet aus **92 Teilzielen**. Quellstand: Lab 0.1.41 mit 10.747 auswählbaren Gemeindegrenzen. Letzte Test-APK: `0.1.41-lab`.
 
 Gewichtete Umsetzungsschätzung der vereinbarten Gesamtvision, aus einzeln benannten Teilzielen. Keine Messung vollständiger Datenqualität oder Fehlerfreiheit. 100 % gilt nur für den ausdrücklich benannten Umfang. Unbewertete Abnahmen erhalten keine Fertigstellungsgutschrift, ohne eine schlechte visuelle Qualität zu behaupten.
 
@@ -11,7 +11,7 @@ Designabgleich: 34 von 50 Kriterien erreicht. Vorlagen für 9 von zehn Ansichten
 | Bereich | Gewicht | Umsetzungsstand |
 | --- | ---: | ---: |
 | Nachrichten und weltweite Quellen | 20 % | 64,4 % |
-| Interaktive Karten | 15 % | 79,0 % |
+| Interaktive Karten | 15 % | 86,5 % |
 | Deutschland bis zur Kommune | 12 % | 69,0 % |
 | Weltweites Wahlzentrum | 12 % | 57,5 % |
 | Parteien und Regierungsverzeichnisse | 10 % | 47,3 % |
@@ -39,6 +39,7 @@ Designabgleich: 34 von 50 Kriterien erreicht. Vorlagen für 9 von zehn Ansichten
 | RSS-Snapshot | 1356 Titel, davon 5 älterer Cache | Geprüft: 2026-11-27T01:06:58.931927Z |
 | Deutschland-Verzeichnis | 16 Länder, 401 Kreise, 10747 Gemeinden | Ausgabe 2026-01-31; spätere Gebietsänderungen nicht zugesichert |
 | Kreisgrenzen | 401/401 Kreise | Kartenausgabe 2026-01-01, deutschlandweiter Schlüsselabgleich |
+| Gemeindegrenzen | 10747/10747 Gemeinden | Kartenausgabe 2026-01-01, deutschlandweiter Schlüsselabgleich |
 | Nationale Kammerprofile | 278 Kammern in 193 Ländern | Einkammer- und Zweikammersysteme, IPU-Status und datierte Mitgliederangaben |
 | IPU-Parlamentswahlen | 193/195 Länder, davon 142 mit Sitzangaben | Je Land die jüngste im Import enthaltene Wahl der unteren oder einzigen Kammer |
 | Europawahlergebnisse | 10 Wahlperioden, 193 Länderergebnisse | Fraktionssitze bei der konstituierenden Sitzung jeder Wahlperiode |
@@ -46,7 +47,7 @@ Designabgleich: 34 von 50 Kriterien erreicht. Vorlagen für 9 von zehn Ansichten
 | Wahlkampfmaterial | 56 Quellen in 2 Wahlen | Programme, Porträts und Debatten |
 | Internationale Institutionen | 20 Profile, 11 Ereignisse, 49 Pressemitteilungen | Kuratierte Auswahl mit getrennten Ereignistypen und Quellenlinks |
 | Amtlicher Wahlkalender | 21 Termine in 12 Ländern | Quellenprüfung per Skript für zwei Behörden |
-| Offline-UI | 607 eigene Schlüssel je DE/EN/FR/ES | Vier teilweise lokalisierte Sprachen, kein Anteil aller Sprachen der Welt |
+| Offline-UI | 617 eigene Schlüssel je DE/EN/FR/ES | Vier teilweise lokalisierte Sprachen, kein Anteil aller Sprachen der Welt |
 
 ## Alle Teilziele
 
@@ -67,7 +68,7 @@ Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und A
 | Quellenzustand, Verlauf und Einzel-Ausschlüsse | 100,0 % | Umsetzungsschätzung · 5 % | Produktiver Dauerbetrieb separat offen. | [source-analytics.js](../source-analytics.js) |
 | Parteinamenfilter und Newsroom-Übergabe | 100,0 % | Umsetzungsschätzung · 4 % | Wörtliche Namenszuordnung; keine Ereignis- oder Verantwortungsbestätigung. | [parties.js](../parties.js) |
 
-### Interaktive Karten · 79,0 %
+### Interaktive Karten · 86,5 %
 
 | Teilziel | Stand | Art / Untergewicht | Noch offen beziehungsweise Geltung | Beleg |
 | --- | ---: | --- | --- | --- |
@@ -76,7 +77,7 @@ Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und A
 | Alle 16 deutschen Bundesländer als Kartenebene | 100,0 % | Abnahme des benannten Umfangs · 15 % | Länderkarte implementiert und lokal geprüft. | [tests/election_ui.py](../tests/election_ui.py) |
 | Zoom, Verschieben, Touch und Tastatur | 100,0 % | Abnahme des benannten Umfangs · 15 % | Physische Samsung-Bedienung separat offen. | [tests/usability_ui.py](../tests/usability_ui.py) |
 | Amtliche Kreisgrenzen als eigene Kartenebene | 100,0 % | Abnahme der Ausgabe vom 01.01.2026 · 15 % | 401 von 401 Kreisen verknüpft. Flächenauswahl, Bundesland-Zoom, Tastatur und Ausweichbedienung vorhanden. | [tests/district_map_ui.py](../tests/district_map_ui.py) |
-| Gemeinde-/Stimmbezirks-Grenzebenen | 0,0 % | Umsetzungsschätzung · 15 % | Geometrie, zeitliche Änderungen und Schlüssel verbinden. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
+| Gemeinde-/Stimmbezirks-Grenzebenen | 50,0 % | Umsetzungsschätzung · 15 % | Alle 10.747 Gemeindegrenzen der Ausgabe sind mit dem Ortsverzeichnis verknüpft und auswählbar. Stimmbezirke und automatische Geometrie-Updates stehen aus. | [tests/district_map_ui.py](../tests/district_map_ui.py) |
 | OSM-Karten-/Kachelebenen | 90,0 % | Umsetzungsschätzung · 10 % | Zuschaltbare Straßenkarte mit Herkunft, Touch-/Tastatursteuerung und normalem HTTP-Cache implementiert. Physische Android-Abnahme und langfristiger Anbieterbetrieb offen. | [tests/extensions_ui.py](../tests/extensions_ui.py) |
 | Verifizierte lokale Ereignismarker/Overlays | 0,0 % | Umsetzungsschätzung · 5 % | Ereignisort nicht aus bloßer Ortsnennung ableiten. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
 

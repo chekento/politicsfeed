@@ -609,6 +609,16 @@
     "newsDateActive": "Publicación: del {from} al {to}",
     "sourceOpenFeed": "Abrir el canal original",
     "sourcePublisherEvidence": "Documentación del editor",
-    "sourceUsageTerms": "Condiciones de uso"
+    "sourceUsageTerms": "Condiciones de uso",
+    "regionMapModes": "Elegir capa del mapa",
+    "regionMapDistricts": "Límites de distritos",
+    "regionMapMunicipalities": "Límites municipales",
+    "municipalityDistrict": "Municipios · {name}",
+    "municipalityCount": "{count} límites municipales",
+    "municipalityKeys": "Use las flechas para recorrer los municipios. Pulse Intro o Espacio para seleccionar.",
+    "municipalityLoading": "Cargando los límites municipales oficiales…",
+    "municipalityUnavailable": "Los límites municipales no están disponibles. El selector de territorios sigue disponible.",
+    "municipalityPartial": "Esta edición del mapa no incluye los límites de {count} municipios del directorio actual.",
+    "regionGeometryModified": "Datos modificados"
   }
 }

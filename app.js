@@ -26,6 +26,7 @@ let newsHistory={days:{},updated_at:null,first_observed_date:null};
 let partyCoverage={countries_in_scope:195,countries_with_candidate_entries:0,candidate_party_entries:0,reviewed_party_entries:0,country_rows:[]};
 let partyRegisters={registries:[]};
 let districtLayer=null;
+let regionalMapMode="districts",focusRegionalMap=false;
 let regionRegistry={nodes:[],issues:[]};
 let legislatureDirectory=null;
 let governmentRegistry={entities:[],loaded:false,issues:[]};
@@ -1260,22 +1261,68 @@ function hyperlocal(){
     detail.querySelector(".region-workspace")?.prepend(map);
     view.append(detail);
   }else view.append(map);
-  const layer=districtLayer;
-  const show=model=>{
-    if(!map.isConnected)return;
-    map.replaceChildren();
-    const api=window.PoliticsRegions;
-    const path=api.chain(model.registry.nodes,api.byFeed(model.registry.nodes,region)?.id);
-    window.PoliticsMaps.mountDistricts(map,model,path,node=>{
-      choose(node);
-      view.querySelector(".district-map [aria-pressed=true][data-id]")?.focus({preventScroll:true});
-    },L);
+  const api=window.PoliticsRegions;
+  const path=api.chain(regionRegistry.nodes,api.byFeed(regionRegistry.nodes,region)?.id);
+  const stateNode=path.find(node=>node.level==="state");
+  const district=path.find(node=>node.level==="district");
+  const municipality=path.find(node=>node.level==="municipality");
+  if(!district)regionalMapMode="districts";
+  if(district){
+    const controls=E("div","pill-row regional-map-modes");
+    controls.setAttribute("role","group");
+    controls.setAttribute("aria-label",L("regionMapModes"));
+    for(const [id,label] of [["districts","regionMapDistricts"],["municipalities","regionMapMunicipalities"]]){
+      const selected=regionalMapMode===id;
+      const button=B(L(label),()=>{
+        if(regionalMapMode===id)return;
+        regionalMapMode=id;
+        render();
+        view.querySelector('[data-region-map-mode="'+id+'"]')?.focus({preventScroll:true});
+      },"pill"+(selected?" selected":""));
+      button.dataset.regionMapMode=id;
+      button.setAttribute("aria-pressed",String(selected));
+      controls.append(button);
+    }
+    map.append(controls);
+  }
+  const canvas=E("div","regional-map-body");
+  map.append(canvas);
+  const mapChoose=node=>{focusRegionalMap=true;choose(node);};
+  const restoreFocus=()=>{
+    if(!focusRegionalMap)return;
+    focusRegionalMap=false;
+    (canvas.querySelector('[aria-pressed=true][data-id]')||map.querySelector('[data-region-map-mode][aria-pressed=true]'))?.focus({preventScroll:true});
   };
-  if(layer?.features)show(layer);
+  const layer=districtLayer;
+  const drawDistricts=model=>{
+    if(!canvas.isConnected)return;
+    canvas.replaceChildren();
+    window.PoliticsMaps.mountDistricts(canvas,model,path,mapChoose,L);
+    restoreFocus();
+  };
+  if(regionalMapMode==="municipalities"&&district&&stateNode){
+    const draw=()=>{
+      const loading=info(L("municipalityLoading"));loading.setAttribute("role","status");
+      canvas.replaceChildren(loading);
+      window.PoliticsDistricts.loadMunicipalities(stateNode.official_code).then(model=>{
+        if(!canvas.isConnected)return;
+        canvas.replaceChildren();
+        window.PoliticsMaps.mountMunicipalities(canvas,model,api.children(regionRegistry.nodes,district.id),district,municipality,mapChoose,L);
+        restoreFocus();
+      }).catch(()=>{
+        if(!canvas.isConnected)return;
+        const unavailable=info(L("municipalityUnavailable"));unavailable.setAttribute("role","status");
+        canvas.replaceChildren(unavailable,B(L("atlasRetry"),()=>{focusRegionalMap=true;draw();},"btn outline"));
+        restoreFocus();
+      });
+    };
+    draw();
+  }
+  else if(layer?.features)drawDistricts(layer);
   else if(layer?.loadGeometry){
-    const loading=info(L("districtLoading"));loading.setAttribute("role","status");map.append(loading);
-    layer.loadGeometry().then(show).catch(()=>{if(map.isConnected)map.replaceChildren(info(L("districtUnavailable")))});
-  }else map.append(info(L("districtUnavailable")));
+    const loading=info(L("districtLoading"));loading.setAttribute("role","status");canvas.append(loading);
+    layer.loadGeometry().then(drawDistricts).catch(()=>{if(canvas.isConnected)canvas.replaceChildren(info(L("districtUnavailable")))});
+  }else canvas.append(info(L("districtUnavailable")));
   view.append(liveCatalogBar("regions"));
   if(!configured)view.append(info("Wähle ein Bundesland, einen Kreis oder eine Gemeinde. Die Auswahl erfolgt von Hand."));
 }

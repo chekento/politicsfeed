@@ -1,6 +1,7 @@
 "use strict";
 (function(){
   const regions=typeof module==="object"?require("./regions.js"):window.PoliticsRegions;
+  const municipalityCache=new Map();
   const validDay=value=>typeof value==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(value)&&
     Number.isFinite(Date.parse(value))&&new Date(value).toISOString().slice(0,10)===value;
   function publicLink(value){
@@ -69,6 +70,61 @@
       revisions:{directory:edition,boundaries:boundaries.edition},
       day:[directory.defaults.checked_on,boundaries.retrieved_on].sort().at(-1)};
   }
-  const api=Object.freeze({prepare});
+  function decodeRing(encoded){
+    if(typeof encoded!=="string"||!encoded.length||encoded.length>500000)throw Error("municipality ring");
+    const points=[],position=[0,0];
+    let axis=0,shift=0,value=0;
+    for(let i=0;i<encoded.length;i++){
+      const digit=encoded.charCodeAt(i)-63;
+      if(digit<0||digit>63||shift>20)throw Error("municipality coordinate encoding");
+      value|=(digit&31)<<shift;
+      if(digit&32){shift+=5;continue;}
+      position[axis]+=(value>>>1)^-(value&1);
+      value=shift=0;
+      axis=1-axis;
+      if(axis===0)points.push(position.map(coordinate=>coordinate/10000));
+    }
+    if(shift||axis)throw Error("truncated municipality ring");
+    return points;
+  }
+  function prepareMunicipalities(data,state){
+    if(!/^(0[1-9]|1[0-6])$/.test(state)||data?.schema!==1||data.state!==state||
+       !validDay(data.edition)||!validDay(data.retrieved_on)||data.retrieved_on<data.edition||
+       !/^[a-f0-9]{64}$/.test(data.source_sha256)||!data.geometries||
+       typeof data.geometries!=="object"||Array.isArray(data.geometries))throw Error("municipality edition");
+    const entries=Object.entries(data.geometries),features=new Map();
+    if(!entries.length||entries.length>4000)throw Error("municipality coverage");
+    for(const [code,polygons] of entries){
+      if(!/^\d{8}$/.test(code)||!code.startsWith(state)||!Array.isArray(polygons))throw Error("municipality join");
+      const coordinates=polygons.map(rings=>{
+        if(!Array.isArray(rings))throw Error("municipality polygon");
+        return rings.map(decodeRing);
+      });
+      const geometry={type:"MultiPolygon",coordinates};
+      inspectGeometry(geometry);
+      features.set(code,{geometry});
+    }
+    return {features,edition:data.edition,year:data.retrieved_on.slice(0,4)};
+  }
+  async function loadMunicipalities(state,fetcher=fetch){
+    if(!/^(0[1-9]|1[0-6])$/.test(state))throw Error("municipality state");
+    const cached=municipalityCache.get(state);
+    if(cached){
+      municipalityCache.delete(state);
+      municipalityCache.set(state,cached);
+      return cached;
+    }
+    const request=fetcher("data/geo/germany-municipalities/"+state+".json").then(async response=>{
+      if(!response.ok)throw Error("municipality geometry unavailable");
+      return prepareMunicipalities(await response.json(),state);
+    }).catch(error=>{
+      if(municipalityCache.get(state)===request)municipalityCache.delete(state);
+      throw error;
+    });
+    municipalityCache.set(state,request);
+    if(municipalityCache.size>2)municipalityCache.delete(municipalityCache.keys().next().value);
+    return request;
+  }
+  const api=Object.freeze({prepare,prepareMunicipalities,loadMunicipalities});
   if(typeof module==="object")module.exports=api;else window.PoliticsDistricts=api;
 })();

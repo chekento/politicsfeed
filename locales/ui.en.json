@@ -609,6 +609,16 @@
     "newsDateActive": "Published: {from} to {to}",
     "sourceOpenFeed": "Open original feed",
     "sourcePublisherEvidence": "Publisher documentation",
-    "sourceUsageTerms": "Terms of use"
+    "sourceUsageTerms": "Terms of use",
+    "regionMapModes": "Choose map layer",
+    "regionMapDistricts": "District boundaries",
+    "regionMapMunicipalities": "Municipal boundaries",
+    "municipalityDistrict": "Municipalities · {name}",
+    "municipalityCount": "{count} municipal boundaries",
+    "municipalityKeys": "Use the arrow keys to navigate between municipalities. Press Enter or Space to select.",
+    "municipalityLoading": "Loading official municipal boundaries…",
+    "municipalityUnavailable": "Municipal boundaries are unavailable. The area picker remains available.",
+    "municipalityPartial": "This map edition has no boundary for {count} municipalities in the current directory.",
+    "regionGeometryModified": "Modified data"
   }
 }

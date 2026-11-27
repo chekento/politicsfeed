@@ -63,6 +63,7 @@ def render(data):
             f"| RSS-Snapshot | {m['snapshot_titles']} Titel, davon {m['snapshot_stale']} älterer Cache | Geprüft: {m['snapshot_checked_at']} |",
             f"| Deutschland-Verzeichnis | {m['germany_states']} Länder, {m['germany_districts']} Kreise, {m['germany_municipalities']} Gemeinden | Ausgabe {m['germany_directory_edition']}; spätere Gebietsänderungen nicht zugesichert |",
             f"| Kreisgrenzen | {m['district_boundaries']}/{m['germany_districts']} Kreise | Kartenausgabe {m['boundary_edition']}, deutschlandweiter Schlüsselabgleich |",
+            f"| Gemeindegrenzen | {m['municipality_boundaries']}/{m['germany_municipalities']} Gemeinden | Kartenausgabe {m['municipality_boundary_edition']}, deutschlandweiter Schlüsselabgleich |",
             f"| Nationale Kammerprofile | {m['legislature_chambers']} Kammern in {m['legislature_countries']} Ländern | Einkammer- und Zweikammersysteme, IPU-Status und datierte Mitgliederangaben |",
             f"| IPU-Parlamentswahlen | {m['parliament_elections']}/195 Länder, davon {m['parliament_seat_countries']} mit Sitzangaben | Je Land die jüngste im Import enthaltene Wahl der unteren oder einzigen Kammer |",
             f"| Europawahlergebnisse | {m['european_election_terms']} Wahlperioden, {m['european_delegation_results']} Länderergebnisse | Fraktionssitze bei der konstituierenden Sitzung jeder Wahlperiode |",

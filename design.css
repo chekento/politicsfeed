@@ -255,6 +255,10 @@ input::placeholder,textarea::placeholder{color:#aac5d3;opacity:1}
 
 /* Official district geometry in the regional workspace */
 .district-map { min-width:0; margin-block:12px; overflow:hidden; }
+.regional-map-body { min-width:0; }
+.regional-map-modes { padding:10px 15px 0; gap:7px; }
+.regional-map-modes .pill { min-height:44px; }
+.regional-map-body>.note,.regional-map-body>.btn,.region-coverage-note { margin:8px 15px; }
 .region-workspace>.district-map { margin:0; }
 @media(min-width:701px){
   .region-workspace>.district-map { grid-column:1; grid-row:1 / span 2; }
