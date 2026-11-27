@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "as_of": "2026-11-27",
-  "build": "0.1.43-lab",
+  "build": "0.1.44-lab",
   "method": "Gewichtete Umsetzungsschätzung der vereinbarten Gesamtvision, aus einzeln benannten Teilzielen. Keine Messung vollständiger Datenqualität oder Fehlerfreiheit. 100 % gilt nur für den ausdrücklich benannten Umfang. Unbewertete Abnahmen erhalten keine Fertigstellungsgutschrift, ohne eine schlechte visuelle Qualität zu behaupten.",
   "historical_baseline": {
     "estimate": 49.38,
@@ -129,10 +129,10 @@
         {
           "task": "Produktiver automatischer Snapshot-Dienst",
           "weight": 12,
-          "percent": 0,
+          "percent": 20,
           "basis": "Umsetzungsschätzung",
-          "next": "Der Export hält bei Ausfall die zuletzt gültige Ausgabe vor und veröffentlicht neue Ausgaben atomar. Produktiver zentraler Dienst und überwachter Betrieb stehen aus.",
-          "evidence": "docs/SNAPSHOT-SYNC.md"
+          "next": "Collector und separater Nachrichtenexport funktionieren zusammen. Ein dauerhaft geplanter Lauf mit Produktionshosting und Überwachung steht aus.",
+          "evidence": "docs/LIVE-CATALOGS.md"
         },
         {
           "task": "Quellenzustand, Verlauf und Einzel-Ausschlüsse",
@@ -603,10 +603,10 @@
         {
           "task": "Produktiver Snapshot-HTTPS-Endpunkt",
           "weight": 20,
-          "percent": 0,
+          "percent": 25,
           "basis": "Umsetzungsschätzung",
-          "next": "In dieser Lab-APK kein standardmäßig konfigurierter Dienst.",
-          "evidence": "docs/SNAPSHOT-SYNC.md"
+          "next": "Web und Android unterstützen den editierbaren HTTPS-Datenserver und übernehmen Nachrichten offline. Der Weg ist mit Testdaten geprüft. Der Produktionsendpunkt steht aus.",
+          "evidence": "tests/live_catalog_ui.py"
         },
         {
           "task": "Produktive Google-Übersetzung",
@@ -869,5 +869,5 @@
       ]
     }
   ],
-  "source_stage": "Lab 0.1.43 mit vier neuen amtlichen Feeds und länderübergreifender Snapshot-Auswahl"
+  "source_stage": "Lab 0.1.44 mit Live-Nachrichtenpaket für Web und Android"
 }

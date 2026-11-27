@@ -1,7 +1,7 @@
 "use strict";
 (function(){
   const api=window.PoliticsLiveCatalog;
-  const datasets=Object.keys(api.limits);
+  const datasets=[...Object.keys(api.limits),"news"];
   const supplementKeys={
     elections:["europeSeries","campaign"],
     parties:["history"],
@@ -123,7 +123,9 @@
                 });
               }catch{if(generation===serial)results.set(dataset,"session")}
             }
-          }catch{if(generation===serial)results.set(dataset,"failed")}
+          }catch(error){
+            if(generation===serial)results.set(dataset,error instanceof api.PackageUnavailable?"unavailable":"failed");
+          }
         }));
         return generation===serial&&changed;
       }finally{

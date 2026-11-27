@@ -12,7 +12,10 @@ import java.util.concurrent.TimeUnit;
 /** Transport for a user-approved, data-only catalog endpoint. The web app validates each package. */
 final class LiveCatalogFetch {
     private static final Map<String,Integer> LIMITS=Map.of("elections.json",512*1024,
-        "parties.json",8*1024*1024,"governments.json",1024*1024,"regions.json",6*1024*1024);
+        "parties.json",8*1024*1024,"governments.json",1024*1024,"regions.json",6*1024*1024,
+        "news.json",SnapshotValidator.MAX_BYTES);
+
+    static final class MissingPackage extends IOException {}
 
     static String directory(String value)throws Exception {
         URI uri=UserFeedFetch.validate(value);
@@ -39,7 +42,9 @@ final class LiveCatalogFetch {
         connection.setRequestProperty("Accept","application/json");
         connection.setRequestProperty("User-Agent","PoliticsFeed Catalog/1");
         try{
-            if(connection.getResponseCode()!=200)throw new IOException("Catalog HTTP status");
+            int status=connection.getResponseCode();
+            if(status==404&&file.equals("news.json"))throw new MissingPackage();
+            if(status!=200)throw new IOException("Catalog HTTP status");
             String type=connection.getContentType();
             if(type==null||!type.toLowerCase(Locale.ROOT).matches("application/(?:[a-z0-9_.+-]+\\+)?json(?:\\s*;.*)?"))
                 throw new IOException("Catalog media type");

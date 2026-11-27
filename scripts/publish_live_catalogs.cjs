@@ -4,11 +4,38 @@ const fs=require("node:fs");
 const path=require("node:path");
 const crypto=require("node:crypto");
 const live=require("../live-catalog.js");
+const {MAX_BYTES,validate:validateSnapshot}=require("../snapshot-sync.js");
 const {codes}=require("../config/countries.json");
 const root=path.resolve(__dirname,"..");
 const json=file=>JSON.parse(fs.readFileSync(path.join(root,file),"utf8"));
 
+function newsPayload(catalog,snapshot,publication){
+  validateSnapshot(snapshot);
+  const selected=publication.source_ids;
+  if(publication.schema!==1||!Array.isArray(selected)||!selected.length||
+     selected.length!==new Set(selected).size)throw Error("Invalid news publication list");
+  const catalogById=new Map(catalog.sources.map(row=>[row.id,row]));
+  const statusById=new Map(snapshot.sources.map(row=>[row.id,row]));
+  const sources=selected.map(id=>{
+    const source=catalogById.get(id),status=statusById.get(id);
+    if(!source?.enabled||!status||status.state==="disabled")throw Error("News source unavailable for publication: "+id);
+    const {name,type,region,country,site,url,evidence,licence_url,attribution_name,rights_status,feed_hosts,link_hosts}=source;
+    return {id,name,type,region,country,site,url,evidence,licence_url,attribution_name,rights_status,feed_hosts,link_hosts,enabled:true};
+  });
+  const status=selected.map(id=>{
+    const {state,count,attempts,last_success_at}=statusById.get(id);
+    return {id,state,count,attempts,last_success_at};
+  });
+  const articles=snapshot.articles.filter(article=>selected.includes(article.source_id))
+    .map(({id,title,url,source_id,source_name,type,country,region,published_at,stale})=>
+      ({id,title,url,source_id,source_name,type,country,region,published_at,stale}));
+  const errors=status.filter(row=>row.state!=="ok").map(({id,state})=>({id,error:state}));
+  return {catalog:{sources},snapshot:{schema:3,status:errors.length?"partial":"ok",checked_at:snapshot.checked_at,
+    last_success_at:snapshot.last_success_at,articles,sources:status,errors}};
+}
+
 const payloads={
+    news:()=>newsPayload(json("config/sources.json"),json("data/news.json"),json("config/live-news-publication.json")),
     regions:()=>({
       directory:json("config/regions.json"),
       boundaries:json("data/geo/germany-districts.geojson"),
@@ -41,7 +68,7 @@ function publish(output,issuedAt, selected=Object.keys(live.limits)){
       if(previous.published_at>=issuedAt||live.isOlder(next,old))throw Error("Refusing an older revision: "+dataset);
     }
     const data=Buffer.from(JSON.stringify(envelope)+"\n");
-    if(data.length>live.limits[dataset])throw Error("Dataset exceeds byte budget: "+dataset);
+    if(data.length>(dataset==="news"?MAX_BYTES:live.limits[dataset]))throw Error("Dataset exceeds byte budget: "+dataset);
     return {file,dataset,data};
   });
   fs.mkdirSync(directory,{recursive:true});
@@ -56,11 +83,11 @@ function publish(output,issuedAt, selected=Object.keys(live.limits)){
 if(require.main===module){
   const [output,issuedAt,...datasets]=process.argv.slice(2);
   if(!output||!issuedAt||new Set(datasets).size!==datasets.length){
-    console.error("node scripts/publish_live_catalogs.cjs OUTPUT YYYY-MM-DDTHH:mm:ss.sssZ [elections parties governments regions]");
+    console.error("node scripts/publish_live_catalogs.cjs OUTPUT YYYY-MM-DDTHH:mm:ss.sssZ [elections parties governments regions news]");
     process.exitCode=2;
   }else{
     try{publish(path.resolve(output),issuedAt,datasets.length?datasets:undefined)}
     catch(error){console.error(error.message);process.exitCode=1}
   }
 }
-module.exports={publish,loadPayload};
+module.exports={publish,loadPayload,newsPayload};

@@ -1,6 +1,6 @@
 # PoliticsFeed · detaillierter Entwicklungsstand 2026-11-27
 
-**Gewichtete Gesamt-Umsetzungsschätzung: 67,6 %**, berechnet aus **92 Teilzielen**. Quellstand: Lab 0.1.43 mit vier neuen amtlichen Feeds und länderübergreifender Snapshot-Auswahl. Letzte Test-APK: `0.1.43-lab`.
+**Gewichtete Gesamt-Umsetzungsschätzung: 68,5 %**, berechnet aus **92 Teilzielen**. Quellstand: Lab 0.1.44 mit Live-Nachrichtenpaket für Web und Android. Letzte Test-APK: `0.1.44-lab`.
 
 Gewichtete Umsetzungsschätzung der vereinbarten Gesamtvision, aus einzeln benannten Teilzielen. Keine Messung vollständiger Datenqualität oder Fehlerfreiheit. 100 % gilt nur für den ausdrücklich benannten Umfang. Unbewertete Abnahmen erhalten keine Fertigstellungsgutschrift, ohne eine schlechte visuelle Qualität zu behaupten.
 
@@ -10,14 +10,14 @@ Designabgleich: 34 von 50 Kriterien erreicht. Vorlagen für 9 von zehn Ansichten
 
 | Bereich | Gewicht | Umsetzungsstand |
 | --- | ---: | ---: |
-| Nachrichten und weltweite Quellen | 20 % | 64,8 % |
+| Nachrichten und weltweite Quellen | 20 % | 67,2 % |
 | Interaktive Karten | 15 % | 88,8 % |
 | Deutschland bis zur Kommune | 12 % | 70,5 % |
 | Weltweites Wahlzentrum | 12 % | 57,5 % |
 | Parteien und Regierungsverzeichnisse | 10 % | 47,3 % |
 | Responsive App und Bedienung | 8 % | 78,5 % |
 | Diagramme und Datenauswertung | 6 % | 97,0 % |
-| Betrieb und Quellenfreigaben | 8 % | 25,0 % |
+| Betrieb und Quellenfreigaben | 8 % | 30,0 % |
 | Qualitätssicherung | 4 % | 80,0 % |
 | Versionierung und Veröffentlichung | 2 % | 50,0 % |
 | Einstellungen und persönlicher Fokus | 3 % | 96,8 % |
@@ -53,7 +53,7 @@ Designabgleich: 34 von 50 Kriterien erreicht. Vorlagen für 9 von zehn Ansichten
 
 Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und Abnahme eines konkret benannten Umfangs. Die Untergewichte werden innerhalb eines Bereichs zu 100 % summiert; Bereichsgewichte stehen oben. 100 % einer Prüfsuite bedeutet ausschließlich: die angeforderten vorhandenen Fälle bestehen.
 
-### Nachrichten und weltweite Quellen · 64,8 %
+### Nachrichten und weltweite Quellen · 67,2 %
 
 | Teilziel | Stand | Art / Untergewicht | Noch offen beziehungsweise Geltung | Beleg |
 | --- | ---: | --- | --- | --- |
@@ -64,7 +64,7 @@ Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und A
 | Kombinierte RSS-Suche mit AND/OR/Phrasen/Ausschlüssen | 100,0 % | Umsetzungsschätzung · 10 % | Stichwortsyntax und kombinierbarer Veröffentlichungsbereich mit einschließlichen UTC-Grenzen geprüft. | [news-filter.js](../news-filter.js) |
 | Bewusst gestartete Live-Recherche | 90,0 % | Umsetzungsschätzung · 10 % | Provider-Verfügbarkeit und Rate-Limits bleiben offen. | [live-news.js](../live-news.js) |
 | Persönliche Themen-/Begriffs-/Frischepriorität | 100,0 % | Umsetzungsschätzung · 8 % | Vorhandene Regeln und Gewichte; kein politisches Inferenzprofil. | [ranking.js](../ranking.js) |
-| Produktiver automatischer Snapshot-Dienst | 0,0 % | Umsetzungsschätzung · 12 % | Der Export hält bei Ausfall die zuletzt gültige Ausgabe vor und veröffentlicht neue Ausgaben atomar. Produktiver zentraler Dienst und überwachter Betrieb stehen aus. | [docs/SNAPSHOT-SYNC.md](../docs/SNAPSHOT-SYNC.md) |
+| Produktiver automatischer Snapshot-Dienst | 20,0 % | Umsetzungsschätzung · 12 % | Collector und separater Nachrichtenexport funktionieren zusammen. Ein dauerhaft geplanter Lauf mit Produktionshosting und Überwachung steht aus. | [docs/LIVE-CATALOGS.md](../docs/LIVE-CATALOGS.md) |
 | Quellenzustand, Verlauf und Einzel-Ausschlüsse | 100,0 % | Umsetzungsschätzung · 5 % | Produktiver Dauerbetrieb separat offen. | [source-analytics.js](../source-analytics.js) |
 | Parteinamenfilter und Newsroom-Übergabe | 100,0 % | Umsetzungsschätzung · 4 % | Wörtliche Namenszuordnung; keine Ereignis- oder Verantwortungsbestätigung. | [parties.js](../parties.js) |
 
@@ -148,12 +148,12 @@ Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und A
 | Fehlende Werte, Cache und Zeitstände verständlich | 100,0 % | Abnahme des benannten Umfangs · 10 % | Keine erfundenen Nullwerte für unbekannte Daten. | [tests/test_charts.cjs](../tests/test_charts.cjs) |
 | Weitere reale politische Zeitreihen | 70,0 % | Umsetzungsschätzung · 10 % | Wahlbeteiligung und Zusammensetzung des Europäischen Parlaments mit Landesvergleich. Weitere Institutionen und nationale Zeitreihen bleiben offen. | [docs/WAHLARCHIV-ENTWICKLUNG.md](../docs/WAHLARCHIV-ENTWICKLUNG.md) |
 
-### Betrieb und Quellenfreigaben · 25,0 %
+### Betrieb und Quellenfreigaben · 30,0 %
 
 | Teilziel | Stand | Art / Untergewicht | Noch offen beziehungsweise Geltung | Beleg |
 | --- | ---: | --- | --- | --- |
 | Offline-Grundbetrieb und Verzicht auf Tracking | 100,0 % | Umsetzungsschätzung · 20 % | Keine gespeicherten GPS-Koordinaten oder politischen Inferenzprofile. | [android/src/main/AndroidManifest.xml](../android/src/main/AndroidManifest.xml) |
-| Produktiver Snapshot-HTTPS-Endpunkt | 0,0 % | Umsetzungsschätzung · 20 % | In dieser Lab-APK kein standardmäßig konfigurierter Dienst. | [docs/SNAPSHOT-SYNC.md](../docs/SNAPSHOT-SYNC.md) |
+| Produktiver Snapshot-HTTPS-Endpunkt | 25,0 % | Umsetzungsschätzung · 20 % | Web und Android unterstützen den editierbaren HTTPS-Datenserver und übernehmen Nachrichten offline. Der Weg ist mit Testdaten geprüft. Der Produktionsendpunkt steht aus. | [tests/live_catalog_ui.py](../tests/live_catalog_ui.py) |
 | Produktive Google-Übersetzung | 0,0 % | Umsetzungsschätzung · 15 % | Kein aktiver Google-Cloud-Übersetzungsdienst freigegeben/deployt. | [docs/TRANSLATION.md](../docs/TRANSLATION.md) |
 | Serveradapter/Zielsprachen-/Platzhaltervalidierung | 100,0 % | Abnahme des benannten Umfangs · 5 % | Vorbereiteter Adapter lokal geprüft; kein Nachweis eines aktiven Dienstes. | [services/google_translation.py](../services/google_translation.py) |
 | Produktive Cloud-Identität, Quoten und Kostenkontrolle | 0,0 % | Umsetzungsschätzung · 5 % | Für tatsächlichen Betrieb noch einzurichten. | [docs/TRANSLATION.md](../docs/TRANSLATION.md) |

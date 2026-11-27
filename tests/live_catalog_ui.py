@@ -71,6 +71,22 @@ def select_hanau_map(page, edition):
     expect(page.locator(".region-metrics")).to_contain_text("06415000")
 
 
+def news_package():
+    source=dict(id="fixture-news-live", name="Testredaktion", type="official", country="DE", region="DE",
+                site="publisher.example.org", url="https://publisher.example.org/rss", enabled=True,
+                attribution_name="Testredaktion", rights_status="fixture",
+                licence_url="https://publisher.example.org/rights", evidence="https://publisher.example.org/about")
+    checked=edition_time("10:30")
+    article=dict(id="fixture-live-title", title="Testmeldung vom verbundenen Datenserver",
+                 url="https://publisher.example.org/story", source_id=source["id"], source_name=source["name"],
+                 type="official", country="DE", region="DE", published_at=checked, stale=False)
+    snapshot=dict(schema=3,status="ok",checked_at=checked,last_success_at=checked,sources=[
+        dict(id=source["id"],state="ok",count=1,attempts=1,last_success_at=checked)
+    ], articles=[article],errors=[])
+    return dict(schema=1,dataset="news",published_at=edition_time("11:00"),
+                payload=dict(catalog={"sources":[source]},snapshot=snapshot))
+
+
 server=subprocess.Popen(["python3","-m","http.server","8785","--bind","127.0.0.1"],cwd=ROOT,
                         stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
 try:
@@ -95,6 +111,9 @@ try:
             if offline:
                 route.abort()
                 return
+            if dataset not in data:
+                route.fulfill(status=404,headers={"access-control-allow-origin":"*"})
+                return
             route.fulfill(json=data[dataset],headers={"access-control-allow-origin":"*"})
         page=browser.new_page(viewport={"width":390,"height":844})
         page.on("pageerror",lambda error:errors.append(str(error)))
@@ -106,12 +125,22 @@ try:
         page.get_by_role("textbox",name="HTTPS-Ordner für Live-Daten").fill(BASE)
         page.get_by_role("button",name="Verbinden",exact=True).click()
         expect(page.locator("[data-live-catalog-status=parties]")).to_contain_text("Aktualisiert")
-        assert sorted(calls)==["elections","governments","parties","regions"]
+        assert sorted(calls)==["elections","governments","news","parties","regions"]
+        expect(page.locator("[data-live-catalog-status=news]")).to_contain_text("kein Nachrichtenpaket")
         expect(page.locator("[data-live-catalog-status=regions]")).to_contain_text("neueren Stand")
         data["regions"]["payload"]["municipalities"]=newer_edition
         data["regions"]["published_at"]=edition_time("11:00")
+        data["news"]=news_package()
         page.get_by_role("button",name="Datenstand prüfen",exact=True).click()
         expect(page.locator("[data-live-catalog-status=regions]")).to_contain_text("Aktualisiert")
+        expect(page.locator("[data-live-catalog-status=news]")).to_contain_text("Aktualisiert")
+        assert page.evaluate("catalog.sources.length")==len(read("config/sources.json")["sources"])+1
+        page.locator('.sidebar [data-view="news"]').click()
+        search=page.get_by_role("searchbox",name="Feed durchsuchen")
+        search.fill("Testmeldung vom verbundenen Datenserver")
+        search.press("Enter")
+        expect(page.locator('.news-main [data-source-id="fixture-news-live"]')).to_be_visible()
+        page.get_by_role("button",name="Suche löschen",exact=True).click()
         assert page.evaluate("partyRegistry.parties.length")==len(data["parties"]["payload"]["registry"]["parties"])
         assert page.evaluate("governmentRegistry.entities[0].original_name")=="Testregierung Datenverbindung"
         assert page.evaluate("legislatureDirectory.profiles.DE.chambers.length")==2
@@ -155,6 +184,11 @@ try:
         data["regions"]["payload"]["boundaries"]["features"].pop()
         page.get_by_role("button",name="Datenstand prüfen",exact=True).click()
         expect(page.locator("[data-live-catalog-status=regions]")).to_contain_text("Abruf fehlgeschlagen")
+        data["news"]["published_at"]=edition_time("11:27")
+        data["news"]["payload"]["snapshot"]["articles"][0]["url"]="https://different.example.org/story"
+        page.get_by_role("button",name="Datenstand prüfen",exact=True).click()
+        expect(page.locator("[data-live-catalog-status=news]")).to_contain_text("Abruf fehlgeschlagen")
+        assert page.evaluate('news.articles.find(row=>row.id==="fixture-live-title").url')=="https://publisher.example.org/story"
         page.get_by_label("Automatisch bei geöffneter App prüfen",exact=False).check()
         assert page.evaluate("legislatureDirectory.profiles.DE.chambers.length")==2
         page.locator("[data-destination=elections]").click()
@@ -182,6 +216,7 @@ try:
         expect(page.locator("[data-calendar-id=fixture-election]")).to_contain_text("Testwahlgebiet C")
         assert page.evaluate("partyRegistry.parties.length")==len(data["parties"]["payload"]["registry"]["parties"])
         assert page.evaluate("governmentRegistry.entities[0].original_name")=="Testregierung Datenverbindung"
+        assert page.evaluate("news.articles.some(row=>row.id==='fixture-live-title')")
         select_hanau_map(page,NEW_MUNICIPAL_EDITION)
         assert not municipal_requests
 
@@ -189,6 +224,8 @@ try:
         assert page.evaluate('districtLayer.districts.get("06415").name')=="Hanau Testausgabe B"
         page.get_by_role("button",name="Verbindung trennen").click()
         expect(page.get_by_role("button",name="Datenstand prüfen",exact=True)).to_be_disabled()
+        assert not page.evaluate("catalog.sources.some(row=>row.id==='fixture-news-live')")
+        assert not page.evaluate("news.articles.some(row=>row.id==='fixture-live-title')")
         assert page.evaluate("legislatureDirectory.profiles.DE.chambers[0].name.en")!="Updated chamber fixture"
         assert page.evaluate("legislatureDirectory.profiles.DE.chambers.length")==2
         page.locator("[data-destination=elections]").click()
@@ -199,7 +236,7 @@ try:
         assert [url.rsplit("/",1)[-1] for url in municipal_requests]==["06.json"]
         assert not errors,errors
         browser.close()
-    print("Live catalogs: all 4 datasets, municipality update and fallback, rollback and offline restart passed")
+    print("Live catalogs: all five datasets, optional news, source joins, rollback and offline restart passed")
 finally:
     server.terminate()
     server.wait(timeout=5)

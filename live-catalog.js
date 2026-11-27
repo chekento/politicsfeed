@@ -8,7 +8,9 @@
   const campaign=typeof module==="object"?require("./campaign.js"):window.PoliticsCampaign;
   const europeSeries=typeof module==="object"?require("./eu-series.js"):window.PoliticsEuropeanSeries;
   const institutions=typeof module==="object"?require("./institutions.js"):window.PoliticsInstitutions;
+  const snapshots=typeof module==="object"?require("./snapshot-sync.js"):window.PoliticsSnapshotSync;
   const limits=Object.freeze({elections:512*1024,parties:8*1024*1024,governments:1024*1024,regions:6*1024*1024});
+  class PackageUnavailable extends Error {}
   const object=value=>value!==null&&typeof value==="object"&&!Array.isArray(value);
   const text=(value,max)=>typeof value==="string"&&value.trim().length>0&&value.length<=max;
   function day(value){
@@ -37,9 +39,58 @@
     if(events.length)revisions.chronicle=latest(events);
     return revisions;
   }
+  function onHost(value,hosts){
+    if(!https(value))return false;
+    const name=new URL(value).hostname;
+    return hosts.some(host=>name===host||name.endsWith("."+host));
+  }
+  function prepareNews(payload,countries){
+    const {catalog,snapshot}=payload;
+    snapshots.validate(snapshot);
+    if(snapshot.schema!==3||!Array.isArray(catalog?.sources)||catalog.sources.length!==snapshot.sources.length||
+       Date.parse(snapshot.last_success_at)>Date.parse(snapshot.checked_at)||
+       snapshot.articles.length>1500||!snapshot.articles.some(article=>!article.stale))throw Error("news edition");
+    const sources=new Map(),scope=new Set([...countries,"GLOBAL"]);
+    for(const source of catalog.sources){
+      if(!object(source)||!text(source.id,90)||sources.has(source.id)||!text(source.name,300)||
+         source.enabled!==true||!["official","media"].includes(source.type)||!scope.has(source.country)||
+         !/^[A-Z0-9_-]{2,90}$/.test(source.region)||!text(source.attribution_name,240)||
+         !text(source.rights_status,120)||!https(source.evidence)||!https(source.licence_url)||
+         !text(source.site,245))throw Error("news source");
+      for(const hosts of [source.feed_hosts,source.link_hosts]){
+        if(hosts!==undefined&&(!Array.isArray(hosts)||hosts.length<1||hosts.length>10||
+           !hosts.every(host=>typeof host==="string"&&/^[a-z0-9.-]+\.[a-z]{2,}$/.test(host))))throw Error("news hosts");
+      }
+      if(!/^[a-z0-9.-]+\.[a-z]{2,}$/.test(source.site)||!onHost(source.url,source.feed_hosts||[source.site]))
+        throw Error("news feed URL");
+      sources.set(source.id,source);
+    }
+    const statuses=new Map(snapshot.sources.map(row=>[row.id,row]));
+    for(const row of snapshot.sources){
+      if(!sources.has(row.id)||row.state==="disabled"||
+         !Number.isInteger(row.count)||row.count<0||row.count>1500||
+         ![0,1,2].includes(row.attempts)||
+         row.last_success_at!=null&&Date.parse(row.last_success_at)>Date.parse(snapshot.checked_at))throw Error("news source status");
+    }
+    for(const article of snapshot.articles){
+      const source=sources.get(article.source_id);
+      if(source.country!==article.country||source.region!==article.region||source.type!==article.type||
+         source.name!==article.source_name||!onHost(article.url,source.link_hosts||[source.site])||
+         !article.stale&&statuses.get(article.source_id).state!=="ok")throw Error("news attribution");
+    }
+    const revision=new Date(snapshot.checked_at).toISOString();
+    // Keep user-import flags, derived geography and publisher-provided HTML out of the model.
+    const articles=snapshot.articles.map(({id,title,url,source_id,source_name,type,country,region,published_at,stale})=>
+      ({id,title,url,source_id,source_name,type,country,region,published_at,stale}));
+    const states=snapshot.sources.map(({id,state,count,attempts,last_success_at})=>({id,state,count,attempts,last_success_at}));
+    const edition={...snapshot,articles,sources:states,headline_groups:[],
+      errors:states.filter(row=>row.state!=="ok").map(({id,state})=>({id,error:state}))};
+    return {model:{catalog,snapshot:edition},revisions:{snapshot:revision},day:revision.slice(0,10)};
+  }
   function prepare(dataset,payload,countries){
     if(!object(payload))throw Error("payload");
     switch(dataset){
+      case "news": return prepareNews(payload,countries);
       case "regions": return districts.prepare(payload);
       case "elections": {
         const model=calendar.load(payload.calendar,countries);
@@ -163,6 +214,7 @@
        !timestamp(envelope.published_at)||Date.parse(envelope.published_at)>now+24*3600*1000)throw Error("format");
     const ready=prepare(dataset,envelope.payload,countries);
     if(ready.day>envelope.published_at.slice(0,10))throw Error("source date");
+    if(dataset==="news"&&ready.revisions.snapshot>envelope.published_at)throw Error("snapshot after publication");
     return ready;
   }
   async function read(response,limit){
@@ -188,8 +240,9 @@
   async function fetchPackage(url,dataset,{fetcher=fetch,signal}={}){
     const response=await fetcher(url,{signal,cache:"no-store",credentials:"omit",redirect:"error",
       referrerPolicy:"no-referrer",headers:{Accept:"application/json"}});
+    if(dataset==="news"&&response.status===404)throw new PackageUnavailable("news package unavailable");
     if(!response.ok||!/^application\/(?:[\w.+-]+\+)?json(?:\s*;|$)/i.test(response.headers.get("content-type")||""))throw Error("response");
-    return JSON.parse(await read(response,limits[dataset]));
+    return JSON.parse(await read(response,dataset==="news"?snapshots.MAX_BYTES:limits[dataset]));
   }
   function isOlder(candidate,previous){
     if(!previous)return false;
@@ -197,7 +250,7 @@
       ([series,date])=>!candidate.revisions?.[series]||candidate.revisions[series]<date);
   }
   const prepareLegislatures=(data,countries)=>legislatures.validate(data,countries,{day,https});
-  const api=Object.freeze({limits,directory,prepare,prepareLegislatures,governmentRevisions,validate,fetchPackage,isOlder});
+  const api=Object.freeze({limits,directory,prepare,prepareLegislatures,governmentRevisions,validate,fetchPackage,isOlder,PackageUnavailable});
   if(typeof module==="object"&&module.exports)module.exports=api;
   else window.PoliticsLiveCatalog=api;
 })();

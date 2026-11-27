@@ -99,3 +99,7 @@ Zusätzlich zum optionalen Server-Endpunkt kann die App ihre aktivierten eingeba
 ## Lab 0.1.43
 
 Bei der Obergrenze von 1.500 Titeln reservieren Server und Android-Direktabruf je einen Platz für den neuesten frisch abgerufenen nationalen Titel jedes vertretenen Landes, soweit Plätze verfügbar sind. Regionale und internationale Titel können die übrigen Plätze belegen. Nationalität beschreibt das Quellengebiet. Der Server schreibt seine Ausgabedatei atomar und behält bei vollständigem Ausfall oder einem zu großen Ergebnis die vorherige Fassung. Die Daten zum Quellenzustand werden unabhängig davon aktualisiert.
+
+## Lab 0.1.44
+
+Ein verbundener HTTPS-Datenserver kann die Nachrichten und deren Quellenregister als `v1/news.json` aktualisieren. In der App öffnen Sie **Einstellungen → Live-Datenverbindung**, verbinden den Ordner und prüfen den Datenstand. Die bestätigte Ausgabe bleibt im Offline-Speicher, auch nach einem Neustart. Zusätzliche Quellen fließen in bestehende Länder- und Quellenfilter ein. Die Herkunftslinks führen zu Herausgebern und Nutzungsbedingungen. [Export und Datenvertrag](LIVE-CATALOGS.md)

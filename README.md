@@ -4,7 +4,7 @@ Mit PoliticsFeed kannst du politische Nachrichten bis zum ursprünglichen Heraus
 
 **[Android-APK herunterladen · Alpha 0.1.25](https://github.com/chekento/politicsfeed/releases/download/v0.1.25-alpha/PoliticsFeed-0.1.25-alpha-debug.apk)** · [Prüfsummen und Release-Dateien](https://github.com/chekento/politicsfeed/releases/tag/v0.1.25-alpha) · [Entwicklungszweig öffnen](https://github.com/chekento/politicsfeed/tree/prep/live-data-motion-20261125)
 
-Für den APK-Download brauchst du Zugriff auf dieses private Repository. Die zuletzt separat gebaute Testversion ist **Lab 0.1.43**. Nationale Nachrichtenquellen sind für 22 Länder aktiv. Unter **Karte → Hyperlokal** lassen sich deutschlandweit Gemeindegrenzen auswählen und über einen verbundenen Live-Datenserver aktualisieren. Die Bilder zeigen den Stand vom 25. November 2026.
+Für den APK-Download brauchst du Zugriff auf dieses private Repository. Die zuletzt separat gebaute Testversion ist **Lab 0.1.44**. Nationale Nachrichtenquellen sind für 22 Länder aktiv. Ein verbundener Datenserver kann neue Quellen und Nachrichten liefern. Unter **Karte → Hyperlokal** lassen sich deutschlandweit Gemeindegrenzen auswählen und aktualisieren. Die Bilder zeigen den Stand vom 25. November 2026.
 
 ## Ein Blick in die App
 

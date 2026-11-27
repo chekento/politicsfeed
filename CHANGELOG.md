@@ -1,3 +1,9 @@
+# Lab 0.1.44 · 27.11.2026
+
+- Web und Android übernehmen Nachrichten und deren Quellenregister über die vorhandene Live-Datenverbindung. Das optionale Paket bleibt nach erfolgreichem Abruf offline nutzbar.
+- Der Newsroom kombiniert mitgelieferte und verbundene Quellen. Das Datum des Abrufs entscheidet bei Überschneidungen. Bei einer Störung bleiben zuvor verfügbare Titel der betroffenen Quelle als älterer Stand sichtbar.
+- Der Export erzeugt das Nachrichtenpaket auf ausdrücklichen Aufruf. Die erste Exportliste enthält fünf dokumentierte institutionelle Feeds aus vier Ländern.
+
 # Lab 0.1.43 · 27.11.2026
 
 - Vier amtliche Feeds erweitern den Newsroom um Österreich, Indien und Japan. Die Länderabdeckung für nationale Feeds wächst von 19 auf 22.

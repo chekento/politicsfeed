@@ -5,7 +5,7 @@ const os=require("node:os");
 const path=require("node:path");
 const {mock}=require("node:test");
 const live=require("../live-catalog.js");
-const {publish,loadPayload}=require("../scripts/publish_live_catalogs.cjs");
+const {publish,loadPayload,newsPayload}=require("../scripts/publish_live_catalogs.cjs");
 const {codes}=require("../config/countries.json");
 const sourceDays=Object.keys(live.limits).map(name=>live.prepare(name,loadPayload(name),codes).day);
 const issued=sourceDays.sort().at(-1)+"T12:00:00.000Z";
@@ -15,6 +15,24 @@ try{
   publish(dir,issued);
   const file=dataset=>path.join(dir,"v1",dataset+".json");
   const read=dataset=>JSON.parse(fs.readFileSync(file(dataset)));
+  assert.ok(!fs.existsSync(file("news")),"Standard catalog export leaves news opt-in");
+  const newsAt=new Date(Date.parse(loadPayload("news").snapshot.checked_at)+60000).toISOString();
+  publish(dir,newsAt,["news"]);
+  const news=read("news");
+  assert.equal(live.validate(news,"news",codes).model.catalog.sources.length,5);
+  const selected=new Set(require("../config/live-news-publication.json").source_ids);
+  assert.deepEqual(new Set(news.payload.snapshot.sources.map(row=>row.id)),selected);
+  assert.equal(news.payload.snapshot.articles.length,require("../data/news.json").articles.filter(row=>selected.has(row.source_id)).length);
+  assert.throws(()=>newsPayload(require("../config/sources.json"), require("../data/news.json"),
+    {schema:1,source_ids:["not-a-source"]}),/unavailable for publication/);
+  assert.throws(()=>live.validate({...news,published_at:new Date(Date.parse(newsAt)-120000).toISOString()},"news",codes),
+    /snapshot after publication/);
+  const invalidNews=structuredClone(news);
+  invalidNews.payload.snapshot.articles[0].url="https://wrong.example/a";
+  assert.throws(()=>live.validate(invalidNews,"news",codes),/news attribution/);
+  const mark=structuredClone(news);
+  mark.payload.snapshot.articles[0].imported=true;
+  assert.equal(live.validate(mark,"news",codes).model.snapshot.articles[0].imported,undefined);
   const parties=read("parties"),elections=read("elections"),governments=read("governments");
   const regions=read("regions");
   const regionModel=live.validate(regions,"regions",codes);
@@ -87,5 +105,6 @@ try{
   assert.equal(replaced.schema,1);
   await assert.rejects(live.fetchPackage("x","elections",{fetcher:async()=>new Response("x".repeat(530000),{headers:{"Content-Type":"application/json"}})}),/size/);
   await assert.rejects(live.fetchPackage("x","elections",{fetcher:async()=>new Response("<p>Wrong</p>",{headers:{"Content-Type":"text/html"}})}),/response/);
+  await assert.rejects(live.fetchPackage("x","news",{fetcher:async()=>new Response("",{status:404})}),live.PackageUnavailable);
   console.log("Live catalog contracts, atomic package publishing, limits and rollback verified");
 })().catch(error=>{console.error(error);process.exitCode=1});

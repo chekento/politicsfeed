@@ -58,6 +58,42 @@
        stamp(candidate.checked_at)<=stamp(current.checked_at))return "unchanged";
     return "updated";
   }
+  function mergeEdition(local,live){
+    if(!live)return local;
+    const localSources=new Map(local.catalog.sources.map(source=>[source.id,source]));
+    const localStatuses=new Map(local.snapshot.sources.map(row=>[row.id,row]));
+    const managed=new Set(live.catalog.sources.filter(source=>{
+      const bundled=localSources.get(source.id);
+      if(bundled&&!bundled.enabled)return false;
+      return !localStatuses.has(source.id)||
+        (stamp(live.snapshot.checked_at)??0)>=(stamp(local.snapshot.checked_at)??0);
+    }).map(source=>source.id));
+    if(!managed.size)return local;
+    for(const source of live.catalog.sources)if(managed.has(source.id))localSources.set(source.id,source);
+    const replaceRows=(localRows,liveRows)=>[
+      ...localRows.filter(row=>!managed.has(row.id)),
+      ...liveRows.filter(row=>managed.has(row.id))
+    ];
+    const sources=replaceRows(local.snapshot.sources,live.snapshot.sources);
+    const errors=replaceRows(local.snapshot.errors,live.snapshot.errors);
+    const articles=live.snapshot.articles.filter(row=>managed.has(row.source_id));
+    const preferred=new Set(articles.map(row=>row.id));
+    const unsuccessful=new Set(live.snapshot.sources.filter(row=>row.state!=="ok").map(row=>row.id));
+    for(const row of local.snapshot.articles){
+      if(preferred.has(row.id))continue;
+      if(!managed.has(row.source_id))articles.push(row);
+      else if(unsuccessful.has(row.source_id))articles.push({...row,stale:true});
+    }
+    const newer=(a,b)=>(stamp(a)??0)>=(stamp(b)??0)?a:b;
+    const status=sources.some(row=>row.state==="ok")?(errors.length?"partial":"ok"):"stale";
+    const {checked_at,last_success_at}=live.snapshot;
+    return {
+      catalog:{...local.catalog,sources:[...localSources.values()]},
+      snapshot:{...local.snapshot,schema:3,status,sources,errors,articles,
+        checked_at:newer(checked_at,local.snapshot.checked_at),
+        last_success_at:newer(last_success_at,local.snapshot.last_success_at)}
+    };
+  }
   async function boundedText(response){
     const declared=Number(response.headers?.get("content-length"));
     if(Number.isFinite(declared)&&declared>MAX_BYTES)throw Error("Nachrichten-Snapshot zu groß");
@@ -97,7 +133,7 @@
       return {status:mode,snapshot:mode==="updated"?data:prior};
     }finally{clearTimeout(timeout)}
   }
-  const api=Object.freeze({MAX_BYTES,validate,compare,refresh});
+  const api=Object.freeze({MAX_BYTES,validate,compare,mergeEdition,refresh});
   if(typeof window!=="undefined")window.PoliticsSnapshotSync=api;
   if(typeof module!=="undefined"&&module.exports)module.exports=api;
 })();

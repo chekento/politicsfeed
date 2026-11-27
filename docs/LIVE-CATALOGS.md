@@ -1,12 +1,12 @@
-# Live-Daten für Wahlen, Parteien, Regierungsquellen und Regionen
+# Live-Daten für Nachrichten, Wahlen, Parteien, Regierungsquellen und Regionen
 
 Mit Lab 0.1.36 erhalten Web und Android ein viertes Datenpaket für das deutsche Gebietsverzeichnis und die Kreisgrenzen. Die drei bisherigen Datenpakete sind weiterhin separat abrufbar. In den Einstellungen unter **Live-Datenverbindung** lässt sich ein HTTPS-Ordner verbinden und der regelmäßige Abgleich aktivieren. Bei sichtbarer App prüft der automatische Abgleich frühestens nach 30 Minuten erneut. Ein manueller Abruf ist jederzeit möglich. Die App zeigt pro Paket die zuletzt übernommene Ausgabe und den letzten Abrufstatus. Beim Lesen wird die Seite erst nach Klick auf „Neue Daten anzeigen“ oder beim nächsten Ansichtswechsel neu gerendert.
 
-Der Server erhält die IP-Adresse und die Namen der angefragten Pakete. Suchbegriffe, Standort, Konten und Einstellungen werden nicht übertragen. Android ruft nur die vier definierten JSON-Dateien unter dem bestätigten Serverpfad ab. Ein ungültiges, zu großes oder älteres Paket kann die zuletzt geprüfte Ausgabe nicht überschreiben. Die App behält einen Offline-Stand pro Paket. „Verbindung trennen“ entfernt Adresse, Abgleich und den heruntergeladenen Bestand und kehrt zu den eingebauten Daten zurück.
+Der Server erhält die IP-Adresse und die Namen der angefragten Pakete. Suchbegriffe, Standort, Konten und Einstellungen werden nicht übertragen. Android ruft die fünf definierten JSON-Dateien unter dem bestätigten Serverpfad ab. Ein ungültiges, zu großes oder älteres Paket kann die zuletzt geprüfte Ausgabe nicht überschreiben. Die App behält einen Offline-Stand pro Paket. „Verbindung trennen“ entfernt Adresse, Abgleich und den heruntergeladenen Bestand und kehrt zu den lokalen Daten zurück.
 
 ## Daten auf einem vorhandenen HTTPS-Server bereitstellen
 
-Die vier Dateien sind statisches JSON. Sie benötigen keine Datenbank und keinen Cloud-Anbieter. Das vorhandene Datenreview erfolgt vor der Veröffentlichung. Die folgenden Quelldateien können unabhängig vom Android-Build gepflegt werden.
+Die Pakete sind statische JSON-Dateien. Sie benötigen keine Datenbank und keinen Cloud-Anbieter. Das vorhandene Datenreview erfolgt vor der Veröffentlichung. Die folgenden Quelldateien können unabhängig vom Android-Build gepflegt werden.
 
 | Paket | Versionierter Pfad unter dem Datenordner | Geprüfte Eingaben |
 | --- | --- | --- |
@@ -14,6 +14,7 @@ Die vier Dateien sind statisches JSON. Sie benötigen keine Datenbank und keinen
 | Parteien | `v1/parties.json` | `data/parties.json` und neu berechnete `data/party-coverage.json` |
 | Deutsche Regionen | `v1/regions.json` | `config/regions.json`, `data/geo/germany-districts.geojson` und die 16 Gemeindegeometrie-Dateien in `data/geo/germany-municipalities/` |
 | Regierungen | `v1/governments.json` | `data/governments.json`, `data/government-events.json` und der optionale IPU-Kammerkatalog `data/legislatures.json` |
+| Nachrichten | `v1/news.json` | Aktueller RSS-Snapshot, Quellenregister und separate Liste in `config/live-news-publication.json` |
 
 Für Änderungen im Parteienregister zuerst `python3 scripts/party_catalog.py validate` und `python3 scripts/party_catalog.py report` ausführen. Der zweite Befehl erzeugt die Übersicht passend zum Register. Zum Export den vorhandenen Ausgabebaum mit seinen bisherigen Ausgaben beibehalten und einen neuen UTC-Veröffentlichungszeitpunkt angeben.
 
@@ -22,6 +23,13 @@ node scripts/publish_live_catalogs.cjs /srv/www/live-data "$(date -u +%Y-%m-%dT%
 ```
 
 Für eine einzelne Ausgabe am Ende `elections`, `parties`, `governments` oder `regions` ergänzen. Das Skript prüft zuerst die angeforderten Pakete und ersetzt jede Datei atomar. Identische Daten behalten ihr Datum. Der Export verweigert eine ältere Veröffentlichung eines veränderten Pakets. Ein neu eingetragenes Datum und eine spätere Publikationszeit sind getrennte Dinge. Für eine Korrektur eine neuere, redaktionell geprüfte Ausgabe veröffentlichen.
+
+Der Export des Nachrichtenpakets erfolgt separat. Die Ausgabeliste enthält die vier zuletzt aufgenommenen amtlichen Feeds und die Reserve Bank of Australia. Die Datei übernimmt nur Titelmetadaten dieser Quellen zusammen mit Herkunft und Nutzungsbedingungen. Neue Quellen werden erst nach redaktioneller Prüfung in die Ausgabeliste aufgenommen.
+
+```sh
+python3 scripts/refresh.py &&
+  node scripts/publish_live_catalogs.cjs /srv/www/live-data "$(date -u +%Y-%m-%dT%H:%M:%S.000Z)" news
+```
 
 Den Ordner `https://…/live-data/v1/` in der App verbinden. Dateien ohne Weiterleitungen und mit `Content-Type: application/json` ausliefern. Für die Web-App auf einer anderen Domain den entsprechenden Origin per CORS freigeben. Das Paket enthält ausschließlich freigegebene Daten und keine App-Dateien, Zugangsdaten oder Einstellungen. Backups des veröffentlichten Ordners erhalten die letzte gültige Ausgabe und deren Zeitstempel.
 
@@ -44,6 +52,8 @@ Version 0.1.36 enthält die Abruflogik, den Exporter und Offline-Daten. Ein Prod
 Im Entwicklungsstand nach 0.1.38 heißen die beiden Ergänzungen des Wahlpakets `europeSeries` und `campaign`. Liefert ein bisheriger Server einen neueren Kalender ohne diese Felder, bleiben die zuletzt gültigen Ergänzungen im lokalen Bestand. Nach einem Neustart wird auch diese Kombination wiederhergestellt. Explizit mitgelieferte ungültige Ergänzungen führen zur Ablehnung der Ausgabe.
 
 Das Regierungsdatenpaket unterstützt das optionale Feld `legislatures`. Jede Kammer hat eine IPU-Kennung, Quellenlinks und einen Datenstand. Ein Server ohne Kammerkatalog kann das Register und die Chronik aktualisieren. Die App behält die zuletzt geprüften Kammerprofile auch beim Offline-Neustart.
+
+Ab Lab 0.1.44 ergänzen die verbundenen Nachrichten den Newsroom. Die App prüft Herausgeber, Quelle, erlaubte Link-Domain und Abrufstand. Bei gemeinsam vorhandenen Quellen entscheidet der jüngere Abrufstand. Tritt ein Abruffehler auf, bleiben bereits vorhandene ältere Titel gekennzeichnet verfügbar. Die bisherige direkte Android-Aktualisierung und der Web-Abgleich am eigenen Host bleiben verfügbar. Ein Server ohne Nachrichtenpaket meldet für diese Datei HTTP 404 und kann die übrigen Pakete weiter bereitstellen. [Nachrichtenabgleich](SNAPSHOT-SYNC.md)
 
 ## Amtliche Termine gezielt nachpflegen
 

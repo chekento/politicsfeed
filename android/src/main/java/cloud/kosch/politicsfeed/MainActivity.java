@@ -121,6 +121,7 @@ public final class MainActivity extends Activity {
                         if(!foreground||endpoint.isEmpty()||!LiveCatalogFetch.supports(file)||uri.getQuery()!=null)
                             return jsonResponse(403,new byte[0]);
                         try{return jsonResponse(200,LiveCatalogFetch.download(endpoint,file));}
+                        catch(LiveCatalogFetch.MissingPackage ignored){return jsonResponse(404,new byte[0]);}
                         catch(Exception ignored){return jsonResponse(502,new byte[0]);}
                     }
                 }
@@ -317,7 +318,7 @@ public final class MainActivity extends Activity {
     }
 
     private static WebResourceResponse jsonResponse(int status,byte[] bytes){
-        String reason=status==200?"OK":status==403?"Forbidden":"Bad Gateway";
+        String reason=status==200?"OK":status==403?"Forbidden":status==404?"Not Found":"Bad Gateway";
         return new WebResourceResponse("application/json","UTF-8",status,reason,
             java.util.Map.of("Cache-Control","no-store","X-Content-Type-Options","nosniff"),new ByteArrayInputStream(bytes));
     }

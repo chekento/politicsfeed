@@ -32,6 +32,22 @@ fails({...good,articles:[{...article,id:"id-2",title:""}]},"Empty article");
 fails({...good,articles:[article,article]},"Duplicate ID");
 fails({...good,checked_at:"not-a-date"},"Invalid date");
 
+const local={catalog:{sources:[{id:"src-1",enabled:true},{id:"src-2",enabled:true},{id:"local-disabled",enabled:false}]},
+  snapshot:good};
+const newer="2026-11-15T02:00:00.000Z";
+const incoming={catalog:{sources:[{id:"src-1",enabled:true},{id:"new-live",enabled:true},{id:"local-disabled",enabled:true}]},
+  snapshot:{...good,checked_at:newer,last_success_at:newer,sources:[
+    {id:"src-1",state:"failed"},{id:"new-live",state:"ok"},{id:"local-disabled",state:"ok"}],
+    errors:[{id:"src-1",error:"failed"}],articles:[
+      {...article,id:"new-live-title",source_id:"new-live"},{...article,id:"disabled",source_id:"local-disabled"}]}};
+const merged=S.mergeEdition(local,incoming);
+assert.deepEqual(merged.snapshot.articles.map(row=>[row.id,row.stale]),[["new-live-title",false],["id-1",true]]);
+assert.equal(merged.catalog.sources.find(row=>row.id==="local-disabled").enabled,false);
+assert.deepEqual(merged.snapshot.sources.map(row=>row.id),["src-2","src-1","new-live"]);
+assert.equal(S.mergeEdition(local,null),local);
+const older=S.mergeEdition(local,{...incoming,snapshot:{...incoming.snapshot,checked_at:old.checked_at}});
+assert.equal(older.snapshot.articles.find(row=>row.id==="id-1").stale,false);
+
 function response(json,headers={},ok=true){
   return {ok,headers:{get:key=>headers[key.toLowerCase()]??null},
     text:async()=>typeof json==="string"?json:JSON.stringify(json)};

@@ -16,6 +16,7 @@ function flag(code){return /^[A-Z]{2}$/.test(code)?String.fromCodePoint(...[...c
 function countryName(code){try{const locale=uiLocale();if(!COUNTRY_NAMES.has(locale))COUNTRY_NAMES.set(locale,new Intl.DisplayNames([locale],{type:"region"}));return COUNTRY_NAMES.get(locale).of(code)||code}catch{return code}}
 let news={schema:1,status:"not_yet_fetched",articles:[],sources:[],errors:[],last_success_at:null,checked_at:null};
 let catalog={sources:[]};
+let localNewsEdition={catalog,snapshot:news},liveNewsEdition=null;
 let partyRegistry={parties:[]};
 let partyHistoryDirectory=null;
 let mediaSearch={terms:[],time_scopes:[]};
@@ -1118,6 +1119,7 @@ function newsroom(){
   announcement.setAttribute("role","status");announcement.setAttribute("aria-live","polite");
   function updateMore(n){count.textContent=n+" von "+items.length+" passenden RSS-Titeln angezeigt · Darstellungsdichte: "+state.newsDensity+".";moreButton.textContent="Weitere "+Math.min(pageSize,items.length-n)+" Meldungen anzeigen";moreButton.hidden=n>=items.length;}
   if(items.length){updateMore(displayed);more.append(count,moreButton,announcement);view.append(more);}
+  view.append(liveCatalogBar("news"));
   view.append(headline("Recherche & Quellennachweis","ohne kostenpflichtige Nachrichten-API"));
   view.append(createResearch((state.country==="ALL"?"Politik aktuell":countryName(state.country)+" Politik aktuell")+(state.search?" "+state.search:"")));
 }
@@ -2045,9 +2047,15 @@ function paintPendingRss(){
  notice.setAttribute("aria-label",L("pendingRssTitle"));notice.setAttribute("role","status");
  notice.append(E("strong","",L("pendingRssTitle")),info(L("pendingRssHelp")),B(L("showNewRss"),applyPendingRss,"btn primary"),B(L("later"),()=>{notice.hidden=true},"btn outline"));
 }
+function useNewsEditions(){
+ const current=window.PoliticsSnapshotSync.mergeEdition(localNewsEdition,liveNewsEdition);
+ catalog=current.catalog;news=current.snapshot;
+ if(state.newsFeed!=="ALL"&&!catalog.sources.some(source=>source.enabled&&source.id===state.newsFeed))state.newsFeed="ALL";
+}
 function applyPendingRss(){
  if(!pendingNewsSnapshot)return;
- news=pendingNewsSnapshot;pendingNewsSnapshot=null;rssRefreshMessage="Neuer geprüfter Daten-Snapshot übernommen.";
+ localNewsEdition.snapshot=pendingNewsSnapshot;pendingNewsSnapshot=null;useNewsEditions();
+ rssRefreshMessage="Neuer geprüfter Daten-Snapshot übernommen.";
  render();showRssStatus();window.scrollTo(0,0);focusViewHeading();
 }
 
@@ -2073,13 +2081,14 @@ async function refreshNewsSnapshot({automatic=false,nativeStored=false}={}) {
   }
   rssRefreshBusy=true;rssLastAttempt=Date.now();showRssStatus();
   try{
-    const result=await window.PoliticsSnapshotSync.refresh({fetcher:fetch,prior:pendingNewsSnapshot||news});
+    const result=await window.PoliticsSnapshotSync.refresh({fetcher:fetch,prior:pendingNewsSnapshot||localNewsEdition.snapshot});
     if(result.status==="updated"){
       const editing=document.activeElement?.matches("input,select,textarea,[contenteditable]");
       if(automatic&&((state.view==="news"&&window.scrollY>=250)||editing)){
         pendingNewsSnapshot=result.snapshot;rssRefreshMessage=L("pendingRssTitle");paintPendingRss();
       }else{
-        news=result.snapshot;pendingNewsSnapshot=null;rssRefreshMessage="Neuer geprüfter Daten-Snapshot übernommen.";
+        localNewsEdition.snapshot=result.snapshot;pendingNewsSnapshot=null;useNewsEditions();
+        rssRefreshMessage="Neuer geprüfter Daten-Snapshot übernommen.";
         render();
       }
       showRssStatus();
@@ -2121,8 +2130,13 @@ function newsSyncSettings(){
   return section;
 }
 
-const catalogLabels={elections:"Wahlkalender und Parlamentswahlen",parties:"Parteienregister",governments:"Regierungsquellen und Chronik",regions:"Deutschland · Gebietsverzeichnis und Grenzen"};
+const catalogLabels={elections:"Wahlkalender und Parlamentswahlen",parties:"Parteienregister",governments:"Regierungsquellen und Chronik",regions:"Deutschland · Gebietsverzeichnis und Grenzen",news:"Nachrichten und Quellenregister"};
 function applyLiveCatalog(dataset,model){
+  if(dataset==="news"){
+    liveNewsEdition=model;
+    useNewsEditions();
+    showRssStatus();
+  }
   if(dataset==="elections"){
     electionCalendar=model||{checkedOn:null,events:[]};
     if(state.calendarFilters&&!electionCalendar.events.some(row=>row.country===state.calendarFilters.country))state.calendarFilters.country="ALL";
@@ -2155,7 +2169,8 @@ function paintLiveCatalog(){
     updated:"Aktualisiert",
     session:"Aktualisiert für diese Sitzung. Lokales Speichern war nicht verfügbar.",
     same:"Bereits auf diesem oder einem neueren Stand",
-    failed:"Abruf fehlgeschlagen. Der bisherige Stand bleibt verfügbar."
+    failed:"Abruf fehlgeschlagen. Der bisherige Stand bleibt verfügbar.",
+    unavailable:"Dieser Server bietet kein Nachrichtenpaket an."
   };
   for(const line of view.querySelectorAll("[data-live-catalog-status]")){
     const {record,result,checking}=liveCatalog.status(line.dataset.liveCatalogStatus);
@@ -2170,7 +2185,7 @@ function paintLiveCatalog(){
 }
 function liveCatalogControls(){
   const panel=E("section","panel live-catalog-settings");
-  panel.append(headline("Live-Datenverbindung"),info("Wahltermine, Parteien, Regierungsquellen und deutsche Verwaltungsgebiete werden unabhängig von der App-Version aktualisiert. Verbinden Sie den HTTPS-Ordner Ihres Datenservers. Beim Abruf sieht der Anbieter Ihre IP-Adresse. Die geprüften Daten bleiben für Offline-Nutzung auf diesem Gerät."));
+  panel.append(headline("Live-Datenverbindung"),info("Nachrichten, Wahltermine, Parteien, Regierungsquellen und deutsche Verwaltungsgebiete werden unabhängig von der App-Version aktualisiert. Verbinden Sie den HTTPS-Ordner Ihres Datenservers. Beim Abruf sieht der Anbieter Ihre IP-Adresse. Die geprüften Daten bleiben für Offline-Nutzung auf diesem Gerät."));
   const native=location.hostname==="appassets.androidplatform.net",form=E("form","toolbar");
   const endpoint=E("input","field");endpoint.type="url";endpoint.required=true;endpoint.maxLength=460;
   endpoint.setAttribute("aria-label","HTTPS-Ordner für Live-Daten");
@@ -2344,8 +2359,8 @@ async function loadBundledNews(){
     if(!Array.isArray(nextCatalog.sources)||!window.PoliticsSnapshotSync)throw Error("Ungültiger Quellkatalog");
     // Same schema-3 contract for Web boot and future in-place updates.
     window.PoliticsSnapshotSync.validate(nextNews,{allowStale:true});
-    catalog=nextCatalog;news=nextNews;
-    if(state.newsFeed!=="ALL"&&!catalog.sources.some(s=>s.enabled&&s.id===state.newsFeed))state.newsFeed="ALL";
+    localNewsEdition={catalog:nextCatalog,snapshot:nextNews};
+    useNewsEditions();
     showRssStatus();
   }catch(err){
     console.warn("PoliticsFeed data load:",err);
