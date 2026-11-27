@@ -33,20 +33,50 @@
   slider.addEventListener("input",refresh);
   document.getElementById("pf-feedback-show-results").addEventListener("click",()=>resultsTitle.focus());
   let endpoint=null,busy=false,resultsBusy=false,resultsQueued=false;
-  async function config(){
+  const android=location.origin==="https://appassets.androidplatform.net";
+  const apiPath="/api/feedback";
+  async function readConfig(path){
     try{
-      const r=await fetch("config/feedback.json",{cache:"no-store",credentials:"omit",redirect:"error"});
-      if(!r.ok)return;
-      const c=await r.json();
-      if(c.enabled===true&&c.endpoint==="/api/feedback"&&location.protocol==="https:"&&location.hostname!=="appassets.androidplatform.net"){endpoint=c.endpoint;submit.disabled=false;document.getElementById("pf-feedback-refresh").disabled=false;status.textContent="Bereit zum freiwilligen Absenden.";loadResults();}
-      if(c.enabled===true&&typeof c.hosted_url==="string"){
-        const u=new URL(c.hosted_url);
-        if(u.protocol==="https:"&&!u.username&&!u.password&&!u.search&&!u.hash){const link=document.getElementById("pf-feedback-hosted");link.href=u.href;link.hidden=false;}
+      const response=await fetch(path,{cache:"no-store",credentials:"omit",redirect:"error"});
+      if(response.ok)return await response.json();
+    }catch{}
+    return null;
+  }
+  async function config(){
+    if(android){
+      const nativeConfig=await readConfig("feedback-endpoint.json");
+      const origin=nativeConfig?.origin;
+      try{
+        if(typeof origin==="string"&&origin){
+          const url=new URL(origin);
+          if(url.protocol==="https:"&&url.origin===origin&&origin!==location.origin){
+            connectFeedback(origin+apiPath);
+            return;
+          }
+        }
+      }catch{}
+    }
+    const webConfig=await readConfig("config/feedback.json");
+    if(webConfig?.enabled!==true)return;
+    if(!android&&webConfig.endpoint===apiPath&&location.protocol==="https:")connectFeedback(apiPath);
+    try{
+      if(typeof webConfig.hosted_url!=="string")return;
+      const url=new URL(webConfig.hosted_url);
+      if(url.protocol==="https:"&&!url.username&&!url.password&&!url.search&&!url.hash){
+        const link=document.getElementById("pf-feedback-hosted");
+        link.href=url.href;
+        link.hidden=false;
       }
     }catch{}
   }
 
   const resultsStatus=document.getElementById("pf-feedback-results-status"),resultsContent=document.getElementById("pf-feedback-results-content"),refreshResults=document.getElementById("pf-feedback-refresh");
+  function connectFeedback(url){
+    endpoint=url;
+    submit.disabled=busy;
+    if(!busy)status.textContent="Bereit zum freiwilligen Absenden.";
+    loadResults();
+  }
   const labels=Object.fromEntries([...form.querySelectorAll("input[name=liked]")].map(el=>[el.value,el.closest("label").textContent.trim()]));
   function node(tag,cls,text){const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n;}
   function num(n,minimumFractionDigits=0){

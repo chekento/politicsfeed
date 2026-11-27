@@ -15,9 +15,10 @@ sys.path.insert(0, str(ROOT))
 from services import feedback_gateway as gateway
 
 ORIGIN = "https://feedback.test"
+ANDROID_HOST = urlsplit(gateway.ANDROID_ORIGIN).netloc
 
 
-def check_feedback(browser, width, enabled):
+def check_feedback(browser, width, enabled, android=False):
     page = browser.new_page(viewport={"width": width, "height": 850}, service_workers="block")
     issues = []
     requests = []
@@ -38,13 +39,19 @@ def check_feedback(browser, width, enabled):
     def respond(route):
         request = route.request
         url = urlsplit(request.url)
-        if url.netloc != "feedback.test":
+        if url.netloc not in ("feedback.test", ANDROID_HOST):
             return route.abort()
-        if url.path == "/config/feedback.json" and enabled:
+        local_path = url.path.removeprefix("/assets/politicsfeed/") if url.netloc == ANDROID_HOST else url.path.lstrip("/")
+        if url.netloc == ANDROID_HOST and local_path == "user-feed-revoke-all":
+            return route.fulfill(status=204)
+        if url.netloc == ANDROID_HOST and local_path == "feedback-endpoint.json":
+            return route.fulfill(json={"origin": ORIGIN if enabled else ""})
+        if local_path == "config/feedback.json" and not android and enabled:
             return route.fulfill(json={"enabled": True, "endpoint": "/api/feedback"})
-        if url.path.startswith("/api/"):
+        if url.netloc == "feedback.test" and url.path.startswith("/api/"):
             requests.append((request.method, url.path))
             headers = request.all_headers()
+            assert not ({"cookie", "authorization", "referer"} & headers.keys())
             body = request.post_data_buffer or b""
             environ = {}
             setup_testing_defaults(environ)
@@ -54,6 +61,8 @@ def check_feedback(browser, width, enabled):
                 CONTENT_TYPE=headers.get("content-type", ""),
                 CONTENT_LENGTH=str(len(body)),
                 HTTP_ORIGIN=headers.get("origin", ""),
+                HTTP_ACCESS_CONTROL_REQUEST_METHOD=headers.get("access-control-request-method", ""),
+                HTTP_ACCESS_CONTROL_REQUEST_HEADERS=headers.get("access-control-request-headers", ""),
                 **{"wsgi.input": io.BytesIO(body), "wsgi.url_scheme": "https"},
             )
             response = {}
@@ -62,7 +71,7 @@ def check_feedback(browser, width, enabled):
                 response.update(status=int(status.split()[0]), headers=dict(headers))
 
             return route.fulfill(body=b"".join(gateway.application(environ, start_response)), **response)
-        file = (ROOT / ("index.html" if url.path in ("/", "/feedback") else url.path.lstrip("/"))).resolve()
+        file = (ROOT / ("index.html" if local_path in ("", "feedback") else local_path)).resolve()
         if file.is_relative_to(ROOT) and file.is_file():
             return route.fulfill(path=file)
         return route.fulfill(status=404)
@@ -72,6 +81,7 @@ def check_feedback(browser, width, enabled):
     config = {
         "PF_FEEDBACK_ENABLED": "1", "PF_FEEDBACK_ORIGIN": ORIGIN,
         "PF_FEEDBACK_GITHUB_TOKEN": "test-token", "PF_FEEDBACK_COLLECTOR_LOGIN": "test-collector",
+        "PF_FEEDBACK_ANDROID": "1" if android else "0",
     }
     try:
         with (
@@ -80,9 +90,14 @@ def check_feedback(browser, width, enabled):
             patch.object(gateway, "github_request", side_effect=lambda *_: list(issues)),
             patch.object(gateway, "take_slot", return_value=True),
         ):
-            page.goto(ORIGIN + ("/feedback" if enabled and width > 360 else "/"))
+            direct = not android and enabled and width > 360
+            if android:
+                page.goto(gateway.ANDROID_ORIGIN + "/assets/politicsfeed/index.html")
+            else:
+                page.goto(ORIGIN + ("/feedback" if direct else "/"))
             dialog = page.get_by_role("dialog")
-            if not enabled or width == 360:
+            if not direct:
+                assert not requests
                 page.get_by_text("Impressum & Feedback", exact=True).click()
                 page.get_by_role("button", name="App bewerten – freiwillige Umfrage").click()
             expect(dialog).to_be_visible()
@@ -131,6 +146,8 @@ def check_feedback(browser, width, enabled):
             dialog.get_by_text("Alle 50 Bewertungsstufen anzeigen").click()
             expect(dialog.get_by_role("progressbar", name="4,9 Punkte", exact=True)).to_have_attribute("value", "1")
             assert len(issues) == 1
+            if android:
+                assert page.url.startswith(gateway.ANDROID_ORIGIN + "/")
             assert "Synthetischer Testfreitext" not in dialog.inner_text()
             assert not errors, errors
     finally:
@@ -144,4 +161,7 @@ if __name__ == "__main__":
         for width, enabled in [(360, False), (360, True), (1440, True)]:
             check_feedback(browser, width, enabled)
             print(f"Feedback: {width}px, Online-Sammlung {'an' if enabled else 'aus'} – OK")
+        for enabled in (False, True):
+            check_feedback(browser, 390, enabled, android=True)
+            print(f"Feedback: Android-Ursprung, Online-Sammlung {'an' if enabled else 'aus'} – OK")
         browser.close()

@@ -106,18 +106,22 @@ public final class MainActivity extends Activity {
                 Uri uri=request.getUrl();
                 if(isPackagedAppUrl(uri)&&!request.isForMainFrame()&&"GET".equals(request.getMethod())){
                     String path=uri.getPath();
+                    if ((ASSET_ROOT + "feedback-endpoint.json").equals(path)) {
+                        JSONObject config = new JSONObject(java.util.Map.of("origin", BuildConfig.FEEDBACK_ORIGIN));
+                        return jsonResponse(200, config.toString().getBytes(StandardCharsets.UTF_8));
+                    }
                     if((ASSET_ROOT+"live-catalog-endpoint.json").equals(path)){
                         JSONObject config=new JSONObject();
                         try{config.put("endpoint",syncPreferences().getString(CATALOG_ENDPOINT,""));}catch(Exception ignored){}
-                        return catalogResponse(200,config.toString().getBytes(StandardCharsets.UTF_8));
+                        return jsonResponse(200,config.toString().getBytes(StandardCharsets.UTF_8));
                     }
                     if(path!=null&&path.startsWith(ASSET_ROOT+"live-catalog-data/")){
                         String file=path.substring((ASSET_ROOT+"live-catalog-data/").length());
                         String endpoint=syncPreferences().getString(CATALOG_ENDPOINT,"");
                         if(!foreground||endpoint.isEmpty()||!LiveCatalogFetch.supports(file)||uri.getQuery()!=null)
-                            return catalogResponse(403,new byte[0]);
-                        try{return catalogResponse(200,LiveCatalogFetch.download(endpoint,file));}
-                        catch(Exception ignored){return catalogResponse(502,new byte[0]);}
+                            return jsonResponse(403,new byte[0]);
+                        try{return jsonResponse(200,LiveCatalogFetch.download(endpoint,file));}
+                        catch(Exception ignored){return jsonResponse(502,new byte[0]);}
                     }
                 }
                 if(isPackagedAppUrl(uri)&&uri.getPath()!=null&&uri.getPath().startsWith(ASSET_ROOT+"user-feed-result/")){
@@ -132,6 +136,8 @@ public final class MainActivity extends Activity {
                     } catch (IOException ignored) { /* Use embedded snapshot. */ }
                 }
                 if (isPackagedAppUrl(uri)) return loader.shouldInterceptRequest(uri);
+                if (foreground && !request.isForMainFrame()
+                    && FeedbackEndpoint.allows(BuildConfig.FEEDBACK_ORIGIN, uri.toString(), request.getMethod())) return null;
                 // OSM images are requested only by the explicit, session-only map toggle.
                 // WebView retains its normal HTTP cache and provider cache headers.
                 if (!request.isForMainFrame() && "GET".equals(request.getMethod())
@@ -310,7 +316,7 @@ public final class MainActivity extends Activity {
         catch(ActivityNotFoundException e){Toast.makeText(this,"Kein Dateiauswahldienst verfügbar",Toast.LENGTH_LONG).show();}
     }
 
-    private static WebResourceResponse catalogResponse(int status,byte[] bytes){
+    private static WebResourceResponse jsonResponse(int status,byte[] bytes){
         String reason=status==200?"OK":status==403?"Forbidden":"Bad Gateway";
         return new WebResourceResponse("application/json","UTF-8",status,reason,
             java.util.Map.of("Cache-Control","no-store","X-Content-Type-Options","nosniff"),new ByteArrayInputStream(bytes));

@@ -21,6 +21,7 @@ RESULT_REFRESH_LOCK = threading.Lock()
 RESULT_CACHE = None
 RESULT_GENERATION = 0
 RESULT_TTL = 30
+ANDROID_ORIGIN = "https://appassets.androidplatform.net"
 
 def validate(data):
     if not isinstance(data, dict) or set(data) != {"schema","rating_tenths","liked","feedback"}:
@@ -130,25 +131,40 @@ def invalidate_results():
         RESULT_GENERATION += 1
 
 def application(environ,start_response):
+    request_origin = environ.get("HTTP_ORIGIN")
+    android = os.environ.get("PF_FEEDBACK_ANDROID") == "1" and request_origin == ANDROID_ORIGIN
+    headers = [("Cache-Control", "no-store"), ("Vary", "Origin"), ("X-Content-Type-Options", "nosniff")]
+    if android:
+        headers.append(("Access-Control-Allow-Origin", ANDROID_ORIGIN))
+
     def reply(status,accepted=False,results=None):
         payload={"accepted":accepted} if results is None else results
         body=json.dumps(payload).encode()
-        start_response(status,[("Content-Type","application/json"),("Cache-Control","no-store"),("X-Content-Type-Options","nosniff"),("Content-Length",str(len(body)))])
+        start_response(status, headers + [("Content-Type","application/json"),("Content-Length",str(len(body)))])
         return [body]
     path=environ.get("PATH_INFO")
     method=environ.get("REQUEST_METHOD")
-    if (path,method) not in (("/api/feedback","POST"),("/api/feedback/results","GET")):
+    if (path,method) not in (("/api/feedback","POST"),("/api/feedback","OPTIONS"),("/api/feedback/results","GET")):
         return reply("404 Not Found")
     origin=os.environ.get("PF_FEEDBACK_ORIGIN","")
     token=os.environ.get("PF_FEEDBACK_GITHUB_TOKEN","")
     if os.environ.get("PF_FEEDBACK_ENABLED")!="1" or not token or not origin.startswith("https://"):
         return reply("503 Service Unavailable")
+    if method == "OPTIONS":
+        requested_headers = environ.get("HTTP_ACCESS_CONTROL_REQUEST_HEADERS", "").strip().lower()
+        if not android or environ.get("HTTP_ACCESS_CONTROL_REQUEST_METHOD") != "POST" or requested_headers != "content-type":
+            return reply("403 Forbidden")
+        start_response("204 No Content", headers + [
+            ("Access-Control-Allow-Methods", "POST"),
+            ("Access-Control-Allow-Headers", "Content-Type"),
+        ])
+        return [b""]
     if method=="GET":
         try:
             return reply("200 OK",results=public_results(token,os.environ.get("PF_FEEDBACK_COLLECTOR_LOGIN","").strip()))
         except Exception:
             return reply("503 Service Unavailable")
-    if environ.get("HTTP_ORIGIN")!=origin or environ.get("CONTENT_TYPE","").split(";")[0].strip()!="application/json":
+    if (request_origin != origin and not android) or environ.get("CONTENT_TYPE","").split(";")[0].strip()!="application/json":
         return reply("403 Forbidden")
     try:
         size=int(environ.get("CONTENT_LENGTH",""))

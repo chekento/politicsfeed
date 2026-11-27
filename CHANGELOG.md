@@ -1,4 +1,8 @@
-# In Entwicklung nach Lab 0.1.38
+# In Entwicklung nach Lab 0.1.39
+
+- Android kann die Umfrage im Impressum direkt absenden und die Gesamtauswertung im selben Dialog laden. Die Online-Funktion setzt einen konfigurierten und freigegebenen Feedback-Dienst voraus.
+
+# Lab 0.1.39 · 27.11.2026
 
 - In der Umfrage im Impressum lässt sich die Bewertung mit Plus und Minus in Zehntelpunkten einstellen. Das Gesamtergebnis ist direkt erreichbar. Eine laufende Ergebnisabfrage verzögert die Bestätigung der gespeicherten Stimme nicht.
 

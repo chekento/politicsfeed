@@ -32,11 +32,15 @@ class FeedbackTest(unittest.TestCase):
         self.assertEqual(report["liked"]["atlas"],2)
         self.assertEqual(aggregate([],"bot")["average"],None)
     def call(self,data,origin="https://example.org"):
+        status, _, body = self.request("POST", "/api/feedback", origin, data)
+        return status, json.loads(body)
+    def request(self, method, path, origin, data=None, **headers):
         raw=json.dumps(data).encode()
         out=[]
-        environ={"PATH_INFO":"/api/feedback","REQUEST_METHOD":"POST","HTTP_ORIGIN":origin,"CONTENT_TYPE":"application/json","CONTENT_LENGTH":str(len(raw)),"wsgi.input":io.BytesIO(raw)}
-        result=g.application(environ,lambda status,headers:out.append(status))
-        return out[0],json.loads(b"".join(result))
+        environ={"PATH_INFO":path,"REQUEST_METHOD":method,"HTTP_ORIGIN":origin,"CONTENT_TYPE":"application/json","CONTENT_LENGTH":str(len(raw)),"wsgi.input":io.BytesIO(raw),**headers}
+        body=b"".join(g.application(environ,lambda status,fields:out.append((status,dict(fields)))))
+        status, fields = out[0]
+        return status, fields, body
     def test_gate_and_no_network(self):
         with patch.dict(os.environ,{"PF_FEEDBACK_ENABLED":"0"},clear=True),patch.object(g,"collect") as send:
             self.assertEqual(self.call(self.data)[0],"503 Service Unavailable")
@@ -49,6 +53,46 @@ class FeedbackTest(unittest.TestCase):
             send.assert_called_once()
             send.side_effect=RuntimeError("failure")
             self.assertEqual(self.call(self.data),("502 Bad Gateway",{"accepted":False}))
+
+    def test_android_requires_opt_in_and_only_grants_the_expected_cors_request(self):
+        config = {
+            "PF_FEEDBACK_ENABLED": "1", "PF_FEEDBACK_ORIGIN": "https://example.org",
+            "PF_FEEDBACK_GITHUB_TOKEN": "dummy",
+        }
+        preflight = {
+            "HTTP_ACCESS_CONTROL_REQUEST_METHOD": "POST",
+            "HTTP_ACCESS_CONTROL_REQUEST_HEADERS": "content-type",
+        }
+        path = "/api/feedback"
+        origin = g.ANDROID_ORIGIN
+        allow = "Access-Control-Allow-Origin"
+        with (
+            patch.dict(os.environ, config, clear=True),
+            patch.object(g, "collect") as send,
+            patch.object(g, "take_slot", return_value=True),
+            patch.object(g, "public_results", return_value={"count": 0}),
+        ):
+            status, headers, _ = self.request("OPTIONS", path, origin, **preflight)
+            self.assertEqual(status, "403 Forbidden")
+            self.assertNotIn(allow, headers)
+            self.assertEqual(self.call(self.data, origin)[0], "403 Forbidden")
+            os.environ["PF_FEEDBACK_ANDROID"] = "1"
+            status, headers, body = self.request("OPTIONS", path, origin, **preflight)
+            self.assertEqual((status, body), ("204 No Content", b""))
+            self.assertEqual(headers[allow], origin)
+            self.assertEqual(headers["Access-Control-Allow-Headers"], "Content-Type")
+            self.assertNotIn("Access-Control-Allow-Credentials", headers)
+            extra = {**preflight, "HTTP_ACCESS_CONTROL_REQUEST_HEADERS": "content-type, authorization"}
+            self.assertEqual(self.request("OPTIONS", path, origin, **extra)[0], "403 Forbidden")
+            status, headers, _ = self.request("OPTIONS", path, "https://other.org", **preflight)
+            self.assertEqual(status, "403 Forbidden")
+            self.assertNotIn(allow, headers)
+            send.assert_not_called()
+            status, headers, body = self.request("POST", path, origin, self.data)
+            self.assertEqual((status, headers[allow], json.loads(body)), ("201 Created", origin, {"accepted": True}))
+            send.assert_called_once()
+            self.assertEqual(self.request("GET", path + "/results", origin)[1][allow], origin)
+            self.assertNotIn(allow, self.request("GET", path + "/results", "https://other.org")[1])
 
     def test_public_results(self):
         issue={"title":g.TITLE,"number":1,"user":{"login":"collector"},"body":g.issue_body(self.data)}

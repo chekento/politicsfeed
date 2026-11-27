@@ -35,6 +35,16 @@ android {
             throw new GradleException('politicsfeedSnapshotUrl must be a credential-free HTTPS URL')
         }
         buildConfigField 'String', 'SNAPSHOT_URL', '"' + snapshotUrl + '"'
+        def feedbackOrigin = providers.gradleProperty('politicsfeedFeedbackOrigin').getOrElse('')
+        if (feedbackOrigin) {
+            def uri = new URI(feedbackOrigin)
+            if (uri.scheme != 'https' || !uri.host || uri.rawAuthority != uri.host ||
+                uri.rawPath || uri.rawQuery != null || uri.rawFragment != null) {
+                throw new GradleException('politicsfeedFeedbackOrigin must be a bare HTTPS origin')
+            }
+            feedbackOrigin = feedbackOrigin.toLowerCase(Locale.ROOT)
+        }
+        buildConfigField 'String', 'FEEDBACK_ORIGIN', '"' + feedbackOrigin + '"'
     }
 
     signingConfigs {
