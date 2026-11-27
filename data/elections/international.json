@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "retrievedOn": "2026-11-18",
+  "retrievedOn": "2026-11-27",
   "elections": [
     {
       "country": "CA",
@@ -840,7 +840,8 @@
             }
           ]
         }
-      ]
+      ],
+      "retrievedOn": "2026-11-18"
     },
     {
       "country": "NZ",
@@ -944,6 +945,116 @@
             {
               "name": "New Nation Party",
               "votes": 1530,
+              "seats": 0
+            }
+          ]
+        }
+      ],
+      "retrievedOn": "2026-11-18"
+    },
+    {
+      "country": "NZ",
+      "date": "2026-11-07",
+      "retrievedOn": "2026-11-27",
+      "vote": "party",
+      "sources": [
+        {
+          "authority": "Electoral Commission New Zealand",
+          "url": "https://www.electionresults.govt.nz/electionresults_2026/",
+          "sha256": "bc6eb37e70cbf38382405a8899d8f6f926dce6f50cd3d281475c56ed0fb80e7a"
+        }
+      ],
+      "areas": [
+        {
+          "code": "NZ",
+          "name": "New Zealand",
+          "validVotes": 2888890,
+          "seats": 130,
+          "turnout": null,
+          "rows": [
+            {
+              "name": "National Party",
+              "votes": 819012,
+              "seats": 40
+            },
+            {
+              "name": "Labour Party",
+              "votes": 863238,
+              "seats": 36
+            },
+            {
+              "name": "Green Party",
+              "votes": 406356,
+              "seats": 17
+            },
+            {
+              "name": "ACT New Zealand",
+              "votes": 304521,
+              "seats": 13
+            },
+            {
+              "name": "New Zealand First Party",
+              "votes": 277565,
+              "seats": 12
+            },
+            {
+              "name": "Opportunity Party",
+              "votes": 175093,
+              "seats": 7
+            },
+            {
+              "name": "Te Pāti Māori",
+              "votes": 18310,
+              "seats": 5
+            },
+            {
+              "name": "Aotearoa Legalise Cannabis Party",
+              "votes": 6230,
+              "seats": 0
+            },
+            {
+              "name": "Animal Justice Party Aotearoa New Zealand",
+              "votes": 3136,
+              "seats": 0
+            },
+            {
+              "name": "NZ Outdoors & Freedom Party",
+              "votes": 2991,
+              "seats": 0
+            },
+            {
+              "name": "Conservative Party NZ",
+              "votes": 2246,
+              "seats": 0
+            },
+            {
+              "name": "Women’s Rights Party",
+              "votes": 2231,
+              "seats": 0
+            },
+            {
+              "name": "New Zealand Loyal",
+              "votes": 2043,
+              "seats": 0
+            },
+            {
+              "name": "Vision New Zealand",
+              "votes": 1963,
+              "seats": 0
+            },
+            {
+              "name": "Te Tai Tokerau Party",
+              "votes": 1554,
+              "seats": 0
+            },
+            {
+              "name": "Alliance Party",
+              "votes": 1322,
+              "seats": 0
+            },
+            {
+              "name": "Free Palestine",
+              "votes": 1079,
               "seats": 0
             }
           ]

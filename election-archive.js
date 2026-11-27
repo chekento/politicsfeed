@@ -37,19 +37,24 @@
 
   function load(raw) {
     const elections = new Map();
-    if (raw?.schema !== 1 || !date(raw.retrievedOn) || !Array.isArray(raw.elections) || raw.elections.length > 195) return elections;
+    if (raw?.schema !== 1 || !date(raw.retrievedOn) || !Array.isArray(raw.elections) || raw.elections.length > 1000) return elections;
+    const editionsByCountry = new Map();
     for (const record of raw.elections) {
       if (typeof record?.country !== "string" || !/^[A-Z]{2}$/.test(record.country) ||
           !date(record.date) || record.date > raw.retrievedOn ||
+          (record.retrievedOn !== undefined && (!date(record.retrievedOn) || record.retrievedOn < record.date || record.retrievedOn > raw.retrievedOn)) ||
           !["candidate", "party"].includes(record.vote) || !Array.isArray(record.sources) ||
           !record.sources.length || !record.sources.every(source) || !Array.isArray(record.areas) ||
           record.areas[0]?.code !== record.country || !record.areas.every(area) ||
           new Set(record.areas.map(a => a.code)).size !== record.areas.length) continue;
-      // Never pick an arbitrary result if an archive accidentally ships two elections for a country.
-      if (elections.has(record.country)) elections.set(record.country, null);
-      else elections.set(record.country, {...record, retrievedOn: raw.retrievedOn});
+      if (!editionsByCountry.has(record.country)) editionsByCountry.set(record.country, []);
+      editionsByCountry.get(record.country).push({...record, retrievedOn: record.retrievedOn ?? raw.retrievedOn});
     }
-    for (const [country, record] of elections) if (!record) elections.delete(country);
+    for (const [country, editions] of editionsByCountry) {
+      if (new Set(editions.map(edition => edition.date)).size !== editions.length) continue;
+      editions.sort((a, b) => b.date.localeCompare(a.date));
+      elections.set(country, {...editions[0], editions});
+    }
     return elections;
   }
 

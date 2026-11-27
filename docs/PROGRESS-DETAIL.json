@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "as_of": "2026-11-27",
-  "build": "0.1.45-lab",
+  "build": "0.1.46-lab",
   "method": "Gewichtete Umsetzungsschätzung der vereinbarten Gesamtvision, aus einzeln benannten Teilzielen. Keine Messung vollständiger Datenqualität oder Fehlerfreiheit. 100 % gilt nur für den ausdrücklich benannten Umfang. Unbewertete Abnahmen erhalten keine Fertigstellungsgutschrift, ohne eine schlechte visuelle Qualität zu behaupten.",
   "historical_baseline": {
     "estimate": 49.38,
@@ -28,7 +28,7 @@
     "germany_districts": 401,
     "germany_municipalities": 10747,
     "germany_directory_edition": "2026-01-31",
-    "ui_keys": 619,
+    "ui_keys": 625,
     "ui_languages": [
       "de",
       "en",
@@ -61,9 +61,12 @@
     "campaign_elections": 2,
     "legislature_countries": 193,
     "legislature_chambers": 278,
-    "cabinet_snapshots": 8,
-    "cabinet_archives": 8,
-    "coalition_records": 5
+    "cabinet_snapshots": 10,
+    "cabinet_archives": 10,
+    "coalition_records": 5,
+    "cabinet_office_assignments": 182,
+    "government_chronicle_countries": 10,
+    "official_archive_editions": 4
   },
   "targets": [
     {
@@ -323,10 +326,10 @@
         {
           "task": "Internationaler Bestand amtlicher Wahlarchive",
           "weight": 15,
-          "percent": 35,
+          "percent": 37,
           "basis": "Umsetzungsschätzung",
-          "next": "Zusätzlich liegen nationale Listensitze für alle zehn regulären Europawahlen vor. Weitere nationale Primärarchive bleiben offen.",
-          "evidence": "docs/WAHLARCHIV-ENTWICKLUNG.md"
+          "next": "Vier Primärarchive für DE, CA und NZ. Neuseeland hat zwei Wahlausgaben, mit Direktlink vom Kalender. Neue Ausgaben können über das Live-Wahlpaket eingespielt werden. Nationale Listensitze liegen für alle zehn regulären Europawahlen vor. Weitere nationale Primärarchive fehlen.",
+          "evidence": "docs/INTERNATIONALES-WAHLARCHIV.md"
         },
         {
           "task": "Automatisch gepflegter Wahlkalender",
@@ -419,15 +422,15 @@
           "weight": 10,
           "percent": 0,
           "basis": "gezählte Abdeckung",
-          "next": "Acht quellenbelegte Mitgliederlisten und acht archivierte Fassungen sind verfügbar. Vollständige Amtszeiten und laufende Verifikation pro Land stehen aus.",
+          "next": "10 quellenbelegte Mitgliederlisten und Archivstände mit 182 Amtszuordnungen. Suche nach Name, Ressort oder Land. Vollständige Amtszeiten und laufende Verifikation pro Land stehen aus.",
           "evidence": "docs/GOVERNMENTS.md"
         },
         {
           "task": "Länder mit mindestens einer datierten Regierungsmitteilung",
           "weight": 5,
-          "percent": 4.102564102564102,
+          "percent": 5.128205128205128,
           "basis": "gezählte Abdeckung",
-          "next": "8 datierte Mitteilungen aus 8 Ländern sind erfasst. Eine durchgehende Chronik pro Land steht aus.",
+          "next": "10 datierte Mitteilungen aus 10 Ländern sind erfasst. Eine durchgehende Chronik pro Land steht aus.",
           "evidence": "data/government-events.json"
         },
         {
@@ -869,5 +872,5 @@
       ]
     }
   ],
-  "source_stage": "Lab 0.1.45 mit geplantem Nachrichtenlauf und erweitertem Wahlkalender"
+  "source_stage": "Lab 0.1.46 mit Kabinettssuche und aktualisierbarem Wahlarchiv"
 }

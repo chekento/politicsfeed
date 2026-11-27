@@ -166,6 +166,7 @@ try:
         data["parties"]["payload"]["coverage"]["candidate_party_entries"]=0
         page.get_by_role("button",name="Aktualisieren",exact=True).click()
         expect(page.locator("[data-calendar-id=fixture-election]")).to_contain_text("Testwahlgebiet B")
+        assert page.evaluate('internationalElections.get("NZ").editions.length')==2
         assert page.evaluate("partyRegistry.parties.length")==len(data["parties"]["payload"]["registry"]["parties"])
 
         page.locator(".sidebar [data-view=settings]").click()
@@ -213,6 +214,7 @@ try:
         assert page.evaluate("legislatureDirectory.profiles.DE.chambers[0].name.en")=="Updated chamber fixture"
         assert page.evaluate('electionCalendar.europeSeries.turnout["2024"].DE')==64.75
         assert page.evaluate('electionCalendar.campaign.elections.length')==2
+        assert page.evaluate('internationalElections.get("NZ").editions.length')==2
         expect(page.locator("[data-calendar-id=fixture-election]")).to_contain_text("Testwahlgebiet C")
         assert page.evaluate("partyRegistry.parties.length")==len(data["parties"]["payload"]["registry"]["parties"])
         assert page.evaluate("governmentRegistry.entities[0].original_name")=="Testregierung Datenverbindung"

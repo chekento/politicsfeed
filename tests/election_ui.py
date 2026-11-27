@@ -71,10 +71,23 @@ try:
    assert 'Liberal Party of Canada' in international.locator('tbody tr').first.inner_text()
    international.locator('.election-provenance summary').click()
    assert international.locator('.election-provenance a').count()==3
-   page.get_by_role('button',name='Neuseeland 2023',exact=True).click()
+   page.get_by_role('button',name='Neuseeland 2026',exact=True).click()
+   assert '2.888.890' in international.inner_text()
+   assert '130' in international.locator('.archive-metrics').inner_text()
+   assert 'Labour Party' in international.locator('tbody tr').first.inner_text()
+   international.locator('#archive-sort').select_option('seats')
+   assert 'National Party' in international.locator('tbody tr').first.inner_text()
+   international.locator('#archive-edition').select_option('2023-10-14')
+   assert international.locator('#archive-edition').evaluate('(el)=>el===document.activeElement')
    assert '2.851.211' in international.inner_text()
    assert international.get_by_text('Te Pāti Māori',exact=True).count()>=1
    assert international.locator('#archive-area').count()==0
+   page.locator('[data-election-tab="calendar"]').click()
+   page.locator('[data-calendar-filter="country"]').select_option('NZ')
+   page.locator('[data-calendar-filter="period"]').select_option('all')
+   page.locator('[data-calendar-id="nz-2026"] .calendar-archive-result').click()
+   assert international.locator('#archive-edition').input_value()=='2026-11-07'
+   assert international.locator('h2').evaluate('(el)=>el===document.activeElement')
    assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
    page.get_by_role('button',name='Bundestagswahl 2025',exact=True).click()
    assert page.locator('.election-region').count()==16

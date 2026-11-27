@@ -3,7 +3,7 @@
   const api=window.PoliticsLiveCatalog;
   const datasets=[...Object.keys(api.limits),"news"];
   const supplementKeys={
-    elections:["europeSeries","campaign"],
+    elections:["europeSeries","campaign","international"],
     parties:["history"],
     governments:["legislatures","cabinets","cabinetHistory","coalitions"],
     regions:["municipalities"]

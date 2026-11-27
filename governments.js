@@ -15,6 +15,19 @@
     return entities.filter(e=>(country==="ALL"||e.country_iso2===country)&&terms.every(term=>
       [e.country_iso2,countryName(e.country_iso2),roleName(e.role),e.original_name,e.source_url].some(value=>fold(value).includes(term))));
   }
+  function searchCabinets(snapshots,query,country,countryName){
+    const terms=fold(query).slice(0,500).split(/\s+/u).filter(Boolean);
+    const selected=snapshots.filter(s=>country==="ALL"||s.country===country);
+    if(!terms.length)return selected;
+    return selected.map(snapshot=>{
+      const cabinet=fold([snapshot.country,countryName(snapshot.country),snapshot.name].join(" "));
+      const members=snapshot.members.filter(member=>{
+        const office=fold([member.person,member.portfolio].join(" "));
+        return terms.every(term=>cabinet.includes(term)||office.includes(term));
+      });
+      return {...snapshot,members};
+    }).filter(snapshot=>snapshot.members.length);
+  }
   function valid(entity,countries){
     if(!entity||typeof entity!=="object"||Array.isArray(entity))return false;
     const validCountry=Array.isArray(countries)?countries.includes(entity.country_iso2):/^[A-Z]{2}$/.test(entity.country_iso2||"");
@@ -184,7 +197,7 @@ function coalitionSeats(record,election){
  const seats=partners.reduce((n,m)=>n+rows.get(m.election_label),0),threshold=Math.floor(total/2)+1;
  return {seats,total,threshold,margin:seats-threshold,majority:seats>=threshold,groups:partners.map(m=>({label:m.label,seats:rows.get(m.election_label)}))};
 }
-  const api=Object.freeze({valid,load,coverage,search,validEvent,loadEvents,timeline,loadCabinets,cabinetFreshness,compareCabinets,resolveCabinetParty,loadCabinetHistory,cabinetHistoryFor,loadCoalitions,coalitionSeats});
+  const api=Object.freeze({valid,load,coverage,search,searchCabinets,validEvent,loadEvents,timeline,loadCabinets,cabinetFreshness,compareCabinets,resolveCabinetParty,loadCabinetHistory,cabinetHistoryFor,loadCoalitions,coalitionSeats});
   if(typeof window!=="undefined")window.PoliticsGovernments=api;
   if(typeof module!=="undefined"&&module.exports)module.exports=api;
 })();

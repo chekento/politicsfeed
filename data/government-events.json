@@ -97,6 +97,30 @@
       "source_checked_on": "2026-11-11",
       "source_kind": "official_government_notice",
       "scope_note": "Amtliche Ernennungsmitteilung vom 26.02.2026; kein Beleg, dass diese Besetzung heute unverändert ist."
+    },
+    {
+      "id": "gov-event-cz-2025-12-15-formation",
+      "country_iso2": "CZ",
+      "institution_id": "gov-cz-executive-overview",
+      "event_type": "government_formation",
+      "effective_on": "2025-12-15",
+      "original_title": "Ernennung und erste Sitzung der Regierung Andrej Babiš",
+      "source_url": "https://vlada.gov.cz/en/media-centrum/aktualne/andrej-babiss-government-appoints-its-first-deputy-prime-minister--head-of-the-government-office-and-a-new-spokesperson-at-its-constituent-meeting-224771/",
+      "source_checked_on": "2026-11-27",
+      "source_kind": "official_government_notice",
+      "scope_note": "Die Regierungsmitteilung dokumentiert die Ernennung durch den Präsidenten und die erste Kabinettssitzung am selben Tag."
+    },
+    {
+      "id": "gov-event-ca-2025-05-13-formation",
+      "country_iso2": "CA",
+      "institution_id": "gov-ca-cabinet",
+      "event_type": "government_formation",
+      "effective_on": "2025-05-13",
+      "original_title": "Prime Minister Carney announces new Ministry",
+      "source_url": "https://www.pm.gc.ca/en/news/news-releases/2025/05/13/prime-minister-carney-announces-new-ministry",
+      "source_checked_on": "2026-11-27",
+      "source_kind": "official_government_notice",
+      "scope_note": "Die Mitteilung dokumentiert die Ernennung des Kabinetts nach der Wahl 2025. Die heutige Ressortverteilung ist in der gesondert geprüften Kabinettsübersicht erfasst."
     }
   ],
   "last_review_at": "2026-11-11",

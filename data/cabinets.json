@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_on": "2026-11-25",
+  "checked_on": "2026-11-27",
   "snapshots": [
     {
       "country": "AT",
@@ -281,6 +281,211 @@
       ]
     },
     {
+      "country": "CA",
+      "name": "Cabinet of Canada",
+      "source_url": "https://www.pm.gc.ca/en/cabinet",
+      "source_checked_on": "2026-11-27",
+      "scope": "national_cabinet_members_listed",
+      "members": [
+        {
+          "office_id": "ca-prime-minister",
+          "person": "Mark Carney",
+          "portfolio": "Prime Minister of Canada",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "ca-privy-council",
+          "person": "Dominic LeBlanc",
+          "portfolio": "President of the King’s Privy Council for Canada and Minister responsible for Canada-U.S. Trade, Intergovernmental Affairs, Internal Trade and One Canadian Economy",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "ca-industry",
+          "person": "Mélanie Joly",
+          "portfolio": "Minister of Industry and Minister responsible for Canada Economic Development for Quebec Regions",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "ca-finance",
+          "person": "François-Philippe Champagne",
+          "portfolio": "Minister of Finance and National Revenue",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "ca-foreign-affairs",
+          "person": "Anita Anand",
+          "portfolio": "Minister of Foreign Affairs",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "ca-jobs-and-families",
+          "person": "Patty Hajdu",
+          "portfolio": "Minister of Jobs and Families and Minister responsible for the Federal Economic Development Agency for Northern Ontario",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "ca-canadian-identity",
+          "person": "Marc Miller",
+          "portfolio": "Minister of Canadian Identity and Culture and Minister responsible for Official Languages",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "ca-justice",
+          "person": "Sean Fraser",
+          "portfolio": "Minister of Justice and Attorney General of Canada and Minister responsible for the Atlantic Canada Opportunities Agency",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "ca-public-safety",
+          "person": "Gary Anandasangaree",
+          "portfolio": "Minister of Public Safety",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "ca-women-and-gender-equality",
+          "person": "Rechie Valdez",
+          "portfolio": "Minister of Women and Gender Equality and Secretary of State (Small Business and Tourism)",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "ca-transport",
+          "person": "Steven MacKinnon",
+          "portfolio": "Minister of Transport and Leader of the Government in the House of Commons",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "ca-national-defence",
+          "person": "David J. McGuinty",
+          "portfolio": "Minister of National Defence",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "ca-fisheries",
+          "person": "Joanne Thompson",
+          "portfolio": "Minister of Fisheries",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "ca-treasury-board",
+          "person": "Shafqat Ali",
+          "portfolio": "President of the Treasury Board",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "ca-crown-indigenous-relations",
+          "person": "Rebecca Alty",
+          "portfolio": "Minister of Crown-Indigenous Relations",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "ca-northern-and-arctic-affairs",
+          "person": "Rebecca Chartrand",
+          "portfolio": "Minister of Northern and Arctic Affairs and Minister responsible for the Canadian Northern Economic Development Agency",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "ca-environment",
+          "person": "Julie Aviva Dabrusin",
+          "portfolio": "Minister of the Environment, Climate Change and Nature",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "ca-immigration",
+          "person": "Lena Metlege Diab",
+          "portfolio": "Minister of Immigration, Refugees and Citizenship",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "ca-indigenous-services",
+          "person": "Mandy Gull-Masty",
+          "portfolio": "Minister of Indigenous Services",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "ca-energy",
+          "person": "Tim Hodgson",
+          "portfolio": "Minister of Energy and Natural Resources",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "ca-public-works",
+          "person": "Joël Lightbound",
+          "portfolio": "Minister of Government Transformation, Public Works and Procurement and Québec Lieutenant",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "ca-agriculture",
+          "person": "Heath MacDonald",
+          "portfolio": "Minister of Agriculture and Agri-Food",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "ca-veterans-affairs",
+          "person": "Jill McKnight",
+          "portfolio": "Minister of Veterans Affairs and Associate Minister of National Defence",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "ca-health",
+          "person": "Marjorie Michel",
+          "portfolio": "Minister of Health",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "ca-emergency-management",
+          "person": "Eleanor Olszewski",
+          "portfolio": "Minister of Emergency Management and Community Resilience and Minister responsible for Prairies Economic Development Canada",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "ca-housing",
+          "person": "Gregor Robertson",
+          "portfolio": "Minister of Housing and Infrastructure and Minister responsible for Pacific Economic Development Canada",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "ca-international-trade",
+          "person": "Maninder Sidhu",
+          "portfolio": "Minister of International Trade",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "ca-artificial-intelligence",
+          "person": "Evan Solomon",
+          "portfolio": "Minister of Artificial Intelligence and Digital Innovation and Minister responsible for the Federal Economic Development Agency for Southern Ontario",
+          "valid_from": null,
+          "valid_to": null
+        }
+      ]
+    },
+    {
       "country": "CH",
       "name": "Schweizer Bundesrat",
       "source_url": "https://www.admin.ch/de/bundesrat-mitglieder",
@@ -333,6 +538,127 @@
           "office_id": "ch-vbs",
           "person": "Martin Pfister",
           "portfolio": "Verteidigung, Bevölkerungsschutz und Sport",
+          "valid_from": null,
+          "valid_to": null
+        }
+      ]
+    },
+    {
+      "country": "CZ",
+      "name": "Government of the Czech Republic",
+      "source_url": "https://vlada.gov.cz/en/vlada/clenove-vlady/",
+      "source_checked_on": "2026-11-27",
+      "scope": "national_cabinet_members_listed",
+      "members": [
+        {
+          "office_id": "cz-prime-minister",
+          "person": "Andrej Babiš",
+          "portfolio": "Prime Minister",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "cz-industry-and-trade",
+          "person": "Karel Havlíček",
+          "portfolio": "1st Deputy Prime Minister and Minister of Industry and Trade",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "cz-foreign-affairs",
+          "person": "Petr Macinka",
+          "portfolio": "Deputy Prime Minister and Minister of Foreign Affairs",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "cz-finance",
+          "person": "Alena Schillerová",
+          "portfolio": "Deputy Prime Minister and Minister of Finance",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "cz-defence",
+          "person": "Jaromír Zůna",
+          "portfolio": "Deputy Prime Minister and Minister of Defence",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "cz-interior",
+          "person": "Lubomír Metnar",
+          "portfolio": "Minister of the Interior",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "cz-labour-and-social-affairs",
+          "person": "Aleš Juchelka",
+          "portfolio": "Minister of Labour and Social Affairs",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "cz-regional-development",
+          "person": "Zuzana Mrázová",
+          "portfolio": "Minister of Regional Development",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "cz-health",
+          "person": "Adam Vojtěch",
+          "portfolio": "Minister of Health",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "cz-education",
+          "person": "Robert Plaga",
+          "portfolio": "Minister of Education, Youth and Sports",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "cz-justice",
+          "person": "Jeroným Tejc",
+          "portfolio": "Minister of Justice",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "cz-transport",
+          "person": "Ivan Bednárik",
+          "portfolio": "Minister of Transport",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "cz-agriculture",
+          "person": "Martin Šebestyán",
+          "portfolio": "Minister of Agriculture",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "cz-environment",
+          "person": "Igor Červený",
+          "portfolio": "Minister of the Environment",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "cz-culture",
+          "person": "Oto Klempíř",
+          "portfolio": "Minister of Culture",
+          "valid_from": null,
+          "valid_to": null
+        },
+        {
+          "office_id": "cz-sport-and-prevention",
+          "person": "Boris Šťastný",
+          "portfolio": "Minister of Sport, Prevention and Health",
           "valid_from": null,
           "valid_to": null
         }

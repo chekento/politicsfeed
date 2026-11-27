@@ -1,3 +1,10 @@
+# Lab 0.1.46 · 27.11.2026
+
+- Die Kabinettsübersicht enthält 44 zusätzliche Einträge aus Kanada und Tschechien, zwei neue Archivstände und zwei datierte Belege zur Regierungsbildung. Die Suche findet Personen und Ressorts auch bei Eingaben ohne Akzente.
+- Neuseelands amtliches Wahlergebnis 2026 umfasst 17 Parteien, 2.888.890 gültige Parteistimmen und 130 Sitze. Im Wahlarchiv ist die Ausgabe 2023 weiterhin auswählbar. Der passende Wahlkalendertermin führt direkt zum Ergebnis.
+- Der Live-Datenexport liefert nationale Wahlausgaben mit dem Wahlpaket aus. Die App prüft Quelle und Summen und schützt bereits geladene Wahlausgaben vor dem Überschreiben durch ältere Datenstände.
+- Neue Such- und Archivbedienelemente stehen auf Deutsch, Englisch, Französisch und Spanisch zur Verfügung.
+
 # Lab 0.1.45 · 27.11.2026
 
 - Der Wahlkalender enthält 25 belegte Termine aus 13 Ländern. Neu sind Wales, Prince Edward Island, Mississippi und Greater London. 16 Termine lassen sich direkt gegen ihre Amtsseiten nachprüfen. Eine Quellenprüfung wird am Termin angezeigt.

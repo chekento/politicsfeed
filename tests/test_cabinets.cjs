@@ -7,6 +7,14 @@ const {codes}=require("../config/countries.json");
 assert.equal(governments.loadCabinets(data,codes),data);
 assert.ok(data.snapshots.length>=7);
 assert.ok(data.snapshots.reduce((n,s)=>n+s.members.length,0)>=114);
+const search=(query,country="ALL")=>governments.searchCabinets(data.snapshots,query,country,code=>({CZ:"Tschechien",CA:"Kanada"}[code]||code));
+assert.deepEqual(search("tschechien babis prime").flatMap(s=>s.members.map(m=>m.person)),["Andrej Babiš"]);
+assert.deepEqual(search("MELANIE industry","CA").flatMap(s=>s.members.map(m=>m.person)),["Mélanie Joly"]);
+assert.deepEqual(search("babis","CA"),[]);
+for(const [country,total] of [["CA",28],["CZ",16]]){
+ assert.equal(search("",country)[0].members.length,total);
+ assert.equal(governments.cabinetHistoryFor(require("../data/cabinet-history.json"),country)[0].snapshot.members.length,total);
+}
 for(const mutate of [
  d=>d.snapshots.push(d.snapshots[0]),
  d=>d.snapshots[0].members.push(d.snapshots[0].members[0]),

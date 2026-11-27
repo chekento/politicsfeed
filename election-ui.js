@@ -7,11 +7,13 @@
  function field(text,control){const label=el("label","election-field");control.setAttribute("aria-label",text);label.append(el("span","",text),control);return label;}
  function select(options,value){const s=el("select","field");for(const [v,t] of options)s.append(new Option(t,v));s.value=value;return s;}
  function stat(label,value,sub){const n=el("div","stat");n.append(el("span","label",label),el("strong","num",value),el("small","micro",sub));return n;}
- function international(record, s, context, change) {
+ function international(archive, s, context, change) {
   const {t, locale} = context;
   const formatCount = new Intl.NumberFormat(locale);
   const formatShare = new Intl.NumberFormat(locale, {style:"percent", maximumFractionDigits:2});
   const formatDate = new Intl.DateTimeFormat(locale, {dateStyle:"medium", timeZone:"UTC"});
+  const editions = archive.editions;
+  const record = editions.find(edition => edition.date === s.archiveDate) ?? editions[0];
   const area = record.areas.find(a => a.code === s.archiveArea) || record.areas[0];
   const metric = s.archiveMetric === "seats" ? "seats" : "votes";
   const bySeats = metric === "seats";
@@ -25,6 +27,12 @@
     el("p", "note", t("archiveElectionDate", {date:formatDate.format(new Date(record.date))})));
   section.append(header);
   const controls = el("div", "election-controls");
+  if (editions.length > 1) {
+   const dates = select(editions.map(edition => [edition.date, formatDate.format(new Date(edition.date))]), record.date);
+   dates.id = "archive-edition";
+   dates.addEventListener("change", () => change({archiveDate:dates.value, archiveArea:null}, dates.id));
+   controls.append(field(t("archiveEdition"), dates));
+  }
   if (record.areas.length > 1) {
    const regions = select(record.areas.map(a => [a.code, a.code === record.country ? context.countryName(a.code) : a.name]), area.code);
    regions.addEventListener("change", () => change({archiveArea:regions.value}, "archive-area"));
@@ -114,7 +122,7 @@
   quick.setAttribute("role", "group");
   quick.setAttribute("aria-label", t("archiveDashboard"));
   function pick(code, focusId) {
-   change({country:code,state:"DE",constituency:"",search:"",archiveArea:null,archiveMetric:"votes"}, focusId);
+   change({country:code,state:"DE",constituency:"",search:"",archiveArea:null,archiveDate:null,archiveMetric:"votes"}, focusId);
   }
   if (archiveOptions.length) {
    for (const [code, name, year] of archiveOptions) {

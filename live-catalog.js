@@ -1,6 +1,7 @@
 "use strict";
 (function(){
   const calendar=typeof module==="object"?require("./election-calendar.js"):window.PoliticsElectionCalendar;
+  const electionArchive=typeof module==="object"?require("./election-archive.js"):window.PoliticsElectionArchive;
   const partyHistory=typeof module==="object"?require("./party-history.js"):window.PoliticsPartyHistory;
   const governments=typeof module==="object"?require("./governments.js"):window.PoliticsGovernments;
   const legislatures=typeof module==="object"?require("./legislatures.js"):window.PoliticsLegislatures;
@@ -135,6 +136,17 @@
         if(payload.europeSeries!==undefined){
           model.europeSeries=europeSeries.validate(payload.europeSeries,model.europe,countries,{day,https});
           revisions.europeSeries=model.europeSeries.checked_on;
+        }
+        if(payload.international!==undefined){
+          const archive=payload.international;
+          const results=electionArchive.load(archive);
+          const editions=[...results.values()].flatMap(record=>record.editions);
+          if(!editions.length||editions.length!==archive.elections.length||editions.some(record=>
+            !countries.includes(record.country)||record.sources.some(source=>!https(source.url))))throw Error("international election archive");
+          model.international=archive;
+          model.internationalResults=results;
+          revisions.international=archive.retrievedOn;
+          for(const record of editions)revisions[`international:${record.country}:${record.date}`]=record.retrievedOn;
         }
         return {model,day:Object.values(revisions).sort().at(-1),revisions};
       }

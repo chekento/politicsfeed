@@ -10,7 +10,7 @@ const events=JSON.parse(fs.readFileSync("data/government-events.json","utf8"));
 const result=gov.loadEvents(events,entries.entities,ISO);
 assert.equal(result.valid,true);
 assert.equal(result.events.length,events.events.length);
-for(const country of ["FR","DK","SI","NO","JP","LV","UA","DE"]){
+for(const country of ["FR","DK","SI","NO","JP","LV","UA","DE","CA","CZ"]){
   assert.ok(result.events.some(event=>event.country_iso2===country), country);
 }
 for(const event of result.events){

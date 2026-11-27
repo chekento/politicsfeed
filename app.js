@@ -43,7 +43,7 @@ const state={autoNewsRefresh:false,view:"dashboard",country:"ALL",region:"DE",la
  priorityTopics:[],priorityKeywords:[],priorityCountry:"ALL",
  priorityWeights:{freshness:4,breadth:2,official:1,topics:4,locality:2},
  priorityOpen:false,partySubtab:"catalog",partyEvidenceKind:"all",partyReview:"all",youtubeShortcuts:window.PoliticsShortcuts?.defaults()||[],shortcutEditing:null,
- newsDensity:"research",newsVisibleCount:null,setupComplete:false,setupStep:0,setupDraft:null,governmentCountry:"ALL",dashboardLayout:window.PoliticsSetup.dashboardLayout(),
+ newsDensity:"research",newsVisibleCount:null,setupComplete:false,setupStep:0,setupDraft:null,governmentCountry:"ALL",cabinetSearch:"",dashboardLayout:window.PoliticsSetup.dashboardLayout(),
  newsPeriod:"any",newsDateFrom:"",newsDateTo:"",newsFeed:"ALL",newsTopic:"ALL",newsFreshness:"all",newsFiltersOpen:false,sourceToolsOpen:false,sourceRegistryStatus:"all",sourceRegistrySearch:"",sourceRegistryCountry:"ALL",sourceRegistrySort:"name",governmentSearch:"",governmentSort:"country",sourceChartPeriod:7};
 const view=document.getElementById("view");
 const nav=document.getElementById("nav");
@@ -117,7 +117,7 @@ async function applyProfile(p,{isCurrent=()=>true}={}){
  Object.assign(state,{country:p.country,region:p.region,theme:p.theme,reduceMotion:p.reduceMotion,sourceType:p.sourceType,disabledSources:new Set(p.disabledSources),watch:p.watch,countryWatch:p.countryWatch,
  priorityMode:p.priorityMode,priorityTopics:p.priorityTopics,priorityKeywords:p.priorityKeywords,priorityWeights:p.priorityWeights,priorityCountry:p.priorityCountry,youtubeShortcuts:p.youtubeShortcuts,
  newsDensity:p.newsDensity,setupComplete:p.setupComplete,dashboardLayout:p.dashboardLayout,newsPeriod:p.newsFilters.period,newsDateFrom:"",newsDateTo:"",newsFeed:p.newsFilters.source,newsTopic:p.newsFilters.topic,newsFreshness:p.newsFilters.freshness,
- locationCity:p.location.city,locationMethod:p.location.method,userSources:p.userSources,locale:p.locale,partyEvidenceKind:"all",partyReview:"all",partyCountry:"ALL",governmentCountry:"ALL",search:"",newsParty:"",land:"",setupDraft:null,setupStep:0,newsVisibleCount:null,persist:storageConsent});
+ locationCity:p.location.city,locationMethod:p.location.method,userSources:p.userSources,locale:p.locale,partyEvidenceKind:"all",partyReview:"all",partyCountry:"ALL",governmentCountry:"ALL",cabinetSearch:"",search:"",newsParty:"",land:"",setupDraft:null,setupStep:0,newsVisibleCount:null,persist:storageConsent});
  state.autoNewsRefresh=false; // Imported profiles never authorize automated network requests.
  window.PoliticsFeedSubscriptions.setStorage(false);window.PoliticsFeedSubscriptions.setStorage(state.persist);window.PoliticsFeedImport.clear();
  state.land=regionLand(state.region);
@@ -950,8 +950,23 @@ function cabinetPanel(code){
   const metrics=E("div","stats");metrics.append(stat("Erfasste Kabinette",rows.length+"/"+ISO.length,"Nationale Übersichten"),stat("Amtszuordnungen",rows.reduce((n,s)=>n+s.members.length,0),"Zum Quellenprüfdatum"));p.append(metrics);
   const selected=rows.filter(s=>code==="ALL"||s.country===code);
   if(!selected.length){p.append(info(cabinetDirectory?"Für diese Auswahl ist noch keine Kabinettsbesetzung erfasst.":"Kabinettsdaten sind derzeit nicht verfügbar."));return p;}
-  for(const s of selected){
-    const d=E("details","cabinet-country"),heading=E("summary","",flag(s.country)+" "+countryName(s.country)+" · "+s.members.length+" Amtszuordnungen");d.open=code!=="ALL";d.append(heading,E("h3","",s.name),info("Geprüft am "+s.source_checked_on),A("Amtliche Kabinettsübersicht öffnen ↗",s.source_url,"btn outline"));
+  const search=E("input","field"), status=E("p","note"), results=E("div","cabinet-results");
+  search.type="search";search.maxLength=500;search.value=state.cabinetSearch;search.placeholder=L("cabinetSearchPlaceholder");
+  search.setAttribute("aria-label",L("cabinetSearchLabel"));status.setAttribute("role","status");
+  p.append(search,status,results);
+  const expanded=new Map();
+  function paint(){
+    const filtering=Boolean(state.cabinetSearch.trim());
+    const matches=window.PoliticsGovernments.searchCabinets(selected,state.cabinetSearch,code,countryName);
+    status.textContent=filtering?(matches.length?L("cabinetSearchResults",{count:matches.reduce((total,s)=>total+s.members.length,0)}):L("cabinetSearchEmpty")):"";
+    results.replaceChildren(...matches.map(renderSnapshot));
+  }
+  function renderSnapshot(s){
+    const filtering=Boolean(state.cabinetSearch.trim());
+    const d=E("details","cabinet-country"),heading=E("summary","",flag(s.country)+" "+countryName(s.country)+" · "+s.members.length+" Amtszuordnungen");
+    d.open=filtering||(expanded.get(s.country)??(code!=="ALL"));
+    if(!filtering)d.addEventListener("toggle",()=>{if(d.isConnected)expanded.set(s.country,d.open)});
+    d.append(heading,E("h3","",s.name),info("Geprüft am "+s.source_checked_on),A("Amtliche Kabinettsübersicht öffnen ↗",s.source_url,"btn outline"));
     if(s.source_document_date)d.append(info("Dokumentstand: "+s.source_document_date));
     const statusLabels={regular:"Reguläre Regierung",caretaker:"Geschäftsführende Regierung",interim:"Übergangsregierung",unknown:"Regierungsstatus nicht gesondert geprüft"};
     const status=s.government_status||"unknown";
@@ -973,8 +988,11 @@ function cabinetPanel(code){
       }
       grid.append(card);
     }
-    d.append(grid,cabinetHistoryPanel(s));p.append(d);
+    d.append(grid,cabinetHistoryPanel(selected.find(full=>full.country===s.country)));
+    return d;
   }
+  search.addEventListener("input",()=>{state.cabinetSearch=search.value;paint()});
+  paint();
   return p;
 }
 
@@ -1227,7 +1245,7 @@ function worldCountryDetail(selectCountry){
   const code=state.country,feeds=enabledCountryFeeds(code),gov=governmentRegistry.entities.filter(g=>g.country_iso2===code),parties=partyRegistry.parties.filter(p=>p.country===code),items=visibleNews().filter(a=>a.country===code);
   panel.append(headline(flag(code)+" "+countryName(code),"Ausgewähltes Rechercheland"));const stats=E("div","stats");stats.append(stat("Nationale Feeds",feeds.length,"Aktiviert im Katalog"),stat("Regierungsquellen",gov.length,"Belegte Institutionen"),stat("Parteiennamen",parties.length,"Erfasste Namenskandidaten"));panel.append(stats);
   const tools=E("div","hero-actions");tools.append(B(L("news"),()=>changeView("news"),"btn outline"),B("Regierungsquellen",()=>{state.governmentCountry=code;state.governmentSearch="";changeView("governments")},"btn outline"),B(L("parties"),()=>{state.partyCountry=code;state.partySearch="";changeView("parties")},"btn outline"),B(L("parlTab"),()=>{state.electionTab="parliaments";state.parliamentCountry=code;changeView("elections")},"btn outline"),B("Weltweiten Fokus wiederherstellen",()=>selectCountry("ALL"),"btn outline"));if(code==="DE"||internationalElections.has(code))tools.append(B(L("atlasElectionResults"),()=>{
-    state.electionTab="results";Object.assign(electionSelection,{country:code,state:"DE",constituency:"",search:""});changeView("elections");
+    state.electionTab="results";Object.assign(electionSelection,{country:code,state:"DE",constituency:"",search:"",archiveDate:null,archiveArea:null});changeView("elections");
   },"btn outline"));panel.append(tools);
   if(items.length){panel.append(headline("Meldungen aus nationalen Quellen",items.length+" Titel für den aktuellen Filter"));for(const a of items.slice(0,3))panel.append(articleItem(a));}else panel.append(info("Keine passenden Titel aus nationalen Quellen vorhanden. Das bedeutet nicht, dass in diesem Land keine politischen Nachrichten existieren."));return panel;
 }
@@ -1394,6 +1412,7 @@ function elections(){
     return;
   }
   if(state.electionTab!=="news"){
+    view.append(liveCatalogBar("elections"));
     view.append(window.PoliticsElectionUI.render(electionRegistry.data,electionSelection,{countries:[...ISO].sort((a,b)=>countryName(a).localeCompare(countryName(b),uiLocale())),countryName,archive:internationalElections,t:L,locale:uiLocale()},patch=>{Object.assign(electionSelection,patch);render()}));return;
   }
   view.append(E("div","warning","NOCH KEINE AMTLICHEN LIVE-WAHLERGEBNISSE. Die Zahlen in den folgenden Grafiken zählen ausschließlich RSS-Titel mit Wahl-Stichwörtern. Keine Wähleranteile, keine Prognose, keine Hochrechnung."));
@@ -1456,6 +1475,15 @@ function electionCalendarPanel(){
       body.append(E("strong","",flag(row.country)+" "+countryName(row.country)+(row.area?" · "+row.area:"")),info(L(api.kinds[row.kind])+(row.round?" · "+L("calendarRound",{number:row.round}):"")+(row.delta===0?" · "+L("calendarDayToday"):"")));
       if(row.note)body.append(info(row.note));
       if(row.source_checked_on)body.append(info(L("calendarSourceChecked",{date:localDate(row.source_checked_on,{dateStyle:"medium"})})));
+      if(row.kind==="parliament"&&!row.area&&internationalElections.get(row.country)?.editions.some(edition=>edition.date===row.day)){
+        body.append(B(L("calendarArchiveResult"),()=>{
+          state.electionTab="results";
+          Object.assign(electionSelection,{country:row.country,archiveDate:row.day,archiveArea:null,archiveMetric:"votes"});
+          render();
+          const title=view.querySelector(".international-election h2");
+          if(title){title.tabIndex=-1;title.focus()}
+        },"btn outline calendar-archive-result"));
+      }
       card.append(date,body,A(row.authority+" ↗",row.url,"btn outline"));results.append(card);
     }
   }
@@ -2131,7 +2159,7 @@ function newsSyncSettings(){
   return section;
 }
 
-const catalogLabels={elections:"Wahlkalender und Parlamentswahlen",parties:"Parteienregister",governments:"Regierungsquellen und Chronik",regions:"Deutschland · Gebietsverzeichnis und Grenzen",news:"Nachrichten und Quellenregister"};
+const catalogLabels={elections:"Wahlkalender, Wahlarchive und Parlamentswahlen",parties:"Parteienregister",governments:"Regierungsquellen und Chronik",regions:"Deutschland · Gebietsverzeichnis und Grenzen",news:"Nachrichten und Quellenregister"};
 function applyLiveCatalog(dataset,model){
   if(dataset==="news"){
     liveNewsEdition=model;
@@ -2140,6 +2168,7 @@ function applyLiveCatalog(dataset,model){
   }
   if(dataset==="elections"){
     electionCalendar=model||{checkedOn:null,events:[]};
+    internationalElections=electionCalendar.internationalResults||new Map();
     if(state.calendarFilters&&!electionCalendar.events.some(row=>row.country===state.calendarFilters.country))state.calendarFilters.country="ALL";
   }
   if(dataset==="regions"){
@@ -2508,30 +2537,30 @@ async function loadStartingLocale(){
 }
 
 async function loadBundledElectionArchives(){
-  await Promise.allSettled([
-    fetch("data/elections/international.json").then(async response=>{if(response.ok)internationalElections=window.PoliticsElectionArchive.load(await response.json())}),
-    (async()=>{
-      const files={calendar:"data/elections/calendar.json",parliaments:"data/elections/parliaments.json",
-        institutions:"data/elections/institutions.json",europe:"data/elections/european-parliament.json",europeSeries:"data/elections/europe-series.json",campaign:"data/elections/campaign.json"};
-      const entries=await Promise.allSettled(Object.entries(files).map(async ([key,path])=>{
-        const response=await fetch(path);
-        if(!response.ok)throw Error(path);
-        return [key,await response.json()];
-      }));
-      const loaded=Object.fromEntries(entries.filter(r=>r.status==="fulfilled").map(r=>r.value));
-      if(!loaded.calendar)return;
-      const payload={calendar:loaded.calendar};
-      let ready=window.PoliticsLiveCatalog.prepare("elections",payload,ISO);
-      for(const key of ["parliaments","institutions","europe","europeSeries","campaign"]){
-        if(!loaded[key])continue;
-        try{
-          ready=window.PoliticsLiveCatalog.prepare("elections",{...payload,[key]:loaded[key]},ISO);
-          payload[key]=loaded[key];
-        }catch{ /* Keep other local editions usable if one bundled file fails validation. */ }
-      }
-      electionCalendar=ready.model;liveCatalog.setBundled("elections",ready.model,ready.day,ready.revisions);
-    })()
-  ]);
+  const files={calendar:"data/elections/calendar.json",parliaments:"data/elections/parliaments.json",
+    institutions:"data/elections/institutions.json",europe:"data/elections/european-parliament.json",europeSeries:"data/elections/europe-series.json",
+    campaign:"data/elections/campaign.json",international:"data/elections/international.json"};
+  const entries=await Promise.allSettled(Object.entries(files).map(async ([key,path])=>{
+    const response=await fetch(path);
+    if(!response.ok)throw Error(path);
+    return [key,await response.json()];
+  }));
+  const loaded=Object.fromEntries(entries.filter(r=>r.status==="fulfilled").map(r=>r.value));
+  const payload={};
+  let ready;
+  for(const key of Object.keys(files)){
+    if(!loaded[key])continue;
+    try{
+      ready=window.PoliticsLiveCatalog.prepare("elections",{...payload,[key]:loaded[key]},ISO);
+      payload[key]=loaded[key];
+    }catch{ /* Keep other local editions usable if one bundled file fails validation. */ }
+  }
+  if(ready){
+    applyLiveCatalog("elections",ready.model);
+    liveCatalog.setBundled("elections",ready.model,ready.day,ready.revisions);
+  }else if(loaded.international){
+    internationalElections=window.PoliticsElectionArchive.load(loaded.international);
+  }
 }
 
 async function boot(){

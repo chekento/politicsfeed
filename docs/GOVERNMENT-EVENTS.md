@@ -31,4 +31,9 @@ Vollständiges datiertes Amts-/Kabinettsregister, Änderungs-/Korrekturversionen
 - [Lettland: Regierungsantritt am 28.05.2026](https://www.mk.gov.lv/en/article/government-led-andris-kulbergs-assumes-office), Mitteilung vom 29.05.2026. Ereignisdatum und Veröffentlichungsdatum bleiben getrennt.
 - [Ukraine: Ernennungsmitteilung vom 16.07.2026](https://www.kmu.gov.ua/en/news/verkhovna-rada-pryznachyla-serhiia-koretskoho-premier-ministrom-ukrainy).
 
+## Neue Belege in Lab 0.1.46 · geprüft am 27.11.2026
+
+- [Kanada: Ernennung des Kabinetts nach der Wahl am 13.05.2025](https://www.pm.gc.ca/en/news/news-releases/2025/05/13/prime-minister-carney-announces-new-ministry).
+- [Tschechien: Ernennung und erste Kabinettssitzung am 15.12.2025](https://vlada.gov.cz/en/media-centrum/aktualne/andrej-babiss-government-appoints-its-first-deputy-prime-minister--head-of-the-government-office-and-a-new-spokesperson-at-its-constituent-meeting-224771/).
+
 Gesamt: sieben einzelne datierte Mitteilungen aus sieben Ländern. Die Quelle belegt jeweils den damaligen Vorgang, keine unveränderte heutige Besetzung.

@@ -1,6 +1,6 @@
 # PoliticsFeed · detaillierter Entwicklungsstand 2026-11-27
 
-**Gewichtete Gesamt-Umsetzungsschätzung: 70,1 %**, berechnet aus **92 Teilzielen**. Quellstand: Lab 0.1.45 mit geplantem Nachrichtenlauf und erweitertem Wahlkalender. Letzte Test-APK: `0.1.45-lab`.
+**Gewichtete Gesamt-Umsetzungsschätzung: 70,2 %**, berechnet aus **92 Teilzielen**. Quellstand: Lab 0.1.46 mit Kabinettssuche und aktualisierbarem Wahlarchiv. Letzte Test-APK: `0.1.46-lab`.
 
 Gewichtete Umsetzungsschätzung der vereinbarten Gesamtvision, aus einzeln benannten Teilzielen. Keine Messung vollständiger Datenqualität oder Fehlerfreiheit. 100 % gilt nur für den ausdrücklich benannten Umfang. Unbewertete Abnahmen erhalten keine Fertigstellungsgutschrift, ohne eine schlechte visuelle Qualität zu behaupten.
 
@@ -13,8 +13,8 @@ Designabgleich: 34 von 50 Kriterien erreicht. Vorlagen für 9 von zehn Ansichten
 | Nachrichten und weltweite Quellen | 20 % | 72,0 % |
 | Interaktive Karten | 15 % | 88,8 % |
 | Deutschland bis zur Kommune | 12 % | 70,5 % |
-| Weltweites Wahlzentrum | 12 % | 60,2 % |
-| Parteien und Regierungsverzeichnisse | 10 % | 47,3 % |
+| Weltweites Wahlzentrum | 12 % | 60,5 % |
+| Parteien und Regierungsverzeichnisse | 10 % | 47,4 % |
 | Responsive App und Bedienung | 8 % | 78,5 % |
 | Diagramme und Datenauswertung | 6 % | 97,0 % |
 | Betrieb und Quellenfreigaben | 8 % | 35,0 % |
@@ -32,7 +32,8 @@ Designabgleich: 34 von 50 Kriterien erreicht. Vorlagen für 9 von zehn Ansichten
 | Vollständig auditierte Parteienländer | 0/195 | Rechtsstatus und Vollständigkeit separat offen |
 | Regierungs-Institutionsquellen | 195/195 Länder | 100,0 % Quellenabdeckung; keine Kabinettsvollständigkeit |
 | Vollständig verifizierte aktuelle Kabinette | 0 | Keine vollständigen Amtsinhaber-/Amtszeitbestände |
-| Kabinettsdaten und Koalitionen | 8 Mitgliederlisten, 8 Archivstände, 5 Koalitionsbelege | Datierte Quellenstände. Vollständige Amtszeitverläufe sind offen. |
+| Kabinettsdaten und Koalitionen | 10 Mitgliederlisten mit 182 Amtszuordnungen, 10 Archivstände, 5 Koalitionsbelege | Datierte Quellenstände. Vollständige Amtszeitverläufe sind offen. |
+| Regierungs-Chronik | 10/195 Länder | Länder mit mindestens einem datierten Regierungsbeleg |
 | Direkte Wikipedia-Verknüpfungen | 27 Artikellinks für 23 Partei-IDs | Sprachvarianten zählen nicht als weitere Partei |
 | Nationale aktive Feedländer | 22/195 | 11,3 %; globale Feeds nicht umgedeutet |
 | Erfolgreiche aktive Feeds | 67/68 | 98,5 % in diesem Abruf, keine Dauerverfügbarkeitsquote |
@@ -42,12 +43,13 @@ Designabgleich: 34 von 50 Kriterien erreicht. Vorlagen für 9 von zehn Ansichten
 | Gemeindegrenzen | 10747/10747 Gemeinden | Kartenausgabe 2026-01-01, deutschlandweiter Schlüsselabgleich |
 | Nationale Kammerprofile | 278 Kammern in 193 Ländern | Einkammer- und Zweikammersysteme, IPU-Status und datierte Mitgliederangaben |
 | IPU-Parlamentswahlen | 193/195 Länder, davon 142 mit Sitzangaben | Je Land die jüngste im Import enthaltene Wahl der unteren oder einzigen Kammer |
+| Amtliche Wahlarchive | 4 nationale Wahlausgaben | Deutschland 2025, Kanada 2025, Neuseeland 2023 und 2026 |
 | Europawahlergebnisse | 10 Wahlperioden, 193 Länderergebnisse | Fraktionssitze bei der konstituierenden Sitzung jeder Wahlperiode |
 | Europäische Wahlstatistik | 1711 nationale Listenergebnisse | 212 Beteiligungswerte in 16 Wahljahren |
 | Wahlkampfmaterial | 56 Quellen in 2 Wahlen | Programme, Porträts und Debatten |
 | Internationale Institutionen | 20 Profile, 11 Ereignisse, 49 Pressemitteilungen | Kuratierte Auswahl mit getrennten Ereignistypen und Quellenlinks |
 | Amtlicher Wahlkalender | 25 Termine in 13 Ländern | Quellenprüfung per Skript für zwei Behörden |
-| Offline-UI | 619 eigene Schlüssel je DE/EN/FR/ES | Vier teilweise lokalisierte Sprachen, kein Anteil aller Sprachen der Welt |
+| Offline-UI | 625 eigene Schlüssel je DE/EN/FR/ES | Vier teilweise lokalisierte Sprachen, kein Anteil aller Sprachen der Welt |
 
 ## Alle Teilziele
 
@@ -95,20 +97,20 @@ Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und A
 | Automatische Übernahme neuer amtlicher Gebietsausgaben | 55,0 % | Umsetzungsschätzung · 10 % | Der Client übernimmt veröffentlichte Verzeichnisse, Kreisgrenzen und Gemeindegrenzen gemeinsam und hält die letzte gültige Ausgabe offline vor. Automatische Beschaffung, redaktionelle Prüfung neuer Amtsausgaben und zentraler Betrieb stehen aus. | [docs/LIVE-CATALOGS.md](../docs/LIVE-CATALOGS.md) |
 | Entsprechende Gebietshierarchien anderer Staaten | 0,0 % | Umsetzungsschätzung · 5 % | Länderspezifische amtliche Modelle und Quellen ergänzen. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
 
-### Weltweites Wahlzentrum · 60,2 %
+### Weltweites Wahlzentrum · 60,5 %
 
 | Teilziel | Stand | Art / Untergewicht | Noch offen beziehungsweise Geltung | Beleg |
 | --- | ---: | --- | --- | --- |
 | Amtliches Bundestagswahlarchiv 2025 | 100,0 % | Abnahme des benannten Umfangs · 25 % | Bund, 16 Länder und 299 Wahlkreise importiert. | [data/elections/btw2025.json](../data/elections/btw2025.json) |
 | Erst-/Zweitstimme, Vergleich und Wahlbeteiligung | 100,0 % | Abnahme des benannten Umfangs · 15 % | Vorhandene Zahlen-/Nullwertdarstellung geprüft. | [tests/test_elections.cjs](../tests/test_elections.cjs) |
-| Internationaler Bestand amtlicher Wahlarchive | 35,0 % | Umsetzungsschätzung · 15 % | Zusätzlich liegen nationale Listensitze für alle zehn regulären Europawahlen vor. Weitere nationale Primärarchive bleiben offen. | [docs/WAHLARCHIV-ENTWICKLUNG.md](../docs/WAHLARCHIV-ENTWICKLUNG.md) |
+| Internationaler Bestand amtlicher Wahlarchive | 37,0 % | Umsetzungsschätzung · 15 % | Vier Primärarchive für DE, CA und NZ. Neuseeland hat zwei Wahlausgaben, mit Direktlink vom Kalender. Neue Ausgaben können über das Live-Wahlpaket eingespielt werden. Nationale Listensitze liegen für alle zehn regulären Europawahlen vor. Weitere nationale Primärarchive fehlen. | [docs/INTERNATIONALES-WAHLARCHIV.md](../docs/INTERNATIONALES-WAHLARCHIV.md) |
 | Automatisch gepflegter Wahlkalender | 83,0 % | Umsetzungsschätzung · 15 % | 25 belegte Termine aus 13 Ländern. 16 Termine an zwölf amtlichen Webseiten nachgeprüft. Terminbezogene Prüfdaten und die Ausfallbehandlung sind geprüft. Weitere Behörden und ein geplanter produktiver Lauf stehen aus. | [scripts/refresh_election_calendar.cjs](../scripts/refresh_election_calendar.cjs) |
 | Amtliche Live-Auszählung | 0,0 % | Umsetzungsschätzung · 15 % | Datenlieferung, Auszählungsstand, Korrekturen und Zeitstempel fehlen. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
 | Hochrechnungen | 0,0 % | Umsetzungsschätzung · 5 % | Belastbare Datenquelle und klare Status-/Methodenkennzeichnung fehlen. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
 | Reale Umfrage-Zeitreihen | 0,0 % | Umsetzungsschätzung · 5 % | RSS-Titelzählungen sind keine Wähleranteile. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
 | Wahlkampf-/Debatten-/Programmzentrum | 50,0 % | Umsetzungsschätzung · 5 % | Zwei historische Wahlen; Materialart, Suchfeld, 29 deutsche Parteiporträts und drei Debattenquellen. Weitere Länder, Wahlgänge und laufende Wahlkämpfe fehlen. | [docs/WAHLARCHIV-ENTWICKLUNG.md](../docs/WAHLARCHIV-ENTWICKLUNG.md) |
 
-### Parteien und Regierungsverzeichnisse · 47,3 %
+### Parteien und Regierungsverzeichnisse · 47,4 %
 
 | Teilziel | Stand | Art / Untergewicht | Noch offen beziehungsweise Geltung | Beleg |
 | --- | ---: | --- | --- | --- |
@@ -117,8 +119,8 @@ Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und A
 | Namenssuche, Aliase und nachladbarer Parteienkatalog | 100,0 % | Abnahme des benannten Umfangs · 5 % | 1.672 Namen mit Suchbegriffen. Direkter Wechsel von einer Parlamentswahl ins Länderregister und zurück. | [tests/test_party_filters.cjs](../tests/test_party_filters.cjs) |
 | Vollständig auditierte nationale Parteienregister | 0,0 % | gezählte Abdeckung · 15 % | Rechtsstatus, Regionalität und Aktualität pro Land separat prüfen. | [data/party-coverage.json](../data/party-coverage.json) |
 | Länder mit amtlichem Regierungs-Institutionseinstieg | 100,0 % | gezählte Abdeckung · 15 % | 195 Länder mit einem staatlichen Einstieg. Bei Fachbehörden ist das Ressort ausgewiesen. Kabinettsbesetzung und regelmäßige Nachprüfung bleiben eigene Aufgaben. | [data/governments.json](../data/governments.json) |
-| Vollständige aktuelle Kabinette/Amtsinhaber | 0,0 % | gezählte Abdeckung · 10 % | Acht quellenbelegte Mitgliederlisten und acht archivierte Fassungen sind verfügbar. Vollständige Amtszeiten und laufende Verifikation pro Land stehen aus. | [docs/GOVERNMENTS.md](../docs/GOVERNMENTS.md) |
-| Länder mit mindestens einer datierten Regierungsmitteilung | 4,1 % | gezählte Abdeckung · 5 % | 8 datierte Mitteilungen aus 8 Ländern sind erfasst. Eine durchgehende Chronik pro Land steht aus. | [data/government-events.json](../data/government-events.json) |
+| Vollständige aktuelle Kabinette/Amtsinhaber | 0,0 % | gezählte Abdeckung · 10 % | 10 quellenbelegte Mitgliederlisten und Archivstände mit 182 Amtszuordnungen. Suche nach Name, Ressort oder Land. Vollständige Amtszeiten und laufende Verifikation pro Land stehen aus. | [docs/GOVERNMENTS.md](../docs/GOVERNMENTS.md) |
+| Länder mit mindestens einer datierten Regierungsmitteilung | 5,1 % | gezählte Abdeckung · 5 % | 10 datierte Mitteilungen aus 10 Ländern sind erfasst. Eine durchgehende Chronik pro Land steht aus. | [data/government-events.json](../data/government-events.json) |
 | Automatisch gepflegte offizielle Parteiwebseiten/-feeds | 0,0 % | Umsetzungsschätzung · 5 % | Aktuell Recherche-Rezepte, keine verifizierten Feeds je Partei. | [data/party-source-plan.json](../data/party-source-plan.json) |
 | Direkte Wikipedia-Parteiverknüpfungen | 1,4 % | gezählte Abdeckung · 3 % | 27 Artikellinks für 23 verschiedene Partei-IDs von 1.672 Einträgen. Weitere Links prüfen. | [data/wikipedia-links.json](../data/wikipedia-links.json) |
 | Modulare YouTube-/Wikipedia-Recherchelinks | 100,0 % | Umsetzungsschätzung · 3 % | Bewusste externe Suche; keine automatisierte Social-Media-Sammlung. | [media.js](../media.js) |

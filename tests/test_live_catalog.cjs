@@ -69,6 +69,13 @@ try{
   const earlier=new Date(Date.parse(edition.day)-86_400_000).toISOString();
   assert.throws(()=>live.validate({...elections,published_at:earlier},"elections",codes),/source date/);
   assert.equal(edition.model.parliaments.records.length,elections.payload.parliaments.records.length);
+  assert.deepEqual(edition.model.internationalResults.get("NZ").editions.map(record=>record.date),["2026-11-07","2023-10-14"]);
+  const withoutOldElection=structuredClone(elections.payload);
+  withoutOldElection.international.elections=withoutOldElection.international.elections.filter(record=>record.date!=="2023-10-14");
+  assert.ok(live.isOlder(live.prepare("elections",withoutOldElection,codes),edition));
+  const badVotes=structuredClone(elections.payload);
+  badVotes.international.elections.at(-1).areas[0].rows[0].votes++;
+  assert.throws(()=>live.prepare("elections",badVotes,codes),/international election archive/);
   const legacy=live.prepare("elections",{calendar:elections.payload.calendar},codes);
   assert.ok(live.isOlder(legacy,edition));
   const earlierCalendar=structuredClone(elections.payload);

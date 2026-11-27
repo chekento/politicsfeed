@@ -67,6 +67,24 @@ try:
             assert cards.count()==20
             assert '2026-11-24' in cards.first.inner_text()
             assert page.get_by_label('Regierungsquellen sortieren',exact=True).evaluate('(el)=>el===document.activeElement')
+            cabinet=page.locator('.cabinet-workspace')
+            cabinet_search=cabinet.get_by_role('searchbox',name='Kabinette durchsuchen')
+            cabinet_search.fill('Babis Prime')
+            assert cabinet.locator('.cabinet-country[open] > .cabinet-members > .cabinet-member strong').all_text_contents()==['Andrej Babiš']
+            assert cabinet.get_by_role('status').inner_text()=='1 passende Amtszuordnungen'
+            assert cabinet_search.evaluate('(el)=>el===document.activeElement')
+            assert cards.count()==20
+            cabinet_search.fill('kein-treffer')
+            assert cabinet.locator('.cabinet-country').count()==0
+            assert 'Keine passenden' in cabinet.get_by_role('status').inner_text()
+            cabinet_search.fill('')
+            assert cabinet.locator('.cabinet-country').count()==10
+            page.get_by_label('Regierungsland auswählen',exact=True).select_option('CA')
+            cabinet_search.fill('MELANIE industry')
+            assert cabinet.locator('.cabinet-country[open] > .cabinet-members > .cabinet-member strong').all_text_contents()==['Mélanie Joly']
+            assert 'pm.gc.ca' in cabinet.get_by_role('link',name='Amtliche Kabinettsübersicht öffnen').get_attribute('href')
+            cabinet_search.fill('')
+            page.locator('.government-reset').click()
             assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
             page.screenshot(path=str(OUT/f'governments-{width}.png'),animations='disabled')
             # Main source controls and the newly added electoral label work in all bundled languages.
