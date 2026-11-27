@@ -1455,6 +1455,7 @@ function electionCalendarPanel(){
       card.dataset.calendarId=row.id;
       body.append(E("strong","",flag(row.country)+" "+countryName(row.country)+(row.area?" · "+row.area:"")),info(L(api.kinds[row.kind])+(row.round?" · "+L("calendarRound",{number:row.round}):"")+(row.delta===0?" · "+L("calendarDayToday"):"")));
       if(row.note)body.append(info(row.note));
+      if(row.source_checked_on)body.append(info(L("calendarSourceChecked",{date:localDate(row.source_checked_on,{dateStyle:"medium"})})));
       card.append(date,body,A(row.authority+" ↗",row.url,"btn outline"));results.append(card);
     }
   }

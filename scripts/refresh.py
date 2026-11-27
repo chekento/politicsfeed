@@ -326,12 +326,11 @@ def publish_snapshot(snapshot, path=OUTPUT):
     return True
 
 
-def main():
-    config = json.loads(CONFIG.read_text(encoding="utf-8"))
-    previous = json.loads(OUTPUT.read_text(encoding="utf-8")) if OUTPUT.exists() else {}
-    fresh, statuses, errors = collect(config["sources"])
+def refresh_snapshot(sources, output, health_path, history_path, collector=collect):
+    previous = json.loads(output.read_text(encoding="utf-8")) if output.exists() else {}
+    fresh, statuses, errors = collector(sources)
     checked = now()
-    old_health = json.loads(HISTORY_PATH.read_text(encoding="utf-8")) if HISTORY_PATH.exists() else {}
+    old_health = json.loads(health_path.read_text(encoding="utf-8")) if health_path.exists() else {}
     health,health_metrics = update_history(old_health,statuses,checked)
     for entry in statuses:
         summary = health_metrics.get(entry["id"],{})
@@ -356,7 +355,7 @@ def main():
     combined = snapshot_articles(combined)
     combined = enrich_articles(combined)
     # First-seen collection metrics are distinct from publication dates/events.
-    prior_history = json.loads(NEWS_HISTORY.read_text(encoding="utf-8")) if NEWS_HISTORY.exists() else {}
+    prior_history = json.loads(history_path.read_text(encoding="utf-8")) if history_path.exists() else {}
     news_history = aggregate_news(prior_history,combined,checked,topic_classifier=classify_topics)
     groups = group_headlines(combined)
     active = [s for s in statuses if s["state"] != "disabled"]
@@ -375,9 +374,16 @@ def main():
                     "literal_geo_mentions": sum(len(a["geo_mentions"]) for a in combined)},
         "notice": "RSS titles and outbound publisher links only. Fresh vs stale marked. Title-based place mentions and similarity groups are unverified leads, NOT event locations or confirmed event identities. No verified election results. Source usage rights pending review.",
     }
-    write_report(health)
-    write_news_history(news_history)
-    if not publish_snapshot(result):
+    write_report(health, health_path)
+    write_news_history(news_history, history_path)
+    publish_snapshot(result, output)
+    return result
+
+
+def main():
+    config = json.loads(CONFIG.read_text(encoding="utf-8"))
+    result = refresh_snapshot(config["sources"], OUTPUT, HISTORY_PATH, NEWS_HISTORY)
+    if result["status"] == "stale":
         print("PoliticsFeed: all sources unavailable, previous snapshot retained")
     print("PoliticsFeed:", result["summary"], "status=", result["status"])
 

@@ -33,6 +33,19 @@ python3 scripts/refresh.py &&
 
 Den Ordner `https://…/live-data/v1/` in der App verbinden. Dateien ohne Weiterleitungen und mit `Content-Type: application/json` ausliefern. Für die Web-App auf einer anderen Domain den entsprechenden Origin per CORS freigeben. Das Paket enthält ausschließlich freigegebene Daten und keine App-Dateien, Zugangsdaten oder Einstellungen. Backups des veröffentlichten Ordners erhalten die letzte gültige Ausgabe und deren Zeitstempel.
 
+## Regelmäßiger Nachrichtenlauf auf Linux
+
+Der Serverlauf verwendet ausschließlich aktive Quellen aus `config/live-news-publication.json`. Er führt Beschaffung, Prüfung und atomaren Export zusammen. Arbeitsdateien und das Protokoll des letzten Versuchs liegen im privaten Verzeichnis. Das öffentliche Verzeichnis enthält `v1/news.json`. Ein gleichzeitig gestarteter Lauf endet ohne erneuten Abruf. Bei einem Totalausfall meldet der Lauf einen Fehler und erhält die zuletzt veröffentlichte Ausgabe.
+
+```sh
+python3 scripts/run_live_news.py --state-dir /var/lib/politicsfeed --output /srv/www/live-data
+node scripts/check_live_news.cjs /srv/www/live-data/v1/news.json 120
+```
+
+Die [Dienst- und Timer-Vorlagen](../deploy/systemd/) erwarten den Checkout in `/opt/politicsfeed`, das Dienstkonto `politicsfeed` und Schreibzugriff auf `/srv/www/live-data`. Der Timer startet den Lauf zweimal pro Stunde. Der Webserver liefert weiterhin nur das öffentliche Verzeichnis aus. Das Prüfkommando akzeptiert den lokalen Dateipfad oder den verbundenen HTTPS-Ordner und meldet Zeitstand, Quellen und Titelzahl. Es meldet einen Fehler bei fehlender Datei, fehlerhaftem Datenvertrag oder zu altem Quellenabruf. Das Zeitlimit von 120 Minuten kann der Betreiber anpassen.
+
+Der Lauf wurde mit fünf tatsächlich abgerufenen Feeds und zusätzlich mit simuliertem Ausfall geprüft. Die Vorlagen sind für die Installation auf einem eigenen Server bereit. Ein produktiver Host und ein Alarmempfänger stehen aus.
+
 ## Schnittstelle für weitere Daten und App-Versionen
 
 Der JSON-Umschlag enthält `schema: 1`, einen unveränderlichen Paketnamen, `published_at` als UTC-Zeitstempel und `payload`. Partei-ID, Wahldatum-ID und Institutions-ID bleiben bei Korrekturen stabil. Innerhalb eines Pakets wird eine vollständige geprüfte Ausgabe bereitgestellt. Änderungen am Parteienregister und an seiner Abdeckung werden als eine Ausgabe übernommen. Institutionen und zugehörige Chronik werden gemeinsam geprüft.
@@ -57,9 +70,9 @@ Ab Lab 0.1.44 ergänzen die verbundenen Nachrichten den Newsroom. Die App prüft
 
 ## Amtliche Termine gezielt nachpflegen
 
-Der Wahlkalender enthält 21 Termine aus zwölf Ländern. Die App filtert nach Land, Wahltyp und Zeitraum. Monatsauswahl und Textsuche nach Land, Region oder Wahlbehörde lassen sich damit kombinieren. Jeder Termin verlinkt seinen amtlichen Beleg.
+Der Wahlkalender enthält 25 Termine aus 13 Ländern. Die App filtert nach Land, Wahltyp und Zeitraum. Monatsauswahl und Textsuche nach Land, Region oder Wahlbehörde lassen sich damit kombinieren. Jeder Termin verlinkt seinen amtlichen Beleg und zeigt das Prüfdatum, wenn es erfasst wurde.
 
-Für die Niederlande (Kiesraad) und die Schweiz (Bundeskanzlei) kann ein redaktioneller Lauf die veröffentlichten Termine prüfen.
+Ein redaktioneller Lauf kann 16 Termine auf zwölf amtlichen Webseiten prüfen. Er berücksichtigt Australien, Deutschland, Estland, Finnland, Kanada, die Niederlande, Norwegen, die Schweiz und das Vereinigte Königreich.
 
 ```sh
 node scripts/refresh_election_calendar.cjs
@@ -67,4 +80,4 @@ node scripts/refresh_election_calendar.cjs --write
 node tests/test_election_calendar_refresh.cjs
 ```
 
-Der erste Aufruf zeigt die beiden gefundenen Termine und vorgeschlagene Änderungen. `--write` übernimmt Änderungen erst, wenn beide Quellseiten je einen eindeutigen Termin liefern. Ein neuer Wahljahrgang bleibt neben älteren Datensätzen erhalten. Wechselt eine Behörde die URL oder das Veröffentlichungsformat, muss die betroffene Regel geprüft werden. Die übrigen Behörden bleiben in redaktioneller Pflege. Das Datenpaket für verbundene Clients wird über den vorhandenen Live-Katalog veröffentlicht.
+Der erste Aufruf zeigt die gefundenen Termine und vorgeschlagenen Änderungen. `--write` übernimmt eindeutig belegte Termine und deren Prüfdatum. Bei einer ausgefallenen oder mehrdeutigen Quelle bleibt der zugehörige Termin erhalten und der Lauf meldet einen Fehler. Ein neuer Wahljahrgang bleibt neben älteren Datensätzen erhalten. Zeitfenster ohne konkreten Wahltag übernimmt der Prüfer nicht. Das Datenpaket für verbundene Clients wird über den vorhandenen Live-Katalog veröffentlicht.

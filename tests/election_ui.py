@@ -34,6 +34,13 @@ try:
    query.fill('Kiesraad')
    assert page.locator('.calendar-date[data-calendar-id="nl-provinciale-staten-2027"]').is_visible()
    assert page.locator('.calendar-date').count()==1
+   query.fill('Mississippi')
+   mississippi=page.locator('.calendar-date[data-calendar-id="us-mississippi-2027"]')
+   assert mississippi.locator('time').get_attribute('datetime')=='2027-11-02'
+   assert 'Quelle geprüft am' in mississippi.inner_text()
+   assert mississippi.locator('a').get_attribute('href').startswith('https://www.sos.ms.gov/')
+   query.fill('Prince Edward Island')
+   assert page.locator('.calendar-date[data-calendar-id="ca-pei-2027"]').is_visible()
    query.fill('')
    page.locator('[data-calendar-filter="country"]').select_option('FR')
    page.locator('[data-calendar-filter="kind"]').select_option('regional')

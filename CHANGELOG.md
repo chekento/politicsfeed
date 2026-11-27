@@ -1,3 +1,9 @@
+# Lab 0.1.45 · 27.11.2026
+
+- Der Wahlkalender enthält 25 belegte Termine aus 13 Ländern. Neu sind Wales, Prince Edward Island, Mississippi und Greater London. 16 Termine lassen sich direkt gegen ihre Amtsseiten nachprüfen. Eine Quellenprüfung wird am Termin angezeigt.
+- Der Serverlauf erzeugt `v1/news.json` aus den geprüften RSS-Quellen. Parallele Läufe werden übersprungen. Bei einem Totalausfall bleibt die zuletzt veröffentlichte Datei bestehen.
+- Mitgelieferte systemd-Vorlagen und ein Prüfkommando decken den regelmäßigen Abruf und die Kontrolle des Nachrichtenstands auf einem eigenen Host ab.
+
 # Lab 0.1.44 · 27.11.2026
 
 - Web und Android übernehmen Nachrichten und deren Quellenregister über die vorhandene Live-Datenverbindung. Das optionale Paket bleibt nach erfolgreichem Abruf offline nutzbar.

@@ -1,6 +1,6 @@
 # PoliticsFeed · detaillierter Entwicklungsstand 2026-11-27
 
-**Gewichtete Gesamt-Umsetzungsschätzung: 68,5 %**, berechnet aus **92 Teilzielen**. Quellstand: Lab 0.1.44 mit Live-Nachrichtenpaket für Web und Android. Letzte Test-APK: `0.1.44-lab`.
+**Gewichtete Gesamt-Umsetzungsschätzung: 70,1 %**, berechnet aus **92 Teilzielen**. Quellstand: Lab 0.1.45 mit geplantem Nachrichtenlauf und erweitertem Wahlkalender. Letzte Test-APK: `0.1.45-lab`.
 
 Gewichtete Umsetzungsschätzung der vereinbarten Gesamtvision, aus einzeln benannten Teilzielen. Keine Messung vollständiger Datenqualität oder Fehlerfreiheit. 100 % gilt nur für den ausdrücklich benannten Umfang. Unbewertete Abnahmen erhalten keine Fertigstellungsgutschrift, ohne eine schlechte visuelle Qualität zu behaupten.
 
@@ -10,14 +10,14 @@ Designabgleich: 34 von 50 Kriterien erreicht. Vorlagen für 9 von zehn Ansichten
 
 | Bereich | Gewicht | Umsetzungsstand |
 | --- | ---: | ---: |
-| Nachrichten und weltweite Quellen | 20 % | 67,2 % |
+| Nachrichten und weltweite Quellen | 20 % | 72,0 % |
 | Interaktive Karten | 15 % | 88,8 % |
 | Deutschland bis zur Kommune | 12 % | 70,5 % |
-| Weltweites Wahlzentrum | 12 % | 57,5 % |
+| Weltweites Wahlzentrum | 12 % | 60,2 % |
 | Parteien und Regierungsverzeichnisse | 10 % | 47,3 % |
 | Responsive App und Bedienung | 8 % | 78,5 % |
 | Diagramme und Datenauswertung | 6 % | 97,0 % |
-| Betrieb und Quellenfreigaben | 8 % | 30,0 % |
+| Betrieb und Quellenfreigaben | 8 % | 35,0 % |
 | Qualitätssicherung | 4 % | 80,0 % |
 | Versionierung und Veröffentlichung | 2 % | 50,0 % |
 | Einstellungen und persönlicher Fokus | 3 % | 96,8 % |
@@ -46,14 +46,14 @@ Designabgleich: 34 von 50 Kriterien erreicht. Vorlagen für 9 von zehn Ansichten
 | Europäische Wahlstatistik | 1711 nationale Listenergebnisse | 212 Beteiligungswerte in 16 Wahljahren |
 | Wahlkampfmaterial | 56 Quellen in 2 Wahlen | Programme, Porträts und Debatten |
 | Internationale Institutionen | 20 Profile, 11 Ereignisse, 49 Pressemitteilungen | Kuratierte Auswahl mit getrennten Ereignistypen und Quellenlinks |
-| Amtlicher Wahlkalender | 21 Termine in 12 Ländern | Quellenprüfung per Skript für zwei Behörden |
-| Offline-UI | 618 eigene Schlüssel je DE/EN/FR/ES | Vier teilweise lokalisierte Sprachen, kein Anteil aller Sprachen der Welt |
+| Amtlicher Wahlkalender | 25 Termine in 13 Ländern | Quellenprüfung per Skript für zwei Behörden |
+| Offline-UI | 619 eigene Schlüssel je DE/EN/FR/ES | Vier teilweise lokalisierte Sprachen, kein Anteil aller Sprachen der Welt |
 
 ## Alle Teilziele
 
 Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und Abnahme eines konkret benannten Umfangs. Die Untergewichte werden innerhalb eines Bereichs zu 100 % summiert; Bereichsgewichte stehen oben. 100 % einer Prüfsuite bedeutet ausschließlich: die angeforderten vorhandenen Fälle bestehen.
 
-### Nachrichten und weltweite Quellen · 67,2 %
+### Nachrichten und weltweite Quellen · 72,0 %
 
 | Teilziel | Stand | Art / Untergewicht | Noch offen beziehungsweise Geltung | Beleg |
 | --- | ---: | --- | --- | --- |
@@ -64,7 +64,7 @@ Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und A
 | Kombinierte RSS-Suche mit AND/OR/Phrasen/Ausschlüssen | 100,0 % | Umsetzungsschätzung · 10 % | Stichwortsyntax und kombinierbarer Veröffentlichungsbereich mit einschließlichen UTC-Grenzen geprüft. | [news-filter.js](../news-filter.js) |
 | Bewusst gestartete Live-Recherche | 90,0 % | Umsetzungsschätzung · 10 % | Provider-Verfügbarkeit und Rate-Limits bleiben offen. | [live-news.js](../live-news.js) |
 | Persönliche Themen-/Begriffs-/Frischepriorität | 100,0 % | Umsetzungsschätzung · 8 % | Vorhandene Regeln und Gewichte; kein politisches Inferenzprofil. | [ranking.js](../ranking.js) |
-| Produktiver automatischer Snapshot-Dienst | 20,0 % | Umsetzungsschätzung · 12 % | Collector und separater Nachrichtenexport funktionieren zusammen. Ein dauerhaft geplanter Lauf mit Produktionshosting und Überwachung steht aus. | [docs/LIVE-CATALOGS.md](../docs/LIVE-CATALOGS.md) |
+| Produktiver automatischer Snapshot-Dienst | 60,0 % | Umsetzungsschätzung · 12 % | Geplanter Linux-Lauf, verbindliche Exportauswahl und Veröffentlichung mit Rückfall auf die letzte gültige Datei wurden geprüft. Produktive Installation und Dauerbetrieb stehen aus. | [docs/LIVE-CATALOGS.md](../docs/LIVE-CATALOGS.md) |
 | Quellenzustand, Verlauf und Einzel-Ausschlüsse | 100,0 % | Umsetzungsschätzung · 5 % | Produktiver Dauerbetrieb separat offen. | [source-analytics.js](../source-analytics.js) |
 | Parteinamenfilter und Newsroom-Übergabe | 100,0 % | Umsetzungsschätzung · 4 % | Wörtliche Namenszuordnung; keine Ereignis- oder Verantwortungsbestätigung. | [parties.js](../parties.js) |
 
@@ -95,14 +95,14 @@ Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und A
 | Automatische Übernahme neuer amtlicher Gebietsausgaben | 55,0 % | Umsetzungsschätzung · 10 % | Der Client übernimmt veröffentlichte Verzeichnisse, Kreisgrenzen und Gemeindegrenzen gemeinsam und hält die letzte gültige Ausgabe offline vor. Automatische Beschaffung, redaktionelle Prüfung neuer Amtsausgaben und zentraler Betrieb stehen aus. | [docs/LIVE-CATALOGS.md](../docs/LIVE-CATALOGS.md) |
 | Entsprechende Gebietshierarchien anderer Staaten | 0,0 % | Umsetzungsschätzung · 5 % | Länderspezifische amtliche Modelle und Quellen ergänzen. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
 
-### Weltweites Wahlzentrum · 57,5 %
+### Weltweites Wahlzentrum · 60,2 %
 
 | Teilziel | Stand | Art / Untergewicht | Noch offen beziehungsweise Geltung | Beleg |
 | --- | ---: | --- | --- | --- |
 | Amtliches Bundestagswahlarchiv 2025 | 100,0 % | Abnahme des benannten Umfangs · 25 % | Bund, 16 Länder und 299 Wahlkreise importiert. | [data/elections/btw2025.json](../data/elections/btw2025.json) |
 | Erst-/Zweitstimme, Vergleich und Wahlbeteiligung | 100,0 % | Abnahme des benannten Umfangs · 15 % | Vorhandene Zahlen-/Nullwertdarstellung geprüft. | [tests/test_elections.cjs](../tests/test_elections.cjs) |
 | Internationaler Bestand amtlicher Wahlarchive | 35,0 % | Umsetzungsschätzung · 15 % | Zusätzlich liegen nationale Listensitze für alle zehn regulären Europawahlen vor. Weitere nationale Primärarchive bleiben offen. | [docs/WAHLARCHIV-ENTWICKLUNG.md](../docs/WAHLARCHIV-ENTWICKLUNG.md) |
-| Automatisch gepflegter Wahlkalender | 65,0 % | Umsetzungsschätzung · 15 % | 21 belegte Termine in zwölf Ländern. Monatsfilter, Suche und Quellenprüfer für die Niederlande und die Schweiz vorhanden. Weitere Quellen, geplante Läufe und produktiver Datenserver stehen aus. | [scripts/refresh_election_calendar.cjs](../scripts/refresh_election_calendar.cjs) |
+| Automatisch gepflegter Wahlkalender | 83,0 % | Umsetzungsschätzung · 15 % | 25 belegte Termine aus 13 Ländern. 16 Termine an zwölf amtlichen Webseiten nachgeprüft. Terminbezogene Prüfdaten und die Ausfallbehandlung sind geprüft. Weitere Behörden und ein geplanter produktiver Lauf stehen aus. | [scripts/refresh_election_calendar.cjs](../scripts/refresh_election_calendar.cjs) |
 | Amtliche Live-Auszählung | 0,0 % | Umsetzungsschätzung · 15 % | Datenlieferung, Auszählungsstand, Korrekturen und Zeitstempel fehlen. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
 | Hochrechnungen | 0,0 % | Umsetzungsschätzung · 5 % | Belastbare Datenquelle und klare Status-/Methodenkennzeichnung fehlen. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
 | Reale Umfrage-Zeitreihen | 0,0 % | Umsetzungsschätzung · 5 % | RSS-Titelzählungen sind keine Wähleranteile. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
@@ -148,17 +148,17 @@ Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und A
 | Fehlende Werte, Cache und Zeitstände verständlich | 100,0 % | Abnahme des benannten Umfangs · 10 % | Keine erfundenen Nullwerte für unbekannte Daten. | [tests/test_charts.cjs](../tests/test_charts.cjs) |
 | Weitere reale politische Zeitreihen | 70,0 % | Umsetzungsschätzung · 10 % | Wahlbeteiligung und Zusammensetzung des Europäischen Parlaments mit Landesvergleich. Weitere Institutionen und nationale Zeitreihen bleiben offen. | [docs/WAHLARCHIV-ENTWICKLUNG.md](../docs/WAHLARCHIV-ENTWICKLUNG.md) |
 
-### Betrieb und Quellenfreigaben · 30,0 %
+### Betrieb und Quellenfreigaben · 35,0 %
 
 | Teilziel | Stand | Art / Untergewicht | Noch offen beziehungsweise Geltung | Beleg |
 | --- | ---: | --- | --- | --- |
 | Offline-Grundbetrieb und Verzicht auf Tracking | 100,0 % | Umsetzungsschätzung · 20 % | Keine gespeicherten GPS-Koordinaten oder politischen Inferenzprofile. | [android/src/main/AndroidManifest.xml](../android/src/main/AndroidManifest.xml) |
-| Produktiver Snapshot-HTTPS-Endpunkt | 25,0 % | Umsetzungsschätzung · 20 % | Web und Android unterstützen den editierbaren HTTPS-Datenserver und übernehmen Nachrichten offline. Der Weg ist mit Testdaten geprüft. Der Produktionsendpunkt steht aus. | [tests/live_catalog_ui.py](../tests/live_catalog_ui.py) |
+| Produktiver Snapshot-HTTPS-Endpunkt | 35,0 % | Umsetzungsschätzung · 20 % | Versioniertes Paket aus einem echten RSS-Lauf und HTTPS-Prüfkommando sind vorhanden. Ein produktiver Webhost steht aus. | [tests/test_live_news_operations.py](../tests/test_live_news_operations.py) |
 | Produktive Google-Übersetzung | 0,0 % | Umsetzungsschätzung · 15 % | Kein aktiver Google-Cloud-Übersetzungsdienst freigegeben/deployt. | [docs/TRANSLATION.md](../docs/TRANSLATION.md) |
 | Serveradapter/Zielsprachen-/Platzhaltervalidierung | 100,0 % | Abnahme des benannten Umfangs · 5 % | Vorbereiteter Adapter lokal geprüft; kein Nachweis eines aktiven Dienstes. | [services/google_translation.py](../services/google_translation.py) |
 | Produktive Cloud-Identität, Quoten und Kostenkontrolle | 0,0 % | Umsetzungsschätzung · 5 % | Für tatsächlichen Betrieb noch einzurichten. | [docs/TRANSLATION.md](../docs/TRANSLATION.md) |
 | Abgeschlossene Quellen-/Weiterverwendungsfreigaben | 0,0 % | Umsetzungsschätzung · 15 % | Quellenbeleg allein ersetzt keine Freigabe aller geplanten Verwendungen. | [docs/COMPLIANCE.md](../docs/COMPLIANCE.md) |
-| Produktives Monitoring und Wartungsbetrieb | 0,0 % | Umsetzungsschätzung · 10 % | Lokale Prüfsuiten ersetzen keinen überwachten Dauerbetrieb. | [docs/ROADMAP.md](../docs/ROADMAP.md) |
+| Produktives Monitoring und Wartungsbetrieb | 30,0 % | Umsetzungsschätzung · 10 % | Quellenalter, Vertragsprüfung und der Zustand des letzten Abrufs sind per Kommando prüfbar. Alarmierung und dauerhafter Betrieb stehen aus. | [scripts/check_live_news.cjs](../scripts/check_live_news.cjs) |
 | Abgeschlossene Betreiber-/Store-Veröffentlichungsunterlagen | 0,0 % | Umsetzungsschätzung · 10 % | Endgültige Freigabeunterlagen vor öffentlicher Version fertigstellen. | [docs/COMPLIANCE.md](../docs/COMPLIANCE.md) |
 
 ### Qualitätssicherung · 80,0 %

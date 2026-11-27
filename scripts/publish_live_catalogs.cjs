@@ -7,7 +7,7 @@ const live=require("../live-catalog.js");
 const {MAX_BYTES,validate:validateSnapshot}=require("../snapshot-sync.js");
 const {codes}=require("../config/countries.json");
 const root=path.resolve(__dirname,"..");
-const json=file=>JSON.parse(fs.readFileSync(path.join(root,file),"utf8"));
+const json=file=>JSON.parse(fs.readFileSync(path.resolve(root,file),"utf8"));
 
 function newsPayload(catalog,snapshot,publication){
   validateSnapshot(snapshot);
@@ -49,15 +49,17 @@ const payloads={
     governments:()=>({registry:json("data/governments.json"),chronicle:json("data/government-events.json"),legislatures:json("data/legislatures.json"),cabinets:json("data/cabinets.json"),cabinetHistory:json("data/cabinet-history.json"),coalitions:json("data/coalitions.json")})
 };
 
-function loadPayload(dataset){
+function loadPayload(dataset,newsSnapshot){
   if(!Object.hasOwn(payloads,dataset))throw Error("Unknown dataset: "+dataset);
+  if(dataset==="news"&&newsSnapshot)
+    return newsPayload(json("config/sources.json"),json(newsSnapshot),json("config/live-news-publication.json"));
   return payloads[dataset]();
 }
 
-function publish(output,issuedAt, selected=Object.keys(live.limits)){
+function publish(output,issuedAt, selected=Object.keys(live.limits),newsSnapshot){
   const directory=path.join(output,"v1");
   const files=selected.map(dataset=>{
-    const payload=loadPayload(dataset);
+    const payload=loadPayload(dataset,newsSnapshot);
     const envelope={schema:1,dataset,published_at:issuedAt,payload};
     live.validate(envelope,dataset,codes);
     const file=path.join(directory,dataset+".json");
@@ -81,12 +83,16 @@ function publish(output,issuedAt, selected=Object.keys(live.limits)){
   }
 }
 if(require.main===module){
-  const [output,issuedAt,...datasets]=process.argv.slice(2);
-  if(!output||!issuedAt||new Set(datasets).size!==datasets.length){
-    console.error("node scripts/publish_live_catalogs.cjs OUTPUT YYYY-MM-DDTHH:mm:ss.sssZ [elections parties governments regions news]");
+  const [output,issuedAt,...args]=process.argv.slice(2);
+  const option=args.indexOf("--news-snapshot");
+  const datasets=option<0?args:args.slice(0,option);
+  const newsSnapshot=option<0?null:args[option+1];
+  if(!output||!issuedAt||new Set(datasets).size!==datasets.length||
+     option>=0&&(!newsSnapshot||newsSnapshot.startsWith("--")||option+2!==args.length||!datasets.includes("news"))){
+    console.error("node scripts/publish_live_catalogs.cjs OUTPUT UTC_TIMESTAMP [elections parties governments regions news] [--news-snapshot PATH]");
     process.exitCode=2;
   }else{
-    try{publish(path.resolve(output),issuedAt,datasets.length?datasets:undefined)}
+    try{publish(path.resolve(output),issuedAt,datasets.length?datasets:undefined,newsSnapshot&&path.resolve(newsSnapshot))}
     catch(error){console.error(error.message);process.exitCode=1}
   }
 }

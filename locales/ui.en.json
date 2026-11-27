@@ -600,6 +600,7 @@
     "calendarLocalDays": "Based on the date in the electoral area",
     "calendarSourced": "Official source for each event",
     "calendarChecked": "Sources checked on {date}. Selected official announcements.",
+    "calendarSourceChecked": "Source checked on {date}",
     "calendarUnavailable": "The election calendar could not be loaded.",
     "calendarMapUpcoming": "Upcoming events in the election calendar",
     "newsDateFrom": "Published from (UTC)",

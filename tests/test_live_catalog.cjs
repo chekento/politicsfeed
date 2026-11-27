@@ -6,6 +6,7 @@ const path=require("node:path");
 const {mock}=require("node:test");
 const live=require("../live-catalog.js");
 const {publish,loadPayload,newsPayload}=require("../scripts/publish_live_catalogs.cjs");
+const {checkFreshness}=require("../scripts/check_live_news.cjs");
 const {codes}=require("../config/countries.json");
 const sourceDays=Object.keys(live.limits).map(name=>live.prepare(name,loadPayload(name),codes).day);
 const issued=sourceDays.sort().at(-1)+"T12:00:00.000Z";
@@ -19,6 +20,8 @@ try{
   const newsAt=new Date(Date.parse(loadPayload("news").snapshot.checked_at)+60000).toISOString();
   publish(dir,newsAt,["news"]);
   const news=read("news");
+  assert.equal(checkFreshness(news,120,Date.parse(newsAt)).status,"ok");
+  assert.throws(()=>checkFreshness(news,120,Date.parse(newsAt)+180*60000),/exceeds/);
   assert.equal(live.validate(news,"news",codes).model.catalog.sources.length,5);
   const selected=new Set(require("../config/live-news-publication.json").source_ids);
   assert.deepEqual(new Set(news.payload.snapshot.sources.map(row=>row.id)),selected);
@@ -70,6 +73,8 @@ try{
   assert.ok(live.isOlder(legacy,edition));
   const earlierCalendar=structuredClone(elections.payload);
   earlierCalendar.calendar.checked_on="2026-11-01";
+  assert.throws(()=>live.prepare("elections",earlierCalendar,codes),/elections/);
+  for(const row of earlierCalendar.calendar.events)delete row.source_checked_on;
   assert.ok(live.isOlder(live.prepare("elections",earlierCalendar,codes),edition));
   const corrupt=structuredClone(elections.payload);
   const entry=corrupt.parliaments.records.find(r=>r.rows.length>0);

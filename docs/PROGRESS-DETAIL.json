@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "as_of": "2026-11-27",
-  "build": "0.1.44-lab",
+  "build": "0.1.45-lab",
   "method": "Gewichtete Umsetzungsschätzung der vereinbarten Gesamtvision, aus einzeln benannten Teilzielen. Keine Messung vollständiger Datenqualität oder Fehlerfreiheit. 100 % gilt nur für den ausdrücklich benannten Umfang. Unbewertete Abnahmen erhalten keine Fertigstellungsgutschrift, ohne eine schlechte visuelle Qualität zu behaupten.",
   "historical_baseline": {
     "estimate": 49.38,
@@ -28,7 +28,7 @@
     "germany_districts": 401,
     "germany_municipalities": 10747,
     "germany_directory_edition": "2026-01-31",
-    "ui_keys": 618,
+    "ui_keys": 619,
     "ui_languages": [
       "de",
       "en",
@@ -39,8 +39,8 @@
     "world_countries_with_geometry": 195,
     "wikipedia_links": 27,
     "wikipedia_party_ids": 23,
-    "election_calendar_dates": 21,
-    "election_calendar_countries": 12,
+    "election_calendar_dates": 25,
+    "election_calendar_countries": 13,
     "reference_screens_available": 9,
     "reference_checks_passed": 34,
     "district_boundaries": 401,
@@ -129,9 +129,9 @@
         {
           "task": "Produktiver automatischer Snapshot-Dienst",
           "weight": 12,
-          "percent": 20,
+          "percent": 60,
           "basis": "Umsetzungsschätzung",
-          "next": "Collector und separater Nachrichtenexport funktionieren zusammen. Ein dauerhaft geplanter Lauf mit Produktionshosting und Überwachung steht aus.",
+          "next": "Geplanter Linux-Lauf, verbindliche Exportauswahl und Veröffentlichung mit Rückfall auf die letzte gültige Datei wurden geprüft. Produktive Installation und Dauerbetrieb stehen aus.",
           "evidence": "docs/LIVE-CATALOGS.md"
         },
         {
@@ -331,9 +331,9 @@
         {
           "task": "Automatisch gepflegter Wahlkalender",
           "weight": 15,
-          "percent": 65,
+          "percent": 83,
           "basis": "Umsetzungsschätzung",
-          "next": "21 belegte Termine in zwölf Ländern. Monatsfilter, Suche und Quellenprüfer für die Niederlande und die Schweiz vorhanden. Weitere Quellen, geplante Läufe und produktiver Datenserver stehen aus.",
+          "next": "25 belegte Termine aus 13 Ländern. 16 Termine an zwölf amtlichen Webseiten nachgeprüft. Terminbezogene Prüfdaten und die Ausfallbehandlung sind geprüft. Weitere Behörden und ein geplanter produktiver Lauf stehen aus.",
           "evidence": "scripts/refresh_election_calendar.cjs"
         },
         {
@@ -603,10 +603,10 @@
         {
           "task": "Produktiver Snapshot-HTTPS-Endpunkt",
           "weight": 20,
-          "percent": 25,
+          "percent": 35,
           "basis": "Umsetzungsschätzung",
-          "next": "Web und Android unterstützen den editierbaren HTTPS-Datenserver und übernehmen Nachrichten offline. Der Weg ist mit Testdaten geprüft. Der Produktionsendpunkt steht aus.",
-          "evidence": "tests/live_catalog_ui.py"
+          "next": "Versioniertes Paket aus einem echten RSS-Lauf und HTTPS-Prüfkommando sind vorhanden. Ein produktiver Webhost steht aus.",
+          "evidence": "tests/test_live_news_operations.py"
         },
         {
           "task": "Produktive Google-Übersetzung",
@@ -643,10 +643,10 @@
         {
           "task": "Produktives Monitoring und Wartungsbetrieb",
           "weight": 10,
-          "percent": 0,
+          "percent": 30,
           "basis": "Umsetzungsschätzung",
-          "next": "Lokale Prüfsuiten ersetzen keinen überwachten Dauerbetrieb.",
-          "evidence": "docs/ROADMAP.md"
+          "next": "Quellenalter, Vertragsprüfung und der Zustand des letzten Abrufs sind per Kommando prüfbar. Alarmierung und dauerhafter Betrieb stehen aus.",
+          "evidence": "scripts/check_live_news.cjs"
         },
         {
           "task": "Abgeschlossene Betreiber-/Store-Veröffentlichungsunterlagen",
@@ -869,5 +869,5 @@
       ]
     }
   ],
-  "source_stage": "Lab 0.1.44 mit Live-Nachrichtenpaket für Web und Android"
+  "source_stage": "Lab 0.1.45 mit geplantem Nachrichtenlauf und erweitertem Wahlkalender"
 }

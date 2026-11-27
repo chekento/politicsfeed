@@ -30,7 +30,8 @@
       "day": "2027-03-07",
       "zone": "Europe/Tallinn",
       "authority": "State Electoral Office",
-      "url": "https://www.valimised.ee/en/riigikogu-elections-2027"
+      "url": "https://www.valimised.ee/en/riigikogu-elections-2027",
+      "source_checked_on": "2026-11-27"
     },
     {
       "id": "au-nsw-2027",
@@ -40,7 +41,8 @@
       "day": "2027-03-13",
       "zone": "Australia/Sydney",
       "authority": "NSW Electoral Commission",
-      "url": "https://elections.nsw.gov.au/elections/state-elections/2027-nsw-state-election"
+      "url": "https://elections.nsw.gov.au/elections/state-elections/2027-nsw-state-election",
+      "source_checked_on": "2026-11-27"
     },
     {
       "id": "nl-provinciale-staten-2027",
@@ -50,7 +52,8 @@
       "day": "2027-03-17",
       "zone": "Europe/Amsterdam",
       "authority": "Kiesraad",
-      "url": "https://www.kiesraad.nl/verkiezingen/provinciale-staten"
+      "url": "https://www.kiesraad.nl/verkiezingen/provinciale-staten",
+      "source_checked_on": "2026-11-27"
     },
     {
       "id": "de-sh-2027",
@@ -60,7 +63,8 @@
       "day": "2027-04-18",
       "zone": "Europe/Berlin",
       "authority": "Die Bundeswahlleiterin",
-      "url": "https://www.bundeswahlleiterin.de/service/wahltermine.html"
+      "url": "https://www.bundeswahlleiterin.de/service/wahltermine.html",
+      "source_checked_on": "2026-11-27"
     },
     {
       "id": "de-sl-2027",
@@ -70,7 +74,8 @@
       "day": "2027-04-18",
       "zone": "Europe/Berlin",
       "authority": "Die Bundeswahlleiterin",
-      "url": "https://www.bundeswahlleiterin.de/service/wahltermine.html"
+      "url": "https://www.bundeswahlleiterin.de/service/wahltermine.html",
+      "source_checked_on": "2026-11-27"
     },
     {
       "id": "fi-eduskunta-2027",
@@ -80,7 +85,8 @@
       "day": "2027-04-18",
       "zone": "Europe/Helsinki",
       "authority": "Helsingin kaupunki",
-      "url": "https://www.hel.fi/fi/paatoksenteko-ja-hallinto/osallistu-ja-vaikuta/vaalit-ja-aanestaminen"
+      "url": "https://www.hel.fi/fi/paatoksenteko-ja-hallinto/osallistu-ja-vaikuta/vaalit-ja-aanestaminen",
+      "source_checked_on": "2026-11-27"
     },
     {
       "id": "fr-2027-first",
@@ -102,7 +108,8 @@
       "day": "2027-04-25",
       "zone": "Europe/Berlin",
       "authority": "Die Bundeswahlleiterin",
-      "url": "https://www.bundeswahlleiterin.de/service/wahltermine.html"
+      "url": "https://www.bundeswahlleiterin.de/service/wahltermine.html",
+      "source_checked_on": "2026-11-27"
     },
     {
       "id": "fr-2027-second",
@@ -148,6 +155,17 @@
       "url": "https://commonsbusiness.parliament.uk/Document/109286/Pdf?subType=Standard"
     },
     {
+      "id": "gb-wales-local-2027",
+      "country": "GB",
+      "kind": "local",
+      "area": "Wales",
+      "day": "2027-05-06",
+      "zone": "Europe/London",
+      "authority": "Electoral Commission",
+      "url": "https://www.electoralcommission.org.uk/guidance-candidates-and-agents-local-government-elections-wales",
+      "source_checked_on": "2026-11-27"
+    },
+    {
       "id": "de-hb-2027",
       "country": "DE",
       "kind": "regional",
@@ -155,7 +173,8 @@
       "day": "2027-05-30",
       "zone": "Europe/Berlin",
       "authority": "Die Bundeswahlleiterin",
-      "url": "https://www.bundeswahlleiterin.de/service/wahltermine.html"
+      "url": "https://www.bundeswahlleiterin.de/service/wahltermine.html",
+      "source_checked_on": "2026-11-27"
     },
     {
       "id": "mx-diputados-2027",
@@ -176,7 +195,8 @@
       "zone": "Europe/Oslo",
       "note": "Gemeinden können zusätzlich am 12. September wählen lassen.",
       "authority": "Valgdirektoratet",
-      "url": "https://www.valg.no/en/news/latest-news/valgdagen-blir-13.-september-2027"
+      "url": "https://www.valg.no/en/news/latest-news/valgdagen-blir-13.-september-2027",
+      "source_checked_on": "2026-11-27"
     },
     {
       "id": "de-ni-2027",
@@ -186,7 +206,20 @@
       "day": "2027-09-26",
       "zone": "Europe/Berlin",
       "authority": "Die Bundeswahlleiterin",
-      "url": "https://www.bundeswahlleiterin.de/service/wahltermine.html"
+      "url": "https://www.bundeswahlleiterin.de/service/wahltermine.html",
+      "source_checked_on": "2026-11-27"
+    },
+    {
+      "id": "ca-pei-2027",
+      "country": "CA",
+      "kind": "regional",
+      "area": "Prince Edward Island",
+      "day": "2027-10-04",
+      "zone": "America/Halifax",
+      "note": "Gesetzlicher Regeltermin. Eine vorgezogene Wahl ist möglich.",
+      "authority": "Elections PEI",
+      "url": "https://www.electionspei.ca/provincial-elections-by-elections",
+      "source_checked_on": "2026-11-27"
     },
     {
       "id": "ca-manitoba-2027",
@@ -197,7 +230,8 @@
       "zone": "America/Winnipeg",
       "note": "Gesetzlicher Regeltermin. Eine vorgezogene Wahl ist möglich.",
       "authority": "Elections Manitoba",
-      "url": "https://www.electionsmanitoba.ca/en/voting"
+      "url": "https://www.electionsmanitoba.ca/en/voting",
+      "source_checked_on": "2026-11-27"
     },
     {
       "id": "ca-alberta-2027",
@@ -208,7 +242,8 @@
       "zone": "America/Edmonton",
       "note": "Gesetzlicher Regeltermin. Eine vorgezogene Wahl ist möglich.",
       "authority": "Elections Alberta",
-      "url": "https://www.elections.ab.ca/elections/albertas-next-election/"
+      "url": "https://www.elections.ab.ca/elections/albertas-next-election/",
+      "source_checked_on": "2026-11-27"
     },
     {
       "id": "ch-nationalrat-2027",
@@ -218,7 +253,32 @@
       "day": "2027-10-24",
       "zone": "Europe/Zurich",
       "authority": "Schweizerische Bundeskanzlei",
-      "url": "https://www.bk.admin.ch/de/nationalratswahlen-2027"
+      "url": "https://www.bk.admin.ch/de/nationalratswahlen-2027",
+      "source_checked_on": "2026-11-27"
+    },
+    {
+      "id": "us-mississippi-2027",
+      "country": "US",
+      "kind": "regional",
+      "area": "Mississippi",
+      "day": "2027-11-02",
+      "zone": "America/Chicago",
+      "note": "Hauptwahl für das Gouverneursamt und weitere Staatsämter.",
+      "authority": "Mississippi Secretary of State · Elections Division",
+      "url": "https://www.sos.ms.gov/sites/default/files/publications/County%20Offices%20and%20Directory_2026.pdf",
+      "source_checked_on": "2026-11-27"
+    },
+    {
+      "id": "gb-london-gla-2028",
+      "country": "GB",
+      "kind": "regional",
+      "area": "Greater London",
+      "day": "2028-05-04",
+      "zone": "Europe/London",
+      "note": "Wahl des Mayor of London und der London Assembly.",
+      "authority": "Greater London Returning Officer",
+      "url": "https://www.london.gov.uk/glro28-07-gla-elections-2028-decision-conduct-e-count-and-appointment-e-count-supplier",
+      "source_checked_on": "2026-11-27"
     }
   ]
 }

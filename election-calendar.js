@@ -16,6 +16,7 @@
     const seen=new Set(),events=[];
     for(const row of data.events){
       if(!row||typeof row.id!=="string"||!/^[a-z0-9-]+$/.test(row.id)||seen.has(row.id)||!countries.includes(row.country)||!Object.hasOwn(kinds,row.kind)||!validDay(row.day)||typeof row.area!=="string"||typeof row.zone!=="string"||typeof row.authority!=="string"||!row.authority||typeof row.url!=="string")continue;
+      if(row.source_checked_on!==undefined&&(!validDay(row.source_checked_on)||row.source_checked_on>data.checked_on))continue;
       try{
         const url=new URL(row.url);
         if(url.protocol!=="https:"||url.username||url.password)continue;

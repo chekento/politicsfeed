@@ -6,7 +6,7 @@ See [current work and open tasks](DESIGN-IMPLEMENTATION.md) and [PR #32](https:/
 
 ## Etappen bis 80 und 85 Prozent
 
-Maßstab sind die 92 Teilziele im [Fortschrittsbericht](PROGRESS-DETAIL.md). Lab 0.1.44 erreicht 68,5 %. Die Weltkarte ist bereits breit abgedeckt. Die größten offenen Anteile liegen bei Nachrichten, Betrieb, Wahlzentrum sowie Parteien und Regierungen.
+Maßstab sind die 92 Teilziele im [Fortschrittsbericht](PROGRESS-DETAIL.md). Lab 0.1.45 erreicht 70,1 %. Die Weltkarte ist bereits breit abgedeckt. Die größten offenen Anteile liegen bei Nachrichten, Betrieb, Wahlzentrum sowie Parteien und Regierungen.
 
 | Etappe | Abnahme |
 | --- | --- |

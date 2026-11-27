@@ -1,0 +1,10 @@
+[Unit]
+Description=Refresh the PoliticsFeed news publication every 30 minutes
+
+[Timer]
+OnCalendar=*-*-* *:07,37:00
+Persistent=true
+RandomizedDelaySec=90
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,21 @@
+[Unit]
+Description=Collect and publish PoliticsFeed RSS metadata
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=politicsfeed
+Group=politicsfeed
+WorkingDirectory=/opt/politicsfeed
+Environment=PYTHONDONTWRITEBYTECODE=1
+StateDirectory=politicsfeed
+StateDirectoryMode=0750
+UMask=0027
+ExecStart=/usr/bin/python3 /opt/politicsfeed/scripts/run_live_news.py --state-dir /var/lib/politicsfeed --output /srv/www/live-data
+TimeoutStartSec=150
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ReadWritePaths=/srv/www/live-data
