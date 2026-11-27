@@ -1,3 +1,15 @@
+# Quellen-Ausbau in Lab 0.1.43
+
+Der Abruf vom 27. November 2026 lieferte 1.438 frisch abgerufene Titel aus 67 von 68 aktiven Feeds. Fünf Titel der vorübergehend nicht erreichbaren rumänischen Steuerbehörde bleiben als älterer Cache sichtbar. 22 Länder haben eine aktive nationale Quelle, 21 lieferten bei diesem Abruf Titel aus nationalen Feeds.
+
+| Neues Quellenland | Amtlicher Feed | Titel im Snapshot | Belege |
+| --- | --- | ---: | --- |
+| Österreich | Parlamentskorrespondenz | 35 | [Herausgeber](https://www.parlament.gv.at/aktuelles/pk) · [CC BY 4.0](https://www.parlament.gv.at/recherchieren/open-data/daten-und-lizenz/parlamentskorrespondenz) |
+| Indien | Reserve Bank of India · Pressemitteilungen | 10 | [RSS](https://www.rbi.org.in/Scripts/rss.aspx) · [Nutzungsbedingungen](https://www.rbi.org.in/Scripts/Disclaimer.aspx) |
+| Japan | Digital Agency · Japanisch und Englisch | 25 + 21 | [RSS](https://www.digital.go.jp/en/rss) · [Nutzungsbedingungen](https://www.digital.go.jp/en/copyright-policy) |
+
+Der Sammler gibt die Originaltitel dieser Feeds mit Herausgeber und Originallink wieder. Feeds mit Vorgabe zur unveränderten Wiedergabe überspringen Titel, die über dem Feldlimit liegen. Bei vollem Snapshot priorisieren Server und Android-Direktabruf mindestens einen frisch abgerufenen nationalen Titel je vertretenem Land, soweit Plätze verfügbar sind. Anschließend füllen die übrigen Titel den Snapshot nach Publikationszeit auf. Die Ausgabereihenfolge bleibt chronologisch.
+
 # Quellen-Ausbau in Lab 0.1.40
 
 Drei zusätzliche amtliche Feeds lieferten beim Abruf am 27. November Titel. Australien kommt als 19. Land mit nationaler RSS-Quelle hinzu. Die beiden UN-Feeds sind als international gekennzeichnet.

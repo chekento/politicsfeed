@@ -602,8 +602,10 @@ function newsFilterControls(){
   },"btn outline"));
   section.append(bottom);return section;
 }
-function articlePublisher(article){
-  const source=renderSourceIndex?.get(article.source_id)||catalog.sources.find(s=>s.id===article.source_id);
+function catalogSource(article){
+  return renderSourceIndex?.get(article.source_id)||catalog.sources.find(s=>s.id===article.source_id);
+}
+function articlePublisher(article,source=catalogSource(article)){
   if(!source?.attribution_name)return article.source_name;
   const year=typeof article.published_at==="string"?article.published_at.match(/^\d{4}/)?.[0]:null;
   return "Source: "+source.attribution_name+(year?" "+year:"");
@@ -622,7 +624,9 @@ function articleItem(a,priorityInfo=null){
     const mentions=getPartyMatcher().find(a.title,{limit:2});
     for(const m of mentions)topline.append(badge("Parteienname: "+m.name.slice(0,36),"muted"));
   }
-  const title=E("h3");title.append(A(a.title,a.url,""));const meta=E("div","meta");append(meta,E("span","",articlePublisher(a)),E("span","","·"),E("span","",time(a.published_at)));
+  const source=catalogSource(a);
+  const title=E("h3");title.append(A(a.title,a.url,""));const meta=E("div","meta");append(meta,E("span","",articlePublisher(a,source)),E("span","","·"),E("span","",time(a.published_at)));
+  if(source?.attribution_name&&source.licence_url)meta.append(A(L("sourceUsageTerms"),source.licence_url));
   if(a.imported&&a.imported_at)meta.append(E("span","",L("feedLoadedAt",{time:time(a.imported_at)})));
   append(body,topline,title,meta);
   const topics=window.PoliticsCharts?.matchedTopics(a)||[];

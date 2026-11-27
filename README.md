@@ -4,7 +4,7 @@ Mit PoliticsFeed kannst du politische Nachrichten bis zum ursprünglichen Heraus
 
 **[Android-APK herunterladen · Alpha 0.1.25](https://github.com/chekento/politicsfeed/releases/download/v0.1.25-alpha/PoliticsFeed-0.1.25-alpha-debug.apk)** · [Prüfsummen und Release-Dateien](https://github.com/chekento/politicsfeed/releases/tag/v0.1.25-alpha) · [Entwicklungszweig öffnen](https://github.com/chekento/politicsfeed/tree/prep/live-data-motion-20261125)
 
-Für den APK-Download brauchst du Zugriff auf dieses private Repository. Die zuletzt separat gebaute Testversion ist **Lab 0.1.42**. Unter **Karte → Hyperlokal** lassen sich deutschlandweit Gemeindegrenzen auswählen. Über einen verbundenen Live-Datenserver lassen sich neue Grenzausgaben übernehmen. Die Bilder zeigen den Stand vom 25. November 2026.
+Für den APK-Download brauchst du Zugriff auf dieses private Repository. Die zuletzt separat gebaute Testversion ist **Lab 0.1.43**. Nationale Nachrichtenquellen sind für 22 Länder aktiv. Unter **Karte → Hyperlokal** lassen sich deutschlandweit Gemeindegrenzen auswählen und über einen verbundenen Live-Datenserver aktualisieren. Die Bilder zeigen den Stand vom 25. November 2026.
 
 ## Ein Blick in die App
 
@@ -20,7 +20,7 @@ Vom **Dashboard** gelangst du in den Newsroom oder zur Karte. Im **Wahlzentrum**
 
 | Bereich | Was du im Entwicklungsstand findest |
 | --- | --- |
-| Nachrichten | Suche nach Land, Quelle, Stichwort und frei wählbarem Veröffentlichungsdatum. Jeder Titel führt zum Herausgeber. Der Abruf vom 27. November lieferte 1.351 Titel aus 63 von 64 aktiven Feeds. Fünf weitere Titel sind als ältere Cache-Einträge gekennzeichnet. |
+| Nachrichten | Suche nach Land, Quelle, Stichwort und frei wählbarem Veröffentlichungsdatum. Jeder Titel führt zum Herausgeber. Der jüngste Abruf vom 27. November lieferte 1.438 Titel aus 67 von 68 aktiven Feeds. Fünf weitere Titel sind als ältere Cache-Einträge gekennzeichnet. |
 | Parlamente und Regierungen | Amtliche Institutionsquellen in 195 Projektländern, dazu 278 Kammern in 193 Ländern. Bei Mitgliederzahlen stehen Quelle und Datenstand. Die Bezeichnung der Behörde zeigt, ob ein Link etwa zum Kabinett, zum Präsidialamt oder zu einem Ministerium führt. |
 | Wahlen und Parteien | Zehn Europawahlen seit 1979, nationale Parlamentswahlberichte für 193 Länder und 1.672 quellenbelegte Einträge im Parteienkatalog aus 149 Ländern. Der Wahlkalender umfasst 21 belegte Termine in zwölf Ländern. Historische Wahlbezeichnungen bleiben als solche erkennbar. |
 | Internationale Institutionen | 20 Profile in Nachrichten und Wahlzentrum, darunter EU-Parlament, UNO, NATO, G7, G20, G24 und G77. Wahlen, Sitzungen und Gipfel lassen sich getrennt auswählen. |

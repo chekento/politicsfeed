@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "as_of": "2026-11-27",
-  "build": "0.1.42-lab",
+  "build": "0.1.43-lab",
   "method": "Gewichtete Umsetzungsschätzung der vereinbarten Gesamtvision, aus einzeln benannten Teilzielen. Keine Messung vollständiger Datenqualität oder Fehlerfreiheit. 100 % gilt nur für den ausdrücklich benannten Umfang. Unbewertete Abnahmen erhalten keine Fertigstellungsgutschrift, ohne eine schlechte visuelle Qualität zu behaupten.",
   "historical_baseline": {
     "estimate": 49.38,
@@ -18,11 +18,11 @@
     "party_source_countries": 149,
     "government_source_countries": 195,
     "verified_complete_cabinets": 0,
-    "national_feed_countries": 19,
-    "feeds_active": 64,
-    "feeds_ok": 63,
-    "snapshot_checked_at": "2026-11-27T01:06:58.931927Z",
-    "snapshot_titles": 1356,
+    "national_feed_countries": 22,
+    "feeds_active": 68,
+    "feeds_ok": 67,
+    "snapshot_checked_at": "2026-11-27T19:52:58.491519Z",
+    "snapshot_titles": 1443,
     "snapshot_stale": 5,
     "germany_states": 16,
     "germany_districts": 401,
@@ -97,9 +97,9 @@
         {
           "task": "Nationale aktive Feedländer",
           "weight": 25,
-          "percent": 9.743589743589745,
+          "percent": 11.282051282051283,
           "basis": "gezählte Abdeckung",
-          "next": "Australien ist mit amtlichen Pressemitteilungen der Zentralbank neu abgedeckt. Die internationalen UN-Feeds zählen separat. 176 Länder ohne aktivierte nationale Quelle.",
+          "next": "Österreich, Indien und Japan ergänzen die Abdeckung. Bei ausgeschöpftem Titellimit bleibt ein frisch abgerufener nationaler Titel je vertretenem Land erhalten, soweit Plätze verfügbar sind. 173 Länder ohne aktivierte nationale Quelle.",
           "evidence": "config/sources.json"
         },
         {
@@ -131,7 +131,7 @@
           "weight": 12,
           "percent": 0,
           "basis": "Umsetzungsschätzung",
-          "next": "Zentraler Dienst bleibt offen. Android besitzt jetzt einen gesonderten manuell gestarteten Direktabruf kuratierter Feeds; kein automatischer Hintergrunddienst.",
+          "next": "Der Export hält bei Ausfall die zuletzt gültige Ausgabe vor und veröffentlicht neue Ausgaben atomar. Produktiver zentraler Dienst und überwachter Betrieb stehen aus.",
           "evidence": "docs/SNAPSHOT-SYNC.md"
         },
         {
@@ -869,5 +869,5 @@
       ]
     }
   ],
-  "source_stage": "Lab 0.1.42 mit geprüfter Live-Aktualisierung für Gemeindegrenzen"
+  "source_stage": "Lab 0.1.43 mit vier neuen amtlichen Feeds und länderübergreifender Snapshot-Auswahl"
 }

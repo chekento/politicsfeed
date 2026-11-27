@@ -4,6 +4,17 @@ See [current work and open tasks](DESIGN-IMPLEMENTATION.md) and [PR #32](https:/
 
 # PoliticsFeed roadmap
 
+## Etappen bis 80 und 85 Prozent
+
+Maßstab sind die 92 Teilziele im [Fortschrittsbericht](PROGRESS-DETAIL.md). Lab 0.1.43 erreicht 67,6 %. Die Weltkarte ist bereits breit abgedeckt. Die größten offenen Anteile liegen bei Nachrichten, Betrieb, Wahlzentrum sowie Parteien und Regierungen.
+
+| Etappe | Abnahme |
+| --- | --- |
+| Bis 80 % | Nationale Quellen und überprüfte Parteien- und Regierungsdaten deutlich ausbauen. Den automatischen Snapshot-Export mit einem erreichbaren HTTPS-Endpunkt verbinden und Aktualisierung sowie Wiederherstellung überwachen. Regierungsverzeichnisse und Wahlarchive anhand amtlicher Quellen nachprüfen. |
+| Weiter bis 85 % | Zusätzlich regelmäßige Aktualisierung von Wahlterminen und Amtsinhabern nachweisen, weitere UI-Sprachen redaktionell prüfen sowie mehrere Länder mit amtlichen, korrekt gekennzeichneten Auszählungsdaten anbinden. Physisches Android-Gerät und TalkBack für die wichtigsten Abläufe abnehmen. |
+
+Produktionsbetrieb, Nutzungserlaubnisse und amtliche Datenlieferungen werden bei der Abnahme berücksichtigt. Die Reihenfolge der Teilziele kann sich ändern, wenn Herausgeber geeignete Schnittstellen bereitstellen.
+
 ## 0.1.0-alpha — foundation
 Source-first RSS/Atom snapshot collector; source controls; status and freshness; 195-state selector; selectable country research queries; Germany -> SH -> Stormarn -> Ahrensburg pilot; party research watchlist; election authority links; accessible responsive dashboard; no API-provider dependency for news; privacy-first.
 

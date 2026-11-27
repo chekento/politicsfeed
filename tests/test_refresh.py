@@ -1,8 +1,10 @@
 import sys
+import json
+import tempfile
 import unittest
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from refresh import parse_feed, allowed_link, date_iso, collect, records_from_items
+from refresh import collect, allowed_link, parse_feed, publish_snapshot, records_from_items, snapshot_articles
 
 
 class FeedTests(unittest.TestCase):
@@ -32,6 +34,49 @@ class FeedTests(unittest.TestCase):
         rows=records_from_items(source,[{"title":"PDF","link":"/document name.pdf","published_at":None},{"title":"Bad","link":"https://example.org/a\nb","published_at":None}],["example.org"])
         self.assertEqual(len(rows),1)
         self.assertEqual(rows[0]["url"],"https://example.org/document%20name.pdf")
+
+    def test_snapshot_keeps_national_coverage_under_the_title_limit(self):
+        def row(identifier, day, country, region=None, stale=False):
+            return dict(id=identifier, published_at=f"2026-11-{day:02}T12:00:00Z",
+                        country=country, region=region or country, stale=stale)
+
+        articles = [
+            row("small-country-earlier", 12, "NZ"),
+            row("international", 21, "GLOBAL"),
+            row("cache", 22, "AT", stale=True),
+            row("busy-latest", 20, "DE"),
+            row("regional", 17, "AT", "WIEN"),
+            row("busy", 19, "DE"),
+            row("small-country", 13, "NZ"),
+            row("austria", 11, "AT"),
+        ]
+        selected = snapshot_articles(articles, limit=4)
+        self.assertEqual([item["id"] for item in selected],
+                         ["cache", "busy-latest", "small-country", "austria"])
+        self.assertEqual(len(snapshot_articles(articles, limit=2)), 2)
+        self.assertEqual(len(snapshot_articles(articles, limit=20)), len(articles))
+
+    def test_preserves_titles_when_the_publisher_requires_exact_reproduction(self):
+        source=dict(id="source",name="Publisher",type="official",country="IN",region="IN",
+                    url="https://example.org/feed",preserve_titles=True)
+        items=[dict(title="An  exact title & update",link="/one",published_at=None),
+               dict(title="A"*241,link="/two",published_at=None)]
+        rows=records_from_items(source,items,["example.org"])
+        self.assertEqual([item["title"] for item in rows], ["An  exact title & update"])
+
+    def test_published_snapshot_survives_a_complete_outage_or_oversized_update(self):
+        with tempfile.TemporaryDirectory() as folder:
+            path=Path(folder)/"news.json"
+            original=dict(status="ok",articles=["original"])
+            self.assertTrue(publish_snapshot(original,path))
+            self.assertFalse(publish_snapshot(dict(status="stale",articles=[]),path))
+            with self.assertRaisesRegex(ValueError,"byte limit"):
+                publish_snapshot(dict(status="ok",articles=["à"*1_000_000]),path)
+            self.assertEqual(json.loads(path.read_bytes()),original)
+            updated=dict(status="partial",articles=["new result"])
+            self.assertTrue(publish_snapshot(updated,path))
+            self.assertEqual(json.loads(path.read_bytes()),updated)
+            self.assertEqual(list(Path(folder).iterdir()),[path])
 
 if __name__ == "__main__":
     unittest.main()

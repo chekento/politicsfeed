@@ -13,6 +13,8 @@ import hashlib
 import html
 import json
 import pathlib
+import re
+import tempfile
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -27,6 +29,8 @@ OUTPUT = ROOT / "data" / "news.json"
 LIMIT_BYTES = 1_500_000
 MAX_PER_SOURCE = 35
 MAX_TOTAL = 1500
+MAX_SNAPSHOT_BYTES = 2_000_000
+COUNTRY_CODE = re.compile(r"[A-Z]{2}")
 WORKERS = 8
 TIMEOUT = 9
 USER_AGENT = "PoliticsFeed/0.1 (+https://github.com/chekento/politicsfeed; RSS metadata only)"
@@ -175,7 +179,12 @@ def fetch_source(source, opener=None):
 def records_from_items(source, items, link_hosts):
     records = []
     for item in items:
-        title = " ".join(html.unescape(item["title"]).split())[:240]
+        if source.get("preserve_titles") is True:
+            title = item["title"].strip()
+            if len(title) > 240:
+                continue
+        else:
+            title = " ".join(html.unescape(item["title"]).split())[:240]
         # Official feeds also publish root-relative/protocol-relative links.
         # Resolve against the registered HTTPS feed, then enforce the SAME
         # host/scheme restrictions. Missing links must not become feed URLs.
@@ -219,8 +228,33 @@ def failure(exc):
     return ("failed", type(exc).__name__, False)
 
 
+def snapshot_articles(articles, limit=MAX_TOTAL):
+    """Keep one fresh national headline per represented country under the cap."""
+    ordered = sorted(articles, key=lambda row: row.get("published_at") or "", reverse=True)
+    if len(ordered) <= limit:
+        return ordered
+    countries = set()
+    reserved = set()
+    for article in ordered:
+        country = article["country"]
+        if len(reserved) == limit:
+            break
+        if not article["stale"] and article["region"] == country and COUNTRY_CODE.fullmatch(country) and country not in countries:
+            reserved.add(article["id"])
+            countries.add(country)
+    remaining = limit - len(reserved)
+    selected = []
+    for article in ordered:
+        if article["id"] in reserved:
+            selected.append(article)
+        elif remaining:
+            selected.append(article)
+            remaining -= 1
+    return selected
+
+
 def collect(sources, opener=None, workers=WORKERS):
-    """Two rounds, retry queue after full first round. Return (articles,status,errors)."""
+    """Two rounds with a retry queue after the first round. Return deduplicated articles, status and errors."""
     statuses = {}
     results = {}
     retry = []
@@ -274,7 +308,22 @@ def collect(sources, opener=None, workers=WORKERS):
     status_list = [statuses[s["id"]] for s in sources]
     errors = [{"id": s["id"], "error": s["error"], "attempts": s["attempts"]}
               for s in status_list if s["state"] in ("blocked", "failed", "invalid", "rate_limited")]
-    return articles[:MAX_TOTAL], status_list, errors
+    return articles, status_list, errors
+
+
+def publish_snapshot(snapshot, path=OUTPUT):
+    """Replace the served snapshot as a unit and keep the last good one on outage."""
+    if snapshot["status"] == "stale" and path.exists():
+        return False
+    body = (json.dumps(snapshot, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
+    if len(body) > MAX_SNAPSHOT_BYTES:
+        raise ValueError("RSS snapshot exceeds the web and Android byte limit")
+    with tempfile.TemporaryDirectory(dir=path.parent) as staging:
+        temp = pathlib.Path(staging) / path.name
+        temp.write_bytes(body)
+        temp.chmod(0o644)
+        temp.replace(path)
+    return True
 
 
 def main():
@@ -304,8 +353,7 @@ def main():
             old["stale"] = True
             combined.append(old)
             present_ids.add(old["id"])
-    combined.sort(key=lambda a: a.get("published_at") or "", reverse=True)
-    combined = combined[:MAX_TOTAL]
+    combined = snapshot_articles(combined)
     combined = enrich_articles(combined)
     # First-seen collection metrics are distinct from publication dates/events.
     prior_history = json.loads(NEWS_HISTORY.read_text(encoding="utf-8")) if NEWS_HISTORY.exists() else {}
@@ -321,15 +369,16 @@ def main():
         "summary": {"active": len(active), "ok": successful,
                     "retried": sum(s["attempts"] == 2 for s in statuses),
                     "failed": len(errors),
-                    "fresh_articles": len(fresh),
+                    "fresh_articles": sum(not a["stale"] for a in combined),
                     "stale_articles": sum(a.get("stale") for a in combined),
                     "headline_similarity_groups": len(groups),
                     "literal_geo_mentions": sum(len(a["geo_mentions"]) for a in combined)},
         "notice": "RSS titles and outbound publisher links only. Fresh vs stale marked. Title-based place mentions and similarity groups are unverified leads, NOT event locations or confirmed event identities. No verified election results. Source usage rights pending review.",
     }
-    OUTPUT.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     write_report(health)
     write_news_history(news_history)
+    if not publish_snapshot(result):
+        print("PoliticsFeed: all sources unavailable, previous snapshot retained")
     print("PoliticsFeed:", result["summary"], "status=", result["status"])
 
 

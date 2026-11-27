@@ -1,6 +1,6 @@
 # PoliticsFeed · detaillierter Entwicklungsstand 2026-11-27
 
-**Gewichtete Gesamt-Umsetzungsschätzung: 67,5 %**, berechnet aus **92 Teilzielen**. Quellstand: Lab 0.1.42 mit geprüfter Live-Aktualisierung für Gemeindegrenzen. Letzte Test-APK: `0.1.42-lab`.
+**Gewichtete Gesamt-Umsetzungsschätzung: 67,6 %**, berechnet aus **92 Teilzielen**. Quellstand: Lab 0.1.43 mit vier neuen amtlichen Feeds und länderübergreifender Snapshot-Auswahl. Letzte Test-APK: `0.1.43-lab`.
 
 Gewichtete Umsetzungsschätzung der vereinbarten Gesamtvision, aus einzeln benannten Teilzielen. Keine Messung vollständiger Datenqualität oder Fehlerfreiheit. 100 % gilt nur für den ausdrücklich benannten Umfang. Unbewertete Abnahmen erhalten keine Fertigstellungsgutschrift, ohne eine schlechte visuelle Qualität zu behaupten.
 
@@ -10,7 +10,7 @@ Designabgleich: 34 von 50 Kriterien erreicht. Vorlagen für 9 von zehn Ansichten
 
 | Bereich | Gewicht | Umsetzungsstand |
 | --- | ---: | ---: |
-| Nachrichten und weltweite Quellen | 20 % | 64,4 % |
+| Nachrichten und weltweite Quellen | 20 % | 64,8 % |
 | Interaktive Karten | 15 % | 88,8 % |
 | Deutschland bis zur Kommune | 12 % | 70,5 % |
 | Weltweites Wahlzentrum | 12 % | 57,5 % |
@@ -34,9 +34,9 @@ Designabgleich: 34 von 50 Kriterien erreicht. Vorlagen für 9 von zehn Ansichten
 | Vollständig verifizierte aktuelle Kabinette | 0 | Keine vollständigen Amtsinhaber-/Amtszeitbestände |
 | Kabinettsdaten und Koalitionen | 8 Mitgliederlisten, 8 Archivstände, 5 Koalitionsbelege | Datierte Quellenstände. Vollständige Amtszeitverläufe sind offen. |
 | Direkte Wikipedia-Verknüpfungen | 27 Artikellinks für 23 Partei-IDs | Sprachvarianten zählen nicht als weitere Partei |
-| Nationale aktive Feedländer | 19/195 | 9,7 %; globale Feeds nicht umgedeutet |
-| Erfolgreiche aktive Feeds | 63/64 | 98,4 % in diesem Abruf, keine Dauerverfügbarkeitsquote |
-| RSS-Snapshot | 1356 Titel, davon 5 älterer Cache | Geprüft: 2026-11-27T01:06:58.931927Z |
+| Nationale aktive Feedländer | 22/195 | 11,3 %; globale Feeds nicht umgedeutet |
+| Erfolgreiche aktive Feeds | 67/68 | 98,5 % in diesem Abruf, keine Dauerverfügbarkeitsquote |
+| RSS-Snapshot | 1443 Titel, davon 5 älterer Cache | Geprüft: 2026-11-27T19:52:58.491519Z |
 | Deutschland-Verzeichnis | 16 Länder, 401 Kreise, 10747 Gemeinden | Ausgabe 2026-01-31; spätere Gebietsänderungen nicht zugesichert |
 | Kreisgrenzen | 401/401 Kreise | Kartenausgabe 2026-01-01, deutschlandweiter Schlüsselabgleich |
 | Gemeindegrenzen | 10747/10747 Gemeinden | Kartenausgabe 2026-01-01, deutschlandweiter Schlüsselabgleich |
@@ -53,18 +53,18 @@ Designabgleich: 34 von 50 Kriterien erreicht. Vorlagen für 9 von zehn Ansichten
 
 Die Spalte „Art“ trennt gezählte Datenabdeckung, Umsetzungsschätzung und Abnahme eines konkret benannten Umfangs. Die Untergewichte werden innerhalb eines Bereichs zu 100 % summiert; Bereichsgewichte stehen oben. 100 % einer Prüfsuite bedeutet ausschließlich: die angeforderten vorhandenen Fälle bestehen.
 
-### Nachrichten und weltweite Quellen · 64,4 %
+### Nachrichten und weltweite Quellen · 64,8 %
 
 | Teilziel | Stand | Art / Untergewicht | Noch offen beziehungsweise Geltung | Beleg |
 | --- | ---: | --- | --- | --- |
 | RSS-/Atom-/RDF-Metadatenimport | 100,0 % | Umsetzungsschätzung · 10 % | Vorhandener begrenzter Import; weitere Quellformate bei Bedarf. | [scripts/refresh.py](../scripts/refresh.py) |
 | Timeout, Retry, 429 und Cache-Fallback | 100,0 % | Umsetzungsschätzung · 8 % | Fehler einzelner Anbieter bleiben sichtbar; keine Erreichbarkeitsgarantie. | [tests/test_refresh.py](../tests/test_refresh.py) |
 | Zeitstempel und Kennzeichnung älterer Titel | 100,0 % | Umsetzungsschätzung · 8 % | Cache-Titel werden ausdrücklich getrennt. | [snapshot-sync.js](../snapshot-sync.js) |
-| Nationale aktive Feedländer | 9,7 % | gezählte Abdeckung · 25 % | Australien ist mit amtlichen Pressemitteilungen der Zentralbank neu abgedeckt. Die internationalen UN-Feeds zählen separat. 176 Länder ohne aktivierte nationale Quelle. | [config/sources.json](../config/sources.json) |
+| Nationale aktive Feedländer | 11,3 % | gezählte Abdeckung · 25 % | Österreich, Indien und Japan ergänzen die Abdeckung. Bei ausgeschöpftem Titellimit bleibt ein frisch abgerufener nationaler Titel je vertretenem Land erhalten, soweit Plätze verfügbar sind. 173 Länder ohne aktivierte nationale Quelle. | [config/sources.json](../config/sources.json) |
 | Kombinierte RSS-Suche mit AND/OR/Phrasen/Ausschlüssen | 100,0 % | Umsetzungsschätzung · 10 % | Stichwortsyntax und kombinierbarer Veröffentlichungsbereich mit einschließlichen UTC-Grenzen geprüft. | [news-filter.js](../news-filter.js) |
 | Bewusst gestartete Live-Recherche | 90,0 % | Umsetzungsschätzung · 10 % | Provider-Verfügbarkeit und Rate-Limits bleiben offen. | [live-news.js](../live-news.js) |
 | Persönliche Themen-/Begriffs-/Frischepriorität | 100,0 % | Umsetzungsschätzung · 8 % | Vorhandene Regeln und Gewichte; kein politisches Inferenzprofil. | [ranking.js](../ranking.js) |
-| Produktiver automatischer Snapshot-Dienst | 0,0 % | Umsetzungsschätzung · 12 % | Zentraler Dienst bleibt offen. Android besitzt jetzt einen gesonderten manuell gestarteten Direktabruf kuratierter Feeds; kein automatischer Hintergrunddienst. | [docs/SNAPSHOT-SYNC.md](../docs/SNAPSHOT-SYNC.md) |
+| Produktiver automatischer Snapshot-Dienst | 0,0 % | Umsetzungsschätzung · 12 % | Der Export hält bei Ausfall die zuletzt gültige Ausgabe vor und veröffentlicht neue Ausgaben atomar. Produktiver zentraler Dienst und überwachter Betrieb stehen aus. | [docs/SNAPSHOT-SYNC.md](../docs/SNAPSHOT-SYNC.md) |
 | Quellenzustand, Verlauf und Einzel-Ausschlüsse | 100,0 % | Umsetzungsschätzung · 5 % | Produktiver Dauerbetrieb separat offen. | [source-analytics.js](../source-analytics.js) |
 | Parteinamenfilter und Newsroom-Übergabe | 100,0 % | Umsetzungsschätzung · 4 % | Wörtliche Namenszuordnung; keine Ereignis- oder Verantwortungsbestätigung. | [parties.js](../parties.js) |
 

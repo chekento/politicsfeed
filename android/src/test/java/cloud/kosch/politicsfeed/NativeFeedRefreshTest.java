@@ -6,6 +6,8 @@ import org.json.JSONObject;
 import java.nio.charset.StandardCharsets;
 import java.time.Instant;
 import java.io.IOException;
+import java.util.ArrayList;
+import java.util.List;
 import java.util.concurrent.atomic.AtomicInteger;
 import static org.junit.Assert.*;
 
@@ -57,5 +59,35 @@ public class NativeFeedRefreshTest {
     @Test public void allSourceFailureCannotReplaceLastGoodSnapshot()throws Exception {
         JSONObject previous=new JSONObject().put("unchanged",true);
         try{NativeFeedRefresh.collect(new JSONArray().put(source("feed-a")),previous,now,s->{throw new IOException("HTTP 429");});fail();}catch(IOException expected){assertTrue(expected.getMessage().contains("previous snapshot retained"));}assertTrue(previous.getBoolean("unchanged"));
+    }
+
+    @Test public void fullSnapshotKeepsFreshNationalCoverage()throws Exception {
+        List<JSONObject> articles=new ArrayList<>(List.of(
+            headline("quiet-earlier",12,"NZ","NZ",false),
+            headline("international",21,"GLOBAL","GLOBAL",false),
+            headline("cache",22,"AT","AT",true),
+            headline("busy-latest",20,"DE","DE",false),
+            headline("regional",17,"AT","WIEN",false),
+            headline("busy",19,"DE","DE",false),
+            headline("quiet",13,"NZ","NZ",false),
+            headline("austria",11,"AT","AT",false)));
+        List<String> ids=new ArrayList<>();
+        for (JSONObject article:NativeFeedRefresh.snapshotArticles(articles,4)) ids.add(article.getString("id"));
+        assertEquals(List.of("cache","busy-latest","quiet","austria"),ids);
+        assertEquals(2,NativeFeedRefresh.snapshotArticles(articles,2).size());
+        assertEquals(articles.size(),NativeFeedRefresh.snapshotArticles(articles,20).size());
+    }
+
+    @Test public void preservesExactTitlesAndOmitsOversizedTitlesForRestrictedFeeds()throws Exception {
+        String feed="<rss><channel><item><title>An  exact title &amp; update</title><link>/one</link></item>"
+            +"<item><title>"+"A".repeat(241)+"</title><link>/two</link></item></channel></rss>";
+        JSONArray rows=NativeFeedRefresh.parse(xml(feed),source("test-feed").put("preserve_titles",true),now);
+        assertEquals(1,rows.length());
+        assertEquals("An  exact title & update",rows.getJSONObject(0).getString("title"));
+    }
+
+    private JSONObject headline(String id,int day,String country,String region,boolean stale)throws Exception {
+        return new JSONObject().put("id",id).put("published_at","2026-11-"+day+"T12:00:00Z")
+            .put("country",country).put("region",region).put("stale",stale);
     }
 }

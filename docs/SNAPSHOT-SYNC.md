@@ -95,3 +95,7 @@ kontrollierte Tests **nicht** bewiesen.
 ## Lab 0.1.28: manueller Android-Direktabruf
 
 Zusätzlich zum optionalen Server-Endpunkt kann die App ihre aktivierten eingebauten Feeds einmalig direkt über HTTPS abrufen. Native Bestätigung, keine eigenen URLs, vier parallele Abrufe, begrenzte Bytes/Zeit und sichere RSS-/Atom-/RDF-Verarbeitung. Ausfälle markieren Cache-Titel; vollständiger Ausfall lässt den letzten Stand unverändert. Kein neuer automatischer Hintergrunddienst. Aktive UI-Auswahl und persönliche Dateiimporte bleiben bei Übernahme in der geöffneten App erhalten. [Umfang und Grenzen](INCREMENT-2026-11-17.md).
+
+## Lab 0.1.43
+
+Bei der Obergrenze von 1.500 Titeln reservieren Server und Android-Direktabruf je einen Platz für den neuesten frisch abgerufenen nationalen Titel jedes vertretenen Landes, soweit Plätze verfügbar sind. Regionale und internationale Titel können die übrigen Plätze belegen. Nationalität beschreibt das Quellengebiet. Der Server schreibt seine Ausgabedatei atomar und behält bei vollständigem Ausfall oder einem zu großen Ergebnis die vorherige Fassung. Die Daten zum Quellenzustand werden unabhängig davon aktualisiert.

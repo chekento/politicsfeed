@@ -87,6 +87,7 @@ public final class NativeFeedRefresh {
         String raw=new String(bytes,StandardCharsets.ISO_8859_1);
         if(raw.indexOf('\0')>=0||raw.toUpperCase(Locale.ROOT).contains("<!DOCTYPE")||raw.toUpperCase(Locale.ROOT).contains("<!ENTITY"))throw new SAXException("Document declarations prohibited");
         JSONArray records=new JSONArray();Set<String> seen=new HashSet<>();
+        boolean preserveTitles=source.optBoolean("preserve_titles");
         SAXParserFactory factory=SAXParserFactory.newInstance();factory.setNamespaceAware(true);
         DefaultHandler handler=new DefaultHandler(){
             int depth=0,itemDepth=-1,fieldDepth=-1;boolean validRoot=false;String field="",title="",link="",published="",updated="";StringBuilder content=new StringBuilder();
@@ -103,10 +104,12 @@ public final class NativeFeedRefresh {
             @Override public void characters(char[] ch,int start,int length)throws SAXException{if(fieldDepth>0){if(content.length()+length>20000)throw new SAXException("Metadata field limit");content.append(ch,start,length);}}
             @Override public void endElement(String uri,String local,String q)throws SAXException{
                 String name=local.isEmpty()?q:local;
-                if(depth==fieldDepth){String value=content.toString().replaceAll("<[^>]*>"," ").replaceAll("\\s+"," ").trim();
+                if(depth==fieldDepth){String value=field.equals("title")&&preserveTitles
+                        ?content.toString().strip()
+                        :content.toString().replaceAll("<[^>]*>"," ").replaceAll("\\s+"," ").trim();
                     switch(field){case "title":title=value;break;case "link":if(link.isEmpty())link=value;break;case "pubDate":case "published":case "date":published=value;break;case "updated":updated=value;break;default:break;}fieldDepth=-1;field="";}
                 if(depth==itemDepth&&(name.equals("item")||name.equals("entry"))){
-                    try {if(records.length()<PER_SOURCE&&!title.isBlank()&&!link.isBlank()) {
+                    try {if(records.length()<PER_SOURCE&&!title.isBlank()&&!link.isBlank()&&(!preserveTitles||title.length()<=240)) {
                         String url;
                         try {url=new URI(source.getString("url")).resolve(new URI(link.replace(" ","%20"))).toASCIIString();}
                         catch(URISyntaxException invalidLink){itemDepth=-1;fieldDepth=-1;depth--;return;}
@@ -122,6 +125,31 @@ public final class NativeFeedRefresh {
         };
         factory.newSAXParser().parse(new ByteArrayInputStream(bytes),handler);
         if(records.length()==0)throw new SAXException("No safe feed metadata");return records;
+    }
+
+    static List<JSONObject> snapshotArticles(List<JSONObject> articles, int limit) {
+        articles.sort(Comparator.comparing((JSONObject article)->article.optString("published_at","")).reversed());
+        if (articles.size() <= limit) return articles;
+        Set<String> countries=new HashSet<>(), reserved=new HashSet<>();
+        for (JSONObject article:articles) {
+            if (reserved.size() == limit) break;
+            String country=article.optString("country");
+            if (!article.optBoolean("stale") && country.matches("[A-Z]{2}")
+                    && country.equals(article.optString("region")) && countries.add(country)) {
+                reserved.add(article.optString("id"));
+            }
+        }
+        List<JSONObject> selected=new ArrayList<>(limit);
+        int remaining=limit-reserved.size();
+        for (JSONObject article:articles) {
+            if (reserved.contains(article.optString("id"))) {
+                selected.add(article);
+            } else if (remaining > 0) {
+                selected.add(article);
+                remaining--;
+            }
+        }
+        return selected;
     }
 
     static JSONObject collect(JSONArray sources, JSONObject previous, Instant now, Transport transport)throws Exception{
@@ -148,9 +176,13 @@ public final class NativeFeedRefresh {
             }
         } finally {pool.shutdownNow();}
         if(ok==0)throw new IOException("No successful source; previous snapshot retained");
-        JSONArray prior=previous==null?null:previous.optJSONArray("articles");int stale=0;
-        if(prior!=null)for(int i=0;i<prior.length();i++){JSONObject article=prior.getJSONObject(i),status=states.get(article.optString("source_id"));if(status!=null&&!Arrays.asList("ok","disabled").contains(status.optString("state"))&&articleIds.add(article.getString("id"))){JSONObject cached=new JSONObject(article.toString()).put("stale",true);articles.add(cached);stale++;}}
-        articles.sort((a,b)->b.optString("published_at","").compareTo(a.optString("published_at","")));JSONArray output=new JSONArray();stale=0;for(int i=0;i<Math.min(MAX_ARTICLES,articles.size());i++){JSONObject article=articles.get(i);output.put(article);if(article.optBoolean("stale"))stale++;}
+        JSONArray prior=previous==null?null:previous.optJSONArray("articles");
+        if(prior!=null)for(int i=0;i<prior.length();i++){JSONObject article=prior.getJSONObject(i),status=states.get(article.optString("source_id"));if(status!=null&&!Arrays.asList("ok","disabled").contains(status.optString("state"))&&articleIds.add(article.getString("id"))){JSONObject cached=new JSONObject(article.toString()).put("stale",true);articles.add(cached);}}
+        JSONArray output=new JSONArray();int stale=0;
+        for(JSONObject article:snapshotArticles(articles,MAX_ARTICLES)){
+            output.put(article);
+            if(article.optBoolean("stale"))stale++;
+        }
         JSONArray statuses=new JSONArray();for(JSONObject row:states.values())statuses.put(row);
         JSONObject result=new JSONObject().put("schema",3).put("status",errors.length()==0?"ok":"partial").put("checked_at",now.toString()).put("last_success_at",now.toString())
             .put("articles",output).put("sources",statuses).put("errors",errors).put("headline_groups",new JSONArray())

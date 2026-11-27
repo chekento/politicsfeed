@@ -1,3 +1,9 @@
+# Lab 0.1.43 · 27.11.2026
+
+- Vier amtliche Feeds erweitern den Newsroom um Österreich, Indien und Japan. Die Länderabdeckung für nationale Feeds wächst von 19 auf 22.
+- Bei vollen Snapshots behält die Titelauswahl möglichst je einen frisch abgerufenen nationalen Titel pro vertretenem Land. Der Serverabruf und der Android-Direktabruf verwenden dieselbe Auswahlregel.
+- Der Server tauscht den Nachrichten-Snapshot atomar aus und hält bei einem vollständigen Ausfall den letzten Stand vor. Neue Quellen führen den Herausgeber und dessen Nutzungsbedingungen am Titel.
+
 # Lab 0.1.42 · 27.11.2026
 
 - Das Live-Regionalpaket aktualisiert Gebietsverzeichnis, Kreisgrenzen und Gemeindegrenzen gemeinsam. Die App prüft alle Gemeindeschlüssel und Stichtage vor der Übernahme.
