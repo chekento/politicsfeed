@@ -558,3 +558,15 @@ input::placeholder,textarea::placeholder{color:#aac5d3;opacity:1}
 .party-registration-more{margin-block-start:1rem}
 .party-registration-provenance{margin-block:1rem}
 @media(max-width:470px){.party-subtabs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+.registration-research{width:100%;padding-block-start:.3rem}
+.registration-research summary{cursor:pointer;min-height:44px;align-content:center;font-weight:700}
+.registration-research section{display:grid;gap:.5rem;margin-block:.65rem}
+.registration-research h4,.registration-research .note{margin:0}
+.research-evidence-list{list-style:none;padding:0;margin:0;display:grid;gap:.55rem}
+.research-evidence-list>li{display:grid;gap:.35rem;background:var(--panel);border:1px solid var(--muted);border-radius:10px;padding:.65rem;min-width:0}
+.research-election-metrics{display:flex;gap:.7rem;flex-wrap:wrap;margin:0}
+.research-election-metrics dt{font-size:.82em;color:var(--muted)}
+.research-election-metrics dd{margin:0;font-weight:700;font-variant-numeric:tabular-nums}
+.research-election meter{width:100%;height:.75rem}
+.data-table tr.research-result-focus>th,.data-table tr.research-result-focus>td{box-shadow:inset 0 -2px var(--accent)}

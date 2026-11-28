@@ -6,6 +6,9 @@
   const text = (value, max) => typeof value === "string" && value === value.trim() && value.length > 0 && value.length <= max;
   const fold = value => String(value ?? "").normalize("NFKD").replace(/(\p{Script=Latin})\p{M}+/gu, "$1")
     .toLocaleLowerCase("de").replace(/[’‘]/gu, "'").replace(/\s+/gu, " ").trim();
+  const identity = value => String(value ?? "").normalize("NFC").toLowerCase()
+    .replace(/[’‘]/gu, "'").replace(/\s+/gu, " ").trim();
+  const escape = value => value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 
   function validate(data, countries, {day, https}) {
     if (data?.schema !== 1 || !day(data.checked_on) || !Array.isArray(data.registers) ||
@@ -59,7 +62,85 @@
     return results;
   }
 
-  const api = Object.freeze({validate, search});
+  function research(register, history) {
+    const owners = new Map();
+    for (const entry of register.entries) {
+      for (const name of [entry.name, entry.short_name].filter(Boolean)) {
+        const key = identity(name);
+        if (!owners.has(key)) owners.set(key, new Set());
+        owners.get(key).add(entry.id);
+      }
+    }
+    const renames = (history?.records || []).filter(event => event.kind === "rename" && event.precision === "day" &&
+      event.source.kind === "electoral_authority" && event.country === register.country);
+    const currentNames = entry => [
+      {name:entry.name, basis:"full_name"},
+      {name:entry.short_name, basis:"short_name"},
+    ].filter(({name, basis}) => name && owners.get(identity(name))?.size === 1 &&
+      (basis === "full_name" || identity(name) !== identity(entry.name)));
+
+    function match(entry, date, rows) {
+      if (entry.parent_id !== null || !entry.registered_on || date < entry.registered_on) return null;
+      const previous = renames.filter(event => event.event_on > date && event.event_on >= entry.registered_on &&
+        identity(event.after[0]) === identity(entry.name));
+      if (previous.length > 1) return null;
+      const rename = previous[0];
+      const priorName = rename?.before[0];
+      const priorOwners = owners.get(identity(priorName));
+      if (rename && priorOwners && (priorOwners.size !== 1 || !priorOwners.has(entry.id))) return null;
+      if (rename && renames.some(other => other !== rename && other.event_on > date &&
+        identity(other.before[0]) === identity(priorName))) return null;
+      const labels = rename ? [{name:priorName, basis:"former_name"}] : currentNames(entry);
+      const found = rows.flatMap(row => {
+        const matched = labels.find(label => identity(label.name) === identity(row.name));
+        return matched ? [{row, basis:matched.basis, rename}] : [];
+      });
+      return found.length === 1 ? found[0] : null;
+    }
+
+    function elections(entry, archives, parliaments) {
+      const editions = archives.get(register.country)?.editions || [];
+      const records = [];
+      for (const record of editions) {
+        const area = record.areas[0];
+        const evidence = match(entry, record.date, area.rows);
+        if (evidence) records.push({...evidence, date:record.date, kind:"archive", vote:record.vote,
+          share:evidence.row.votes / area.validVotes, source:record.sources[0]});
+      }
+      const report = parliaments?.records.find(record => record.country === register.country);
+      if (report && !report.provisional && !editions.some(record => record.date === report.end)) {
+        const evidence = match(entry, report.end, report.rows);
+        if (evidence && evidence.row.seats !== null) {
+          const chamber = report.id.split("-").slice(0, 2).join("-");
+          records.push({...evidence, date:report.end, kind:"parline", share:null,
+            source:{authority:"Inter-Parliamentary Union · Parline", url:`https://data.ipu.org/parliament/${register.country}/${chamber}/election/${report.id}/`}});
+        }
+      }
+      return records.sort((a, b) => b.date.localeCompare(a.date));
+    }
+
+    function headlines(entry, articles) {
+      const labels = currentNames(entry).flatMap(({name}) => {
+        const literal = identity(name);
+        if ((literal.match(/\p{L}+/gu) || []).length < 2) return [];
+        return [{name, pattern:new RegExp(`(?<![\\p{L}\\p{N}_-])${escape(literal)}(?![\\p{L}\\p{N}_-])`, "u")}];
+      });
+      const matches = articles.filter(article => article.country === register.country && !article.stale)
+        .flatMap(article => {
+          const hit = labels.find(({pattern}) => pattern.test(identity(article.title)));
+          return hit ? [{article, name:hit.name}] : [];
+        }).sort((a, b) => Date.parse(b.article.published_at || "1970-01-01") - Date.parse(a.article.published_at || "1970-01-01"));
+      const seen = new Set();
+      return matches.filter(({article}) => {
+        if (seen.has(article.url)) return false;
+        seen.add(article.url);
+        return true;
+      });
+    }
+    return {elections, headlines};
+  }
+
+  const api = Object.freeze({validate, search, research});
   if (typeof module === "object" && module.exports) module.exports = api;
   else window.PoliticsPartyRegistration = api;
 })();

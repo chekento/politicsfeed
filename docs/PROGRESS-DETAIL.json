@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "as_of": "2026-11-28",
-  "build": "0.1.47-lab",
+  "build": "0.1.48-lab",
   "method": "Gewichtete Umsetzungsschätzung der vereinbarten Gesamtvision, aus einzeln benannten Teilzielen. Keine Messung vollständiger Datenqualität oder Fehlerfreiheit. 100 % gilt nur für den ausdrücklich benannten Umfang. Unbewertete Abnahmen erhalten keine Fertigstellungsgutschrift, ohne eine schlechte visuelle Qualität zu behaupten.",
   "historical_baseline": {
     "estimate": 49.38,
@@ -28,7 +28,7 @@
     "germany_districts": 401,
     "germany_municipalities": 10747,
     "germany_directory_edition": "2026-01-31",
-    "ui_keys": 649,
+    "ui_keys": 663,
     "ui_languages": [
       "de",
       "en",
@@ -69,7 +69,10 @@
     "official_archive_editions": 4,
     "official_party_registers": 3,
     "official_party_registrations": 88,
-    "official_party_branches": 23
+    "official_party_branches": 23,
+    "party_election_linked_entries": 33,
+    "party_election_links": 44,
+    "party_election_comparisons": 11
   },
   "targets": [
     {
@@ -401,7 +404,7 @@
           "weight": 5,
           "percent": 100,
           "basis": "Abnahme des benannten Umfangs",
-          "next": "1.672 Namen mit Suchbegriffen. Direkter Wechsel von einer Parlamentswahl ins Länderregister und zurück.",
+          "next": "1.672 Namen mit Suchbegriffen. Direkter Wechsel von einer Parlamentswahl ins Länderregister und zurück. Amtliche Registereinträge mit 44 nachvollziehbaren Wahlzeilen und wörtlicher Schlagzeilenrecherche.",
           "evidence": "tests/test_party_filters.cjs"
         },
         {
@@ -587,10 +590,10 @@
         {
           "task": "Weitere reale politische Zeitreihen",
           "weight": 10,
-          "percent": 70,
+          "percent": 75,
           "basis": "Umsetzungsschätzung",
-          "next": "Wahlbeteiligung und Zusammensetzung des Europäischen Parlaments mit Landesvergleich. Weitere Institutionen und nationale Zeitreihen bleiben offen.",
-          "evidence": "docs/WAHLARCHIV-ENTWICKLUNG.md"
+          "next": "Wahlbeteiligung und Zusammensetzung des Europäischen Parlaments mit Landesvergleich. Elf neue Parteivergleiche zwischen nationalen Wahlausgaben. Weitere Institutionen und nationale Zeitreihen bleiben offen.",
+          "evidence": "docs/PARTY-REGISTRATION.md"
         }
       ]
     },
@@ -875,5 +878,5 @@
       ]
     }
   ],
-  "source_stage": "Lab 0.1.47 mit drei amtlichen Parteienregistern"
+  "source_stage": "Lab 0.1.48 mit quellenbelegter Parteienrecherche"
 }

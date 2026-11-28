@@ -68,10 +68,43 @@ try:
    reg_search.fill('Australian Labor Party')
    assert entries.count()==8 and 'Gliederung von Australian Labor Party (ALP)' in entries.first.inner_text()
    assert reg_search.evaluate('(el)=>el===document.activeElement')
+   entries.first.locator('.registration-research > summary').click()
+   entries.first.get_by_text('Für diese Gliederung liegen hier keine separat zugeordneten Wahlergebnisse vor.').wait_for()
    register.locator('[data-registration-filter=kind]').select_option('all')
    selector.select_option('CA');reg_search.fill('quebecois')
    assert entries.count()==1 and entries.first.get_by_role('heading').inner_text()=='Bloc Québécois'
    assert 'elections.ca' in entries.first.get_by_role('link').get_attribute('href')
+   page.evaluate('''() => {
+    const fixture={title:"Bloc Québécois · Testmeldung",source_id:"ca-government-news",source_name:"Testquelle",country:"CA",url:"https://example.org/snapshot-ca",published_at:"2026-11-28T08:00:00Z",stale:false};
+    news.articles=[fixture,{...fixture,country:"FR",url:"https://example.org/snapshot-fr"},...news.articles];
+   }''')
+   entries.first.locator('.registration-research > summary').click()
+   report_row=entries.locator('.research-election')
+   report_row.wait_for()
+   assert report_row.get_by_text('22',exact=True).is_visible()
+   result_links=entries.locator('.research-headline > a')
+   assert result_links.count()==1 and result_links.first.get_attribute('href')=='https://example.org/snapshot-ca'
+   report_row.get_by_role('button',name='Ergebniszeile öffnen').click()
+   focused=page.locator('.international-election tr.research-result-focus')
+   assert focused.locator('th').inner_text()=='Bloc Québécois' and focused.evaluate('(el)=>el===document.activeElement')
+   page.go_back()
+   reg_search.wait_for()
+   assert entries.locator('.registration-research').evaluate('(el)=>el.open')
+   selector.select_option('NZ');reg_search.fill('opportunity')
+   entries.first.locator('.registration-research > summary').click()
+   comparison=entries.locator('.research-election-comparison')
+   comparison.wait_for()
+   assert '+7 Sitze' in comparison.inner_text()
+   assert entries.locator('.research-election').count()==2
+   old_result=entries.locator('.research-election').last
+   assert 'The Opportunities Party (TOP)' in old_result.inner_text()
+   assert 'elections.nz' in old_result.get_by_role('link',name='Beleg der Namensänderung').get_attribute('href')
+   assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
+   old_result.get_by_role('button',name='Ergebniszeile öffnen').click()
+   assert page.locator('.international-election #archive-edition').input_value()=='2023-10-14'
+   assert page.locator('.research-result-focus th').inner_text()=='The Opportunities Party (TOP)'
+   page.go_back()
+   reg_search.wait_for()
    selector.select_option('NZ');reg_search.fill('pati maori')
    assert entries.count()==1 and entries.first.get_by_role('heading').inner_text()=='Te Pāti Māori'
    reg_search.fill('kein-treffer');assert entries.count()==0 and register.locator('.empty').is_visible()

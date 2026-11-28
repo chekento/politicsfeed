@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_on": "2026-11-27",
+  "checked_on": "2026-11-28",
   "scope": "historical_events_only",
   "records": [
     {
@@ -144,6 +144,46 @@
         "checked_on": "2026-11-27"
       },
       "scope_note": "Die Quelle belegt die Annahme der Kurzbezeichnung Liberal Democrats im Oktober 1989; kein gesondert geprüfter Register- oder Rechtsformwechsel."
+    },
+    {
+      "id": "party-event-nz-2026-01-28-rename-opportunity",
+      "country": "NZ",
+      "event_on": "2026-01-28",
+      "precision": "day",
+      "kind": "rename",
+      "before": [
+        "The Opportunities Party (TOP)"
+      ],
+      "after": [
+        "Opportunity Party"
+      ],
+      "source": {
+        "url": "https://elections.nz/media-and-news/2026/name-changes-for-two-parties",
+        "authority": "Electoral Commission New Zealand",
+        "kind": "electoral_authority",
+        "checked_on": "2026-11-28"
+      },
+      "scope_note": "Die Wahlbehörde dokumentiert die Änderung des registrierten Namens am 28.01.2026. Die Ausgaben im Wahlarchiv behalten die jeweiligen Originalbezeichnungen."
+    },
+    {
+      "id": "party-event-nz-2026-01-28-rename-conservative",
+      "country": "NZ",
+      "event_on": "2026-01-28",
+      "precision": "day",
+      "kind": "rename",
+      "before": [
+        "New Conservatives"
+      ],
+      "after": [
+        "Conservative Party NZ"
+      ],
+      "source": {
+        "url": "https://elections.nz/media-and-news/2026/name-changes-for-two-parties",
+        "authority": "Electoral Commission New Zealand",
+        "kind": "electoral_authority",
+        "checked_on": "2026-11-28"
+      },
+      "scope_note": "Die Wahlbehörde dokumentiert die Änderung des registrierten Namens am 28.01.2026. Die Ausgaben im Wahlarchiv behalten die jeweiligen Originalbezeichnungen."
     }
   ]
 }

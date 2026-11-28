@@ -1,3 +1,9 @@
+# Lab 0.1.48 · 28.11.2026
+
+- Recherche je amtlichem Registereintrag mit Wahlergebnissen, Stimmenanteilen, Sitzen, Zeitvergleichen und Direktzugriff auf die entsprechende Ergebniszeile. Im gelieferten Bestand sind 44 Wahlzeilen mit 33 Registereinträgen verknüpft. Elf Einträge zeigen einen Vergleich zwischen zwei Wahlausgaben.
+- Zwei amtlich belegte Namensänderungen aus Neuseeland erschließen ältere Wahlergebnisse. Die Recherche hält Originalnamen und Belege sichtbar und lässt mehrdeutige Namen, vorläufige Berichte und unaufgeschlüsselte Koalitionen aus.
+- Die Recherche zeigt wörtliche Schlagzeilennennungen aus geladenen Quellen des Registerlandes. Die Live-Suche übernimmt Parteiname und Land und wird über das Suchformular gestartet.
+
 # Lab 0.1.47 · 28.11.2026
 
 - Drei amtliche Parteienregister aus Australien, Kanada und Neuseeland liefern 88 überprüfte Einträge. Australien weist 23 separat registrierte Gliederungen mit zugehöriger Partei aus.
