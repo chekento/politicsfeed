@@ -26,6 +26,7 @@ let sourceHistory={days:{},source_state:{},updated_at:null};
 let newsHistory={days:{},updated_at:null,first_observed_date:null};
 let partyCoverage={countries_in_scope:195,countries_with_candidate_entries:0,candidate_party_entries:0,reviewed_party_entries:0,country_rows:[]};
 let partyRegisters={registries:[]};
+let partyRegistrationDirectory=null;
 let districtLayer=null;
 let regionalMapMode="districts",focusRegionalMap=false;
 let regionRegistry={nodes:[],issues:[]};
@@ -200,7 +201,7 @@ function regionPicker(feed,onChange,context,expanded=false){
   return box;
 }
 function info(text){return E("p","note",text)}
-function hero(kicker,title,description){const out=E("section","hero");append(out,E("div","eyebrow",kicker),E("h1","title",title),E("p","lead",description));return out}
+function hero(kicker,title,description){const out=E("section","hero");if(kicker)out.append(E("div","eyebrow",kicker));out.append(E("h1","title",title),E("p","lead",description));return out}
 function requestDeviceCountry(target=state){
   const status=view.querySelector(".location-feedback");
   if(!navigator.geolocation){if(status)status.textContent="Standortzugriff auf diesem Gerät nicht verfügbar. Bitte Land manuell auswählen.";return}
@@ -1698,14 +1699,92 @@ function partyHistoryPanel(country,query){
   filter.addEventListener("change",paint);paint();return p;
 }
 
+function partyRegistrationView(){
+  const registers=partyRegistrationDirectory?.registers||[];
+  const panel=E("section","panel party-registration");
+  view.append(hero("",L("partyRegistrationTitle"),L("partyRegistrationLead")),liveCatalogBar("parties"),panel);
+  if(!registers.length){panel.append(info(L("partyRegistrationUnavailable")));return;}
+  const filters=state.partyRegistrationFilters||={country:"ALL",kind:"all",query:""};
+  if(filters.country!=="ALL"&&!registers.some(register=>register.country===filters.country))filters.country="ALL";
+  const controls=E("div","party-evidence-filters"),sources=E("div","party-registration-sources");
+  const sourceDisclosure=E("details","registry-panel party-registration-provenance"),sourceSummary=E("summary","registry-summary");
+  sourceDisclosure.append(sourceSummary,sources);
+  const status=E("p","note"),list=E("div","party-catalog");status.setAttribute("role","status");
+  const format=new Intl.DateTimeFormat(uiLocale(),{dateStyle:"medium",timeZone:"UTC"});
+  const localDate=day=>format.format(new Date(day));
+  for(const [key,label,options] of [
+    ["country","chooseCountry",[["ALL",L("partyRegistrationAllCountries")],...registers.map(r=>[r.country,countryName(r.country)]).sort((a,b)=>a[1].localeCompare(b[1],uiLocale()))]],
+    ["kind","partyRegistrationKind",[["all",L("partyRegistrationAllKinds")],["party",L("partyRegistrationParty")],["branch",L("partyRegistrationBranch")]]]
+  ]){
+    const wrap=E("label","party-evidence-control"),select=E("select","field");select.dataset.registrationFilter=key;
+    for(const [value,label] of options)select.append(new Option(label,value));
+    select.value=filters[key];select.addEventListener("change",()=>{
+      filters[key]=select.value;
+      if(key==="country")paintSources();
+      paint();
+    });
+    wrap.append(E("span","",L(label)),select);controls.append(wrap);
+  }
+  const field=E("label","party-evidence-control"),input=E("input","search-field");
+  input.type="search";input.maxLength=500;input.value=filters.query;input.dataset.registrationFilter="query";
+  input.placeholder=L("partyRegistrationPlaceholder");input.addEventListener("input",()=>{filters.query=input.value;paint()});
+  field.append(E("span","",L("partyRegistrationSearch")),input);controls.append(field);
+  const pageSize=30;
+  let matches=[],shown=0;
+  const more=B(L("partyRegistrationMore"),()=>appendEntries(true),"btn outline party-registration-more");
+  panel.append(controls,sourceDisclosure,status,list,more);
+  function appendEntries(focus){
+    let first;
+    for(const {entry,register,parentName} of matches.slice(shown,shown+pageSize)){
+      const card=E("article","party-entry registration-entry"),heading=E("h3","",entry.name);
+      card.dataset.registrationId=entry.id;first??=heading;
+      const meta=E("div","party-registration-meta");
+      meta.append(badge(flag(register.country)+" "+countryName(register.country),"muted"),
+        badge(L(parentName?"partyRegistrationBranch":"partyRegistrationParty")));
+      card.append(heading,meta);
+      if(entry.short_name&&entry.short_name!==entry.name)card.append(info(entry.short_name));
+      if(parentName)card.append(info(L("partyRegistrationParent",{party:parentName})));
+      if(entry.registered_on)card.append(info(L("partyRegistrationSince",{date:localDate(entry.registered_on)})));
+      card.append(A(L("partyRegistrationSource"),register.source.url,"external"));list.append(card);
+    }
+    shown=Math.min(shown+pageSize,matches.length);more.hidden=shown>=matches.length;
+    status.textContent=L("partyRegistrationResults",{shown,total:matches.length});
+    if(focus&&first){first.tabIndex=-1;first.focus({preventScroll:true})}
+  }
+  function paintSources(){
+    const active=registers.filter(register=>filters.country==="ALL"||filters.country===register.country);
+    sourceSummary.textContent=L("partyAuthorities",{count:active.length});
+    sourceDisclosure.open=filters.country!=="ALL";
+    sources.replaceChildren(...active.map(register=>{
+      const block=E("article","party-registration-source"),source=register.source;
+      const scope={national:"partyRegistrationNational",federal:"partyRegistrationFederal",federal_with_branches:"partyRegistrationFederalBranches"};
+      block.append(E("h3","",flag(register.country)+" "+countryName(register.country)),
+        info(L(scope[register.scope])),info(L("partyRegistrationChecked",{date:localDate(register.checked_on)})));
+      if(source.edition_on)block.append(info(L("partyRegistrationEdition",{date:localDate(source.edition_on)})));
+      block.append(A(source.authority+" ↗",source.url,"external"));
+      if(source.terms_url)block.append(A(L("partyRegistrationTerms"),source.terms_url,"external"));
+      return block;
+    }));
+  }
+  function paint(){
+    matches=window.PoliticsPartyRegistration.search(registers,filters,countryName)
+      .sort((a,b)=>countryName(a.register.country).localeCompare(countryName(b.register.country),uiLocale())||a.entry.name.localeCompare(b.entry.name,uiLocale()));
+    list.replaceChildren();shown=0;
+    if(!matches.length)list.append(E("p","empty",L("partyRegistrationNoMatches")));
+    appendEntries(false);
+  }
+  paintSources();paint();
+}
+
 function parties(){
   const tabs=E("nav","party-subtabs");tabs.setAttribute("aria-label",L("partyTabs"));
-  for(const [id,label] of [["catalog",L("partyCatalogTab")],["shortcuts","YouTube-Shortcuts"]]){
+  for(const [id,label] of [["catalog",L("partyCatalogTab")],["registration",L("partyRegistrationTab")],["shortcuts","YouTube-Shortcuts"]]){
     const b=B(label,()=>{state.partySubtab=id;state.shortcutEditing=null;render()},"party-subtab"+(state.partySubtab===id?" active":""));
     b.setAttribute("aria-current",state.partySubtab===id?"page":"false");tabs.append(b);
   }
   view.append(tabs);
   if(state.partySubtab==="shortcuts"){youtubeShortcutsView();return}
+  if(state.partySubtab==="registration"){partyRegistrationView();return}
   view.append(hero("PARTY INTELLIGENCE · OPEN WORLD REGISTRY",L("partyCatalogTitle"),L("partyCatalogDescription")));
   view.append(liveCatalogBar("parties"));
   const stats=E("div","stats");
@@ -1748,6 +1827,11 @@ function parties(){
   }
   coverage.append(facts);
   coverage.append(info(state.partyCountry!=="ALL"&&row?.coverage_status==="not_started"?L("partyNoCountryCatalog"):L("partyIncompleteSource")));
+  const official=partyRegistrationDirectory?.registers.find(register=>register.country===state.partyCountry);
+  if(official)coverage.append(B(L("partyRegistrationOpenCountry"),()=>{
+    state.partyRegistrationFilters={country:official.country,kind:"all",query:""};state.partySubtab="registration";render();
+    view.querySelector('[data-registration-filter="query"]')?.focus();
+  },"btn outline"));
   if(state.partyCountry!=="ALL" && electionCalendar.parliaments?.records.some(item=>item.country===state.partyCountry)){
     controls.after(B(L("parlCountryLink",{country:countryName(state.partyCountry)}),()=>{
       state.parliamentCountry=state.partyCountry;state.electionTab="parliaments";changeView("elections");
@@ -2180,6 +2264,7 @@ function applyLiveCatalog(dataset,model){
   if(dataset==="parties"){
     partyRegistry=model?.registry||{parties:[]};
     partyHistoryDirectory=model?.history||null;
+    partyRegistrationDirectory=model?.registration||null;
     partyCoverage=model?.coverage||{country_rows:[],countries_with_candidate_entries:0,reviewed_party_entries:0};
     for(const key of ["partyFocus","newsParty"]){
       if(state[key]&&!partyRegistry.parties.some(row=>row.id===state[key]))state[key]="";
@@ -2408,11 +2493,21 @@ async function loadBundledParties(){
     ]);
     if(responses.some(r=>!r.ok))throw Error("Partei-Katalogdaten nicht erreichbar");
     const [registry,coverage]=await Promise.all(responses.map(response=>response.json()));
-    let history=null;
-    try{const r=await fetch("data/party-history.json",{cache:"no-store"});if(r.ok)history=window.PoliticsPartyHistory.validate(await r.json(),ISO);}
-    catch(err){console.warn("Optional party history not loaded:",err);}
-    const ready=window.PoliticsLiveCatalog.prepare("parties",{registry,coverage,...(history?{history}:{})},ISO);
-    partyRegistry=ready.model.registry;partyCoverage=ready.model.coverage;partyHistoryDirectory=ready.model.history||null;
+    const optional={history:"data/party-history.json",registration:"data/party-registration.json"};
+    const supplements=await Promise.allSettled(Object.entries(optional).map(async ([key,path])=>{
+      const response=await fetch(path,{cache:"no-store"});
+      if(!response.ok)throw Error(path);
+      return [key,await response.json()];
+    }));
+    const payload={registry,coverage};
+    let ready=window.PoliticsLiveCatalog.prepare("parties",payload,ISO);
+    for(const item of supplements){
+      if(item.status!=="fulfilled")continue;
+      const [key,value]=item.value;
+      try{ready=window.PoliticsLiveCatalog.prepare("parties",{...payload,[key]:value},ISO);payload[key]=value;}
+      catch(err){console.warn("Optional party data not loaded:",key,err);}
+    }
+    applyLiveCatalog("parties",ready.model);
     liveCatalog.setBundled("parties",ready.model,ready.day,ready.revisions);
   }catch(err){console.warn("PoliticsFeed party coverage not loaded:",err);}
 }

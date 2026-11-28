@@ -54,6 +54,7 @@ def render(data):
             f"| Eigene Weltkarten-Geometrie | {m['world_countries_with_geometry']}/195 Länder | {m['world_geo_features']} Länder- und Gebietsgeometrien insgesamt, einschließlich zusätzlicher Gebiete außerhalb des Projektkatalogs |",
             f"| Namensbestand | {m['party_names']} Namen in {m['party_countries']}/195 Ländern | {percent(m['party_countries']/195*100)} Länder mit mindestens einem Namen; keine Vollerfassung |",
             f"| Vollständig auditierte Parteienländer | {m['fully_audited_party_countries']}/195 | Rechtsstatus und Vollständigkeit separat offen |",
+            f"| Amtliche Parteiregister | {m['official_party_registers']} nationale oder föderale Register mit {m['official_party_registrations']} Einträgen | Darunter {m['official_party_branches']} separat registrierte Gliederungen. Stand und Geltungsbereich sind je Register belegt. |",
             f"| Regierungs-Institutionsquellen | {m['government_source_countries']}/195 Länder | {percent(m['government_source_countries']/195*100)} Quellenabdeckung; keine Kabinettsvollständigkeit |",
             f"| Vollständig verifizierte aktuelle Kabinette | {m['verified_complete_cabinets']} | Keine vollständigen Amtsinhaber-/Amtszeitbestände |",
             f"| Kabinettsdaten und Koalitionen | {m['cabinet_snapshots']} Mitgliederlisten mit {m['cabinet_office_assignments']} Amtszuordnungen, {m['cabinet_archives']} Archivstände, {m['coalition_records']} Koalitionsbelege | Datierte Quellenstände. Vollständige Amtszeitverläufe sind offen. |",

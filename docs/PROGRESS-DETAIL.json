@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "as_of": "2026-11-27",
-  "build": "0.1.46-lab",
+  "as_of": "2026-11-28",
+  "build": "0.1.47-lab",
   "method": "Gewichtete Umsetzungsschätzung der vereinbarten Gesamtvision, aus einzeln benannten Teilzielen. Keine Messung vollständiger Datenqualität oder Fehlerfreiheit. 100 % gilt nur für den ausdrücklich benannten Umfang. Unbewertete Abnahmen erhalten keine Fertigstellungsgutschrift, ohne eine schlechte visuelle Qualität zu behaupten.",
   "historical_baseline": {
     "estimate": 49.38,
@@ -28,7 +28,7 @@
     "germany_districts": 401,
     "germany_municipalities": 10747,
     "germany_directory_edition": "2026-01-31",
-    "ui_keys": 625,
+    "ui_keys": 649,
     "ui_languages": [
       "de",
       "en",
@@ -66,7 +66,10 @@
     "coalition_records": 5,
     "cabinet_office_assignments": 182,
     "government_chronicle_countries": 10,
-    "official_archive_editions": 4
+    "official_archive_editions": 4,
+    "official_party_registers": 3,
+    "official_party_registrations": 88,
+    "official_party_branches": 23
   },
   "targets": [
     {
@@ -402,12 +405,12 @@
           "evidence": "tests/test_party_filters.cjs"
         },
         {
-          "task": "Vollständig auditierte nationale Parteienregister",
+          "task": "Geprüfte amtliche Registerausgaben auf nationaler oder föderaler Ebene",
           "weight": 15,
-          "percent": 0,
+          "percent": 1.5384615384615385,
           "basis": "gezählte Abdeckung",
-          "next": "Rechtsstatus, Regionalität und Aktualität pro Land separat prüfen.",
-          "evidence": "data/party-coverage.json"
+          "next": "Drei vollständige amtliche Registerausgaben im dokumentierten Quellenumfang mit 88 Einträgen. Regionale Register, durchgängige Aktualisierung und weitere Länder fehlen.",
+          "evidence": "docs/PARTY-REGISTRATION.md"
         },
         {
           "task": "Länder mit amtlichem Regierungs-Institutionseinstieg",
@@ -872,5 +875,5 @@
       ]
     }
   ],
-  "source_stage": "Lab 0.1.46 mit Kabinettssuche und aktualisierbarem Wahlarchiv"
+  "source_stage": "Lab 0.1.47 mit drei amtlichen Parteienregistern"
 }

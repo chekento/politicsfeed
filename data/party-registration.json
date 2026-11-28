@@ -1,0 +1,664 @@
+{
+  "schema": 1,
+  "checked_on": "2026-11-28",
+  "registers": [
+    {
+      "country": "AU",
+      "scope": "federal_with_branches",
+      "checked_on": "2026-11-28",
+      "source": {
+        "authority": "Australian Electoral Commission",
+        "url": "https://www.aec.gov.au/Parties_and_Representatives/Party_Registration/Registered_parties/",
+        "terms_url": "https://www.aec.gov.au/footer/copyright.htm",
+        "edition_on": "2026-11-06",
+        "sha256": "0b90079e43bf82ae34996de769c6b102dbee84f8ce7374c8ba2759c2fbf9fb87"
+      },
+      "entries": [
+        {
+          "id": "au:1336",
+          "name": "Affordable Housing Now - Sustainable Australia Party",
+          "short_name": "Sustainable Australia Party",
+          "registered_on": "2010-09-23",
+          "parent_id": null
+        },
+        {
+          "id": "au:1339",
+          "name": "Animal Justice Party",
+          "short_name": "AJP",
+          "registered_on": "2011-05-03",
+          "parent_id": null
+        },
+        {
+          "id": "au:1347",
+          "name": "Australian Christians",
+          "short_name": null,
+          "registered_on": "2011-12-19",
+          "parent_id": null
+        },
+        {
+          "id": "au:1181",
+          "name": "Australian Citizens Party",
+          "short_name": "Citizens Party",
+          "registered_on": "2007-09-04",
+          "parent_id": null
+        },
+        {
+          "id": "au:1472",
+          "name": "Australian Democrats",
+          "short_name": null,
+          "registered_on": "2019-04-07",
+          "parent_id": null
+        },
+        {
+          "id": "au:2",
+          "name": "Australian Labor Party (ALP)",
+          "short_name": "ALP",
+          "registered_on": "1984-05-31",
+          "parent_id": null
+        },
+        {
+          "id": "au:200",
+          "name": "Australian Labor Party (ACT Branch)",
+          "short_name": "Australian Labor Party",
+          "registered_on": "1985-06-13",
+          "parent_id": "au:2"
+        },
+        {
+          "id": "au:194",
+          "name": "Australian Labor Party (N.S.W. Branch)",
+          "short_name": "Labor",
+          "registered_on": "1985-06-13",
+          "parent_id": "au:2"
+        },
+        {
+          "id": "au:229",
+          "name": "Australian Labor Party (Northern Territory) Branch",
+          "short_name": "Australian Labor Party",
+          "registered_on": "1984-07-18",
+          "parent_id": "au:2"
+        },
+        {
+          "id": "au:198",
+          "name": "Australian Labor Party (South Australian Branch)",
+          "short_name": "Australian Labor Party",
+          "registered_on": "1985-06-13",
+          "parent_id": "au:2"
+        },
+        {
+          "id": "au:196",
+          "name": "Australian Labor Party (State of Queensland)",
+          "short_name": "Australian Labor Party",
+          "registered_on": "1985-06-13",
+          "parent_id": "au:2"
+        },
+        {
+          "id": "au:31",
+          "name": "Australian Labor Party (Tasmanian Branch)",
+          "short_name": "Australian Labor Party",
+          "registered_on": "1985-06-13",
+          "parent_id": "au:2"
+        },
+        {
+          "id": "au:195",
+          "name": "Australian Labor Party (Victorian Branch)",
+          "short_name": "Australian Labor Party",
+          "registered_on": "1985-06-13",
+          "parent_id": "au:2"
+        },
+        {
+          "id": "au:197",
+          "name": "Australian Labor Party (Western Australian Branch)",
+          "short_name": "Australian Labor Party",
+          "registered_on": "1985-06-13",
+          "parent_id": "au:2"
+        },
+        {
+          "id": "au:1523",
+          "name": "Australia's Voice",
+          "short_name": null,
+          "registered_on": "2024-12-17",
+          "parent_id": null
+        },
+        {
+          "id": "au:1527",
+          "name": "Better Together Party",
+          "short_name": "Better Together",
+          "registered_on": "2025-03-07",
+          "parent_id": null
+        },
+        {
+          "id": "au:1388",
+          "name": "Centre Alliance",
+          "short_name": "Centre Alliance",
+          "registered_on": "2013-07-01",
+          "parent_id": null
+        },
+        {
+          "id": "au:1533",
+          "name": "Clive Palmer's United Australia Party",
+          "short_name": "UAP",
+          "registered_on": "2026-03-18",
+          "parent_id": null
+        },
+        {
+          "id": "au:1535",
+          "name": "Community Strong Australia",
+          "short_name": "Community Strong",
+          "registered_on": "2026-10-02",
+          "parent_id": null
+        },
+        {
+          "id": "au:26",
+          "name": "Country Liberal Party (NT)",
+          "short_name": "NT CLP",
+          "registered_on": "1984-07-18",
+          "parent_id": null
+        },
+        {
+          "id": "au:1514",
+          "name": "Dai Le & Frank Carbone W.S.C.",
+          "short_name": "Frank Carbone Western Sydney Community",
+          "registered_on": "2023-08-08",
+          "parent_id": null
+        },
+        {
+          "id": "au:1507",
+          "name": "David Pocock",
+          "short_name": null,
+          "registered_on": "2022-03-18",
+          "parent_id": null
+        },
+        {
+          "id": "au:1517",
+          "name": "Family First Party Australia",
+          "short_name": "Family First",
+          "registered_on": "2024-09-20",
+          "parent_id": null
+        },
+        {
+          "id": "au:1521",
+          "name": "Gerard Rennick People First",
+          "short_name": null,
+          "registered_on": "2024-12-05",
+          "parent_id": null
+        },
+        {
+          "id": "au:1427",
+          "name": "Health Environment Accountability Rights Transparency (HEART)",
+          "short_name": "HEART Party",
+          "registered_on": "2016-10-26",
+          "parent_id": null
+        },
+        {
+          "id": "au:1496",
+          "name": "Indigenous - Aboriginal Party of Australia",
+          "short_name": "Indigenous Party of Australia",
+          "registered_on": "2021-11-29",
+          "parent_id": null
+        },
+        {
+          "id": "au:1408",
+          "name": "Jacqui Lambie Network",
+          "short_name": "JLN",
+          "registered_on": "2015-05-14",
+          "parent_id": null
+        },
+        {
+          "id": "au:1346",
+          "name": "Katter's Australian Party (KAP)",
+          "short_name": "KAP",
+          "registered_on": "2011-09-27",
+          "parent_id": null
+        },
+        {
+          "id": "au:1332",
+          "name": "Legalise Cannabis Australia",
+          "short_name": "Legalise Cannabis Party",
+          "registered_on": "2010-09-23",
+          "parent_id": null
+        },
+        {
+          "id": "au:4",
+          "name": "Liberal Party of Australia",
+          "short_name": "Liberal",
+          "registered_on": "1984-06-22",
+          "parent_id": null
+        },
+        {
+          "id": "au:1323",
+          "name": "Liberal National Party of Queensland",
+          "short_name": "LNP",
+          "registered_on": "2009-02-18",
+          "parent_id": "au:4"
+        },
+        {
+          "id": "au:178",
+          "name": "Liberal Party (W.A. Division) Inc",
+          "short_name": "Liberal",
+          "registered_on": "1984-07-05",
+          "parent_id": "au:4"
+        },
+        {
+          "id": "au:177",
+          "name": "Liberal Party of Australia - ACT Division",
+          "short_name": "Liberal",
+          "registered_on": "1984-07-05",
+          "parent_id": "au:4"
+        },
+        {
+          "id": "au:171",
+          "name": "Liberal Party of Australia - Tasmanian Division",
+          "short_name": "Liberal",
+          "registered_on": "1984-06-22",
+          "parent_id": "au:4"
+        },
+        {
+          "id": "au:184",
+          "name": "Liberal Party of Australia (S.A. Division)",
+          "short_name": "Liberal",
+          "registered_on": "1984-07-18",
+          "parent_id": "au:4"
+        },
+        {
+          "id": "au:180",
+          "name": "Liberal Party of Australia (Victorian Division)",
+          "short_name": "Liberal",
+          "registered_on": "1984-07-18",
+          "parent_id": "au:4"
+        },
+        {
+          "id": "au:188",
+          "name": "Liberal Party of Australia, NSW Division",
+          "short_name": "Liberal",
+          "registered_on": "1984-08-17",
+          "parent_id": "au:4"
+        },
+        {
+          "id": "au:1515",
+          "name": "Libertarian Party",
+          "short_name": "Libertarian",
+          "registered_on": "2024-01-12",
+          "parent_id": null
+        },
+        {
+          "id": "au:1133",
+          "name": "Pauline Hanson's One Nation",
+          "short_name": "One Nation",
+          "registered_on": "2004-06-02",
+          "parent_id": null
+        },
+        {
+          "id": "au:1530",
+          "name": "Power 2 People",
+          "short_name": "P2P",
+          "registered_on": "2025-12-16",
+          "parent_id": null
+        },
+        {
+          "id": "au:1344",
+          "name": "Reform Australia",
+          "short_name": null,
+          "registered_on": "2011-07-26",
+          "parent_id": null
+        },
+        {
+          "id": "au:1171",
+          "name": "Shooters, Fishers and Farmers Party",
+          "short_name": "Shooters, Fishers and Farmers",
+          "registered_on": "2007-08-21",
+          "parent_id": null
+        },
+        {
+          "id": "au:1183",
+          "name": "Socialist Alliance",
+          "short_name": null,
+          "registered_on": "2007-09-04",
+          "parent_id": null
+        },
+        {
+          "id": "au:1528",
+          "name": "Tammy Tyrrell for Tasmania",
+          "short_name": "TT",
+          "registered_on": "2024-12-12",
+          "parent_id": null
+        },
+        {
+          "id": "au:1475",
+          "name": "The Great Australian Party",
+          "short_name": "GAP",
+          "registered_on": "2019-04-07",
+          "parent_id": null
+        },
+        {
+          "id": "au:37",
+          "name": "Australian Greens",
+          "short_name": "The Greens",
+          "registered_on": "1985-01-24",
+          "parent_id": null
+        },
+        {
+          "id": "au:1424",
+          "name": "Australian Greens Victoria",
+          "short_name": "The Greens",
+          "registered_on": "2016-02-25",
+          "parent_id": "au:37"
+        },
+        {
+          "id": "au:1173",
+          "name": "Queensland Greens",
+          "short_name": "The Greens",
+          "registered_on": "2008-11-27",
+          "parent_id": "au:37"
+        },
+        {
+          "id": "au:36",
+          "name": "The Greens (WA) Inc",
+          "short_name": "The Greens (WA)",
+          "registered_on": "1989-07-19",
+          "parent_id": "au:37"
+        },
+        {
+          "id": "au:1058",
+          "name": "The Greens NSW",
+          "short_name": "The Greens",
+          "registered_on": "1994-05-20",
+          "parent_id": "au:37"
+        },
+        {
+          "id": "au:20",
+          "name": "National Party of Australia",
+          "short_name": "The Nationals",
+          "registered_on": "1984-05-31",
+          "parent_id": null
+        },
+        {
+          "id": "au:172",
+          "name": "National Party of Australia - N.S.W.",
+          "short_name": "The Nationals",
+          "registered_on": "1984-06-22",
+          "parent_id": "au:20"
+        },
+        {
+          "id": "au:174",
+          "name": "National Party of Australia - Victoria",
+          "short_name": "The Nationals",
+          "registered_on": "1984-06-22",
+          "parent_id": "au:20"
+        },
+        {
+          "id": "au:179",
+          "name": "National Party of Australia (S.A.) Inc.",
+          "short_name": "National Party",
+          "registered_on": "1984-07-05",
+          "parent_id": "au:20"
+        },
+        {
+          "id": "au:193",
+          "name": "National Party of Australia (WA) Inc",
+          "short_name": "The Nationals",
+          "registered_on": "1985-04-01",
+          "parent_id": "au:20"
+        },
+        {
+          "id": "au:1477",
+          "name": "Victorian Socialists",
+          "short_name": null,
+          "registered_on": "2019-04-07",
+          "parent_id": null
+        },
+        {
+          "id": "au:1481",
+          "name": "votefusion.org for big ideas",
+          "short_name": "votefusion.org",
+          "registered_on": "2019-10-11",
+          "parent_id": null
+        }
+      ]
+    },
+    {
+      "country": "CA",
+      "scope": "federal",
+      "checked_on": "2026-11-28",
+      "source": {
+        "authority": "Elections Canada",
+        "url": "https://www.elections.ca/content.aspx?section=pol&dir=par&document=index&lang=e",
+        "terms_url": "https://www.elections.ca/content.aspx?document=index&lang=e&section=pri",
+        "edition_on": null,
+        "sha256": "a6bfab33331d8165acf0dccc9dfda26380f3352c3e38894b2cc9f844d90cdab3"
+      },
+      "entries": [
+        {
+          "id": "ca:aacev",
+          "name": "Animal Protection Party of Canada",
+          "short_name": "Animal Protection Party",
+          "registered_on": "2005-12-10",
+          "parent_id": null
+        },
+        {
+          "id": "ca:bloc",
+          "name": "Bloc Québécois",
+          "short_name": "Bloc Québécois",
+          "registered_on": "1993-09-11",
+          "parent_id": null
+        },
+        {
+          "id": "ca:cfp",
+          "name": "Canadian Future Party",
+          "short_name": "Canadian Future Party",
+          "registered_on": "2024-08-08",
+          "parent_id": null
+        },
+        {
+          "id": "ca:centrist",
+          "name": "Centrist Party of Canada",
+          "short_name": "Centrist",
+          "registered_on": "2021-08-25",
+          "parent_id": null
+        },
+        {
+          "id": "ca:chp",
+          "name": "Christian Heritage Party of Canada",
+          "short_name": "Christian Heritage Party",
+          "registered_on": "2004-05-28",
+          "parent_id": null
+        },
+        {
+          "id": "ca:communist",
+          "name": "Communist Party of Canada",
+          "short_name": "Communist",
+          "registered_on": "2000-11-08",
+          "parent_id": null
+        },
+        {
+          "id": "ca:conservative",
+          "name": "Conservative Party of Canada",
+          "short_name": "Conservative",
+          "registered_on": "2003-12-07",
+          "parent_id": null
+        },
+        {
+          "id": "ca:green",
+          "name": "Green Party of Canada",
+          "short_name": "Green Party",
+          "registered_on": "1984-08-08",
+          "parent_id": null
+        },
+        {
+          "id": "ca:liberal",
+          "name": "Liberal Party of Canada",
+          "short_name": "Liberal",
+          "registered_on": "1972-04-04",
+          "parent_id": null
+        },
+        {
+          "id": "ca:marxist",
+          "name": "Marxist-Leninist Party of Canada",
+          "short_name": "Marxist-Leninist",
+          "registered_on": "1993-09-28",
+          "parent_id": null
+        },
+        {
+          "id": "ca:ndp",
+          "name": "New Democratic Party",
+          "short_name": "NDP-New Democratic Party",
+          "registered_on": "1971-06-07",
+          "parent_id": null
+        },
+        {
+          "id": "ca:neorhino",
+          "name": "Parti Rhinocéros Party",
+          "short_name": "Parti Rhinocéros Party",
+          "registered_on": "2007-08-23",
+          "parent_id": null
+        },
+        {
+          "id": "ca:ppc2",
+          "name": "People's Party of Canada",
+          "short_name": "People's Party - PPC",
+          "registered_on": "2019-01-17",
+          "parent_id": null
+        },
+        {
+          "id": "ca:up",
+          "name": "Reforge Party",
+          "short_name": "Reforge Party",
+          "registered_on": "2024-02-06",
+          "parent_id": null
+        }
+      ]
+    },
+    {
+      "country": "NZ",
+      "scope": "national",
+      "checked_on": "2026-11-28",
+      "source": {
+        "authority": "Electoral Commission New Zealand",
+        "url": "https://elections.nz/democracy-in-nz/political-parties-in-new-zealand/register-of-political-parties",
+        "terms_url": null,
+        "edition_on": null,
+        "sha256": null
+      },
+      "entries": [
+        {
+          "id": "nz:act-new-zealand",
+          "name": "ACT New Zealand",
+          "short_name": "The ACT Party",
+          "registered_on": "1995-02-17",
+          "parent_id": null
+        },
+        {
+          "id": "nz:alliance-party-of-aotearoa-new-zealand",
+          "name": "Alliance Party of Aotearoa New Zealand",
+          "short_name": "Alliance Party",
+          "registered_on": "2026-08-05",
+          "parent_id": null
+        },
+        {
+          "id": "nz:animal-justice-party-aotearoa-new-zealand",
+          "name": "Animal Justice Party Aotearoa New Zealand",
+          "short_name": "Animal Justice Party",
+          "registered_on": "2023-08-16",
+          "parent_id": null
+        },
+        {
+          "id": "nz:aotearoa-legalise-cannabis-party",
+          "name": "Aotearoa Legalise Cannabis Party",
+          "short_name": "The Cannabis Party",
+          "registered_on": "1996-05-30",
+          "parent_id": null
+        },
+        {
+          "id": "nz:conservative-party-nz",
+          "name": "Conservative Party NZ",
+          "short_name": null,
+          "registered_on": "2011-10-06",
+          "parent_id": null
+        },
+        {
+          "id": "nz:free-palestine",
+          "name": "Free Palestine",
+          "short_name": null,
+          "registered_on": "2026-08-05",
+          "parent_id": null
+        },
+        {
+          "id": "nz:new-zealand-first-party",
+          "name": "New Zealand First Party",
+          "short_name": "NZ First",
+          "registered_on": "1994-12-20",
+          "parent_id": null
+        },
+        {
+          "id": "nz:new-zealand-labour-party",
+          "name": "New Zealand Labour Party",
+          "short_name": "Labour Party",
+          "registered_on": "1995-02-17",
+          "parent_id": null
+        },
+        {
+          "id": "nz:new-zealand-loyal",
+          "name": "New Zealand Loyal",
+          "short_name": "NZ Loyal",
+          "registered_on": "2026-08-05",
+          "parent_id": null
+        },
+        {
+          "id": "nz:nz-outdoors-freedom-party",
+          "name": "NZ Outdoors & Freedom Party",
+          "short_name": null,
+          "registered_on": "2017-08-11",
+          "parent_id": null
+        },
+        {
+          "id": "nz:opportunity-party",
+          "name": "Opportunity Party",
+          "short_name": "Opportunity",
+          "registered_on": "2017-03-06",
+          "parent_id": null
+        },
+        {
+          "id": "nz:te-pati-maori",
+          "name": "Te Pāti Māori",
+          "short_name": null,
+          "registered_on": "2004-06-24",
+          "parent_id": null
+        },
+        {
+          "id": "nz:te-tai-tokerau-party",
+          "name": "Te Tai Tokerau Party",
+          "short_name": "TTTP",
+          "registered_on": "2026-08-05",
+          "parent_id": null
+        },
+        {
+          "id": "nz:the-green-party-of-aotearoa-new-zealand",
+          "name": "The Green Party of Aotearoa New Zealand",
+          "short_name": "Green Party",
+          "registered_on": "1995-08-17",
+          "parent_id": null
+        },
+        {
+          "id": "nz:the-new-zealand-national-party",
+          "name": "The New Zealand National Party",
+          "short_name": "National Party",
+          "registered_on": "1994-12-02",
+          "parent_id": null
+        },
+        {
+          "id": "nz:vision-new-zealand",
+          "name": "Vision New Zealand",
+          "short_name": "Vision NZ",
+          "registered_on": "2019-12-04",
+          "parent_id": null
+        },
+        {
+          "id": "nz:women-s-rights-party",
+          "name": "Women's Rights Party",
+          "short_name": null,
+          "registered_on": "2023-08-28",
+          "parent_id": null
+        }
+      ]
+    }
+  ]
+}

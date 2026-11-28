@@ -1,3 +1,9 @@
+# Lab 0.1.47 · 28.11.2026
+
+- Drei amtliche Parteienregister aus Australien, Kanada und Neuseeland liefern 88 überprüfte Einträge. Australien weist 23 separat registrierte Gliederungen mit zugehöriger Partei aus.
+- Die neue Registeransicht bietet Länder- und Typfilter, fehlertolerante Namenssuche, Registrierungsdaten und Originalbelege. Das Register ist aus dem jeweiligen Länderprofil im Parteienkatalog erreichbar.
+- Das Live-Parteipaket liefert überprüfbare Registerausgaben. Der Client behält sie offline verfügbar und prüft Aktualität je Land. Importvorschauen für Australien und Kanada erleichtern spätere Quellenpflege.
+
 # Lab 0.1.46 · 27.11.2026
 
 - Die Kabinettsübersicht enthält 44 zusätzliche Einträge aus Kanada und Tschechien, zwei neue Archivstände und zwei datierte Belege zur Regierungsbildung. Die Suche findet Personen und Ressorts auch bei Eingaben ohne Akzente.

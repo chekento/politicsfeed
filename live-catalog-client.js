@@ -4,7 +4,7 @@
   const datasets=[...Object.keys(api.limits),"news"];
   const supplementKeys={
     elections:["europeSeries","campaign","international"],
-    parties:["history"],
+    parties:["history","registration"],
     governments:["legislatures","cabinets","cabinetHistory","coalitions"],
     regions:["municipalities"]
   };

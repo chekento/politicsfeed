@@ -63,6 +63,29 @@ try{
   assert.equal(governmentModel.events.events.length,governments.payload.chronicle.events.length);
   for(const key of ["cabinets","cabinetHistory","coalitions"])assert.deepEqual(governmentModel[key],governments.payload[key]);
   assert.deepEqual(live.validate(parties,"parties",codes).model.history,parties.payload.history);
+  const registered=live.validate(parties,"parties",codes);
+  const sources=registered.model.registration.registers;
+  assert.deepEqual(sources.map(r=>[r.country,r.entries.length,r.entries.filter(e=>e.parent_id!==null).length]),[["AU",57,23],["CA",14,0],["NZ",17,0]]);
+  const query=require("../party-registration.js").search;
+  const countryName=code=>({AU:"Australien",CA:"Kanada",NZ:"Neuseeland"}[code]);
+  assert.deepEqual(query(sources,{country:"ALL",kind:"party",query:"quebecois Kanada"},countryName).map(r=>r.entry.name),["Bloc Québécois"]);
+  assert.equal(query(sources,{country:"AU",kind:"branch",query:"australian labor party"},countryName).length,8);
+  assert.deepEqual(query(sources,{country:"NZ",kind:"party",query:"pati maori"},countryName).map(r=>r.entry.name),["Te Pāti Māori"]);
+  const cleared=structuredClone(parties.payload);
+  cleared.registration.registers.pop();
+  assert.ok(live.isOlder(live.prepare("parties",cleared,codes),registered));
+  const oldEdition=structuredClone(parties.payload);
+  oldEdition.registration.registers[0].source.edition_on="2026-11-05";
+  assert.ok(live.isOlder(live.prepare("parties",oldEdition,codes),registered));
+  for(const poison of [
+    r=>{r.entries[1].parent_id="au:99999"},
+    r=>{r.entries[0].registered_on="2026-11-08"},
+    r=>{r.entries[1].name=r.entries[0].name},
+    r=>{r.source.url="javascript:alert(0)"},
+  ]){
+    const bad=structuredClone(parties.payload);poison(bad.registration.registers[0]);
+    assert.throws(()=>live.prepare("parties",bad,codes),/party registration/);
+  }
   assert.throws(()=>live.validate(elections,"governments",codes),/format/);
   assert.throws(()=>live.validate({...elections,schema:2},"elections",codes),/format/);
   const edition=live.validate(elections,"elections",codes);

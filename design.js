@@ -26,10 +26,12 @@
   applyTheme();sectionNavigation();view.dataset.page=state.view;
   if(!document.getElementById('profile-settings')){const button=B('',()=>changeView('settings'),'profile-settings');button.id='profile-settings';button.setAttribute('aria-label',L("openSettings"));button.append(icon('profile'));document.querySelector('.topbar-toolbar')?.append(button)}
   view.querySelectorAll('.dash-card-icon').forEach((slot,i)=>slot.replaceChildren(icon(['news','governments','parties','elections'][i])));
-  const titles={dashboard:L("dashboardLead"),news:L("newsLead"),world:L("worldLead"),chronicle:L("chronicleLead"),governments:L("governmentLead"),parties:L("partiesLead"),elections:L("electionsLead"),sources:L("sourcesLead"),settings:L("settingsLead"),germany:L("regionLead")};
+  const officialRegisters=state.view==='parties'&&state.partySubtab==='registration';
+  const titles={dashboard:L("dashboardLead"),news:L("newsLead"),world:L("worldLead"),chronicle:L("chronicleLead"),governments:L("governmentLead"),parties:L(officialRegisters?"partyRegistrationLead":"partiesLead"),elections:L("electionsLead"),sources:L("sourcesLead"),settings:L("settingsLead"),germany:L("regionLead")};
   const hero=view.querySelector('.hero');if(hero){const lead=hero.querySelector('.lead');if(lead)lead.textContent=titles[state.view]||lead.textContent;
    const regionDate=regionRegistry.provenance?.dataset_date;
    const badge=state.view==='germany'&&regionDate?L("regionDataDate",{date:new Intl.DateTimeFormat(uiLocale(),{timeZone:"UTC"}).format(new Date(regionDate+"T00:00:00Z"))}):
+     officialRegisters?L("partyAuthorities",{count:partyRegistrationDirectory?.registers.length||0}):
      state.view==='parties'&&partyRegistry.generated_on?L("parlCatalogDate",{date:new Intl.DateTimeFormat(uiLocale(),{timeZone:"UTC"}).format(new Date(partyRegistry.generated_on+"T00:00:00Z"))}):
      news.last_success_at?'Snapshot · '+new Date(news.last_success_at).toLocaleDateString(uiLocale()):L("noData");
    const status=E('span','page-status',badge);status.prepend(E('span','state-dot'));hero.append(status);

@@ -549,3 +549,12 @@ input::placeholder,textarea::placeholder{color:#aac5d3;opacity:1}
 .reduce-motion .party-history-event{animation:none!important}
 .source-provenance { display:flex; flex-wrap:wrap; gap:.35rem .8rem; }
 .source-provenance a { font-size:11px; overflow-wrap:anywhere; }
+
+.party-registration-sources{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:.75rem;margin-block:1rem}
+.party-registration-source,.registration-entry{display:grid;align-content:start;justify-items:start;gap:.35rem;min-width:0;overflow-wrap:anywhere}
+.party-registration-source{border:1px solid var(--muted);border-radius:12px;padding:.75rem}
+.party-registration-source h3,.registration-entry h3,.party-registration-source .note,.registration-entry .note{margin:0}
+.party-registration-meta{display:flex;flex-wrap:wrap;gap:.4rem}
+.party-registration-more{margin-block-start:1rem}
+.party-registration-provenance{margin-block:1rem}
+@media(max-width:470px){.party-subtabs{grid-template-columns:repeat(3,minmax(0,1fr))}}

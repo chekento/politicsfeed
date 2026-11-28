@@ -50,6 +50,40 @@ try:
    cards.first.locator('.party-entry-details > summary').click();assert 'Historical 2019' in cards.first.locator('.party-source-scope').inner_text()
    review=page.locator('[data-party-filter=partyReview]');review.select_option('unknown');assert cards.count()==0
    page.locator('.party-reset').click();assert cards.count()==60;assert page.evaluate('state.partyEvidenceKind')=='all' and page.evaluate('state.partyReview')=='all'
+   page.get_by_role('button',name='Amtliche Register',exact=True).click()
+   register=page.locator('.party-registration'); source_cards=register.locator('.party-registration-source'); entries=register.locator('.registration-entry')
+   assert 'Amtliche Quellen und Verzeichnisse (3)' in page.locator('.hero .page-status').inner_text()
+   assert 'Durchsuchen Sie die geprüften Registerstände' in page.locator('.hero .lead').inner_text()
+   assert source_cards.count()==3 and entries.count()==30
+   assert register.locator('.party-registration-provenance').get_attribute('open') is None
+   assert '30 von 88' in register.get_by_role('status').inner_text()
+   register.locator('.party-registration-more').click()
+   assert entries.count()==60 and entries.nth(30).locator('h3').evaluate('(el)=>el===document.activeElement')
+   selector=register.locator('[data-registration-filter=country]')
+   selector.select_option('AU')
+   register.locator('[data-registration-filter=kind]').select_option('branch')
+   assert entries.count()==23 and 'Veröffentlichter Stand vom' in source_cards.inner_text()
+   assert register.locator('.party-registration-provenance').get_attribute('open') is not None
+   reg_search=register.get_by_role('searchbox',name='Register durchsuchen')
+   reg_search.fill('Australian Labor Party')
+   assert entries.count()==8 and 'Gliederung von Australian Labor Party (ALP)' in entries.first.inner_text()
+   assert reg_search.evaluate('(el)=>el===document.activeElement')
+   register.locator('[data-registration-filter=kind]').select_option('all')
+   selector.select_option('CA');reg_search.fill('quebecois')
+   assert entries.count()==1 and entries.first.get_by_role('heading').inner_text()=='Bloc Québécois'
+   assert 'elections.ca' in entries.first.get_by_role('link').get_attribute('href')
+   selector.select_option('NZ');reg_search.fill('pati maori')
+   assert entries.count()==1 and entries.first.get_by_role('heading').inner_text()=='Te Pāti Māori'
+   reg_search.fill('kein-treffer');assert entries.count()==0 and register.locator('.empty').is_visible()
+   reg_search.fill('')
+   assert page.evaluate('document.documentElement.scrollWidth<=innerWidth'),f'registration overflow at {width}'
+   reg_search.blur()
+   page.evaluate('window.scrollTo(0,0)')
+   page.screenshot(path=str(OUT/f'party-registration-{width}.png'),animations='disabled')
+   page.locator('.party-subtab').first.click();country.select_option('CA')
+   page.get_by_role('button',name='Zum amtlichen Register',exact=True).click()
+   assert selector.input_value()=='CA' and entries.count()==14
+   page.locator('.party-subtab').first.click()
    for locale in ['en','fr','es']:
     page.evaluate('(locale)=>{state.locale=locale;state.partyCountry="ID";state.partyEvidenceKind="electoral_label";render()}',locale)
     assert basis.get_attribute('aria-label')==page.evaluate('L("partyEvidenceFilter")')
@@ -57,7 +91,7 @@ try:
     assert cards.count()==24
     assert page.evaluate('document.documentElement.scrollWidth<=innerWidth'),f'overflow at {width}/{locale}'
    assert not errors,errors
-   report.append({'width':width,'passed':True,'catalog_names':1672,'countries':149,'cases':['paging continuity','Turkish/Bengali search','source/review filters','dated election provenance','IPU scope','four locales','no overflow']});page.close()
+   report.append({'width':width,'passed':True,'catalog_names':1672,'countries':149,'official_registrations':88,'cases':['paging continuity','Turkish/Bengali search','source/review filters','dated election provenance','IPU scope','official registration search and branches','four locales','no overflow']});page.close()
   browser.close()
  (OUT/'party-catalog-report.json').write_text(json.dumps(report,indent=2)+'\n');print(json.dumps(report))
 finally:

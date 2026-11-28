@@ -45,7 +45,7 @@ const payloads={
       }))
     }),
     elections:()=>({calendar:json("data/elections/calendar.json"),parliaments:json("data/elections/parliaments.json"),institutions:json("data/elections/institutions.json"),europe:json("data/elections/european-parliament.json"),europeSeries:json("data/elections/europe-series.json"),campaign:json("data/elections/campaign.json"),international:json("data/elections/international.json")}),
-    parties:()=>({registry:json("data/parties.json"),coverage:json("data/party-coverage.json"),history:json("data/party-history.json")}),
+    parties:()=>({registry:json("data/parties.json"),coverage:json("data/party-coverage.json"),history:json("data/party-history.json"),registration:json("data/party-registration.json")}),
     governments:()=>({registry:json("data/governments.json"),chronicle:json("data/government-events.json"),legislatures:json("data/legislatures.json"),cabinets:json("data/cabinets.json"),cabinetHistory:json("data/cabinet-history.json"),coalitions:json("data/coalitions.json")})
 };
 

@@ -3,6 +3,7 @@
   const calendar=typeof module==="object"?require("./election-calendar.js"):window.PoliticsElectionCalendar;
   const electionArchive=typeof module==="object"?require("./election-archive.js"):window.PoliticsElectionArchive;
   const partyHistory=typeof module==="object"?require("./party-history.js"):window.PoliticsPartyHistory;
+  const partyRegistration=typeof module==="object"?require("./party-registration.js"):window.PoliticsPartyRegistration;
   const governments=typeof module==="object"?require("./governments.js"):window.PoliticsGovernments;
   const legislatures=typeof module==="object"?require("./legislatures.js"):window.PoliticsLegislatures;
   const districts=typeof module==="object"?require("./district-boundaries.js"):window.PoliticsDistricts;
@@ -189,6 +190,14 @@
           model.history=partyHistory.validate(payload.history,countries);
           revisions.history=model.history.checked_on;
           for(const event of model.history.records)revisions["party-event:"+event.id]=event.source.checked_on;
+        }
+        if(Object.hasOwn(payload,"registration")){
+          model.registration=partyRegistration.validate(payload.registration,countries,{day,https});
+          for(const register of model.registration.registers){
+            revisions["party-register:"+register.country]=register.checked_on;
+            if(register.source.edition_on)revisions["party-register-edition:"+register.country]=register.source.edition_on;
+          }
+          revisions.registration=model.registration.checked_on;
         }
         return {model,revisions,day:Object.values(revisions).sort().at(-1)};
       }

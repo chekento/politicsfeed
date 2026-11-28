@@ -64,6 +64,8 @@ REQUIRED = (
     "data/coalitions.json",
     "data/party-history.json",
     "party-history.js",
+    "data/party-registration.json",
+    "party-registration.js",
     "data/geo/world-110m.geojson",
     "data/geo/world-details.geojson",
     "assets/icon.svg",

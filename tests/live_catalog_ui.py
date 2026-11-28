@@ -37,6 +37,9 @@ def packages():
     new_party.update(id="pf:de:fixture-live-catalog",official_name="Testpartei Datenverbindung",short_name="TDV",
         aliases=["TDV"],search_tags=[{"term":"TDV","match_mode":"exact_phrase","origin":"test_fixture"}])
     registry["parties"].append(new_party)
+    registration=read("data/party-registration.json")
+    canada=next(row for row in registration["registers"] if row["country"]=="CA")
+    canada["entries"][0]["name"]="Testpartei im amtlichen Register"
     coverage["candidate_party_entries"]+=1
     next(row for row in coverage["country_rows"] if row["country"]=="DE")["candidate_records"]+=1
     calendar=read("data/elections/calendar.json")
@@ -51,7 +54,7 @@ def packages():
         f"{state:02}":{**read(f"data/geo/germany-municipalities/{state:02}.json"),"edition":NEW_MUNICIPAL_EDITION}
         for state in range(1,17)
     }
-    raw={"regions":{"directory":directory,"boundaries":read("data/geo/germany-districts.geojson"),"municipalities":municipalities},"elections":{"calendar":calendar,"parliaments":read("data/elections/parliaments.json"),"institutions":read("data/elections/institutions.json"),"europe":read("data/elections/european-parliament.json"),"europeSeries":read("data/elections/europe-series.json"),"campaign":read("data/elections/campaign.json")},"parties":{"registry":registry,"coverage":coverage},
+    raw={"regions":{"directory":directory,"boundaries":read("data/geo/germany-districts.geojson"),"municipalities":municipalities},"elections":{"calendar":calendar,"parliaments":read("data/elections/parliaments.json"),"institutions":read("data/elections/institutions.json"),"europe":read("data/elections/european-parliament.json"),"europeSeries":read("data/elections/europe-series.json"),"campaign":read("data/elections/campaign.json")},"parties":{"registry":registry,"coverage":coverage,"registration":registration},
          "governments":{"registry":gov,"chronicle":read("data/government-events.json"),"legislatures":chambers}}
     return {dataset:{"schema":1,"dataset":dataset,"published_at":edition_time("11:00"),"payload":payload}
             for dataset,payload in raw.items()}
@@ -128,12 +131,16 @@ try:
         assert sorted(calls)==["elections","governments","news","parties","regions"]
         expect(page.locator("[data-live-catalog-status=news]")).to_contain_text("kein Nachrichtenpaket")
         expect(page.locator("[data-live-catalog-status=regions]")).to_contain_text("neueren Stand")
+        assert page.evaluate('partyRegistrationDirectory.registers.find(r=>r.country==="CA").entries[0].name')=="Testpartei im amtlichen Register"
+        del data["parties"]["payload"]["registration"]
+        data["parties"]["published_at"]=edition_time("11:01")
         data["regions"]["payload"]["municipalities"]=newer_edition
         data["regions"]["published_at"]=edition_time("11:00")
         data["news"]=news_package()
         page.get_by_role("button",name="Datenstand prüfen",exact=True).click()
         expect(page.locator("[data-live-catalog-status=regions]")).to_contain_text("Aktualisiert")
         expect(page.locator("[data-live-catalog-status=news]")).to_contain_text("Aktualisiert")
+        assert page.evaluate('partyRegistrationDirectory.registers.find(r=>r.country==="CA").entries[0].name')=="Testpartei im amtlichen Register"
         assert page.evaluate("catalog.sources.length")==len(read("config/sources.json")["sources"])+1
         page.locator('.sidebar [data-view="news"]').click()
         search=page.get_by_role("searchbox",name="Feed durchsuchen")
@@ -215,6 +222,7 @@ try:
         assert page.evaluate('electionCalendar.europeSeries.turnout["2024"].DE')==64.75
         assert page.evaluate('electionCalendar.campaign.elections.length')==2
         assert page.evaluate('internationalElections.get("NZ").editions.length')==2
+        assert page.evaluate('partyRegistrationDirectory.registers.find(r=>r.country==="CA").entries[0].name')=="Testpartei im amtlichen Register"
         expect(page.locator("[data-calendar-id=fixture-election]")).to_contain_text("Testwahlgebiet C")
         assert page.evaluate("partyRegistry.parties.length")==len(data["parties"]["payload"]["registry"]["parties"])
         assert page.evaluate("governmentRegistry.entities[0].original_name")=="Testregierung Datenverbindung"
