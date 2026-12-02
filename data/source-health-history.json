@@ -4094,9 +4094,574 @@
           "retry_attempts": 0
         }
       }
+    },
+    "2026-12-02": {
+      "run_count": 1,
+      "sources": {
+        "be-federal-news": {
+          "blocked": 1,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 0,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "br-agencia-politica": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "breg": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "bt-hib": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "bt-press": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "bt-topics": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ca-government-news": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "cz-government": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "es-cabinet-news": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "eu-commission-en": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "eu-council-en": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "fi-government-releases": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "fr-service-public": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "gr-civilprotection": {
+          "blocked": 1,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 0,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "id-cabinet-news": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ie-parliament-press": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "lu-government-news": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "no-government-news": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "no-storting-news": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ro-anaf-releases": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 1,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 0,
+          "rate_limited": 0,
+          "retry_attempts": 1
+        },
+        "se-riksdag-bills": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "se-riksdag-decisions": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "sh-news": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 1,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 0,
+          "rate_limited": 0,
+          "retry_attempts": 1
+        },
+        "sh-press": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 1,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 0,
+          "rate_limited": 0,
+          "retry_attempts": 1
+        },
+        "ts-africa": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ts-americas": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ts-asia": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ts-europe": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ts-fact": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ts-inland": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ts-investigativ": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ts-oceania": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ts-politics": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ts-sh": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ts-state-bb": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ts-state-be": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ts-state-bw": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ts-state-by": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ts-state-hb": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ts-state-he": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ts-state-hh": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ts-state-mv": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ts-state-ni": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ts-state-nw": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ts-state-rp": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ts-state-sl": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ts-state-sn": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ts-state-st": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ts-state-th": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "ts-world": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "uk-government-news": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "un-geneva-official-press": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "un-world": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 1,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 0,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "us-govinfo-bills": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "us-govinfo-presidential": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        },
+        "za-sanews": {
+          "blocked": 0,
+          "disabled": 0,
+          "failed": 0,
+          "invalid": 0,
+          "last_checked_at": "2026-12-02T18:11:17.423514Z",
+          "ok": 1,
+          "rate_limited": 0,
+          "retry_attempts": 0
+        }
+      }
     }
   },
-  "history_end_day": "2026-12-01",
+  "history_end_day": "2026-12-02",
   "history_start_day": "2026-11-10",
   "notice": "Daily aggregates of actual observed RSS fetch attempts since this ledger was introduced; does not represent 180 days of historical checks until 180 days have elapsed. Disabled feeds do not count as failures. No article content stored.",
   "retention_days": 180,
@@ -4135,52 +4700,52 @@
       "last_state": "disabled"
     },
     "be-federal-news": {
-      "consecutive_failures": 2,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "consecutive_failures": 3,
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "blocked",
       "last_success_at": "2026-11-17T19:51:46.389885Z"
     },
     "br-agencia-politica": {
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "ok",
-      "last_success_at": "2026-12-01T23:05:09.935887Z"
+      "last_success_at": "2026-12-02T18:11:17.423514Z"
     },
     "breg": {
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "ok",
-      "last_success_at": "2026-12-01T23:05:09.935887Z"
+      "last_success_at": "2026-12-02T18:11:17.423514Z"
     },
     "bt-hib": {
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "ok",
-      "last_success_at": "2026-12-01T23:05:09.935887Z"
+      "last_success_at": "2026-12-02T18:11:17.423514Z"
     },
     "bt-press": {
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "ok",
-      "last_success_at": "2026-12-01T23:05:09.935887Z"
+      "last_success_at": "2026-12-02T18:11:17.423514Z"
     },
     "bt-topics": {
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "ok",
-      "last_success_at": "2026-12-01T23:05:09.935887Z"
+      "last_success_at": "2026-12-02T18:11:17.423514Z"
     },
     "ca-government-news": {
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "ok",
-      "last_success_at": "2026-12-01T23:05:09.935887Z"
+      "last_success_at": "2026-12-02T18:11:17.423514Z"
     },
     "cz-government": {
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "ok",
-      "last_success_at": "2026-12-01T23:05:09.935887Z"
+      "last_success_at": "2026-12-02T18:11:17.423514Z"
     },
     "dk-folketing-sessions": {
       "consecutive_failures": 0,
@@ -4188,57 +4753,57 @@
     },
     "es-cabinet-news": {
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "ok",
-      "last_success_at": "2026-12-01T23:05:09.935887Z"
+      "last_success_at": "2026-12-02T18:11:17.423514Z"
     },
     "eu-commission-en": {
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "ok",
-      "last_success_at": "2026-12-01T23:05:09.935887Z"
+      "last_success_at": "2026-12-02T18:11:17.423514Z"
     },
     "eu-council-en": {
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "ok",
-      "last_success_at": "2026-12-01T23:05:09.935887Z"
+      "last_success_at": "2026-12-02T18:11:17.423514Z"
     },
     "fi-government-releases": {
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "ok",
-      "last_success_at": "2026-12-01T23:05:09.935887Z"
+      "last_success_at": "2026-12-02T18:11:17.423514Z"
     },
     "fr-service-public": {
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "ok",
-      "last_success_at": "2026-12-01T23:05:09.935887Z"
+      "last_success_at": "2026-12-02T18:11:17.423514Z"
     },
     "gr-civilprotection": {
-      "consecutive_failures": 2,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "consecutive_failures": 3,
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "blocked",
       "last_success_at": "2026-11-17T19:51:46.389885Z"
     },
     "id-cabinet-news": {
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "ok",
-      "last_success_at": "2026-12-01T23:05:09.935887Z"
+      "last_success_at": "2026-12-02T18:11:17.423514Z"
     },
     "ie-parliament-press": {
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "ok",
-      "last_success_at": "2026-12-01T23:05:09.935887Z"
+      "last_success_at": "2026-12-02T18:11:17.423514Z"
     },
     "lu-government-news": {
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "ok",
-      "last_success_at": "2026-12-01T23:05:09.935887Z"
+      "last_success_at": "2026-12-02T18:11:17.423514Z"
     },
     "ndr-hh": {
       "consecutive_failures": 0,
@@ -4258,15 +4823,15 @@
     },
     "no-government-news": {
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "ok",
-      "last_success_at": "2026-12-01T23:05:09.935887Z"
+      "last_success_at": "2026-12-02T18:11:17.423514Z"
     },
     "no-storting-news": {
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "ok",
-      "last_success_at": "2026-12-01T23:05:09.935887Z"
+      "last_success_at": "2026-12-02T18:11:17.423514Z"
     },
     "nz-beehive-localgov": {
       "consecutive_failures": 0,
@@ -4285,196 +4850,196 @@
       "last_state": "disabled"
     },
     "ro-anaf-releases": {
-      "consecutive_failures": 3,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "consecutive_failures": 4,
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "failed",
       "last_success_at": "2026-11-17T12:49:04.959154Z"
     },
     "se-riksdag-bills": {
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "ok",
-      "last_success_at": "2026-12-01T23:05:09.935887Z"
+      "last_success_at": "2026-12-02T18:11:17.423514Z"
     },
     "se-riksdag-decisions": {
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "ok",
-      "last_success_at": "2026-12-01T23:05:09.935887Z"
+      "last_success_at": "2026-12-02T18:11:17.423514Z"
     },
     "sh-news": {
-      "consecutive_failures": 2,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "consecutive_failures": 3,
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "failed",
       "last_success_at": "2026-11-17T19:51:46.389885Z"
     },
     "sh-press": {
-      "consecutive_failures": 2,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "consecutive_failures": 3,
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "failed",
       "last_success_at": "2026-11-17T19:51:46.389885Z"
     },
     "ts-africa": {
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "ok",
-      "last_success_at": "2026-12-01T23:05:09.935887Z"
+      "last_success_at": "2026-12-02T18:11:17.423514Z"
     },
     "ts-americas": {
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "ok",
-      "last_success_at": "2026-12-01T23:05:09.935887Z"
+      "last_success_at": "2026-12-02T18:11:17.423514Z"
     },
     "ts-asia": {
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "ok",
-      "last_success_at": "2026-12-01T23:05:09.935887Z"
+      "last_success_at": "2026-12-02T18:11:17.423514Z"
     },
     "ts-europe": {
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "ok",
-      "last_success_at": "2026-12-01T23:05:09.935887Z"
+      "last_success_at": "2026-12-02T18:11:17.423514Z"
     },
     "ts-fact": {
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "ok",
-      "last_success_at": "2026-12-01T23:05:09.935887Z"
+      "last_success_at": "2026-12-02T18:11:17.423514Z"
     },
     "ts-inland": {
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "ok",
-      "last_success_at": "2026-12-01T23:05:09.935887Z"
+      "last_success_at": "2026-12-02T18:11:17.423514Z"
     },
     "ts-investigativ": {
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "ok",
-      "last_success_at": "2026-12-01T23:05:09.935887Z"
+      "last_success_at": "2026-12-02T18:11:17.423514Z"
     },
     "ts-oceania": {
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "ok",
-      "last_success_at": "2026-12-01T23:05:09.935887Z"
+      "last_success_at": "2026-12-02T18:11:17.423514Z"
     },
     "ts-politics": {
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "ok",
-      "last_success_at": "2026-12-01T23:05:09.935887Z"
+      "last_success_at": "2026-12-02T18:11:17.423514Z"
     },
     "ts-sh": {
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "ok",
-      "last_success_at": "2026-12-01T23:05:09.935887Z"
+      "last_success_at": "2026-12-02T18:11:17.423514Z"
     },
     "ts-state-bb": {
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "ok",
-      "last_success_at": "2026-12-01T23:05:09.935887Z"
+      "last_success_at": "2026-12-02T18:11:17.423514Z"
     },
     "ts-state-be": {
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "ok",
-      "last_success_at": "2026-12-01T23:05:09.935887Z"
+      "last_success_at": "2026-12-02T18:11:17.423514Z"
     },
     "ts-state-bw": {
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "ok",
-      "last_success_at": "2026-12-01T23:05:09.935887Z"
+      "last_success_at": "2026-12-02T18:11:17.423514Z"
     },
     "ts-state-by": {
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "ok",
-      "last_success_at": "2026-12-01T23:05:09.935887Z"
+      "last_success_at": "2026-12-02T18:11:17.423514Z"
     },
     "ts-state-hb": {
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "ok",
-      "last_success_at": "2026-12-01T23:05:09.935887Z"
+      "last_success_at": "2026-12-02T18:11:17.423514Z"
     },
     "ts-state-he": {
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "ok",
-      "last_success_at": "2026-12-01T23:05:09.935887Z"
+      "last_success_at": "2026-12-02T18:11:17.423514Z"
     },
     "ts-state-hh": {
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "ok",
-      "last_success_at": "2026-12-01T23:05:09.935887Z"
+      "last_success_at": "2026-12-02T18:11:17.423514Z"
     },
     "ts-state-mv": {
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "ok",
-      "last_success_at": "2026-12-01T23:05:09.935887Z"
+      "last_success_at": "2026-12-02T18:11:17.423514Z"
     },
     "ts-state-ni": {
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "ok",
-      "last_success_at": "2026-12-01T23:05:09.935887Z"
+      "last_success_at": "2026-12-02T18:11:17.423514Z"
     },
     "ts-state-nw": {
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "ok",
-      "last_success_at": "2026-12-01T23:05:09.935887Z"
+      "last_success_at": "2026-12-02T18:11:17.423514Z"
     },
     "ts-state-rp": {
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "ok",
-      "last_success_at": "2026-12-01T23:05:09.935887Z"
+      "last_success_at": "2026-12-02T18:11:17.423514Z"
     },
     "ts-state-sl": {
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "ok",
-      "last_success_at": "2026-12-01T23:05:09.935887Z"
+      "last_success_at": "2026-12-02T18:11:17.423514Z"
     },
     "ts-state-sn": {
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "ok",
-      "last_success_at": "2026-12-01T23:05:09.935887Z"
+      "last_success_at": "2026-12-02T18:11:17.423514Z"
     },
     "ts-state-st": {
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "ok",
-      "last_success_at": "2026-12-01T23:05:09.935887Z"
+      "last_success_at": "2026-12-02T18:11:17.423514Z"
     },
     "ts-state-th": {
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "ok",
-      "last_success_at": "2026-12-01T23:05:09.935887Z"
+      "last_success_at": "2026-12-02T18:11:17.423514Z"
     },
     "ts-world": {
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "ok",
-      "last_success_at": "2026-12-01T23:05:09.935887Z"
+      "last_success_at": "2026-12-02T18:11:17.423514Z"
     },
     "uk-government-news": {
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "ok",
-      "last_success_at": "2026-12-01T23:05:09.935887Z"
+      "last_success_at": "2026-12-02T18:11:17.423514Z"
     },
     "un-geneva": {
       "consecutive_failures": 0,
@@ -4482,34 +5047,34 @@
     },
     "un-geneva-official-press": {
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "ok",
-      "last_success_at": "2026-12-01T23:05:09.935887Z"
+      "last_success_at": "2026-12-02T18:11:17.423514Z"
     },
     "un-world": {
-      "consecutive_failures": 0,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
-      "last_state": "ok",
+      "consecutive_failures": 1,
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
+      "last_state": "failed",
       "last_success_at": "2026-12-01T23:05:09.935887Z"
     },
     "us-govinfo-bills": {
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "ok",
-      "last_success_at": "2026-12-01T23:05:09.935887Z"
+      "last_success_at": "2026-12-02T18:11:17.423514Z"
     },
     "us-govinfo-presidential": {
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "ok",
-      "last_success_at": "2026-12-01T23:05:09.935887Z"
+      "last_success_at": "2026-12-02T18:11:17.423514Z"
     },
     "za-sanews": {
       "consecutive_failures": 0,
-      "last_checked_at": "2026-12-01T23:05:09.935887Z",
+      "last_checked_at": "2026-12-02T18:11:17.423514Z",
       "last_state": "ok",
-      "last_success_at": "2026-12-01T23:05:09.935887Z"
+      "last_success_at": "2026-12-02T18:11:17.423514Z"
     }
   },
-  "updated_at": "2026-12-01T23:05:09.935887Z"
+  "updated_at": "2026-12-02T18:11:17.423514Z"
 }
