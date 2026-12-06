@@ -7173,14 +7173,59 @@
       "observed_new_titles": 230,
       "official_titles": 70,
       "without_publication_date": 2
+    },
+    "2026-12-06": {
+      "article_ids": [
+        "286418db5d25dc7c36b9a192",
+        "00f44acc0110dd7cd3d9a1f0",
+        "00aeb9e2999605aa6c2d74c0",
+        "cf50595c00f485a6c202c843",
+        "9247db140f5481f27d346533",
+        "d2ef81238e8bf5e852981a36",
+        "745f1f4a8f3d36c0bcf47eac",
+        "be27d875cfcaf5e22c101acc",
+        "52a6b0491986fd5344bcb4f3",
+        "80bbf01958d81b63442c358e",
+        "b5fc7467331150e531d2513e",
+        "d2d2d634d52c1b58e432f309",
+        "5fd92b54362f6b583c0f104a",
+        "32a4e09db4d4799b464fb162",
+        "9ab50c3e46020bef05c0d6a0",
+        "93b05c0c449847b9851bdf78",
+        "611e82063396f0790bd753e1"
+      ],
+      "collector_runs": 1,
+      "media_titles": 16,
+      "new_titles_by_country": {
+        "BR": 1,
+        "DE": 14,
+        "GB": 1,
+        "GLOBAL": 1
+      },
+      "new_titles_by_source": {
+        "br-agencia-politica": 1,
+        "ts-state-be": 1,
+        "ts-state-he": 4,
+        "ts-state-hh": 2,
+        "ts-state-ni": 1,
+        "ts-state-nw": 3,
+        "ts-state-sl": 2,
+        "ts-state-st": 1,
+        "ts-world": 1,
+        "uk-government-news": 1
+      },
+      "new_titles_by_topic": {},
+      "observed_new_titles": 17,
+      "official_titles": 1,
+      "without_publication_date": 0
     }
   },
   "dedup_window_days": 180,
   "first_observed_date": "2026-11-10",
-  "last_run_new_titles": 79,
+  "last_run_new_titles": 17,
   "last_run_stale_skipped": 75,
   "notice": "Counts distinct new RSS URL hashes FIRST OBSERVED BY THIS COLLECTOR on each UTC date, not real-world event dates, election results, topic popularity, readers or total news output. Reappearing links after dedup window may be re-counted. Older days have aggregates but no individual URL hashes. Incomplete global RSS coverage.",
-  "observed_unique_title_count_in_retained_period": 6359,
+  "observed_unique_title_count_in_retained_period": 6376,
   "schema": 1,
-  "updated_at": "2026-12-05T18:57:03.937951Z"
+  "updated_at": "2026-12-06T00:56:00.303445Z"
 }
