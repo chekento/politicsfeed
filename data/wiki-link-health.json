@@ -1,11 +1,282 @@
 {
   "schema": 1,
-  "checked_at": null,
+  "checked_at": "2026-12-07T17:11:22.475277Z",
   "total_links_in_registry": 27,
-  "links_probed": 0,
+  "links_probed": 27,
   "counts": {
-    "not_yet_checked": 27
+    "reachable": 27
   },
-  "checks": [],
-  "policy": "No automated live link check yet. Initial article-to-party mappings were checked during curation; scheduled weekly robots-aware availability checks are separate and do not verify party status."
+  "checks": [
+    {
+      "party_id": "pf:de:christlich-demokratische-union-deutschlands",
+      "language": "de",
+      "original_url": "https://de.wikipedia.org/wiki/Christlich_Demokratische_Union_Deutschlands",
+      "result": "reachable",
+      "http_status": 200,
+      "redirect_url": "https://de.wikipedia.org/wiki/Christlich_Demokratische_Union_Deutschlands",
+      "checked_at": "2026-12-07T17:10:37.104967Z",
+      "note": "Automated technical link status ONLY; no validation of article identity, current political party status, contents or election results."
+    },
+    {
+      "party_id": "pf:de:christlich-soziale-union-in-bayern-e-v",
+      "language": "de",
+      "original_url": "https://de.wikipedia.org/wiki/Christlich-Soziale_Union_in_Bayern",
+      "result": "reachable",
+      "http_status": 200,
+      "redirect_url": "https://de.wikipedia.org/wiki/Christlich-Soziale_Union_in_Bayern",
+      "checked_at": "2026-12-07T17:10:38.663254Z",
+      "note": "Automated technical link status ONLY; no validation of article identity, current political party status, contents or election results."
+    },
+    {
+      "party_id": "pf:de:sozialdemokratische-partei-deutschlands",
+      "language": "de",
+      "original_url": "https://de.wikipedia.org/wiki/Sozialdemokratische_Partei_Deutschlands",
+      "result": "reachable",
+      "http_status": 200,
+      "redirect_url": "https://de.wikipedia.org/wiki/Sozialdemokratische_Partei_Deutschlands",
+      "checked_at": "2026-12-07T17:10:40.237806Z",
+      "note": "Automated technical link status ONLY; no validation of article identity, current political party status, contents or election results."
+    },
+    {
+      "party_id": "pf:de:bu-ndnis-90-die-gru-nen",
+      "language": "de",
+      "original_url": "https://de.wikipedia.org/wiki/B%C3%BCndnis_90/Die_Gr%C3%BCnen",
+      "result": "reachable",
+      "http_status": 200,
+      "redirect_url": "https://de.wikipedia.org/wiki/B%C3%BCndnis_90/Die_Gr%C3%BCnen",
+      "checked_at": "2026-12-07T17:10:41.797436Z",
+      "note": "Automated technical link status ONLY; no validation of article identity, current political party status, contents or election results."
+    },
+    {
+      "party_id": "pf:de:alternative-fu-r-deutschland",
+      "language": "de",
+      "original_url": "https://de.wikipedia.org/wiki/Alternative_f%C3%BCr_Deutschland",
+      "result": "reachable",
+      "http_status": 200,
+      "redirect_url": "https://de.wikipedia.org/wiki/Alternative_f%C3%BCr_Deutschland",
+      "checked_at": "2026-12-07T17:10:43.519519Z",
+      "note": "Automated technical link status ONLY; no validation of article identity, current political party status, contents or election results."
+    },
+    {
+      "party_id": "pf:de:freie-demokratische-partei",
+      "language": "de",
+      "original_url": "https://de.wikipedia.org/wiki/Freie_Demokratische_Partei",
+      "result": "reachable",
+      "http_status": 200,
+      "redirect_url": "https://de.wikipedia.org/wiki/Freie_Demokratische_Partei",
+      "checked_at": "2026-12-07T17:10:45.075351Z",
+      "note": "Automated technical link status ONLY; no validation of article identity, current political party status, contents or election results."
+    },
+    {
+      "party_id": "pf:de:die-linke",
+      "language": "de",
+      "original_url": "https://de.wikipedia.org/wiki/Die_Linke",
+      "result": "reachable",
+      "http_status": 200,
+      "redirect_url": "https://de.wikipedia.org/wiki/Die_Linke",
+      "checked_at": "2026-12-07T17:10:46.808745Z",
+      "note": "Automated technical link status ONLY; no validation of article identity, current political party status, contents or election results."
+    },
+    {
+      "party_id": "pf:de:bu-ndnis-soziale-gerechtigkeit-und-wirtschaftliche-vernunft",
+      "language": "de",
+      "original_url": "https://de.wikipedia.org/wiki/B%C3%BCndnis_Soziale_Gerechtigkeit_und_Wirtschaftliche_Vernunft",
+      "result": "reachable",
+      "http_status": 200,
+      "redirect_url": "https://de.wikipedia.org/wiki/B%C3%BCndnis_Soziale_Gerechtigkeit_und_Wirtschaftliche_Vernunft",
+      "checked_at": "2026-12-07T17:10:48.520817Z",
+      "note": "Automated technical link status ONLY; no validation of article identity, current political party status, contents or election results."
+    },
+    {
+      "party_id": "pf:de:freie-wa-hler",
+      "language": "de",
+      "original_url": "https://de.wikipedia.org/wiki/Freie_W%C3%A4hler_%28Partei%29",
+      "result": "reachable",
+      "http_status": 200,
+      "redirect_url": "https://de.wikipedia.org/wiki/Freie_W%C3%A4hler_%28Partei%29",
+      "checked_at": "2026-12-07T17:10:50.226775Z",
+      "note": "Automated technical link status ONLY; no validation of article identity, current political party status, contents or election results."
+    },
+    {
+      "party_id": "pf:de:su-dschleswigscher-wa-hlerverband",
+      "language": "de",
+      "original_url": "https://de.wikipedia.org/wiki/S%C3%BCdschleswigscher_W%C3%A4hlerverband",
+      "result": "reachable",
+      "http_status": 200,
+      "redirect_url": "https://de.wikipedia.org/wiki/S%C3%BCdschleswigscher_W%C3%A4hlerverband",
+      "checked_at": "2026-12-07T17:10:51.884175Z",
+      "note": "Automated technical link status ONLY; no validation of article identity, current political party status, contents or election results."
+    },
+    {
+      "party_id": "pf:de:volt-deutschland",
+      "language": "de",
+      "original_url": "https://de.wikipedia.org/wiki/Volt_Deutschland",
+      "result": "reachable",
+      "http_status": 200,
+      "redirect_url": "https://de.wikipedia.org/wiki/Volt_Deutschland",
+      "checked_at": "2026-12-07T17:10:53.474727Z",
+      "note": "Automated technical link status ONLY; no validation of article identity, current political party status, contents or election results."
+    },
+    {
+      "party_id": "pf:de:partei-fu-r-arbeit-rechtsstaat-tierschutz-elitenfo-rderung-und-basis",
+      "language": "de",
+      "original_url": "https://de.wikipedia.org/wiki/Die_PARTEI",
+      "result": "reachable",
+      "http_status": 200,
+      "redirect_url": "https://de.wikipedia.org/wiki/Die_PARTEI",
+      "checked_at": "2026-12-07T17:10:55.160990Z",
+      "note": "Automated technical link status ONLY; no validation of article identity, current political party status, contents or election results."
+    },
+    {
+      "party_id": "pf:de:piratenpartei-deutschland",
+      "language": "de",
+      "original_url": "https://de.wikipedia.org/wiki/Piratenpartei_Deutschland",
+      "result": "reachable",
+      "http_status": 200,
+      "redirect_url": "https://de.wikipedia.org/wiki/Piratenpartei_Deutschland",
+      "checked_at": "2026-12-07T17:10:56.714926Z",
+      "note": "Automated technical link status ONLY; no validation of article identity, current political party status, contents or election results."
+    },
+    {
+      "party_id": "pf:de:o-kologisch-demokratische-partei",
+      "language": "de",
+      "original_url": "https://de.wikipedia.org/wiki/%C3%96kologisch-Demokratische_Partei",
+      "result": "reachable",
+      "http_status": 200,
+      "redirect_url": "https://de.wikipedia.org/wiki/%C3%96kologisch-Demokratische_Partei",
+      "checked_at": "2026-12-07T17:10:58.386556Z",
+      "note": "Automated technical link status ONLY; no validation of article identity, current political party status, contents or election results."
+    },
+    {
+      "party_id": "pf:de:partei-der-humanisten",
+      "language": "de",
+      "original_url": "https://de.wikipedia.org/wiki/Partei_der_Humanisten",
+      "result": "reachable",
+      "http_status": 200,
+      "redirect_url": "https://de.wikipedia.org/wiki/Partei_der_Humanisten",
+      "checked_at": "2026-12-07T17:11:00.097940Z",
+      "note": "Automated technical link status ONLY; no validation of article identity, current political party status, contents or election results."
+    },
+    {
+      "party_id": "pf:de:partei-mensch-klima-tierschutz",
+      "language": "de",
+      "original_url": "https://de.wikipedia.org/wiki/Partei_Mensch_Klima_Tierschutz",
+      "result": "reachable",
+      "http_status": 200,
+      "redirect_url": "https://de.wikipedia.org/wiki/Partei_Mensch_Klima_Tierschutz",
+      "checked_at": "2026-12-07T17:11:03.799957Z",
+      "note": "Automated technical link status ONLY; no validation of article identity, current political party status, contents or election results."
+    },
+    {
+      "party_id": "pf:de:bayernpartei",
+      "language": "de",
+      "original_url": "https://de.wikipedia.org/wiki/Bayernpartei",
+      "result": "reachable",
+      "http_status": 200,
+      "redirect_url": "https://de.wikipedia.org/wiki/Bayernpartei",
+      "checked_at": "2026-12-07T17:11:05.353407Z",
+      "note": "Automated technical link status ONLY; no validation of article identity, current political party status, contents or election results."
+    },
+    {
+      "party_id": "pf:de:werteunion",
+      "language": "de",
+      "original_url": "https://de.wikipedia.org/wiki/Werteunion",
+      "result": "reachable",
+      "http_status": 200,
+      "redirect_url": "https://de.wikipedia.org/wiki/Werteunion",
+      "checked_at": "2026-12-07T17:11:06.942584Z",
+      "note": "Automated technical link status ONLY; no validation of article identity, current political party status, contents or election results."
+    },
+    {
+      "party_id": "pf:ca:conservative-party-of-canada",
+      "language": "en",
+      "original_url": "https://en.wikipedia.org/wiki/Conservative_Party_of_Canada",
+      "result": "reachable",
+      "http_status": 200,
+      "redirect_url": "https://en.wikipedia.org/wiki/Conservative_Party_of_Canada",
+      "checked_at": "2026-12-07T17:11:08.598965Z",
+      "note": "Automated technical link status ONLY; no validation of article identity, current political party status, contents or election results."
+    },
+    {
+      "party_id": "pf:ca:conservative-party-of-canada",
+      "language": "de",
+      "original_url": "https://de.wikipedia.org/wiki/Konservative_Partei_Kanadas",
+      "result": "reachable",
+      "http_status": 200,
+      "redirect_url": "https://de.wikipedia.org/wiki/Konservative_Partei_Kanadas",
+      "checked_at": "2026-12-07T17:11:10.279793Z",
+      "note": "Automated technical link status ONLY; no validation of article identity, current political party status, contents or election results."
+    },
+    {
+      "party_id": "pf:ca:liberal-party-of-canada",
+      "language": "en",
+      "original_url": "https://en.wikipedia.org/wiki/Liberal_Party_of_Canada",
+      "result": "reachable",
+      "http_status": 200,
+      "redirect_url": "https://en.wikipedia.org/wiki/Liberal_Party_of_Canada",
+      "checked_at": "2026-12-07T17:11:12.009494Z",
+      "note": "Automated technical link status ONLY; no validation of article identity, current political party status, contents or election results."
+    },
+    {
+      "party_id": "pf:ca:liberal-party-of-canada",
+      "language": "de",
+      "original_url": "https://de.wikipedia.org/wiki/Liberale_Partei_Kanadas",
+      "result": "reachable",
+      "http_status": 200,
+      "redirect_url": "https://de.wikipedia.org/wiki/Liberale_Partei_Kanadas",
+      "checked_at": "2026-12-07T17:11:13.664714Z",
+      "note": "Automated technical link status ONLY; no validation of article identity, current political party status, contents or election results."
+    },
+    {
+      "party_id": "pf:ca:liberal-party-of-canada",
+      "language": "fr",
+      "original_url": "https://fr.wikipedia.org/wiki/Parti_lib%C3%A9ral_du_Canada",
+      "result": "reachable",
+      "http_status": 200,
+      "redirect_url": "https://fr.wikipedia.org/wiki/Parti_lib%C3%A9ral_du_Canada",
+      "checked_at": "2026-12-07T17:11:15.523266Z",
+      "note": "Automated technical link status ONLY; no validation of article identity, current political party status, contents or election results."
+    },
+    {
+      "party_id": "pf:ca:new-democratic-party",
+      "language": "fr",
+      "original_url": "https://fr.wikipedia.org/wiki/Nouveau_Parti_d%C3%A9mocratique",
+      "result": "reachable",
+      "http_status": 200,
+      "redirect_url": "https://fr.wikipedia.org/wiki/Nouveau_Parti_d%C3%A9mocratique",
+      "checked_at": "2026-12-07T17:11:17.326161Z",
+      "note": "Automated technical link status ONLY; no validation of article identity, current political party status, contents or election results."
+    },
+    {
+      "party_id": "pf:au:australian-labor-party-alp",
+      "language": "en",
+      "original_url": "https://en.wikipedia.org/wiki/Australian_Labor_Party",
+      "result": "reachable",
+      "http_status": 200,
+      "redirect_url": "https://en.wikipedia.org/wiki/Australian_Labor_Party",
+      "checked_at": "2026-12-07T17:11:19.110659Z",
+      "note": "Automated technical link status ONLY; no validation of article identity, current political party status, contents or election results."
+    },
+    {
+      "party_id": "pf:au:australian-labor-party-alp",
+      "language": "de",
+      "original_url": "https://de.wikipedia.org/wiki/Australian_Labor_Party",
+      "result": "reachable",
+      "http_status": 200,
+      "redirect_url": "https://de.wikipedia.org/wiki/Australian_Labor_Party",
+      "checked_at": "2026-12-07T17:11:20.804350Z",
+      "note": "Automated technical link status ONLY; no validation of article identity, current political party status, contents or election results."
+    },
+    {
+      "party_id": "pf:au:australian-greens",
+      "language": "en",
+      "original_url": "https://en.wikipedia.org/wiki/Australian_Greens",
+      "result": "reachable",
+      "http_status": 200,
+      "redirect_url": "https://en.wikipedia.org/wiki/Australian_Greens",
+      "checked_at": "2026-12-07T17:11:22.475253Z",
+      "note": "Automated technical link status ONLY; no validation of article identity, current political party status, contents or election results."
+    }
+  ],
+  "policy": "Publisher robots respected. Transient blocks are not bypassed. No Wikipedia APIs or full article copies. A missing link is review-needed; automatic checks never replace the human verified link registry."
 }
