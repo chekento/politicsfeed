@@ -79,6 +79,8 @@ with ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Quiet,directory=str(r
                 expect(page.locator(".atlas-country-select")).to_have_value("US")
                 page.locator(".atlas-workspace .atlas-max").click()
                 assert page.locator(".atlas-full .geo-zoom-level").inner_text()!="100 %"
+                page.mouse.move(8,10)
+                expect(page.locator(".atlas-full .atlas-probe")).to_contain_text(page.evaluate('countryName("US")'))
                 screenshot("atlas")
                 page.keyboard.press("Escape")
                 page.locator(".atlas-focus .btn").first.click()
@@ -101,6 +103,11 @@ with ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Quiet,directory=str(r
                 expect(page.locator(".pf-local-check a")).to_have_count(0)
                 assert page.evaluate("document.documentElement.scrollWidth")<=width+1
                 print(width,lang,"passed",flush=True)
+                page.route("**/data/app-releases.json",lambda route:route.fulfill(status=404,body=""))
+                page.route("https://api.github.com/**",lambda route:route.fulfill(status=404,body=""))
+                page.locator(".pf-release-desk>button").click()
+                expect(page.locator(".pf-release-desk>[role=status]")).to_have_text(page.evaluate("deskText(19)"))
+                expect(page.locator(".pf-release-desk>[role=status] a")).to_have_count(0)
                 assert not errors,errors
                 page.close()
             browser.close()

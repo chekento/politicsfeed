@@ -627,7 +627,7 @@ function articleItem(a,priorityInfo=null){
   const origin=E("div","news-origin-art");origin.setAttribute("aria-hidden","true");
   const image=E("img");image.alt="";image.loading="lazy";
   image.src=civicImage(a.country);image.decoding="async";image.width=144;image.height=112;
-  origin.append(image,E("span","news-origin-code",a.country==="GLOBAL"?"WELT":a.country));
+  origin.append(image,E("span","news-origin-code",a.country==="GLOBAL"?"🌐":flag(a.country)+" "+a.country));
   origin.title=window.DeskUI.t("source");
   const body=E("div","news-item-body");const topline=E("div","pill-row");
   if(a.imported)topline.append(badge(L(a.fetched?"feedFetched":"feedImported"),"feed-import-badge"));
