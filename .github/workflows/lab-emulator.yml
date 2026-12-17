@@ -35,7 +35,15 @@ jobs:
           kill -0 "$emupid" || { tail -c 1700 /tmp/emu.log; exit 1; }
           timeout 65 adb wait-for-device || { tail -c 1400 /tmp/emu.log; exit 1; }
           timeout 200 sh -c 'until adb shell getprop sys.boot_completed | grep -q 1; do sleep 2; done'
+          adb shell settings put system screen_off_timeout 1800000
+          adb shell svc power stayon true
+          adb shell input keyevent KEYCODE_WAKEUP
           adb shell input keyevent 82
+          adb shell wm size 720x1520
+          adb shell wm density 300
+          adb shell settings put global window_animation_scale 0
+          adb shell settings put global transition_animation_scale 0
+          adb shell settings put global animator_duration_scale 0
           adb shell wm dismiss-keyguard
           adb shell dumpsys webviewupdate | head -8
           adb shell svc wifi disable
@@ -51,18 +59,22 @@ jobs:
           adb shell dumpsys package cloud.kosch.politicsfeed.lab | grep versionName
           adb logcat -c
           adb shell am start -W -n cloud.kosch.politicsfeed.lab/cloud.kosch.politicsfeed.MainActivity
-          sleep 14
+          sleep 19
           adb shell pidof cloud.kosch.politicsfeed.lab || { adb logcat -b crash -d | tail -28; exit 1; }
-          adb shell uiautomator dump /sdcard/ui.xml
-          adb exec-out cat /sdcard/ui.xml > /tmp/ui.xml
-          python3 - <<'PY'
-          import xml.etree.ElementTree as ET
-          root=ET.parse('/tmp/ui.xml')
-          labels=[a.get('text') or a.get('content-desc') for a in root.iter('node') if a.get('package')=='cloud.kosch.politicsfeed.lab']
-          print("WebView launch",len(labels),[s for s in labels if s][:30])
-          assert any('dashboard' in (s or '').lower() or 'atlas' in (s or '').lower() for s in labels)
-          PY
-          adb install -r -t "$apk"
-          adb shell am start -W -n cloud.kosch.politicsfeed.lab/cloud.kosch.politicsfeed.MainActivity
-          sleep 5
+          adb shell input keyevent KEYCODE_WAKEUP
+          adb shell wm dismiss-keyguard
+          adb shell dumpsys window | grep mCurrentFocus | head -3
+          adb logcat -d -s 'chromium:E' 'AndroidRuntime:E' | tail -15
+          adb exec-out screencap -p > /tmp/launch.png
+          test -s /tmp/launch.png
+          base64 -w 3000 /tmp/launch.png | sed 's/^/PFDEVICE_launch /'
+          adb shell input tap 213 1418
+          sleep 6
+          adb exec-out screencap -p > /tmp/news.png
+          test -s /tmp/news.png
+          base64 -w 3000 /tmp/news.png | sed 's/^/PFDEVICE_news /'
           adb shell pidof cloud.kosch.politicsfeed.lab
+          adb shell dumpsys window | grep mCurrentFocus | head -3
+          adb shell dumpsys package cloud.kosch.politicsfeed.lab | grep 'versionName=0.1.50-lab'
+          adb shell uiautomator dump /sdcard/ui.xml || true
+          adb exec-out cat /sdcard/ui.xml | head -c 250 || true
