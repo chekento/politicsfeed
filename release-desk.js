@@ -1,0 +1,69 @@
+/* Local UI helpers; no telemetry and no GitHub credentials in the client. */
+(function(root,factory){
+  if(typeof module==="object"&&module.exports)module.exports=factory();
+  else root.PoliticsReleaseDesk=factory();
+})(globalThis, function(){
+  "use strict";
+  const releases="https://github.com/chekento/politicsfeed/releases";
+  const focus=Object.freeze(["DE","US","GB","AU","CA"]);
+  const strings={
+    de:["Systemsprache (automatisch)","Arbeitsansicht","Nur Meldungen","Analyse & Meldungen","Schnellaktionen","Original öffnen","Link kopieren","Nur diese Quelle","Merken","Gemerkt","Merkliste","Keine gemerkten Meldungen in dieser Sitzung.","Link kopiert","Link konnte nicht kopiert werden","App-Updates","Auf GitHub prüfen","GitHub-Releases öffnen","Update verfügbar: ","Auf dem Stand des bereitgestellten Release-Verzeichnisses.","Kein Release-Verzeichnis erreichbar. Bitte direkt auf GitHub prüfen.","Karte: Meldungen der Auswahl","Quellen prüfen"],
+    en:["System language (automatic)","Workspace","Headlines only","Analysis & headlines","Quick actions","Open original","Copy link","Only this source","Save","Saved","Reading list","No headlines saved in this session.","Link copied","Could not copy link","App updates","Check GitHub","Open GitHub releases","Update available: ","Up to date with the published release index.","No release index available. Check GitHub directly.","Map: headlines for selection","Check sources"],
+    fr:["Langue du système (automatique)","Espace de travail","Titres uniquement","Analyse et titres","Actions rapides","Ouvrir l’original","Copier le lien","Cette source uniquement","Enregistrer","Enregistré","Liste de lecture","Aucun titre enregistré pour cette session.","Lien copié","Impossible de copier le lien","Mises à jour","Vérifier GitHub","Ouvrir les versions GitHub","Mise à jour disponible : ","À jour selon l’index publié.","Index indisponible. Vérifiez directement sur GitHub.","Carte : titres pour la sélection","Voir les sources"],
+    es:["Idioma del sistema (automático)","Espacio de trabajo","Solo titulares","Análisis y titulares","Acciones rápidas","Abrir original","Copiar enlace","Solo esta fuente","Guardar","Guardado","Lista de lectura","No hay titulares guardados en esta sesión.","Enlace copiado","No se pudo copiar el enlace","Actualizaciones","Consultar GitHub","Abrir versiones de GitHub","Actualización disponible: ","Al día según el índice publicado.","Índice no disponible. Consulta GitHub directamente.","Mapa: titulares para la selección","Consultar fuentes"]
+  };
+  function text(key,locale){const language=String(locale||"").toLowerCase().split("-")[0];return (strings[language]||strings.en)[key];}
+  function localePreferences(requested,supported){
+    const allowed=new Set(supported.map(code=>code.toLowerCase())), order=[];
+    for(const entry of requested){
+      if(typeof entry!=="string"||!(/^[a-z]{2,3}(?:-[a-z0-9]{2,8}){0,3}$/i.test(entry)))continue;
+      let code=entry.toLowerCase();
+      for(;;){
+        if(allowed.has(code)&&!order.includes(code))order.push(code);
+        const split=code.lastIndexOf("-");
+        if(split<0)break;
+        code=code.slice(0,split);
+      }
+    }
+    return [...new Set([...order,"de"])];
+  }
+  function version(value){
+    const hit=typeof value==="string"&&/^v?(0|[1-9]\d{0,4})\.(0|[1-9]\d{0,4})\.(0|[1-9]\d{0,4})(?:-(lab|alpha|beta|rc)(?:[.-](0|[1-9]\d{0,4}))?)?$/.exec(value);
+    if(!hit)return null;
+    return {parts:hit.slice(1,4).map(Number),channel:hit[4]||"stable",serial:Number(hit[5]||0)};
+  }
+  function compare(a,b){
+    for(let i=0;i<3;i++){if(a.parts[i]!==b.parts[i])return Math.sign(a.parts[i]-b.parts[i]);}
+    return Math.sign(a.serial-b.serial);
+  }
+  function releaseInfo(current, listing){
+    const local=version(current);
+    if(!local||!Array.isArray(listing)||listing.length>100)return {kind:"unavailable"};
+    let best=null,tag=null;
+    for(const row of listing){
+      if(!row||row.draft!==false||typeof row.prerelease!=="boolean"||!Number.isFinite(Date.parse(row.published_at||"")))continue;
+      const remote=version(row.tag_name);
+      if(!remote||remote.channel!==local.channel||row.prerelease!==(remote.channel!=="stable"))continue;
+      if(best===null||compare(remote,best)>0){best=remote;tag=row.tag_name;}
+    }
+    if(!best)return {kind:"unavailable"};
+    return compare(best,local)>0?{kind:"update",tag,url:releases+"/tag/"+encodeURIComponent(tag)}:{kind:"current"};
+  }
+  async function check(current,request, urls){
+    for(const url of urls){
+      try{
+        const response=await request(url,{cache:"no-store",credentials:"omit",referrerPolicy:"no-referrer",redirect:"error",signal:AbortSignal.timeout(6000)});
+        if(!response.ok)continue;
+        const raw=await response.text();
+        if(raw.length>900000)continue;
+        const parsed=JSON.parse(raw);
+        if(!Array.isArray(parsed)&&(parsed?.schema!==1||!Number.isFinite(Date.parse(parsed.generated_at||""))||
+          Date.now()-Date.parse(parsed.generated_at)>86400000||Date.parse(parsed.generated_at)>Date.now()+300000))continue;
+        const result=releaseInfo(current,Array.isArray(parsed)?parsed:parsed.releases);
+        if(result.kind!=="unavailable")return result;
+      }catch{ /* no misleading current-version claim during network or permission failure */ }
+    }
+    return {kind:"unavailable"};
+  }
+  return {focus,releases,text,localePreferences,releaseInfo,check};
+});

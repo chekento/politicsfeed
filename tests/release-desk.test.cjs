@@ -1,0 +1,30 @@
+"use strict";
+const test=require("node:test");
+const assert=require("node:assert/strict");
+const fs=require("node:fs");
+const desk=require("../release-desk");
+const row=(tag_name,prerelease=true,draft=false)=>({tag_name,prerelease,draft,published_at:"2026-12-17T01:00:00Z"});
+test("ordered browser languages, regional packs and German fallback",()=>{
+ assert.deepEqual(desk.localePreferences(["unsupported","fr-CA","en-US"],["en","fr","fr-ca","de"]),["fr-ca","fr","en","de"]);
+ assert.deepEqual(desk.localePreferences(["en-GB","de-DE"],["en","de"]),["en","de"]);
+ assert.deepEqual(desk.localePreferences(["../../en","xx"],["en","de"]),["de"]);
+});
+test("version comparison compares numbers and stays within the install channel",()=>{
+ const listing=[row("v0.1.9-lab"),row("v0.1.100-lab",true,true),row("v0.1.50-alpha"),row("v0.1.51",false),row("v0.1.50-lab")];
+ assert.equal(desk.releaseInfo("0.1.49-lab",listing).tag,"v0.1.50-lab");
+ assert.equal(desk.releaseInfo("0.1.49-lab",[row("v0.1.49-lab")]).kind,"current");
+ assert.equal(desk.releaseInfo("0.1.49-lab",[row("v0.1.51",false)]).kind,"unavailable");
+});
+test("offline, private GitHub, and stale indexes never claim current",async()=>{
+ assert.equal((await desk.check("0.1.49-lab",async()=>({ok:false}),["test"])).kind,"unavailable");
+ assert.equal((await desk.check("0.1.49-lab",async()=>({ok:true,text:async()=>JSON.stringify({schema:1,generated_at:"2001-01-01",releases:[row("v0.1.50-lab")]})}),["test"])).kind,"unavailable");
+});
+test("new institutional feeds are unique and have publisher evidence across the five focus markets",()=>{
+ const rows=JSON.parse(fs.readFileSync("config/sources.json","utf8")).sources;
+ const extras=rows.filter(x=>x.publisher_feed_index);
+ const ids=new Set(), urls=new Set();
+ for(const x of extras){assert.equal(x.type,"official");assert.equal(x.rights_status,"review_before_publication");
+ assert(!ids.has(x.id)&&!urls.has(x.url));ids.add(x.id);urls.add(x.url);
+ assert.equal(new URL(x.publisher_feed_index).protocol,"https:");assert.equal(new URL(x.url).protocol,"https:");}
+ for(const code of desk.focus)assert(extras.some(x=>x.country===code),code);
+});

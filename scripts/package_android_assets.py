@@ -33,6 +33,7 @@ REQUIRED = (
     "live-news.js",
     "live-news-ui.js",
     "snapshot-sync.js",
+    "release-desk.js",
     "ui-strings.js",
     "translation.js",
     "live-news.css",

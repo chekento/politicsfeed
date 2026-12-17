@@ -2043,6 +2043,126 @@
       "link_hosts": [
         "bundestag.de"
       ]
+    },
+    {
+      "id": "de-bundesbank",
+      "name": "Deutsche Bundesbank · Nachrichten",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundesbank.de/service/rss/de/633290/feed.rss",
+      "site": "bundesbank.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "publisher_feed_index": "https://www.bundesbank.de/de/startseite/rss"
+    },
+    {
+      "id": "us-govinfo-register",
+      "name": "GovInfo · Federal Register",
+      "type": "official",
+      "region": "US",
+      "country": "US",
+      "url": "https://www.govinfo.gov/rss/fr.xml",
+      "site": "govinfo.gov",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "publisher_feed_index": "https://www.govinfo.gov/feeds"
+    },
+    {
+      "id": "us-govinfo-gao",
+      "name": "GovInfo · GAO Reports and Decisions",
+      "type": "official",
+      "region": "US",
+      "country": "US",
+      "url": "https://www.govinfo.gov/rss/gaoreports.xml",
+      "site": "govinfo.gov",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "publisher_feed_index": "https://www.govinfo.gov/feeds"
+    },
+    {
+      "id": "us-govinfo-laws",
+      "name": "GovInfo · Public and Private Laws",
+      "type": "official",
+      "region": "US",
+      "country": "US",
+      "url": "https://www.govinfo.gov/rss/plaw.xml",
+      "site": "govinfo.gov",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "publisher_feed_index": "https://www.govinfo.gov/feeds"
+    },
+    {
+      "id": "gb-parliament-bills",
+      "name": "UK Parliament · All bills",
+      "type": "official",
+      "region": "GB",
+      "country": "GB",
+      "url": "https://bills.parliament.uk/rss/allbills.rss",
+      "site": "bills.parliament.uk",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "publisher_feed_index": "https://www.parliament.uk/site-information/rss-feeds/"
+    },
+    {
+      "id": "gb-parliament-lords",
+      "name": "House of Lords Library · Briefings",
+      "type": "official",
+      "region": "GB",
+      "country": "GB",
+      "url": "https://researchbriefings.parliament.uk/rssfeed/Lords%20Library%20notes",
+      "site": "researchbriefings.parliament.uk",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "publisher_feed_index": "https://www.parliament.uk/site-information/rss-feeds/"
+    },
+    {
+      "id": "au-parliament-house",
+      "name": "Australian Parliament · House news",
+      "type": "official",
+      "region": "AU",
+      "country": "AU",
+      "url": "https://www.aph.gov.au/house/rss/house_news",
+      "site": "aph.gov.au",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "publisher_feed_index": "https://www.aph.gov.au/Help/RSS_feeds"
+    },
+    {
+      "id": "au-parliament-inquiries",
+      "name": "Australian Parliament · Senate inquiries",
+      "type": "official",
+      "region": "AU",
+      "country": "AU",
+      "url": "https://www.aph.gov.au/senate/rss/new_inquiries",
+      "site": "aph.gov.au",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "publisher_feed_index": "https://www.aph.gov.au/Help/RSS_feeds"
+    },
+    {
+      "id": "au-parliament-reports",
+      "name": "Australian Parliament · Senate committee reports",
+      "type": "official",
+      "region": "AU",
+      "country": "AU",
+      "url": "https://www.aph.gov.au/senate/rss/reports",
+      "site": "aph.gov.au",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "publisher_feed_index": "https://www.aph.gov.au/Help/RSS_feeds"
+    },
+    {
+      "id": "ca-statcan-government-en",
+      "name": "Statistics Canada · Government",
+      "type": "official",
+      "region": "CA",
+      "country": "CA",
+      "url": "https://www150.statcan.gc.ca/n1/rss/dai-quo/10-eng.atom",
+      "site": "www150.statcan.gc.ca",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "publisher_feed_index": "https://www.statcan.gc.ca/en/sc/rss"
     }
   ]
 }
