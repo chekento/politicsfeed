@@ -46,6 +46,14 @@ def text(node, name):
 
 
 def date_iso(value):
+    # Match the Android collector. Do not rank future notices as breaking news.
+    parsed = parse_timestamp(value)
+    if parsed and dt.datetime.fromisoformat(parsed.replace("Z", "+00:00")) > dt.datetime.now(dt.timezone.utc) + dt.timedelta(minutes=5):
+        return None
+    return parsed
+
+
+def parse_timestamp(value):
     if not value:
         return None
     try:

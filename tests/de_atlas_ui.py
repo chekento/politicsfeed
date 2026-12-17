@@ -1,12 +1,14 @@
 """Public user journeys of the local atlas. No third-party requests."""
 from functools import partial
 from http.server import SimpleHTTPRequestHandler,ThreadingHTTPServer
+import json
 import os
 import re
 from pathlib import Path
 from threading import Thread
 from playwright.sync_api import sync_playwright,expect
 ROOT=Path(__file__).resolve().parents[1]
+rss_count=sum(s["enabled"] and s["country"]=="DE" for s in json.loads((ROOT/"config/sources.json").read_text())["sources"])
 class Handler(SimpleHTTPRequestHandler):
     def log_message(self,*args): pass
 with ThreadingHTTPServer(('127.0.0.1',0),partial(Handler,directory=str(ROOT))) as server,sync_playwright() as pw:
@@ -14,7 +16,7 @@ with ThreadingHTTPServer(('127.0.0.1',0),partial(Handler,directory=str(ROOT))) a
     url='http://127.0.0.1:'+str(server.server_port)
     browser=pw.chromium.launch(executable_path=os.environ.get('CHROMIUM_PATH'))
     for width in (320,390,834,1366):
-        page=browser.new_page(viewport={'width':width,'height':865},has_touch=True)
+        page=browser.new_page(locale="de-DE",viewport={'width':width,'height':865},has_touch=True)
         page.set_default_timeout(6500)
         errors=[];offsite=[]
         page.on('pageerror',lambda e: errors.append(str(e)))
@@ -64,7 +66,7 @@ with ThreadingHTTPServer(('127.0.0.1',0),partial(Handler,directory=str(ROOT))) a
         page.evaluate("changeView('sources')")
         page.locator('.de-directory summary').click()
         page.locator('.de-directory select').nth(1).select_option('RSS')
-        expect(page.locator('.de-directory .note').last).to_contain_text('89 Einträge')
+        expect(page.locator('.de-directory .note').last).to_contain_text(f'{rss_count} Einträge')
         page.locator('.de-directory input').fill('Digitales')
         expect(page.locator('.de-source')).to_have_count(1)
         page.locator('.de-directory input').fill('Koeln')

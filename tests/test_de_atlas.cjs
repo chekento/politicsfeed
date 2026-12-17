@@ -25,7 +25,8 @@ const live=feeds.filter(f=>f.enabled&&f.country==="DE");
 assert.ok(live.length>=89);
 assert.equal(new Set(live.map(f=>f.url)).size,live.length);
 assert.equal(new Set(feeds.map(f=>f.id)).size,feeds.length);
-for(const s of live){
+assert.equal(new Set(feeds.filter(f=>f.enabled).map(f=>f.url)).size,feeds.filter(f=>f.enabled).length);
+for(const s of feeds.filter(f=>f.enabled)){
  const u=new URL(s.url);
  assert.ok(u.protocol==="https:"&&[s.site,...(s.feed_hosts||[])].some(h=>u.hostname===h||u.hostname.endsWith("."+h)));
  assert.match(s.id,/^[a-z0-9._-]{2,90}$/);

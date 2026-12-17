@@ -28,6 +28,7 @@ jobs:
           python tests/test_android_packaging.py
           python tests/test_release_index.py
       - name: Probe live feeds (separate from local UI)
+        if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[feed-check]')
         continue-on-error: true
         run: |
           python scripts/refresh.py
@@ -73,6 +74,7 @@ jobs:
           fi
           mkdir -p staging/data
           python3 scripts/refresh.py
+          node -e "require('./snapshot-sync').validate(require('./data/news.json'))"
           export POLITICSFEED_LAB_KEYSTORE="$RUNNER_TEMP/temporary.jks"
           export POLITICSFEED_LAB_STORE_PASSWORD="$(openssl rand -hex 18)"
           keytool -genkeypair -keystore "$POLITICSFEED_LAB_KEYSTORE" -alias politicsfeed-lab -storepass:env POLITICSFEED_LAB_STORE_PASSWORD -keyalg RSA -keysize 3072 -dname "CN=CI ephemeral - do not distribute" -validity 1

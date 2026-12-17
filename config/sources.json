@@ -60,6 +60,42 @@
       "rights_status": "review_before_publication"
     },
     {
+      "id": "us-npr-politics",
+      "country": "US",
+      "region": "US",
+      "type": "media",
+      "enabled": true,
+      "name": "NPR · Politics",
+      "site": "npr.org",
+      "url": "https://feeds.npr.org/1014/rss.xml",
+      "evidence": "https://www.npr.org/sections/politics/",
+      "rights_status": "review_before_publication"
+    },
+    {
+      "id": "us-pbs-politics",
+      "country": "US",
+      "region": "US",
+      "type": "media",
+      "enabled": true,
+      "name": "PBS NewsHour · Politics",
+      "site": "pbs.org",
+      "url": "https://www.pbs.org/newshour/feeds/rss/politics",
+      "evidence": "https://www.pbs.org/newshour/politics",
+      "rights_status": "review_before_publication"
+    },
+    {
+      "id": "us-cbs-politics",
+      "country": "US",
+      "region": "US",
+      "type": "media",
+      "enabled": true,
+      "name": "CBS News · Politics",
+      "site": "cbsnews.com",
+      "url": "https://www.cbsnews.com/latest/rss/politics",
+      "evidence": "https://www.cbsnews.com/rss/",
+      "rights_status": "review_before_publication"
+    },
+    {
       "id": "eu-commission-en",
       "name": "Europäische Kommission · Press Corner EN",
       "type": "official",
@@ -2395,12 +2431,12 @@
       "evidence": "https://www.consilium.europa.eu/de/about-site/rss/"
     },
     {
-      "id": "us-congress-Lords%20Library%20n",
+      "id": "us-congress-hob",
       "type": "official",
       "region": "US",
       "country": "US",
       "name": "GovInfo · History of Bills",
-      "url": "https://researchbriefings.parliament.uk/rssfeed/Lords%20Library%20notes",
+      "url": "https://www.govinfo.gov/rss/hob.xml",
       "site": "govinfo.gov",
       "enabled": true,
       "rights_status": "review_before_publication",
