@@ -13,6 +13,9 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
       - name: Prepare temporary Android 15 emulator
         run: |
           set -eu
@@ -59,17 +62,56 @@ jobs:
           adb shell dumpsys package cloud.kosch.politicsfeed.lab | grep versionName
           adb logcat -c
           adb shell am start -W -n cloud.kosch.politicsfeed.lab/cloud.kosch.politicsfeed.MainActivity
-          sleep 19
+          sleep 14
           adb shell pidof cloud.kosch.politicsfeed.lab || { adb logcat -b crash -d | tail -28; exit 1; }
           adb shell input keyevent KEYCODE_WAKEUP
           adb shell wm dismiss-keyguard
           adb shell dumpsys window | grep mCurrentFocus | head -3
           adb logcat -d -s 'chromium:E' 'AndroidRuntime:E' | tail -15
+          pid="$(adb shell pidof cloud.kosch.politicsfeed.lab | tr -d '\r')"
+          adb forward tcp:9222 "localabstract:webview_devtools_remote_${pid}"
+          cat > /tmp/probe.mjs <<'TEST'
+          import {setTimeout as delay} from "node:timers/promises";
+          let socket,seq=0;
+          const ready=async()=>{
+            const pages=await fetch('http://127.0.0.1:9222/json/list').then(r=>r.json());
+            const target=pages.find(p=>p.url.startsWith("https://appassets.androidplatform.net/"));
+            if(!target)throw Error("Waiting for local app");
+            const ws=new WebSocket(target.webSocketDebuggerUrl);
+            await new Promise((ok,fail)=>{ws.onopen=ok;ws.onerror=fail});
+            return ws;
+          }
+          async function check(expression){
+            return await new Promise((ok,fail)=>{
+              const id=++seq,timer=setTimeout(()=>fail(Error('WebView busy')),12000);
+              socket.onmessage=event=>{const r=JSON.parse(event.data);if(r.id===id){clearTimeout(timer);ok(r.result?.result?.value)}};
+              socket.send(JSON.stringify({id,method:"Runtime.evaluate",params:{expression,returnByValue:true}}));
+            });
+          }
+          const end=Date.now()+140000;
+          let passed=false;
+          while(Date.now()<end){
+            try{
+              if(!socket||socket.readyState!==1)socket=await ready();
+              let status=await check('({page:document.querySelector("#view")?.dataset.page||"",locale:document.documentElement.lang,ready:document.readyState,labels:document.body.innerText.slice(0,200),headlines:document.querySelectorAll(".news-main .item").length,atlas:!!document.querySelector(".de-explore")})');
+              console.log("App state",JSON.stringify(status));
+              if(process.argv[2]==="news"&&status?.headlines>0){passed=true;break}
+              if(process.argv[2]==="news"&&status?.atlas)await check('document.querySelector(".sidebar [data-view=news]").click()');
+              if(process.argv[2]==="launch"&&status?.atlas){passed=true;break}
+            }catch(e){console.log("WebView",String(e).slice(0,120))}
+            await delay(4500);
+          }
+          socket?.close();process.exit(passed?0:1);
+          TEST
+          node -v
+          node /tmp/probe.mjs launch || { adb logcat -d | grep -E "CONSOLE|FATAL EXCEPTION" | tail -15; exit 1; }
+          sleep 4
           adb exec-out screencap -p > /tmp/launch.png
           test -s /tmp/launch.png
           base64 -w 3000 /tmp/launch.png | sed 's/^/PFDEVICE_launch /'
           adb shell input tap 213 1418
-          sleep 6
+          node /tmp/probe.mjs news || { adb logcat -d | grep -E "CONSOLE|FATAL EXCEPTION" | tail -15; exit 1; }
+          sleep 4
           adb exec-out screencap -p > /tmp/news.png
           test -s /tmp/news.png
           base64 -w 3000 /tmp/news.png | sed 's/^/PFDEVICE_news /'
