@@ -131,10 +131,9 @@ public final class MainActivity extends Activity {
                         java.util.Map.of("Cache-Control","no-store","X-Content-Type-Options","nosniff"),new ByteArrayInputStream(bytes==null?new byte[0]:bytes));
                 }
                 if (isPackagedAppUrl(uri) && (ASSET_ROOT + "data/news.json").equals(uri.getPath())) {
-                    File cached=new File(getFilesDir(), "news-snapshot.json");
-                    if (cached.exists()) try {
-                        return new WebResourceResponse("application/json", "UTF-8", new AtomicFile(cached).openRead());
-                    } catch (IOException ignored) { /* Use embedded snapshot. */ }
+                    byte[] freshCache = newestCachedEdition();
+                    if (freshCache != null) return new WebResourceResponse("application/json", "UTF-8",
+                        new ByteArrayInputStream(freshCache));
                 }
                 if (isPackagedAppUrl(uri)) return loader.shouldInterceptRequest(uri);
                 if (foreground && !request.isForMainFrame()
@@ -391,8 +390,8 @@ public final class MainActivity extends Activity {
             try {
                 JSONObject catalog;
                 try(InputStream config=getAssets().open("politicsfeed/config/sources.json")){catalog=new JSONObject(new String(readSnapshot(config),StandardCharsets.UTF_8));}
-                JSONObject previous=null;File cache=new File(getFilesDir(),"news-snapshot.json");
-                if(cache.exists())try(InputStream input=new AtomicFile(cache).openRead()){previous=SnapshotValidator.validate(readSnapshot(input));}catch(Exception ignored){}
+                byte[] cachedEdition = newestCachedEdition();
+                JSONObject previous = cachedEdition == null ? null : SnapshotValidator.validate(cachedEdition);
                 if(previous==null)try(InputStream input=getAssets().open("politicsfeed/data/news.json")){previous=SnapshotValidator.validate(readSnapshot(input));}catch(Exception ignored){}
                 JSONObject next=NativeFeedRefresh.refresh(catalog,previous);
                 changed=storeSnapshot(next.toString().getBytes(StandardCharsets.UTF_8));success=true;
@@ -468,6 +467,22 @@ public final class MainActivity extends Activity {
     private byte[] readSnapshot(InputStream stream) throws IOException {
         ByteArrayOutputStream out=new ByteArrayOutputStream();byte[] buffer=new byte[8192];int n;
         while((n=stream.read(buffer))!=-1){if(out.size()+n>SnapshotValidator.MAX_BYTES)throw new IOException("Snapshot zu groß");out.write(buffer,0,n);}return out.toByteArray();
+    }
+
+    // A prior Lab install may have an older (or damaged) cache. Keep a newer,
+    // validated on-device edition, and let the asset loader serve the APK otherwise.
+    private byte[] newestCachedEdition() {
+        File cached = new File(getFilesDir(), "news-snapshot.json");
+        if (!cached.exists()) return null;
+        try (InputStream input = new AtomicFile(cached).openRead()) {
+            byte[] data = readSnapshot(input);
+            JSONObject candidate = SnapshotValidator.validate(data);
+            try (InputStream embedded = getAssets().open("politicsfeed/data/news.json")) {
+                JSONObject bundled = SnapshotValidator.validate(readSnapshot(embedded));
+                if (!SnapshotValidator.isNewer(candidate, bundled)) return null;
+            } catch (Exception invalidEmbedded) { /* serve the valid cached edition */ }
+            return data;
+        } catch (Exception invalidCache) { return null; }
     }
 
     private boolean storeSnapshot(byte[] bytes) throws Exception {

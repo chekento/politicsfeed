@@ -47,6 +47,8 @@ jobs:
           python -m playwright install chromium
           python tests/release_desk_ui.py
           python tests/de_atlas_ui.py
+        env:
+          PF_SHOW_UI: ${{ contains(github.event.head_commit.message, '[screens]') }}
   lab:
     if: github.event.repository.private && github.ref == 'refs/heads/release/lab-0.1.49-de-atlas' && contains(github.event.head_commit.message, '[lab-build]')
     permissions:
@@ -73,7 +75,8 @@ jobs:
             "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --install "platforms;android-35" "build-tools;35.0.0"
           fi
           mkdir -p staging/data
-          python3 scripts/refresh.py
+          # Use the reviewed edition from this commit. Live feed probes run independently.
+          python3 tests/test_release_manifest.py
           node -e "require('./snapshot-sync').validate(require('./data/news.json'))"
           export POLITICSFEED_LAB_KEYSTORE="$RUNNER_TEMP/temporary.jks"
           export POLITICSFEED_LAB_STORE_PASSWORD="$(openssl rand -hex 18)"

@@ -80,21 +80,21 @@
      scroller.addEventListener("pointerleave",()=>update(svg.querySelector("path.selected")));
      scroller.addEventListener("focusin",e=>{if(e.target.matches("path.interactive"))update(e.target)});
      host.addEventListener("atlasmetric",()=>update(svg.querySelector("path.selected")));
-     const full=button("Karte im Vollbild öffnen","",()=>{
+     const full=button(window.DeskUI?.t("full")||"Karte im Vollbild öffnen","",()=>{
        if(host.closest("dialog.atlas-full")){host.closest("dialog.atlas-full").close();return}
        const dialog=document.createElement("dialog"),anchor=document.createComment("map");
        dialog.className="atlas-full";dialog.setAttribute("aria-label",scroller.getAttribute("aria-label"));
        host.before(anchor);anchor.after(dialog);dialog.append(host);
-       full.setAttribute("aria-label","Vollbild schließen");
+       full.setAttribute("aria-label",window.DeskUI?.t("exitFull")||"Vollbild schließen");
        full.classList.add("is-close");
        dialog.addEventListener("close",()=>{
          if(anchor.isConnected)anchor.replaceWith(host);
-         full.classList.remove("is-close");full.setAttribute("aria-label","Karte im Vollbild öffnen");
+         full.classList.remove("is-close");full.setAttribute("aria-label",window.DeskUI?.t("full")||"Karte im Vollbild öffnen");
          dialog.remove();if(full.isConnected)full.focus({preventScroll:true});
        },{once:true});
        dialog.showModal();scroller.focus({preventScroll:true});
      });
-     full.classList.add("atlas-max");full.title="Vollbild";
+     full.classList.add("atlas-max");full.title=window.DeskUI?.t("full")||"Vollbild";
      full.append(div("atlas-max-symbol"));
    }
    function scaleAt(factor,cx,cy,origin){

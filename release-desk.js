@@ -50,6 +50,14 @@
     if(!best)return {kind:"unavailable"};
     return compare(best,local)>0?{kind:"update",tag,url:releases+"/tag/"+encodeURIComponent(tag)}:{kind:"current"};
   }
+  function compareLink(current,input){
+    const value=typeof input==="string"?input.trim():"";
+    const prefix=releases+"/tag/";
+    const tag=value.startsWith(prefix)?value.slice(prefix.length):value;
+    const local=version(current),remote=version(tag);
+    if(!local||!remote||remote.channel!==local.channel)return {kind:"unavailable"};
+    return {kind:compare(remote,local)>0?"update":"current",tag,url:prefix+encodeURIComponent(tag)};
+  }
   async function check(current,request, urls){
     if(!version(current))return {kind:"unavailable"};
     for(const url of urls){
@@ -69,8 +77,8 @@
     return {kind:"unavailable"};
   }
   function indexTargets({native=false,catalogEndpoint=null}={}){
-    if(native)return catalogEndpoint?["live-catalog-data/app-releases.json"]:[];
+    if(native)return catalogEndpoint?["live-catalog-data/app-releases.json",githubApi]:[githubApi];
     return ["data/app-releases.json",githubApi];
   }
-  return {focus,releases,text,localePreferences,releaseInfo,check,indexTargets};
+  return {focus,releases,text,localePreferences,releaseInfo,compareLink,check,indexTargets};
 });

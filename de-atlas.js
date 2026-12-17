@@ -367,14 +367,14 @@
       const old=Date.now()-Date.parse(news.last_success_at)>90*60*1000;
       if(old&&status){status.classList.add("de-aged");status.lastChild.textContent="Archiv · "+new Date(news.last_success_at).toLocaleDateString(uiLocale())}
       if(state.view!=="world"&&location.hostname==="appassets.androidplatform.net"){
-        const refresh=E("a","de-sync","Feeds abrufen");refresh.href="feeds-refresh";hero.append(refresh);
+        const refresh=E("a","de-sync",window.DeskUI.t("refresh"));refresh.href="feeds-refresh";hero.append(refresh);
       }
     }
     if(state.view==="dashboard"){
       const row=E("div","de-launch");
       const open=B("",()=>changeView("germany"),"de-explore");
-      open.append(window.PoliticsDesign.icon("world"),E("strong","","Deutschlandatlas"),E("span","",number(regionRegistry.nodes.filter(n=>n.level==="municipality").length)+" Gemeinden"));
-      row.append(open,B("Quellen",()=>{changeView("sources");const d=view.querySelector(".de-directory");if(d){d.open=true;d.scrollIntoView({block:"start"})}},"btn outline"));
+      open.append(window.PoliticsDesign.icon("world"),E("strong","",window.DeskUI.t("atlas")),E("span","",number(regionRegistry.nodes.filter(n=>n.level==="municipality").length)+" "+window.DeskUI.t("towns")));
+      row.append(open,B(L("sources"),()=>{changeView("sources");const d=view.querySelector(".de-directory");if(d){d.open=true;d.scrollIntoView({block:"start"})}},"btn outline"));
       view.querySelector(".dashboard-grid")?.after(row);
     }
     if(state.view==="sources")hero.after(directory());

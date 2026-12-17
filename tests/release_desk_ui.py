@@ -1,5 +1,5 @@
 """Exercise the actual browser UI without sending any browser request externally."""
-import functools
+import functools, os, base64
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from datetime import datetime, timezone
 from pathlib import Path
@@ -14,32 +14,64 @@ with ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Quiet,directory=str(r
     try:
         with sync_playwright() as pw:
             browser=pw.chromium.launch()
-            for width,lang in [(360,"en-GB"),(1440,"de-DE")]:
+            for width,lang in [(390,"de-DE"),(360,"en-GB"),(320,"fr-CA"),(834,"es-MX"),(1440,"de-DE")]:
                 page=browser.new_page(locale=lang,viewport={"width":width,"height":920},has_touch=width<500)
                 errors=[]
-                page.on("pageerror",lambda e: errors.append(str(e)))
+                def log_error(error):
+                    errors.append(str(error))
+                    print(str(error),error.stack,flush=True)
+                def screenshot(name):
+                    if width==390 and os.environ.get("PF_SHOW_UI")=="true":
+                        data=base64.b64encode(page.screenshot(type="jpeg",quality=73)).decode()
+                        for n in range(0,len(data),3000): print("PFTEST_"+name+" "+data[n:n+3000],flush=True)
+                page.on("pageerror",log_error)
                 page.route("**/*",lambda route: route.continue_() if route.request.url.startswith(origin) else route.abort())
                 page.goto(origin+"#news",wait_until="domcontentloaded")
                 focus=page.locator(".pf-news-desk [data-pf-focus]")
                 expect(focus).to_have_count(6,timeout=20000)
                 expect(page.locator("html")).to_have_attribute("lang",lang[:2])
+                screenshot("desk")
                 page.locator(".pf-density").click()
                 expect(page.locator(".pf-density")).to_have_attribute("aria-pressed","true")
                 for code in ("DE","US","GB","AU","CA"):
                     chip=page.locator(f'[data-pf-focus="{code}"]')
                     chip.click()
                     expect(chip).to_have_attribute("aria-pressed","true")
+                    assert page.evaluate("visibleNews().length")>0,code
+                    assert page.evaluate("visibleNews().every(a=>a.country===state.country)")
+                page.locator(".pf-political").click()
+                expect(page.locator(".pf-political")).to_have_attribute("aria-pressed","true")
+                assert page.evaluate("visibleNews().every(a=>PoliticsNewsFilters.political(a))")
+                page.locator(".pf-political").click()
                 page.locator('[data-pf-focus="ALL"]').click()
                 mark=page.locator(".articles .pf-article-tools button[aria-pressed]").first
                 expect(mark).to_be_visible(timeout=12000)
+                page.locator(".pf-jump").click()
+                page.wait_for_timeout(240)
+                screenshot("headlines")
+                bar=page.locator(".articles .pf-article-tools").first
+                assert bar.evaluate("node=>node.scrollWidth<=node.clientWidth+1"),width
+                bar.locator('[data-tool="related"]').click()
+                expect(page.locator(".pf-related")).to_be_visible()
+                page.keyboard.press("Escape")
+                expect(page.locator(".pf-related")).to_have_count(0)
                 mark.click()
                 expect(mark).to_have_attribute("aria-pressed","true")
                 expect(page.locator(".pf-reading-list summary")).to_contain_text("(1)")
-                mark.click()
+                page.locator(".pf-reading-list summary").click()
+                page.locator(".pf-reading-entries button").click()
+                expect(mark).to_have_attribute("aria-pressed","false")
+                bar.locator('[data-tool="filter"]').click()
+                assert page.evaluate("visibleNews().length>0 && visibleNews().every(a=>a.source_id===state.newsFeed)")
                 expect(page.locator(".pf-reading-list summary")).to_contain_text("(0)")
                 assert page.evaluate("document.documentElement.scrollWidth")<=width+1
                 page.evaluate("changeView('world')")
                 expect(page.locator(".atlas-focus .btn").first).to_be_visible()
+                page.locator('[data-atlas-focus="US"]').click()
+                expect(page.locator(".atlas-country-select")).to_have_value("US")
+                page.locator(".atlas-workspace .atlas-max").click()
+                screenshot("atlas")
+                page.keyboard.press("Escape")
                 page.locator(".atlas-focus .btn").first.click()
                 expect(page.locator(".pf-news-desk")).to_be_visible()
                 page.evaluate("changeView('settings')")
@@ -48,9 +80,18 @@ with ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Quiet,directory=str(r
                 expect(page.locator("html")).to_have_attribute("lang","fr")
                 page.locator(".language-panel select").select_option("auto")
                 expect(page.locator("html")).to_have_attribute("lang",lang[:2])
-                page.route("**/data/app-releases.json",lambda route: route.fulfill(json={"schema":1,"generated_at":datetime.now(timezone.utc).isoformat(),"releases":[{"tag_name":"v0.1.50-lab","draft":False,"prerelease":True,"published_at":"2026-12-17T00:00:00Z"}]}))
-                page.locator(".pf-release-desk button").click()
-                expect(page.locator(".pf-release-desk [role=status] a")).to_have_text("v0.1.50-lab")
+                page.route("**/data/app-releases.json",lambda route: route.fulfill(json={"schema":1,"generated_at":datetime.now(timezone.utc).isoformat(),"releases":[{"tag_name":"v0.1.51-lab","draft":False,"prerelease":True,"published_at":"2026-12-17T00:00:00Z"}]}))
+                page.locator(".pf-release-desk>button").click()
+                expect(page.locator(".pf-release-desk [role=status] a")).to_have_text("v0.1.51-lab")
+                page.locator(".pf-local-check summary").click()
+                page.locator(".pf-local-check input").fill("https://github.com/chekento/politicsfeed/releases/tag/v0.1.52-lab")
+                page.locator(".pf-local-check button").click()
+                expect(page.locator(".pf-local-check a")).to_have_text("v0.1.52-lab")
+                page.locator(".pf-local-check input").fill("https://example.net/v0.1.52-lab")
+                page.locator(".pf-local-check button").click()
+                expect(page.locator(".pf-local-check a")).to_have_count(0)
+                assert page.evaluate("document.documentElement.scrollWidth")<=width+1
+                print(width,lang,"passed",flush=True)
                 assert not errors,errors
                 page.close()
             browser.close()

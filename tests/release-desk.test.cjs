@@ -29,9 +29,10 @@ test("new institutional feeds are unique and have publisher evidence across the 
  for(const code of desk.focus)assert(extras.some(x=>x.country===code),code);
 });
 
-test("Android release checks only the approved catalog route and rejects unknown builds",async()=>{
- assert.deepEqual(desk.indexTargets({native:true}),[]);
- assert.deepEqual(desk.indexTargets({native:true,catalogEndpoint:"https://example.org/v1/"}),["live-catalog-data/app-releases.json"]);
+test("Android uses the fixed API with optional catalog route and rejects unknown builds",async()=>{
+ const git="https://api.github.com/repos/chekento/politicsfeed/releases?per_page=30";
+ assert.deepEqual(desk.indexTargets({native:true}),[git]);
+ assert.deepEqual(desk.indexTargets({native:true,catalogEndpoint:"https://example.org/v1/"}),["live-catalog-data/app-releases.json",git]);
  let requests=0;
  assert.deepEqual(await desk.check("0.1.49-alpha-preview",()=>{requests++;},["bad"]),{kind:"unavailable"});
  assert.equal(requests,0);
@@ -48,6 +49,14 @@ test("fresh Android catalog provides a candidate; an undated raw list cannot qua
  assert.equal(result.kind,"update");
  assert.equal(result.url,"https://github.com/chekento/politicsfeed/releases/tag/v0.1.50-lab");
  assert.equal(seen[0][1].credentials,"omit");
- assert.equal((await desk.check("0.1.49-lab",mock(releases),routes)).kind,"unavailable");
+ assert.equal((await desk.check("0.1.49-lab",mock(releases),[routes[0]])).kind,"unavailable");
  assert.equal((await desk.check("0.1.49-lab",mock(releases),desk.indexTargets())).kind,"update");
+});
+
+test("local comparison rejects foreign links, other channels and non-version paths",()=>{
+ const check=value=>desk.compareLink("0.1.49-lab",value).kind;
+ assert.equal(check(desk.releases+"/tag/v0.1.50-lab"),"update");
+ assert.equal(check("0.1.49-lab"),"current");
+ for(const bad of ["v0.1.50","v0.1.50-beta","https://example.net/v0.1.50-lab",desk.releases+"/tag/v0.1.50-lab?fake","v1.1.5-lab/path"])
+   assert.equal(check(bad),"unavailable");
 });

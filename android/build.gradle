@@ -21,9 +21,9 @@ android {
         minSdk 26
         targetSdk 35
         versionCode 26
-        if (labBuild) versionCode 49
+        if (labBuild) versionCode 50
         versionName '0.1.26-alpha'
-        if (labBuild) versionName '0.1.49-lab'
+        if (labBuild) versionName '0.1.50-lab'
         manifestPlaceholders = [appLabel: labBuild ? 'PoliticsFeed Lab' : previewBuild ? 'PoliticsFeed Test' : 'PoliticsFeed Alpha']
     }
 
