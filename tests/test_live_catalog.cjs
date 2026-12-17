@@ -9,6 +9,8 @@ const {publish,loadPayload,newsPayload}=require("../scripts/publish_live_catalog
 const {checkFreshness}=require("../scripts/check_live_news.cjs");
 const {codes}=require("../config/countries.json");
 const sourceDays=Object.keys(live.limits).map(name=>live.prepare(name,loadPayload(name),codes).day);
+// Simulate release after both the catalog and the independently updated RSS edition.
+sourceDays.push(loadPayload("news").snapshot.checked_at.slice(0,10));
 const issued=sourceDays.sort().at(-1)+"T12:00:00.000Z";
 const clock=mock.method(Date,"now",()=>Date.parse(issued));
 const dir=fs.mkdtempSync(path.join(os.tmpdir(),"catalog-"));

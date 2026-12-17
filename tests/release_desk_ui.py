@@ -30,7 +30,15 @@ with ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Quiet,directory=str(r
                 focus=page.locator(".pf-news-desk [data-pf-focus]")
                 expect(focus).to_have_count(6,timeout=20000)
                 expect(page.locator("html")).to_have_attribute("lang",lang[:2])
+                first=page.locator(".news-main .articles .item").first
+                expect(first).to_be_visible(timeout=12000)
                 screenshot("desk")
+                if width==390: assert first.bounding_box()["y"]<650,first.bounding_box()
+                page.locator(".news-filter-summary").click()
+                page.locator('[data-quick-value="7d"]').click()
+                expect(page.locator(".news-period")).to_have_value("7d")
+                page.locator('[data-quick-value="7d"]').click()
+                page.locator(".news-filter-summary").click()
                 page.locator(".pf-density").click()
                 expect(page.locator(".pf-density")).to_have_attribute("aria-pressed","true")
                 for code in ("DE","US","GB","AU","CA"):
@@ -70,6 +78,7 @@ with ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Quiet,directory=str(r
                 page.locator('[data-atlas-focus="US"]').click()
                 expect(page.locator(".atlas-country-select")).to_have_value("US")
                 page.locator(".atlas-workspace .atlas-max").click()
+                assert page.locator(".atlas-full .geo-zoom-level").inner_text()!="100 %"
                 screenshot("atlas")
                 page.keyboard.press("Escape")
                 page.locator(".atlas-focus .btn").first.click()

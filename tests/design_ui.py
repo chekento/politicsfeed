@@ -17,7 +17,7 @@ try:
   browser=p.chromium.launch(**({'executable_path':os.environ['CHROMIUM_PATH']} if os.environ.get('CHROMIUM_PATH') else {}))
   errors=[]
   for device,width,height in [('desktop',1440,1000),('tablet',834,1112),('phone',390,844)]:
-   page=browser.new_page(viewport={'width':width,'height':height})
+   page=browser.new_page(locale="de-DE",viewport={'width':width,'height':height})
    page.on('pageerror',lambda e:errors.append(str(e)))
    page.goto('http://127.0.0.1:8766',wait_until='networkidle')
    page.locator('.dash-card').first.wait_for()
@@ -46,6 +46,7 @@ try:
      assert page.locator('.news-main .articles .item').first.bounding_box()['y']<(650 if device=='phone' else 1000),'Headlines must be visible before long analysis blocks'
      assert page.locator('.news-origin-art img').first.evaluate('(e)=>e.complete && e.naturalWidth>0')
      assert page.locator('.news-main .articles .item').first.locator('.meta').inner_text()
+     page.locator(".news-filter-summary").click()
      week=page.locator('[data-quick-value="7d"]')
      week.click()
      assert week.get_attribute('aria-pressed')=='true' and page.locator('.news-period').input_value()=='7d'

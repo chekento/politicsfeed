@@ -514,7 +514,11 @@ function filters(){
   const searchButton=E("button","btn",L("searchAction"));searchButton.type="submit";
   append(form,search,searchButton);
   if(state.search)form.append(B(L("clearSearch"),()=>{state.search="";state.newsVisibleCount=null;render();view.querySelector('#news-search')?.focus()},"btn outline"));
-  append(bar,c,t,form);
+  const advanced=newsFilterControls(),choices=E("div","pf-choices");
+  choices.append(c,t);advanced.querySelector("summary").after(choices);
+  advanced.append(priorityControls());
+  advanced.querySelector("summary").textContent=window.DeskUI.t("filters");
+  bar.append(form);
   if(state.country==="DE")bar.append(regionPicker(state.region,applyRegion,"filters"));
   const suite=E("div","filter-suite");
   suite.append(bar);
@@ -527,7 +531,7 @@ function filters(){
     status.append(info(L("localSearchNote")));
     suite.append(status);
   }
-  suite.append(newsFilterControls(),priorityControls());return suite;
+  suite.append(advanced);return suite;
 }
 
 function activeNewsFilters(){
@@ -624,10 +628,10 @@ function articleItem(a,priorityInfo=null){
   const image=E("img");image.alt="";image.loading="lazy";
   image.src=civicImage(a.country);image.decoding="async";image.width=144;image.height=112;
   origin.append(image,E("span","news-origin-code",a.country==="GLOBAL"?"WELT":a.country));
-  origin.title="Originalillustration zum Quellengebiet; kein Nachrichtenfoto";
+  origin.title=window.DeskUI.t("source");
   const body=E("div","news-item-body");const topline=E("div","pill-row");
   if(a.imported)topline.append(badge(L(a.fetched?"feedFetched":"feedImported"),"feed-import-badge"));
-  append(topline,badge(a.imported?L("feedOwnType"):window.DeskUI.t(a.source_id.startsWith("parl-de-")?"papers":a.type==="official"?"official":"media"),a.type==="official"?"":"muted"),badge(window.DeskUI.t("source")+" · "+(a.region==="GLOBAL"?"International":a.region==="SH"?"Schleswig-Holstein":a.country==="DE"&&a.region!=="DE"?a.region:countryName(a.country))));if(a.stale)topline.append(badge(window.DeskUI.t("cache"),"warn"));
+  append(topline,badge(a.imported?L("feedOwnType"):window.DeskUI.t(a.source_id.startsWith("parl-de-")?"papers":a.type==="official"?"official":"media"),a.type==="official"?"":"muted"),badge(window.DeskUI.t("source")+" · "+(a.region==="GLOBAL"?"International":a.region==="SH"?"Schleswig-Holstein":a.country==="DE"&&a.region!=="DE"?(regionRegistry.nodes.find(n=>n.level==="state"&&n.feed_region===a.region)?.name||a.region):countryName(a.country))));if(a.stale)topline.append(badge(window.DeskUI.t("cache"),"warn"));
   if(window.PoliticsParties&&partyRegistry.parties.length){
     const mentions=getPartyMatcher().find(a.title,{limit:2});
     for(const m of mentions)topline.append(badge(window.DeskUI.t("parties")+" · "+m.name.slice(0,36),"muted"));
@@ -668,6 +672,7 @@ function paintReadingList(panel){
     remove.setAttribute("aria-label",window.DeskUI.t("remove")+" · "+entry.title);
     row.append(E("small","",entry.source),A(entry.title,entry.url),remove);list.append(row);
   }
+  panel.hidden=!sessionReading.size;
   panel.replaceChildren(E("summary","",deskText(10)+" ("+sessionReading.size+")"),sessionReading.size?list:info(deskText(11)));
 }
 function newsroomDesk(){
@@ -1185,9 +1190,10 @@ function newsroom(){
   }
   view.append(nav);
   if(state.newsInternational){view.append(window.PoliticsInstitutionUI.workspace("news"));return}
-  view.append(newsroomDesk(),newsQuickFilters());
+  view.append(newsroomDesk());
   if(!state.newsHeadlinesOnly)view.append(topStats());
   view.append(filters());
+  view.querySelector(".news-filter-panel .pf-choices")?.before(newsQuickFilters());
   const updateNotice=E("section","panel rss-update-notice");updateNotice.hidden=true;view.append(updateNotice);paintPendingRss();
   if(window.PoliticsLiveResearch){const live=E("details","live-research");view.querySelector('.news-filter-panel').append(live);window.PoliticsLiveResearch.mount(live,{E,B,A,info,time,countries:ISO,countryName})}
   if(!state.newsHeadlinesOnly){
@@ -1229,7 +1235,6 @@ function newsQuickFilters(){
   const topics=window.PoliticsRanking.TOPICS;
   const choices=[
     ["newsPeriod","24h",L("last24h"),"any"],["newsPeriod","7d",L("last7d"),"any"],
-    ["country","DE",flag("DE")+" "+countryName("DE"),"ALL"],
     ...["election","foreign","climate"].map(id=>["newsTopic",id,topicName(topics.find(t=>t.id===id)),"ALL"])
   ];
   for(const [key,value,label,fallback] of choices){
@@ -1255,10 +1260,10 @@ function world(){
   const atlas=E("section","atlas-workspace"),layers=E("div","pill-row atlas-layers"),wm=E("section","geo-host");
   layers.setAttribute("role","group");layers.setAttribute("aria-label",L("mapLayers"));
   const definitions=[
-    ["news",L("news"),"RSS-Titel aus national zugeordneten Quellen im Snapshot",news.articles.filter(a=>!a.stale&&allowedSource(a.source_id)).map(a=>a.country)],
-    ["elections",L("calendarTab"),"Anstehende amtlich angekündigte Wahltermine im Kalender",window.PoliticsElectionCalendar.rows(electionCalendar.events).map(a=>a.country)],
-    ["parties",L("parties"),"Erfasste Parteiennamen im Katalog",partyRegistry.parties.map(a=>a.country)],
-    ["governments",L("governments"),"Amtlich belegte Regierungsquellen im Verzeichnis",governmentRegistry.entities.map(a=>a.country_iso2)]
+    ["news",L("news"),window.DeskUI.t("mapNews"),news.articles.filter(a=>!a.stale&&allowedSource(a.source_id)).map(a=>a.country)],
+    ["elections",L("calendarTab"),window.DeskUI.t("mapElection"),window.PoliticsElectionCalendar.rows(electionCalendar.events).map(a=>a.country)],
+    ["parties",L("parties"),window.DeskUI.t("mapParty"),partyRegistry.parties.map(a=>a.country)],
+    ["governments",L("governments"),window.DeskUI.t("mapGov"),governmentRegistry.entities.map(a=>a.country_iso2)]
   ];
   const selectCountry=code=>{state.country=code;state.region="DE";state.land="";state.locationCity="";state.locationMethod="none";persist();render()};
   const controls=E("div","pill-row atlas-focus");

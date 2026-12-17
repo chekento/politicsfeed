@@ -50,9 +50,10 @@
    const minus=button(t("mapZoomOut","Karte verkleinern"),"−",()=>scale(1/1.5));
    button(t("mapReset","Kartenausschnitt zurücksetzen"),"↺",()=>{zoom=1;maxZoom=8;x=0;y=0;gesture=null;dragging=false;drag.setAttribute("aria-pressed","false");scroller.classList.remove("geo-drag-enabled");draw()});
    const drag=button(t("mapPanEnable","Karte verschieben aktivieren"),t("mapPan","Verschieben"),()=>{dragging=!dragging;drag.setAttribute("aria-pressed",String(dragging));scroller.classList.toggle("geo-drag-enabled",dragging)});drag.setAttribute("aria-pressed","false");
+   let fitCountry;
    if(focusBox){
      const fitLabel=t("mapCountryFit","Größte Landesfläche zeigen");
-     button(fitLabel,fitLabel,()=>{
+     fitCountry=()=>{
        const [west,south,east,north]=focusBox;
        const [x0,y0]=proj(west,north,false),[x1,y1]=proj(east,south,false);
        zoom=Math.min(24000,Math.max(1,.72*Math.min(width/Math.max(.001,x1-x0),height/Math.max(.001,y1-y0))));
@@ -61,7 +62,8 @@
        y=(y0+y1-height/zoom)/2;
        draw();
        onFit?.();
-     });
+     };
+     button(fitLabel,fitLabel,fitCountry);
    }
    level.setAttribute("aria-live","polite");controls.append(level);header.append(controls);
    scroller.tabIndex=0;scroller.setAttribute("aria-description",t("mapNavHelp","Plus und Minus zoomen. Pfeiltasten verschieben bei Vergrößerung. Escape setzt zurück. Verschieben aktiviert das Ziehen auf Touchscreens."));
@@ -86,13 +88,15 @@
        dialog.className="atlas-full";dialog.setAttribute("aria-label",scroller.getAttribute("aria-label"));
        host.before(anchor);anchor.after(dialog);dialog.append(host);
        full.setAttribute("aria-label",window.DeskUI?.t("exitFull")||"Vollbild schließen");
-       full.classList.add("is-close");
+       full.classList.add("is-close");full.title=full.getAttribute("aria-label");
        dialog.addEventListener("close",()=>{
          if(anchor.isConnected)anchor.replaceWith(host);
          full.classList.remove("is-close");full.setAttribute("aria-label",window.DeskUI?.t("full")||"Karte im Vollbild öffnen");
-         dialog.remove();if(full.isConnected)full.focus({preventScroll:true});
+         full.title=full.getAttribute("aria-label");dialog.remove();if(full.isConnected)full.focus({preventScroll:true});
        },{once:true});
-       dialog.showModal();scroller.focus({preventScroll:true});
+       dialog.showModal();
+       if(zoom===1&&fitCountry)fitCountry();
+       scroller.focus({preventScroll:true});
      });
      full.classList.add("atlas-max");full.title=window.DeskUI?.t("full")||"Vollbild";
      full.append(div("atlas-max-symbol"));
@@ -159,7 +163,7 @@
    }
    const coverage=opts.coverage,peak=coverage?Math.max(1,...coverage.counts.values()):1;
    const header=div("geo-card-header"),status=div("geo-info","Karte wird geladen …");
-   header.append(div("geo-heading",opts.heading||(de?"Deutschland · Bundesländer":"Interaktive Weltkarte")),status);host.append(header);
+   header.append(div("geo-heading",opts.heading||(de?"Deutschland · Bundesländer":window.DeskUI?.t("world")||"Interaktive Weltkarte")),status);host.append(header);
    const scroller=div("geo-scroller");scroller.setAttribute("role","region");scroller.setAttribute("aria-label",de?"Deutschlandkarte":"Weltkarte");host.append(scroller);
    const footer=div("geo-footer");
    footer.append(link("Natural Earth · Public Domain ↗","https://www.naturalearthdata.com/about/terms-of-use/"));
@@ -177,7 +181,7 @@
      const legend=div("coverage-map-legend");
      legend.append(div("",""+coverage.label));
      const scale=div("coverage-map-scale");
-     for(const [name,label] of [["none","Kein Eintrag"],["low","Weniger"],["high","Mehr"]]){const item=div("legend-item");item.append(div("legend-swatch "+name),div("",label));scale.append(item)}
+     for(const [name,label] of [["none",window.DeskUI?.t("nothing")||"Kein Eintrag"],["low",window.DeskUI?.t("fewer")||"Weniger"],["high",window.DeskUI?.t("more")||"Mehr"]]){const item=div("legend-item");item.append(div("legend-swatch "+name),div("",label));scale.append(item)}
      legend.append(scale);host.append(legend);
    }
    host.append(footer);
@@ -205,13 +209,13 @@
        if(valid){p.setAttribute("tabindex","0");p.setAttribute("role","button");
          p.addEventListener("click",()=>opts.onSelect?.(de?name:code));
          p.addEventListener("keydown",ev=>{if(ev.key==="Enter"||ev.key===" "){ev.preventDefault();opts.onSelect?.(de?name:code)}});
-         if(!election)p.addEventListener("focus",()=>{status.textContent=mapLabel+" · Enter drücken"});
+         if(!election)p.addEventListener("focus",()=>{status.textContent=mapLabel+" · "+(window.DeskUI?.t("enter")||"Enter drücken")});
          if(!election)p.addEventListener("pointerenter",ev=>{if(ev.pointerType==="mouse"&&!svg.classList.contains("geo-detail-focus"))status.textContent=mapLabel});count++}
        (props.detail_scale?details:svg).append(p);
      }
      // Do not mark Ahrensburg (or any other city) as a default "current location".
      // Only verified coordinates may place a consented user location on the map.
-     svg.append(details);scroller.append(svg);navigation(svg,scroller,header,de,null,opts.t,focusBox,()=>{status.textContent=selectedLabel});status.textContent=String(count)+(de?" Bundesländer":" Länder-/Gebietsflächen")+" auswählbar";
+     svg.append(details);scroller.append(svg);navigation(svg,scroller,header,de,null,opts.t,focusBox,()=>{status.textContent=selectedLabel});status.textContent=String(count)+" "+(de?"Bundesländer":window.DeskUI?.t("areaCount")||"Länder und Gebiete");
      if(geo.detailMissing)offerRetry("atlasDetailMissing","Die Übersicht ist verfügbar. Die Detailflächen für kleine Staaten und Inseln fehlen.");
    }catch(err){
      if(!host.isConnected||latestMount.get(host)!==request)return;
