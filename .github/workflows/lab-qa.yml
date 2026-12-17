@@ -1,7 +1,7 @@
 name: PoliticsFeed · Release Desk checks
 on:
   push:
-    branches: ['release/lab-0.1.49-de-atlas']
+    branches: ['release/lab-0.1.51']
     paths-ignore: ['data/**','docs/**','README.md']
   workflow_dispatch:
 permissions:
@@ -50,7 +50,7 @@ jobs:
         env:
           PF_SHOW_UI: ${{ contains(github.event.head_commit.message, '[screens]') }}
   lab:
-    if: github.event.repository.private && github.ref == 'refs/heads/release/lab-0.1.49-de-atlas' && contains(github.event.head_commit.message, '[lab-build]')
+    if: github.event.repository.private && github.ref == 'refs/heads/release/lab-0.1.51' && contains(github.event.head_commit.message, '[lab-build]')
     permissions:
       contents: write
     runs-on: ubuntu-latest
@@ -75,17 +75,20 @@ jobs:
             "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --install "platforms;android-35" "build-tools;35.0.0"
           fi
           mkdir -p staging/data
-          # Use the reviewed edition from this commit. Live feed probes run independently.
+          python3 scripts/refresh.py
           python3 tests/test_release_manifest.py
           node -e "require('./snapshot-sync').validate(require('./data/news.json'))"
           export POLITICSFEED_LAB_KEYSTORE="$RUNNER_TEMP/temporary.jks"
           export POLITICSFEED_LAB_STORE_PASSWORD="$(openssl rand -hex 18)"
           keytool -genkeypair -keystore "$POLITICSFEED_LAB_KEYSTORE" -alias politicsfeed-lab -storepass:env POLITICSFEED_LAB_STORE_PASSWORD -keyalg RSA -keysize 3072 -dname "CN=CI ephemeral - do not distribute" -validity 1
           python3 scripts/package_android_assets.py
-          gradle :android:testDebugUnitTest :android:assembleDebug --no-daemon -PpoliticsfeedLab=true
-          cp android/build/outputs/apk/debug/*.apk staging/intermediate.apk
+          gradle :android:testReleaseUnitTest :android:assembleRelease --no-daemon -PpoliticsfeedLab=true
+          cp android/build/outputs/apk/release/*.apk staging/intermediate.apk
           "$sdk/apksigner" verify --verbose staging/intermediate.apk
-          "$sdk/aapt" dump badging staging/intermediate.apk | head -1
+          "$sdk/aapt" dump badging staging/intermediate.apk > /tmp/metadata
+          head -1 /tmp/metadata
+          ! grep -Eq 'application-debuggable|REQUEST_INSTALL_PACKAGES|INSTALL_PACKAGES' /tmp/metadata
+          python3 -c 'import json;print(json.load(open("data/news.json"))["summary"])' 
           python3 - <<'PY'
           from zipfile import ZipFile, ZIP_DEFLATED
           from pathlib import Path

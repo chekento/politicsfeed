@@ -198,6 +198,14 @@ public final class MainActivity extends Activity {
                     if (request.hasGesture()) chooseSettingsDestination(uri.getQueryParameter("payload"));
                     return true;
                 }
+                if (isPackagedAppUrl(uri) && (ASSET_ROOT + "private-release-check").equals(uri.getPath())) {
+                    if(request.isForMainFrame() && request.hasGesture() && foreground)privateCheck();
+                    return true;
+                }
+                if (isPackagedAppUrl(uri) && (ASSET_ROOT + "check-lab-file").equals(uri.getPath())) {
+                    if(request.isForMainFrame() && request.hasGesture() && foreground)chooseLabFile();
+                    return true;
+                }
                 if (isPackagedAppUrl(uri) && (ASSET_ROOT + "snapshot-import").equals(uri.getPath())) {
                     if (request.hasGesture()) chooseSnapshot();
                     return true;
@@ -564,6 +572,10 @@ public final class MainActivity extends Activity {
 
     @Override protected void onActivityResult(int requestCode,int resultCode,Intent data) {
         super.onActivityResult(requestCode,resultCode,data);
+        if(requestCode==CHECK_LAB_FILE){
+            if(resultCode==RESULT_OK&&data!=null&&data.getData()!=null)inspectLabFile(data.getData());
+            return;
+        }
         if(requestCode==CHOOSE_WEB_FILE) {
             if(pendingFileCallback!=null){pendingFileCallback.onReceiveValue(resultCode==RESULT_OK&&data!=null&&data.getData()!=null?new Uri[]{data.getData()}:null);pendingFileCallback=null;}
             return;
@@ -594,6 +606,100 @@ public final class MainActivity extends Activity {
             && uri.getPath().startsWith(ASSET_ROOT);
     }
 
+    private static final int CHECK_LAB_FILE=81;
+    private volatile boolean checkingPrivateRelease;
+    private String tr(String de,String en,String fr,String es){
+        switch(java.util.Locale.getDefault().getLanguage()){
+            case "de":return de;
+            case "fr":return fr;
+            case "es":return es;
+            default:return en;
+        }
+    }
+
+    private void privateCheck() {
+        if(checkingPrivateRelease)return;
+        android.widget.EditText field=new android.widget.EditText(this);
+        field.setSingleLine(true);
+        field.setInputType(android.text.InputType.TYPE_CLASS_TEXT|android.text.InputType.TYPE_TEXT_VARIATION_PASSWORD);
+        field.setImportantForAutofill(android.view.View.IMPORTANT_FOR_AUTOFILL_NO);
+        field.setSaveEnabled(false);
+        field.setImeOptions(android.view.inputmethod.EditorInfo.IME_FLAG_NO_PERSONALIZED_LEARNING);
+        field.setFilters(new android.text.InputFilter[]{new android.text.InputFilter.LengthFilter(240)});
+        field.setHint("github_pat_…");
+        AlertDialog prompt=new AlertDialog.Builder(this)
+            .setTitle("GitHub · chekento/politicsfeed")
+            .setMessage(tr("Optional für das private Repository. Verwenden Sie nur einen kurz gültigen GitHub-Token mit Leserecht für Inhalte dieses Repositorys. Er wird einmalig an api.github.com gesendet und nicht gespeichert. Kein Passwort eingeben.",
+              "Optional for the private repository. Use a short-lived fine-grained GitHub token with Contents read access to this repository only. It goes to api.github.com once and is not stored. Do not enter a password.",
+              "Facultatif. Utilisez un jeton GitHub de courte durée avec accès en lecture au contenu de ce seul dépôt. Il est envoyé une fois à api.github.com et jamais enregistré. Aucun mot de passe.",
+              "Opcional. Use un token de GitHub de corta duración con permiso de lectura del contenido de este repositorio solamente. Se envía una vez a api.github.com y no se guarda. No introduzca contraseñas."))
+            .setView(field)
+            .setNegativeButton(android.R.string.cancel,null)
+            .setPositiveButton(tr("Prüfen","Check","Vérifier","Comprobar"),(dialog,which)->{
+                final String token=field.getText().toString().trim();
+                field.getText().clear();
+                checkingPrivateRelease=true;
+                notifyLookup("busy");
+                new Thread(()->{
+                    String result;
+                    try{result=LabReleases.lookup(token);}catch(Exception failed){result="unavailable";}
+                    final String safe=result;
+                    checkingPrivateRelease=false;
+                    runOnUiThread(()->notifyLookup(safe));
+                },"pf-release-metadata").start();
+            }).create();
+        prompt.setOnDismissListener(dialog->field.getText().clear());
+        prompt.getWindow().addFlags(android.view.WindowManager.LayoutParams.FLAG_SECURE);
+        prompt.show();
+    }
+
+    private void notifyLookup(String result){
+        if(!isFinishing()&&!isDestroyed()&&webView!=null){
+            webView.evaluateJavascript("window.PoliticsUX?.privateResult("+JSONObject.quote(result)+")",null);
+        }
+    }
+
+    private void chooseLabFile(){
+        Intent choose=new Intent(Intent.ACTION_OPEN_DOCUMENT).setType("*/*").addCategory(Intent.CATEGORY_OPENABLE);
+        choose.putExtra(Intent.EXTRA_MIME_TYPES,new String[]{"application/vnd.android.package-archive","application/octet-stream"});
+        try{ startActivityForResult(choose,CHECK_LAB_FILE); }
+        catch(ActivityNotFoundException e){Toast.makeText(this,tr("Keine Dateiauswahl verfügbar","No file picker","Sélecteur indisponible","Selector no disponible"),Toast.LENGTH_LONG).show();}
+    }
+
+    @SuppressWarnings("deprecation")
+    private void inspectLabFile(Uri uri){
+        if(!"content".equals(uri.getScheme()))return;
+        new Thread(()->{
+            File tmp=null;
+            String verdict=tr("Keine passende Lab-APK oder abweichendes Zertifikat.","Invalid Lab APK or different certificate.","APK non compatible ou certificat différent.","APK no compatible o certificado distinto.");
+            try{
+                tmp=File.createTempFile("lab-inspect-",".apk",getCacheDir());
+                java.security.MessageDigest md=java.security.MessageDigest.getInstance("SHA-256");
+                try(InputStream input=getContentResolver().openInputStream(uri);FileOutputStream out=new FileOutputStream(tmp)){
+                    byte[] buf=new byte[32768];int n,total=0;
+                    while((n=input.read(buf))!=-1){
+                        if((total+=n)>100*1024*1024)throw new IOException();
+                        md.update(buf,0,n);out.write(buf,0,n);
+                    }
+                }
+                PackageManager pm=getPackageManager();
+                android.content.pm.PackageInfo from=pm.getPackageArchiveInfo(tmp.getAbsolutePath(),PackageManager.GET_SIGNATURES);
+                android.content.pm.PackageInfo here=pm.getPackageInfo(getPackageName(),PackageManager.GET_SIGNATURES);
+                if(from!=null&&getPackageName().equals(from.packageName)&&from.signatures!=null&&from.signatures.length==1
+                    &&java.util.Arrays.equals(here.signatures,from.signatures)&&from.versionName!=null&&from.versionName.matches("[0-9.]+-lab")){
+                    StringBuilder hash=new StringBuilder();for(byte b:md.digest())hash.append(String.format(java.util.Locale.ROOT,"%02x",b&255));
+                    verdict=from.versionName+"\n"+tr("Paket und Zertifikat stimmen überein.","Package and certificate match.","Paquet et certificat identiques.","Paquete y certificado coinciden.")+
+                        "\n"+(from.versionCode>here.versionCode?tr("Neuere Version","Newer version","Version plus récente","Versión más reciente"):
+                        tr("Gleiche oder ältere Version","Same or older version","Version identique ou antérieure","Versión igual o anterior"))+
+                        "\n\nSHA-256\n"+hash+"\n\n"+tr("Diese Prüfung installiert nichts und ist kein Virenscan.","No installation or malware scan is performed.","Aucune installation ni analyse antivirus.","Sin instalación ni análisis antivirus.");
+                }
+            }catch(Exception ignored){/* Reject unreadable or malformed packages. */}
+            finally{ if(tmp!=null)tmp.delete(); }
+            final String message=verdict;
+            runOnUiThread(()->{if(!isFinishing()&&!isDestroyed())new AlertDialog.Builder(this).setTitle("PoliticsFeed Lab · APK").setMessage(message).setPositiveButton(android.R.string.ok,null).show();});
+        },"pf-local-package-check").start();
+    }
+
     private void openExternal(Uri uri) {
         if (uri == null) return;
         final String scheme = uri.getScheme();
@@ -622,8 +728,12 @@ public final class MainActivity extends Activity {
     }
 
     @Override public void onBackPressed() {
-        if (webView != null && webView.canGoBack()) webView.goBack();
-        else super.onBackPressed();
+        if(webView==null){super.onBackPressed();return;}
+        webView.evaluateJavascript("Boolean(window.PoliticsUX?.closeTop())", result->{
+            if(!"true".equals(result)&&!isFinishing()&&!isDestroyed()){
+                if(webView.canGoBack())webView.goBack();else MainActivity.super.onBackPressed();
+            }
+        });
     }
 
     @Override protected void onDestroy() {

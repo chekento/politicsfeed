@@ -21,9 +21,9 @@ android {
         minSdk 26
         targetSdk 35
         versionCode 26
-        if (labBuild) versionCode 50
+        if (labBuild) versionCode 51
         versionName '0.1.26-alpha'
-        if (labBuild) versionName '0.1.50-lab'
+        if (labBuild) versionName '0.1.51-lab'
         manifestPlaceholders = [appLabel: labBuild ? 'PoliticsFeed Lab' : previewBuild ? 'PoliticsFeed Test' : 'PoliticsFeed Alpha']
     }
 
@@ -71,6 +71,11 @@ android {
             }
         }
         release {
+            debuggable false
+            if (labBuild) {
+                applicationIdSuffix '.lab'
+                signingConfig signingConfigs.retainedLab
+            }
             minifyEnabled false
         }
     }
