@@ -92,9 +92,19 @@ with ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Quiet,directory=str(r
                 expect(page.locator("html")).to_have_attribute("lang","fr")
                 page.locator(".language-panel select").select_option("auto")
                 expect(page.locator("html")).to_have_attribute("lang",lang[:2])
-                page.route("**/data/app-releases.json",lambda route: route.fulfill(json={"schema":1,"generated_at":datetime.now(timezone.utc).isoformat(),"releases":[{"tag_name":"v0.1.51-lab","draft":False,"prerelease":True,"published_at":"2026-12-17T00:00:00Z"}]}))
+                response_tag={"value":"v0.1.52-lab"}
+                def release_index(route):
+                    now=datetime.now(timezone.utc).isoformat()
+                    route.fulfill(json={"schema":1,"generated_at":now,"releases":[
+                        {"tag_name":response_tag["value"],"draft":False,"prerelease":True,"published_at":now}
+                    ]})
+                page.route("**/data/app-releases.json",release_index)
                 page.locator(".pf-release-desk>button").click()
-                expect(page.locator(".pf-release-desk [role=status] a")).to_have_text("v0.1.51-lab")
+                expect(page.locator(".pf-release-desk [role=status] a")).to_have_text("v0.1.52-lab")
+                response_tag["value"]="v0.1.51-lab"
+                page.locator(".pf-release-desk>button").click()
+                expect(page.locator(".pf-release-desk>[role=status]")).to_have_text(page.evaluate("deskText(18)"))
+                expect(page.locator(".pf-release-desk>[role=status] a")).to_have_count(0)
                 page.locator(".pf-local-check summary").click()
                 page.locator(".pf-local-check input").fill("https://github.com/chekento/politicsfeed/releases/tag/v0.1.52-lab")
                 page.locator(".pf-local-check button").click()

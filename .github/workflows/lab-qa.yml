@@ -1,7 +1,7 @@
-name: PoliticsFeed · Release Desk checks
+name: PoliticsFeed · Lab 0.1.51 browser validation
 on:
   push:
-    branches: ['release/lab-0.1.51']
+    branches: ['development/lab-0.1.51-browser-check']
     paths-ignore: ['data/**','docs/**','README.md']
   workflow_dispatch:
 permissions:
@@ -49,68 +49,3 @@ jobs:
           python tests/de_atlas_ui.py
         env:
           PF_SHOW_UI: ${{ contains(github.event.head_commit.message, '[screens]') }}
-  lab:
-    if: github.event.repository.private && github.ref == 'refs/heads/release/lab-0.1.51' && contains(github.event.head_commit.message, '[lab-build]')
-    permissions:
-      contents: write
-    runs-on: ubuntu-latest
-    timeout-minutes: 14
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          persist-credentials: false
-      - uses: actions/setup-java@v4
-        with:
-          distribution: temurin
-          java-version: '17'
-      - uses: gradle/actions/setup-gradle@v4
-        with:
-          gradle-version: '8.10.2'
-          cache-disabled: true
-      - name: Produce private test inputs and exercise Android unit tests
-        run: |
-          set -eu
-          sdk="$ANDROID_HOME/build-tools/35.0.0"
-          if ! test -f "$sdk/lib/apksigner.jar" || ! test -f "$ANDROID_HOME/platforms/android-35/android.jar"; then
-            "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --install "platforms;android-35" "build-tools;35.0.0"
-          fi
-          mkdir -p staging/data
-          python3 scripts/refresh.py
-          python3 tests/test_release_manifest.py
-          node -e "require('./snapshot-sync').validate(require('./data/news.json'))"
-          export POLITICSFEED_LAB_KEYSTORE="$RUNNER_TEMP/temporary.jks"
-          export POLITICSFEED_LAB_STORE_PASSWORD="$(openssl rand -hex 18)"
-          keytool -genkeypair -keystore "$POLITICSFEED_LAB_KEYSTORE" -alias politicsfeed-lab -storepass:env POLITICSFEED_LAB_STORE_PASSWORD -keyalg RSA -keysize 3072 -dname "CN=CI ephemeral - do not distribute" -validity 1
-          python3 scripts/package_android_assets.py
-          gradle :android:testReleaseUnitTest :android:assembleRelease --no-daemon -PpoliticsfeedLab=true
-          cp android/build/outputs/apk/release/*.apk staging/intermediate.apk
-          "$sdk/apksigner" verify --verbose staging/intermediate.apk
-          "$sdk/aapt" dump badging staging/intermediate.apk > /tmp/metadata
-          head -1 /tmp/metadata
-          ! grep -Eq 'application-debuggable|REQUEST_INSTALL_PACKAGES|INSTALL_PACKAGES' /tmp/metadata
-          python3 -c 'import json;print(json.load(open("data/news.json"))["summary"])' 
-          python3 - <<'PY'
-          from zipfile import ZipFile, ZIP_DEFLATED
-          from pathlib import Path
-          import base64, hashlib
-          # Only compiled application resources, no signing material or executable APK.
-          with ZipFile('staging/intermediate.apk') as apk, ZipFile('staging/native.zip','w',ZIP_DEFLATED) as out:
-              for f in apk.namelist():
-                  if f.startswith('assets/politicsfeed/') or f.endswith(('.RSA','.SF','MANIFEST.MF','.DSA')): continue
-                  out.writestr(f,apk.read(f))
-          raw=Path('staging/native.zip').read_bytes()
-          print('Lab shell',len(raw),hashlib.sha256(raw).hexdigest())
-          for i in range(0,len(raw),450000):
-              Path('staging/native-%02d.b64'%(i//450000)).write_bytes(base64.b64encode(raw[i:i+450000]))
-          PY
-          sha256sum data/news.json data/news-history.json data/source-health-history.json
-      - name: Save tested native resources and RSS edition to a unique private build branch
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f staging/native-*.b64 data/news.json data/news-history.json data/source-health-history.json
-          git commit -m "Lab native resources and RSS for $GITHUB_SHA"
-          gh auth setup-git
-          git push origin "HEAD:refs/heads/builds/lab-native-$GITHUB_RUN_ID"
