@@ -1,26 +1,28 @@
 # ![PoliticsFeed – Nachrichten, Parlamente und Wahlen weltweit](docs/repository/titel.webp)
 
-Mit PoliticsFeed kannst du politische Nachrichten bis zum ursprünglichen Herausgeber verfolgen, Wahlergebnisse vergleichen und nachsehen, welche Institution für ein Land zuständig ist. Die App läuft auf Android und im Browser.
+PoliticsFeed verbindet Nachrichten und Originalquellen mit Karten, Wahlstatistiken und Parlamentsdaten. Die App läuft auf Android und im Browser.
 
-**[Android-APK herunterladen · Alpha 0.1.25](https://github.com/chekento/politicsfeed/releases/download/v0.1.25-alpha/PoliticsFeed-0.1.25-alpha-debug.apk)** · [Prüfsummen und Release-Dateien](https://github.com/chekento/politicsfeed/releases/tag/v0.1.25-alpha) · [Entwicklungszweig öffnen](https://github.com/chekento/politicsfeed/tree/prep/live-data-motion-20261125)
+**[Lab 0.1.49 · Deutschlandatlas und Installation](docs/DE-ATLAS.md)** · [Änderungen](CHANGELOG.md) · [Frühere Alpha 0.1.25](https://github.com/chekento/politicsfeed/releases/tag/v0.1.25-alpha)
 
-Für den APK-Download brauchst du Zugriff auf dieses private Repository. Die zuletzt separat gebaute Testversion ist **Lab 0.1.48**. Nationale Nachrichtenquellen sind für 22 Länder aktiv. Ein verbundener Datenserver kann neue Quellen und Nachrichten liefern. Unter **Karte → Hyperlokal** lassen sich deutschlandweit Gemeindegrenzen auswählen und aktualisieren. Die Bilder zeigen den Stand vom 25. November 2026.
+Das private Lab-Update führt vom Dashboard direkt zur Gemeindesuche. Öffnen Sie **Deutschlandatlas**, geben Sie einen Namen, einen Gebietsschlüssel oder die PLZ des Verwaltungssitzes ein und wählen Sie ein Gebiet aus. Unter **Landeswahlen** können Sie zwei Bundesländer vergleichen und Sitze ausgewählter Parteien addieren.
 
 ## Ein Blick in die App
 
 <p>
-  <a href="docs/repository/dashboard.webp"><img src="docs/repository/dashboard.webp" alt="Dashboard mit Nachrichtenquellen, Regierungsregister, Weltkarte und aktuellen Titeln" width="212"></a>
-  <a href="docs/repository/europawahlen.webp"><img src="docs/repository/europawahlen.webp" alt="Europawahlen im Vergleich mit der Wahlbeteiligung Deutschlands und der EU seit 1979" width="195"></a>
-  <a href="docs/repository/kammern.webp"><img src="docs/repository/kammern.webp" alt="Kammerprofil für Deutschland mit Bundestag, Bundesrat, Mitgliederzahlen und Quellenlinks" width="195"></a>
+  <a href="docs/repository/lab-dashboard.png"><img src="docs/repository/lab-dashboard.png" alt="Start mit Weltkarte, Nachrichtenarchiv und Deutschlandatlas" width="247"></a>
+  <a href="docs/repository/lab-atlas.png"><img src="docs/repository/lab-atlas.png" alt="Bevölkerungsdichte der deutschen Kreise mit Detailanzeige für Nordfriesland" width="247"></a>
+  <a href="docs/repository/lab-vergleich.png"><img src="docs/repository/lab-vergleich.png" alt="Wahlbeteiligung bei den letzten Landeswahlen in Hamburg und Hessen" width="247"></a>
 </p>
 
-Vom **Dashboard** gelangst du in den Newsroom oder zur Karte. Im **Wahlzentrum** kannst du beispielsweise die deutsche Wahlbeteiligung mit dem EU-Wert desselben Jahres vergleichen. Ein nationaler Wahlbericht führt weiter zu den **Parlamentskammern** und zu den Regierungsquellen des gewählten Landes. Alle drei Ansichten lassen sich per Klick vergrößern.
+Diese Aufnahmen zeigen die Weboberfläche aus der Lab-APK im mobilen Chromium-Test mit 390 Pixeln Breite. Die aufgerufenen Android-Funktionen wurden im Browser simuliert.
+
+Die separate APK für Lab 0.1.49 hat den SHA-256-Prüfwert `9e97acb8233769b8bb3a6760b439f02a3ebf9458714106fc055e0cec2ce6f40d`. Diese Fassung ist für den privaten Testkanal bestimmt. Das Paket ist mit demselben Testzertifikat wie 0.1.48 signiert.
 
 ## Themen und Datenabdeckung
 
 | Bereich | Was du im Entwicklungsstand findest |
 | --- | --- |
-| Nachrichten | Suche nach Land, Quelle, Stichwort und frei wählbarem Veröffentlichungsdatum. Jeder Titel führt zum Herausgeber. Der jüngste Abruf vom 27. November lieferte 1.438 Titel aus 67 von 68 aktiven Feeds. Fünf weitere Titel sind als ältere Cache-Einträge gekennzeichnet. |
+| Nachrichten | Suche nach Land, Quelle, Stichwort und frei wählbarem Veröffentlichungsdatum. Jeder Titel führt zum Herausgeber. 131 Feeds sind aktiviert, davon 89 für Deutschland. Das mitgelieferte Archiv vom 27. November stammt aus der früheren Konfiguration mit 68 aktiven Feeds. Unter Android aktualisiert **Feeds abrufen** die Meldungen nach Bestätigung. |
 | Parlamente und Regierungen | Amtliche Institutionsquellen in 195 Projektländern, dazu 278 Kammern in 193 Ländern. Bei Mitgliederzahlen stehen Quelle und Datenstand. Die Bezeichnung der Behörde zeigt, ob ein Link etwa zum Kabinett, zum Präsidialamt oder zu einem Ministerium führt. |
 | Wahlen und Parteien | Zehn Europawahlen seit 1979, nationale Parlamentswahlberichte für 193 Länder und 1.672 quellenbelegte Einträge im Parteienkatalog aus 149 Ländern. Der Wahlkalender umfasst 25 belegte Termine in 13 Ländern. Historische Wahlbezeichnungen bleiben als solche erkennbar. |
 | Internationale Institutionen | 20 Profile in Nachrichten und Wahlzentrum, darunter EU-Parlament, UNO, NATO, G7, G20, G24 und G77. Wahlen, Sitzungen und Gipfel lassen sich getrennt auswählen. |

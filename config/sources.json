@@ -1147,6 +1147,902 @@
       "enabled": true,
       "preserve_titles": true,
       "source_checked_on": "2026-11-27"
+    },
+    {
+      "id": "bt-wissenschaftlichedienste",
+      "name": "Bundestag · Wissenschaftliche Dienste",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/wissenschaftlichedienste.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "bpb-133223",
+      "name": "Bundeszentrale für politische Bildung · Online-Angebote",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bpb.de/rss-feed/133223.rss",
+      "site": "bpb.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bpb.de/die-bpb/ueber-uns/service/rss/"
+    },
+    {
+      "id": "be-fin-presse",
+      "name": "Berliner Senatsverwaltung für Finanzen · Hausleitung",
+      "type": "official",
+      "region": "BE",
+      "country": "DE",
+      "url": "https://www.berlin.de/sen/finanzen/presse/index.php/rss",
+      "site": "berlin.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.berlin.de/sen/finanzen/presse/artikel.86786.php"
+    },
+    {
+      "id": "de-ext-dlf-0",
+      "name": "Deutschlandfunk · Nachrichten",
+      "type": "media",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.deutschlandfunk.de/nachrichten-100.rss",
+      "site": "deutschlandfunk.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.deutschlandfunk.de/rss-angebot-102.html",
+      "link_hosts": [
+        "deutschlandfunkkultur.de",
+        "deutschlandfunk.de"
+      ]
+    },
+    {
+      "id": "de-ext-bb-lt-2",
+      "name": "Landtag Brandenburg · Drucksachen",
+      "type": "official",
+      "region": "BB",
+      "country": "DE",
+      "url": "https://www.parlamentsdokumentation.brandenburg.de/cgi-bin/pardok-cache.pl?id=98",
+      "site": "parlamentsdokumentation.brandenburg.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.landtag.brandenburg.de/de/rss-infodienste/12411",
+      "link_hosts": [
+        "landtag.brandenburg.de",
+        "parlamentsdokumentation.brandenburg.de"
+      ]
+    },
+    {
+      "id": "breg-1151244",
+      "name": "Bundesregierung · Pressemitteilungen",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundesregierung.de/service/rss/breg-de/1151244/feed.xml",
+      "site": "bundesregierung.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundesregierung.de/breg-de/service/newsletter-und-abos/rss-newsfeed"
+    },
+    {
+      "id": "by-stmi-pressemitteilungen",
+      "name": "Bayerisches Innenministerium · Pressemitteilungen",
+      "type": "official",
+      "region": "BY",
+      "country": "DE",
+      "url": "https://www.stmi.bayern.de/news/rss/pressemitteilungen?type=9818",
+      "site": "stmi.bayern.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.stmi.bayern.de/service/rss-service/"
+    },
+    {
+      "id": "de-ext-bb-lt-1",
+      "name": "Landtag Brandenburg · Pressemitteilungen",
+      "type": "official",
+      "region": "BB",
+      "country": "DE",
+      "url": "https://www.landtag.brandenburg.de/cms/detail.php?template=ltbrb_rss_d",
+      "site": "landtag.brandenburg.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.landtag.brandenburg.de/de/rss-infodienste/12411",
+      "link_hosts": [
+        "landtag.brandenburg.de",
+        "parlamentsdokumentation.brandenburg.de"
+      ]
+    },
+    {
+      "id": "de-ext-dlf-8",
+      "name": "Deutschlandfunk Kultur · Politik",
+      "type": "media",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.deutschlandfunkkultur.de/politik-114.rss",
+      "site": "deutschlandfunkkultur.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.deutschlandfunk.de/rss-angebot-102.html",
+      "link_hosts": [
+        "deutschlandfunkkultur.de",
+        "deutschlandfunk.de"
+      ]
+    },
+    {
+      "id": "de-destatis",
+      "name": "Statistisches Bundesamt · Pressemitteilungen",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.destatis.de/SiteGlobals/Functions/RSSFeed/DE/RSSNewsfeed/Aktuell.xml",
+      "site": "destatis.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.destatis.de/DE/Service/RSS/_inhalt.html"
+    },
+    {
+      "id": "de-ext-np",
+      "name": "netzpolitik.org · Digitalpolitik",
+      "type": "media",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://netzpolitik.org/feed",
+      "site": "netzpolitik.org",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://netzpolitik.org/ticker/"
+    },
+    {
+      "id": "de-ext-he-ds",
+      "name": "Hessen · Datenschutz und Informationsfreiheit",
+      "type": "official",
+      "region": "HE",
+      "country": "DE",
+      "url": "https://datenschutz.hessen.de/presse-feed/all",
+      "site": "datenschutz.hessen.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://datenschutz.hessen.de/presse-0"
+    },
+    {
+      "id": "bt-drucksachen",
+      "name": "Bundestag · Drucksachen",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/drucksachen.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "bpb-230153",
+      "name": "Bundeszentrale für politische Bildung · Hintergrund aktuell",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bpb.de/rss-feed/230153.rss",
+      "site": "bpb.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bpb.de/die-bpb/ueber-uns/service/rss/"
+    },
+    {
+      "id": "be-fin-haushalt",
+      "name": "Berliner Senatsverwaltung für Finanzen · Haushalt",
+      "type": "official",
+      "region": "BE",
+      "country": "DE",
+      "url": "https://www.berlin.de/sen/finanzen/haushalt/index.php/rss",
+      "site": "berlin.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.berlin.de/sen/finanzen/presse/artikel.86786.php"
+    },
+    {
+      "id": "de-ext-dlf-1",
+      "name": "Deutschlandfunk · Politik",
+      "type": "media",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.deutschlandfunk.de/politikportal-100.rss",
+      "site": "deutschlandfunk.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.deutschlandfunk.de/rss-angebot-102.html",
+      "link_hosts": [
+        "deutschlandfunkkultur.de",
+        "deutschlandfunk.de"
+      ]
+    },
+    {
+      "id": "de-ext-bb-lt-7",
+      "name": "Landtag Brandenburg · Gesetzentwürfe",
+      "type": "official",
+      "region": "BB",
+      "country": "DE",
+      "url": "https://www.parlamentsdokumentation.brandenburg.de/cgi-bin/pardok-cache.pl?id=101",
+      "site": "parlamentsdokumentation.brandenburg.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.landtag.brandenburg.de/de/rss-infodienste/12411",
+      "link_hosts": [
+        "landtag.brandenburg.de",
+        "parlamentsdokumentation.brandenburg.de"
+      ]
+    },
+    {
+      "id": "breg-1151246",
+      "name": "Bundesregierung · Artikel",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundesregierung.de/service/rss/breg-de/1151246/feed.xml",
+      "site": "bundesregierung.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundesregierung.de/breg-de/service/newsletter-und-abos/rss-newsfeed"
+    },
+    {
+      "id": "by-stmi-aktuelle-meldungen",
+      "name": "Bayerisches Innenministerium · Aktuelle Meldungen",
+      "type": "official",
+      "region": "BY",
+      "country": "DE",
+      "url": "https://www.stmi.bayern.de/news/rss/aktuelle-meldungen?type=9818",
+      "site": "stmi.bayern.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.stmi.bayern.de/service/rss-service/"
+    },
+    {
+      "id": "de-ext-bb-lt-4",
+      "name": "Landtag Brandenburg · Termine",
+      "type": "official",
+      "region": "BB",
+      "country": "DE",
+      "url": "https://www.landtag.brandenburg.de/cms/detail.php?template=ltbrb_rss_termine_d",
+      "site": "landtag.brandenburg.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.landtag.brandenburg.de/de/rss-infodienste/12411",
+      "link_hosts": [
+        "landtag.brandenburg.de",
+        "parlamentsdokumentation.brandenburg.de"
+      ]
+    },
+    {
+      "id": "de-ext-dlf-13",
+      "name": "Deutschlandfunk Kultur · Umwelt",
+      "type": "media",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.deutschlandfunkkultur.de/umwelt-104.rss",
+      "site": "deutschlandfunkkultur.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.deutschlandfunk.de/rss-angebot-102.html",
+      "link_hosts": [
+        "deutschlandfunkkultur.de",
+        "deutschlandfunk.de"
+      ]
+    },
+    {
+      "id": "bt-plenarprotokolle",
+      "name": "Bundestag · Plenarprotokolle",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/plenarprotokolle.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "bpb-230868",
+      "name": "Bundeszentrale für politische Bildung · Aus Politik und Zeitgeschichte",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bpb.de/rss-feed/230868.rss",
+      "site": "bpb.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bpb.de/die-bpb/ueber-uns/service/rss/"
+    },
+    {
+      "id": "be-fin-steuern",
+      "name": "Berliner Senatsverwaltung für Finanzen · Steuern",
+      "type": "official",
+      "region": "BE",
+      "country": "DE",
+      "url": "https://www.berlin.de/sen/finanzen/steuern/index.php/rss",
+      "site": "berlin.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.berlin.de/sen/finanzen/presse/artikel.86786.php"
+    },
+    {
+      "id": "de-ext-dlf-2",
+      "name": "Deutschlandfunk · Wirtschaft",
+      "type": "media",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.deutschlandfunk.de/wirtschaft-106.rss",
+      "site": "deutschlandfunk.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.deutschlandfunk.de/rss-angebot-102.html",
+      "link_hosts": [
+        "deutschlandfunkkultur.de",
+        "deutschlandfunk.de"
+      ]
+    },
+    {
+      "id": "de-ext-bb-lt-9",
+      "name": "Landtag Brandenburg · Anfragen",
+      "type": "official",
+      "region": "BB",
+      "country": "DE",
+      "url": "https://www.parlamentsdokumentation.brandenburg.de/cgi-bin/pardok-cache.pl?id=103",
+      "site": "parlamentsdokumentation.brandenburg.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.landtag.brandenburg.de/de/rss-infodienste/12411",
+      "link_hosts": [
+        "landtag.brandenburg.de",
+        "parlamentsdokumentation.brandenburg.de"
+      ]
+    },
+    {
+      "id": "breg-2318648",
+      "name": "Bundesregierung · Bulletin",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundesregierung.de/service/rss/breg-de/2318648/feed.xml",
+      "site": "bundesregierung.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundesregierung.de/breg-de/service/newsletter-und-abos/rss-newsfeed"
+    },
+    {
+      "id": "by-stmi-kommunale-vergaben",
+      "name": "Bayerisches Innenministerium · Kommunale Vergaben",
+      "type": "official",
+      "region": "BY",
+      "country": "DE",
+      "url": "https://www.stmi.bayern.de/kommunale-vergaben?type=9818",
+      "site": "stmi.bayern.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.stmi.bayern.de/service/rss-service/"
+    },
+    {
+      "id": "de-ext-bb-lt-8",
+      "name": "Landtag Brandenburg · Beschlossene Gesetze",
+      "type": "official",
+      "region": "BB",
+      "country": "DE",
+      "url": "https://www.landtag.brandenburg.de/cms/detail.php?template=ltbrb_rss_beschlossene_gesetze_d",
+      "site": "landtag.brandenburg.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.landtag.brandenburg.de/de/rss-infodienste/12411",
+      "link_hosts": [
+        "landtag.brandenburg.de",
+        "parlamentsdokumentation.brandenburg.de"
+      ]
+    },
+    {
+      "id": "bt-tagesordnungen",
+      "name": "Bundestag · Tagesordnungen der Ausschüsse",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/tagesordnungen.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "bpb-325589",
+      "name": "Bundeszentrale für politische Bildung · Migrationspolitik",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bpb.de/rss-feed/325589.rss",
+      "site": "bpb.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bpb.de/die-bpb/ueber-uns/service/rss/"
+    },
+    {
+      "id": "be-fin-vermoegen",
+      "name": "Berliner Senatsverwaltung für Finanzen · Vermögen",
+      "type": "official",
+      "region": "BE",
+      "country": "DE",
+      "url": "https://www.berlin.de/sen/finanzen/vermoegen/index.php/rss",
+      "site": "berlin.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.berlin.de/sen/finanzen/presse/artikel.86786.php"
+    },
+    {
+      "id": "de-ext-dlf-5",
+      "name": "Deutschlandfunk · Europa",
+      "type": "media",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.deutschlandfunk.de/europa-112.rss",
+      "site": "deutschlandfunk.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.deutschlandfunk.de/rss-angebot-102.html",
+      "link_hosts": [
+        "deutschlandfunkkultur.de",
+        "deutschlandfunk.de"
+      ]
+    },
+    {
+      "id": "de-ext-bb-lt-10",
+      "name": "Landtag Brandenburg · Antworten der Landesregierung",
+      "type": "official",
+      "region": "BB",
+      "country": "DE",
+      "url": "https://www.parlamentsdokumentation.brandenburg.de/cgi-bin/pardok-cache.pl?id=104",
+      "site": "parlamentsdokumentation.brandenburg.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.landtag.brandenburg.de/de/rss-infodienste/12411",
+      "link_hosts": [
+        "landtag.brandenburg.de",
+        "parlamentsdokumentation.brandenburg.de"
+      ]
+    },
+    {
+      "id": "bt-arbeitsoziales",
+      "name": "Bundestag · Arbeit und Soziales",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/arbeitsoziales.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "bpb-511378",
+      "name": "Bundeszentrale für politische Bildung · Netzwerk Bürgerhaushalt",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bpb.de/rss-feed/511378.rss",
+      "site": "bpb.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bpb.de/die-bpb/ueber-uns/service/rss/"
+    },
+    {
+      "id": "be-fin-personal",
+      "name": "Berliner Senatsverwaltung für Finanzen · Personal",
+      "type": "official",
+      "region": "BE",
+      "country": "DE",
+      "url": "https://www.berlin.de/sen/finanzen/personal/index.php/rss",
+      "site": "berlin.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.berlin.de/sen/finanzen/presse/artikel.86786.php"
+    },
+    {
+      "id": "de-ext-dlf-6",
+      "name": "Deutschlandfunk · Gesellschaft",
+      "type": "media",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.deutschlandfunk.de/gesellschaft-106.rss",
+      "site": "deutschlandfunk.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.deutschlandfunk.de/rss-angebot-102.html",
+      "link_hosts": [
+        "deutschlandfunkkultur.de",
+        "deutschlandfunk.de"
+      ]
+    },
+    {
+      "id": "bt-auswaertiges",
+      "name": "Bundestag · Auswärtiges",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/auswaertiges.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "bpb-518453",
+      "name": "Bundeszentrale für politische Bildung · Bildung",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bpb.de/rss-feed/518453.rss",
+      "site": "bpb.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bpb.de/die-bpb/ueber-uns/service/rss/"
+    },
+    {
+      "id": "bt-familie",
+      "name": "Bundestag · Bildung, Familie, Senioren, Frauen und Jugend",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/familie.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "bpb-203612",
+      "name": "Bundeszentrale für politische Bildung · Pressemitteilungen",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bpb.de/rss-feed/203612.rss",
+      "site": "bpb.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bpb.de/die-bpb/ueber-uns/service/rss/"
+    },
+    {
+      "id": "bt-digitales",
+      "name": "Bundestag · Digitales und Staatsmodernisierung",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/digitales.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "bt-eu",
+      "name": "Bundestag · Europäische Union",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/eu.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "bt-finanzen",
+      "name": "Bundestag · Finanzen",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/finanzen.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "bt-bildung",
+      "name": "Bundestag · Forschung, Technologie und Raumfahrt",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/bildung.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "bt-gesundheit",
+      "name": "Bundestag · Gesundheit",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/gesundheit.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "bt-haushalt",
+      "name": "Bundestag · Haushalt",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/haushalt.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "bt-inneres",
+      "name": "Bundestag · Inneres",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/inneres.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "bt-kultur",
+      "name": "Bundestag · Kultur und Medien",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/kultur.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "bt-landwirtschafternaehrung",
+      "name": "Bundestag · Landwirtschaft, Ernährung und Heimat",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/landwirtschafternaehrung.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "bt-menschenrechte",
+      "name": "Bundestag · Menschenrechte und humanitäre Hilfe",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/menschenrechte.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "bt-petitionen",
+      "name": "Bundestag · Petitionen",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/petitionen.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "bt-recht",
+      "name": "Bundestag · Recht und Verbraucherschutz",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/recht.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "bt-sport",
+      "name": "Bundestag · Sport und Ehrenamt",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/sport.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "bt-tourismus",
+      "name": "Bundestag · Tourismus",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/tourismus.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "bt-umwelt",
+      "name": "Bundestag · Umwelt, Klima und Naturschutz",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/umwelt.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "bt-verkehr",
+      "name": "Bundestag · Verkehr",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/verkehr.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "bt-verteidigung",
+      "name": "Bundestag · Verteidigung",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/verteidigung.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "bt-wahlpruefung",
+      "name": "Bundestag · Wahlprüfung und Geschäftsordnung",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/wahlpruefung.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "bt-wirtschaft",
+      "name": "Bundestag · Wirtschaft und Energie",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/wirtschaft.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "bt-entwicklung",
+      "name": "Bundestag · Entwicklungszusammenarbeit",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/entwicklung.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "bt-bauwohnenstadtentwicklungkommunen",
+      "name": "Bundestag · Wohnen, Bauwesen und Kommunen",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/bauwohnenstadtentwicklungkommunen.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
     }
   ]
 }

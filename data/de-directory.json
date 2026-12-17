@@ -1,0 +1,1498 @@
+{
+  "schema": 1,
+  "oparl": "https://github.com/OParl/resources/blob/65feed2d8f46f058ca6fc06a381dbb41537c512f/endpoints.yml",
+  "portals": [
+    {
+      "kind": "Landesparlament",
+      "name": "Landtag · Schleswig-Holstein",
+      "url": "https://www.landtag.ltsh.de",
+      "region": "SH"
+    },
+    {
+      "kind": "Landesportal",
+      "name": "Landesportal · Schleswig-Holstein",
+      "url": "https://www.schleswig-holstein.de",
+      "region": "SH"
+    },
+    {
+      "kind": "Wahlen",
+      "name": "Wahlen · Schleswig-Holstein",
+      "url": "https://wahlen.sh",
+      "region": "SH"
+    },
+    {
+      "kind": "Statistik",
+      "name": "Statistik · Schleswig-Holstein",
+      "url": "https://www.statistik-nord.de",
+      "region": "SH"
+    },
+    {
+      "kind": "Landesparlament",
+      "name": "Bürgerschaft · Hamburg",
+      "url": "https://www.hamburgische-buergerschaft.de",
+      "region": "HH"
+    },
+    {
+      "kind": "Landesportal",
+      "name": "Landesportal · Hamburg",
+      "url": "https://www.hamburg.de",
+      "region": "HH"
+    },
+    {
+      "kind": "Wahlen",
+      "name": "Wahlen · Hamburg",
+      "url": "https://www.hamburg.de/wahlen",
+      "region": "HH"
+    },
+    {
+      "kind": "Statistik",
+      "name": "Statistik · Hamburg",
+      "url": "https://www.statistik-nord.de",
+      "region": "HH"
+    },
+    {
+      "kind": "Landesparlament",
+      "name": "Landtag · Niedersachsen",
+      "url": "https://www.landtag-niedersachsen.de",
+      "region": "NI"
+    },
+    {
+      "kind": "Landesportal",
+      "name": "Landesportal · Niedersachsen",
+      "url": "https://www.niedersachsen.de",
+      "region": "NI"
+    },
+    {
+      "kind": "Wahlen",
+      "name": "Wahlen · Niedersachsen",
+      "url": "https://www.landeswahlleiter.niedersachsen.de",
+      "region": "NI"
+    },
+    {
+      "kind": "Statistik",
+      "name": "Statistik · Niedersachsen",
+      "url": "https://www.statistik.niedersachsen.de",
+      "region": "NI"
+    },
+    {
+      "kind": "Landesparlament",
+      "name": "Bürgerschaft · Bremen",
+      "url": "https://www.bremische-buergerschaft.de",
+      "region": "HB"
+    },
+    {
+      "kind": "Landesportal",
+      "name": "Landesportal · Bremen",
+      "url": "https://www.bremen.de",
+      "region": "HB"
+    },
+    {
+      "kind": "Wahlen",
+      "name": "Wahlen · Bremen",
+      "url": "https://www.landeswahlleiter.bremen.de",
+      "region": "HB"
+    },
+    {
+      "kind": "Statistik",
+      "name": "Statistik · Bremen",
+      "url": "https://www.statistik.bremen.de",
+      "region": "HB"
+    },
+    {
+      "kind": "Landesparlament",
+      "name": "Landtag · Nordrhein-Westfalen",
+      "url": "https://www.landtag.nrw.de",
+      "region": "NW"
+    },
+    {
+      "kind": "Landesportal",
+      "name": "Landesportal · Nordrhein-Westfalen",
+      "url": "https://www.land.nrw",
+      "region": "NW"
+    },
+    {
+      "kind": "Wahlen",
+      "name": "Wahlen · Nordrhein-Westfalen",
+      "url": "https://www.wahlen.nrw",
+      "region": "NW"
+    },
+    {
+      "kind": "Statistik",
+      "name": "Statistik · Nordrhein-Westfalen",
+      "url": "https://statistik.nrw",
+      "region": "NW"
+    },
+    {
+      "kind": "Landesparlament",
+      "name": "Landtag · Hessen",
+      "url": "https://www.hessischer-landtag.de",
+      "region": "HE"
+    },
+    {
+      "kind": "Landesportal",
+      "name": "Landesportal · Hessen",
+      "url": "https://www.hessen.de",
+      "region": "HE"
+    },
+    {
+      "kind": "Wahlen",
+      "name": "Wahlen · Hessen",
+      "url": "https://wahlen.hessen.de",
+      "region": "HE"
+    },
+    {
+      "kind": "Statistik",
+      "name": "Statistik · Hessen",
+      "url": "https://statistik.hessen.de",
+      "region": "HE"
+    },
+    {
+      "kind": "Landesparlament",
+      "name": "Landtag · Rheinland-Pfalz",
+      "url": "https://www.landtag.rlp.de",
+      "region": "RP"
+    },
+    {
+      "kind": "Landesportal",
+      "name": "Landesportal · Rheinland-Pfalz",
+      "url": "https://www.rlp.de",
+      "region": "RP"
+    },
+    {
+      "kind": "Wahlen",
+      "name": "Wahlen · Rheinland-Pfalz",
+      "url": "https://www.wahlen.rlp.de",
+      "region": "RP"
+    },
+    {
+      "kind": "Statistik",
+      "name": "Statistik · Rheinland-Pfalz",
+      "url": "https://www.statistik.rlp.de",
+      "region": "RP"
+    },
+    {
+      "kind": "Landesparlament",
+      "name": "Landtag · Baden-Württemberg",
+      "url": "https://www.landtag-bw.de",
+      "region": "BW"
+    },
+    {
+      "kind": "Landesportal",
+      "name": "Landesportal · Baden-Württemberg",
+      "url": "https://www.baden-wuerttemberg.de",
+      "region": "BW"
+    },
+    {
+      "kind": "Wahlen",
+      "name": "Wahlen · Baden-Württemberg",
+      "url": "https://im.baden-wuerttemberg.de/de/land-kommunen/lebendige-demokratie/wahlen",
+      "region": "BW"
+    },
+    {
+      "kind": "Statistik",
+      "name": "Statistik · Baden-Württemberg",
+      "url": "https://www.statistik-bw.de",
+      "region": "BW"
+    },
+    {
+      "kind": "Landesparlament",
+      "name": "Landtag · Bayern",
+      "url": "https://www.bayern.landtag.de",
+      "region": "BY"
+    },
+    {
+      "kind": "Landesportal",
+      "name": "Landesportal · Bayern",
+      "url": "https://www.bayern.de",
+      "region": "BY"
+    },
+    {
+      "kind": "Wahlen",
+      "name": "Wahlen · Bayern",
+      "url": "https://www.statistik.bayern.de/wahlen/",
+      "region": "BY"
+    },
+    {
+      "kind": "Statistik",
+      "name": "Statistik · Bayern",
+      "url": "https://www.statistik.bayern.de",
+      "region": "BY"
+    },
+    {
+      "kind": "Landesparlament",
+      "name": "Landtag · Saarland",
+      "url": "https://www.landtag-saar.de",
+      "region": "SL"
+    },
+    {
+      "kind": "Landesportal",
+      "name": "Landesportal · Saarland",
+      "url": "https://www.saarland.de",
+      "region": "SL"
+    },
+    {
+      "kind": "Wahlen",
+      "name": "Wahlen · Saarland",
+      "url": "https://www.saarland.de/landeswahlleiterin/home/home_node.html",
+      "region": "SL"
+    },
+    {
+      "kind": "Statistik",
+      "name": "Statistik · Saarland",
+      "url": "https://www.saarland.de/stat/DE/home/home_node.html",
+      "region": "SL"
+    },
+    {
+      "kind": "Landesparlament",
+      "name": "Abgeordnetenhaus · Berlin",
+      "url": "https://www.parlament-berlin.de",
+      "region": "BE"
+    },
+    {
+      "kind": "Landesportal",
+      "name": "Landesportal · Berlin",
+      "url": "https://www.berlin.de",
+      "region": "BE"
+    },
+    {
+      "kind": "Wahlen",
+      "name": "Wahlen · Berlin",
+      "url": "https://www.berlin.de/wahlen",
+      "region": "BE"
+    },
+    {
+      "kind": "Statistik",
+      "name": "Statistik · Berlin",
+      "url": "https://www.statistik-berlin-brandenburg.de",
+      "region": "BE"
+    },
+    {
+      "kind": "Landesparlament",
+      "name": "Landtag · Brandenburg",
+      "url": "https://www.landtag.brandenburg.de",
+      "region": "BB"
+    },
+    {
+      "kind": "Landesportal",
+      "name": "Landesportal · Brandenburg",
+      "url": "https://www.brandenburg.de",
+      "region": "BB"
+    },
+    {
+      "kind": "Wahlen",
+      "name": "Wahlen · Brandenburg",
+      "url": "https://wahlen.brandenburg.de",
+      "region": "BB"
+    },
+    {
+      "kind": "Statistik",
+      "name": "Statistik · Brandenburg",
+      "url": "https://www.statistik-berlin-brandenburg.de",
+      "region": "BB"
+    },
+    {
+      "kind": "Landesparlament",
+      "name": "Landtag · Mecklenburg-Vorpommern",
+      "url": "https://www.landtag-mv.de",
+      "region": "MV"
+    },
+    {
+      "kind": "Landesportal",
+      "name": "Landesportal · Mecklenburg-Vorpommern",
+      "url": "https://www.regierung-mv.de",
+      "region": "MV"
+    },
+    {
+      "kind": "Wahlen",
+      "name": "Wahlen · Mecklenburg-Vorpommern",
+      "url": "https://www.laiv-mv.de/Wahlen",
+      "region": "MV"
+    },
+    {
+      "kind": "Statistik",
+      "name": "Statistik · Mecklenburg-Vorpommern",
+      "url": "https://www.statistik-mv.de",
+      "region": "MV"
+    },
+    {
+      "kind": "Landesparlament",
+      "name": "Landtag · Sachsen",
+      "url": "https://www.landtag.sachsen.de",
+      "region": "SN"
+    },
+    {
+      "kind": "Landesportal",
+      "name": "Landesportal · Sachsen",
+      "url": "https://www.sachsen.de",
+      "region": "SN"
+    },
+    {
+      "kind": "Wahlen",
+      "name": "Wahlen · Sachsen",
+      "url": "https://wahlen.sachsen.de",
+      "region": "SN"
+    },
+    {
+      "kind": "Statistik",
+      "name": "Statistik · Sachsen",
+      "url": "https://www.statistik.sachsen.de",
+      "region": "SN"
+    },
+    {
+      "kind": "Landesparlament",
+      "name": "Landtag · Sachsen-Anhalt",
+      "url": "https://www.landtag.sachsen-anhalt.de",
+      "region": "ST"
+    },
+    {
+      "kind": "Landesportal",
+      "name": "Landesportal · Sachsen-Anhalt",
+      "url": "https://www.sachsen-anhalt.de",
+      "region": "ST"
+    },
+    {
+      "kind": "Wahlen",
+      "name": "Wahlen · Sachsen-Anhalt",
+      "url": "https://www.wahlen.sachsen-anhalt.de",
+      "region": "ST"
+    },
+    {
+      "kind": "Statistik",
+      "name": "Statistik · Sachsen-Anhalt",
+      "url": "https://www.statistik.sachsen-anhalt.de",
+      "region": "ST"
+    },
+    {
+      "kind": "Landesparlament",
+      "name": "Landtag · Thüringen",
+      "url": "https://www.thueringer-landtag.de",
+      "region": "TH"
+    },
+    {
+      "kind": "Landesportal",
+      "name": "Landesportal · Thüringen",
+      "url": "https://www.thueringen.de",
+      "region": "TH"
+    },
+    {
+      "kind": "Wahlen",
+      "name": "Wahlen · Thüringen",
+      "url": "https://www.wahlen.thueringen.de",
+      "region": "TH"
+    },
+    {
+      "kind": "Statistik",
+      "name": "Statistik · Thüringen",
+      "url": "https://www.statistik.thueringen.de",
+      "region": "TH"
+    },
+    {
+      "kind": "Parlament",
+      "name": "Deutscher Bundestag",
+      "url": "https://www.bundestag.de",
+      "region": "DE"
+    },
+    {
+      "kind": "Parlament",
+      "name": "Bundesrat",
+      "url": "https://www.bundesrat.de",
+      "region": "DE"
+    },
+    {
+      "kind": "Parlament",
+      "name": "DIP · Dokumente und Vorgänge",
+      "url": "https://dip.bundestag.de",
+      "region": "DE"
+    },
+    {
+      "kind": "Parlament",
+      "name": "Lobbyregister",
+      "url": "https://www.lobbyregister.bundestag.de",
+      "region": "DE"
+    },
+    {
+      "kind": "Parlament",
+      "name": "Petitionen",
+      "url": "https://epetitionen.bundestag.de",
+      "region": "DE"
+    },
+    {
+      "kind": "Parlament",
+      "name": "Europäisches Parlament",
+      "url": "https://www.europarl.europa.eu/portal/de",
+      "region": "DE"
+    },
+    {
+      "kind": "Bund",
+      "name": "Bundespräsident",
+      "url": "https://www.bundespraesident.de",
+      "region": "DE"
+    },
+    {
+      "kind": "Bund",
+      "name": "Bundesregierung",
+      "url": "https://www.bundesregierung.de",
+      "region": "DE"
+    },
+    {
+      "kind": "Bund",
+      "name": "Bundesministerien",
+      "url": "https://www.bundesregierung.de/breg-de/bundesregierung/bundesministerien",
+      "region": "DE"
+    },
+    {
+      "kind": "Wahlen",
+      "name": "Die Bundeswahlleiterin",
+      "url": "https://www.bundeswahlleiterin.de",
+      "region": "DE"
+    },
+    {
+      "kind": "Wahlen",
+      "name": "Wahltermine in Deutschland",
+      "url": "https://www.bundestag.de/parlament/wahlen/wahltermine/",
+      "region": "DE"
+    },
+    {
+      "kind": "Wahlen",
+      "name": "Bundestagswahl 2025 · offene Daten",
+      "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2025/ergebnisse/opendata.html",
+      "region": "DE"
+    },
+    {
+      "kind": "Recht",
+      "name": "Bundesverfassungsgericht",
+      "url": "https://www.bundesverfassungsgericht.de",
+      "region": "DE"
+    },
+    {
+      "kind": "Recht",
+      "name": "Bundesgerichtshof",
+      "url": "https://www.bundesgerichtshof.de",
+      "region": "DE"
+    },
+    {
+      "kind": "Recht",
+      "name": "Gesetze im Internet",
+      "url": "https://www.gesetze-im-internet.de",
+      "region": "DE"
+    },
+    {
+      "kind": "Recht",
+      "name": "Bundesgesetzblatt",
+      "url": "https://www.recht.bund.de",
+      "region": "DE"
+    },
+    {
+      "kind": "Recht",
+      "name": "EU-Recht · EUR-Lex",
+      "url": "https://eur-lex.europa.eu/homepage.html?locale=de",
+      "region": "DE"
+    },
+    {
+      "kind": "Statistik",
+      "name": "Statistisches Bundesamt",
+      "url": "https://www.destatis.de",
+      "region": "DE"
+    },
+    {
+      "kind": "Statistik",
+      "name": "GENESIS-Online",
+      "url": "https://www-genesis.destatis.de",
+      "region": "DE"
+    },
+    {
+      "kind": "Statistik",
+      "name": "Regionaldatenbank Deutschland",
+      "url": "https://www.regionalstatistik.de",
+      "region": "DE"
+    },
+    {
+      "kind": "Statistik",
+      "name": "Gemeindeverzeichnis",
+      "url": "https://www.statistikportal.de/de/gemeindeverzeichnis",
+      "region": "DE"
+    },
+    {
+      "kind": "Daten",
+      "name": "GovData · offene Verwaltungsdaten",
+      "url": "https://www.govdata.de",
+      "region": "DE"
+    },
+    {
+      "kind": "Daten",
+      "name": "Regionalatlas",
+      "url": "https://regionalatlas.statistikportal.de",
+      "region": "DE"
+    },
+    {
+      "kind": "Daten",
+      "name": "Zensus 2022",
+      "url": "https://www.zensus2022.de",
+      "region": "DE"
+    },
+    {
+      "kind": "Bildung",
+      "name": "Bundeszentrale für politische Bildung",
+      "url": "https://www.bpb.de",
+      "region": "DE"
+    },
+    {
+      "kind": "Journalismus",
+      "name": "Deutschlandfunk",
+      "url": "https://www.deutschlandfunk.de",
+      "region": "DE"
+    },
+    {
+      "kind": "Journalismus",
+      "name": "Tagesschau",
+      "url": "https://www.tagesschau.de",
+      "region": "DE"
+    },
+    {
+      "kind": "Journalismus",
+      "name": "ZDFheute",
+      "url": "https://www.zdfheute.de",
+      "region": "DE"
+    },
+    {
+      "kind": "Journalismus",
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de",
+      "region": "DE"
+    },
+    {
+      "kind": "Journalismus",
+      "name": "CORRECTIV",
+      "url": "https://correctiv.org",
+      "region": "DE"
+    },
+    {
+      "kind": "Journalismus",
+      "name": "netzpolitik.org",
+      "url": "https://netzpolitik.org",
+      "region": "DE"
+    },
+    {
+      "kind": "Journalismus",
+      "name": "Demokratie · Abgeordnetenwatch",
+      "url": "https://www.abgeordnetenwatch.de",
+      "region": "DE"
+    },
+    {
+      "kind": "Parlament",
+      "name": "Schleswig-Holstein · ParlaFeed",
+      "url": "https://www.landtag.ltsh.de/aktuelles/parlafeed/",
+      "region": "SH"
+    },
+    {
+      "kind": "OParl",
+      "name": "Stadt Köln",
+      "url": "https://buergerinfo.stadt-koeln.de/oparl/system",
+      "region": "NW",
+      "ags": "05315000"
+    },
+    {
+      "kind": "OParl",
+      "name": "Stadt Bonn",
+      "url": "https://www.bonn.sitzung-online.de/public/oparl/system",
+      "region": "NW",
+      "ags": "05314000"
+    },
+    {
+      "kind": "OParl",
+      "name": "Stadt Aachen",
+      "url": "https://ratsinfo.aachen.de/bi/oparl/1.0/system.asp",
+      "region": "NW",
+      "ags": "05334002"
+    },
+    {
+      "kind": "OParl",
+      "name": "Eschwege",
+      "url": "https://rim.ekom21.de/eschwege/webservice/oparl/v1.1/system",
+      "region": "HE",
+      "ags": "06636003"
+    },
+    {
+      "kind": "OParl",
+      "name": "Landeshauptstadt Dusseldorf",
+      "url": "https://ris-oparl.itk-rheinland.de/Oparl/system",
+      "region": "NW",
+      "ags": "05111000"
+    },
+    {
+      "kind": "OParl",
+      "name": "Stadt Dresden",
+      "url": "https://oparl.dresden.de/system",
+      "region": "SN",
+      "ags": "14612000"
+    },
+    {
+      "kind": "OParl",
+      "name": "Stadt Leipzig",
+      "url": "https://ratsinformation.leipzig.de/allris_leipzig_public/oparl/system",
+      "region": "SN",
+      "ags": "14713000"
+    },
+    {
+      "kind": "OParl",
+      "name": "Stadt Wuppertal",
+      "url": "https://oparl.wuppertal.de/oparl/system",
+      "region": "NW",
+      "ags": "05124000"
+    },
+    {
+      "kind": "OParl",
+      "name": "Stadt Münster",
+      "url": "https://oparl.stadt-muenster.de/system",
+      "region": "NW",
+      "ags": "05515000"
+    },
+    {
+      "kind": "OParl",
+      "name": "Stadt Braunschweig",
+      "url": "https://ratsinfo.braunschweig.de/bi/oparl/1.0/system.asp",
+      "region": "NI",
+      "ags": "03101000"
+    },
+    {
+      "kind": "OParl",
+      "name": "Stadt Krefeld",
+      "url": "https://ris.krefeld.de/webservice/oparl/v1.1/system",
+      "region": "NW",
+      "ags": "05114000"
+    },
+    {
+      "kind": "OParl",
+      "name": "Stadt Freiburg",
+      "url": "https://ris.freiburg.de/oparl",
+      "region": "BW",
+      "ags": "08311000"
+    },
+    {
+      "kind": "OParl",
+      "name": "Stadt Hagen",
+      "url": "https://www.hagen.de/buergerinfo/oparl/1.0/system.asp",
+      "region": "NW",
+      "ags": "05914000"
+    },
+    {
+      "kind": "OParl",
+      "name": "Landkreis Ludwigslust-Parchim",
+      "url": "https://www.lwl-pch.sitzung-online.de/bi/oparl/1.0/system.asp",
+      "region": "MV",
+      "ags": "13076"
+    },
+    {
+      "kind": "OParl",
+      "name": "Klingenstadt Solingen",
+      "url": "https://sdnetrim.kdvz-frechen.de/rim4957/webservice/oparl/v1.1/system",
+      "region": "NW",
+      "ags": "05122000"
+    },
+    {
+      "kind": "OParl",
+      "name": "Stadt Ulm",
+      "url": "https://buergerinfo.ulm.de/oparl/system",
+      "region": "BW",
+      "ags": "08421000"
+    },
+    {
+      "kind": "OParl",
+      "name": "Stadt Castrop-Rauxel",
+      "url": "https://castroprauxel.gremien.info/oparl",
+      "region": "NW",
+      "ags": "05562004"
+    },
+    {
+      "kind": "OParl",
+      "name": "Kolpingstadt Kerpen",
+      "url": "https://sdnetrim.kdvz-frechen.de/rim4770/webservice/oparl/v1.0/system",
+      "region": "NW",
+      "ags": "05362032"
+    },
+    {
+      "kind": "OParl",
+      "name": "Kolpingstadt Kerpen",
+      "url": "https://ratsinfo.stadt-kerpen.de/webservice/oparl/v1.0/system",
+      "region": "NW",
+      "ags": "05362032"
+    },
+    {
+      "kind": "OParl",
+      "name": "Stadt Herford",
+      "url": "https://herford.ratsinfomanagement.net/webservice/oparl/v1.1/system",
+      "region": "NW",
+      "ags": "05758012"
+    },
+    {
+      "kind": "OParl",
+      "name": "Stadt Bergheim",
+      "url": "https://sdnetrim.kdvz-frechen.de/rim4800/webservice/oparl/v1.1/system",
+      "region": "NW",
+      "ags": "05362008"
+    },
+    {
+      "kind": "OParl",
+      "name": "Stadt Bergheim",
+      "url": "https://sdnetrim.kdvz-frechen.de/rim4800/webservice/oparl/v1.0/system",
+      "region": "NW",
+      "ags": "05362008"
+    },
+    {
+      "kind": "OParl",
+      "name": "Stadt Pulheim",
+      "url": "https://sdnetrim.kdvz-frechen.de/rim4350/webservice/oparl/v1.1/system",
+      "region": "NW",
+      "ags": "05362036"
+    },
+    {
+      "kind": "OParl",
+      "name": "Stadt Willich",
+      "url": "https://ris.stadt-willich.de/webservice/oparl/v1.1/system",
+      "region": "NW",
+      "ags": "05166036"
+    },
+    {
+      "kind": "OParl",
+      "name": "Stadt Erftstadt",
+      "url": "https://sdnetrim.kdvz-frechen.de/rim4490/webservice/oparl/v1.1/system",
+      "region": "NW",
+      "ags": "05362020"
+    },
+    {
+      "kind": "OParl",
+      "name": "Landkreis Markisch-Oderland",
+      "url": "https://ratsinfo-online.net/landkreis-mol-bi/oparl/1.0/system.asp",
+      "region": "BB",
+      "ags": "12064"
+    },
+    {
+      "kind": "OParl",
+      "name": "Kreis Gütersloh",
+      "url": "https://sdnetrim.kdvz-frechen.de/rim4890/webservice/oparl/v1.1/system",
+      "region": "NW",
+      "ags": "05754"
+    },
+    {
+      "kind": "OParl",
+      "name": "Gemeinde Nettersheim",
+      "url": "https://sdnetrim.kdvz-frechen.de/rim4580/webservice/oparl/v1.1/system",
+      "region": "NW",
+      "ags": "05366032"
+    },
+    {
+      "kind": "OParl",
+      "name": "Kreis Viersen",
+      "url": "https://kis.kreis-viersen.de/webservice/oparl/v1.0/system",
+      "region": "NW",
+      "ags": "05166"
+    },
+    {
+      "kind": "OParl",
+      "name": "Kreisverwaltung Euskirchen",
+      "url": "https://sdnetrim.kdvz-frechen.de/rim4520/webservice/oparl/v1.1/system",
+      "region": "NW",
+      "ags": "05366"
+    },
+    {
+      "kind": "OParl",
+      "name": "Stadt Rheda-Wiedenbrück",
+      "url": "https://ratsinfo.rheda-wiedenbrueck.de/webservice/oparl/v1.1/system",
+      "region": "NW",
+      "ags": "05754028"
+    },
+    {
+      "kind": "OParl",
+      "name": "Stadt Gronau",
+      "url": "https://gronau.ratsinfomanagement.net/webservice/oparl/v1.1/system",
+      "region": "NW",
+      "ags": "05554020"
+    },
+    {
+      "kind": "OParl",
+      "name": "Stadt Erkelenz",
+      "url": "https://ratsinfo.erkelenz.de/bi/oparl/1.0/system.asp",
+      "region": "NW",
+      "ags": "05370004"
+    },
+    {
+      "kind": "OParl",
+      "name": "Stadt Bruhl",
+      "url": "https://sdnetrim.kdvz-frechen.de/rim4410/webservice/oparl/v1.0/system",
+      "region": "NW",
+      "ags": "05362012"
+    },
+    {
+      "kind": "OParl",
+      "name": "Stadt Brühl",
+      "url": "https://ratsinfo.bruehl.de/webservice/oparl/v1.1/system",
+      "region": "NW",
+      "ags": "05362012"
+    },
+    {
+      "kind": "OParl",
+      "name": "Stadt Lahr/Schwarzwald",
+      "url": "https://lahr.ratsinfomanagement.net/webservice/oparl/v1.1/system",
+      "region": "BW",
+      "ags": "08317065"
+    },
+    {
+      "kind": "OParl",
+      "name": "Stadt Bad Kreuznach",
+      "url": "https://bad-kreuznach-stadt.gremien.info/oparl/system",
+      "region": "RP",
+      "ags": "07133006"
+    },
+    {
+      "kind": "OParl",
+      "name": "Stadt Olpe",
+      "url": "https://sitzungsdienst.kdz-ws.net/gkz330/webservice/oparl/v1.1/system",
+      "region": "NW",
+      "ags": "05966024"
+    },
+    {
+      "kind": "OParl",
+      "name": "Stadt Pirmasens",
+      "url": "https://oparl.stadt-pirmasens.de/oparl/system",
+      "region": "RP",
+      "ags": "07317000"
+    },
+    {
+      "kind": "OParl",
+      "name": "Stadt Wesseling",
+      "url": "https://sdnetrim.kdvz-frechen.de/rim4420/webservice/oparl/v1.1/system",
+      "region": "NW",
+      "ags": "05362040"
+    },
+    {
+      "kind": "OParl",
+      "name": "Stadt Wesseling",
+      "url": "https://ratsinfo.wesseling.de/webservice/oparl/v1.1/system",
+      "region": "NW",
+      "ags": "05362040"
+    },
+    {
+      "kind": "OParl",
+      "name": "Stadt Goch",
+      "url": "https://ris.goch.de/webservice/oparl/v1.1/system",
+      "region": "NW",
+      "ags": "05154016"
+    },
+    {
+      "kind": "OParl",
+      "name": "Stadt Jülich",
+      "url": "https://sdnetrim.kdvz-frechen.de/rim4240/webservice/oparl/v1.1/system",
+      "region": "NW",
+      "ags": "05358024"
+    },
+    {
+      "kind": "OParl",
+      "name": "Stadt Enger",
+      "url": "https://enger.ratsinfomanagement.net/webservice/oparl/v1.1/system",
+      "region": "NW",
+      "ags": "05758008"
+    },
+    {
+      "kind": "OParl",
+      "name": "Stadt Spenge",
+      "url": "https://spenge.ratsinfomanagement.net/webservice/oparl/v1.1/system",
+      "region": "NW",
+      "ags": "05758032"
+    },
+    {
+      "kind": "OParl",
+      "name": "Stadt Vlotho",
+      "url": "https://vlotho.ratsinfomanagement.net/webservice/oparl/v1.1/system",
+      "region": "NW",
+      "ags": "05758036"
+    },
+    {
+      "kind": "OParl",
+      "name": "Gemeinde Hiddenhausen",
+      "url": "https://hiddenhausen.ratsinfomanagement.net/webservice/oparl/v1.1/system",
+      "region": "NW",
+      "ags": "05758016"
+    },
+    {
+      "kind": "OParl",
+      "name": "Gemeinde Kirchlengern",
+      "url": "https://kirchlengern.ratsinfomanagement.net/webservice/oparl/v1.1/system",
+      "region": "NW",
+      "ags": "05758020"
+    },
+    {
+      "kind": "OParl",
+      "name": "Gemeinde Rödinghausen",
+      "url": "https://roedinghausen.ratsinfomanagement.net/webservice/oparl/v1.1/system",
+      "region": "NW",
+      "ags": "05758028"
+    },
+    {
+      "kind": "OParl",
+      "name": "Berlin Marzahn-Hellersdorf",
+      "url": "https://www.sitzungsdienst-marzahn-hellersdorf.de/oi/oparl/1.1/system.asp",
+      "region": "BE",
+      "ags": "11000000"
+    },
+    {
+      "kind": "OParl",
+      "name": "Berlin Steglitz-Zehlendorf",
+      "url": "https://www.sitzungsdienst-steglitz-zehlendorf.de/oi/oparl/1.0/system.asp",
+      "region": "BE",
+      "ags": "11000000"
+    },
+    {
+      "kind": "OParl",
+      "name": "Berlin Treptow-Köpenick",
+      "url": "https://www.sitzungsdienst-treptow-koepenick.de/oi/oparl/1.0/system.asp",
+      "region": "BE",
+      "ags": "11000000"
+    },
+    {
+      "kind": "OParl",
+      "name": "Berlin Reinickendorf",
+      "url": "https://www.sitzungsdienst-reinickendorf.de/oi/oparl/1.0/system.asp",
+      "region": "BE",
+      "ags": "11000000"
+    },
+    {
+      "kind": "OParl",
+      "name": "Berlin Pankow",
+      "url": "https://www.sitzungsdienst-pankow.de/oi/oparl/1.0/system.asp",
+      "region": "BE",
+      "ags": "11000000"
+    },
+    {
+      "kind": "OParl",
+      "name": "Gemeinde Schwalmtal",
+      "url": "https://ris.schwalmtal.de/webservice/oparl/v1.1/system",
+      "region": "NW",
+      "ags": "05166024"
+    },
+    {
+      "kind": "OParl",
+      "name": "Gemeinde Ladbergen",
+      "url": "https://ladbergen.ratsinfomanagement.net/webservice/oparl/v1.1/system",
+      "region": "NW",
+      "ags": "05566032"
+    },
+    {
+      "kind": "OParl",
+      "name": "Gemeinde Stemwede",
+      "url": "https://stemwede.ratsinfomanagement.net/webservice/oparl/v1.1/system",
+      "region": "NW",
+      "ags": "05770044"
+    },
+    {
+      "kind": "OParl",
+      "name": "Gemeinde Aldenhoven",
+      "url": "https://ratsinfo.aldenhoven.de/webservice/oparl/v1.1/system",
+      "region": "NW",
+      "ags": "05358004"
+    },
+    {
+      "kind": "OParl",
+      "name": "Gemeinde Hürtgenwald",
+      "url": "https://sdnetrim.kdvz-frechen.de/rim4220/webservice/oparl/v1.1/system",
+      "region": "NW",
+      "ags": "05358016"
+    },
+    {
+      "kind": "OParl",
+      "name": "Gemeinde Inden",
+      "url": "https://sdnetrim.kdvz-frechen.de/rim4230/webservice/oparl/v1.1/system",
+      "region": "NW",
+      "ags": "05358020"
+    },
+    {
+      "kind": "OParl",
+      "name": "Gemeinde Kreuzau",
+      "url": "https://sdnetrim.kdvz-frechen.de/rim4250/webservice/oparl/v1.1/system",
+      "region": "NW",
+      "ags": "05358028"
+    },
+    {
+      "kind": "OParl",
+      "name": "Gemeinde Langerwehe",
+      "url": "https://sdnetrim.kdvz-frechen.de/rim4260/webservice/oparl/v1.1/system",
+      "region": "NW",
+      "ags": "05358032"
+    },
+    {
+      "kind": "OParl",
+      "name": "Gemeinde Merzenich",
+      "url": "https://sdnetrim.kdvz-frechen.de/rim4280/webservice/oparl/v1.1/system",
+      "region": "NW",
+      "ags": "05358040"
+    },
+    {
+      "kind": "OParl",
+      "name": "Gemeinde Nörvenich",
+      "url": "https://sdnetrim.kdvz-frechen.de/rim4160/webservice/oparl/v1.1/system",
+      "region": "NW",
+      "ags": "05358052"
+    },
+    {
+      "kind": "OParl",
+      "name": "Gemeinde Titz",
+      "url": "https://sdnetrim.kdvz-frechen.de/rim4170/webservice/oparl/v1.1/system",
+      "region": "NW",
+      "ags": "05358056"
+    },
+    {
+      "kind": "OParl",
+      "name": "Gemeinde Vettweiß",
+      "url": "https://sdnetrim.kdvz-frechen.de/rim4180/webservice/oparl/v1.1/system",
+      "region": "NW",
+      "ags": "05358060"
+    },
+    {
+      "kind": "OParl",
+      "name": "Stadt Linnich",
+      "url": "https://sdnetrim.kdvz-frechen.de/rim4270/webservice/oparl/v1.1/system",
+      "region": "NW",
+      "ags": "05358036"
+    },
+    {
+      "kind": "OParl",
+      "name": "Velen",
+      "url": "https://velen.ratsinfomanagement.net/webservice/oparl/v1.1/system",
+      "region": "NW",
+      "ags": "05554064"
+    },
+    {
+      "kind": "OParl",
+      "name": "Gemeinde Steinhagen",
+      "url": "https://ratsinfo.steinhagen.de/webservice/oparl/v1.1/system",
+      "region": "NW",
+      "ags": "05754040"
+    },
+    {
+      "kind": "OParl",
+      "name": "Gemeinde Langenberg",
+      "url": "https://sdnetrim.kdvz-frechen.de/rim4883/webservice/oparl/v1.1/system",
+      "region": "NW",
+      "ags": "05754024"
+    },
+    {
+      "kind": "OParl",
+      "name": "Gemeinde Langenberg",
+      "url": "https://ratsinfo.langenberg.de/webservice/oparl/v1.0/system",
+      "region": "NW",
+      "ags": "05754024"
+    },
+    {
+      "kind": "OParl",
+      "name": "Gemeinde Weilerswist",
+      "url": "https://sdnetrim.kdvz-frechen.de/rim4510/webservice/oparl/v1.1/system",
+      "region": "NW",
+      "ags": "05366040"
+    },
+    {
+      "kind": "OParl",
+      "name": "Gemeinde Kall",
+      "url": "https://sdnetrim.kdvz-frechen.de/rim4550/webservice/oparl/v1.1/system",
+      "region": "NW",
+      "ags": "05366024"
+    },
+    {
+      "kind": "OParl",
+      "name": "Stadt Bad Munstereifel",
+      "url": "https://sdnetrim.kdvz-frechen.de/rim4500/webservice/oparl/v1.1/system",
+      "region": "NW",
+      "ags": "05366004"
+    },
+    {
+      "kind": "OParl",
+      "name": "Stadt Bad Münstereifel",
+      "url": "https://ratsinfo.bad-muenstereifel.de/webservice/oparl/v1.1/system",
+      "region": "NW",
+      "ags": "05366004"
+    },
+    {
+      "kind": "OParl",
+      "name": "Leopoldshohe",
+      "url": "https://leopoldshoehe.ratsinfomanagement.net/webservice/oparl/v1.1/system",
+      "region": "NW",
+      "ags": "05766048"
+    },
+    {
+      "kind": "OParl",
+      "name": "Gemeinde Wachtendonk",
+      "url": "https://ris.wachtendonk.de/webservice/oparl/v1.1/system",
+      "region": "NW",
+      "ags": "05154060"
+    },
+    {
+      "kind": "OParl",
+      "name": "Stadt Rees",
+      "url": "https://sessionnet-oparl.krz.de/oparl/bodies/5205",
+      "region": "NW",
+      "ags": "05154044"
+    },
+    {
+      "kind": "OParl",
+      "name": "Stadt Bedburg",
+      "url": "https://sdnetrim.kdvz-frechen.de/rim4780/webservice/oparl/v1.1/system",
+      "region": "NW",
+      "ags": "05362004"
+    },
+    {
+      "kind": "OParl",
+      "name": "Aarbergen",
+      "url": "https://rim.ekom21.de/aarbergen/webservice/oparl/v1.1/system",
+      "region": "HE",
+      "ags": "06439001"
+    },
+    {
+      "kind": "OParl",
+      "name": "Westerburg",
+      "url": "https://westerburg.gremien.info/oparl/system",
+      "region": "RP",
+      "ags": "07143308"
+    },
+    {
+      "kind": "OParl",
+      "name": "Gemeinde Glasau",
+      "url": "https://www.trave.sitzung-online.de/bi/oparl/1.0/system.asp",
+      "region": "SH",
+      "ags": "01060025"
+    },
+    {
+      "kind": "OParl",
+      "name": "Gemeinde Schiffdorf",
+      "url": "https://schiffdorf.ratsinfomanagement.net/webservice/oparl/v1.1/system",
+      "region": "NI",
+      "ags": "03352050"
+    },
+    {
+      "kind": "OParl",
+      "name": "Willingen",
+      "url": "https://rim.ekom21.de/willingen/webservice/oparl/v1.1/system",
+      "region": "HE",
+      "ags": "06635022"
+    },
+    {
+      "kind": "OParl",
+      "name": "Gemeinde Harsum",
+      "url": "https://www.harsum.sitzung-online.de/bi/oparl/1.0/system.asp",
+      "region": "NI",
+      "ags": "03254020"
+    },
+    {
+      "kind": "OParl",
+      "name": "Großalmerode",
+      "url": "https://rim.ekom21.de/grossalmerode/webservice/oparl/v1.1/system",
+      "region": "HE",
+      "ags": "06636004"
+    },
+    {
+      "kind": "OParl",
+      "name": "Stadt Bad Pyrmont",
+      "url": "https://badpyrmont.ratsinfomanagement.net/webservice/oparl/v1.1/system",
+      "region": "NI",
+      "ags": "03252003"
+    },
+    {
+      "kind": "OParl",
+      "name": "Hessisch Lichtenau",
+      "url": "https://rim.ekom21.de/hessisch-lichtenau/webservice/oparl/v1.1/system",
+      "region": "HE",
+      "ags": "06636006"
+    },
+    {
+      "kind": "OParl",
+      "name": "Kreisstadt Homberg (Efze)",
+      "url": "https://rim.ekom21.de/homberg-efze/webservice/oparl/v1.1/system",
+      "region": "HE",
+      "ags": "06634009"
+    },
+    {
+      "kind": "OParl",
+      "name": "Uplengen",
+      "url": "https://uplengen.ratsinfomanagement.net/webservice/oparl/v1.1/system",
+      "region": "NI",
+      "ags": "03457020"
+    },
+    {
+      "kind": "OParl",
+      "name": "Cölbe",
+      "url": "https://rim.ekom21.de/coelbe/webservice/oparl/v1.1/system",
+      "region": "HE",
+      "ags": "06534006"
+    },
+    {
+      "kind": "OParl",
+      "name": "Gemeinde Lohfelden",
+      "url": "https://lohfelden.ratsinfomanagement.net/webservice/oparl/v1.1/system",
+      "region": "HE",
+      "ags": "06633017"
+    },
+    {
+      "kind": "OParl",
+      "name": "Gemeinde Waldbrunn im Westerwald",
+      "url": "https://rim.ekom21.de/waldbrunn/webservice/oparl/v1.1/system",
+      "region": "HE",
+      "ags": "06533016"
+    },
+    {
+      "kind": "OParl",
+      "name": "Kronberg im Taunus",
+      "url": "https://kronberg.ratsinfomanagement.net/webservice/oparl/v1.1/system",
+      "region": "HE",
+      "ags": "06434006"
+    },
+    {
+      "kind": "OParl",
+      "name": "Rosbach v. d. Höhe",
+      "url": "https://www.rosbach.sitzung-online.de/bi/oparl/1.0/system.asp",
+      "region": "HE",
+      "ags": "06440023"
+    },
+    {
+      "kind": "OParl",
+      "name": "Ortenberg",
+      "url": "https://rim.ekom21.de/ortenberg/webservice/oparl/v1.1/system",
+      "region": "HE",
+      "ags": "06440019"
+    },
+    {
+      "kind": "OParl",
+      "name": "Homberg (Ohm)",
+      "url": "https://rim.ekom21.de/homberg-ohm/webservice/oparl/v1.1/system",
+      "region": "HE",
+      "ags": "06535009"
+    },
+    {
+      "kind": "OParl",
+      "name": "Schwarzenborn",
+      "url": "https://rim.ekom21.de/schwarzenborn/webservice/oparl/v1.1/system",
+      "region": "HE",
+      "ags": "06634023"
+    },
+    {
+      "kind": "OParl",
+      "name": "Fernwald",
+      "url": "https://rim.ekom21.de/fernwald/webservice/oparl/v1.1/system",
+      "region": "HE",
+      "ags": "06531004"
+    },
+    {
+      "kind": "OParl",
+      "name": "Gemeinde Wallenhorst",
+      "url": "https://wallenhorst.ratsinfomanagement.net/webservice/oparl/v1.1/system",
+      "region": "NI",
+      "ags": "03459033"
+    },
+    {
+      "kind": "OParl",
+      "name": "Guxhagen",
+      "url": "https://rim.ekom21.de/guxhagen/webservice/oparl/v1.1/system",
+      "region": "HE",
+      "ags": "06634008"
+    },
+    {
+      "kind": "OParl",
+      "name": "Ehringshausen",
+      "url": "https://rim.ekom21.de/ehringshausen/webservice/oparl/v1.1/system",
+      "region": "HE",
+      "ags": "06532008"
+    },
+    {
+      "kind": "OParl",
+      "name": "Gemeinde Glashütten",
+      "url": "https://rim.ekom21.de/glashuetten/webservice/oparl/v1.1/system",
+      "region": "HE",
+      "ags": "06434003"
+    },
+    {
+      "kind": "OParl",
+      "name": "Emmelshausen",
+      "url": "https://emmelshausen.gremien.info/oparl/system",
+      "region": "RP",
+      "ags": "07140036"
+    },
+    {
+      "kind": "OParl",
+      "name": "Montabaur",
+      "url": "https://montabaur.gremien.info/oparl/system",
+      "region": "RP",
+      "ags": "07143048"
+    },
+    {
+      "kind": "OParl",
+      "name": "Edenkoben",
+      "url": "https://edenkoben.gremien.info/oparl/system",
+      "region": "RP",
+      "ags": "07337020"
+    },
+    {
+      "kind": "OParl",
+      "name": "Enkenbach-Alsenborn",
+      "url": "https://enkenbach-alsenborn.gremien.info/oparl/system",
+      "region": "RP",
+      "ags": "07335004"
+    },
+    {
+      "kind": "OParl",
+      "name": "Salzatal",
+      "url": "https://salzatal.gremien.info/oparl/system",
+      "region": "ST",
+      "ags": "15088319"
+    },
+    {
+      "kind": "OParl",
+      "name": "Berlin Lichtenberg",
+      "url": "https://www.sitzungsdienst-lichtenberg.de/oi/oparl/1.0/system.asp",
+      "region": "BE",
+      "ags": "11000000"
+    },
+    {
+      "kind": "OParl",
+      "name": "Stadt Emsdetten",
+      "url": "https://emsdetten.ratsinfomanagement.net/webservice/oparl/v1.1/system",
+      "region": "NW",
+      "ags": "05566008"
+    },
+    {
+      "kind": "OParl",
+      "name": "München Transparent",
+      "url": "https://www.muenchen-transparent.de/oparl/v1.0",
+      "region": "BY",
+      "ags": "09162000"
+    },
+    {
+      "kind": "Kommunalpolitik",
+      "name": "Kiel · Gremien und Sitzungen",
+      "url": "https://kiel.de/de/politik_verwaltung/ratsversammlung/infosystem/index.php",
+      "region": "SH",
+      "ags": "01002000"
+    },
+    {
+      "kind": "Kommunalpolitik",
+      "name": "Hamburg · Bürgerschaft · Termine",
+      "url": "https://www.hamburgische-buergerschaft.de/aktuelles/termine",
+      "region": "HH",
+      "ags": "02000000"
+    },
+    {
+      "kind": "Kommunalpolitik",
+      "name": "Hannover · Ratsinformationen",
+      "url": "https://e-government.hannover-stadt.de/ratsinfo",
+      "region": "NI",
+      "ags": "03241001"
+    },
+    {
+      "kind": "Kommunalpolitik",
+      "name": "Bremen · Sitzungsdokumente",
+      "url": "https://sd.bremische-buergerschaft.de/",
+      "region": "HB",
+      "ags": "04011000"
+    },
+    {
+      "kind": "Kommunalpolitik",
+      "name": "Düsseldorf · Ratsinformationen",
+      "url": "https://www.duesseldorf.de/rat",
+      "region": "NW",
+      "ags": "05111000"
+    },
+    {
+      "kind": "Kommunalpolitik",
+      "name": "Wiesbaden · Ratsinformationen",
+      "url": "https://www.wiesbaden.de/rathaus/stadtpolitik/piwi",
+      "region": "HE",
+      "ags": "06414000"
+    },
+    {
+      "kind": "Kommunalpolitik",
+      "name": "Mainz · Ratsinformationen",
+      "url": "https://www.mainz.de/vv/produkte/hauptamt/ratsinformationen-recherchieren",
+      "region": "RP",
+      "ags": "07315000"
+    },
+    {
+      "kind": "Kommunalpolitik",
+      "name": "Stuttgart · Ratsinformationen",
+      "url": "https://www.stuttgart.de/rathaus/gemeinderat/ratsdokumente-sitzungskalender",
+      "region": "BW",
+      "ags": "08111000"
+    },
+    {
+      "kind": "Kommunalpolitik",
+      "name": "München · Ratsinformationen",
+      "url": "https://stadt.muenchen.de/infos/stadtrat.html",
+      "region": "BY",
+      "ags": "09162000"
+    },
+    {
+      "kind": "Kommunalpolitik",
+      "name": "Saarbrücken · Ratsinformationen",
+      "url": "https://www.saarbruecken.de/rathaus/stadtpolitik/ratsinformationssystem",
+      "region": "SL",
+      "ags": "10041100"
+    },
+    {
+      "kind": "Kommunalpolitik",
+      "name": "Berlin · Bezirksverordnetenversammlungen",
+      "url": "https://www.berlin.de/politische-bildung/politikportal/berlin-mitgestalten/parlamentarische-demokratie/bezirksverordnetenversammlung/artikel.1026619.php",
+      "region": "BE",
+      "ags": "11000000"
+    },
+    {
+      "kind": "Kommunalpolitik",
+      "name": "Potsdam · Ratsinformationen",
+      "url": "https://www.potsdam.de/allris",
+      "region": "BB",
+      "ags": "12054000"
+    },
+    {
+      "kind": "Kommunalpolitik",
+      "name": "Schwerin · Ratsinformationen",
+      "url": "https://serviceportal.schwerin.de/dienstleistungen/-/egov-bis-detail/dienstleistung/6797/show",
+      "region": "MV",
+      "ags": "13004000"
+    },
+    {
+      "kind": "Kommunalpolitik",
+      "name": "Dresden · Ratsinformationen",
+      "url": "https://ratsinfo.dresden.de/",
+      "region": "SN",
+      "ags": "14612000"
+    },
+    {
+      "kind": "Kommunalpolitik",
+      "name": "Magdeburg · Ratsinformationen",
+      "url": "https://ratsinfo.magdeburg.de/",
+      "region": "ST",
+      "ags": "15003000"
+    },
+    {
+      "kind": "Kommunalpolitik",
+      "name": "Erfurt · Ratsinformationen",
+      "url": "https://buergerinfo.erfurt.de/",
+      "region": "TH",
+      "ags": "16051000"
+    },
+    {
+      "kind": "Kommunalpolitik",
+      "name": "Ahrensburg · Stadtvertretung und Gremien",
+      "url": "https://www.ahrensburg.de/B%C3%BCrger-Stadt/Politik-Ortsrecht/Stadtvertretung/",
+      "region": "SH",
+      "ags": "01062001"
+    },
+    {
+      "kind": "Kommunalpolitik",
+      "name": "Großhansdorf · Gremien und Sitzungen",
+      "url": "https://www.grosshansdorf.de/buergerservice/politik-gremien/gremien-sitzungen/",
+      "region": "SH",
+      "ags": "01062023"
+    },
+    {
+      "kind": "Kommunalpolitik",
+      "name": "Stormarn · Kreistag und Ausschüsse",
+      "url": "https://allris.kreis-stormarn.de/bi/allris.net.asp",
+      "region": "SH",
+      "ags": "01062"
+    }
+  ]
+}

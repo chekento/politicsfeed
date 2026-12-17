@@ -65,9 +65,74 @@
    }
    level.setAttribute("aria-live","polite");controls.append(level);header.append(controls);
    scroller.tabIndex=0;scroller.setAttribute("aria-description",t("mapNavHelp","Plus und Minus zoomen. Pfeiltasten verschieben bei Vergrößerung. Escape setzt zurück. Verschieben aktiviert das Ziehen auf Touchscreens."));
-   scroller.addEventListener("keydown",event=>{if(event.target!==scroller)return;const steps={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]};if(event.key==='+'||event.key==='='){event.preventDefault();scale(1.5)}else if(event.key==='-'){event.preventDefault();scale(1/1.5)}else if(event.key==='Escape'){event.preventDefault();controls.children[2].click()}else if(steps[event.key]&&zoom>1){event.preventDefault();const [dx,dy]=steps[event.key];x+=dx*width/zoom*.15;y+=dy*height/zoom*.15;draw()}});
-   let suppressClick=false;
-   scroller.addEventListener("pointerdown",event=>{suppressClick=false;if(!dragging||zoom<=1||event.button!==0)return;if(gesture)return;const matrix=svg.getScreenCTM();if(!matrix)return;gesture={id:event.pointerId,clientX:event.clientX,clientY:event.clientY,x,y,matrix:matrix.inverse(),moved:false}});
+   scroller.addEventListener("keydown",event=>{if(event.target!==scroller)return;const steps={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]};if(event.key==='+'||event.key==='='){event.preventDefault();scale(1.5)}else if(event.key==='-'){event.preventDefault();scale(1/1.5)}else if(event.key==='Escape'&&!host.closest('dialog.atlas-full')){event.preventDefault();controls.children[2].click()}else if(steps[event.key]&&zoom>1){event.preventDefault();const [dx,dy]=steps[event.key];x+=dx*width/zoom*.15;y+=dy*height/zoom*.15;draw()}});
+   const host=header.parentElement;
+   const isAtlas=host.closest(".atlas-workspace,.district-map,.atlas-state-panel");
+   const osd=div("atlas-osd"),readout=div("atlas-probe");
+   if(isAtlas){
+     osd.append(readout);scroller.append(osd);
+     const update=shape=>{
+       const name=shape?.getAttribute("aria-label")||"";
+       readout.textContent=name;osd.hidden=!name;
+     };
+     update(svg.querySelector("path.selected"));
+     scroller.addEventListener("pointerover",e=>{if(e.pointerType==="mouse"&&!gesture&&e.target.matches("path.interactive"))update(e.target)});
+     scroller.addEventListener("pointerleave",()=>update(svg.querySelector("path.selected")));
+     scroller.addEventListener("focusin",e=>{if(e.target.matches("path.interactive"))update(e.target)});
+     host.addEventListener("atlasmetric",()=>update(svg.querySelector("path.selected")));
+     const full=button("Karte im Vollbild öffnen","",()=>{
+       if(host.closest("dialog.atlas-full")){host.closest("dialog.atlas-full").close();return}
+       const dialog=document.createElement("dialog"),anchor=document.createComment("map");
+       dialog.className="atlas-full";dialog.setAttribute("aria-label",scroller.getAttribute("aria-label"));
+       host.before(anchor);anchor.after(dialog);dialog.append(host);
+       full.setAttribute("aria-label","Vollbild schließen");
+       full.classList.add("is-close");
+       dialog.addEventListener("close",()=>{
+         if(anchor.isConnected)anchor.replaceWith(host);
+         full.classList.remove("is-close");full.setAttribute("aria-label","Karte im Vollbild öffnen");
+         dialog.remove();if(full.isConnected)full.focus({preventScroll:true});
+       },{once:true});
+       dialog.showModal();scroller.focus({preventScroll:true});
+     });
+     full.classList.add("atlas-max");full.title="Vollbild";
+     full.append(div("atlas-max-symbol"));
+   }
+   function scaleAt(factor,cx,cy,origin){
+     const matrix=svg.getScreenCTM();if(!matrix)return;
+     const point=new DOMPoint(cx,cy).matrixTransform(matrix.inverse());
+     const next=Math.min(maxZoom,Math.max(1,zoom*factor)),target=origin||point;
+     x=target.x-left-(point.x-left-x)*zoom/next;
+     y=target.y-top-(point.y-top-y)*zoom/next;
+     zoom=next;draw();
+   }
+   scroller.addEventListener("wheel",e=>{
+     if(!e.ctrlKey&&!host.closest("dialog.atlas-full"))return;
+     e.preventDefault();scaleAt(e.deltaY<0?1.22:1/1.22,e.clientX,e.clientY);
+   },{passive:false});
+   let pinch=null,suppressClick=false;
+   const points=new Map();
+   function pair(){
+     const [a,b]=points.values();
+     return {cx:(a.x+b.x)/2,cy:(a.y+b.y)/2,d:Math.max(1,Math.hypot(a.x-b.x,a.y-b.y))};
+   }
+   scroller.addEventListener("pointerdown",e=>{
+     if(e.pointerType!=="touch")return;
+     points.set(e.pointerId,{x:e.clientX,y:e.clientY});
+     if(points.size!==2)return;
+     const info=pair(),matrix=svg.getScreenCTM();if(!matrix)return;
+     gesture=null;pinch={...info,zoom,anchor:new DOMPoint(info.cx,info.cy).matrixTransform(matrix.inverse())};
+     for(const id of points.keys())scroller.setPointerCapture(id);
+   });
+   scroller.addEventListener("pointermove",e=>{
+     if(!points.has(e.pointerId))return;points.set(e.pointerId,{x:e.clientX,y:e.clientY});
+     if(!pinch||points.size!==2)return;
+     const {cx,cy,d}=pair();scaleAt(pinch.zoom*d/pinch.d/zoom,cx,cy,pinch.anchor);suppressClick=true;
+   });
+   for(const name of ["pointerup","pointercancel","lostpointercapture"])scroller.addEventListener(name,e=>{
+     points.delete(e.pointerId);
+     if(pinch&&points.size<2){pinch=null;suppressClick=true;}
+   });
+   scroller.addEventListener("pointerdown",event=>{suppressClick=false;if(pinch||(!dragging&&!host.closest("dialog.atlas-full"))||zoom<=1||event.button!==0)return;if(gesture)return;const matrix=svg.getScreenCTM();if(!matrix)return;gesture={id:event.pointerId,clientX:event.clientX,clientY:event.clientY,x,y,matrix:matrix.inverse(),moved:false}});
    scroller.addEventListener("pointermove",event=>{if(!gesture||gesture.id!==event.pointerId)return;const distance=Math.hypot(event.clientX-gesture.clientX,event.clientY-gesture.clientY);if(distance<6&&!gesture.moved)return;if(!gesture.moved)scroller.setPointerCapture(event.pointerId);gesture.moved=true;const start=new DOMPoint(gesture.clientX,gesture.clientY).matrixTransform(gesture.matrix),now=new DOMPoint(event.clientX,event.clientY).matrixTransform(gesture.matrix);x=gesture.x+start.x-now.x;y=gesture.y+start.y-now.y;schedule()});
    function end(event){if(!gesture||event.pointerId!==gesture.id)return;suppressClick=gesture.moved;gesture=null;if(scroller.hasPointerCapture(event.pointerId))scroller.releasePointerCapture(event.pointerId);}
    scroller.addEventListener("pointerup",end);scroller.addEventListener("pointercancel",end);
@@ -140,8 +205,8 @@
        if(valid){p.setAttribute("tabindex","0");p.setAttribute("role","button");
          p.addEventListener("click",()=>opts.onSelect?.(de?name:code));
          p.addEventListener("keydown",ev=>{if(ev.key==="Enter"||ev.key===" "){ev.preventDefault();opts.onSelect?.(de?name:code)}});
-         p.addEventListener("focus",()=>{status.textContent=mapLabel+" · Enter drücken"});
-         p.addEventListener("pointerenter",ev=>{if(ev.pointerType==="mouse"&&!svg.classList.contains("geo-detail-focus"))status.textContent=mapLabel});count++}
+         if(!election)p.addEventListener("focus",()=>{status.textContent=mapLabel+" · Enter drücken"});
+         if(!election)p.addEventListener("pointerenter",ev=>{if(ev.pointerType==="mouse"&&!svg.classList.contains("geo-detail-focus"))status.textContent=mapLabel});count++}
        (props.detail_scale?details:svg).append(p);
      }
      // Do not mark Ahrensburg (or any other city) as a default "current location".
@@ -186,9 +251,9 @@
      shape.addEventListener("click",()=>choose(node));
      shape.addEventListener("focus",()=>{
        tabStop?.setAttribute("tabindex","-1");
-       tabStop=shape;shape.setAttribute("tabindex","0");status.textContent=label;
+       tabStop=shape;shape.setAttribute("tabindex","0");status.textContent=shape.getAttribute("aria-label");
      });
-     shape.addEventListener("mouseenter",()=>{status.textContent=label});
+     shape.addEventListener("mouseenter",()=>{status.textContent=shape.getAttribute("aria-label")});
      shape.addEventListener("keydown",event=>{
        const delta={ArrowLeft:-1,ArrowRight:1,ArrowDown:1,ArrowUp:-1}[event.key];
        if(delta){
@@ -212,6 +277,7 @@
      link(t("districtSources"),"https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/datenquellen_vg_nuts.pdf"));
    footer.append(div("geo-note",t(municipal?"municipalityEdition":"districtEdition",{date:layer.edition})),credit);
    host.append(footer);
+   window.PoliticsDE?.mapData(host,[...group.children]);
  }
  function mountDistricts(host,layer,chain,choose,t){
    const state=chain.find(node=>node.level==="state"),district=chain.find(node=>node.level==="district");

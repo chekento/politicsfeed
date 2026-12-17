@@ -60,9 +60,12 @@ try:
       assert option.get_attribute('aria-pressed')=='true'
       page.locator('.atlas-workspace .geo-region[data-id="DE"][data-coverage-count]').wait_for()
       assert page.locator('.atlas-workspace .geo-map').count()==1
-    if route=='dashboard' and width>=380:
+    if route=='dashboard' and width>=701:
      panels=page.locator('.overview-grid>.panel').all()
      assert abs(panels[0].bounding_box()['y']-panels[1].bounding_box()['y'])<2,'Map and headlines should share the overview row'
+    if route=="dashboard" and width<=700:
+     first,second=page.locator(".overview-grid>.panel").all()[:2]
+     assert first.bounding_box()["width"]>=width*.85 and second.bounding_box()["y"]>first.bounding_box()["y"], "Phone panels need the full width"
     if page.evaluate('document.documentElement.scrollWidth')>width+2:
      print('Overflow elements:',page.evaluate("[...document.querySelectorAll('body *')].map(e=>({tag:e.tagName,cls:e.className,x:e.getBoundingClientRect().x,right:e.getBoundingClientRect().right})).filter(e=>e.right>innerWidth+2&&e.x>=0).slice(0,20)"),flush=True)
      page.screenshot(animations="disabled",path=str(OUT/f'failure-{device}-{route}.png'))
