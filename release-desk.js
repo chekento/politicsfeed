@@ -5,6 +5,7 @@
 })(globalThis, function(){
   "use strict";
   const releases="https://github.com/chekento/politicsfeed/releases";
+  const githubApi="https://api.github.com/repos/chekento/politicsfeed/releases?per_page=30";
   const focus=Object.freeze(["DE","US","GB","AU","CA"]);
   const strings={
     de:["Systemsprache (automatisch)","Arbeitsansicht","Nur Meldungen","Analyse & Meldungen","Schnellaktionen","Original öffnen","Link kopieren","Nur diese Quelle","Merken","Gemerkt","Merkliste","Keine gemerkten Meldungen in dieser Sitzung.","Link kopiert","Link konnte nicht kopiert werden","App-Updates","Auf GitHub prüfen","GitHub-Releases öffnen","Update verfügbar: ","Auf dem Stand des bereitgestellten Release-Verzeichnisses.","Kein Release-Verzeichnis erreichbar. Bitte direkt auf GitHub prüfen.","Karte: Meldungen der Auswahl","Quellen prüfen","Kein Datenserver verbunden. Die GitHub-Releases lassen sich direkt im Browser prüfen."],
@@ -58,6 +59,7 @@
         const raw=await response.text();
         if(raw.length>900000)continue;
         const parsed=JSON.parse(raw);
+        if(Array.isArray(parsed)&&url!==githubApi)continue;
         if(!Array.isArray(parsed)&&(parsed?.schema!==1||!Number.isFinite(Date.parse(parsed.generated_at||""))||
           Date.now()-Date.parse(parsed.generated_at)>86400000||Date.parse(parsed.generated_at)>Date.now()+300000))continue;
         const result=releaseInfo(current,Array.isArray(parsed)?parsed:parsed.releases);
@@ -68,7 +70,7 @@
   }
   function indexTargets({native=false,catalogEndpoint=null}={}){
     if(native)return catalogEndpoint?["live-catalog-data/app-releases.json"]:[];
-    return ["data/app-releases.json","https://api.github.com/repos/chekento/politicsfeed/releases?per_page=30"];
+    return ["data/app-releases.json",githubApi];
   }
   return {focus,releases,text,localePreferences,releaseInfo,check,indexTargets};
 });

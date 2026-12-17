@@ -36,3 +36,18 @@ test("Android release checks only the approved catalog route and rejects unknown
  assert.deepEqual(await desk.check("0.1.49-alpha-preview",()=>{requests++;},["bad"]),{kind:"unavailable"});
  assert.equal(requests,0);
 });
+
+test("fresh Android catalog provides a candidate; an undated raw list cannot qualify",async()=>{
+ const releases=[row("v0.1.50-lab")], seen=[];
+ const mock=(value)=>async(url,settings)=>{
+   seen.push([url,settings]);
+   return {ok:true,text:async()=>JSON.stringify(value)};
+ };
+ const routes=desk.indexTargets({native:true,catalogEndpoint:"https://example.org/v1/"});
+ const result=await desk.check("0.1.49-lab",mock({schema:1,generated_at:new Date().toISOString(),releases}),routes);
+ assert.equal(result.kind,"update");
+ assert.equal(result.url,"https://github.com/chekento/politicsfeed/releases/tag/v0.1.50-lab");
+ assert.equal(seen[0][1].credentials,"omit");
+ assert.equal((await desk.check("0.1.49-lab",mock(releases),routes)).kind,"unavailable");
+ assert.equal((await desk.check("0.1.49-lab",mock(releases),desk.indexTargets())).kind,"update");
+});
