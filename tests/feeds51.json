@@ -1,0 +1,574 @@
+[
+  {
+    "id": "ca-finance",
+    "country": "CA",
+    "region": "CA",
+    "type": "official",
+    "enabled": true,
+    "name": "Canada · Finance",
+    "site": "canada.ca",
+    "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Department+of+Finance+Canada&dept=departmentfinance&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+    "evidence": "https://www.canada.ca/en/news/subscribe-emails.html",
+    "rights_status": "review_before_publication",
+    "feed_hosts": [
+      "api.io.canada.ca"
+    ],
+    "link_hosts": [
+      "canada.ca"
+    ]
+  },
+  {
+    "id": "ca-justice",
+    "country": "CA",
+    "region": "CA",
+    "type": "official",
+    "enabled": true,
+    "name": "Canada · Justice",
+    "site": "canada.ca",
+    "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Department+of+Justice+Canada&dept=departmentjustice&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+    "evidence": "https://www.canada.ca/en/news/subscribe-emails.html",
+    "rights_status": "review_before_publication",
+    "feed_hosts": [
+      "api.io.canada.ca"
+    ],
+    "link_hosts": [
+      "canada.ca"
+    ]
+  },
+  {
+    "id": "ca-environment",
+    "country": "CA",
+    "region": "CA",
+    "type": "official",
+    "enabled": true,
+    "name": "Canada · Environment and Climate Change",
+    "site": "canada.ca",
+    "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Environment+and+Climate+Change+Canada&dept=departmentoftheenvironment&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+    "evidence": "https://www.canada.ca/en/news/subscribe-emails.html",
+    "rights_status": "review_before_publication",
+    "feed_hosts": [
+      "api.io.canada.ca"
+    ],
+    "link_hosts": [
+      "canada.ca"
+    ]
+  },
+  {
+    "id": "ca-global",
+    "country": "CA",
+    "region": "CA",
+    "type": "official",
+    "enabled": true,
+    "name": "Canada · Global Affairs",
+    "site": "canada.ca",
+    "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Global+Affairs+Canada&dept=departmentofforeignaffairstradeanddevelopment&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+    "evidence": "https://www.canada.ca/en/news/subscribe-emails.html",
+    "rights_status": "review_before_publication",
+    "feed_hosts": [
+      "api.io.canada.ca"
+    ],
+    "link_hosts": [
+      "canada.ca"
+    ]
+  },
+  {
+    "id": "ca-defence",
+    "country": "CA",
+    "region": "CA",
+    "type": "official",
+    "enabled": true,
+    "name": "Canada · National Defence",
+    "site": "canada.ca",
+    "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=National+Defence&dept=departmentnationaldefense&format=atom&orderBy=desc&pick=100&publishedDate%3E=2021-10-25&sort=publishedDate",
+    "evidence": "https://www.canada.ca/en/news/subscribe-emails.html",
+    "rights_status": "review_before_publication",
+    "feed_hosts": [
+      "api.io.canada.ca"
+    ],
+    "link_hosts": [
+      "canada.ca"
+    ]
+  },
+  {
+    "id": "ca-safety",
+    "country": "CA",
+    "region": "CA",
+    "type": "official",
+    "enabled": true,
+    "name": "Canada · Public Safety",
+    "site": "canada.ca",
+    "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Public+Safety+Canada&dept=publicsafetycanada&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+    "evidence": "https://www.canada.ca/en/news/subscribe-emails.html",
+    "rights_status": "review_before_publication",
+    "feed_hosts": [
+      "api.io.canada.ca"
+    ],
+    "link_hosts": [
+      "canada.ca"
+    ]
+  },
+  {
+    "id": "us-abc-politics",
+    "country": "US",
+    "region": "US",
+    "type": "media",
+    "enabled": true,
+    "name": "ABC News · Politics",
+    "site": "abcnews.com",
+    "url": "https://feeds.abcnews.com/abcnews/politicsheadlines",
+    "evidence": "https://abcnews.go.com/Site/page?id=3520115",
+    "rights_status": "review_before_publication",
+    "feed_hosts": [
+      "abcnews.com",
+      "abcnews.go.com"
+    ],
+    "link_hosts": [
+      "abcnews.com",
+      "abcnews.go.com"
+    ]
+  },
+  {
+    "id": "us-govinfo-budget",
+    "country": "US",
+    "region": "US",
+    "type": "official",
+    "enabled": true,
+    "name": "GovInfo · Federal Budget",
+    "site": "govinfo.gov",
+    "url": "https://www.govinfo.gov/rss/budget.xml",
+    "evidence": "https://www.govinfo.gov/feeds",
+    "rights_status": "review_before_publication"
+  },
+  {
+    "id": "us-govinfo-erp",
+    "country": "US",
+    "region": "US",
+    "type": "official",
+    "enabled": true,
+    "name": "GovInfo · Economic Report of the President",
+    "site": "govinfo.gov",
+    "url": "https://www.govinfo.gov/rss/erp.xml",
+    "evidence": "https://www.govinfo.gov/feeds",
+    "rights_status": "review_before_publication"
+  },
+  {
+    "id": "us-govinfo-econi",
+    "country": "US",
+    "region": "US",
+    "type": "official",
+    "enabled": true,
+    "name": "GovInfo · Economic Indicators",
+    "site": "govinfo.gov",
+    "url": "https://www.govinfo.gov/rss/econi.xml",
+    "evidence": "https://www.govinfo.gov/feeds",
+    "rights_status": "review_before_publication"
+  },
+  {
+    "id": "us-govinfo-gpo-fcc",
+    "country": "US",
+    "region": "US",
+    "type": "official",
+    "enabled": true,
+    "name": "GovInfo · FCC Record",
+    "site": "govinfo.gov",
+    "url": "https://www.govinfo.gov/rss/gpo-fcc.xml",
+    "evidence": "https://www.govinfo.gov/feeds",
+    "rights_status": "review_before_publication"
+  },
+  {
+    "id": "us-govinfo-usreports",
+    "country": "US",
+    "region": "US",
+    "type": "official",
+    "enabled": true,
+    "name": "GovInfo · United States Reports",
+    "site": "govinfo.gov",
+    "url": "https://www.govinfo.gov/rss/usreports.xml",
+    "evidence": "https://www.govinfo.gov/feeds",
+    "rights_status": "review_before_publication"
+  },
+  {
+    "id": "us-fed-enforcement",
+    "country": "US",
+    "region": "US",
+    "type": "official",
+    "enabled": true,
+    "name": "Federal Reserve · Enforcement Actions",
+    "site": "federalreserve.gov",
+    "url": "https://www.federalreserve.gov/feeds/press_enforcement.xml",
+    "evidence": "https://www.federalreserve.gov/feeds/feeds.htm",
+    "rights_status": "review_before_publication"
+  },
+  {
+    "id": "us-guardian-congress",
+    "country": "US",
+    "region": "US",
+    "type": "media",
+    "enabled": true,
+    "name": "The Guardian · US Congress",
+    "site": "theguardian.com",
+    "url": "https://www.theguardian.com/us-news/us-congress/rss",
+    "evidence": "https://www.theguardian.com/us-news/us-congress",
+    "rights_status": "review_before_publication"
+  },
+  {
+    "id": "us-hill-senate",
+    "country": "US",
+    "region": "US",
+    "type": "media",
+    "enabled": true,
+    "name": "The Hill · Senate",
+    "site": "thehill.com",
+    "url": "https://thehill.com/homenews/senate/feed/",
+    "evidence": "https://thehill.com/homenews/senate/",
+    "rights_status": "review_before_publication"
+  },
+  {
+    "id": "us-hill-house",
+    "country": "US",
+    "region": "US",
+    "type": "media",
+    "enabled": true,
+    "name": "The Hill · House",
+    "site": "thehill.com",
+    "url": "https://thehill.com/homenews/house/feed/",
+    "evidence": "https://thehill.com/homenews/house/",
+    "rights_status": "review_before_publication"
+  },
+  {
+    "id": "au-parliament-upcoming-hearings",
+    "country": "AU",
+    "region": "AU",
+    "type": "official",
+    "enabled": true,
+    "name": "Parliament of Australia · Senate hearings",
+    "site": "aph.gov.au",
+    "url": "https://www.aph.gov.au/senate/rss/upcoming_hearings",
+    "evidence": "https://www.aph.gov.au/Help/RSS_feeds",
+    "rights_status": "review_before_publication"
+  },
+  {
+    "id": "au-parliament-senators-details",
+    "country": "AU",
+    "region": "AU",
+    "type": "official",
+    "enabled": true,
+    "name": "Parliament of Australia · Senators",
+    "site": "aph.gov.au",
+    "url": "https://www.aph.gov.au/senate/rss/senators_details",
+    "evidence": "https://www.aph.gov.au/Help/RSS_feeds",
+    "rights_status": "review_before_publication"
+  },
+  {
+    "id": "au-parliament-media-releases",
+    "country": "AU",
+    "region": "AU",
+    "type": "official",
+    "enabled": true,
+    "name": "Parliament of Australia · House media releases",
+    "site": "aph.gov.au",
+    "url": "https://www.aph.gov.au/house/rss/media_releases",
+    "evidence": "https://www.aph.gov.au/Help/RSS_feeds",
+    "rights_status": "review_before_publication"
+  },
+  {
+    "id": "au-parliament-house-inquiries",
+    "country": "AU",
+    "region": "AU",
+    "type": "official",
+    "enabled": true,
+    "name": "Parliament of Australia · House inquiries",
+    "site": "aph.gov.au",
+    "url": "https://www.aph.gov.au/house/rss/house_inquiries",
+    "evidence": "https://www.aph.gov.au/Help/RSS_feeds",
+    "rights_status": "review_before_publication"
+  },
+  {
+    "id": "au-parliament-joint-inquiries",
+    "country": "AU",
+    "region": "AU",
+    "type": "official",
+    "enabled": true,
+    "name": "Parliament of Australia · Joint inquiries",
+    "site": "aph.gov.au",
+    "url": "https://www.aph.gov.au/house/rss/joint_inquiries",
+    "evidence": "https://www.aph.gov.au/Help/RSS_feeds",
+    "rights_status": "review_before_publication"
+  },
+  {
+    "id": "au-parliament-daily-program",
+    "country": "AU",
+    "region": "AU",
+    "type": "official",
+    "enabled": true,
+    "name": "Parliament of Australia · Daily program",
+    "site": "aph.gov.au",
+    "url": "https://www.aph.gov.au/house/rss/daily_program",
+    "evidence": "https://www.aph.gov.au/Help/RSS_feeds",
+    "rights_status": "review_before_publication"
+  },
+  {
+    "id": "au-parliament-todays-hearings",
+    "country": "AU",
+    "region": "AU",
+    "type": "official",
+    "enabled": true,
+    "name": "Parliament of Australia · House hearings",
+    "site": "aph.gov.au",
+    "url": "https://www.aph.gov.au/house/rss/todays_hearings",
+    "evidence": "https://www.aph.gov.au/Help/RSS_feeds",
+    "rights_status": "review_before_publication"
+  },
+  {
+    "id": "au-parliament-divisions",
+    "country": "AU",
+    "region": "AU",
+    "type": "official",
+    "enabled": true,
+    "name": "Parliament of Australia · House divisions",
+    "site": "aph.gov.au",
+    "url": "https://www.aph.gov.au/house/rss/divisions",
+    "evidence": "https://www.aph.gov.au/Help/RSS_feeds",
+    "rights_status": "review_before_publication"
+  },
+  {
+    "id": "au-abc-politics",
+    "country": "AU",
+    "region": "AU",
+    "type": "media",
+    "enabled": true,
+    "name": "ABC Australia · Politics",
+    "site": "abc.net.au",
+    "url": "https://www.abc.net.au/news/feed/104217372/rss.xml",
+    "evidence": "https://www.abc.net.au/news/politics",
+    "rights_status": "review_before_publication"
+  },
+  {
+    "id": "gb-bbc-scotland",
+    "country": "GB",
+    "region": "GB",
+    "type": "media",
+    "enabled": true,
+    "name": "BBC · Scottish politics",
+    "site": "bbci.co.uk",
+    "url": "https://feeds.bbci.co.uk/news/scotland/scotland_politics/rss.xml",
+    "evidence": "https://www.bbc.co.uk/news/10628494",
+    "rights_status": "review_before_publication",
+    "link_hosts": [
+      "bbc.com",
+      "bbc.co.uk"
+    ]
+  },
+  {
+    "id": "gb-bbc-wales",
+    "country": "GB",
+    "region": "GB",
+    "type": "media",
+    "enabled": true,
+    "name": "BBC · Welsh politics",
+    "site": "bbci.co.uk",
+    "url": "https://feeds.bbci.co.uk/news/wales/wales_politics/rss.xml",
+    "evidence": "https://www.bbc.co.uk/news/10628494",
+    "rights_status": "review_before_publication",
+    "link_hosts": [
+      "bbc.com",
+      "bbc.co.uk"
+    ]
+  },
+  {
+    "id": "gb-bbc-northern-ireland",
+    "country": "GB",
+    "region": "GB",
+    "type": "media",
+    "enabled": true,
+    "name": "BBC · Northern Ireland politics",
+    "site": "bbci.co.uk",
+    "url": "https://feeds.bbci.co.uk/news/northern_ireland/northern_ireland_politics/rss.xml",
+    "evidence": "https://www.bbc.co.uk/news/10628494",
+    "rights_status": "review_before_publication",
+    "link_hosts": [
+      "bbc.com",
+      "bbc.co.uk"
+    ]
+  },
+  {
+    "id": "gb-uk-prime-ministers-office-10-downing-street",
+    "country": "GB",
+    "region": "GB",
+    "type": "official",
+    "enabled": true,
+    "name": "GOV.UK · Prime Minister",
+    "site": "gov.uk",
+    "url": "https://www.gov.uk/government/organisations/prime-ministers-office-10-downing-street.atom",
+    "evidence": "https://www.gov.uk/government/organisations/prime-ministers-office-10-downing-street",
+    "rights_status": "review_before_publication"
+  },
+  {
+    "id": "gb-uk-foreign-commonwealth-development-office",
+    "country": "GB",
+    "region": "GB",
+    "type": "official",
+    "enabled": true,
+    "name": "GOV.UK · Foreign affairs",
+    "site": "gov.uk",
+    "url": "https://www.gov.uk/government/organisations/foreign-commonwealth-development-office.atom",
+    "evidence": "https://www.gov.uk/government/organisations/foreign-commonwealth-development-office",
+    "rights_status": "review_before_publication"
+  },
+  {
+    "id": "gb-uk-hm-treasury",
+    "country": "GB",
+    "region": "GB",
+    "type": "official",
+    "enabled": true,
+    "name": "GOV.UK · Treasury",
+    "site": "gov.uk",
+    "url": "https://www.gov.uk/government/organisations/hm-treasury.atom",
+    "evidence": "https://www.gov.uk/government/organisations/hm-treasury",
+    "rights_status": "review_before_publication"
+  },
+  {
+    "id": "gb-uk-home-office",
+    "country": "GB",
+    "region": "GB",
+    "type": "official",
+    "enabled": true,
+    "name": "GOV.UK · Home Office",
+    "site": "gov.uk",
+    "url": "https://www.gov.uk/government/organisations/home-office.atom",
+    "evidence": "https://www.gov.uk/government/organisations/home-office",
+    "rights_status": "review_before_publication"
+  },
+  {
+    "id": "gb-uk-ministry-of-defence",
+    "country": "GB",
+    "region": "GB",
+    "type": "official",
+    "enabled": true,
+    "name": "GOV.UK · Defence",
+    "site": "gov.uk",
+    "url": "https://www.gov.uk/government/organisations/ministry-of-defence.atom",
+    "evidence": "https://www.gov.uk/government/organisations/ministry-of-defence",
+    "rights_status": "review_before_publication"
+  },
+  {
+    "id": "gb-guardian-westminster",
+    "country": "GB",
+    "region": "GB",
+    "type": "media",
+    "enabled": true,
+    "name": "The Guardian · Westminster",
+    "site": "theguardian.com",
+    "url": "https://www.theguardian.com/politics/westminster/rss",
+    "evidence": "https://www.theguardian.com/politics/westminster",
+    "rights_status": "review_before_publication"
+  },
+  {
+    "id": "de-ts-gesellschaft",
+    "country": "DE",
+    "region": "DE",
+    "type": "media",
+    "enabled": true,
+    "name": "tagesschau · Gesellschaft",
+    "site": "tagesschau.de",
+    "url": "https://www.tagesschau.de/inland/gesellschaft/index~rss2.xml",
+    "evidence": "https://www.tagesschau.de/infoservices/rssfeeds",
+    "rights_status": "review_before_publication"
+  },
+  {
+    "id": "de-ts-weltwirtschaft",
+    "country": "DE",
+    "region": "DE",
+    "type": "media",
+    "enabled": true,
+    "name": "tagesschau · Weltwirtschaft",
+    "site": "tagesschau.de",
+    "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/index~rss2.xml",
+    "evidence": "https://www.tagesschau.de/infoservices/rssfeeds",
+    "rights_status": "review_before_publication"
+  },
+  {
+    "id": "de-ts-konjunktur",
+    "country": "DE",
+    "region": "DE",
+    "type": "media",
+    "enabled": true,
+    "name": "tagesschau · Konjunktur",
+    "site": "tagesschau.de",
+    "url": "https://www.tagesschau.de/wirtschaft/konjunktur/index~rss2.xml",
+    "evidence": "https://www.tagesschau.de/infoservices/rssfeeds",
+    "rights_status": "review_before_publication"
+  },
+  {
+    "id": "de-ts-klima",
+    "country": "DE",
+    "region": "DE",
+    "type": "media",
+    "enabled": true,
+    "name": "tagesschau · Klima",
+    "site": "tagesschau.de",
+    "url": "https://www.tagesschau.de/wissen/klima/index~rss2.xml",
+    "evidence": "https://www.tagesschau.de/infoservices/rssfeeds",
+    "rights_status": "review_before_publication"
+  },
+  {
+    "id": "de-dlfk-debatte",
+    "country": "DE",
+    "region": "DE",
+    "type": "media",
+    "enabled": true,
+    "name": "Deutschlandfunk Kultur · Meinung und Debatte",
+    "site": "deutschlandfunkkultur.de",
+    "url": "https://www.deutschlandfunkkultur.de/meinung-debatte-100.rss",
+    "evidence": "https://www.deutschlandfunk.de/rss-angebot-102.html",
+    "rights_status": "review_before_publication"
+  },
+  {
+    "id": "de-spiegel-de",
+    "country": "DE",
+    "region": "DE",
+    "type": "media",
+    "enabled": true,
+    "name": "DER SPIEGEL · Deutschland",
+    "site": "spiegel.de",
+    "url": "https://www.spiegel.de/politik/deutschland/index.rss",
+    "evidence": "https://www.spiegel.de/politik/deutschland/",
+    "rights_status": "review_before_publication"
+  },
+  {
+    "id": "de-faz-inland",
+    "country": "DE",
+    "region": "DE",
+    "type": "media",
+    "enabled": true,
+    "name": "FAZ · Inland",
+    "site": "faz.net",
+    "url": "https://www.faz.net/aktuell/politik/inland/rss",
+    "evidence": "https://www.faz.net/aktuell/politik/inland/",
+    "rights_status": "review_before_publication"
+  },
+  {
+    "id": "de-zeit-politik",
+    "country": "DE",
+    "region": "DE",
+    "type": "media",
+    "enabled": true,
+    "name": "ZEIT · Politik",
+    "site": "zeit.de",
+    "url": "https://newsfeed.zeit.de/politik/index",
+    "evidence": "https://www.zeit.de/politik/",
+    "rights_status": "review_before_publication"
+  },
+  {
+    "id": "de-sz-politik",
+    "country": "DE",
+    "region": "DE",
+    "type": "media",
+    "enabled": true,
+    "name": "Süddeutsche Zeitung · Politik",
+    "site": "sueddeutsche.de",
+    "url": "https://rss.sueddeutsche.de/rss/Politik",
+    "evidence": "https://www.sueddeutsche.de/politik",
+    "rights_status": "review_before_publication"
+  }
+]

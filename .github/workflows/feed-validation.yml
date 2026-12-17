@@ -1,0 +1,22 @@
+name: Check Lab source candidates
+on:
+  push:
+    branches: ['release/lab-0.1.51']
+    paths: ['tests/feeds51.json']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          PYTHONPATH=scripts python3 - <<'PY'
+          import json,refresh
+          rows=json.load(open('tests/feeds51.json'))
+          articles,states,errors=refresh.collect(rows,workers=4)
+          for s in states:
+              print('PROBE',s['id'],s['state'],s['count'],s.get('error',''))
+          PY
