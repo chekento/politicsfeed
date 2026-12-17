@@ -13,3 +13,22 @@
 .live-catalog-settings form input { flex:1; min-width:min(245px,100%); }
 .live-catalog-settings .switch { margin:8px 0; }
 .live-catalog-settings [data-check-live-catalog] { margin:0 0 9px 5px; }
+
+/* News desk: row actions stay above headlines on narrow screens. */
+.pf-news-desk{padding:.75rem;margin:.75rem 0;border:1px solid #469bc866;border-radius:14px}
+.pf-news-desk .pill-row,.pf-release-desk{gap:.5rem}
+.pf-reading-list{margin-top:.65rem}
+.pf-reading-list summary{cursor:pointer}
+.pf-reading-entries{padding-inline-start:1.5rem}
+.pf-article-tools{justify-self:end;align-self:start;display:flex;flex-wrap:wrap;justify-content:flex-end;gap:3px;max-width:100%}
+.pf-article-tools .pf-tool{display:inline-flex;align-items:center;justify-content:center;min-width:42px;min-height:42px;border:1px solid #479cc675;border-radius:8px;color:inherit;background:transparent;font:inherit;text-decoration:none}
+.pf-article-tools .pf-tool:focus-visible,.atlas-focus .btn:focus-visible{outline:2px solid #50bae7;outline-offset:2px}
+.pf-article-tools .pf-tool[aria-pressed=true]{color:#dbac37}
+.pf-article-tools .pf-tool:disabled{opacity:.42}
+.pf-release-desk .btn{margin-inline-end:.5rem;margin-block-end:.5rem}
+.atlas-workspace .atlas-focus{padding:.5rem;border-radius:12px;border:1px solid #469bc866}
+@media(max-width:680px){
+  .articles .item .pf-article-tools{grid-column:1/-1;grid-row:1;align-self:start}
+  .articles .item .news-origin-art{grid-row:2}
+  .articles .item .news-item-body{grid-row:2}
+}

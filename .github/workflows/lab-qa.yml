@@ -1,4 +1,4 @@
-name: PoliticsFeed Lab · Atlas and feeds
+name: PoliticsFeed · Release Desk checks
 on:
   push:
     branches: ['release/lab-0.1.49-de-atlas']
@@ -20,9 +20,16 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Check packaged application and live sources
+      - name: Check packaged application and release index
         run: |
+          node --check app.js
+          node tests/test_de_atlas.cjs
+          node --test tests/release-desk.test.cjs tests/newsroom-search-variants.test.cjs
           python tests/test_android_packaging.py
+          python tests/test_release_index.py
+      - name: Probe live feeds (separate from local UI)
+        continue-on-error: true
+        run: |
           python scripts/refresh.py
           python - <<'PY'
           import json, collections
@@ -37,9 +44,12 @@ jobs:
         run: |
           python -m pip install playwright
           python -m playwright install chromium
-          python tests/atlas_lab_ui.py
+          python tests/release_desk_ui.py
+          python tests/de_atlas_ui.py
   lab:
-    if: contains(github.event.head_commit.message, '[lab-build]')
+    if: github.event.repository.private && github.ref == 'refs/heads/release/lab-0.1.49-de-atlas' && contains(github.event.head_commit.message, '[lab-build]')
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
     timeout-minutes: 14
     steps:
@@ -62,9 +72,7 @@ jobs:
             "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --install "platforms;android-35" "build-tools;35.0.0"
           fi
           mkdir -p staging/data
-          cp "$sdk/lib/apksigner.jar" staging/
           python3 scripts/refresh.py
-          cp data/news.json data/news-history.json data/source-health-history.json staging/data/
           export POLITICSFEED_LAB_KEYSTORE="$RUNNER_TEMP/temporary.jks"
           export POLITICSFEED_LAB_STORE_PASSWORD="$(openssl rand -hex 18)"
           keytool -genkeypair -keystore "$POLITICSFEED_LAB_KEYSTORE" -alias politicsfeed-lab -storepass:env POLITICSFEED_LAB_STORE_PASSWORD -keyalg RSA -keysize 3072 -dname "CN=CI ephemeral - do not distribute" -validity 1
@@ -73,11 +81,28 @@ jobs:
           cp android/build/outputs/apk/debug/*.apk staging/intermediate.apk
           "$sdk/apksigner" verify --verbose staging/intermediate.apk
           "$sdk/aapt" dump badging staging/intermediate.apk | head -1
-          sha256sum staging/*.* staging/data/*.json
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: lab-build-inputs
-          path: staging/
-          retention-days: 1
-          if-no-files-found: error
+          python3 - <<'PY'
+          from zipfile import ZipFile, ZIP_DEFLATED
+          from pathlib import Path
+          import base64, hashlib
+          # Only compiled application resources, no signing material or executable APK.
+          with ZipFile('staging/intermediate.apk') as apk, ZipFile('staging/native.zip','w',ZIP_DEFLATED) as out:
+              for f in apk.namelist():
+                  if f.startswith('assets/politicsfeed/') or f.endswith(('.RSA','.SF','MANIFEST.MF','.DSA')): continue
+                  out.writestr(f,apk.read(f))
+          raw=Path('staging/native.zip').read_bytes()
+          print('Lab shell',len(raw),hashlib.sha256(raw).hexdigest())
+          for i in range(0,len(raw),450000):
+              Path('staging/native-%02d.b64'%(i//450000)).write_bytes(base64.b64encode(raw[i:i+450000]))
+          PY
+          sha256sum data/news.json data/news-history.json data/source-health-history.json
+      - name: Save tested native resources and RSS edition to a unique private build branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f staging/native-*.b64 data/news.json data/news-history.json data/source-health-history.json
+          git commit -m "Lab native resources and RSS for $GITHUB_SHA"
+          gh auth setup-git
+          git push origin "HEAD:refs/heads/builds/lab-native-$GITHUB_RUN_ID"

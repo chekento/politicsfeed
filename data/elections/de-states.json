@@ -1,0 +1,509 @@
+{
+  "schema": 1,
+  "checked": "2026-12-17",
+  "publisher": "Die Bundeswahlleiterin",
+  "url": "https://www.bundeswahlleiterin.de/service/landtagswahlen.html",
+  "states": [
+    {
+      "code": "08",
+      "state": "Baden-Württemberg",
+      "date": "2026-03-08",
+      "url": "https://www.bundeswahlleiterin.de/service/landtagswahlen/land-8.html",
+      "eligible": 7764858,
+      "voters": 5406737,
+      "turnout": 69.6,
+      "seats": 157,
+      "rows": [
+        {
+          "name": "GRÜNE",
+          "seats": 56
+        },
+        {
+          "name": "CDU",
+          "seats": 56
+        },
+        {
+          "name": "AfD",
+          "seats": 35
+        },
+        {
+          "name": "SPD",
+          "seats": 10
+        }
+      ]
+    },
+    {
+      "code": "09",
+      "state": "Bayern",
+      "date": "2023-10-08",
+      "url": "https://www.bundeswahlleiterin.de/service/landtagswahlen/land-9.html",
+      "eligible": 9430600,
+      "voters": 6895807,
+      "turnout": 73.1,
+      "seats": 203,
+      "rows": [
+        {
+          "name": "CSU",
+          "seats": 85
+        },
+        {
+          "name": "FREIE WÄHLER",
+          "seats": 37
+        },
+        {
+          "name": "AfD",
+          "seats": 32
+        },
+        {
+          "name": "GRÜNE",
+          "seats": 32
+        },
+        {
+          "name": "SPD",
+          "seats": 17
+        }
+      ]
+    },
+    {
+      "code": "11",
+      "state": "Berlin",
+      "date": "2026-09-20",
+      "url": "https://www.bundeswahlleiterin.de/service/landtagswahlen/land-11.html",
+      "eligible": 2487318,
+      "voters": 1846344,
+      "turnout": 74.2,
+      "seats": 153,
+      "rows": [
+        {
+          "name": "Die Linke",
+          "seats": 45
+        },
+        {
+          "name": "CDU",
+          "seats": 33
+        },
+        {
+          "name": "AfD",
+          "seats": 29
+        },
+        {
+          "name": "GRÜNE",
+          "seats": 25
+        },
+        {
+          "name": "SPD",
+          "seats": 21
+        }
+      ]
+    },
+    {
+      "code": "12",
+      "state": "Brandenburg",
+      "date": "2024-09-22",
+      "url": "https://www.bundeswahlleiterin.de/service/landtagswahlen/land-12.html",
+      "eligible": 2076920,
+      "voters": 1513975,
+      "turnout": 72.9,
+      "seats": 88,
+      "rows": [
+        {
+          "name": "SPD",
+          "seats": 32
+        },
+        {
+          "name": "AfD",
+          "seats": 30
+        },
+        {
+          "name": "BSW",
+          "seats": 14
+        },
+        {
+          "name": "CDU",
+          "seats": 12
+        }
+      ]
+    },
+    {
+      "code": "04",
+      "state": "Bremen",
+      "date": "2023-05-14",
+      "url": "https://www.bundeswahlleiterin.de/service/landtagswahlen/land-4.html",
+      "eligible": 460778,
+      "voters": 262099,
+      "turnout": 56.9,
+      "seats": 87,
+      "rows": [
+        {
+          "name": "SPD",
+          "seats": 27
+        },
+        {
+          "name": "CDU",
+          "seats": 24
+        },
+        {
+          "name": "GRÜNE",
+          "seats": 11
+        },
+        {
+          "name": "DIE LINKE",
+          "seats": 10
+        },
+        {
+          "name": "BIW",
+          "seats": 10
+        },
+        {
+          "name": "FDP",
+          "seats": 5
+        }
+      ]
+    },
+    {
+      "code": "02",
+      "state": "Hamburg",
+      "date": "2025-03-02",
+      "url": "https://www.bundeswahlleiterin.de/service/landtagswahlen/land-2.html",
+      "eligible": 1313043,
+      "voters": 887742,
+      "turnout": 67.6,
+      "seats": 121,
+      "rows": [
+        {
+          "name": "SPD",
+          "seats": 45
+        },
+        {
+          "name": "CDU",
+          "seats": 26
+        },
+        {
+          "name": "GRÜNE",
+          "seats": 25
+        },
+        {
+          "name": "Die Linke",
+          "seats": 15
+        },
+        {
+          "name": "AfD",
+          "seats": 10
+        }
+      ]
+    },
+    {
+      "code": "06",
+      "state": "Hessen",
+      "date": "2023-10-08",
+      "url": "https://www.bundeswahlleiterin.de/service/landtagswahlen/land-6.html",
+      "eligible": 4332235,
+      "voters": 2858313,
+      "turnout": 66,
+      "seats": 133,
+      "rows": [
+        {
+          "name": "CDU",
+          "seats": 52
+        },
+        {
+          "name": "AfD",
+          "seats": 28
+        },
+        {
+          "name": "SPD",
+          "seats": 23
+        },
+        {
+          "name": "GRÜNE",
+          "seats": 22
+        },
+        {
+          "name": "FDP",
+          "seats": 8
+        }
+      ]
+    },
+    {
+      "code": "13",
+      "state": "Mecklenburg-Vorpommern",
+      "date": "2026-09-20",
+      "url": "https://www.bundeswahlleiterin.de/service/landtagswahlen/land-13.html",
+      "eligible": 1312565,
+      "voters": 1024118,
+      "turnout": 78,
+      "seats": 71,
+      "rows": [
+        {
+          "name": "AfD",
+          "seats": 32
+        },
+        {
+          "name": "SPD",
+          "seats": 29
+        },
+        {
+          "name": "Die Linke",
+          "seats": 5
+        },
+        {
+          "name": "GRÜNE",
+          "seats": 5
+        }
+      ]
+    },
+    {
+      "code": "03",
+      "state": "Niedersachsen",
+      "date": "2022-10-09",
+      "url": "https://www.bundeswahlleiterin.de/service/landtagswahlen/land-3.html",
+      "eligible": 6064738,
+      "voters": 3657967,
+      "turnout": 60.3,
+      "seats": 146,
+      "rows": [
+        {
+          "name": "SPD",
+          "seats": 57
+        },
+        {
+          "name": "CDU",
+          "seats": 47
+        },
+        {
+          "name": "GRÜNE",
+          "seats": 24
+        },
+        {
+          "name": "AfD",
+          "seats": 18
+        }
+      ]
+    },
+    {
+      "code": "05",
+      "state": "Nordrhein-Westfalen",
+      "date": "2022-05-15",
+      "url": "https://www.bundeswahlleiterin.de/service/landtagswahlen/land-5.html",
+      "eligible": 12965858,
+      "voters": 7200293,
+      "turnout": 55.5,
+      "seats": 195,
+      "rows": [
+        {
+          "name": "CDU",
+          "seats": 76
+        },
+        {
+          "name": "SPD",
+          "seats": 56
+        },
+        {
+          "name": "GRÜNE",
+          "seats": 39
+        },
+        {
+          "name": "FDP",
+          "seats": 12
+        },
+        {
+          "name": "AfD",
+          "seats": 12
+        }
+      ]
+    },
+    {
+      "code": "07",
+      "state": "Rheinland-Pfalz",
+      "date": "2026-03-22",
+      "url": "https://www.bundeswahlleiterin.de/service/landtagswahlen/land-7.html",
+      "eligible": 2990064,
+      "voters": 2046542,
+      "turnout": 68.4,
+      "seats": 105,
+      "rows": [
+        {
+          "name": "CDU",
+          "seats": 39
+        },
+        {
+          "name": "SPD",
+          "seats": 32
+        },
+        {
+          "name": "AfD",
+          "seats": 24
+        },
+        {
+          "name": "GRÜNE",
+          "seats": 10
+        }
+      ],
+      "crosscheck": "https://www.wahlen.rlp.de/fileadmin/wahlen.rlp.de/dokumente-wahlen/ltw/PDF/Bekanntmachung_Endergebnis_2026/LW2026_Bekanntmachung_Endergebnis_UEbersicht_1c.pdf"
+    },
+    {
+      "code": "10",
+      "state": "Saarland",
+      "date": "2022-03-27",
+      "url": "https://www.bundeswahlleiterin.de/service/landtagswahlen/land-10.html",
+      "eligible": 746307,
+      "voters": 458113,
+      "turnout": 61.4,
+      "seats": 51,
+      "rows": [
+        {
+          "name": "SPD",
+          "seats": 29
+        },
+        {
+          "name": "CDU",
+          "seats": 19
+        },
+        {
+          "name": "AfD",
+          "seats": 3
+        }
+      ]
+    },
+    {
+      "code": "14",
+      "state": "Sachsen",
+      "date": "2024-09-01",
+      "url": "https://www.bundeswahlleiterin.de/service/landtagswahlen/land-14.html",
+      "eligible": 3182683,
+      "voters": 2367607,
+      "turnout": 74.4,
+      "seats": 120,
+      "rows": [
+        {
+          "name": "CDU",
+          "seats": 41
+        },
+        {
+          "name": "AfD",
+          "seats": 40
+        },
+        {
+          "name": "BSW",
+          "seats": 15
+        },
+        {
+          "name": "SPD",
+          "seats": 10
+        },
+        {
+          "name": "GRÜNE",
+          "seats": 7
+        },
+        {
+          "name": "DIE LINKE",
+          "seats": 6
+        },
+        {
+          "name": "FREIE WÄHLER",
+          "seats": 1
+        }
+      ]
+    },
+    {
+      "code": "15",
+      "state": "Sachsen-Anhalt",
+      "date": "2026-09-06",
+      "url": "https://www.bundeswahlleiterin.de/service/landtagswahlen/land-15.html",
+      "eligible": 1706852,
+      "voters": 1327991,
+      "turnout": 77.8,
+      "seats": 83,
+      "rows": [
+        {
+          "name": "AfD",
+          "seats": 39
+        },
+        {
+          "name": "CDU",
+          "seats": 15
+        },
+        {
+          "name": "SPD",
+          "seats": 8
+        },
+        {
+          "name": "GRÜNE",
+          "seats": 8
+        },
+        {
+          "name": "Die Linke",
+          "seats": 8
+        },
+        {
+          "name": "BSW",
+          "seats": 5
+        }
+      ]
+    },
+    {
+      "code": "01",
+      "state": "Schleswig-Holstein",
+      "date": "2022-05-08",
+      "url": "https://www.bundeswahlleiterin.de/service/landtagswahlen/land-1.html",
+      "eligible": 2314417,
+      "voters": 1396747,
+      "turnout": 60.3,
+      "seats": 69,
+      "rows": [
+        {
+          "name": "CDU",
+          "seats": 34
+        },
+        {
+          "name": "GRÜNE",
+          "seats": 14
+        },
+        {
+          "name": "SPD",
+          "seats": 12
+        },
+        {
+          "name": "FDP",
+          "seats": 5
+        },
+        {
+          "name": "SSW",
+          "seats": 4
+        }
+      ]
+    },
+    {
+      "code": "16",
+      "state": "Thüringen",
+      "date": "2024-09-01",
+      "url": "https://www.bundeswahlleiterin.de/service/landtagswahlen/land-16.html",
+      "eligible": 1655670,
+      "voters": 1218089,
+      "turnout": 73.6,
+      "seats": 88,
+      "rows": [
+        {
+          "name": "AfD",
+          "seats": 32
+        },
+        {
+          "name": "CDU",
+          "seats": 23
+        },
+        {
+          "name": "BSW",
+          "seats": 15
+        },
+        {
+          "name": "DIE LINKE",
+          "seats": 12
+        },
+        {
+          "name": "SPD",
+          "seats": 6
+        }
+      ]
+    }
+  ]
+}

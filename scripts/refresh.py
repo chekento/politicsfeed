@@ -242,6 +242,15 @@ def snapshot_articles(articles, limit=MAX_TOTAL):
         if not article["stale"] and article["region"] == country and COUNTRY_CODE.fullmatch(country) and country not in countries:
             reserved.add(article["id"])
             countries.add(country)
+    # Match the Android client's minimum representation per source.
+    feeds = set()
+    for row in ordered:
+        if len(reserved) >= limit:
+            break
+        source = row.get("source_id")
+        if source and not row["stale"] and source not in feeds:
+            feeds.add(source)
+            reserved.add(row["id"])
     remaining = limit - len(reserved)
     selected = []
     for article in ordered:

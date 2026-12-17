@@ -13,7 +13,7 @@ import java.util.concurrent.TimeUnit;
 final class LiveCatalogFetch {
     private static final Map<String,Integer> LIMITS=Map.of("elections.json",512*1024,
         "parties.json",8*1024*1024,"governments.json",1024*1024,"regions.json",6*1024*1024,
-        "news.json",SnapshotValidator.MAX_BYTES);
+        "news.json",SnapshotValidator.MAX_BYTES,"app-releases.json",128*1024);
 
     static final class MissingPackage extends IOException {}
 
@@ -43,7 +43,7 @@ final class LiveCatalogFetch {
         connection.setRequestProperty("User-Agent","PoliticsFeed Catalog/1");
         try{
             int status=connection.getResponseCode();
-            if(status==404&&file.equals("news.json"))throw new MissingPackage();
+            if(status==404&&(file.equals("news.json")||file.equals("app-releases.json")))throw new MissingPackage();
             if(status!=200)throw new IOException("Catalog HTTP status");
             String type=connection.getContentType();
             if(type==null||!type.toLowerCase(Locale.ROOT).matches("application/(?:[a-z0-9_.+-]+\\+)?json(?:\\s*;.*)?"))

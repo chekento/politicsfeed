@@ -14,28 +14,6 @@
       "rights_status": "review_before_publication"
     },
     {
-      "id": "bt-hib",
-      "name": "Bundestag · Kurzmeldungen (hib)",
-      "type": "official",
-      "region": "DE",
-      "country": "DE",
-      "url": "https://www.bundestag.de/static/appdata/includes/rss/hib.rss",
-      "site": "bundestag.de",
-      "enabled": true,
-      "rights_status": "review_before_publication"
-    },
-    {
-      "id": "bt-press",
-      "name": "Bundestag · Pressemitteilungen",
-      "type": "official",
-      "region": "DE",
-      "country": "DE",
-      "url": "https://www.bundestag.de/static/appdata/includes/rss/pressemitteilungen.rss",
-      "site": "bundestag.de",
-      "enabled": true,
-      "rights_status": "review_before_publication"
-    },
-    {
       "id": "breg",
       "name": "Bundesregierung · Aktuelles",
       "type": "official",
@@ -60,69 +38,12 @@
       "usage_note": "Exact feed URL discovered on the official Landesportal page (including nn query parameter). If unreachable, do not block any other feed; respect access controls."
     },
     {
-      "id": "sh-news",
-      "name": "Schleswig-Holstein · Meldungen",
-      "type": "official",
-      "region": "SH",
-      "country": "DE",
-      "url": "https://www.schleswig-holstein.de/DE/landesportal/service/RSS/RSS_Startseitenmeldungen/RSSNewsfeed_Startseitenmeldungen.xml?nn=a538b314-dfbb-490b-8875-8150c3745a98",
-      "site": "schleswig-holstein.de",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.schleswig-holstein.de/DE/landesportal/service/RSS/rss_node",
-      "usage_note": "Exact feed URL discovered on the official Landesportal page (including nn query parameter). If unreachable, do not block any other feed; respect access controls."
-    },
-    {
       "id": "ts-politics",
       "name": "tagesschau · Innenpolitik",
       "type": "media",
       "region": "DE",
       "country": "DE",
       "url": "https://www.tagesschau.de/inland/innenpolitik/index~rss2.xml",
-      "site": "tagesschau.de",
-      "enabled": true,
-      "rights_status": "review_before_publication"
-    },
-    {
-      "id": "ts-europe",
-      "name": "tagesschau · Europa",
-      "type": "media",
-      "region": "GLOBAL",
-      "country": "GLOBAL",
-      "url": "https://www.tagesschau.de/ausland/europa/index~rss2.xml",
-      "site": "tagesschau.de",
-      "enabled": true,
-      "rights_status": "review_before_publication"
-    },
-    {
-      "id": "ts-world",
-      "name": "tagesschau · Ausland",
-      "type": "media",
-      "region": "GLOBAL",
-      "country": "GLOBAL",
-      "url": "https://www.tagesschau.de/ausland/index~rss2.xml",
-      "site": "tagesschau.de",
-      "enabled": true,
-      "rights_status": "review_before_publication"
-    },
-    {
-      "id": "ts-sh",
-      "name": "tagesschau · Schleswig-Holstein",
-      "type": "media",
-      "region": "SH",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/inland/regional/schleswigholstein/index~rss2.xml",
-      "site": "tagesschau.de",
-      "enabled": true,
-      "rights_status": "review_before_publication"
-    },
-    {
-      "id": "ts-fact",
-      "name": "tagesschau · Faktenfinder",
-      "type": "media",
-      "region": "DE",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/faktenfinder/index~rss2.xml",
       "site": "tagesschau.de",
       "enabled": true,
       "rights_status": "review_before_publication"
@@ -137,269 +58,6 @@
       "site": "news.un.org",
       "enabled": true,
       "rights_status": "review_before_publication"
-    },
-    {
-      "id": "un-geneva",
-      "name": "UN News · Geneva",
-      "type": "official",
-      "region": "GLOBAL",
-      "country": "GLOBAL",
-      "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
-      "site": "news.un.org",
-      "enabled": false,
-      "rights_status": "review_before_publication"
-    },
-    {
-      "id": "ts-state-bw",
-      "name": "tagesschau · Baden-Württemberg",
-      "type": "media",
-      "region": "BW",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/index~rss2.xml",
-      "site": "tagesschau.de",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
-    },
-    {
-      "id": "ts-state-by",
-      "name": "tagesschau · Bayern",
-      "type": "media",
-      "region": "BY",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/inland/regional/bayern/index~rss2.xml",
-      "site": "tagesschau.de",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
-    },
-    {
-      "id": "ts-state-be",
-      "name": "tagesschau · Berlin",
-      "type": "media",
-      "region": "BE",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/inland/regional/berlin/index~rss2.xml",
-      "site": "tagesschau.de",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
-    },
-    {
-      "id": "ts-state-bb",
-      "name": "tagesschau · Brandenburg",
-      "type": "media",
-      "region": "BB",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/inland/regional/brandenburg/index~rss2.xml",
-      "site": "tagesschau.de",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
-    },
-    {
-      "id": "ts-state-hb",
-      "name": "tagesschau · Bremen",
-      "type": "media",
-      "region": "HB",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/inland/regional/bremen/index~rss2.xml",
-      "site": "tagesschau.de",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
-    },
-    {
-      "id": "ts-state-hh",
-      "name": "tagesschau · Hamburg",
-      "type": "media",
-      "region": "HH",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/inland/regional/hamburg/index~rss2.xml",
-      "site": "tagesschau.de",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
-    },
-    {
-      "id": "ts-state-he",
-      "name": "tagesschau · Hessen",
-      "type": "media",
-      "region": "HE",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/inland/regional/hessen/index~rss2.xml",
-      "site": "tagesschau.de",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
-    },
-    {
-      "id": "ts-state-mv",
-      "name": "tagesschau · Mecklenburg-Vorpommern",
-      "type": "media",
-      "region": "MV",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/index~rss2.xml",
-      "site": "tagesschau.de",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
-    },
-    {
-      "id": "ts-state-ni",
-      "name": "tagesschau · Niedersachsen",
-      "type": "media",
-      "region": "NI",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/inland/regional/niedersachsen/index~rss2.xml",
-      "site": "tagesschau.de",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
-    },
-    {
-      "id": "ts-state-nw",
-      "name": "tagesschau · Nordrhein-Westfalen",
-      "type": "media",
-      "region": "NW",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/index~rss2.xml",
-      "site": "tagesschau.de",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
-    },
-    {
-      "id": "ts-state-rp",
-      "name": "tagesschau · Rheinland-Pfalz",
-      "type": "media",
-      "region": "RP",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/inland/regional/rheinlandpfalz/index~rss2.xml",
-      "site": "tagesschau.de",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
-    },
-    {
-      "id": "ts-state-sl",
-      "name": "tagesschau · Saarland",
-      "type": "media",
-      "region": "SL",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/inland/regional/saarland/index~rss2.xml",
-      "site": "tagesschau.de",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
-    },
-    {
-      "id": "ts-state-sn",
-      "name": "tagesschau · Sachsen",
-      "type": "media",
-      "region": "SN",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/inland/regional/sachsen/index~rss2.xml",
-      "site": "tagesschau.de",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
-    },
-    {
-      "id": "ts-state-st",
-      "name": "tagesschau · Sachsen-Anhalt",
-      "type": "media",
-      "region": "ST",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/inland/regional/sachsenanhalt/index~rss2.xml",
-      "site": "tagesschau.de",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
-    },
-    {
-      "id": "ts-state-th",
-      "name": "tagesschau · Thüringen",
-      "type": "media",
-      "region": "TH",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/inland/regional/thueringen/index~rss2.xml",
-      "site": "tagesschau.de",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
-    },
-    {
-      "id": "ts-inland",
-      "name": "tagesschau · Inland",
-      "type": "media",
-      "region": "DE",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/inland/index~rss2.xml",
-      "site": "tagesschau.de",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
-    },
-    {
-      "id": "ts-investigativ",
-      "name": "tagesschau · Investigativ",
-      "type": "media",
-      "region": "DE",
-      "country": "DE",
-      "url": "https://www.tagesschau.de/investigativ/index~rss2.xml",
-      "site": "tagesschau.de",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
-    },
-    {
-      "id": "ts-africa",
-      "name": "tagesschau · Afrika",
-      "type": "media",
-      "region": "GLOBAL",
-      "country": "GLOBAL",
-      "url": "https://www.tagesschau.de/ausland/afrika/index~rss2.xml",
-      "site": "tagesschau.de",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
-    },
-    {
-      "id": "ts-asia",
-      "name": "tagesschau · Asien",
-      "type": "media",
-      "region": "GLOBAL",
-      "country": "GLOBAL",
-      "url": "https://www.tagesschau.de/ausland/asien/index~rss2.xml",
-      "site": "tagesschau.de",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
-    },
-    {
-      "id": "ts-americas",
-      "name": "tagesschau · Amerika",
-      "type": "media",
-      "region": "GLOBAL",
-      "country": "GLOBAL",
-      "url": "https://www.tagesschau.de/ausland/amerika/index~rss2.xml",
-      "site": "tagesschau.de",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
-    },
-    {
-      "id": "ts-oceania",
-      "name": "tagesschau · Ozeanien",
-      "type": "media",
-      "region": "GLOBAL",
-      "country": "GLOBAL",
-      "url": "https://www.tagesschau.de/ausland/ozeanien/index~rss2.xml",
-      "site": "tagesschau.de",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
     },
     {
       "id": "eu-commission-en",
@@ -438,181 +96,12 @@
       "evidence": "https://www.ndr.de/service/technische_hilfe/RSS-NDR-Schlagzeilen-per-Feed-abonnieren%2Crssndr101.html"
     },
     {
-      "id": "ndr-hh",
-      "name": "NDR · Hamburg",
-      "type": "media",
-      "region": "HH",
-      "country": "DE",
-      "url": "https://www.ndr.de/nachrichten/hamburg/index~rss2.xml",
-      "site": "ndr.de",
-      "enabled": false,
-      "rights_status": "permission_required_for_commercial_use",
-      "evidence": "https://www.ndr.de/service/technische_hilfe/RSS-NDR-Schlagzeilen-per-Feed-abonnieren%2Crssndr101.html"
-    },
-    {
-      "id": "ndr-mv",
-      "name": "NDR · Mecklenburg-Vorpommern",
-      "type": "media",
-      "region": "MV",
-      "country": "DE",
-      "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/index~rss2.xml",
-      "site": "ndr.de",
-      "enabled": false,
-      "rights_status": "permission_required_for_commercial_use",
-      "evidence": "https://www.ndr.de/service/technische_hilfe/RSS-NDR-Schlagzeilen-per-Feed-abonnieren%2Crssndr101.html"
-    },
-    {
-      "id": "ndr-ni",
-      "name": "NDR · Niedersachsen",
-      "type": "media",
-      "region": "NI",
-      "country": "DE",
-      "url": "https://www.ndr.de/nachrichten/niedersachsen/index~rss2.xml",
-      "site": "ndr.de",
-      "enabled": false,
-      "rights_status": "permission_required_for_commercial_use",
-      "evidence": "https://www.ndr.de/service/technische_hilfe/RSS-NDR-Schlagzeilen-per-Feed-abonnieren%2Crssndr101.html"
-    },
-    {
       "id": "bbc-world",
       "name": "BBC · World",
       "type": "media",
       "region": "GLOBAL",
       "country": "GLOBAL",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
-      "site": "bbci.co.uk",
-      "enabled": false,
-      "feed_hosts": [
-        "bbci.co.uk"
-      ],
-      "link_hosts": [
-        "bbc.com",
-        "bbc.co.uk"
-      ],
-      "rights_status": "permission_required_for_commercial_use",
-      "evidence": "https://www.bbc.co.uk/news/10628494"
-    },
-    {
-      "id": "bbc-europe",
-      "name": "BBC · Europe",
-      "type": "media",
-      "region": "GLOBAL",
-      "country": "GLOBAL",
-      "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
-      "site": "bbci.co.uk",
-      "enabled": false,
-      "feed_hosts": [
-        "bbci.co.uk"
-      ],
-      "link_hosts": [
-        "bbc.com",
-        "bbc.co.uk"
-      ],
-      "rights_status": "permission_required_for_commercial_use",
-      "evidence": "https://www.bbc.co.uk/news/10628494"
-    },
-    {
-      "id": "bbc-africa",
-      "name": "BBC · Africa",
-      "type": "media",
-      "region": "GLOBAL",
-      "country": "GLOBAL",
-      "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
-      "site": "bbci.co.uk",
-      "enabled": false,
-      "feed_hosts": [
-        "bbci.co.uk"
-      ],
-      "link_hosts": [
-        "bbc.com",
-        "bbc.co.uk"
-      ],
-      "rights_status": "permission_required_for_commercial_use",
-      "evidence": "https://www.bbc.co.uk/news/10628494"
-    },
-    {
-      "id": "bbc-asia",
-      "name": "BBC · Asia",
-      "type": "media",
-      "region": "GLOBAL",
-      "country": "GLOBAL",
-      "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
-      "site": "bbci.co.uk",
-      "enabled": false,
-      "feed_hosts": [
-        "bbci.co.uk"
-      ],
-      "link_hosts": [
-        "bbc.com",
-        "bbc.co.uk"
-      ],
-      "rights_status": "permission_required_for_commercial_use",
-      "evidence": "https://www.bbc.co.uk/news/10628494"
-    },
-    {
-      "id": "bbc-namerica",
-      "name": "BBC · USA/Canada",
-      "type": "media",
-      "region": "GLOBAL",
-      "country": "GLOBAL",
-      "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
-      "site": "bbci.co.uk",
-      "enabled": false,
-      "feed_hosts": [
-        "bbci.co.uk"
-      ],
-      "link_hosts": [
-        "bbc.com",
-        "bbc.co.uk"
-      ],
-      "rights_status": "permission_required_for_commercial_use",
-      "evidence": "https://www.bbc.co.uk/news/10628494"
-    },
-    {
-      "id": "bbc-samerica",
-      "name": "BBC · Latin America",
-      "type": "media",
-      "region": "GLOBAL",
-      "country": "GLOBAL",
-      "url": "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml",
-      "site": "bbci.co.uk",
-      "enabled": false,
-      "feed_hosts": [
-        "bbci.co.uk"
-      ],
-      "link_hosts": [
-        "bbc.com",
-        "bbc.co.uk"
-      ],
-      "rights_status": "permission_required_for_commercial_use",
-      "evidence": "https://www.bbc.co.uk/news/10628494"
-    },
-    {
-      "id": "bbc-mideast",
-      "name": "BBC · Middle East",
-      "type": "media",
-      "region": "GLOBAL",
-      "country": "GLOBAL",
-      "url": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
-      "site": "bbci.co.uk",
-      "enabled": false,
-      "feed_hosts": [
-        "bbci.co.uk"
-      ],
-      "link_hosts": [
-        "bbc.com",
-        "bbc.co.uk"
-      ],
-      "rights_status": "permission_required_for_commercial_use",
-      "evidence": "https://www.bbc.co.uk/news/10628494"
-    },
-    {
-      "id": "bbc-uk",
-      "name": "BBC · UK Politics",
-      "type": "media",
-      "region": "GLOBAL",
-      "country": "GLOBAL",
-      "url": "https://feeds.bbci.co.uk/news/politics/rss.xml",
       "site": "bbci.co.uk",
       "enabled": false,
       "feed_hosts": [
@@ -640,20 +129,6 @@
       "usage_note": "Only titles and publisher URLs. Crown content may be reproduced accurately with attribution; exclude third-party material, images and official logos. OBSERVED: HTTP 403 in GitHub Actions refresh 2026-11-10 22:26 UTC. Paused to respect publisher access controls; do not bypass. Retain feed as reference and reassess official syndication policy/other accessible approved channels."
     },
     {
-      "id": "nz-beehive-localgov",
-      "name": "New Zealand Government · Local Government portfolio",
-      "type": "official",
-      "region": "NZ",
-      "country": "NZ",
-      "url": "https://www.beehive.govt.nz/taxonomy/term/6727/feed",
-      "site": "beehive.govt.nz",
-      "enabled": false,
-      "rights_status": "public_feed_documented_but_automated_access_http403_paused",
-      "evidence": "https://www.beehive.govt.nz/feeds",
-      "licence_url": "https://www.beehive.govt.nz/copyright",
-      "usage_note": "Official local-government portfolio RSS; original publisher attribution only. OBSERVED: HTTP 403 in GitHub Actions refresh 2026-11-10 22:26 UTC. Paused to respect publisher access controls; do not bypass. Retain feed as reference and reassess official syndication policy/other accessible approved channels."
-    },
-    {
       "id": "nz-rnz-political",
       "name": "Radio New Zealand · Political headlines",
       "type": "media",
@@ -678,34 +153,6 @@
       "rights_status": "publisher_offers_public_rss_title_syndication",
       "evidence": "https://www.ungeneva.org/en/news-media/rss",
       "usage_note": "UN Geneva explicitly offers this public RSS for headlines; store title and outbound article link only, attribution required; no article body or images. Independent of un-world endpoint."
-    },
-    {
-      "id": "un-geneva-meetings",
-      "name": "United Nations Geneva · Meeting Summaries",
-      "type": "official",
-      "region": "GLOBAL",
-      "country": "GLOBAL",
-      "url": "https://www.ungeneva.org/news-media/meeting-summaries-list/rss.xml",
-      "site": "ungeneva.org",
-      "enabled": true,
-      "rights_status": "publisher_offers_public_rss_title_syndication",
-      "evidence": "https://www.ungeneva.org/en/news-media/rss",
-      "verified_at": "2026-11-27",
-      "usage_note": "Publisher syndication page lists this feed. Include only title, publication date, source and outbound link."
-    },
-    {
-      "id": "un-geneva-press-conferences",
-      "name": "United Nations Geneva · Press Conferences",
-      "type": "official",
-      "region": "GLOBAL",
-      "country": "GLOBAL",
-      "url": "https://www.ungeneva.org/news-media/press-conferences-list/rss.xml",
-      "site": "ungeneva.org",
-      "enabled": true,
-      "rights_status": "publisher_offers_public_rss_title_syndication",
-      "evidence": "https://www.ungeneva.org/en/news-media/rss",
-      "verified_at": "2026-11-27",
-      "usage_note": "Publisher syndication page lists this feed. Include only title, publication date, source and outbound link."
     },
     {
       "id": "au-rba-media",
@@ -794,20 +241,6 @@
       "usage_note": "Öffentlich angebotener RSS-/Atom-Feed. Nur Überschrift, Herkunft, Datum und Original-Link; keine Artikeltexte oder Bilder. Amtlicher Quellentyp bedeutet keine unabhängige journalistische Prüfung. Abrufstatus wird separat gemessen."
     },
     {
-      "id": "us-govinfo-presidential",
-      "name": "USA · GovInfo Präsidentendokumente",
-      "type": "official",
-      "country": "US",
-      "region": "US",
-      "site": "govinfo.gov",
-      "url": "https://www.govinfo.gov/rss/dcpd.xml",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.govinfo.gov/feeds",
-      "verified_at": "2026-11-14",
-      "usage_note": "Öffentlich angebotener RSS-/Atom-Feed. Nur Überschrift, Herkunft, Datum und Original-Link; keine Artikeltexte oder Bilder. Amtlicher Quellentyp bedeutet keine unabhängige journalistische Prüfung. Abrufstatus wird separat gemessen."
-    },
-    {
       "id": "ca-government-news",
       "name": "Kanada · Regierung Nationale Nachrichten",
       "type": "official",
@@ -862,20 +295,6 @@
       "region": "SE",
       "country": "SE",
       "url": "https://data.riksdagen.se/dokumentlista/?avd=dokument&doktyp=prop&sort=datum&sortorder=desc&utformat=rss",
-      "site": "riksdagen.se",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.riksdagen.se/sv/aktuellt/folj-och-prenumerera/bevaka-via-rss/",
-      "source_checked_on": "2026-11-14",
-      "usage_note": "Publisher-linked public RSS. Title/link/date metadata only; no text, images, audio or video downloaded. Source country describes the publisher, not the event location. Current reachability is recorded by the collector; access restrictions are respected."
-    },
-    {
-      "id": "se-riksdag-decisions",
-      "name": "Sveriges riksdag · Beschlüsse",
-      "type": "official",
-      "region": "SE",
-      "country": "SE",
-      "url": "https://data.riksdagen.se/dokumentlista/?avd=dokument&doktyp=bet&beslutad=1&sort=beslutsdag&sortorder=desc&utformat=rss",
       "site": "riksdagen.se",
       "enabled": true,
       "rights_status": "review_before_publication",
@@ -1132,649 +551,205 @@
       "source_checked_on": "2026-11-27"
     },
     {
-      "id": "jp-digital-agency-en",
-      "name": "Japan · Digital Agency · Englisch",
-      "country": "JP",
-      "site": "digital.go.jp",
-      "url": "https://www.digital.go.jp/en/rss/news.xml",
-      "evidence": "https://www.digital.go.jp/en/rss",
-      "licence_url": "https://www.digital.go.jp/en/copyright-policy",
-      "attribution_name": "Digital Agency, Government of Japan",
-      "rights_status": "publisher_public_data_license_v1",
-      "usage_note": "Herausgeber nennt PDL 1.0 für eigene Inhalte. Titel und Datum mit Original-Link und Verweis auf die Nutzungsbedingungen.",
-      "type": "official",
-      "region": "JP",
-      "enabled": true,
-      "preserve_titles": true,
-      "source_checked_on": "2026-11-27"
-    },
-    {
-      "id": "bt-wissenschaftlichedienste",
-      "name": "Bundestag · Wissenschaftliche Dienste",
+      "id": "bpb-133223",
+      "name": "Bundeszentrale für politische Bildung · Online-Angebote",
       "type": "official",
       "region": "DE",
       "country": "DE",
-      "url": "https://www.bundestag.de/static/appdata/includes/rss/wissenschaftlichedienste.rss",
-      "site": "bundestag.de",
+      "url": "https://www.bpb.de/rss-feed/133223.rss",
+      "site": "bpb.de",
       "enabled": true,
       "rights_status": "review_before_publication",
-      "evidence": "https://www.bundestag.de/services/rss/",
+      "directory_de": "https://www.bpb.de/die-bpb/ueber-uns/service/rss/"
+    },
+    {
+      "id": "be-fin-presse",
+      "name": "Berliner Senatsverwaltung für Finanzen · Hausleitung",
+      "type": "official",
+      "region": "BE",
+      "country": "DE",
+      "url": "https://www.berlin.de/sen/finanzen/presse/index.php/rss",
+      "site": "berlin.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.berlin.de/sen/finanzen/presse/artikel.86786.php"
+    },
+    {
+      "id": "de-ext-dlf-0",
+      "name": "Deutschlandfunk · Nachrichten",
+      "type": "media",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.deutschlandfunk.de/nachrichten-100.rss",
+      "site": "deutschlandfunk.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.deutschlandfunk.de/rss-angebot-102.html",
       "link_hosts": [
-        "bundestag.de",
-        "bundestag.bund.de"
+        "deutschlandfunkkultur.de",
+        "deutschlandfunk.de"
       ]
     },
     {
-      "id": "bt-drucksachen",
-      "name": "Bundestag · Drucksachen",
+      "id": "de-ext-bb-lt-2",
+      "name": "Landtag Brandenburg · Drucksachen",
+      "type": "official",
+      "region": "BB",
+      "country": "DE",
+      "url": "https://www.parlamentsdokumentation.brandenburg.de/cgi-bin/pardok-cache.pl?id=98",
+      "site": "parlamentsdokumentation.brandenburg.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.landtag.brandenburg.de/de/rss-infodienste/12411",
+      "link_hosts": [
+        "landtag.brandenburg.de",
+        "parlamentsdokumentation.brandenburg.de"
+      ]
+    },
+    {
+      "id": "by-stmi-pressemitteilungen",
+      "name": "Bayerisches Innenministerium · Pressemitteilungen",
+      "type": "official",
+      "region": "BY",
+      "country": "DE",
+      "url": "https://www.stmi.bayern.de/news/rss/pressemitteilungen?type=9818",
+      "site": "stmi.bayern.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.stmi.bayern.de/service/rss-service/"
+    },
+    {
+      "id": "de-ext-bb-lt-1",
+      "name": "Landtag Brandenburg · Pressemitteilungen",
+      "type": "official",
+      "region": "BB",
+      "country": "DE",
+      "url": "https://www.landtag.brandenburg.de/cms/detail.php?template=ltbrb_rss_d",
+      "site": "landtag.brandenburg.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.landtag.brandenburg.de/de/rss-infodienste/12411",
+      "link_hosts": [
+        "landtag.brandenburg.de",
+        "parlamentsdokumentation.brandenburg.de"
+      ]
+    },
+    {
+      "id": "de-ext-dlf-8",
+      "name": "Deutschlandfunk Kultur · Politik",
+      "type": "media",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.deutschlandfunkkultur.de/politik-114.rss",
+      "site": "deutschlandfunkkultur.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.deutschlandfunk.de/rss-angebot-102.html",
+      "link_hosts": [
+        "deutschlandfunkkultur.de",
+        "deutschlandfunk.de"
+      ]
+    },
+    {
+      "id": "de-destatis",
+      "name": "Statistisches Bundesamt · Pressemitteilungen",
       "type": "official",
       "region": "DE",
       "country": "DE",
-      "url": "https://www.bundestag.de/static/appdata/includes/rss/drucksachen.rss",
-      "site": "bundestag.de",
+      "url": "https://www.destatis.de/SiteGlobals/Functions/RSSFeed/DE/RSSNewsfeed/Aktuell.xml",
+      "site": "destatis.de",
       "enabled": true,
       "rights_status": "review_before_publication",
-      "evidence": "https://www.bundestag.de/services/rss/",
-      "link_hosts": [
-        "bundestag.de",
-        "bundestag.bund.de"
-      ]
+      "directory_de": "https://www.destatis.de/DE/Service/RSS/_inhalt.html"
     },
     {
-      "id": "bt-plenarprotokolle",
-      "name": "Bundestag · Plenarprotokolle",
+      "id": "de-ext-np",
+      "name": "netzpolitik.org · Digitalpolitik",
+      "type": "media",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://netzpolitik.org/feed",
+      "site": "netzpolitik.org",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://netzpolitik.org/ticker/"
+    },
+    {
+      "id": "de-ext-he-ds",
+      "name": "Hessen · Datenschutz und Informationsfreiheit",
+      "type": "official",
+      "region": "HE",
+      "country": "DE",
+      "url": "https://datenschutz.hessen.de/presse-feed/all",
+      "site": "datenschutz.hessen.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://datenschutz.hessen.de/presse-0"
+    },
+    {
+      "id": "de-bundesbank",
+      "name": "Deutsche Bundesbank · Nachrichten",
       "type": "official",
       "region": "DE",
       "country": "DE",
-      "url": "https://www.bundestag.de/static/appdata/includes/rss/plenarprotokolle.rss",
-      "site": "bundestag.de",
+      "url": "https://www.bundesbank.de/service/rss/de/633290/feed.rss",
+      "site": "bundesbank.de",
       "enabled": true,
       "rights_status": "review_before_publication",
-      "evidence": "https://www.bundestag.de/services/rss/",
-      "link_hosts": [
-        "bundestag.de",
-        "bundestag.bund.de"
-      ]
+      "publisher_feed_index": "https://www.bundesbank.de/de/startseite/rss",
+      "evidence": "https://www.bundesbank.de/de/startseite/rss"
     },
     {
-      "id": "bt-tagesordnungen",
-      "name": "Bundestag · Ausschüsse und Tagesordnungen",
+      "id": "gb-parliament-bills",
+      "name": "UK Parliament · All bills",
       "type": "official",
-      "region": "DE",
-      "country": "DE",
-      "url": "https://www.bundestag.de/static/appdata/includes/rss/tagesordnungen.rss",
-      "site": "bundestag.de",
+      "region": "GB",
+      "country": "GB",
+      "url": "https://bills.parliament.uk/rss/allbills.rss",
+      "site": "bills.parliament.uk",
       "enabled": true,
       "rights_status": "review_before_publication",
-      "evidence": "https://www.bundestag.de/services/rss/",
-      "link_hosts": [
-        "bundestag.de",
-        "bundestag.bund.de"
-      ]
+      "publisher_feed_index": "https://www.parliament.uk/site-information/rss-feeds/",
+      "evidence": "https://www.parliament.uk/site-information/rss-feeds/"
     },
     {
-      "id": "bt-arbeitsoziales",
-      "name": "Bundestag · Arbeit und Soziales",
+      "id": "gb-parliament-lords",
+      "name": "House of Lords Library · Briefings",
       "type": "official",
-      "region": "DE",
-      "country": "DE",
-      "url": "https://www.bundestag.de/static/appdata/includes/rss/arbeitsoziales.rss",
-      "site": "bundestag.de",
+      "region": "GB",
+      "country": "GB",
+      "url": "https://researchbriefings.parliament.uk/rssfeed/Lords%20Library%20notes",
+      "site": "researchbriefings.parliament.uk",
       "enabled": true,
       "rights_status": "review_before_publication",
-      "evidence": "https://www.bundestag.de/services/rss/",
-      "link_hosts": [
-        "bundestag.de",
-        "bundestag.bund.de"
-      ]
+      "publisher_feed_index": "https://www.parliament.uk/site-information/rss-feeds/",
+      "evidence": "https://www.parliament.uk/site-information/rss-feeds/"
     },
     {
-      "id": "bt-auswaertiges",
-      "name": "Bundestag · Auswärtiges",
+      "id": "au-parliament-house",
+      "name": "Australian Parliament · House news",
       "type": "official",
-      "region": "DE",
-      "country": "DE",
-      "url": "https://www.bundestag.de/static/appdata/includes/rss/auswaertiges.rss",
-      "site": "bundestag.de",
+      "region": "AU",
+      "country": "AU",
+      "url": "https://www.aph.gov.au/house/rss/house_news",
+      "site": "aph.gov.au",
       "enabled": true,
       "rights_status": "review_before_publication",
-      "evidence": "https://www.bundestag.de/services/rss/",
-      "link_hosts": [
-        "bundestag.de",
-        "bundestag.bund.de"
-      ]
+      "publisher_feed_index": "https://www.aph.gov.au/Help/RSS_feeds",
+      "evidence": "https://www.aph.gov.au/Help/RSS_feeds"
     },
     {
-      "id": "bt-familie",
-      "name": "Bundestag · Familie und Bildung",
+      "id": "ca-statcan-government-en",
+      "name": "Statistics Canada · Government",
       "type": "official",
-      "region": "DE",
-      "country": "DE",
-      "url": "https://www.bundestag.de/static/appdata/includes/rss/familie.rss",
-      "site": "bundestag.de",
+      "region": "CA",
+      "country": "CA",
+      "url": "https://www150.statcan.gc.ca/n1/rss/dai-quo/10-eng.atom",
+      "site": "www150.statcan.gc.ca",
       "enabled": true,
       "rights_status": "review_before_publication",
-      "evidence": "https://www.bundestag.de/services/rss/",
-      "link_hosts": [
-        "bundestag.de",
-        "bundestag.bund.de"
-      ]
-    },
-    {
-      "id": "bt-digitales",
-      "name": "Bundestag · Digitales und Staatsmodernisierung",
-      "type": "official",
-      "region": "DE",
-      "country": "DE",
-      "url": "https://www.bundestag.de/static/appdata/includes/rss/digitales.rss",
-      "site": "bundestag.de",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.bundestag.de/services/rss/",
-      "link_hosts": [
-        "bundestag.de",
-        "bundestag.bund.de"
-      ]
-    },
-    {
-      "id": "bt-eu",
-      "name": "Bundestag · EU",
-      "type": "official",
-      "region": "DE",
-      "country": "DE",
-      "url": "https://www.bundestag.de/static/appdata/includes/rss/eu.rss",
-      "site": "bundestag.de",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.bundestag.de/services/rss/",
-      "link_hosts": [
-        "bundestag.de",
-        "bundestag.bund.de"
-      ]
-    },
-    {
-      "id": "bt-finanzen",
-      "name": "Bundestag · Finanzen",
-      "type": "official",
-      "region": "DE",
-      "country": "DE",
-      "url": "https://www.bundestag.de/static/appdata/includes/rss/finanzen.rss",
-      "site": "bundestag.de",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.bundestag.de/services/rss/",
-      "link_hosts": [
-        "bundestag.de",
-        "bundestag.bund.de"
-      ]
-    },
-    {
-      "id": "bt-bildung",
-      "name": "Bundestag · Forschung und Raumfahrt",
-      "type": "official",
-      "region": "DE",
-      "country": "DE",
-      "url": "https://www.bundestag.de/static/appdata/includes/rss/bildung.rss",
-      "site": "bundestag.de",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.bundestag.de/services/rss/",
-      "link_hosts": [
-        "bundestag.de",
-        "bundestag.bund.de"
-      ]
-    },
-    {
-      "id": "bt-gesundheit",
-      "name": "Bundestag · Gesundheit",
-      "type": "official",
-      "region": "DE",
-      "country": "DE",
-      "url": "https://www.bundestag.de/static/appdata/includes/rss/gesundheit.rss",
-      "site": "bundestag.de",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.bundestag.de/services/rss/",
-      "link_hosts": [
-        "bundestag.de",
-        "bundestag.bund.de"
-      ]
-    },
-    {
-      "id": "bt-haushalt",
-      "name": "Bundestag · Haushalt",
-      "type": "official",
-      "region": "DE",
-      "country": "DE",
-      "url": "https://www.bundestag.de/static/appdata/includes/rss/haushalt.rss",
-      "site": "bundestag.de",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.bundestag.de/services/rss/",
-      "link_hosts": [
-        "bundestag.de",
-        "bundestag.bund.de"
-      ]
-    },
-    {
-      "id": "bt-inneres",
-      "name": "Bundestag · Inneres",
-      "type": "official",
-      "region": "DE",
-      "country": "DE",
-      "url": "https://www.bundestag.de/static/appdata/includes/rss/inneres.rss",
-      "site": "bundestag.de",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.bundestag.de/services/rss/",
-      "link_hosts": [
-        "bundestag.de",
-        "bundestag.bund.de"
-      ]
-    },
-    {
-      "id": "bt-kultur",
-      "name": "Bundestag · Kultur und Medien",
-      "type": "official",
-      "region": "DE",
-      "country": "DE",
-      "url": "https://www.bundestag.de/static/appdata/includes/rss/kultur.rss",
-      "site": "bundestag.de",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.bundestag.de/services/rss/",
-      "link_hosts": [
-        "bundestag.de",
-        "bundestag.bund.de"
-      ]
-    },
-    {
-      "id": "bt-landwirtschafternaehrung",
-      "name": "Bundestag · Landwirtschaft und Ernährung",
-      "type": "official",
-      "region": "DE",
-      "country": "DE",
-      "url": "https://www.bundestag.de/static/appdata/includes/rss/landwirtschafternaehrung.rss",
-      "site": "bundestag.de",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.bundestag.de/services/rss/",
-      "link_hosts": [
-        "bundestag.de",
-        "bundestag.bund.de"
-      ]
-    },
-    {
-      "id": "bt-menschenrechte",
-      "name": "Bundestag · Menschenrechte und humanitäre Hilfe",
-      "type": "official",
-      "region": "DE",
-      "country": "DE",
-      "url": "https://www.bundestag.de/static/appdata/includes/rss/menschenrechte.rss",
-      "site": "bundestag.de",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.bundestag.de/services/rss/",
-      "link_hosts": [
-        "bundestag.de",
-        "bundestag.bund.de"
-      ]
-    },
-    {
-      "id": "bt-petitionen",
-      "name": "Bundestag · Petitionen",
-      "type": "official",
-      "region": "DE",
-      "country": "DE",
-      "url": "https://www.bundestag.de/static/appdata/includes/rss/petitionen.rss",
-      "site": "bundestag.de",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.bundestag.de/services/rss/",
-      "link_hosts": [
-        "bundestag.de",
-        "bundestag.bund.de"
-      ]
-    },
-    {
-      "id": "bt-recht",
-      "name": "Bundestag · Recht und Verbraucherschutz",
-      "type": "official",
-      "region": "DE",
-      "country": "DE",
-      "url": "https://www.bundestag.de/static/appdata/includes/rss/recht.rss",
-      "site": "bundestag.de",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.bundestag.de/services/rss/",
-      "link_hosts": [
-        "bundestag.de",
-        "bundestag.bund.de"
-      ]
-    },
-    {
-      "id": "bt-sport",
-      "name": "Bundestag · Sport und Ehrenamt",
-      "type": "official",
-      "region": "DE",
-      "country": "DE",
-      "url": "https://www.bundestag.de/static/appdata/includes/rss/sport.rss",
-      "site": "bundestag.de",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.bundestag.de/services/rss/",
-      "link_hosts": [
-        "bundestag.de",
-        "bundestag.bund.de"
-      ]
-    },
-    {
-      "id": "bt-tourismus",
-      "name": "Bundestag · Tourismus",
-      "type": "official",
-      "region": "DE",
-      "country": "DE",
-      "url": "https://www.bundestag.de/static/appdata/includes/rss/tourismus.rss",
-      "site": "bundestag.de",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.bundestag.de/services/rss/",
-      "link_hosts": [
-        "bundestag.de",
-        "bundestag.bund.de"
-      ]
-    },
-    {
-      "id": "bt-umwelt",
-      "name": "Bundestag · Umwelt und Klimaschutz",
-      "type": "official",
-      "region": "DE",
-      "country": "DE",
-      "url": "https://www.bundestag.de/static/appdata/includes/rss/umwelt.rss",
-      "site": "bundestag.de",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.bundestag.de/services/rss/",
-      "link_hosts": [
-        "bundestag.de",
-        "bundestag.bund.de"
-      ]
-    },
-    {
-      "id": "bt-verkehr",
-      "name": "Bundestag · Verkehr",
-      "type": "official",
-      "region": "DE",
-      "country": "DE",
-      "url": "https://www.bundestag.de/static/appdata/includes/rss/verkehr.rss",
-      "site": "bundestag.de",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.bundestag.de/services/rss/",
-      "link_hosts": [
-        "bundestag.de",
-        "bundestag.bund.de"
-      ]
-    },
-    {
-      "id": "bt-verteidigung",
-      "name": "Bundestag · Verteidigung",
-      "type": "official",
-      "region": "DE",
-      "country": "DE",
-      "url": "https://www.bundestag.de/static/appdata/includes/rss/verteidigung.rss",
-      "site": "bundestag.de",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.bundestag.de/services/rss/",
-      "link_hosts": [
-        "bundestag.de",
-        "bundestag.bund.de"
-      ]
-    },
-    {
-      "id": "bt-wahlpruefung",
-      "name": "Bundestag · Wahlprüfung",
-      "type": "official",
-      "region": "DE",
-      "country": "DE",
-      "url": "https://www.bundestag.de/static/appdata/includes/rss/wahlpruefung.rss",
-      "site": "bundestag.de",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.bundestag.de/services/rss/",
-      "link_hosts": [
-        "bundestag.de",
-        "bundestag.bund.de"
-      ]
-    },
-    {
-      "id": "bt-wirtschaft",
-      "name": "Bundestag · Wirtschaft und Energie",
-      "type": "official",
-      "region": "DE",
-      "country": "DE",
-      "url": "https://www.bundestag.de/static/appdata/includes/rss/wirtschaft.rss",
-      "site": "bundestag.de",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.bundestag.de/services/rss/",
-      "link_hosts": [
-        "bundestag.de",
-        "bundestag.bund.de"
-      ]
-    },
-    {
-      "id": "bt-entwicklung",
-      "name": "Bundestag · Entwicklungspolitik",
-      "type": "official",
-      "region": "DE",
-      "country": "DE",
-      "url": "https://www.bundestag.de/static/appdata/includes/rss/entwicklung.rss",
-      "site": "bundestag.de",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.bundestag.de/services/rss/",
-      "link_hosts": [
-        "bundestag.de",
-        "bundestag.bund.de"
-      ]
-    },
-    {
-      "id": "bt-bauwohnenstadtentwicklungkommunen",
-      "name": "Bundestag · Bauen, Wohnen und Kommunen",
-      "type": "official",
-      "region": "DE",
-      "country": "DE",
-      "url": "https://www.bundestag.de/static/appdata/includes/rss/bauwohnenstadtentwicklungkommunen.rss",
-      "site": "bundestag.de",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.bundestag.de/services/rss/",
-      "link_hosts": [
-        "bundestag.de",
-        "bundestag.bund.de"
-      ]
-    },
-    {
-      "id": "eu-rat-de-presse",
-      "name": "Rat der EU · Pressemitteilungen",
-      "type": "official",
-      "region": "GLOBAL",
-      "country": "GLOBAL",
-      "url": "https://www.consilium.europa.eu/de/rss/pressreleases.ashx",
-      "site": "consilium.europa.eu",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.consilium.europa.eu/de/about-site/rss/"
-    },
-    {
-      "id": "eu-rat-de-agri",
-      "name": "Rat der EU · Landwirtschaft und Fischerei",
-      "type": "official",
-      "region": "GLOBAL",
-      "country": "GLOBAL",
-      "url": "https://www.consilium.europa.eu/de/rss/meetings.ashx?cat=agri",
-      "site": "consilium.europa.eu",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.consilium.europa.eu/de/about-site/rss/"
-    },
-    {
-      "id": "eu-rat-de-compet",
-      "name": "Rat der EU · Wettbewerbsfähigkeit",
-      "type": "official",
-      "region": "GLOBAL",
-      "country": "GLOBAL",
-      "url": "https://www.consilium.europa.eu/de/rss/meetings.ashx?cat=compet",
-      "site": "consilium.europa.eu",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.consilium.europa.eu/de/about-site/rss/"
-    },
-    {
-      "id": "eu-rat-de-ecofin",
-      "name": "Rat der EU · Wirtschaft und Finanzen",
-      "type": "official",
-      "region": "GLOBAL",
-      "country": "GLOBAL",
-      "url": "https://www.consilium.europa.eu/de/rss/meetings.ashx?cat=ecofin",
-      "site": "consilium.europa.eu",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.consilium.europa.eu/de/about-site/rss/"
-    },
-    {
-      "id": "eu-rat-de-eycs",
-      "name": "Rat der EU · Bildung, Jugend und Kultur",
-      "type": "official",
-      "region": "GLOBAL",
-      "country": "GLOBAL",
-      "url": "https://www.consilium.europa.eu/de/rss/meetings.ashx?cat=eycs",
-      "site": "consilium.europa.eu",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.consilium.europa.eu/de/about-site/rss/"
-    },
-    {
-      "id": "eu-rat-de-epsco",
-      "name": "Rat der EU · Soziales und Gesundheit",
-      "type": "official",
-      "region": "GLOBAL",
-      "country": "GLOBAL",
-      "url": "https://www.consilium.europa.eu/de/rss/meetings.ashx?cat=epsco",
-      "site": "consilium.europa.eu",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.consilium.europa.eu/de/about-site/rss/"
-    },
-    {
-      "id": "eu-rat-de-envi",
-      "name": "Rat der EU · Umwelt",
-      "type": "official",
-      "region": "GLOBAL",
-      "country": "GLOBAL",
-      "url": "https://www.consilium.europa.eu/de/rss/meetings.ashx?cat=envi",
-      "site": "consilium.europa.eu",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.consilium.europa.eu/de/about-site/rss/"
-    },
-    {
-      "id": "eu-rat-de-fac",
-      "name": "Rat der EU · Auswärtiges",
-      "type": "official",
-      "region": "GLOBAL",
-      "country": "GLOBAL",
-      "url": "https://www.consilium.europa.eu/de/rss/meetings.ashx?cat=fac",
-      "site": "consilium.europa.eu",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.consilium.europa.eu/de/about-site/rss/"
-    },
-    {
-      "id": "eu-rat-de-jha",
-      "name": "Rat der EU · Justiz und Inneres",
-      "type": "official",
-      "region": "GLOBAL",
-      "country": "GLOBAL",
-      "url": "https://www.consilium.europa.eu/de/rss/meetings.ashx?cat=jha",
-      "site": "consilium.europa.eu",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.consilium.europa.eu/de/about-site/rss/"
-    },
-    {
-      "id": "eu-rat-de-tte",
-      "name": "Rat der EU · Verkehr und Energie",
-      "type": "official",
-      "region": "GLOBAL",
-      "country": "GLOBAL",
-      "url": "https://www.consilium.europa.eu/de/rss/meetings.ashx?cat=tte",
-      "site": "consilium.europa.eu",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.consilium.europa.eu/de/about-site/rss/"
-    },
-    {
-      "id": "eu-rat-de-euco",
-      "name": "Rat der EU · Europäischer Rat",
-      "type": "official",
-      "region": "GLOBAL",
-      "country": "GLOBAL",
-      "url": "https://www.consilium.europa.eu/de/rss/meetings.ashx?cat=euco",
-      "site": "consilium.europa.eu",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.consilium.europa.eu/de/about-site/rss/"
-    },
-    {
-      "id": "eu-rat-de-is",
-      "name": "Rat der EU · Internationale Gipfel",
-      "type": "official",
-      "region": "GLOBAL",
-      "country": "GLOBAL",
-      "url": "https://www.consilium.europa.eu/de/rss/meetings.ashx?cat=is",
-      "site": "consilium.europa.eu",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.consilium.europa.eu/de/about-site/rss/"
-    },
-    {
-      "id": "eu-rat-de-eurog",
-      "name": "Rat der EU · Eurogruppe",
-      "type": "official",
-      "region": "GLOBAL",
-      "country": "GLOBAL",
-      "url": "https://www.consilium.europa.eu/de/rss/meetings.ashx?cat=eurog",
-      "site": "consilium.europa.eu",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.consilium.europa.eu/de/about-site/rss/"
-    },
-    {
-      "id": "eu-rat-de-euros",
-      "name": "Rat der EU · Euro-Gipfel",
-      "type": "official",
-      "region": "GLOBAL",
-      "country": "GLOBAL",
-      "url": "https://www.consilium.europa.eu/de/rss/meetings.ashx?cat=euros",
-      "site": "consilium.europa.eu",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.consilium.europa.eu/de/about-site/rss/"
-    },
-    {
-      "id": "eu-rat-de-coreper",
-      "name": "Rat der EU · Ständige Vertreter",
-      "type": "official",
-      "region": "GLOBAL",
-      "country": "GLOBAL",
-      "url": "https://www.consilium.europa.eu/de/rss/meetings.ashx?cat=coreper",
-      "site": "consilium.europa.eu",
-      "enabled": true,
-      "rights_status": "review_before_publication",
-      "evidence": "https://www.consilium.europa.eu/de/about-site/rss/"
+      "publisher_feed_index": "https://www.statcan.gc.ca/en/sc/rss",
+      "evidence": "https://www.statcan.gc.ca/en/sc/rss"
     },
     {
       "id": "parl-de-sh",
@@ -1793,6 +768,397 @@
       ]
     },
     {
+      "id": "us-fed-2",
+      "type": "official",
+      "region": "US",
+      "country": "US",
+      "name": "Federal Reserve · Press releases",
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "site": "federalreserve.gov",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.federalreserve.gov/feeds/feeds.htm"
+    },
+    {
+      "id": "ca-boc-176",
+      "type": "official",
+      "region": "CA",
+      "country": "CA",
+      "name": "Bank of Canada · Press releases",
+      "url": "https://www.bankofcanada.ca/content_type/press-releases/feed/",
+      "site": "bankofcanada.ca",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.bankofcanada.ca/rss-feeds/"
+    },
+    {
+      "id": "gb-guardian-politics",
+      "type": "media",
+      "region": "GB",
+      "country": "GB",
+      "name": "The Guardian · UK politics",
+      "url": "https://www.theguardian.com/politics/rss",
+      "site": "theguardian.com",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.theguardian.com/info/2013/aug/12/how-to-subscribe-guardian-australia"
+    },
+    {
+      "id": "gb-uk-legislation",
+      "type": "official",
+      "region": "GB",
+      "country": "GB",
+      "name": "The National Archives · UK legislation",
+      "url": "https://www.legislation.gov.uk/new/data.feed",
+      "site": "legislation.gov.uk",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.legislation.gov.uk/new"
+    },
+    {
+      "id": "gb-uk-parliament-research",
+      "type": "official",
+      "region": "GB",
+      "country": "GB",
+      "name": "House of Commons Library · Research",
+      "url": "https://commonslibrary.parliament.uk/research-briefings/feed/",
+      "site": "parliament.uk",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://commonslibrary.parliament.uk/research-briefings/"
+    },
+    {
+      "id": "ca-cbc-politics",
+      "type": "media",
+      "region": "CA",
+      "country": "CA",
+      "name": "CBC News · Politics",
+      "url": "https://www.cbc.ca/webfeed/rss/rss-politics",
+      "site": "cbc.ca",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.cbc.ca/rss/"
+    },
+    {
+      "id": "bt-hib",
+      "name": "Bundestag · Kurzmeldungen (hib)",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/hib.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication"
+    },
+    {
+      "id": "breg-1151244",
+      "name": "Bundesregierung · Pressemitteilungen",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundesregierung.de/service/rss/breg-de/1151244/feed.xml",
+      "site": "bundesregierung.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundesregierung.de/breg-de/service/newsletter-und-abos/rss-newsfeed"
+    },
+    {
+      "id": "sh-news",
+      "name": "Schleswig-Holstein · Meldungen",
+      "type": "official",
+      "region": "SH",
+      "country": "DE",
+      "url": "https://www.schleswig-holstein.de/DE/landesportal/service/RSS/RSS_Startseitenmeldungen/RSSNewsfeed_Startseitenmeldungen.xml?nn=a538b314-dfbb-490b-8875-8150c3745a98",
+      "site": "schleswig-holstein.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.schleswig-holstein.de/DE/landesportal/service/RSS/rss_node",
+      "usage_note": "Exact feed URL discovered on the official Landesportal page (including nn query parameter). If unreachable, do not block any other feed; respect access controls."
+    },
+    {
+      "id": "ts-europe",
+      "name": "tagesschau · Europa",
+      "type": "media",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://www.tagesschau.de/ausland/europa/index~rss2.xml",
+      "site": "tagesschau.de",
+      "enabled": true,
+      "rights_status": "review_before_publication"
+    },
+    {
+      "id": "un-geneva",
+      "name": "UN News · Geneva",
+      "type": "official",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+      "site": "news.un.org",
+      "enabled": false,
+      "rights_status": "review_before_publication"
+    },
+    {
+      "id": "eu-rat-de-presse",
+      "name": "Rat der EU · Pressemitteilungen",
+      "type": "official",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://www.consilium.europa.eu/de/rss/pressreleases.ashx",
+      "site": "consilium.europa.eu",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.consilium.europa.eu/de/about-site/rss/"
+    },
+    {
+      "id": "ndr-hh",
+      "name": "NDR · Hamburg",
+      "type": "media",
+      "region": "HH",
+      "country": "DE",
+      "url": "https://www.ndr.de/nachrichten/hamburg/index~rss2.xml",
+      "site": "ndr.de",
+      "enabled": false,
+      "rights_status": "permission_required_for_commercial_use",
+      "evidence": "https://www.ndr.de/service/technische_hilfe/RSS-NDR-Schlagzeilen-per-Feed-abonnieren%2Crssndr101.html"
+    },
+    {
+      "id": "bbc-europe",
+      "name": "BBC · Europe",
+      "type": "media",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
+      "site": "bbci.co.uk",
+      "enabled": false,
+      "feed_hosts": [
+        "bbci.co.uk"
+      ],
+      "link_hosts": [
+        "bbc.com",
+        "bbc.co.uk"
+      ],
+      "rights_status": "permission_required_for_commercial_use",
+      "evidence": "https://www.bbc.co.uk/news/10628494"
+    },
+    {
+      "id": "nz-beehive-localgov",
+      "name": "New Zealand Government · Local Government portfolio",
+      "type": "official",
+      "region": "NZ",
+      "country": "NZ",
+      "url": "https://www.beehive.govt.nz/taxonomy/term/6727/feed",
+      "site": "beehive.govt.nz",
+      "enabled": false,
+      "rights_status": "public_feed_documented_but_automated_access_http403_paused",
+      "evidence": "https://www.beehive.govt.nz/feeds",
+      "licence_url": "https://www.beehive.govt.nz/copyright",
+      "usage_note": "Official local-government portfolio RSS; original publisher attribution only. OBSERVED: HTTP 403 in GitHub Actions refresh 2026-11-10 22:26 UTC. Paused to respect publisher access controls; do not bypass. Retain feed as reference and reassess official syndication policy/other accessible approved channels."
+    },
+    {
+      "id": "un-geneva-meetings",
+      "name": "United Nations Geneva · Meeting Summaries",
+      "type": "official",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://www.ungeneva.org/news-media/meeting-summaries-list/rss.xml",
+      "site": "ungeneva.org",
+      "enabled": true,
+      "rights_status": "publisher_offers_public_rss_title_syndication",
+      "evidence": "https://www.ungeneva.org/en/news-media/rss",
+      "verified_at": "2026-11-27",
+      "usage_note": "Publisher syndication page lists this feed. Include only title, publication date, source and outbound link."
+    },
+    {
+      "id": "au-rba-speeches",
+      "type": "official",
+      "region": "AU",
+      "country": "AU",
+      "name": "Reserve Bank of Australia · Speeches",
+      "url": "https://www.rba.gov.au/rss/rss-cb-speeches.xml",
+      "site": "rba.gov.au",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.rba.gov.au/rss/index.html",
+      "attribution_name": "Reserve Bank of Australia",
+      "licence_url": "https://www.rba.gov.au/copyright/index.html"
+    },
+    {
+      "id": "us-govinfo-presidential",
+      "name": "USA · GovInfo Präsidentendokumente",
+      "type": "official",
+      "country": "US",
+      "region": "US",
+      "site": "govinfo.gov",
+      "url": "https://www.govinfo.gov/rss/dcpd.xml",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.govinfo.gov/feeds",
+      "verified_at": "2026-11-14",
+      "usage_note": "Öffentlich angebotener RSS-/Atom-Feed. Nur Überschrift, Herkunft, Datum und Original-Link; keine Artikeltexte oder Bilder. Amtlicher Quellentyp bedeutet keine unabhängige journalistische Prüfung. Abrufstatus wird separat gemessen."
+    },
+    {
+      "id": "ca-ircc-en",
+      "type": "official",
+      "region": "CA",
+      "country": "CA",
+      "name": "Canada · Immigration & citizenship",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=departmentofcitizenshipandimmigration&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Immigration,%20Refugees%20and%20Citizenship%20Canada",
+      "site": "canada.ca",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.canada.ca/en/immigration-refugees-citizenship/news/rss.html",
+      "feed_hosts": [
+        "api.io.canada.ca"
+      ],
+      "link_hosts": [
+        "canada.ca"
+      ]
+    },
+    {
+      "id": "se-riksdag-decisions",
+      "name": "Sveriges riksdag · Beschlüsse",
+      "type": "official",
+      "region": "SE",
+      "country": "SE",
+      "url": "https://data.riksdagen.se/dokumentlista/?avd=dokument&doktyp=bet&beslutad=1&sort=beslutsdag&sortorder=desc&utformat=rss",
+      "site": "riksdagen.se",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.riksdagen.se/sv/aktuellt/folj-och-prenumerera/bevaka-via-rss/",
+      "source_checked_on": "2026-11-14",
+      "usage_note": "Publisher-linked public RSS. Title/link/date metadata only; no text, images, audio or video downloaded. Source country describes the publisher, not the event location. Current reachability is recorded by the collector; access restrictions are respected."
+    },
+    {
+      "id": "jp-digital-agency-en",
+      "name": "Japan · Digital Agency · Englisch",
+      "country": "JP",
+      "site": "digital.go.jp",
+      "url": "https://www.digital.go.jp/en/rss/news.xml",
+      "evidence": "https://www.digital.go.jp/en/rss",
+      "licence_url": "https://www.digital.go.jp/en/copyright-policy",
+      "attribution_name": "Digital Agency, Government of Japan",
+      "rights_status": "publisher_public_data_license_v1",
+      "usage_note": "Herausgeber nennt PDL 1.0 für eigene Inhalte. Titel und Datum mit Original-Link und Verweis auf die Nutzungsbedingungen.",
+      "type": "official",
+      "region": "JP",
+      "enabled": true,
+      "preserve_titles": true,
+      "source_checked_on": "2026-11-27"
+    },
+    {
+      "id": "bpb-230153",
+      "name": "Bundeszentrale für politische Bildung · Hintergrund aktuell",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bpb.de/rss-feed/230153.rss",
+      "site": "bpb.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bpb.de/die-bpb/ueber-uns/service/rss/"
+    },
+    {
+      "id": "be-fin-haushalt",
+      "name": "Berliner Senatsverwaltung für Finanzen · Haushalt",
+      "type": "official",
+      "region": "BE",
+      "country": "DE",
+      "url": "https://www.berlin.de/sen/finanzen/haushalt/index.php/rss",
+      "site": "berlin.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.berlin.de/sen/finanzen/presse/artikel.86786.php"
+    },
+    {
+      "id": "de-ext-dlf-1",
+      "name": "Deutschlandfunk · Politik",
+      "type": "media",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.deutschlandfunk.de/politikportal-100.rss",
+      "site": "deutschlandfunk.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.deutschlandfunk.de/rss-angebot-102.html",
+      "link_hosts": [
+        "deutschlandfunkkultur.de",
+        "deutschlandfunk.de"
+      ]
+    },
+    {
+      "id": "de-ext-bb-lt-7",
+      "name": "Landtag Brandenburg · Gesetzentwürfe",
+      "type": "official",
+      "region": "BB",
+      "country": "DE",
+      "url": "https://www.parlamentsdokumentation.brandenburg.de/cgi-bin/pardok-cache.pl?id=101",
+      "site": "parlamentsdokumentation.brandenburg.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.landtag.brandenburg.de/de/rss-infodienste/12411",
+      "link_hosts": [
+        "landtag.brandenburg.de",
+        "parlamentsdokumentation.brandenburg.de"
+      ]
+    },
+    {
+      "id": "by-stmi-aktuelle-meldungen",
+      "name": "Bayerisches Innenministerium · Aktuelle Meldungen",
+      "type": "official",
+      "region": "BY",
+      "country": "DE",
+      "url": "https://www.stmi.bayern.de/news/rss/aktuelle-meldungen?type=9818",
+      "site": "stmi.bayern.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.stmi.bayern.de/service/rss-service/"
+    },
+    {
+      "id": "de-ext-bb-lt-4",
+      "name": "Landtag Brandenburg · Termine",
+      "type": "official",
+      "region": "BB",
+      "country": "DE",
+      "url": "https://www.landtag.brandenburg.de/cms/detail.php?template=ltbrb_rss_termine_d",
+      "site": "landtag.brandenburg.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.landtag.brandenburg.de/de/rss-infodienste/12411",
+      "link_hosts": [
+        "landtag.brandenburg.de",
+        "parlamentsdokumentation.brandenburg.de"
+      ]
+    },
+    {
+      "id": "de-ext-dlf-13",
+      "name": "Deutschlandfunk Kultur · Umwelt",
+      "type": "media",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.deutschlandfunkkultur.de/umwelt-104.rss",
+      "site": "deutschlandfunkkultur.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.deutschlandfunk.de/rss-angebot-102.html",
+      "link_hosts": [
+        "deutschlandfunkkultur.de",
+        "deutschlandfunk.de"
+      ]
+    },
+    {
+      "id": "au-parliament-inquiries",
+      "name": "Australian Parliament · Senate inquiries",
+      "type": "official",
+      "region": "AU",
+      "country": "AU",
+      "url": "https://www.aph.gov.au/senate/rss/new_inquiries",
+      "site": "aph.gov.au",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "publisher_feed_index": "https://www.aph.gov.au/Help/RSS_feeds",
+      "evidence": "https://www.aph.gov.au/Help/RSS_feeds"
+    },
+    {
       "id": "parl-de-hh",
       "name": "parlamente.org · Hamburg",
       "type": "media",
@@ -1809,6 +1175,275 @@
       ]
     },
     {
+      "id": "us-fed-10",
+      "type": "official",
+      "region": "US",
+      "country": "US",
+      "name": "Federal Reserve · Speeches & testimony",
+      "url": "https://www.federalreserve.gov/feeds/speeches_and_testimony.xml",
+      "site": "federalreserve.gov",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.federalreserve.gov/feeds/feeds.htm"
+    },
+    {
+      "id": "ca-boc-177",
+      "type": "official",
+      "region": "CA",
+      "country": "CA",
+      "name": "Bank of Canada · Speeches",
+      "url": "https://www.bankofcanada.ca/content_type/speeches/feed/",
+      "site": "bankofcanada.ca",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.bankofcanada.ca/rss-feeds/"
+    },
+    {
+      "id": "au-guardian-politics",
+      "type": "media",
+      "region": "AU",
+      "country": "AU",
+      "name": "The Guardian · Australian politics",
+      "url": "https://www.theguardian.com/australia-news/australian-politics/rss",
+      "site": "theguardian.com",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.theguardian.com/info/2013/aug/12/how-to-subscribe-guardian-australia"
+    },
+    {
+      "id": "bt-press",
+      "name": "Bundestag · Pressemitteilungen",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/pressemitteilungen.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication"
+    },
+    {
+      "id": "breg-1151246",
+      "name": "Bundesregierung · Artikel",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundesregierung.de/service/rss/breg-de/1151246/feed.xml",
+      "site": "bundesregierung.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundesregierung.de/breg-de/service/newsletter-und-abos/rss-newsfeed"
+    },
+    {
+      "id": "ts-world",
+      "name": "tagesschau · Ausland",
+      "type": "media",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://www.tagesschau.de/ausland/index~rss2.xml",
+      "site": "tagesschau.de",
+      "enabled": true,
+      "rights_status": "review_before_publication"
+    },
+    {
+      "id": "eu-rat-de-agri",
+      "name": "Rat der EU · Landwirtschaft und Fischerei",
+      "type": "official",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://www.consilium.europa.eu/de/rss/meetings.ashx?cat=agri",
+      "site": "consilium.europa.eu",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.consilium.europa.eu/de/about-site/rss/"
+    },
+    {
+      "id": "ndr-mv",
+      "name": "NDR · Mecklenburg-Vorpommern",
+      "type": "media",
+      "region": "MV",
+      "country": "DE",
+      "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/index~rss2.xml",
+      "site": "ndr.de",
+      "enabled": false,
+      "rights_status": "permission_required_for_commercial_use",
+      "evidence": "https://www.ndr.de/service/technische_hilfe/RSS-NDR-Schlagzeilen-per-Feed-abonnieren%2Crssndr101.html"
+    },
+    {
+      "id": "bbc-africa",
+      "name": "BBC · Africa",
+      "type": "media",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
+      "site": "bbci.co.uk",
+      "enabled": false,
+      "feed_hosts": [
+        "bbci.co.uk"
+      ],
+      "link_hosts": [
+        "bbc.com",
+        "bbc.co.uk"
+      ],
+      "rights_status": "permission_required_for_commercial_use",
+      "evidence": "https://www.bbc.co.uk/news/10628494"
+    },
+    {
+      "id": "un-geneva-press-conferences",
+      "name": "United Nations Geneva · Press Conferences",
+      "type": "official",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://www.ungeneva.org/news-media/press-conferences-list/rss.xml",
+      "site": "ungeneva.org",
+      "enabled": true,
+      "rights_status": "publisher_offers_public_rss_title_syndication",
+      "evidence": "https://www.ungeneva.org/en/news-media/rss",
+      "verified_at": "2026-11-27",
+      "usage_note": "Publisher syndication page lists this feed. Include only title, publication date, source and outbound link."
+    },
+    {
+      "id": "au-rba-smp",
+      "type": "official",
+      "region": "AU",
+      "country": "AU",
+      "name": "Reserve Bank of Australia · Statement on Monetary Policy",
+      "url": "https://www.rba.gov.au/rss/rss-cb-smp.xml",
+      "site": "rba.gov.au",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.rba.gov.au/rss/index.html",
+      "attribution_name": "Reserve Bank of Australia",
+      "licence_url": "https://www.rba.gov.au/copyright/index.html"
+    },
+    {
+      "id": "us-govinfo-register",
+      "name": "GovInfo · Federal Register",
+      "type": "official",
+      "region": "US",
+      "country": "US",
+      "url": "https://www.govinfo.gov/rss/fr.xml",
+      "site": "govinfo.gov",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "publisher_feed_index": "https://www.govinfo.gov/feeds",
+      "evidence": "https://www.govinfo.gov/feeds"
+    },
+    {
+      "id": "ca-ircc-fr",
+      "type": "official",
+      "region": "CA",
+      "country": "CA",
+      "name": "Canada · Immigration et citoyenneté",
+      "url": "https://api.io.canada.ca/io-server/gc/news/fr/v2?dept=departmentofcitizenshipandimmigration&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom&atomtitle=Immigration,%20R%C3%A9fugi%C3%A9s%20et%20Citoyennet%C3%A9%20Canada",
+      "site": "canada.ca",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.canada.ca/fr/immigration-refugies-citoyennete/nouvelles/rss.html",
+      "feed_hosts": [
+        "api.io.canada.ca"
+      ],
+      "link_hosts": [
+        "canada.ca"
+      ]
+    },
+    {
+      "id": "bpb-230868",
+      "name": "Bundeszentrale für politische Bildung · Aus Politik und Zeitgeschichte",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bpb.de/rss-feed/230868.rss",
+      "site": "bpb.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bpb.de/die-bpb/ueber-uns/service/rss/"
+    },
+    {
+      "id": "be-fin-steuern",
+      "name": "Berliner Senatsverwaltung für Finanzen · Steuern",
+      "type": "official",
+      "region": "BE",
+      "country": "DE",
+      "url": "https://www.berlin.de/sen/finanzen/steuern/index.php/rss",
+      "site": "berlin.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.berlin.de/sen/finanzen/presse/artikel.86786.php"
+    },
+    {
+      "id": "de-ext-dlf-2",
+      "name": "Deutschlandfunk · Wirtschaft",
+      "type": "media",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.deutschlandfunk.de/wirtschaft-106.rss",
+      "site": "deutschlandfunk.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.deutschlandfunk.de/rss-angebot-102.html",
+      "link_hosts": [
+        "deutschlandfunkkultur.de",
+        "deutschlandfunk.de"
+      ]
+    },
+    {
+      "id": "de-ext-bb-lt-9",
+      "name": "Landtag Brandenburg · Anfragen",
+      "type": "official",
+      "region": "BB",
+      "country": "DE",
+      "url": "https://www.parlamentsdokumentation.brandenburg.de/cgi-bin/pardok-cache.pl?id=103",
+      "site": "parlamentsdokumentation.brandenburg.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.landtag.brandenburg.de/de/rss-infodienste/12411",
+      "link_hosts": [
+        "landtag.brandenburg.de",
+        "parlamentsdokumentation.brandenburg.de"
+      ]
+    },
+    {
+      "id": "by-stmi-kommunale-vergaben",
+      "name": "Bayerisches Innenministerium · Kommunale Vergaben",
+      "type": "official",
+      "region": "BY",
+      "country": "DE",
+      "url": "https://www.stmi.bayern.de/kommunale-vergaben?type=9818",
+      "site": "stmi.bayern.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.stmi.bayern.de/service/rss-service/"
+    },
+    {
+      "id": "de-ext-bb-lt-8",
+      "name": "Landtag Brandenburg · Beschlossene Gesetze",
+      "type": "official",
+      "region": "BB",
+      "country": "DE",
+      "url": "https://www.landtag.brandenburg.de/cms/detail.php?template=ltbrb_rss_beschlossene_gesetze_d",
+      "site": "landtag.brandenburg.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.landtag.brandenburg.de/de/rss-infodienste/12411",
+      "link_hosts": [
+        "landtag.brandenburg.de",
+        "parlamentsdokumentation.brandenburg.de"
+      ]
+    },
+    {
+      "id": "au-parliament-reports",
+      "name": "Australian Parliament · Senate committee reports",
+      "type": "official",
+      "region": "AU",
+      "country": "AU",
+      "url": "https://www.aph.gov.au/senate/rss/reports",
+      "site": "aph.gov.au",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "publisher_feed_index": "https://www.aph.gov.au/Help/RSS_feeds",
+      "evidence": "https://www.aph.gov.au/Help/RSS_feeds"
+    },
+    {
       "id": "parl-de-ni",
       "name": "parlamente.org · Niedersachsen",
       "type": "media",
@@ -1822,6 +1457,194 @@
       "link_hosts": [
         "parlamente.org",
         "landtag-niedersachsen.de"
+      ]
+    },
+    {
+      "id": "ca-boc-189",
+      "type": "official",
+      "region": "CA",
+      "country": "CA",
+      "name": "Bank of Canada · Monetary policy report",
+      "url": "https://www.bankofcanada.ca/content_type/mpr/feed/",
+      "site": "bankofcanada.ca",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.bankofcanada.ca/rss-feeds/"
+    },
+    {
+      "id": "us-guardian-politics",
+      "type": "media",
+      "region": "US",
+      "country": "US",
+      "name": "The Guardian · US politics",
+      "url": "https://www.theguardian.com/us-news/us-politics/rss",
+      "site": "theguardian.com",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.theguardian.com/info/2013/aug/12/how-to-subscribe-guardian-australia"
+    },
+    {
+      "id": "bt-wissenschaftlichedienste",
+      "name": "Bundestag · Wissenschaftliche Dienste",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/wissenschaftlichedienste.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "breg-2318648",
+      "name": "Bundesregierung · Bulletin",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundesregierung.de/service/rss/breg-de/2318648/feed.xml",
+      "site": "bundesregierung.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundesregierung.de/breg-de/service/newsletter-und-abos/rss-newsfeed"
+    },
+    {
+      "id": "ts-sh",
+      "name": "tagesschau · Schleswig-Holstein",
+      "type": "media",
+      "region": "SH",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/inland/regional/schleswigholstein/index~rss2.xml",
+      "site": "tagesschau.de",
+      "enabled": true,
+      "rights_status": "review_before_publication"
+    },
+    {
+      "id": "eu-rat-de-compet",
+      "name": "Rat der EU · Wettbewerbsfähigkeit",
+      "type": "official",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://www.consilium.europa.eu/de/rss/meetings.ashx?cat=compet",
+      "site": "consilium.europa.eu",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.consilium.europa.eu/de/about-site/rss/"
+    },
+    {
+      "id": "ndr-ni",
+      "name": "NDR · Niedersachsen",
+      "type": "media",
+      "region": "NI",
+      "country": "DE",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/index~rss2.xml",
+      "site": "ndr.de",
+      "enabled": false,
+      "rights_status": "permission_required_for_commercial_use",
+      "evidence": "https://www.ndr.de/service/technische_hilfe/RSS-NDR-Schlagzeilen-per-Feed-abonnieren%2Crssndr101.html"
+    },
+    {
+      "id": "bbc-asia",
+      "name": "BBC · Asia",
+      "type": "media",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
+      "site": "bbci.co.uk",
+      "enabled": false,
+      "feed_hosts": [
+        "bbci.co.uk"
+      ],
+      "link_hosts": [
+        "bbc.com",
+        "bbc.co.uk"
+      ],
+      "rights_status": "permission_required_for_commercial_use",
+      "evidence": "https://www.bbc.co.uk/news/10628494"
+    },
+    {
+      "id": "au-rba-rdp",
+      "type": "official",
+      "region": "AU",
+      "country": "AU",
+      "name": "Reserve Bank of Australia · Research Discussion Papers",
+      "url": "https://www.rba.gov.au/rss/rss-cb-rdp.xml",
+      "site": "rba.gov.au",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.rba.gov.au/rss/index.html",
+      "attribution_name": "Reserve Bank of Australia",
+      "licence_url": "https://www.rba.gov.au/copyright/index.html"
+    },
+    {
+      "id": "us-govinfo-gao",
+      "name": "GovInfo · GAO Reports and Decisions",
+      "type": "official",
+      "region": "US",
+      "country": "US",
+      "url": "https://www.govinfo.gov/rss/gaoreports.xml",
+      "site": "govinfo.gov",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "publisher_feed_index": "https://www.govinfo.gov/feeds",
+      "evidence": "https://www.govinfo.gov/feeds"
+    },
+    {
+      "id": "bpb-325589",
+      "name": "Bundeszentrale für politische Bildung · Migrationspolitik",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bpb.de/rss-feed/325589.rss",
+      "site": "bpb.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bpb.de/die-bpb/ueber-uns/service/rss/"
+    },
+    {
+      "id": "be-fin-vermoegen",
+      "name": "Berliner Senatsverwaltung für Finanzen · Vermögen",
+      "type": "official",
+      "region": "BE",
+      "country": "DE",
+      "url": "https://www.berlin.de/sen/finanzen/vermoegen/index.php/rss",
+      "site": "berlin.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.berlin.de/sen/finanzen/presse/artikel.86786.php"
+    },
+    {
+      "id": "de-ext-dlf-5",
+      "name": "Deutschlandfunk · Europa",
+      "type": "media",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.deutschlandfunk.de/europa-112.rss",
+      "site": "deutschlandfunk.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.deutschlandfunk.de/rss-angebot-102.html",
+      "link_hosts": [
+        "deutschlandfunkkultur.de",
+        "deutschlandfunk.de"
+      ]
+    },
+    {
+      "id": "de-ext-bb-lt-10",
+      "name": "Landtag Brandenburg · Antworten der Landesregierung",
+      "type": "official",
+      "region": "BB",
+      "country": "DE",
+      "url": "https://www.parlamentsdokumentation.brandenburg.de/cgi-bin/pardok-cache.pl?id=104",
+      "site": "parlamentsdokumentation.brandenburg.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.landtag.brandenburg.de/de/rss-infodienste/12411",
+      "link_hosts": [
+        "landtag.brandenburg.de",
+        "parlamentsdokumentation.brandenburg.de"
       ]
     },
     {
@@ -1841,6 +1664,116 @@
       ]
     },
     {
+      "id": "bt-drucksachen",
+      "name": "Bundestag · Drucksachen",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/drucksachen.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "ts-fact",
+      "name": "tagesschau · Faktenfinder",
+      "type": "media",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/faktenfinder/index~rss2.xml",
+      "site": "tagesschau.de",
+      "enabled": true,
+      "rights_status": "review_before_publication"
+    },
+    {
+      "id": "eu-rat-de-ecofin",
+      "name": "Rat der EU · Wirtschaft und Finanzen",
+      "type": "official",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://www.consilium.europa.eu/de/rss/meetings.ashx?cat=ecofin",
+      "site": "consilium.europa.eu",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.consilium.europa.eu/de/about-site/rss/"
+    },
+    {
+      "id": "bbc-namerica",
+      "name": "BBC · USA/Canada",
+      "type": "media",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
+      "site": "bbci.co.uk",
+      "enabled": false,
+      "feed_hosts": [
+        "bbci.co.uk"
+      ],
+      "link_hosts": [
+        "bbc.com",
+        "bbc.co.uk"
+      ],
+      "rights_status": "permission_required_for_commercial_use",
+      "evidence": "https://www.bbc.co.uk/news/10628494"
+    },
+    {
+      "id": "us-govinfo-laws",
+      "name": "GovInfo · Public and Private Laws",
+      "type": "official",
+      "region": "US",
+      "country": "US",
+      "url": "https://www.govinfo.gov/rss/plaw.xml",
+      "site": "govinfo.gov",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "publisher_feed_index": "https://www.govinfo.gov/feeds",
+      "evidence": "https://www.govinfo.gov/feeds"
+    },
+    {
+      "id": "bpb-511378",
+      "name": "Bundeszentrale für politische Bildung · Netzwerk Bürgerhaushalt",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bpb.de/rss-feed/511378.rss",
+      "site": "bpb.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bpb.de/die-bpb/ueber-uns/service/rss/"
+    },
+    {
+      "id": "be-fin-personal",
+      "name": "Berliner Senatsverwaltung für Finanzen · Personal",
+      "type": "official",
+      "region": "BE",
+      "country": "DE",
+      "url": "https://www.berlin.de/sen/finanzen/personal/index.php/rss",
+      "site": "berlin.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.berlin.de/sen/finanzen/presse/artikel.86786.php"
+    },
+    {
+      "id": "de-ext-dlf-6",
+      "name": "Deutschlandfunk · Gesellschaft",
+      "type": "media",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.deutschlandfunk.de/gesellschaft-106.rss",
+      "site": "deutschlandfunk.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.deutschlandfunk.de/rss-angebot-102.html",
+      "link_hosts": [
+        "deutschlandfunkkultur.de",
+        "deutschlandfunk.de"
+      ]
+    },
+    {
       "id": "parl-de-nw",
       "name": "parlamente.org · Nordrhein-Westfalen",
       "type": "media",
@@ -1855,6 +1788,88 @@
         "parlamente.org",
         "landtag.nrw.de"
       ]
+    },
+    {
+      "id": "bt-plenarprotokolle",
+      "name": "Bundestag · Plenarprotokolle",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/plenarprotokolle.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "ts-state-bw",
+      "name": "tagesschau · Baden-Württemberg",
+      "type": "media",
+      "region": "BW",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/index~rss2.xml",
+      "site": "tagesschau.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
+    },
+    {
+      "id": "eu-rat-de-eycs",
+      "name": "Rat der EU · Bildung, Jugend und Kultur",
+      "type": "official",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://www.consilium.europa.eu/de/rss/meetings.ashx?cat=eycs",
+      "site": "consilium.europa.eu",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.consilium.europa.eu/de/about-site/rss/"
+    },
+    {
+      "id": "bbc-samerica",
+      "name": "BBC · Latin America",
+      "type": "media",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml",
+      "site": "bbci.co.uk",
+      "enabled": false,
+      "feed_hosts": [
+        "bbci.co.uk"
+      ],
+      "link_hosts": [
+        "bbc.com",
+        "bbc.co.uk"
+      ],
+      "rights_status": "permission_required_for_commercial_use",
+      "evidence": "https://www.bbc.co.uk/news/10628494"
+    },
+    {
+      "id": "us-congress-cprt",
+      "type": "official",
+      "region": "US",
+      "country": "US",
+      "name": "GovInfo · Committee Prints",
+      "url": "https://www.govinfo.gov/rss/cprt.xml",
+      "site": "govinfo.gov",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.govinfo.gov/feeds"
+    },
+    {
+      "id": "bpb-518453",
+      "name": "Bundeszentrale für politische Bildung · Bildung",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bpb.de/rss-feed/518453.rss",
+      "site": "bpb.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bpb.de/die-bpb/ueber-uns/service/rss/"
     },
     {
       "id": "parl-de-he",
@@ -1873,6 +1888,88 @@
       ]
     },
     {
+      "id": "bt-tagesordnungen",
+      "name": "Bundestag · Tagesordnungen der Ausschüsse",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/tagesordnungen.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "ts-state-by",
+      "name": "tagesschau · Bayern",
+      "type": "media",
+      "region": "BY",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/inland/regional/bayern/index~rss2.xml",
+      "site": "tagesschau.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
+    },
+    {
+      "id": "eu-rat-de-epsco",
+      "name": "Rat der EU · Soziales und Gesundheit",
+      "type": "official",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://www.consilium.europa.eu/de/rss/meetings.ashx?cat=epsco",
+      "site": "consilium.europa.eu",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.consilium.europa.eu/de/about-site/rss/"
+    },
+    {
+      "id": "bbc-mideast",
+      "name": "BBC · Middle East",
+      "type": "media",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
+      "site": "bbci.co.uk",
+      "enabled": false,
+      "feed_hosts": [
+        "bbci.co.uk"
+      ],
+      "link_hosts": [
+        "bbc.com",
+        "bbc.co.uk"
+      ],
+      "rights_status": "permission_required_for_commercial_use",
+      "evidence": "https://www.bbc.co.uk/news/10628494"
+    },
+    {
+      "id": "us-congress-cdoc",
+      "type": "official",
+      "region": "US",
+      "country": "US",
+      "name": "GovInfo · Congressional Documents",
+      "url": "https://www.govinfo.gov/rss/cdoc.xml",
+      "site": "govinfo.gov",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.govinfo.gov/feeds"
+    },
+    {
+      "id": "bpb-203612",
+      "name": "Bundeszentrale für politische Bildung · Pressemitteilungen",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bpb.de/rss-feed/203612.rss",
+      "site": "bpb.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bpb.de/die-bpb/ueber-uns/service/rss/"
+    },
+    {
       "id": "parl-de-rp",
       "name": "parlamente.org · Rheinland-Pfalz",
       "type": "media",
@@ -1887,6 +1984,76 @@
         "parlamente.org",
         "landtag.rlp.de"
       ]
+    },
+    {
+      "id": "bt-arbeitsoziales",
+      "name": "Bundestag · Arbeit und Soziales",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/arbeitsoziales.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "ts-state-be",
+      "name": "tagesschau · Berlin",
+      "type": "media",
+      "region": "BE",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/inland/regional/berlin/index~rss2.xml",
+      "site": "tagesschau.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
+    },
+    {
+      "id": "eu-rat-de-envi",
+      "name": "Rat der EU · Umwelt",
+      "type": "official",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://www.consilium.europa.eu/de/rss/meetings.ashx?cat=envi",
+      "site": "consilium.europa.eu",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.consilium.europa.eu/de/about-site/rss/"
+    },
+    {
+      "id": "bbc-uk",
+      "name": "BBC · UK Politics",
+      "type": "media",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://feeds.bbci.co.uk/news/politics/rss.xml",
+      "site": "bbci.co.uk",
+      "enabled": false,
+      "feed_hosts": [
+        "bbci.co.uk"
+      ],
+      "link_hosts": [
+        "bbc.com",
+        "bbc.co.uk"
+      ],
+      "rights_status": "permission_required_for_commercial_use",
+      "evidence": "https://www.bbc.co.uk/news/10628494"
+    },
+    {
+      "id": "us-congress-chrg",
+      "type": "official",
+      "region": "US",
+      "country": "US",
+      "name": "GovInfo · Congressional Hearings",
+      "url": "https://www.govinfo.gov/rss/chrg.xml",
+      "site": "govinfo.gov",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.govinfo.gov/feeds"
     },
     {
       "id": "parl-de-bw",
@@ -1905,6 +2072,73 @@
       ]
     },
     {
+      "id": "bt-auswaertiges",
+      "name": "Bundestag · Auswärtiges",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/auswaertiges.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "ts-state-bb",
+      "name": "tagesschau · Brandenburg",
+      "type": "media",
+      "region": "BB",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/inland/regional/brandenburg/index~rss2.xml",
+      "site": "tagesschau.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
+    },
+    {
+      "id": "eu-rat-de-fac",
+      "name": "Rat der EU · Auswärtiges",
+      "type": "official",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://www.consilium.europa.eu/de/rss/meetings.ashx?cat=fac",
+      "site": "consilium.europa.eu",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.consilium.europa.eu/de/about-site/rss/"
+    },
+    {
+      "id": "gb-bbc-politics",
+      "type": "media",
+      "region": "GB",
+      "country": "GB",
+      "name": "BBC News · UK Politics",
+      "url": "https://feeds.bbci.co.uk/news/politics/rss.xml",
+      "site": "bbci.co.uk",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://support.bbc.co.uk/platform/feeds/NewsFeeds.htm",
+      "link_hosts": [
+        "bbc.com",
+        "bbc.co.uk"
+      ]
+    },
+    {
+      "id": "us-congress-crpt",
+      "type": "official",
+      "region": "US",
+      "country": "US",
+      "name": "GovInfo · Congressional Reports",
+      "url": "https://www.govinfo.gov/rss/crpt.xml",
+      "site": "govinfo.gov",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.govinfo.gov/feeds"
+    },
+    {
       "id": "parl-de-by",
       "name": "parlamente.org · Bayern",
       "type": "media",
@@ -1919,6 +2153,57 @@
         "parlamente.org",
         "bayern.landtag.de"
       ]
+    },
+    {
+      "id": "bt-familie",
+      "name": "Bundestag · Bildung, Familie, Senioren, Frauen und Jugend",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/familie.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "ts-state-hb",
+      "name": "tagesschau · Bremen",
+      "type": "media",
+      "region": "HB",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/inland/regional/bremen/index~rss2.xml",
+      "site": "tagesschau.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
+    },
+    {
+      "id": "eu-rat-de-jha",
+      "name": "Rat der EU · Justiz und Inneres",
+      "type": "official",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://www.consilium.europa.eu/de/rss/meetings.ashx?cat=jha",
+      "site": "consilium.europa.eu",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.consilium.europa.eu/de/about-site/rss/"
+    },
+    {
+      "id": "us-congress-cmr",
+      "type": "official",
+      "region": "US",
+      "country": "US",
+      "name": "GovInfo · Reports to Congress",
+      "url": "https://www.govinfo.gov/rss/cmr.xml",
+      "site": "govinfo.gov",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.govinfo.gov/feeds"
     },
     {
       "id": "parl-de-sl",
@@ -1937,6 +2222,57 @@
       ]
     },
     {
+      "id": "bt-digitales",
+      "name": "Bundestag · Digitales und Staatsmodernisierung",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/digitales.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "ts-state-hh",
+      "name": "tagesschau · Hamburg",
+      "type": "media",
+      "region": "HH",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/inland/regional/hamburg/index~rss2.xml",
+      "site": "tagesschau.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
+    },
+    {
+      "id": "eu-rat-de-tte",
+      "name": "Rat der EU · Verkehr und Energie",
+      "type": "official",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://www.consilium.europa.eu/de/rss/meetings.ashx?cat=tte",
+      "site": "consilium.europa.eu",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.consilium.europa.eu/de/about-site/rss/"
+    },
+    {
+      "id": "us-congress-ccal",
+      "type": "official",
+      "region": "US",
+      "country": "US",
+      "name": "GovInfo · Congressional Calendars",
+      "url": "https://www.govinfo.gov/rss/ccal.xml",
+      "site": "govinfo.gov",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.govinfo.gov/feeds"
+    },
+    {
       "id": "parl-de-be",
       "name": "parlamente.org · Berlin",
       "type": "media",
@@ -1951,6 +2287,57 @@
         "parlamente.org",
         "parlament-berlin.de"
       ]
+    },
+    {
+      "id": "bt-eu",
+      "name": "Bundestag · Europäische Union",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/eu.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "ts-state-he",
+      "name": "tagesschau · Hessen",
+      "type": "media",
+      "region": "HE",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/inland/regional/hessen/index~rss2.xml",
+      "site": "tagesschau.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
+    },
+    {
+      "id": "eu-rat-de-euco",
+      "name": "Rat der EU · Europäischer Rat",
+      "type": "official",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://www.consilium.europa.eu/de/rss/meetings.ashx?cat=euco",
+      "site": "consilium.europa.eu",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.consilium.europa.eu/de/about-site/rss/"
+    },
+    {
+      "id": "us-congress-crec",
+      "type": "official",
+      "region": "US",
+      "country": "US",
+      "name": "GovInfo · Congressional Record",
+      "url": "https://www.govinfo.gov/rss/crec.xml",
+      "site": "govinfo.gov",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.govinfo.gov/feeds"
     },
     {
       "id": "parl-de-bb",
@@ -1969,6 +2356,57 @@
       ]
     },
     {
+      "id": "bt-finanzen",
+      "name": "Bundestag · Finanzen",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/finanzen.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "ts-state-mv",
+      "name": "tagesschau · Mecklenburg-Vorpommern",
+      "type": "media",
+      "region": "MV",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/index~rss2.xml",
+      "site": "tagesschau.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
+    },
+    {
+      "id": "eu-rat-de-is",
+      "name": "Rat der EU · Internationale Gipfel",
+      "type": "official",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://www.consilium.europa.eu/de/rss/meetings.ashx?cat=is",
+      "site": "consilium.europa.eu",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.consilium.europa.eu/de/about-site/rss/"
+    },
+    {
+      "id": "us-congress-Lords%20Library%20n",
+      "type": "official",
+      "region": "US",
+      "country": "US",
+      "name": "GovInfo · History of Bills",
+      "url": "https://researchbriefings.parliament.uk/rssfeed/Lords%20Library%20notes",
+      "site": "govinfo.gov",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.govinfo.gov/feeds"
+    },
+    {
       "id": "parl-de-mv",
       "name": "parlamente.org · Mecklenburg-Vorpommern",
       "type": "media",
@@ -1983,6 +2421,45 @@
         "parlamente.org",
         "landtag-mv.de"
       ]
+    },
+    {
+      "id": "bt-bildung",
+      "name": "Bundestag · Forschung, Technologie und Raumfahrt",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/bildung.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "ts-state-ni",
+      "name": "tagesschau · Niedersachsen",
+      "type": "media",
+      "region": "NI",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/inland/regional/niedersachsen/index~rss2.xml",
+      "site": "tagesschau.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
+    },
+    {
+      "id": "eu-rat-de-eurog",
+      "name": "Rat der EU · Eurogruppe",
+      "type": "official",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://www.consilium.europa.eu/de/rss/meetings.ashx?cat=eurog",
+      "site": "consilium.europa.eu",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.consilium.europa.eu/de/about-site/rss/"
     },
     {
       "id": "parl-de-sn",
@@ -2001,6 +2478,45 @@
       ]
     },
     {
+      "id": "bt-gesundheit",
+      "name": "Bundestag · Gesundheit",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/gesundheit.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "ts-state-nw",
+      "name": "tagesschau · Nordrhein-Westfalen",
+      "type": "media",
+      "region": "NW",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/index~rss2.xml",
+      "site": "tagesschau.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
+    },
+    {
+      "id": "eu-rat-de-euros",
+      "name": "Rat der EU · Euro-Gipfel",
+      "type": "official",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://www.consilium.europa.eu/de/rss/meetings.ashx?cat=euros",
+      "site": "consilium.europa.eu",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.consilium.europa.eu/de/about-site/rss/"
+    },
+    {
       "id": "parl-de-st",
       "name": "parlamente.org · Sachsen-Anhalt",
       "type": "media",
@@ -2015,6 +2531,45 @@
         "parlamente.org",
         "landtag.sachsen-anhalt.de"
       ]
+    },
+    {
+      "id": "bt-haushalt",
+      "name": "Bundestag · Haushalt",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/haushalt.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "ts-state-rp",
+      "name": "tagesschau · Rheinland-Pfalz",
+      "type": "media",
+      "region": "RP",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/inland/regional/rheinlandpfalz/index~rss2.xml",
+      "site": "tagesschau.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
+    },
+    {
+      "id": "eu-rat-de-coreper",
+      "name": "Rat der EU · Ständige Vertreter",
+      "type": "official",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://www.consilium.europa.eu/de/rss/meetings.ashx?cat=coreper",
+      "site": "consilium.europa.eu",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.consilium.europa.eu/de/about-site/rss/"
     },
     {
       "id": "parl-de-th",
@@ -2033,6 +2588,33 @@
       ]
     },
     {
+      "id": "bt-inneres",
+      "name": "Bundestag · Inneres",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/inneres.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "ts-state-sl",
+      "name": "tagesschau · Saarland",
+      "type": "media",
+      "region": "SL",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/inland/regional/saarland/index~rss2.xml",
+      "site": "tagesschau.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
+    },
+    {
       "id": "parl-de-bundestag",
       "name": "parlamente.org · Bundestag",
       "type": "media",
@@ -2049,6 +2631,33 @@
       ]
     },
     {
+      "id": "bt-kultur",
+      "name": "Bundestag · Kultur und Medien",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/kultur.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "ts-state-sn",
+      "name": "tagesschau · Sachsen",
+      "type": "media",
+      "region": "SN",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/inland/regional/sachsen/index~rss2.xml",
+      "site": "tagesschau.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
+    },
+    {
       "id": "parl-de-kleineanfragen",
       "name": "parlamente.org · Kleine Anfragen",
       "type": "media",
@@ -2061,6 +2670,297 @@
       "evidence": "https://nrw.parlamente.org/feeds",
       "link_hosts": [
         "parlamente.org",
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "bt-landwirtschafternaehrung",
+      "name": "Bundestag · Landwirtschaft, Ernährung und Heimat",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/landwirtschafternaehrung.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "ts-state-st",
+      "name": "tagesschau · Sachsen-Anhalt",
+      "type": "media",
+      "region": "ST",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/inland/regional/sachsenanhalt/index~rss2.xml",
+      "site": "tagesschau.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
+    },
+    {
+      "id": "bt-menschenrechte",
+      "name": "Bundestag · Menschenrechte und humanitäre Hilfe",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/menschenrechte.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "ts-state-th",
+      "name": "tagesschau · Thüringen",
+      "type": "media",
+      "region": "TH",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/inland/regional/thueringen/index~rss2.xml",
+      "site": "tagesschau.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
+    },
+    {
+      "id": "bt-petitionen",
+      "name": "Bundestag · Petitionen",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/petitionen.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "ts-inland",
+      "name": "tagesschau · Inland",
+      "type": "media",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/inland/index~rss2.xml",
+      "site": "tagesschau.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
+    },
+    {
+      "id": "bt-recht",
+      "name": "Bundestag · Recht und Verbraucherschutz",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/recht.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "ts-investigativ",
+      "name": "tagesschau · Investigativ",
+      "type": "media",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.tagesschau.de/investigativ/index~rss2.xml",
+      "site": "tagesschau.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
+    },
+    {
+      "id": "bt-sport",
+      "name": "Bundestag · Sport und Ehrenamt",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/sport.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "ts-africa",
+      "name": "tagesschau · Afrika",
+      "type": "media",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://www.tagesschau.de/ausland/afrika/index~rss2.xml",
+      "site": "tagesschau.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
+    },
+    {
+      "id": "bt-tourismus",
+      "name": "Bundestag · Tourismus",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/tourismus.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "ts-asia",
+      "name": "tagesschau · Asien",
+      "type": "media",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://www.tagesschau.de/ausland/asien/index~rss2.xml",
+      "site": "tagesschau.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
+    },
+    {
+      "id": "bt-umwelt",
+      "name": "Bundestag · Umwelt, Klima und Naturschutz",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/umwelt.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "ts-americas",
+      "name": "tagesschau · Amerika",
+      "type": "media",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://www.tagesschau.de/ausland/amerika/index~rss2.xml",
+      "site": "tagesschau.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
+    },
+    {
+      "id": "bt-verkehr",
+      "name": "Bundestag · Verkehr",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/verkehr.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "ts-oceania",
+      "name": "tagesschau · Ozeanien",
+      "type": "media",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://www.tagesschau.de/ausland/ozeanien/index~rss2.xml",
+      "site": "tagesschau.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
+    },
+    {
+      "id": "bt-verteidigung",
+      "name": "Bundestag · Verteidigung",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/verteidigung.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "bt-wahlpruefung",
+      "name": "Bundestag · Wahlprüfung und Geschäftsordnung",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/wahlpruefung.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "bt-wirtschaft",
+      "name": "Bundestag · Wirtschaft und Energie",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/wirtschaft.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "bt-entwicklung",
+      "name": "Bundestag · Entwicklungszusammenarbeit",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/entwicklung.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "bt-bauwohnenstadtentwicklungkommunen",
+      "name": "Bundestag · Wohnen, Bauwesen und Kommunen",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/bauwohnenstadtentwicklungkommunen.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "directory_de": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
         "bundestag.de"
       ]
     }

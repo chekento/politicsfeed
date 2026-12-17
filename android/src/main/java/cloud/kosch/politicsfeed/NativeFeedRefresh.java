@@ -139,6 +139,15 @@ public final class NativeFeedRefresh {
                 reserved.add(article.optString("id"));
             }
         }
+        // Preserve the newest item of each contributing feed once national
+        // coverage has been secured, even on a busy parliamentary sitting day.
+        Set<String> feeds = new HashSet<>();
+        for (JSONObject article : articles) {
+            if (reserved.size() >= limit) break;
+            String source = article.optString("source_id");
+            if (!article.optBoolean("stale") && !source.isEmpty() && feeds.add(source))
+                reserved.add(article.optString("id"));
+        }
         List<JSONObject> selected=new ArrayList<>(limit);
         int remaining=limit-reserved.size();
         for (JSONObject article:articles) {
@@ -153,7 +162,7 @@ public final class NativeFeedRefresh {
     }
 
     static JSONObject collect(JSONArray sources, JSONObject previous, Instant now, Transport transport)throws Exception{
-        if(sources.length()<1||sources.length()>150)throw new IllegalArgumentException("Source limit");
+        if(sources.length()<1||sources.length()>256)throw new IllegalArgumentException("Source limit");
         ExecutorService pool=Executors.newFixedThreadPool(4);List<Future<JSONObject>> tasks=new ArrayList<>();
         Map<String,JSONObject> states=new LinkedHashMap<>();List<JSONObject> articles=new ArrayList<>();JSONArray errors=new JSONArray();Set<String> articleIds=new HashSet<>();int ok=0,active=0;
         try {

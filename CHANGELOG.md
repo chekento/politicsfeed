@@ -1,3 +1,11 @@
+# Lab 0.1.49 · 17.12.2026
+
+- [Deutschlandatlas](docs/DE-ATLAS.md) mit Offline-Suche für 10.747 Gemeinden, 401 Kreise und kreisfreie Städte sowie 16 Länder. Bevölkerungszahlen, Flächen und Dichte sind als Kartenebene abrufbar. Die PLZ bezeichnet den Verwaltungssitz.
+- Vollbild, Fingerzoom, Verschieben, Informationsanzeige auf der Karte, überarbeitete Navigation und größere Karten auf Smartphones.
+- Letzte Landeswahlen aller 16 Länder mit Wahlbeteiligung, Sitzverteilung, Vergleich und Mehrheitsrechner. Zu den Bundestagswahlergebnissen von 2025 führt ein eigener Link.
+- 63 zusätzliche deutsche RSS-Kanäle. Das deutsche Verzeichnis führt insgesamt 330 verschiedene Links. Direkte Gebietsmeldungen, reine Ortsnennungen und übergeordnete Landesnachrichten sind getrennt erkennbar.
+- Der Startbildschirm kennzeichnet ältere Nachrichtenstände und bietet in Android die manuelle Aktualisierung an. Die Nachrichtendatei selbst hat den Stand 27.11.2026.
+
 # Lab 0.1.48 · 28.11.2026
 
 - Recherche je amtlichem Registereintrag mit Wahlergebnissen, Stimmenanteilen, Sitzen, Zeitvergleichen und Direktzugriff auf die entsprechende Ergebniszeile. Im gelieferten Bestand sind 44 Wahlzeilen mit 33 Registereinträgen verknüpft. Elf Einträge zeigen einen Vergleich zwischen zwei Wahlausgaben.

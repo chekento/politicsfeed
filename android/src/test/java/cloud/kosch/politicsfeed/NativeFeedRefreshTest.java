@@ -90,4 +90,21 @@ public class NativeFeedRefreshTest {
         return new JSONObject().put("id",id).put("published_at","2026-11-"+day+"T12:00:00Z")
             .put("country",country).put("region",region).put("stale",stale);
     }
+
+    @Test public void acceptsLargerCatalogueButKeepsBound() throws Exception {
+        JSONArray catalog = new JSONArray();
+        for(int i=0;i<216;i++)catalog.put(source("topic-"+i).put("enabled",i==0));
+        JSONObject snapshot=NativeFeedRefresh.collect(catalog,null,now,s->xml(rss("Politics","https://example.org/policy")));
+        assertEquals(216,snapshot.getJSONArray("sources").length());
+        while(catalog.length()<=256)catalog.put(source("another-"+catalog.length()));
+        try { NativeFeedRefresh.collect(catalog,null,now,s->{throw new AssertionError();}); fail(); }
+        catch(IllegalArgumentException expected){assertEquals("Source limit",expected.getMessage());}
+    }
+    @Test public void doesNotCrowdOutSmallPublishers() throws Exception {
+        List<JSONObject> input = new ArrayList<>();
+        input.add(headline("one",21,"DE","DE",false).put("source_id","major"));
+        input.add(headline("two",20,"DE","DE",false).put("source_id","major"));
+        input.add(headline("three",11,"DE","HE",false).put("source_id","state"));
+        assertEquals("three", NativeFeedRefresh.snapshotArticles(input,2).get(1).getString("id"));
+    }
 }

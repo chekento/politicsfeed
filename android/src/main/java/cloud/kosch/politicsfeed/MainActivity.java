@@ -145,6 +145,9 @@ public final class MainActivity extends Activity {
                     && "https".equals(uri.getScheme()) && "tile.openstreetmap.org".equals(uri.getHost())
                     && uri.getPort() == -1 && uri.getUserInfo() == null && uri.getQuery() == null
                     && uri.getPath() != null && uri.getPath().matches("/([2-9]|1[0-8])/[0-9]{1,6}/[0-9]{1,6}\\.png")) return null;
+                // Read-only, metadata-only GitHub release lookup on explicit request.
+                if (foreground && !request.isForMainFrame() && "GET".equals(request.getMethod())
+                    && "https://api.github.com/repos/chekento/politicsfeed/releases?per_page=30".equals(uri.toString())) return null;
                 // Fixed-endpoint metadata search, explicitly started in the app.
                 if (!request.isForMainFrame() && "GET".equals(request.getMethod())
                     && "https".equals(uri.getScheme()) && "api.gdeltproject.org".equals(uri.getHost())

@@ -7,9 +7,10 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-FILES = ("index.html", "styles.css", "design.css", "live-news.css", "extensions.css", "manifest.webmanifest", "CHANGELOG.md")
+FILES = ("index.html", "atlas.css", "styles.css", "design.css", "live-news.css", "extensions.css", "manifest.webmanifest", "CHANGELOG.md")
 DIRS = ("assets", "config", "data", "docs", "locales")
 REQUIRED = (
+    "atlas.css", "de-atlas.js", "data/de-profiles.json", "data/de-directory.json", "data/elections/de-states.json",
     "feedback.js",
     "config/feedback.json",
     "docs/FEEDBACK.md",
@@ -32,6 +33,7 @@ REQUIRED = (
     "live-news.js",
     "live-news-ui.js",
     "snapshot-sync.js",
+    "release-desk.js",
     "ui-strings.js",
     "translation.js",
     "live-news.css",

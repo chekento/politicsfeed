@@ -4,7 +4,12 @@
   const PERIODS=Object.freeze(["any","24h","7d","30d"]);
   const FRESHNESS=Object.freeze(["all","fresh","stale"]);
   const PERIOD_MS=Object.freeze({"24h":24*3600_000,"7d":7*24*3600_000,"30d":30*24*3600_000});
-  const fold=value=>String(value??"").normalize("NFKD").replace(/\p{M}/gu,"").toLocaleLowerCase("de");
+  function forms(value){
+    const text=String(value??"").toLocaleLowerCase("de");
+    const plain=x=>x.normalize("NFKD").replace(/\p{M}/gu,"").replace(/ß/g,"ss")
+      .replace(/[\p{Pd}\u2212]/gu," ").replace(/\s+/g," ").trim();
+    return [...new Set([plain(text),plain(text.replace(/ä/g,"ae").replace(/ö/g,"oe").replace(/ü/g,"ue"))])];
+  }
   // Compile once per search, never once per headline. User input is never a regex.
   function compileSearch(query=""){
     const tokens=String(query).slice(0,500).match(/-?"[^"]*"|-?[^\s"|]+|\|/gu)||[];
@@ -15,14 +20,16 @@
         continue;
       }
       const exclude=token.startsWith("-");
-      const term=fold((exclude?token.slice(1):token).replace(/^"|"$/g,"")).replace(/\s+/g," ").trim();
-      if(term)groups[groups.length-1].push({term,exclude});
+      const terms=forms((exclude?token.slice(1):token).replace(/^"|"$/g,"")).filter(Boolean);
+      if(terms.length)groups[groups.length-1].push({terms,exclude});
     }
     const clauses=groups.filter(group=>group.length);
     return article=>{
       if(!clauses.length)return true;
-      const fields=[article.title,article.source_name].map(v=>fold(v).replace(/\s+/g," "));
-      return clauses.some(group=>group.every(({term,exclude})=>fields.some(field=>field.includes(term))!==exclude));
+      const mentions=Array.isArray(article.geo_mentions)?article.geo_mentions.slice(0,12)
+        .filter(row=>typeof row?.name==="string").map(row=>row.name):[];
+      const fields=[article.title,article.source_name,...mentions].flatMap(forms);
+      return clauses.some(group=>group.every(({terms,exclude})=>fields.some(field=>terms.some(term=>field.includes(term)))!==exclude));
     };
   }
   function normalize(input={},allowedSourceIds=[],topicIds=[]){
