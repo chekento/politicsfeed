@@ -2,9 +2,13 @@
 
 PoliticsFeed verbindet Nachrichten und Originalquellen mit Karten, Wahlstatistiken und Parlamentsdaten. Die App läuft auf Android und im Browser.
 
-**[Lab 0.1.49 · Deutschlandatlas und Installation](docs/DE-ATLAS.md)** · [Änderungen](CHANGELOG.md) · [Frühere Alpha 0.1.25](https://github.com/chekento/politicsfeed/releases/tag/v0.1.25-alpha)
+**[Lab 0.1.50 · Deutschlandatlas und Installation](docs/DE-ATLAS.md)** · [Änderungen](CHANGELOG.md) · [Frühere Alpha 0.1.25](https://github.com/chekento/politicsfeed/releases/tag/v0.1.25-alpha)
 
 Das private Lab-Update führt vom Dashboard direkt zur Gemeindesuche. Öffnen Sie **Deutschlandatlas**, geben Sie einen Namen, einen Gebietsschlüssel oder die PLZ des Verwaltungssitzes ein und wählen Sie ein Gebiet aus. Unter **Landeswahlen** können Sie zwei Bundesländer vergleichen und Sitze ausgewählter Parteien addieren.
+
+Im Newsroom wechseln Sie direkt zwischen Deutschland, den USA, Großbritannien, Australien und Kanada. **Politikfokus** nutzt Themenbegriffe und politische Fachfeeds. Über der Überschrift öffnen Sie den Originalbeitrag, kopieren den Link, filtern nach Quelle, vergleichen ähnliche Titel oder merken den Beitrag für die laufende Sitzung. Teilen ist verfügbar, wenn die Plattform es unterstützt.
+
+Unter **Einstellungen → App-Updates** prüfen Sie den Versionsstand. Bei einem privaten Repository können Sie die Releases im angemeldeten Browser aufrufen und einen Link oder eine Versionsnummer lokal vergleichen. [Funktionsumfang und Grenzen](docs/NEWSROOM-RELEASE-DESK.md)
 
 ## Ein Blick in die App
 
@@ -14,15 +18,15 @@ Das private Lab-Update führt vom Dashboard direkt zur Gemeindesuche. Öffnen Si
   <a href="docs/repository/lab-vergleich.png"><img src="docs/repository/lab-vergleich.png" alt="Wahlbeteiligung bei den letzten Landeswahlen in Hamburg und Hessen" width="247"></a>
 </p>
 
-Diese Aufnahmen zeigen die Weboberfläche aus der Lab-APK im mobilen Chromium-Test mit 390 Pixeln Breite. Die aufgerufenen Android-Funktionen wurden im Browser simuliert.
+Diese Aufnahmen zeigen das Dashboard und den Atlas aus Lab 0.1.49 im mobilen Chromium-Test mit 390 Pixeln Breite. Die Android-Funktionen wurden im Browser simuliert.
 
-Die separate APK für Lab 0.1.49 hat den SHA-256-Prüfwert `9e97acb8233769b8bb3a6760b439f02a3ebf9458714106fc055e0cec2ce6f40d`. Diese Fassung ist für den privaten Testkanal bestimmt. Das Paket ist mit demselben Testzertifikat wie 0.1.48 signiert.
+Lab 0.1.50 ist ein privater Android-Teststand. Der Prüfnachweis gehört zur jeweiligen APK. Bitte verwenden Sie für ein Update denselben Lab-Kanal.
 
 ## Themen und Datenabdeckung
 
 | Bereich | Was du im Entwicklungsstand findest |
 | --- | --- |
-| Nachrichten | Suche nach Land, Quelle, Stichwort und frei wählbarem Veröffentlichungsdatum. Jeder Titel führt zum Herausgeber. 131 Feeds sind aktiviert, davon 89 für Deutschland. Das mitgelieferte Archiv vom 27. November stammt aus der früheren Konfiguration mit 68 aktiven Feeds. Unter Android aktualisiert **Feeds abrufen** die Meldungen nach Bestätigung. |
+| Nachrichten | Suche nach Land, Quelle, Stichwort und frei wählbarem Veröffentlichungsdatum. Jeder Titel führt zum Herausgeber. 202 Feeds sind aktiviert, davon 108 für Deutschland. Beim Abruf am 17.12.2026 lieferten 188 Feeds insgesamt 1.500 gespeicherte Titel. Unter Android aktualisiert **Feeds abrufen** die Meldungen nach Bestätigung. |
 | Parlamente und Regierungen | Amtliche Institutionsquellen in 195 Projektländern, dazu 278 Kammern in 193 Ländern. Bei Mitgliederzahlen stehen Quelle und Datenstand. Die Bezeichnung der Behörde zeigt, ob ein Link etwa zum Kabinett, zum Präsidialamt oder zu einem Ministerium führt. |
 | Wahlen und Parteien | Zehn Europawahlen seit 1979, nationale Parlamentswahlberichte für 193 Länder und 1.672 quellenbelegte Einträge im Parteienkatalog aus 149 Ländern. Der Wahlkalender umfasst 25 belegte Termine in 13 Ländern. Historische Wahlbezeichnungen bleiben als solche erkennbar. |
 | Internationale Institutionen | 20 Profile in Nachrichten und Wahlzentrum, darunter EU-Parlament, UNO, NATO, G7, G20, G24 und G77. Wahlen, Sitzungen und Gipfel lassen sich getrennt auswählen. |

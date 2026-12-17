@@ -1,3 +1,11 @@
+# Lab 0.1.50 · 17.12.2026
+
+- Newsroom und Karte bieten Direktauswahl für Deutschland, USA, Großbritannien, Australien und Kanada. Vollbild zentriert das gewählte Land, sofern Sie noch keinen eigenen Zoom eingestellt haben.
+- 202 aktive Feeds, darunter 108 deutsche und 19 US-amerikanische. Beim Abruf am 17.12.2026 lieferten 188 Kanäle insgesamt 1.500 gespeicherte Titel. Ein älterer Android-Zwischenspeicher verdeckt eine neuere mitgelieferte Ausgabe jetzt nicht mehr.
+- Politische Schlagwörter eingrenzen, Meldungen anderer Anbieter vergleichen, Links kopieren, die Quelle filtern und Beiträge für die laufende Sitzung merken. Auf unterstützten Geräten ist auch Teilen verfügbar.
+- Deutsch, Englisch, Französisch und Spanisch für die Hauptnavigation und neue Bedienelemente. Automatische Auswahl nach Sprachpräferenz mit manueller Umschaltung. Einzelne Fachansichten bleiben deutsch.
+- GitHub-Versionsprüfung unter Einstellungen. Bei nicht erreichbaren privaten Releases können Sie eine Version lokal vergleichen. Installationen starten Sie selbst.
+
 # Lab 0.1.49 · 17.12.2026
 
 - [Deutschlandatlas](docs/DE-ATLAS.md) mit Offline-Suche für 10.747 Gemeinden, 401 Kreise und kreisfreie Städte sowie 16 Länder. Bevölkerungszahlen, Flächen und Dichte sind als Kartenebene abrufbar. Die PLZ bezeichnet den Verwaltungssitz.

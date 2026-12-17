@@ -1,6 +1,6 @@
-# Deutschlandatlas · PoliticsFeed Lab 0.1.49
+# Deutschlandatlas · PoliticsFeed Lab 0.1.50
 
-**Privates Testupdate vom 17. Dezember 2026.** Die Datei gehört zum Android-Testkanal PoliticsFeed Lab. Wer bereits Lab 0.1.48 installiert hat, kann das Paket als Update öffnen. Eine vorhandene Alpha hat eine eigene App-Kennung. Bitte behalten Sie Ihre bisherige Installation, falls Android eine abweichende Signatur meldet.
+**Privates Testupdate vom 17. Dezember 2026.** Die Datei gehört zum Android-Testkanal PoliticsFeed Lab. Wer bereits Lab 0.1.48 oder 0.1.49 installiert hat, kann das Paket als Update öffnen. Eine vorhandene Alpha hat eine eigene App-Kennung. Bitte behalten Sie Ihre bisherige Installation, falls Android eine abweichende Signatur meldet.
 
 ## Deutschland erkunden
 
@@ -17,8 +17,8 @@
 | Gebiete | 31.01.2026. 16 Länder, 401 Kreise und kreisfreie Städte, 10.747 Gemeinden. Einträge aus dem [Gebietsregister](../config/regions.json). |
 | Demografie | Bevölkerung vom 31.12.2025. Summe 83.467.117. Flächen in Hektar, Anzeige in km². Gemeindefreie Gebiete fließen in übergeordnete Summen ein. PLZ des Verwaltungssitzes, keine vollständigen Postzustellgebiete. |
 | Letzte Landeswahlen | [Amtliche Länderübersicht](https://www.bundeswahlleiterin.de/service/landtagswahlen.html), 16 Ergebnisse von 2022 bis 2026, geprüft am 17.12.2026. Die Datensätze enthalten je Land den Wahltermin und einen Beleg. Für Rheinland-Pfalz ergeben 100 × Wählende / Wahlberechtigte gerundet 68,4 %. Die zusätzliche Quelle der Landeswahlleitung ist [im Datensatz](../data/elections/de-states.json) verlinkt. Spätere Fraktionswechsel bleiben außen vor. |
-| RSS | 131 aktivierte Feeds weltweit, davon 89 für Deutschland. 63 neu eingetragene Kanäle sind mit den Verzeichnissen der Anbieter verknüpft. Für jedes Bundesland ist mindestens ein Feed konfiguriert. Das Nachrichtenarchiv vom 27.11.2026 enthält den früheren Quellenstand. Die Erreichbarkeit aller neuen Kanäle ist noch offen. |
-| Deutschlandverzeichnis | 332 Einträge mit 330 unterschiedlichen URLs, darunter 89 RSS-Kanäle, 16 Ergebnislinks und 227 weitere Verweise. 111 Verweise führen zu historischen [OParl-Endpunkten](https://github.com/OParl/resources/blob/65feed2d8f46f058ca6fc06a381dbb41537c512f/endpoints.yml) aus 2022. Die Dienste liefern maschinenlesbare Ratsdaten und können inzwischen umgezogen sein. Weitere 19 Links führen zu kommunalpolitischen Angeboten. Die Zahlen beschreiben Links und umfassen teils mehrere Angebote desselben Herausgebers. |
+| RSS | 202 aktivierte Feeds weltweit, davon 108 für Deutschland. Am 17.12.2026 um 12.15 Uhr MEZ antworteten 106 deutsche Feeds erfolgreich. 103 lieferten zusammen 953 hier gespeicherte Überschriften. Alle 16 Bundesländer sind vertreten. |
+| Deutschlandverzeichnis | 357 Einträge mit 355 unterschiedlichen URLs, darunter 108 RSS-Kanäle, 16 Ergebnislinks und 233 weitere Verweise. 117 Verweise führen zu historischen [OParl-Endpunkten](https://github.com/OParl/resources/blob/65feed2d8f46f058ca6fc06a381dbb41537c512f/endpoints.yml) aus 2022. Die Dienste liefern maschinenlesbare Ratsdaten und können inzwischen umgezogen sein. Weitere 19 Links führen zu kommunalpolitischen Angeboten. Die Zahlen beschreiben Links und umfassen teils mehrere Angebote desselben Herausgebers. |
 
 Das amtliche [Statistikportal](https://www.statistikportal.de/de/gemeindeverzeichnis) stellt Gemeindeprofile unter dem achtstelligen AGS bereit. Die App erzeugt diese Links aus den Gebietsschlüsseln. Einzelne Links wurden stichprobenartig geprüft. Diese Verknüpfungen sind in der Quellenzahl nicht enthalten. Die demografischen Daten beruhen auf GV-ISys der Statistischen Ämter des Bundes und der Länder, [CSV-Aufbereitung von Axel Pröger](https://github.com/aproeger/german-municipalities/blob/aa8c081ab5ce8e408d7e81d6357524d1fae7ee0e/german_municipalities.csv).
 

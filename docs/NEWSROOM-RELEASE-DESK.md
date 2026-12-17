@@ -1,13 +1,32 @@
-# Newsroom / Release Desk: private release candidate
-- Extends the preserved Atlas/Lab work without changing default branch, native package ID, signing, or distribution. Germany, USA, UK (GB), Australia and Canada have direct focus buttons. Map OSD opens the newsroom or source list for the current selection.
-- Four shortcuts per headline: publisher link, copy, filter by source, session reading list (memory-only). The headlines-only view hides analytical panels without hiding source and freshness information.
-- Startup checks available translation packs in platform language order, with regional and German fallback. User-selected preferences take precedence, stored only with existing consent. This is UI localisation, not translation of publisher headlines or a claim that every legacy label is translated.
-- Official sources use publisher-published RSS/Atom endpoints and the existing title/link importer. Some hosts return no data or deny access; do not infer coverage from registration. The public source rights and operator checks in COMPLIANCE.md still apply. Government/parliament feeds are not labelled as independent journalism.
-- Android can check `app-releases.json` on an already approved catalog host, on demand, via the existing limited native JSON transport. If no host is configured, it explicitly says so. The authenticated GitHub Releases page remains available in the external browser. The browser build additionally checks a current same-origin `data/app-releases.json` or the public GitHub API where accessible. A private-repo 404 or offline response is shown as unavailable, not “up to date”. No user credentials are stored or sent by the app. No automatic APK install. Release channel matching keeps lab and alpha packages distinct.
-- Optional deployment contract for a private repo: publish only approved metadata to an authorised same-origin endpoint, using an authenticated server-side fetch and a recent timestamp. Shape: `{"schema":1,"generated_at":"<UTC ISO-8601>","releases":[{"tag_name":"v0.1.50-lab","draft":false,"prerelease":true,"published_at":"<UTC ISO-8601>"}]}`. Do not deploy this example as data.
-- Before a distributable update: fresh headlines check, Chromium phone/desktop paths, Android build and upgrade installation with the retained Lab key, correct installer channel and actual GitHub release. Public operation remains gated on source terms and operator disclosures.
+# PoliticsFeed Lab 0.1.50
+
+## Meldungen lesen
+
+Wählen Sie im Newsroom oder auf der Karte Deutschland, die USA, Großbritannien, Australien oder Kanada. **Welt** löst die Ländereinschränkung. Länder bezeichnen die Herkunft der Quelle. Eine Erwähnung im Text kann einen anderen Ort betreffen. Unter **Land, Quelle, Zeitraum und Sortierung** stehen die weiteren Länder, Zeiträume und die Live-Recherche zur Verfügung.
+
+**Politikfokus** sucht politische Fachfeeds und Schlüsselwörter in Überschriften. Dabei kann er Meldungen übersehen oder zu viel anzeigen. Mit **Nur Meldungen** blenden Sie die Analysen aus. Für die Suche lassen sich Begriffe verbinden, etwa `"Künstliche Intelligenz" ODER KI -Sport`. Ausschlüsse gelten für den jeweiligen Zweig. Kürzel wie KI werden als ganze Wörter gesucht.
+
+Über jedem Titel finden Sie von links nach rechts das Original, Kopieren, gegebenenfalls Teilen, die Quellenansicht, ähnliche Titel und die Merkliste. Die Ähnlichkeitssuche vergleicht Wörter mit anderen Anbietern im vorhandenen Bestand. Ein Treffer belegt keine inhaltliche Übereinstimmung. Die Merkliste umfasst bis zu 100 Titel und endet beim Neuladen der App.
+
+## Abruf am 17. Dezember 2026 um 12.15 Uhr MEZ
+
+| Quellengebiet | Aktiviert | Abruf erfolgreich | Mit gespeicherten Titeln | Titel |
+| --- | ---: | ---: | ---: | ---: |
+| Deutschland | 108 | 106 | 103 | 953 |
+| USA | 19 | 19 | 19 | 125 |
+| Großbritannien | 7 | 6 | 5 | 77 |
+| Australien | 8 | 8 | 7 | 15 |
+| Kanada | 8 | 7 | 6 | 43 |
+| Weltweit einschließlich weiterer Gebiete | 202 | 194 | 188 | 1.500 |
+
+Mehrere Feeds können von demselben Herausgeber stammen. Die Ausgabe enthält Überschriften und Verweise. Volltexte können Zugangsbeschränkungen unterliegen. Beim Abruf fielen acht Feeds aus. Sechs weitere Abrufe ergaben keine verwendbaren Titel. Der nächste Abruf kann andere Ergebnisse liefern. Die automatische Auswahl berücksichtigt zuerst Länder und liefernde Kanäle und füllt dann bis zu 1.500 Plätze nach Aktualität.
+
+## Sprache und Aktualisierungen
+
+Die App liest die Sprachen des Browsers oder der Android-WebView in ihrer Reihenfolge. Eine manuelle Auswahl hat Vorrang. Für die Hauptnavigation und die neuen Schnellaktionen sind Deutsch, Englisch, Französisch und Spanisch enthalten. Teile der Fachansichten bleiben deutsch. Überschriften bleiben im Original.
+
+Über **Einstellungen → App-Updates** prüfen Sie veröffentlichte Versionen desselben Installationskanals. Android verwendet ein gegebenenfalls verbundenes Release-Verzeichnis, der Browser ein aktuelles lokales Verzeichnis. Bei Bedarf fragt die App die feste GitHub-Adresse ohne Zugangsdaten ab. Ist das Repository privat oder das Netz nicht verfügbar, öffnen Sie GitHub im angemeldeten Browser. Eingefügte Versionsnummern und Release-Links vergleicht die App lokal. Dieser Vergleich prüft weder die Veröffentlichung noch die Signatur. Es erfolgt keine automatische Installation.
 
 ## Export privately hosted metadata
 Run `python3 scripts/export_app_release_index.py /path/to/served/data/app-releases.json` on an authorised web host. Supply `GITHUB_TOKEN` there via its secret manager with read-only Contents access to this private repository. Do not copy the token into the app, configuration checked into Git, or release notes. The script emits only tag/channel/publication metadata, excludes drafts, refuses redirects, and preserves the previous file if no published release is returned. For Android, place `app-releases.json` directly in the already configured catalog directory (beside `news.json`), not in the APK. For the browser, serve it at `data/app-releases.json` relative to the app. Its presence does not indicate the host is deployed.
 
-Search also matches German umlaut transliterations, ß/ss, dash/space variants and existing place-name metadata. A name match is not proof of where an event happened.
