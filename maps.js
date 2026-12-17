@@ -78,7 +78,9 @@
        readout.textContent=name;osd.hidden=!name;
      };
      update(svg.querySelector("path.selected"));
-     scroller.addEventListener("pointerover",e=>{if(e.pointerType==="mouse"&&!gesture&&e.target.matches("path.interactive"))update(e.target)});
+     scroller.addEventListener("pointerover",e=>{
+       if(e.pointerType==="mouse"&&!gesture)update(e.target.matches("path.interactive")?e.target:svg.querySelector("path.selected"));
+     });
      scroller.addEventListener("pointerleave",()=>update(svg.querySelector("path.selected")));
      scroller.addEventListener("focusin",e=>{if(e.target.matches("path.interactive"))update(e.target)});
      host.addEventListener("atlasmetric",()=>update(svg.querySelector("path.selected")));
@@ -209,13 +211,17 @@
        if(valid){p.setAttribute("tabindex","0");p.setAttribute("role","button");
          p.addEventListener("click",()=>opts.onSelect?.(de?name:code));
          p.addEventListener("keydown",ev=>{if(ev.key==="Enter"||ev.key===" "){ev.preventDefault();opts.onSelect?.(de?name:code)}});
-         if(!election)p.addEventListener("focus",()=>{status.textContent=mapLabel+" · "+(window.DeskUI?.t("enter")||"Enter drücken")});
-         if(!election)p.addEventListener("pointerenter",ev=>{if(ev.pointerType==="mouse"&&!svg.classList.contains("geo-detail-focus"))status.textContent=mapLabel});count++}
+         if(!election&&!opts.allowCountryFit)p.addEventListener("focus",()=>{status.textContent=mapLabel+" · "+(window.DeskUI?.t("enter")||"Enter drücken")});
+         if(!election&&!opts.allowCountryFit)p.addEventListener("pointerenter",ev=>{if(ev.pointerType==="mouse"&&!svg.classList.contains("geo-detail-focus"))status.textContent=mapLabel});count++}
        (props.detail_scale?details:svg).append(p);
      }
      // Do not mark Ahrensburg (or any other city) as a default "current location".
      // Only verified coordinates may place a consented user location on the map.
-     svg.append(details);scroller.append(svg);navigation(svg,scroller,header,de,null,opts.t,focusBox,()=>{status.textContent=selectedLabel});status.textContent=String(count)+" "+(de?"Bundesländer":window.DeskUI?.t("areaCount")||"Länder und Gebiete");
+     // Keep the header on the selected country. The map probe follows hover or
+     // keyboard focus independently and returns to the selection on exit.
+     svg.append(details);scroller.append(svg);
+     navigation(svg,scroller,header,de,null,opts.t,focusBox,()=>{status.textContent=selectedLabel});
+     status.textContent=selectedLabel||String(count)+" "+(de?"Bundesländer":window.DeskUI?.t("areaCount")||"Länder und Gebiete");
      if(geo.detailMissing)offerRetry("atlasDetailMissing","Die Übersicht ist verfügbar. Die Detailflächen für kleine Staaten und Inseln fehlen.");
    }catch(err){
      if(!host.isConnected||latestMount.get(host)!==request)return;

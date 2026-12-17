@@ -81,6 +81,7 @@ with ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Quiet,directory=str(r
                 assert page.locator(".atlas-full .geo-zoom-level").inner_text()!="100 %"
                 page.mouse.move(8,10)
                 expect(page.locator(".atlas-full .atlas-probe")).to_contain_text(page.evaluate('countryName("US")'))
+                expect(page.locator(".atlas-full .geo-info")).to_have_text(page.evaluate('countryName("US")'))
                 screenshot("atlas")
                 page.keyboard.press("Escape")
                 page.locator(".atlas-focus .btn").first.click()
