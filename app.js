@@ -708,21 +708,25 @@ function releaseDeskPanel(){
   const panel=E("section","panel pf-release-desk"), status=E("p","note");
   status.setAttribute("role","status");
   const native=location.hostname==="appassets.androidplatform.net";
-  const version=navigator.userAgent.match(/PoliticsFeed\/(\d+\.\d+\.\d+(?:-[a-z]+)?)/)?.[1]||document.querySelector('meta[name="politicsfeed-build"]')?.content;
+  const version=native?(/(?:^|\s)PoliticsFeed\/([^\s]+)/.exec(navigator.userAgent)?.[1]||""):
+    (document.querySelector('meta[name="politicsfeed-build"]')?.content||"");
   const open=A(deskText(16),releaseDesk.releases,"btn outline");
-  panel.append(E("h2","",deskText(14)),E("p","meta","PoliticsFeed "+(version||"")),open);
-  if(!native){
-    const button=B(deskText(15),async()=>{
-      button.disabled=true;status.textContent="…";
-      try{
-        const result=await releaseDesk.check(version,fetch,["data/app-releases.json","https://api.github.com/repos/chekento/politicsfeed/releases?per_page=30"]);
-        status.textContent=result.kind==="current"?deskText(18):result.kind==="update"?deskText(17):deskText(19);
-        if(result.kind==="update")status.append(A(result.tag,result.url));
-      }finally{button.disabled=false;}
-    },"btn outline");
-    panel.append(button);
-  }
-  panel.append(status);return panel;
+  panel.append(E("h2","",deskText(14)),E("p","meta","PoliticsFeed "+version),open);
+  const button=B(deskText(15),async()=>{
+    button.disabled=true;status.textContent="…";
+    try{
+      const catalogEndpoint=liveCatalog.endpoint();
+      if(native&&!catalogEndpoint){
+        status.textContent=deskText(22);
+        return;
+      }
+      const result=await releaseDesk.check(version,fetch,releaseDesk.indexTargets({native,catalogEndpoint}));
+      if(native&&catalogEndpoint!==liveCatalog.endpoint()){status.textContent=deskText(19);return;}
+      status.textContent=result.kind==="current"?deskText(18):result.kind==="update"?deskText(17):deskText(19);
+      if(result.kind==="update")status.append(A(result.tag,result.url));
+    }finally{button.disabled=false;}
+  },"btn outline");
+  panel.append(button,status);return panel;
 }
 function countryBrief(){
   const region=state.country==="ALL"?"Weltweiter Quellen-Snapshot":countryName(state.country)+(state.country==="DE"&&state.region!=="DE"?" · "+(REGIONS.find(x=>x[0]===state.region)?.[1]||state.region):"");

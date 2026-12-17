@@ -7,10 +7,10 @@
   const releases="https://github.com/chekento/politicsfeed/releases";
   const focus=Object.freeze(["DE","US","GB","AU","CA"]);
   const strings={
-    de:["Systemsprache (automatisch)","Arbeitsansicht","Nur Meldungen","Analyse & Meldungen","Schnellaktionen","Original öffnen","Link kopieren","Nur diese Quelle","Merken","Gemerkt","Merkliste","Keine gemerkten Meldungen in dieser Sitzung.","Link kopiert","Link konnte nicht kopiert werden","App-Updates","Auf GitHub prüfen","GitHub-Releases öffnen","Update verfügbar: ","Auf dem Stand des bereitgestellten Release-Verzeichnisses.","Kein Release-Verzeichnis erreichbar. Bitte direkt auf GitHub prüfen.","Karte: Meldungen der Auswahl","Quellen prüfen"],
-    en:["System language (automatic)","Workspace","Headlines only","Analysis & headlines","Quick actions","Open original","Copy link","Only this source","Save","Saved","Reading list","No headlines saved in this session.","Link copied","Could not copy link","App updates","Check GitHub","Open GitHub releases","Update available: ","Up to date with the published release index.","No release index available. Check GitHub directly.","Map: headlines for selection","Check sources"],
-    fr:["Langue du système (automatique)","Espace de travail","Titres uniquement","Analyse et titres","Actions rapides","Ouvrir l’original","Copier le lien","Cette source uniquement","Enregistrer","Enregistré","Liste de lecture","Aucun titre enregistré pour cette session.","Lien copié","Impossible de copier le lien","Mises à jour","Vérifier GitHub","Ouvrir les versions GitHub","Mise à jour disponible : ","À jour selon l’index publié.","Index indisponible. Vérifiez directement sur GitHub.","Carte : titres pour la sélection","Voir les sources"],
-    es:["Idioma del sistema (automático)","Espacio de trabajo","Solo titulares","Análisis y titulares","Acciones rápidas","Abrir original","Copiar enlace","Solo esta fuente","Guardar","Guardado","Lista de lectura","No hay titulares guardados en esta sesión.","Enlace copiado","No se pudo copiar el enlace","Actualizaciones","Consultar GitHub","Abrir versiones de GitHub","Actualización disponible: ","Al día según el índice publicado.","Índice no disponible. Consulta GitHub directamente.","Mapa: titulares para la selección","Consultar fuentes"]
+    de:["Systemsprache (automatisch)","Arbeitsansicht","Nur Meldungen","Analyse & Meldungen","Schnellaktionen","Original öffnen","Link kopieren","Nur diese Quelle","Merken","Gemerkt","Merkliste","Keine gemerkten Meldungen in dieser Sitzung.","Link kopiert","Link konnte nicht kopiert werden","App-Updates","Auf GitHub prüfen","GitHub-Releases öffnen","Update verfügbar: ","Auf dem Stand des bereitgestellten Release-Verzeichnisses.","Kein Release-Verzeichnis erreichbar. Bitte direkt auf GitHub prüfen.","Karte: Meldungen der Auswahl","Quellen prüfen","Kein Datenserver verbunden. Die GitHub-Releases lassen sich direkt im Browser prüfen."],
+    en:["System language (automatic)","Workspace","Headlines only","Analysis & headlines","Quick actions","Open original","Copy link","Only this source","Save","Saved","Reading list","No headlines saved in this session.","Link copied","Could not copy link","App updates","Check GitHub","Open GitHub releases","Update available: ","Up to date with the published release index.","No release index available. Check GitHub directly.","Map: headlines for selection","Check sources","No data server connected. Open GitHub releases to check manually."],
+    fr:["Langue du système (automatique)","Espace de travail","Titres uniquement","Analyse et titres","Actions rapides","Ouvrir l’original","Copier le lien","Cette source uniquement","Enregistrer","Enregistré","Liste de lecture","Aucun titre enregistré pour cette session.","Lien copié","Impossible de copier le lien","Mises à jour","Vérifier GitHub","Ouvrir les versions GitHub","Mise à jour disponible : ","À jour selon l’index publié.","Index indisponible. Vérifiez directement sur GitHub.","Carte : titres pour la sélection","Voir les sources","Aucun serveur de données connecté. Ouvrez les versions GitHub."],
+    es:["Idioma del sistema (automático)","Espacio de trabajo","Solo titulares","Análisis y titulares","Acciones rápidas","Abrir original","Copiar enlace","Solo esta fuente","Guardar","Guardado","Lista de lectura","No hay titulares guardados en esta sesión.","Enlace copiado","No se pudo copiar el enlace","Actualizaciones","Consultar GitHub","Abrir versiones de GitHub","Actualización disponible: ","Al día según el índice publicado.","Índice no disponible. Consulta GitHub directamente.","Mapa: titulares para la selección","Consultar fuentes","No hay servidor de datos conectado. Abre las versiones de GitHub."]
   };
   function text(key,locale){const language=String(locale||"").toLowerCase().split("-")[0];return (strings[language]||strings.en)[key];}
   function localePreferences(requested,supported){
@@ -50,6 +50,7 @@
     return compare(best,local)>0?{kind:"update",tag,url:releases+"/tag/"+encodeURIComponent(tag)}:{kind:"current"};
   }
   async function check(current,request, urls){
+    if(!version(current))return {kind:"unavailable"};
     for(const url of urls){
       try{
         const response=await request(url,{cache:"no-store",credentials:"omit",referrerPolicy:"no-referrer",redirect:"error",signal:AbortSignal.timeout(6000)});
@@ -65,5 +66,9 @@
     }
     return {kind:"unavailable"};
   }
-  return {focus,releases,text,localePreferences,releaseInfo,check};
+  function indexTargets({native=false,catalogEndpoint=null}={}){
+    if(native)return catalogEndpoint?["live-catalog-data/app-releases.json"]:[];
+    return ["data/app-releases.json","https://api.github.com/repos/chekento/politicsfeed/releases?per_page=30"];
+  }
+  return {focus,releases,text,localePreferences,releaseInfo,check,indexTargets};
 });

@@ -28,3 +28,11 @@ test("new institutional feeds are unique and have publisher evidence across the 
  assert.equal(new URL(x.publisher_feed_index).protocol,"https:");assert.equal(new URL(x.url).protocol,"https:");}
  for(const code of desk.focus)assert(extras.some(x=>x.country===code),code);
 });
+
+test("Android release checks only the approved catalog route and rejects unknown builds",async()=>{
+ assert.deepEqual(desk.indexTargets({native:true}),[]);
+ assert.deepEqual(desk.indexTargets({native:true,catalogEndpoint:"https://example.org/v1/"}),["live-catalog-data/app-releases.json"]);
+ let requests=0;
+ assert.deepEqual(await desk.check("0.1.49-alpha-preview",()=>{requests++;},["bad"]),{kind:"unavailable"});
+ assert.equal(requests,0);
+});
