@@ -1,0 +1,40 @@
+name: PoliticsFeed Lab · Atlas and feeds
+on:
+  push:
+    branches: ['release/lab-0.1.49-de-atlas']
+    paths-ignore: ['data/**','docs/**','README.md']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check packaged application and live sources
+        run: |
+          python tests/test_android_packaging.py
+          python scripts/refresh.py
+          python - <<'PY'
+          import json, collections
+          d = json.load(open('data/news.json'))
+          print(d['summary'])
+          print('DE', collections.Counter(a['region'] for a in d['articles'] if a['country']=='DE'))
+          for row in d['sources']:
+              if row['state']!='disabled':
+                  print(row['id'],row['state'],row.get('count',0))
+          PY
+      - name: Test Chromium at phone and desktop sizes
+        run: |
+          python -m pip install playwright
+          python -m playwright install chromium
+          python tests/atlas_lab_ui.py

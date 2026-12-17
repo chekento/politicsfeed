@@ -1147,6 +1147,922 @@
       "enabled": true,
       "preserve_titles": true,
       "source_checked_on": "2026-11-27"
+    },
+    {
+      "id": "bt-wissenschaftlichedienste",
+      "name": "Bundestag · Wissenschaftliche Dienste",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/wissenschaftlichedienste.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de",
+        "bundestag.bund.de"
+      ]
+    },
+    {
+      "id": "bt-drucksachen",
+      "name": "Bundestag · Drucksachen",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/drucksachen.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de",
+        "bundestag.bund.de"
+      ]
+    },
+    {
+      "id": "bt-plenarprotokolle",
+      "name": "Bundestag · Plenarprotokolle",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/plenarprotokolle.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de",
+        "bundestag.bund.de"
+      ]
+    },
+    {
+      "id": "bt-tagesordnungen",
+      "name": "Bundestag · Ausschüsse und Tagesordnungen",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/tagesordnungen.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de",
+        "bundestag.bund.de"
+      ]
+    },
+    {
+      "id": "bt-arbeitsoziales",
+      "name": "Bundestag · Arbeit und Soziales",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/arbeitsoziales.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de",
+        "bundestag.bund.de"
+      ]
+    },
+    {
+      "id": "bt-auswaertiges",
+      "name": "Bundestag · Auswärtiges",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/auswaertiges.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de",
+        "bundestag.bund.de"
+      ]
+    },
+    {
+      "id": "bt-familie",
+      "name": "Bundestag · Familie und Bildung",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/familie.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de",
+        "bundestag.bund.de"
+      ]
+    },
+    {
+      "id": "bt-digitales",
+      "name": "Bundestag · Digitales und Staatsmodernisierung",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/digitales.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de",
+        "bundestag.bund.de"
+      ]
+    },
+    {
+      "id": "bt-eu",
+      "name": "Bundestag · EU",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/eu.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de",
+        "bundestag.bund.de"
+      ]
+    },
+    {
+      "id": "bt-finanzen",
+      "name": "Bundestag · Finanzen",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/finanzen.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de",
+        "bundestag.bund.de"
+      ]
+    },
+    {
+      "id": "bt-bildung",
+      "name": "Bundestag · Forschung und Raumfahrt",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/bildung.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de",
+        "bundestag.bund.de"
+      ]
+    },
+    {
+      "id": "bt-gesundheit",
+      "name": "Bundestag · Gesundheit",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/gesundheit.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de",
+        "bundestag.bund.de"
+      ]
+    },
+    {
+      "id": "bt-haushalt",
+      "name": "Bundestag · Haushalt",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/haushalt.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de",
+        "bundestag.bund.de"
+      ]
+    },
+    {
+      "id": "bt-inneres",
+      "name": "Bundestag · Inneres",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/inneres.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de",
+        "bundestag.bund.de"
+      ]
+    },
+    {
+      "id": "bt-kultur",
+      "name": "Bundestag · Kultur und Medien",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/kultur.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de",
+        "bundestag.bund.de"
+      ]
+    },
+    {
+      "id": "bt-landwirtschafternaehrung",
+      "name": "Bundestag · Landwirtschaft und Ernährung",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/landwirtschafternaehrung.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de",
+        "bundestag.bund.de"
+      ]
+    },
+    {
+      "id": "bt-menschenrechte",
+      "name": "Bundestag · Menschenrechte und humanitäre Hilfe",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/menschenrechte.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de",
+        "bundestag.bund.de"
+      ]
+    },
+    {
+      "id": "bt-petitionen",
+      "name": "Bundestag · Petitionen",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/petitionen.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de",
+        "bundestag.bund.de"
+      ]
+    },
+    {
+      "id": "bt-recht",
+      "name": "Bundestag · Recht und Verbraucherschutz",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/recht.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de",
+        "bundestag.bund.de"
+      ]
+    },
+    {
+      "id": "bt-sport",
+      "name": "Bundestag · Sport und Ehrenamt",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/sport.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de",
+        "bundestag.bund.de"
+      ]
+    },
+    {
+      "id": "bt-tourismus",
+      "name": "Bundestag · Tourismus",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/tourismus.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de",
+        "bundestag.bund.de"
+      ]
+    },
+    {
+      "id": "bt-umwelt",
+      "name": "Bundestag · Umwelt und Klimaschutz",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/umwelt.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de",
+        "bundestag.bund.de"
+      ]
+    },
+    {
+      "id": "bt-verkehr",
+      "name": "Bundestag · Verkehr",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/verkehr.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de",
+        "bundestag.bund.de"
+      ]
+    },
+    {
+      "id": "bt-verteidigung",
+      "name": "Bundestag · Verteidigung",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/verteidigung.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de",
+        "bundestag.bund.de"
+      ]
+    },
+    {
+      "id": "bt-wahlpruefung",
+      "name": "Bundestag · Wahlprüfung",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/wahlpruefung.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de",
+        "bundestag.bund.de"
+      ]
+    },
+    {
+      "id": "bt-wirtschaft",
+      "name": "Bundestag · Wirtschaft und Energie",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/wirtschaft.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de",
+        "bundestag.bund.de"
+      ]
+    },
+    {
+      "id": "bt-entwicklung",
+      "name": "Bundestag · Entwicklungspolitik",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/entwicklung.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de",
+        "bundestag.bund.de"
+      ]
+    },
+    {
+      "id": "bt-bauwohnenstadtentwicklungkommunen",
+      "name": "Bundestag · Bauen, Wohnen und Kommunen",
+      "type": "official",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://www.bundestag.de/static/appdata/includes/rss/bauwohnenstadtentwicklungkommunen.rss",
+      "site": "bundestag.de",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.bundestag.de/services/rss/",
+      "link_hosts": [
+        "bundestag.de",
+        "bundestag.bund.de"
+      ]
+    },
+    {
+      "id": "eu-rat-de-presse",
+      "name": "Rat der EU · Pressemitteilungen",
+      "type": "official",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://www.consilium.europa.eu/de/rss/pressreleases.ashx",
+      "site": "consilium.europa.eu",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.consilium.europa.eu/de/about-site/rss/"
+    },
+    {
+      "id": "eu-rat-de-agri",
+      "name": "Rat der EU · Landwirtschaft und Fischerei",
+      "type": "official",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://www.consilium.europa.eu/de/rss/meetings.ashx?cat=agri",
+      "site": "consilium.europa.eu",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.consilium.europa.eu/de/about-site/rss/"
+    },
+    {
+      "id": "eu-rat-de-compet",
+      "name": "Rat der EU · Wettbewerbsfähigkeit",
+      "type": "official",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://www.consilium.europa.eu/de/rss/meetings.ashx?cat=compet",
+      "site": "consilium.europa.eu",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.consilium.europa.eu/de/about-site/rss/"
+    },
+    {
+      "id": "eu-rat-de-ecofin",
+      "name": "Rat der EU · Wirtschaft und Finanzen",
+      "type": "official",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://www.consilium.europa.eu/de/rss/meetings.ashx?cat=ecofin",
+      "site": "consilium.europa.eu",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.consilium.europa.eu/de/about-site/rss/"
+    },
+    {
+      "id": "eu-rat-de-eycs",
+      "name": "Rat der EU · Bildung, Jugend und Kultur",
+      "type": "official",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://www.consilium.europa.eu/de/rss/meetings.ashx?cat=eycs",
+      "site": "consilium.europa.eu",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.consilium.europa.eu/de/about-site/rss/"
+    },
+    {
+      "id": "eu-rat-de-epsco",
+      "name": "Rat der EU · Soziales und Gesundheit",
+      "type": "official",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://www.consilium.europa.eu/de/rss/meetings.ashx?cat=epsco",
+      "site": "consilium.europa.eu",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.consilium.europa.eu/de/about-site/rss/"
+    },
+    {
+      "id": "eu-rat-de-envi",
+      "name": "Rat der EU · Umwelt",
+      "type": "official",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://www.consilium.europa.eu/de/rss/meetings.ashx?cat=envi",
+      "site": "consilium.europa.eu",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.consilium.europa.eu/de/about-site/rss/"
+    },
+    {
+      "id": "eu-rat-de-fac",
+      "name": "Rat der EU · Auswärtiges",
+      "type": "official",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://www.consilium.europa.eu/de/rss/meetings.ashx?cat=fac",
+      "site": "consilium.europa.eu",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.consilium.europa.eu/de/about-site/rss/"
+    },
+    {
+      "id": "eu-rat-de-jha",
+      "name": "Rat der EU · Justiz und Inneres",
+      "type": "official",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://www.consilium.europa.eu/de/rss/meetings.ashx?cat=jha",
+      "site": "consilium.europa.eu",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.consilium.europa.eu/de/about-site/rss/"
+    },
+    {
+      "id": "eu-rat-de-tte",
+      "name": "Rat der EU · Verkehr und Energie",
+      "type": "official",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://www.consilium.europa.eu/de/rss/meetings.ashx?cat=tte",
+      "site": "consilium.europa.eu",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.consilium.europa.eu/de/about-site/rss/"
+    },
+    {
+      "id": "eu-rat-de-euco",
+      "name": "Rat der EU · Europäischer Rat",
+      "type": "official",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://www.consilium.europa.eu/de/rss/meetings.ashx?cat=euco",
+      "site": "consilium.europa.eu",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.consilium.europa.eu/de/about-site/rss/"
+    },
+    {
+      "id": "eu-rat-de-is",
+      "name": "Rat der EU · Internationale Gipfel",
+      "type": "official",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://www.consilium.europa.eu/de/rss/meetings.ashx?cat=is",
+      "site": "consilium.europa.eu",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.consilium.europa.eu/de/about-site/rss/"
+    },
+    {
+      "id": "eu-rat-de-eurog",
+      "name": "Rat der EU · Eurogruppe",
+      "type": "official",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://www.consilium.europa.eu/de/rss/meetings.ashx?cat=eurog",
+      "site": "consilium.europa.eu",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.consilium.europa.eu/de/about-site/rss/"
+    },
+    {
+      "id": "eu-rat-de-euros",
+      "name": "Rat der EU · Euro-Gipfel",
+      "type": "official",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://www.consilium.europa.eu/de/rss/meetings.ashx?cat=euros",
+      "site": "consilium.europa.eu",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.consilium.europa.eu/de/about-site/rss/"
+    },
+    {
+      "id": "eu-rat-de-coreper",
+      "name": "Rat der EU · Ständige Vertreter",
+      "type": "official",
+      "region": "GLOBAL",
+      "country": "GLOBAL",
+      "url": "https://www.consilium.europa.eu/de/rss/meetings.ashx?cat=coreper",
+      "site": "consilium.europa.eu",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://www.consilium.europa.eu/de/about-site/rss/"
+    },
+    {
+      "id": "parl-de-sh",
+      "name": "parlamente.org · Schleswig-Holstein",
+      "type": "media",
+      "region": "SH",
+      "country": "DE",
+      "url": "https://sh.parlamente.org/feed.xml",
+      "site": "parlamente.org",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://nrw.parlamente.org/feeds",
+      "link_hosts": [
+        "parlamente.org",
+        "landtag.ltsh.de"
+      ]
+    },
+    {
+      "id": "parl-de-hh",
+      "name": "parlamente.org · Hamburg",
+      "type": "media",
+      "region": "HH",
+      "country": "DE",
+      "url": "https://hamburg.parlamente.org/feed.xml",
+      "site": "parlamente.org",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://nrw.parlamente.org/feeds",
+      "link_hosts": [
+        "parlamente.org",
+        "hamburgische-buergerschaft.de"
+      ]
+    },
+    {
+      "id": "parl-de-ni",
+      "name": "parlamente.org · Niedersachsen",
+      "type": "media",
+      "region": "NI",
+      "country": "DE",
+      "url": "https://niedersachsen.parlamente.org/feed.xml",
+      "site": "parlamente.org",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://nrw.parlamente.org/feeds",
+      "link_hosts": [
+        "parlamente.org",
+        "landtag-niedersachsen.de"
+      ]
+    },
+    {
+      "id": "parl-de-hb",
+      "name": "parlamente.org · Bremen",
+      "type": "media",
+      "region": "HB",
+      "country": "DE",
+      "url": "https://bremen.parlamente.org/feed.xml",
+      "site": "parlamente.org",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://nrw.parlamente.org/feeds",
+      "link_hosts": [
+        "parlamente.org",
+        "bremische-buergerschaft.de"
+      ]
+    },
+    {
+      "id": "parl-de-nw",
+      "name": "parlamente.org · Nordrhein-Westfalen",
+      "type": "media",
+      "region": "NW",
+      "country": "DE",
+      "url": "https://nrw.parlamente.org/feed.xml",
+      "site": "parlamente.org",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://nrw.parlamente.org/feeds",
+      "link_hosts": [
+        "parlamente.org",
+        "landtag.nrw.de"
+      ]
+    },
+    {
+      "id": "parl-de-he",
+      "name": "parlamente.org · Hessen",
+      "type": "media",
+      "region": "HE",
+      "country": "DE",
+      "url": "https://hessen.parlamente.org/feed.xml",
+      "site": "parlamente.org",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://nrw.parlamente.org/feeds",
+      "link_hosts": [
+        "parlamente.org",
+        "hessischer-landtag.de"
+      ]
+    },
+    {
+      "id": "parl-de-rp",
+      "name": "parlamente.org · Rheinland-Pfalz",
+      "type": "media",
+      "region": "RP",
+      "country": "DE",
+      "url": "https://rlp.parlamente.org/feed.xml",
+      "site": "parlamente.org",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://nrw.parlamente.org/feeds",
+      "link_hosts": [
+        "parlamente.org",
+        "landtag.rlp.de"
+      ]
+    },
+    {
+      "id": "parl-de-bw",
+      "name": "parlamente.org · Baden-Württemberg",
+      "type": "media",
+      "region": "BW",
+      "country": "DE",
+      "url": "https://bw.parlamente.org/feed.xml",
+      "site": "parlamente.org",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://nrw.parlamente.org/feeds",
+      "link_hosts": [
+        "parlamente.org",
+        "landtag-bw.de"
+      ]
+    },
+    {
+      "id": "parl-de-by",
+      "name": "parlamente.org · Bayern",
+      "type": "media",
+      "region": "BY",
+      "country": "DE",
+      "url": "https://bayern.parlamente.org/feed.xml",
+      "site": "parlamente.org",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://nrw.parlamente.org/feeds",
+      "link_hosts": [
+        "parlamente.org",
+        "bayern.landtag.de"
+      ]
+    },
+    {
+      "id": "parl-de-sl",
+      "name": "parlamente.org · Saarland",
+      "type": "media",
+      "region": "SL",
+      "country": "DE",
+      "url": "https://saarland.parlamente.org/feed.xml",
+      "site": "parlamente.org",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://nrw.parlamente.org/feeds",
+      "link_hosts": [
+        "parlamente.org",
+        "landtag-saar.de"
+      ]
+    },
+    {
+      "id": "parl-de-be",
+      "name": "parlamente.org · Berlin",
+      "type": "media",
+      "region": "BE",
+      "country": "DE",
+      "url": "https://berlin.parlamente.org/feed.xml",
+      "site": "parlamente.org",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://nrw.parlamente.org/feeds",
+      "link_hosts": [
+        "parlamente.org",
+        "parlament-berlin.de"
+      ]
+    },
+    {
+      "id": "parl-de-bb",
+      "name": "parlamente.org · Brandenburg",
+      "type": "media",
+      "region": "BB",
+      "country": "DE",
+      "url": "https://brandenburg.parlamente.org/feed.xml",
+      "site": "parlamente.org",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://nrw.parlamente.org/feeds",
+      "link_hosts": [
+        "parlamente.org",
+        "landtag.brandenburg.de"
+      ]
+    },
+    {
+      "id": "parl-de-mv",
+      "name": "parlamente.org · Mecklenburg-Vorpommern",
+      "type": "media",
+      "region": "MV",
+      "country": "DE",
+      "url": "https://mv.parlamente.org/feed.xml",
+      "site": "parlamente.org",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://nrw.parlamente.org/feeds",
+      "link_hosts": [
+        "parlamente.org",
+        "landtag-mv.de"
+      ]
+    },
+    {
+      "id": "parl-de-sn",
+      "name": "parlamente.org · Sachsen",
+      "type": "media",
+      "region": "SN",
+      "country": "DE",
+      "url": "https://sachsen.parlamente.org/feed.xml",
+      "site": "parlamente.org",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://nrw.parlamente.org/feeds",
+      "link_hosts": [
+        "parlamente.org",
+        "landtag.sachsen.de"
+      ]
+    },
+    {
+      "id": "parl-de-st",
+      "name": "parlamente.org · Sachsen-Anhalt",
+      "type": "media",
+      "region": "ST",
+      "country": "DE",
+      "url": "https://sachsen-anhalt.parlamente.org/feed.xml",
+      "site": "parlamente.org",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://nrw.parlamente.org/feeds",
+      "link_hosts": [
+        "parlamente.org",
+        "landtag.sachsen-anhalt.de"
+      ]
+    },
+    {
+      "id": "parl-de-th",
+      "name": "parlamente.org · Thüringen",
+      "type": "media",
+      "region": "TH",
+      "country": "DE",
+      "url": "https://thueringen.parlamente.org/feed.xml",
+      "site": "parlamente.org",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://nrw.parlamente.org/feeds",
+      "link_hosts": [
+        "parlamente.org",
+        "thueringer-landtag.de"
+      ]
+    },
+    {
+      "id": "parl-de-bundestag",
+      "name": "parlamente.org · Bundestag",
+      "type": "media",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://bundestag.parlamente.org/feed.xml",
+      "site": "parlamente.org",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://nrw.parlamente.org/feeds",
+      "link_hosts": [
+        "parlamente.org",
+        "bundestag.de"
+      ]
+    },
+    {
+      "id": "parl-de-kleineanfragen",
+      "name": "parlamente.org · Kleine Anfragen",
+      "type": "media",
+      "region": "DE",
+      "country": "DE",
+      "url": "https://kleineanfragen.parlamente.org/feed.xml",
+      "site": "parlamente.org",
+      "enabled": true,
+      "rights_status": "review_before_publication",
+      "evidence": "https://nrw.parlamente.org/feeds",
+      "link_hosts": [
+        "parlamente.org",
+        "bundestag.de"
+      ]
     }
   ]
 }
