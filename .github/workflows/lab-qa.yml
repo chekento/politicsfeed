@@ -38,3 +38,46 @@ jobs:
           python -m pip install playwright
           python -m playwright install chromium
           python tests/atlas_lab_ui.py
+  lab:
+    if: contains(github.event.head_commit.message, '[lab-build]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.10.2'
+          cache-disabled: true
+      - name: Produce private test inputs and exercise Android unit tests
+        run: |
+          set -eu
+          sdk="$ANDROID_HOME/build-tools/35.0.0"
+          if ! test -f "$sdk/lib/apksigner.jar" || ! test -f "$ANDROID_HOME/platforms/android-35/android.jar"; then
+            "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --install "platforms;android-35" "build-tools;35.0.0"
+          fi
+          mkdir -p staging/data
+          cp "$sdk/lib/apksigner.jar" staging/
+          python3 scripts/refresh.py
+          cp data/news.json data/news-history.json data/source-health-history.json staging/data/
+          export POLITICSFEED_LAB_KEYSTORE="$RUNNER_TEMP/temporary.jks"
+          export POLITICSFEED_LAB_STORE_PASSWORD="$(openssl rand -hex 18)"
+          keytool -genkeypair -keystore "$POLITICSFEED_LAB_KEYSTORE" -alias politicsfeed-lab -storepass:env POLITICSFEED_LAB_STORE_PASSWORD -keyalg RSA -keysize 3072 -dname "CN=CI ephemeral - do not distribute" -validity 1
+          python3 scripts/package_android_assets.py
+          gradle :android:testDebugUnitTest :android:assembleDebug --no-daemon -PpoliticsfeedLab=true
+          cp android/build/outputs/apk/debug/*.apk staging/intermediate.apk
+          "$sdk/apksigner" verify --verbose staging/intermediate.apk
+          "$sdk/aapt" dump badging staging/intermediate.apk | head -1
+          sha256sum staging/*.* staging/data/*.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lab-build-inputs
+          path: staging/
+          retention-days: 1
+          if-no-files-found: error
