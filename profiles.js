@@ -15,7 +15,7 @@
   return {country:countries,region:region?.feed_region||'DE',theme:['light','dark','system'].includes(p.theme)?p.theme:'dark',reduceMotion:p.reduceMotion===true,
    sourceType:['all','official','media'].includes(p.sourceType)?p.sourceType:'all',
    disabledSources:list(p.disabledSources,1000).filter(id=>(ctx.feeds||[]).includes(id)),watch:list(p.watch),countryWatch:list(p.countryWatch,195).filter(c=>iso.includes(c)),
-   priorityMode:ranking.mode,priorityTopics:ranking.topics,priorityKeywords:ranking.keywords,priorityWeights:ranking.weights,priorityCountry:iso.includes(p.priorityCountry)?p.priorityCountry:'ALL',
+   newsBriefing:p.newsBriefing!==false,priorityMode:ranking.mode,priorityTopics:ranking.topics,priorityKeywords:ranking.keywords,priorityWeights:ranking.weights,priorityCountry:iso.includes(p.priorityCountry)?p.priorityCountry:'ALL',
    youtubeShortcuts:ctx.shortcuts.normalize(p.youtubeShortcuts),newsDensity:ctx.densities.includes(p.newsDensity)?p.newsDensity:'research',
    setupComplete:p.setupComplete===true,dashboardLayout:setup.dashboardLayout(p.dashboardLayout),newsFilters:filters,location:{country:countries,city,method:countries!=='ALL'||city?'manual':'none'},
    userSources:ctx.sources.normalize(p.userSources),locale:ctx.translation.normalizeLocale(p.locale)};

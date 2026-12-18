@@ -53,6 +53,9 @@ with ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Quiet,directory=str(r
                 page.locator('[data-quick-value="7d"]').click()
                 expect(page.locator(".news-period")).to_have_value("7d")
                 page.locator('[data-quick-value="7d"]').click()
+                page.locator(".priority-mode").select_option("latest")
+                assert not page.evaluate("state.newsBriefing")
+                page.locator(".priority-mode").select_option("briefing")
                 page.locator(".pf-done").click()
                 expect(page.locator(".pf-filters")).not_to_be_visible()
                 page.locator(".pf-stats").click()
@@ -102,6 +105,7 @@ with ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Quiet,directory=str(r
                 expect(page.locator(".atlas-focus .btn").first).to_be_visible()
                 expect(page.locator(".pf-pin")).to_have_count(5)
                 page.evaluate("window.scrollTo(0,0)")
+                page.wait_for_timeout(2700) if width==390 else None
                 screenshot("world")
                 page.locator(".pf-pin").first.click()
                 expect(page.locator(".pf-country")).to_be_visible()
@@ -162,6 +166,40 @@ with ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Quiet,directory=str(r
                 expect(page.locator(".pf-release-desk>[role=status] a")).to_have_count(0)
                 assert not errors,errors
                 page.close()
+            # Simulate the packaged origin, including the native metadata callback.
+            from urllib.parse import urlparse
+            import mimetypes
+            app_origin="https://appassets.androidplatform.net/assets/politicsfeed/"
+            page=browser.new_page(locale="de-DE",user_agent="Android PoliticsFeed/0.1.51-lab",viewport={"width":390,"height":920},has_touch=True)
+            page.on("pageerror",log_error)
+            requests=[]
+            def packaged(route):
+                url=route.request.url
+                if not url.startswith(app_origin):
+                    requests.append(url);route.abort();return
+                path=(root/urlparse(url[len(app_origin):]).path).resolve()
+                if root in path.parents and path.is_file():route.fulfill(path=path,content_type=mimetypes.guess_type(str(path))[0] or "application/octet-stream")
+                else:route.fulfill(status=404,body="")
+            page.route("**/*",packaged)
+            page.goto(app_origin+"index.html#dashboard",wait_until="networkidle")
+            expect(page.locator(".de-explore")).to_be_visible(timeout=16000)
+            width=390
+            screenshot("home")
+            page.locator("#menu").click()
+            expect(page.locator('.pf-menu a[href="check-lab-file"]')).to_be_visible()
+            expect(page.locator('.pf-menu a[href="private-release-check"]')).to_be_visible()
+            screenshot("androidmenu")
+            assert not [url for url in requests if "github.com" in url]
+            page.evaluate("""() => {
+              const trigger=document.querySelector('.pf-menu a[href="private-release-check"]');
+              trigger.addEventListener('click',ev=>ev.preventDefault());trigger.click();
+              PoliticsUX.privateResult('busy');
+              PoliticsUX.privateResult(JSON.stringify([{draft:false,prerelease:true,tag_name:'v0.1.52-lab',published_at:'2025-01-01',assets:[{state:'uploaded',size:5000000,name:'PoliticsFeed-0.1.52-lab.apk'}]}]));
+            }""")
+            expect(page.locator(".pf-download")).to_be_visible()
+            assert not errors,errors
+            print("Packaged origin and manual metadata callback passed")
+            page.close()
             browser.close()
     finally:
         server.shutdown()

@@ -10,6 +10,11 @@
     menu:["Menü","Menu","Menu","Menú"],
     filter:["Filter","Filters","Filtres","Filtros"],
     done:["Treffer anzeigen","Show results","Voir les résultats","Ver resultados"],
+    overview:["Politiküberblick","Politics briefing","Aperçu politique","Resumen político"],
+    newest:["Neueste zuerst","Newest first","Plus récents","Más recientes"],
+    general:["Allgemeine Priorität","General priority","Priorité générale","Prioridad general"],
+    personal:["Meine Priorität","My priority","Ma priorité","Mi prioridad"],
+    mix:["Zuerst bis zu sechs politische Titel verschiedener Anbieter aus den letzten 24 Stunden der Ausgabe. Danach folgt die zeitliche Reihenfolge. Eine Suche bleibt chronologisch.","Up to six political headlines from distinct sites in the last 24 hours of this edition appear first. The rest and searches are chronological.","D’abord jusqu’à six titres politiques de sites différents des dernières 24 heures de cette édition. La suite et les résultats de recherche sont classés par date.","Primero, hasta seis titulares políticos de sitios diferentes de las últimas 24 horas de esta edición. El resto y las búsquedas se ordenan por fecha."],
     search:["Suche","Search","Recherche","Búsqueda"],
     places:["Thema, Land, Ort oder PLZ","Topic, country, town or postcode","Sujet, pays, ville ou code postal","Tema, país, ciudad o código postal"],
     countries:["Quellenländer","Source countries","Pays des sources","Países de las fuentes"],
@@ -194,6 +199,10 @@
     field.placeholder=L("searchAction")+" …";
     const picker=view.querySelector(".filter-suite .region-picker");
     body.append(panel);
+    if(state.newsBriefing&&state.priorityMode==="latest")panel.querySelector(".priority-header")?.after(info(tr("mix")));
+    if(state.newsBriefing&&state.priorityMode==="latest"&&!state.search&&state.newsFeed==="ALL"){
+      const title=view.querySelector(".news-main .heading h2");if(title)title.textContent=tr("overview");
+    }
     if(picker)panel.querySelector(".pf-choices").after(picker);
     const done=B(visibleNews().length+" · "+tr("done"),()=>d.close(),"btn primary pf-done");
     d.append(done);
@@ -233,5 +242,5 @@
       ev.preventDefault();search();
     }
   });
-  window.PoliticsUX=Object.freeze({menu,search,article,country,updates,privateResult,openFilters,closeTop,enhance});
+  window.PoliticsUX=Object.freeze({tr,menu,search,article,country,updates,privateResult,openFilters,closeTop,enhance});
 })();

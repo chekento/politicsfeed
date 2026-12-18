@@ -43,7 +43,7 @@ let electionRegistry={data:null,valid:false,issues:[]};
 let internationalElections=new Map();
 let electionCalendar={checkedOn:null,events:[]};
 const electionSelection={country:"ALL",state:"DE",constituency:"",search:"",vote:"second",compare:true,metric:"leader"};
-const state={autoNewsRefresh:false,view:"dashboard",country:"ALL",region:"DE",land:"",locationCity:"",locationMethod:"none",userSources:[],locale:"de",search:"",newsParty:"",sourceType:"all",disabledSources:new Set(),watch:[],countryWatch:[],persist:false,worldSearch:"",partySearch:"",partyCountry:"ALL",partyFocus:null,priorityMode:"latest",
+const state={newsBriefing:true,autoNewsRefresh:false,view:"dashboard",country:"ALL",region:"DE",land:"",locationCity:"",locationMethod:"none",userSources:[],locale:"de",search:"",newsParty:"",sourceType:"all",disabledSources:new Set(),watch:[],countryWatch:[],persist:false,worldSearch:"",partySearch:"",partyCountry:"ALL",partyFocus:null,priorityMode:"latest",
  priorityTopics:[],priorityKeywords:[],priorityCountry:"ALL",
  priorityWeights:{freshness:4,breadth:2,official:1,topics:4,locality:2},
  priorityOpen:false,partySubtab:"catalog",partyEvidenceKind:"all",partyReview:"all",partyResearchId:null,youtubeShortcuts:window.PoliticsShortcuts?.defaults()||[],shortcutEditing:null,
@@ -85,7 +85,7 @@ try{
         mode:prior.priorityMode,topics:prior.priorityTopics,keywords:prior.priorityKeywords,
         weights:prior.priorityWeights
       });
-      state.priorityMode=prefs.mode;
+      state.priorityMode=prefs.mode;state.newsBriefing=prior.newsBriefing!==false;
       state.priorityTopics=prefs.topics;
       state.priorityKeywords=prefs.keywords;
       state.priorityWeights=prefs.weights;
@@ -107,7 +107,7 @@ try{
     }
   }
 }catch{ /* corrupt preferences are ignored */ }
-function preferenceSnapshot(){return {consent:true,theme:state.theme||"dark",reduceMotion:Boolean(state.reduceMotion),country:state.country,region:state.region,land:state.land,sourceType:state.sourceType,disabledSources:[...state.disabledSources],watch:state.watch,countryWatch:state.countryWatch,priorityMode:state.priorityMode,priorityTopics:state.priorityTopics,priorityKeywords:state.priorityKeywords,priorityWeights:state.priorityWeights,priorityCountry:state.priorityCountry,youtubeShortcuts:state.youtubeShortcuts,newsDensity:state.newsDensity,setupComplete:state.setupComplete,dashboardLayout:state.dashboardLayout,newsFilters:{source:state.newsFeed,period:state.newsPeriod,topic:state.newsTopic,freshness:state.newsFreshness},location:{country:state.country,city:state.locationCity,method:state.locationMethod},userSources:state.userSources,locale:state.locale,localeMode:state.preferredLocale?"manual":"auto",autoNewsRefresh:state.autoNewsRefresh}}
+function preferenceSnapshot(){return {consent:true,theme:state.theme||"dark",reduceMotion:Boolean(state.reduceMotion),country:state.country,region:state.region,land:state.land,sourceType:state.sourceType,disabledSources:[...state.disabledSources],watch:state.watch,countryWatch:state.countryWatch,newsBriefing:state.newsBriefing,priorityMode:state.priorityMode,priorityTopics:state.priorityTopics,priorityKeywords:state.priorityKeywords,priorityWeights:state.priorityWeights,priorityCountry:state.priorityCountry,youtubeShortcuts:state.youtubeShortcuts,newsDensity:state.newsDensity,setupComplete:state.setupComplete,dashboardLayout:state.dashboardLayout,newsFilters:{source:state.newsFeed,period:state.newsPeriod,topic:state.newsTopic,freshness:state.newsFreshness},location:{country:state.country,city:state.locationCity,method:state.locationMethod},userSources:state.userSources,locale:state.locale,localeMode:state.preferredLocale?"manual":"auto",autoNewsRefresh:state.autoNewsRefresh}}
 function persist(){
   if(!state.persist)return;
   try{localStorage.setItem(storageKey,JSON.stringify(preferenceSnapshot()))}catch{}
@@ -119,7 +119,7 @@ async function applyProfile(p,{isCurrent=()=>true}={}){
  if(!isCurrent())return false;
  const storageConsent=state.persist;
  Object.assign(state,{country:p.country,region:p.region,theme:p.theme,reduceMotion:p.reduceMotion,sourceType:p.sourceType,disabledSources:new Set(p.disabledSources),watch:p.watch,countryWatch:p.countryWatch,
- priorityMode:p.priorityMode,priorityTopics:p.priorityTopics,priorityKeywords:p.priorityKeywords,priorityWeights:p.priorityWeights,priorityCountry:p.priorityCountry,youtubeShortcuts:p.youtubeShortcuts,
+ newsBriefing:p.newsBriefing!==false,priorityMode:p.priorityMode,priorityTopics:p.priorityTopics,priorityKeywords:p.priorityKeywords,priorityWeights:p.priorityWeights,priorityCountry:p.priorityCountry,youtubeShortcuts:p.youtubeShortcuts,
  newsDensity:p.newsDensity,setupComplete:p.setupComplete,dashboardLayout:p.dashboardLayout,newsPeriod:p.newsFilters.period,newsDateFrom:"",newsDateTo:"",newsFeed:p.newsFilters.source,newsTopic:p.newsFilters.topic,newsFreshness:p.newsFilters.freshness,
  locationCity:p.location.city,locationMethod:p.location.method,userSources:p.userSources,locale:p.locale,preferredLocale:p.locale,partyEvidenceKind:"all",partyReview:"all",partyCountry:"ALL",governmentCountry:"ALL",cabinetSearch:"",search:"",newsParty:"",land:"",setupDraft:null,setupStep:0,newsVisibleCount:null,persist:storageConsent});
  state.autoNewsRefresh=false; // Imported profiles never authorize automated network requests.
@@ -352,25 +352,27 @@ function visibleNews(){
 }
 function rankedNews(items){
   if(!window.PoliticsRanking)return items.map(article=>({article,score:null,reasons:[]}));
-  return window.PoliticsRanking.rank(items,{
+  const ranked=window.PoliticsRanking.rank(items,{
     mode:state.priorityMode,topics:state.priorityTopics,
     keywords:state.priorityKeywords,weights:state.priorityWeights,
     focusCountries:state.priorityCountry==="ALL"?[]:[state.priorityCountry],
     checkedAt:news.checked_at,sources:newsSourcePool(),
     topicFn:article=>window.PoliticsCharts?.matchedTopics(article)||[]
   });
+  return state.newsBriefing&&state.priorityMode==="latest"&&!state.search&&state.newsFeed==="ALL"
+    ?window.PoliticsNewsFilters.briefing(ranked,news.checked_at):ranked;
 }
 function priorityControls(){
   const wrap=E("div","priority-container");
   const preview=E("div","priority-header");
   const sort=E("select","field priority-mode");
   sort.setAttribute("aria-label","Priorität und Sortierung der Nachrichten");
-  sort.append(new Option("Neueste zuerst","latest"),
-    new Option("Allgemeine Priorität","general"),
-    new Option("Meine Priorität","personal"));
-  sort.value=state.priorityMode;
+  const words=window.PoliticsUX.tr;
+  sort.append(new Option(words("overview"),"briefing"),new Option(words("newest"),"latest"),
+    new Option(words("general"),"general"),new Option(words("personal"),"personal"));
+  sort.value=state.priorityMode==="latest"&&state.newsBriefing?"briefing":state.priorityMode;
   sort.addEventListener("change",()=>{
-    state.priorityMode=sort.value;persist();render();
+    state.newsBriefing=sort.value==="briefing";state.priorityMode=state.newsBriefing?"latest":sort.value;persist();render();
   });
   const disclosure=B("Prioritäten einstellen",()=>{
     state.priorityOpen=!state.priorityOpen;
@@ -451,7 +453,7 @@ function priorityControls(){
     persist();render();
   },"btn primary"));
   actions.append(B("Prioritäten zurücksetzen",()=>{
-    state.priorityMode="latest";state.priorityTopics=[];state.priorityKeywords=[];
+    state.newsBriefing=true;state.priorityMode="latest";state.priorityTopics=[];state.priorityKeywords=[];
     state.priorityCountry="ALL";state.priorityWeights={...window.PoliticsRanking.BASE};
     state.priorityOpen=false;persist();render();
   },"btn outline"));
@@ -2560,7 +2562,7 @@ function settings(){
   left.append(B(L("newsPriorities"),()=>{state.priorityOpen=true;changeView("news");window.PoliticsUX.openFilters()},"btn outline"));
   left.append(B(L("myShortcuts"),()=>{state.partySubtab="shortcuts";changeView("parties")},"btn outline"));
   left.append(B(L("personalSourceTools"),()=>{state.sourceToolsOpen=true;changeView("sources")},"btn outline"));
-  left.append(E("div","divider"));left.append(B(L("deleteSettings"),()=>{liveCatalog.connect(null);window.PoliticsLiveResearch?.clear();window.PoliticsFeedSubscriptions.setStorage(false);window.PoliticsFeedImport?.clear();try{localStorage.removeItem(storageKey)}catch{}state.persist=false;state.partyCountry="ALL";state.partyEvidenceKind="all";state.partyReview="all";state.governmentCountry="ALL";state.partySearch="";state.worldSearch="";state.theme="dark";state.reduceMotion=false;window.PoliticsDesign?.applyTheme();state.disabledSources.clear();state.watch=[];state.countryWatch=[];state.country="ALL";state.search="";state.newsParty="";state.region="DE";state.land="";state.locationCity="";state.locationMethod="none";state.userSources=[];state.preferredLocale=null;state.locale="de";state.newsHeadlinesOnly=false;sessionReading.clear();state.sourceType="all";state.priorityMode="latest";state.priorityTopics=[];state.priorityKeywords=[];state.priorityCountry="ALL";state.priorityWeights={...window.PoliticsRanking.BASE};state.priorityOpen=false;state.youtubeShortcuts=window.PoliticsShortcuts.defaults();state.partySubtab="catalog";state.shortcutEditing=null;state.newsDensity="research";state.newsVisibleCount=null;state.newsPeriod="any";state.newsDateFrom="";state.newsDateTo="";state.newsFeed="ALL";state.newsTopic="ALL";state.newsFreshness="all";state.newsFiltersOpen=false;state.setupComplete=false;state.setupDraft=null;state.setupStep=0;state.dashboardLayout=window.PoliticsSetup.dashboardLayout();state.autoNewsRefresh=false;if(location.hostname==="appassets.androidplatform.net")location.assign("all-local-opt-out");void loadStartingLocale().then(render)},"btn warn"));
+  left.append(E("div","divider"));left.append(B(L("deleteSettings"),()=>{liveCatalog.connect(null);window.PoliticsLiveResearch?.clear();window.PoliticsFeedSubscriptions.setStorage(false);window.PoliticsFeedImport?.clear();try{localStorage.removeItem(storageKey)}catch{}state.persist=false;state.partyCountry="ALL";state.partyEvidenceKind="all";state.partyReview="all";state.governmentCountry="ALL";state.partySearch="";state.worldSearch="";state.theme="dark";state.reduceMotion=false;window.PoliticsDesign?.applyTheme();state.disabledSources.clear();state.watch=[];state.countryWatch=[];state.country="ALL";state.search="";state.newsParty="";state.region="DE";state.land="";state.locationCity="";state.locationMethod="none";state.userSources=[];state.preferredLocale=null;state.locale="de";state.newsHeadlinesOnly=false;sessionReading.clear();state.sourceType="all";state.newsBriefing=true;state.priorityMode="latest";state.priorityTopics=[];state.priorityKeywords=[];state.priorityCountry="ALL";state.priorityWeights={...window.PoliticsRanking.BASE};state.priorityOpen=false;state.youtubeShortcuts=window.PoliticsShortcuts.defaults();state.partySubtab="catalog";state.shortcutEditing=null;state.newsDensity="research";state.newsVisibleCount=null;state.newsPeriod="any";state.newsDateFrom="";state.newsDateTo="";state.newsFeed="ALL";state.newsTopic="ALL";state.newsFreshness="all";state.newsFiltersOpen=false;state.setupComplete=false;state.setupDraft=null;state.setupStep=0;state.dashboardLayout=window.PoliticsSetup.dashboardLayout();state.autoNewsRefresh=false;if(location.hostname==="appassets.androidplatform.net")location.assign("all-local-opt-out");void loadStartingLocale().then(render)},"btn warn"));
   append(right,E("h3","","Rechts- und Transparenzstatus"),info("v0.1.51-lab ist ein Entwicklungsstand, keine rechtsverbindliche Zertifizierung. Vor öffentlichem Betrieb sind vollständiges Impressum, konkrete Datenschutzhinweise und die Rechteprüfung aller Quellen erforderlich."));
   const tags=E("div","pill-row");append(tags,badge("Keine KI-generierten News"),badge("Kein Tracking"),badge("Launch-Gate offen","warn"));right.append(tags);
   append(layout,left,right);view.append(layout);

@@ -97,7 +97,24 @@
     return true;
   }
   function filter(items,opts){return items.filter(x=>matches(x,opts))}
-  const api=Object.freeze({PERIODS,FRESHNESS,normalize,dateRange,matches,filter,compileSearch,related,political});
+  // Keep the remaining chronological list intact. Never elevate stale, undated
+  // or informational directory items simply because a feed regenerated today.
+  function briefing(rows,checkedAt){
+    const snapshot=Date.parse(checkedAt);
+    if(!Number.isFinite(snapshot))return rows;
+    const featured=[],publishers=new Set(),titles=new Set(),domains=new Set();
+    for(const row of rows){
+      const a=row.article,stamp=Date.parse(a.published_at),site=host(a);
+      if(!site||a.stale||!Number.isFinite(stamp)||stamp>snapshot+300000||snapshot-stamp>86400000)continue;
+      if(/^be-fin-(haushalt|steuern|vermoegen|personal)$/.test(a.source_id)||!political(a))continue;
+      const title=forms(a.title)[0];
+      if(titles.has(title)||publishers.has(a.source_id)||domains.has(site))continue;
+      featured.push(row);domains.add(site);titles.add(title);publishers.add(a.source_id);
+      if(featured.length===6)break;
+    }
+    return featured.concat(rows.filter(r=>!featured.includes(r)));
+  }
+  const api=Object.freeze({briefing,PERIODS,FRESHNESS,normalize,dateRange,matches,filter,compileSearch,related,political});
   if(typeof window!=="undefined")window.PoliticsNewsFilters=api;
   if(typeof module!=="undefined"&&module.exports)module.exports=api;
 })();
