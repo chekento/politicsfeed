@@ -177,11 +177,16 @@ with ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Quiet,directory=str(r
                 url=route.request.url
                 if not url.startswith(app_origin):
                     requests.append(url);route.abort();return
+                # MainActivity consumes this command instead of navigating away.
+                if url==app_origin+"user-feed-revoke-all":
+                    route.fulfill(status=204,body="");return
                 path=(root/urlparse(url[len(app_origin):]).path).resolve()
                 if root in path.parents and path.is_file():route.fulfill(path=path,content_type=mimetypes.guess_type(str(path))[0] or "application/octet-stream")
                 else:route.fulfill(status=404,body="")
             page.route("**/*",packaged)
-            page.goto(app_origin+"index.html#dashboard",wait_until="networkidle")
+            page.goto(app_origin+"index.html#dashboard",wait_until="domcontentloaded")
+            page.wait_for_timeout(2400)
+            print("Packaged page",page.url,page.locator("body").inner_text()[:100],flush=True)
             expect(page.locator(".de-explore")).to_be_visible(timeout=16000)
             width=390
             screenshot("home")
