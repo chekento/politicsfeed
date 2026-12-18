@@ -1,11 +1,11 @@
-# Deutschlandatlas · PoliticsFeed Lab 0.1.50
+# Deutschlandatlas · PoliticsFeed Lab 0.1.51
 
-**Privates Testupdate vom 17. Dezember 2026.** Die Datei gehört zum Android-Testkanal PoliticsFeed Lab. Wer bereits Lab 0.1.48 oder 0.1.49 installiert hat, kann das Paket als Update öffnen. Eine vorhandene Alpha hat eine eigene App-Kennung. Bitte behalten Sie Ihre bisherige Installation, falls Android eine abweichende Signatur meldet.
+**Privates Testupdate vom 18. Dezember 2026.** Die Datei gehört zum Android-Testkanal PoliticsFeed Lab. Wer bereits Lab 0.1.50 installiert hat, kann das Paket als Update öffnen. Eine vorhandene Alpha hat eine eigene App-Kennung. Bitte behalten Sie Ihre bisherige Installation, falls Android eine abweichende Signatur meldet.
 
 ## Deutschland erkunden
 
 1. Öffnen Sie auf dem Dashboard den **Deutschlandatlas**. Suchen Sie nach einem Namen, dem amtlichen Gebietsschlüssel oder der Postleitzahl eines Verwaltungssitzes. Wählen Sie bei gleichnamigen Orten den passenden Kreis. Es gibt keinen voreingestellten Standort.
-2. Schalten Sie zwischen Einwohnerzahl, Bevölkerungsdichte, Fläche und Grenzen um. Im Vollbild können Sie mit zwei Fingern zoomen und den vergrößerten Ausschnitt verschieben. Am Desktop funktionieren auch das Mausrad im Vollbild sowie die Plus-, Minus- und Pfeiltasten bei Kartenfokus. Mit Enter wählen Sie eine Fläche aus.
+2. Schalten Sie zwischen Einwohnerzahl, Bevölkerungsdichte, Fläche und Grenzen um. Direkt in der Karte und im Vollbild können Sie mit zwei Fingern zoomen und den vergrößerten Ausschnitt verschieben. Am Desktop funktionieren auch das Mausrad im Vollbild sowie die Plus-, Minus- und Pfeiltasten bei Kartenfokus. Mit Enter wählen Sie eine Fläche aus.
 3. Das örtliche Profil enthält den direkten Zugang zum amtlichen Gemeindeverzeichnis. Bei einer Gemeinde zeigt die App auch Nachrichten aus dem Land an. Eine Überschrift mit einem Ortsnamen ist als Texttreffer gekennzeichnet. Bei mehrdeutigen Gemeindenamen bleiben bundesweite Texttreffer ausgeblendet.
 4. Öffnen Sie **Landeswahlen** im Atlas oder im Wahlzentrum. Wählen Sie ein Land auf der Karte und ein zweites in der Liste. Die App berechnet den Abstand der Wahlbeteiligung in Prozentpunkten und summiert die Sitze angekreuzter Parteien. Die Rechnung beschreibt ausschließlich die Zahlenverhältnisse zum Wahlergebnis.
 5. Mit **Feeds abrufen** starten Sie unter Android nach Bestätigung den Abruf bei den jeweiligen Anbietern. Die Quellenübersicht zeigt die Abrufstände. Bei vollständigem Abrufausfall bleibt die letzte verfügbare Ausgabe erhalten. Externe Links, die politische Live-Recherche und die Suchdienste übermitteln erst beim Aufruf eine Anfrage an den jeweiligen Dienst.

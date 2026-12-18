@@ -1,3 +1,11 @@
+# Lab 0.1.51 · 18.12.2026
+
+- Die Lupe und Strg+K öffnen die Suche über alle aktiven Quellen, Länder und deutsche Orte. Der Politiküberblick bietet eingangs bis zu sechs Titel verschiedener Anbieter. Über Filter wählen Sie bei Bedarf die chronologische Reihenfolge.
+- Filter, Analysen und Artikelaktionen öffnen sich auf Wunsch. Die Merktaste bleibt direkt erreichbar. Die Weltkarte zeigt Zahlen für fünf Länder und öffnet beim Antippen ein Länderfenster. Zoomen und Verschieben funktionieren auch außerhalb des Vollbilds.
+- 37 weitere Feeds, insgesamt 239 aktiviert. Beim Abruf am 18.12. erreichten wir 231 Feeds. Von 1.500 gespeicherten Titeln stammen sieben aus dem vorherigen Datenbestand.
+- Das Menü zeigt die Version und bietet eine manuelle Prüfung auf veröffentlichte Lab-APKs. Die Android-App kann eine ausgewählte Datei mit ihrem eigenen Paketnamen, Zertifikat und Versionscode vergleichen. Downloads und Installationen starten Sie selbst.
+- Privater Lab-Build mit Versionscode 51, bisheriger Lab-Signatur und deaktiviertem Debugging.
+
 # Lab 0.1.50 · 17.12.2026
 
 - Newsroom und Karte bieten Direktauswahl für Deutschland, USA, Großbritannien, Australien und Kanada. Vollbild zentriert das gewählte Land, sofern Sie noch keinen eigenen Zoom eingestellt haben.

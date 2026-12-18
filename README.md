@@ -2,13 +2,13 @@
 
 PoliticsFeed verbindet Nachrichten und Originalquellen mit Karten, Wahlstatistiken und Parlamentsdaten. Die App läuft auf Android und im Browser.
 
-**[Lab 0.1.50 · Deutschlandatlas und Installation](docs/DE-ATLAS.md)** · [Änderungen](CHANGELOG.md) · [Frühere Alpha 0.1.25](https://github.com/chekento/politicsfeed/releases/tag/v0.1.25-alpha)
+**[PoliticsFeed-0.1.51-lab.apk](https://github.com/chekento/politicsfeed/releases/download/v0.1.51-lab/PoliticsFeed-0.1.51-lab.apk)** · [Privater Lab-Test mit Prüfsumme](https://github.com/chekento/politicsfeed/releases/tag/v0.1.51-lab) · [Änderungen](CHANGELOG.md)
 
-Das private Lab-Update führt vom Dashboard direkt zur Gemeindesuche. Öffnen Sie **Deutschlandatlas**, geben Sie einen Namen, einen Gebietsschlüssel oder die PLZ des Verwaltungssitzes ein und wählen Sie ein Gebiet aus. Unter **Landeswahlen** können Sie zwei Bundesländer vergleichen und Sitze ausgewählter Parteien addieren.
+Melden Sie sich mit dem GitHub-Konto an, das Zugriff auf dieses Repository hat. Öffnen Sie die APK unter Android, um eine vorhandene Lab-Installation mit übereinstimmender Signatur zu aktualisieren. Die [Alpha 0.1.25](https://github.com/chekento/politicsfeed/releases/tag/v0.1.25-alpha) ist eine eigene App.
 
-Im Newsroom wechseln Sie direkt zwischen Deutschland, den USA, Großbritannien, Australien und Kanada. **Politikfokus** nutzt Themenbegriffe und politische Fachfeeds. Über der Überschrift öffnen Sie den Originalbeitrag, kopieren den Link, filtern nach Quelle, vergleichen ähnliche Titel oder merken den Beitrag für die laufende Sitzung. Teilen ist verfügbar, wenn die Plattform es unterstützt.
+Über die **Lupe** finden Sie Meldungen, Quellenländer sowie Orte im [Deutschlandatlas](docs/DE-ATLAS.md). Der Politiküberblick zeigt zunächst bis zu sechs politische Titel verschiedener Anbieter. Unter **Filter** können Sie jederzeit zur zeitlichen Reihenfolge wechseln. Über **⋯** öffnen Sie das Original, kopieren den Link, vergleichen verwandte Titel oder filtern nach Quelle. Teilen ist auf unterstützten Geräten verfügbar.
 
-Unter **Einstellungen → App-Updates** prüfen Sie den Versionsstand. Bei einem privaten Repository können Sie die Releases im angemeldeten Browser aufrufen und einen Link oder eine Versionsnummer lokal vergleichen. [Funktionsumfang und Grenzen](docs/NEWSROOM-RELEASE-DESK.md)
+In der Weltkarte vergrößern Sie einen Bereich mit zwei Fingern. Tippen Sie ein Land an, um dessen Meldungen oder Quellen zu öffnen. Zahlen auf der Karte beziehen sich auf die gewählte Ebene. Im Menü oben rechts sehen Sie Ihre Version und können nach einer neuen APK suchen. [Anleitung und Grenzen](docs/NEWSROOM-RELEASE-DESK.md)
 
 ## Ein Blick in die App
 
@@ -20,7 +20,7 @@ Unter **Einstellungen → App-Updates** prüfen Sie den Versionsstand. Bei einem
 
 Diese Aufnahmen zeigen das Dashboard und den Atlas aus Lab 0.1.49 im mobilen Chromium-Test mit 390 Pixeln Breite. Die Android-Funktionen wurden im Browser simuliert.
 
-Lab 0.1.50 ist ein privater Android-Teststand. Der Prüfnachweis gehört zur jeweiligen APK. Bitte verwenden Sie für ein Update denselben Lab-Kanal.
+Lab 0.1.51 ist ein privater Android-Teststand. Der Prüfnachweis gehört zur jeweiligen APK. Bitte verwenden Sie für ein Update denselben Lab-Kanal.
 
 ## Themen und Datenabdeckung
 
