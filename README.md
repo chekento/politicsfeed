@@ -2,11 +2,19 @@
 
 Mit PoliticsFeed kannst du politische Nachrichten bis zum ursprünglichen Herausgeber verfolgen, Wahlergebnisse vergleichen und nachsehen, welche Institution für ein Land zuständig ist. Die App läuft auf Android und im Browser.
 
-**[Android-APK herunterladen · Alpha 0.1.25](https://github.com/chekento/politicsfeed/releases/download/v0.1.25-alpha/PoliticsFeed-0.1.25-alpha-debug.apk)** · [Prüfsummen und Release-Dateien](https://github.com/chekento/politicsfeed/releases/tag/v0.1.25-alpha) · [Entwicklungszweig öffnen](https://github.com/chekento/politicsfeed/tree/development/election-archives-source-20261123)
+**[PoliticsFeed-0.1.51-lab.apk](https://github.com/chekento/politicsfeed/releases/download/v0.1.51-lab/PoliticsFeed-0.1.51-lab.apk)** · [Lab 0.1.51 mit Prüfsumme](https://github.com/chekento/politicsfeed/releases/tag/v0.1.51-lab) · [Quellstand](https://github.com/chekento/politicsfeed/tree/v0.1.51-lab) · [Anleitung](https://github.com/chekento/politicsfeed/blob/v0.1.51-lab/docs/NEWSROOM-RELEASE-DESK.md)
 
-Für den APK-Download brauchst du Zugriff auf dieses private Repository. Die zuletzt separat gebaute Testversion ist **Lab 0.1.38**. Die folgenden Bilder zeigen den neueren **Entwicklungsstand vom 25. November 2026**.
+**Privater Android-Test vom 18. Dezember 2026.** Melde dich mit einem GitHub-Konto an, das auf dieses Repository zugreifen kann. Öffne die heruntergeladene APK unter Android, um eine vorhandene Lab-Installation mit gleicher Signatur direkt zu aktualisieren. Im Menü oben rechts findest du die Versionsnummer und die manuelle Updateprüfung.
 
-## Ein Blick in die App
+<p>
+  <img src="docs/repository/lab51-desk.jpg" alt="Politiküberblick mit Länderwahl und neuen Schlagzeilen" width="226">
+  <img src="docs/repository/lab51-world.jpg" alt="Interaktive Weltkarte mit Quellenländern" width="226">
+  <img src="docs/repository/lab51-androidmenu.jpg" alt="Menü und manuelle GitHub-Prüfung" width="226">
+</p>
+
+Lab 0.1.51 im mobilen Chromium-Test mit simulierter Android-Ansicht. Die [Alpha 0.1.25](https://github.com/chekento/politicsfeed/releases/tag/v0.1.25-alpha) bleibt ein eigener Installationskanal. [Früherer Entwicklungszweig](https://github.com/chekento/politicsfeed/tree/development/election-archives-source-20261123)
+
+## Weitere Ansichten vom 25. November 2026
 
 <p>
   <a href="docs/repository/dashboard.webp"><img src="docs/repository/dashboard.webp" alt="Dashboard mit Nachrichtenquellen, Regierungsregister, Weltkarte und aktuellen Titeln" width="212"></a>
