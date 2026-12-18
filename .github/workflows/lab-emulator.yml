@@ -1,0 +1,129 @@
+name: Exercise menu on Android 15
+on:
+  push:
+    branches: ['builds/menu-lab-9aeea630df']
+permissions:
+  contents: read
+jobs:
+  emulator:
+    if: github.event.repository.private
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Prepare temporary Android 15 emulator
+        run: |
+          set -eu
+          export PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/emulator:$ANDROID_HOME/platform-tools:$PATH"
+          test -c /dev/kvm
+          if ! test -w /dev/kvm; then sudo setfacl -m "u:$(id -un):rw" /dev/kvm; fi
+          sdkmanager --install 'emulator' 'platform-tools' 'system-images;android-35;google_apis;x86_64' > /tmp/sdk.log 2>&1 || { tail -c 900 /tmp/sdk.log; exit 1; }
+          export ANDROID_USER_HOME="$HOME/.android"
+          export ANDROID_AVD_HOME="$HOME/.android/avd"
+          export ANDROID_EMULATOR_HOME="$ANDROID_USER_HOME"
+          mkdir -p "$ANDROID_AVD_HOME"
+          echo no | avdmanager create avd --name pf --device pixel_6 --package 'system-images;android-35;google_apis;x86_64' --path "$ANDROID_AVD_HOME/pf.avd" --force
+          test -f "$ANDROID_AVD_HOME/pf.avd/config.ini"
+          printf 'avd.ini.encoding=UTF-8\npath=%s/pf.avd\npath.rel=avd/pf.avd\ntarget=android-35\n' "$ANDROID_AVD_HOME" > "$ANDROID_AVD_HOME/pf.ini"
+          emulator -list-avds | grep -w pf
+          emulator -avd pf -no-window -no-boot-anim -no-audio -no-snapshot -gpu swiftshader_indirect -memory 3072 -cores 2 -no-metrics > /tmp/emu.log 2>&1 &
+          trap 'adb emu kill || true' EXIT
+          emupid=$!
+          sleep 6
+          kill -0 "$emupid" || { tail -c 1700 /tmp/emu.log; exit 1; }
+          timeout 65 adb wait-for-device || { tail -c 1400 /tmp/emu.log; exit 1; }
+          timeout 285 sh -c 'until adb shell getprop sys.boot_completed | grep -q 1; do sleep 2; done'
+          adb shell settings put system screen_off_timeout 1800000
+          adb shell svc power stayon true
+          adb shell input keyevent KEYCODE_WAKEUP
+          adb shell input keyevent 82
+          adb shell wm size 720x1520
+          adb shell wm density 300
+          adb shell settings put global window_animation_scale 0
+          adb shell settings put global transition_animation_scale 0
+          adb shell settings put global animator_duration_scale 0
+          adb shell wm dismiss-keyguard
+          adb shell dumpsys webviewupdate | head -8
+          adb shell svc wifi disable
+          adb shell svc data disable
+          apk=staging/PoliticsFeed-0.1.51-lab.apk
+          echo "735d90cfddc0cc7cdfcf09c1e59bc27b6ef98a78fdccaee62442dbad5b7afcff  $apk" | sha256sum --check
+          echo '33457df6d64feb9e6f25632e8460843ad86ff744e08d3e00c576c8f2a0e7e95d  staging/previous-lab.apk' | sha256sum --check
+          adb install -t staging/previous-lab.apk
+          adb shell dumpsys package cloud.kosch.politicsfeed.lab | grep versionName
+          adb shell dumpsys package cloud.kosch.politicsfeed.lab | grep versionName=0.1.50-lab
+          adb install -r "$apk"
+          adb shell dumpsys package cloud.kosch.politicsfeed.lab | grep versionName
+          adb logcat -c
+          adb shell am start -W -n cloud.kosch.politicsfeed.lab/cloud.kosch.politicsfeed.MainActivity
+          sleep 22
+          adb shell pidof cloud.kosch.politicsfeed.lab || { adb logcat -b crash -d | tail -28; exit 1; }
+          adb shell input keyevent KEYCODE_WAKEUP
+          adb shell wm dismiss-keyguard
+          adb shell dumpsys window | grep mCurrentFocus | head -3
+          adb logcat -d -s 'chromium:E' 'AndroidRuntime:E' | tail -15
+
+          sleep 14
+          adb shell pidof cloud.kosch.politicsfeed.lab
+          adb shell dumpsys package cloud.kosch.politicsfeed.lab | grep 'versionName=0.1.51-lab'
+          adb shell dumpsys window | grep mCurrentFocus | head -3
+          # Use a fresh, isolated emulator. Only inspect the UI under test.
+          for n in 1 2 3 4; do
+            focus="$(adb shell dumpsys window | grep mCurrentFocus | head -1)"
+            echo "$focus"
+            case "$focus" in
+              *"Application Not Responding: com.google.android.googlesdksetup"*|*"Application Not Responding: com.google.android.apps.nexuslauncher"*) adb shell input keyevent KEYCODE_BACK; sleep 6 ;;
+              *"cloud.kosch.politicsfeed.lab/cloud.kosch.politicsfeed.MainActivity"*) break ;;
+              *) sleep 5 ;;
+            esac
+          done
+          adb shell input keyevent KEYCODE_WAKEUP
+          adb shell wm dismiss-keyguard
+          adb shell wm size
+          timeout 16 adb shell uiautomator dump /sdcard/before.xml || true
+          adb exec-out cat /sdcard/before.xml > /tmp/before.xml || true
+          python - <<'PY'
+          import re
+          s=open('/tmp/before.xml').read()
+          for text in re.findall(r'<node [^>]+>',s):
+              if any(i in text.lower() for i in ['open menu','menu öffnen','0.1.51','menu button']):print(text[:480])
+          PY
+          adb exec-out screencap -p > /tmp/home.png
+          adb shell input touchscreen tap 642 150
+          sleep 12
+          adb exec-out screencap -p > /tmp/menu.png
+          timeout 16 adb shell uiautomator dump /sdcard/after.xml || true
+          adb exec-out cat /sdcard/after.xml > /tmp/after.xml || true
+          python - <<'PY'
+          import re
+          s=open('/tmp/after.xml').read()
+          print("Menu keywords",[k for k in ['GitHub','repository','Check downloaded','APK','0.1.51-lab'] if k in s])
+          PY
+          adb shell dumpsys window | grep mCurrentFocus | head -2
+          if cmp -s /tmp/home.png /tmp/menu.png; then
+            adb shell input tap 637 145
+            sleep 12
+            adb exec-out screencap -p > /tmp/menu.png
+          fi
+          adb shell input keyevent KEYCODE_BACK
+          sleep 4
+          adb shell pidof cloud.kosch.politicsfeed.lab
+          adb shell dumpsys window | grep mCurrentFocus | head -2
+          adb exec-out screencap -p > /tmp/return.png
+          python -m pip install -q Pillow
+          python - <<'PY'
+          from PIL import Image
+          import base64,io
+          for page,name in [('home','phone'),('menu','deviceMenu'),('return','back')]:
+              im=Image.open('/tmp/'+page+'.png').convert("RGB")
+              im.thumbnail((400,850))
+              buf=io.BytesIO()
+              im.save(buf,'JPEG',quality=78)
+              data=base64.b64encode(buf.getvalue()).decode()
+              for n in range(0,len(data),3000): print('PFTEST_'+name+' '+data[n:n+3000])
+          PY
