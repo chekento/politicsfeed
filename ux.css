@@ -14,7 +14,7 @@ body .topbar-search span:first-child:before{content:"";display:inline-block;widt
 body .topbar-search span:first-child:after{content:"";display:inline-block;width:8px;height:2px;margin-left:-3px;transform:rotate(45deg);background:currentColor;border-radius:2px}
 body #menu,body #profile-settings,body #global-search-trigger{box-shadow:var(--lift);border-radius:14px;min-height:46px;color:#edfffc;background:linear-gradient(180deg,#133f51f2,#062437f2);border:1px solid #477489}
 body #menu{display:flex!important;position:static;flex:none;width:auto;height:auto;align-items:center;gap:8px;padding:6px 12px;line-height:1;font-size:21px;cursor:pointer}
-body #menu small{color:#8df9df;font:650 13px/1.1 inherit;font-size:13px;font-weight:650}
+body #menu small{color:#8df9df;line-height:1.1;font-size:13px;font-weight:650}
 body #profile-settings{width:46px;height:46px;flex:none}
 body :is(.btn,.pill,.pf-tool,.dash-card,.geo-control,.pf-x,.de-explore,.de-sync,.filter-chip,.nav-link.active,#menu,#global-search-trigger,#profile-settings){
   box-shadow:var(--lift);transition:transform .15s ease,box-shadow .15s ease,border-color .15s ease,filter .15s ease;
@@ -105,12 +105,14 @@ body:has(.pf-sheet[open]){overflow:hidden}
  body #global-search-label{display:none}
  body #global-search-trigger{display:grid;place-items:center;flex:none;width:46px;height:46px;padding:0}
  body #global-search-trigger span:first-child{display:block;position:static;color:#8ef6e5}
- #view .pf-layout .pf-jump{display:none}
+ #view .pf-news-desk .pf-layout .pf-jump{display:none}
  #view .pf-layout button{flex:1 1 auto;font-size:13px;min-height:44px}
  #view .dashboard-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
  #view .dash-card{display:grid;grid-template-columns:26px minmax(0,1fr);gap:5px;align-items:center;min-height:78px;text-align:left;padding:9px 12px}
  #view .dash-card .dash-card-value{grid-column:2;grid-row:1;line-height:1.15;font-size:23px}
- #view .dash-card .dash-card-label{grid-column:1/-1;font-size:13px;line-height:1.22}
+ #view .dash-card .dash-card-label{grid-column:1/-1;grid-row:2;font-size:13px;line-height:1.26;overflow-wrap:anywhere;white-space:normal}
+ #view .dash-card .dash-card-icon{grid-column:1;grid-row:1;align-self:center;justify-self:start}
+ #view .dash-card .dash-card-icon .ui-icon{width:22px;height:22px}
  #view .dash-card .dash-card-detail{display:none}
  #view .atlas-focus{display:flex;flex-wrap:nowrap;overflow-x:auto;padding-block:4px;gap:7px;scrollbar-width:thin}
  #view .atlas-focus :is(.pill,.btn){white-space:nowrap;flex:none}

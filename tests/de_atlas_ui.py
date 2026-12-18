@@ -24,6 +24,11 @@ with ThreadingHTTPServer(('127.0.0.1',0),partial(Handler,directory=str(ROOT))) a
         page.goto(url,wait_until='networkidle')
         assert page.locator('.dash-card-value').evaluate_all(
             'values=>values.every(el=>el.clientHeight<parseFloat(getComputedStyle(el).lineHeight)*1.5)')
+        assert page.locator('.dash-card').evaluate_all('''cards=>cards.length===4 && cards.every(card=>{
+            const [label,value,icon]=['label','value','icon'].map(id=>card.querySelector('.dash-card-'+id).getBoundingClientRect());
+            const separate=(a,b)=>a.bottom<=b.top+.5 || b.bottom<=a.top+.5 || a.right<=b.left+.5 || b.right<=a.left+.5;
+            return separate(label,value)&&separate(icon,value)&&separate(icon,label);
+        })'''),width
         page.locator('.de-explore').click()
         area=page.locator('.district-map')
         expect(area.locator('[data-shade]')).to_have_count(406)
