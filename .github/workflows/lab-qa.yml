@@ -114,3 +114,34 @@ jobs:
           git commit -m "Lab native resources and RSS for $GITHUB_SHA"
           gh auth setup-git
           git push origin "HEAD:refs/heads/builds/lab-native-$GITHUB_RUN_ID"
+  edition:
+    if: github.event.repository.private && github.ref == 'refs/heads/release/lab-0.1.51' && contains(github.event.head_commit.message, '[edition]')
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Refresh and validate the RSS edition separately
+        run: |
+          python3 scripts/refresh.py
+          node -e "console.log(require('./snapshot-sync').validate(require('./data/news.json')).summary)"
+          sha256sum data/news.json data/news-history.json data/source-health-history.json
+      - name: Stage the validated edition
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f data/news.json data/news-history.json data/source-health-history.json
+          git commit -m "Validated RSS edition for $GITHUB_SHA"
+          gh auth setup-git
+          git push origin "HEAD:refs/heads/builds/lab-rss-$GITHUB_RUN_ID"

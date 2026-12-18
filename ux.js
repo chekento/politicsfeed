@@ -152,6 +152,7 @@
       }
     }
     form.addEventListener("submit",e=>{e.preventDefault();d.close();newsFor("ALL",q.value.trim())});
+    q.addEventListener("keydown",ev=>{if(ev.key==="Escape"){ev.preventDefault();d.close()}});
     q.addEventListener("input",()=>{clearTimeout(timer);timer=setTimeout(paint,130)});
     d.addEventListener("close",()=>clearTimeout(timer));
     form.append(q,submit);body.append(form,info(tr("across")),status,results);
@@ -189,6 +190,8 @@
     const button=B(tr("filter"),openFilters,"btn outline pf-filter-toggle");
     button.setAttribute("aria-haspopup","dialog");
     view.querySelector("#news-search").parentElement.append(button);
+    const field=view.querySelector("#news-search");
+    field.placeholder=L("searchAction")+" …";
     const picker=view.querySelector(".filter-suite .region-picker");
     body.append(panel);
     if(picker)panel.querySelector(".pf-choices").after(picker);
