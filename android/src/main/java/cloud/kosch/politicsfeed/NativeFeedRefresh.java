@@ -46,7 +46,7 @@ public final class NativeFeedRefresh {
             HttpURLConnection connection=(HttpURLConnection)new URL(target).openConnection();
             connection.setInstanceFollowRedirects(false);
             connection.setConnectTimeout(10000);connection.setReadTimeout(10000);
-            connection.setRequestProperty("User-Agent","PoliticsFeed/0.1.51-lab (+https://kosch.cloud)");
+            connection.setRequestProperty("User-Agent","PoliticsFeed/0.1.52-lab (+https://kosch.cloud)");
             connection.setRequestProperty("Accept","application/rss+xml, application/atom+xml, application/xml, text/xml");
             try {
                 int code=connection.getResponseCode();
@@ -162,7 +162,7 @@ public final class NativeFeedRefresh {
     }
 
     static JSONObject collect(JSONArray sources, JSONObject previous, Instant now, Transport transport)throws Exception{
-        if(sources.length()<1||sources.length()>256)throw new IllegalArgumentException("Source limit");
+        if(sources.length()<1||sources.length()>384)throw new IllegalArgumentException("Source limit");
         ExecutorService pool=Executors.newFixedThreadPool(4);List<Future<JSONObject>> tasks=new ArrayList<>();
         Map<String,JSONObject> states=new LinkedHashMap<>();List<JSONObject> articles=new ArrayList<>();JSONArray errors=new JSONArray();Set<String> articleIds=new HashSet<>();int ok=0,active=0;
         try {

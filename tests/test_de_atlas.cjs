@@ -20,7 +20,7 @@ for(const n of nodes){
 }
 assert.deepEqual(counts,{country:1,state:16,district:401,municipality:10747});
 const feeds=require("../config/sources.json").sources;
-assert.ok(feeds.length<=256);
+assert.ok(feeds.length<=384);
 const live=feeds.filter(f=>f.enabled&&f.country==="DE");
 assert.ok(live.length>=89);
 assert.equal(new Set(live.map(f=>f.url)).size,live.length);

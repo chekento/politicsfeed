@@ -1,8 +1,8 @@
 name: Check Lab source candidates
 on:
   push:
-    branches: ['release/lab-0.1.51']
-    paths: ['tests/feeds51.json']
+    branches: ['release/lab-0.1.52']
+    paths: ['tests/feeds52.json']
 permissions:
   contents: read
 jobs:
@@ -15,7 +15,7 @@ jobs:
       - run: |
           PYTHONPATH=scripts python3 - <<'PY'
           import json,refresh
-          rows=json.load(open('tests/feeds51.json'))
+          rows=json.load(open('tests/feeds52.json'))
           articles,states,errors=refresh.collect(rows,workers=4)
           for s in states:
               print('PROBE',s['id'],s['state'],s['count'],s.get('error',''))

@@ -35,7 +35,7 @@ with ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Quiet,directory=str(r
                 screenshot("desk")
                 if width==390: assert first.bounding_box()["y"]<650,first.bounding_box()
                 page.locator("#menu").click()
-                expect(page.locator(".pf-menu .pf-build")).to_contain_text("0.1.51-lab")
+                expect(page.locator(".pf-menu .pf-build")).to_contain_text("0.1.52-lab")
                 screenshot("menu")
                 assert page.evaluate("PoliticsUX.closeTop()")
                 expect(page.locator(".pf-menu")).to_have_count(0)
@@ -146,15 +146,15 @@ with ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Quiet,directory=str(r
                 expect(page.locator("html")).to_have_attribute("lang","fr")
                 page.locator(".language-panel select").select_option("auto")
                 expect(page.locator("html")).to_have_attribute("lang",lang[:2])
-                page.route("**/data/app-releases.json",lambda route: route.fulfill(json={"schema":1,"generated_at":datetime.now(timezone.utc).isoformat(),"releases":[{"tag_name":"v0.1.52-lab","assets":[{"state":"uploaded","size":5432100,"name":"PoliticsFeed-0.1.52-lab.apk"}],"draft":False,"prerelease":True,"published_at":"2026-12-17T00:00:00Z"}]}))
+                page.route("**/data/app-releases.json",lambda route: route.fulfill(json={"schema":1,"generated_at":datetime.now(timezone.utc).isoformat(),"releases":[{"tag_name":"v0.1.53-lab","assets":[{"state":"uploaded","size":5432100,"name":"PoliticsFeed-0.1.53-lab.apk"}],"draft":False,"prerelease":True,"published_at":"2026-12-17T00:00:00Z"}]}))
                 page.locator(".pf-release-desk>button").click()
-                expect(page.locator(".pf-release-desk [role=status] a.external")).to_have_text("v0.1.52-lab")
-                expect(page.locator(".pf-download")).to_have_attribute("href","https://github.com/chekento/politicsfeed/releases/download/v0.1.52-lab/PoliticsFeed-0.1.52-lab.apk")
+                expect(page.locator(".pf-release-desk [role=status] a.external")).to_have_text("v0.1.53-lab")
+                expect(page.locator(".pf-download")).to_have_attribute("href","https://github.com/chekento/politicsfeed/releases/download/v0.1.53-lab/PoliticsFeed-0.1.53-lab.apk")
                 page.locator(".pf-local-check summary").click()
-                page.locator(".pf-local-check input").fill("https://github.com/chekento/politicsfeed/releases/tag/v0.1.52-lab")
+                page.locator(".pf-local-check input").fill("https://github.com/chekento/politicsfeed/releases/tag/v0.1.53-lab")
                 page.locator(".pf-local-check button").click()
-                expect(page.locator(".pf-local-check a")).to_have_text("v0.1.52-lab")
-                page.locator(".pf-local-check input").fill("https://example.net/v0.1.52-lab")
+                expect(page.locator(".pf-local-check a")).to_have_text("v0.1.53-lab")
+                page.locator(".pf-local-check input").fill("https://example.net/v0.1.53-lab")
                 page.locator(".pf-local-check button").click()
                 expect(page.locator(".pf-local-check a")).to_have_count(0)
                 assert page.evaluate("document.documentElement.scrollWidth")<=width+1
@@ -170,7 +170,7 @@ with ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Quiet,directory=str(r
             from urllib.parse import urlparse
             import mimetypes
             app_origin="https://appassets.androidplatform.net/assets/politicsfeed/"
-            page=browser.new_page(locale="de-DE",user_agent="Android PoliticsFeed/0.1.51-lab",viewport={"width":390,"height":920},has_touch=True)
+            page=browser.new_page(locale="de-DE",user_agent="Android PoliticsFeed/0.1.52-lab",viewport={"width":390,"height":920},has_touch=True)
             page.on("pageerror",log_error)
             requests=[]
             def packaged(route):
@@ -199,7 +199,7 @@ with ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Quiet,directory=str(r
               const trigger=document.querySelector('.pf-menu a[href="private-release-check"]');
               trigger.addEventListener('click',ev=>ev.preventDefault());trigger.click();
               PoliticsUX.privateResult('busy');
-              PoliticsUX.privateResult(JSON.stringify([{draft:false,prerelease:true,tag_name:'v0.1.52-lab',published_at:'2025-01-01',assets:[{state:'uploaded',size:5000000,name:'PoliticsFeed-0.1.52-lab.apk'}]}]));
+              PoliticsUX.privateResult(JSON.stringify([{draft:false,prerelease:true,tag_name:'v0.1.53-lab',published_at:'2025-01-01',assets:[{state:'uploaded',size:5000000,name:'PoliticsFeed-0.1.53-lab.apk'}]}]));
             }""")
             expect(page.locator(".pf-download")).to_be_visible()
             assert not errors,errors
