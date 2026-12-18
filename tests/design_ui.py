@@ -36,7 +36,9 @@ try:
    for route in ['dashboard','news','world','elections','governments','parties','sources','settings']:
     if route in ['dashboard','news','world','governments','settings']:
      page.locator('.sidebar [data-view="'+route+'"]').click()
-    else: page.locator('.section-nav [data-destination="'+route+'"]').click()
+    else:
+     page.locator("#menu").click()
+     page.locator('.pf-menu [data-destination="'+route+'"]').click()
     page.wait_for_timeout(450)
     page.evaluate("window.scrollTo(0,0)")
     assert page.locator(".hero h1").is_visible(),device+" "+route+" missing title"
@@ -46,12 +48,13 @@ try:
      assert page.locator('.news-main .articles .item').first.bounding_box()['y']<(650 if device=='phone' else 1000),'Headlines must be visible before long analysis blocks'
      assert page.locator('.news-origin-art img').first.evaluate('(e)=>e.complete && e.naturalWidth>0')
      assert page.locator('.news-main .articles .item').first.locator('.meta').inner_text()
-     page.locator(".news-filter-summary").click()
+     page.locator(".pf-filter-toggle").click()
      week=page.locator('[data-quick-value="7d"]')
      week.click()
      assert week.get_attribute('aria-pressed')=='true' and page.locator('.news-period').input_value()=='7d'
      week.click()
      assert page.locator('.news-period').input_value()=='any'
+     page.locator(".pf-done").click()
     if route=='world':
      layers=page.locator('.atlas-layers')
      assert layers.get_by_role('button').count()==4

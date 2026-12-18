@@ -112,7 +112,7 @@
       persist();changeView("news");
       view.querySelector(".news-main")?.scrollIntoView({block:"start"});
     });
-    const similar=add("related",t("related"),()=>related(a,similar));
+    const similar=add("related",t("related"),()=>related(a,bar.querySelector(".pf-more")));
     const mark=add("save",deskText(8),()=>{
       if(sessionReading.has(a.id)){sessionReading.delete(a.id);toast(t("remove"))}
       else if(sessionReading.size>=100){toast(t("limit"));return}
@@ -121,6 +121,14 @@
     });
     mark.disabled=!url;mark.dataset.newsId=a.id;
     paintMark(mark);
+    const other=Array.from(bar.children).filter(el=>el!==mark);
+    for(const action of other){
+      action.remove();
+      action.append(E("span","",action.title));
+    }
+    const more=B("•••",()=>window.PoliticsUX.article(a,other),"pf-tool pf-more");
+    more.setAttribute("aria-label",deskText(4));more.title=deskText(4);more.setAttribute("aria-haspopup","dialog");
+    bar.append(more);
     return bar;
   }
   function paintMark(b){

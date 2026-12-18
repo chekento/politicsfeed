@@ -43,7 +43,8 @@
    const controls=div("geo-controls"),level=div("geo-zoom-level","100 %");
    controls.setAttribute("role","group");controls.setAttribute("aria-label",t("mapNav","Kartenausschnitt steuern"));
    function button(label,text,action){const b=document.createElement("button");b.type="button";b.className="geo-control";b.textContent=text;b.setAttribute("aria-label",label);b.addEventListener("click",action);controls.append(b);return b}
-   function draw(){x=Math.max(0,Math.min(width-width/zoom,x));y=Math.max(0,Math.min(height-height/zoom,y));svg.setAttribute("viewBox",[left+x,top+y,width/zoom,height/zoom].join(" "));svg.classList.toggle("geo-detail-focus",zoom>8);level.textContent=zoom>100?new Intl.NumberFormat(document.documentElement.lang||"de").format(Math.round(zoom))+"×":Math.round(zoom*100)+" %";plus.disabled=zoom>=maxZoom;minus.disabled=zoom<=1;}
+   function draw(){x=Math.max(0,Math.min(width-width/zoom,x));y=Math.max(0,Math.min(height-height/zoom,y));svg.setAttribute("viewBox",[left+x,top+y,width/zoom,height/zoom].join(" "));svg.classList.toggle("geo-detail-focus",zoom>8);scroller.classList.toggle("pf-zoomed",zoom>1);
+     svg.classList.toggle("pf-hide-pins",zoom>1.85);level.textContent=zoom>100?new Intl.NumberFormat(document.documentElement.lang||"de").format(Math.round(zoom))+"×":Math.round(zoom*100)+" %";plus.disabled=zoom>=maxZoom;minus.disabled=zoom<=1;}
    function schedule(){if(!frame)frame=requestAnimationFrame(()=>{frame=0;draw()})}
    function scale(factor){const next=Math.min(maxZoom,Math.max(1,zoom*factor));x+=width/zoom/2-width/next/2;y+=height/zoom/2-height/next/2;zoom=next;draw()}
    const plus=button(t("mapZoomIn","Karte vergrößern"),"+",()=>scale(1.5));
@@ -72,6 +73,11 @@
    const isAtlas=host.closest(".atlas-workspace,.district-map,.atlas-state-panel");
    const osd=div("atlas-osd"),readout=div("atlas-probe");
    if(isAtlas){
+     // Atlas maps pan directly at any zoom above 1. Keep the optional switch for embedded maps.
+     drag.hidden=true;
+     if(fitCountry){
+       const fit=controls.children[4];fit.title=fit.getAttribute("aria-label");fit.textContent="◎";fit.classList.add("pf-fit");
+     }
      osd.append(readout);scroller.append(osd);
      const update=shape=>{
        const name=shape?.getAttribute("aria-label")||"";
@@ -135,12 +141,14 @@
      const {cx,cy,d}=pair();scaleAt(pinch.zoom*d/pinch.d/zoom,cx,cy,pinch.anchor);suppressClick=true;
    });
    for(const name of ["pointerup","pointercancel","lostpointercapture"])scroller.addEventListener(name,e=>{
+     if(name==="lostpointercapture"&&e.target!==scroller)return;
      points.delete(e.pointerId);
      if(pinch&&points.size<2){pinch=null;suppressClick=true;}
    });
-   scroller.addEventListener("pointerdown",event=>{suppressClick=false;if(pinch||(!dragging&&!host.closest("dialog.atlas-full"))||zoom<=1||event.button!==0)return;if(gesture)return;const matrix=svg.getScreenCTM();if(!matrix)return;gesture={id:event.pointerId,clientX:event.clientX,clientY:event.clientY,x,y,matrix:matrix.inverse(),moved:false}});
+   scroller.addEventListener("pointerdown",event=>{suppressClick=false;if(pinch||(!dragging&&!isAtlas&&!host.closest("dialog.atlas-full"))||zoom<=1||event.button!==0)return;if(gesture)return;const matrix=svg.getScreenCTM();if(!matrix)return;gesture={id:event.pointerId,clientX:event.clientX,clientY:event.clientY,x,y,matrix:matrix.inverse(),moved:false}});
    scroller.addEventListener("pointermove",event=>{if(!gesture||gesture.id!==event.pointerId)return;const distance=Math.hypot(event.clientX-gesture.clientX,event.clientY-gesture.clientY);if(distance<6&&!gesture.moved)return;if(!gesture.moved)scroller.setPointerCapture(event.pointerId);gesture.moved=true;const start=new DOMPoint(gesture.clientX,gesture.clientY).matrixTransform(gesture.matrix),now=new DOMPoint(event.clientX,event.clientY).matrixTransform(gesture.matrix);x=gesture.x+start.x-now.x;y=gesture.y+start.y-now.y;schedule()});
    function end(event){if(!gesture||event.pointerId!==gesture.id)return;suppressClick=gesture.moved;gesture=null;if(scroller.hasPointerCapture(event.pointerId))scroller.releasePointerCapture(event.pointerId);}
+   scroller.addEventListener("lostpointercapture",event=>{if(event.target===scroller)end(event)});
    scroller.addEventListener("pointerup",end);scroller.addEventListener("pointercancel",end);
    scroller.addEventListener("click",event=>{if(suppressClick){event.stopPropagation();event.preventDefault();suppressClick=false}},true);
    draw();
@@ -219,7 +227,24 @@
      // Only verified coordinates may place a consented user location on the map.
      // Keep the header on the selected country. The map probe follows hover or
      // keyboard focus independently and returns to the selection on exit.
-     svg.append(details);scroller.append(svg);
+     svg.append(details);
+     if(coverage&&opts.allowCountryFit){
+       // Coverage labels count the current layer. Geographic anchors are not event locations.
+       const pins=el("g",{class:"pf-pins"});
+       for(const [code,lon,lat,dx,dy] of [["US",-101,38,-55,40],["CA",-106,58,-67,-38],
+          ["DE",10,51,60,21],["GB",-3,54,-58,-29],["AU",133,-25,0,45]]){
+         const [x,y]=proj(lon,lat,false),value=coverage.counts.get(code)||0;
+         const g=el("g",{class:"pf-pin",role:"button",tabindex:"0","aria-label":opts.nameCountry(code)+" · "+value+" · "+coverage.label,transform:"translate("+x+" "+y+")"});
+         g.append(el("path",{d:"M0 0 L"+dx+" "+dy}),el("circle",{r:7}),
+           el("rect",{x:dx-54,y:dy-20,width:108,height:40,rx:14}),
+           el("text",{x:dx,y:dy+8,"text-anchor":"middle"},code+" "+value));
+         g.addEventListener("click",()=>opts.onSelect(code));
+         g.addEventListener("keydown",event=>{if(event.key==="Enter"||event.key===" "){event.preventDefault();opts.onSelect(code)}});
+         pins.append(g);
+       }
+       svg.append(pins);
+     }
+     scroller.append(svg);
      navigation(svg,scroller,header,de,null,opts.t,focusBox,()=>{status.textContent=selectedLabel});
      status.textContent=selectedLabel||String(count)+" "+(de?"Bundesländer":window.DeskUI?.t("areaCount")||"Länder und Gebiete");
      if(geo.detailMissing)offerRetry("atlasDetailMissing","Die Übersicht ist verfügbar. Die Detailflächen für kleine Staaten und Inseln fehlen.");

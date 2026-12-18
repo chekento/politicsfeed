@@ -3,7 +3,7 @@ const test=require("node:test");
 const assert=require("node:assert/strict");
 const fs=require("node:fs");
 const desk=require("../release-desk");
-const row=(tag_name,prerelease=true,draft=false)=>({tag_name,prerelease,draft,published_at:"2026-12-17T01:00:00Z"});
+const row=(tag_name,prerelease=true,draft=false)=>({tag_name,prerelease,draft,published_at:"2025-01-01T01:00:00Z",assets:[{name:"PoliticsFeed-"+tag_name.replace(/^v/,"")+".apk",state:"uploaded",size:3000}]});
 test("ordered browser languages, regional packs and German fallback",()=>{
  assert.deepEqual(desk.localePreferences(["unsupported","fr-CA","en-US"],["en","fr","fr-ca","de"]),["fr-ca","fr","en","de"]);
  assert.deepEqual(desk.localePreferences(["en-GB","de-DE"],["en","de"]),["en","de"]);
@@ -59,4 +59,15 @@ test("local comparison rejects foreign links, other channels and non-version pat
  assert.equal(check("0.1.49-lab"),"current");
  for(const bad of ["v0.1.50","v0.1.50-beta","https://example.net/v0.1.50-lab",desk.releases+"/tag/v0.1.50-lab?fake","v1.1.5-lab/path"])
    assert.equal(check(bad),"unavailable");
+});
+
+test("download requires an uploaded, nonempty APK for this version and never uses an untrusted URL",()=>{
+ const valid=row("v0.1.52-lab"), apk=valid.assets[0];
+ for(const invalid of [[],[null],[{...apk,size:0}],[{...apk,state:"new"}],[{...apk,name:"PoliticsFeed-0.1.51-lab.apk"}]]){
+   assert.equal(desk.releaseInfo("0.1.51-lab",[{...valid,assets:invalid}]).kind,"unavailable");
+ }
+ apk.browser_download_url="https://example.net/untrusted.apk";
+ const result=desk.releaseInfo("0.1.51-lab",[valid]);
+ assert.equal(result.download,desk.releases+"/download/v0.1.52-lab/PoliticsFeed-0.1.52-lab.apk");
+ assert.equal(desk.releaseInfo("0.1.51-lab",[{...valid,published_at:"2999-01-01"}]).kind,"unavailable");
 });

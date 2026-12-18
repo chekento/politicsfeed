@@ -4,6 +4,7 @@ import argparse
 import datetime as dt
 import json
 import os
+import re
 from pathlib import Path
 import tempfile
 from urllib.request import HTTPRedirectHandler, Request, build_opener
@@ -31,7 +32,21 @@ def reduce_releases(rows, now):
             continue
         if not when.tzinfo or when > now:
             continue
-        public_fields.append({"tag_name": tag, "prerelease": pre, "draft": False, "published_at": published})
+        assets = []
+        if not isinstance(row.get("assets"), list):
+            continue
+        base = "PoliticsFeed-" + tag.removeprefix("v")
+        for a in row["assets"]:
+            if not isinstance(a, dict) or a.get("state") != "uploaded" or type(a.get("size")) is not int or a["size"] < 1:
+                continue
+            if a.get("name") not in (base + ".apk", base + "-debug.apk"):
+                continue
+            item = {k:a[k] for k in ("name", "state", "size")}
+            if re.fullmatch("sha256:[a-f0-9]{64}", str(a.get("digest"))):
+                item["digest"] = a["digest"]
+            assets.append(item)
+        if assets:
+            public_fields.append({"tag_name": tag, "prerelease": pre, "draft": False, "published_at": published, "assets": assets})
     return {"schema": 1, "generated_at": now.isoformat(), "releases": public_fields}
 
 def fetch_release_rows(token):

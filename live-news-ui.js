@@ -58,7 +58,7 @@
     box.append(list);host.append(box);
   }
   function mount(target,context){host=target;ui=context;host.addEventListener("toggle",()=>{if(host===target&&target.isConnected)model.expanded=target.open});paint()}
-  function prepare(query,country="ALL"){Object.assign(model,{query:String(query||"").slice(0,250),country,expanded:true});const parent=host?.closest('.news-filter-panel');if(parent)parent.open=true;paint();host?.querySelector('input')?.focus()}
+  function prepare(query,country="ALL"){Object.assign(model,{query:String(query||"").slice(0,250),country,expanded:true});const parent=host?.closest('.news-filter-panel');if(parent)window.PoliticsUX.openFilters();paint();host?.querySelector('input')?.focus()}
   window.PoliticsLiveResearch=Object.freeze({mount,cancel,clear,prepare});
 })();
 

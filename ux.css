@@ -1,0 +1,143 @@
+/* One toolbar, tactile controls and progressive disclosure. */
+:root{--edge:color-mix(in srgb,var(--active) 16%,var(--stroke));--lift:inset 0 1px 0 #ffffff17,0 2px 0 #00141e66,0 4px 10px #00121e12}
+#section-nav{display:none!important}
+body .topbar{height:82px;min-height:82px;border-bottom:1px solid var(--stroke);isolation:isolate}
+body .topbar-inner{display:flex;flex-flow:row nowrap;justify-content:space-between;align-items:center;gap:12px;padding:12px 24px;height:100%}
+body .topbar-toolbar{margin:0;min-width:0;max-width:640px;display:flex;align-items:center;gap:8px;flex:1}
+body .topbar-brand{gap:9px;min-width:0;flex:0 1 auto}
+body .topbar-title small,body .topbar-status{display:none}
+body .topbar-title strong{font-size:clamp(21px,2.7vw,32px)}
+body .topbar-search{flex:1;min-width:0}
+body .topbar-search span:last-child{display:none}
+body .topbar-search span:first-child{font-size:0}
+body .topbar-search span:first-child:before{content:"";display:inline-block;width:13px;height:13px;border:2px solid currentColor;border-radius:50%}
+body .topbar-search span:first-child:after{content:"";display:inline-block;width:8px;height:2px;margin-left:-3px;transform:rotate(45deg);background:currentColor;border-radius:2px}
+body #menu,body #profile-settings,body #global-search-trigger{box-shadow:var(--lift);border-radius:14px;min-height:46px;color:#edfffc;background:linear-gradient(180deg,#133f51f2,#062437f2);border:1px solid #477489}
+body #menu{display:flex!important;position:static;flex:none;width:auto;height:auto;align-items:center;gap:8px;padding:6px 12px;line-height:1;font-size:21px;cursor:pointer}
+body #menu small{color:#8df9df;font:650 13px/1.1 inherit;font-size:13px;font-weight:650}
+body #profile-settings{width:46px;height:46px;flex:none}
+body :is(.btn,.pill,.pf-tool,.dash-card,.geo-control,.pf-x,.de-explore,.de-sync,.filter-chip,.nav-link.active,#menu,#global-search-trigger,#profile-settings){
+  box-shadow:var(--lift);transition:transform .15s ease,box-shadow .15s ease,border-color .15s ease,filter .15s ease;
+}
+#view :is(.btn.outline,.pill:not(.selected),.pf-tool,.geo-control,.pf-x,.de-sync){border:1px solid var(--edge);background-image:linear-gradient(#e0fbff08,transparent)}
+#view :is(.btn,.pill,.pf-tool,.geo-control,.pf-x,.de-sync){min-height:44px;cursor:pointer}
+#view :is(.btn.primary,.pf-done,.pf-download){background:linear-gradient(#71ffe3,#33d9bc);border:1px solid #b6fff1;color:#032938;font-weight:750}
+@media(hover:hover){
+ body :is(.btn,.pill,.pf-tool,.dash-card,.geo-control,.pf-x,.de-explore,.pf-hit,.de-sync,.filter-chip,.nav-link,#menu,#global-search-trigger,#profile-settings):enabled:hover,
+ body a:is(.btn,.pf-tool,.pf-hit,.de-sync):hover{transform:translateY(-2px);border-color:var(--active)!important;box-shadow:0 4px 15px #17ddbd2e,inset 0 1px 0 #fff2;filter:brightness(1.09)}
+}
+body :is(button,.btn,.pf-tool,.de-sync):active{transform:translateY(1px);box-shadow:inset 0 2px 4px #00132047}
+body :is(button,a,summary,input,select):focus-visible{outline:3px solid var(--active);outline-offset:2px}
+body:has(.pf-sheet[open]){overflow:hidden}
+#view dialog.pf-sheet{box-sizing:border-box;position:fixed;inset:0;margin:auto;padding:0;overflow:auto;overscroll-behavior:contain;border:1px solid var(--edge);box-shadow:0 26px 88px #010e1b80;border-radius:24px;width:min(560px,94vw);max-width:100%;max-height:88vh;max-height:88dvh;background:var(--tile);color:var(--text);text-align:left}
+#view dialog.pf-sheet:not([open]){display:none}
+#view dialog.pf-sheet::backdrop{background:#010e1cc9;backdrop-filter:blur(5px)}
+#view dialog.pf-analysis,#view dialog.pf-filters{width:min(740px,96vw)}
+.pf-sheet-head{display:flex;gap:14px;align-items:center;justify-content:space-between;padding:12px 18px;position:sticky;top:0;z-index:5;background:var(--surface-raised);border-bottom:1px solid var(--stroke)}
+.pf-sheet-head h2,#view .pf-release-desk h2{margin:0;line-height:1.28;font-size:20px;letter-spacing:-.3px}
+.pf-x{border-radius:14px;width:44px;color:var(--active);font-size:26px;flex:none;background:var(--sea)}
+.pf-sheet-body{padding:16px 18px 22px;display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+#view .pf-sheet-body>*,#view .pf-release-desk>*{min-width:0;margin:0;overflow-wrap:anywhere;line-height:1.4}
+#view .pf-sheet-body :is(.note,small,.muted){color:var(--hint)}
+#view .pf-destinations{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+#view .pf-destinations .btn{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:7px;min-height:76px;padding:8px 4px;font-size:13px;overflow-wrap:anywhere;white-space:normal;line-height:1.2}
+#view .pf-destinations .btn[aria-current=page]{border-color:var(--active);color:var(--active)}
+#view .pf-destinations .ui-icon{width:22px;height:22px;color:var(--active)}
+#view .pf-release-desk{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;padding:16px;background:var(--sea);border:1px solid var(--stroke);border-radius:18px}
+#view .pf-build,#view .pf-count{font-size:14px;color:var(--active);font-weight:650}
+#view .pf-release-desk>[role=status]:empty{display:none}
+#view .pf-release-desk :is(.btn,small){display:flex;justify-content:center;text-align:center;align-items:center;white-space:normal;overflow-wrap:anywhere}
+#view .pf-release-desk>div[role=status] :is(.btn,small){margin-top:10px}
+#view .pf-local-check{font-size:14px}
+#view .pf-find{display:flex;gap:8px}
+#view .pf-find input{width:0;min-width:0;flex:1;min-height:46px;font-size:16px}
+#view .pf-matches h3{margin:12px 0 6px;font-size:15px;line-height:1.5;color:var(--active)}
+#view .pf-matches .pill-row{display:flex;flex-wrap:wrap;gap:6px}
+#view .pf-hit,#view .pf-actions .pf-tool{display:flex;border:1px solid var(--edge);border-radius:12px;padding:12px 14px;align-items:center;gap:12px;text-align:left;background:var(--sea);color:var(--text);font-size:15px;line-height:1.4;overflow-wrap:anywhere;text-decoration:none}
+#view .pf-hit{display:grid;margin:6px 0;width:100%;cursor:pointer;gap:5px}
+#view .pf-actions .pf-tool svg{color:var(--active);flex:none}
+#view .pf-sheet .news-filter-panel{border:0;background:none;margin:0;padding:0}
+#view .pf-sheet .news-filter-panel>.news-filter-summary{display:none}
+#view .pf-sheet .news-filter-panel .news-quick-filters{display:flex;flex-wrap:wrap}
+#view .pf-filters .pf-done{position:sticky;bottom:10px;width:calc(100% - 32px);margin:0 16px 12px;z-index:5;box-shadow:0 8px 0 var(--tile),0 -8px 18px #01182850}
+#view .pf-analysis .news-sidebar,#view .pf-analysis .newsroom-feed-status{display:grid;grid-area:auto;grid-template-columns:minmax(0,1fr);gap:10px}
+#view .newsroom-grid{display:block}
+#view .news-main>.articles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:12px;align-items:stretch}
+#view .news-main .item{border-radius:17px;padding:14px;align-content:start;margin:0;background:linear-gradient(115deg,#49e9ca08,transparent 58%),var(--tile);border:1px solid var(--stroke);box-shadow:0 4px 12px #01101b11}
+#view .news-main .item:has(>.pf-article-tools){grid-template-rows:auto 1fr;align-items:start}
+#view .news-main .item>.pf-article-tools{grid-area:1/2;gap:6px}
+#view .news-main .item>.news-origin-art{grid-area:1/1;display:flex;align-self:start}
+#view .pf-article-tools .pf-more{font-size:14px;font-weight:800;letter-spacing:1px}
+#view .news-main .item .news-item-body h3{font-size:clamp(18px,1.3vw,21px);line-height:1.3;margin:7px 0}
+#view .news-main .news-item-body .meta{gap:4px 7px;font-size:13px}
+#view .news-main .item>.arrow-link{display:none}
+#view .pf-layout button{font-size:13px}
+#view .toolbar .inline-form:has(#news-search){display:flex;gap:6px;flex-wrap:wrap}
+#view .toolbar .inline-form #news-search{flex:1 1 124px;width:auto;min-width:0;font-size:16px}
+#view .toolbar .inline-form:has(#news-search) .btn{width:auto;padding:7px 12px;flex:0 0 auto}
+#view .toolbar .pf-filter-toggle{color:var(--active)}
+#view .dash-card{border:1px solid var(--edge);background:linear-gradient(135deg,#50e6cf0d,transparent 80%),var(--tile);border-radius:17px}
+#view .atlas-workspace .geo-scroller,#view .district-map .geo-scroller,#view .atlas-state-panel .geo-scroller{touch-action:none;overscroll-behavior:contain;padding:0;background:radial-gradient(ellipse at 38% 40%,#11436280,transparent 74%),linear-gradient(90deg,#81ccf10a 1px,transparent 1px),linear-gradient(#81ccf10a 1px,transparent 1px),var(--sea);background-size:auto,32px 32px,32px 32px,auto}
+#view .geo-scroller.pf-zoomed{cursor:grab}
+#view .geo-scroller.pf-zoomed:active{cursor:grabbing}
+#view .geo-controls .geo-control[hidden],#view .pf-hide-pins .pf-pins{display:none}
+#view .geo-controls .geo-control{font-size:20px;min-width:44px;line-height:1}
+#view .geo-controls .atlas-max{margin-left:auto;color:var(--active)}
+#view .geo-controls .geo-control[aria-pressed]:not([hidden]){font-size:13px}
+#view .geo-scroller .geo-map .geo-region[data-coverage-band]{stroke-width:.7;stroke-opacity:.75;stroke:#98cfe0;vector-effect:non-scaling-stroke}
+#view .geo-scroller .geo-map .geo-region[data-coverage-band].selected{stroke:#fff1b7;stroke-width:1.5}
+#view .geo-map .pf-pin{cursor:pointer;outline:none}
+.pf-pin path,.pf-pin circle{stroke:#9dfde6;stroke-width:3;fill:#003746}
+.pf-pin rect{fill:#052338;stroke:#65f9d6;stroke-width:2}
+.pf-pin text{font-size:24px;font-weight:750;fill:#edfffe}
+.pf-pin:hover rect,.pf-pin:focus-visible rect{fill:#12665b;stroke:#fff;stroke-width:4}
+#view .pf-gesture{font-size:13px;color:var(--hint);line-height:1.45;text-align:center}
+#view .atlas-focus .btn{font-size:13px}
+@media(max-width:850px){
+ body .topbar{height:70px;min-height:70px}
+ body .topbar-inner{padding:10px 12px;gap:8px}
+ body .topbar-icon{width:28px;height:28px}
+ body .topbar-brand{margin-right:auto;gap:5px}
+ body .topbar-toolbar{flex:0 0 auto;margin:0;width:auto}
+ body .topbar-title strong{font-size:clamp(18px,5.6vw,25px);letter-spacing:-.8px}
+ body #menu{flex-direction:column;font-size:19px;padding:4px 10px;gap:3px;justify-content:center}
+ body #menu small{font-size:11px}
+ body #global-search-label{display:none}
+ body #global-search-trigger{display:grid;place-items:center;flex:none;width:46px;height:46px;padding:0}
+ body #global-search-trigger span:first-child{display:block;position:static;color:#8ef6e5}
+ #view .pf-layout .pf-jump{display:none}
+ #view .pf-layout button{flex:1 1 auto;font-size:13px;min-height:44px}
+ #view .dashboard-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ #view .dash-card{display:grid;grid-template-columns:26px minmax(0,1fr);gap:5px;align-items:center;min-height:78px;text-align:left;padding:9px 12px}
+ #view .dash-card .dash-card-value{grid-column:2;grid-row:1;line-height:1.15;font-size:23px}
+ #view .dash-card .dash-card-label{grid-column:1/-1;font-size:13px;line-height:1.22}
+ #view .dash-card .dash-card-detail{display:none}
+ #view .atlas-focus{display:flex;flex-wrap:nowrap;overflow-x:auto;padding-block:4px;gap:7px;scrollbar-width:thin}
+ #view .atlas-focus :is(.pill,.btn){white-space:nowrap;flex:none}
+ #view .atlas-focus .atlas-country-select{min-width:128px;width:140px;flex:none}
+ #view .atlas-layers .pill{min-height:44px}
+ #view .atlas-workspace>.geo-host .geo-scroller{height:clamp(225px,65vw,410px)}
+ #view .geo-card .geo-controls{width:100%;justify-content:flex-start;display:flex}
+ #view .geo-controls .geo-zoom-level{font-size:12px}
+}
+@media(max-width:600px){
+ #view dialog.pf-sheet,#view dialog.pf-filters,#view dialog.pf-analysis{width:100%;max-width:100%;border-radius:22px 22px 0 0;margin:auto auto 0;max-height:92dvh;padding-bottom:env(safe-area-inset-bottom)}
+ #view dialog.pf-search{margin:6dvh auto auto;max-height:85dvh;border-radius:22px;width:96%}
+ #view .pf-sheet-body{padding:12px}
+ #view .pf-sheet-head{padding:10px 12px}
+ #view .pf-destinations .btn{font-size:12px}
+ #view .news-main .item{padding:12px}
+ #view .pf-layout .pf-metric{flex-basis:100%}
+ #view .pf-layout .pf-density{font-size:12px}
+ #view .pf-news-desk{border-radius:16px}
+ #view .pf-news-desk>.pill-row{padding-block:3px}
+ #view .pf-news-desk [data-pf-focus]{font-size:13px}
+}
+@media(max-width:370px){
+ body #profile-settings{display:none}
+ #view .pf-layout button{font-size:12px;padding:6px}
+ #view .toolbar .inline-form:has(#news-search) .btn{padding-inline:8px;font-size:13px}
+ #view .pf-destinations{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #view .geo-controls{gap:3px}
+}
+@media(prefers-reduced-motion:reduce){body *{transition:none!important;animation:none!important;scroll-behavior:auto!important}}

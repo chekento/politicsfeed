@@ -404,5 +404,5 @@
       }
     }
   }
-  window.PoliticsDE=Object.freeze({...api,load,decorate,addLinks,mapData,current});
+  window.PoliticsDE=Object.freeze({...api,load,decorate,addLinks,mapData,current,openPlace});
 })();
