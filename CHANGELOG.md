@@ -1,3 +1,11 @@
+# Lab 0.1.52 · 18.12.2026
+
+- Die Startseite zeigt zuerst eine blätterbare Titelauswahl und weitere Schlagzeilen. Quelle, Land und Zeit stehen direkt bei der Meldung. Im Menü können Sie das Farbschema wechseln.
+- Der Ländervergleich verbindet acht Themen, eigene Suchbegriffe, Zeiträume und Quellenarten mit den zugehörigen Meldungen für Deutschland, die USA, Großbritannien, Australien und Kanada.
+- Unter „Meine Suchen“ merken Sie bis zu acht Suchanfragen für die Sitzung. Die Weltkarte vergrößert das ausgewählte Land.
+- 52 zusätzliche Feeds, insgesamt 291 aktiviert. Beim Abruf am 18.12. waren 283 erreichbar. 277 lieferten mindestens einen der 1.500 gespeicherten Titel. Die Android-App unterstützt nun bis zu 384 Katalogeinträge.
+- Privater Lab-Build mit Versionscode 52 und manueller Update-Prüfung. Die bisherige Lab-Signatur bleibt erhalten.
+
 # Lab 0.1.51 · 18.12.2026
 
 - Die Lupe und Strg+K öffnen die Suche über alle aktiven Quellen, Länder und deutsche Orte. Der Politiküberblick bietet eingangs bis zu sechs Titel verschiedener Anbieter. Über Filter wählen Sie bei Bedarf die chronologische Reihenfolge.

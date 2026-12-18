@@ -2,9 +2,11 @@
 
 PoliticsFeed verbindet Nachrichten und Originalquellen mit Karten, Wahlstatistiken und Parlamentsdaten. Die App läuft auf Android und im Browser.
 
-**[PoliticsFeed-0.1.51-lab.apk](https://github.com/chekento/politicsfeed/releases/download/v0.1.51-lab/PoliticsFeed-0.1.51-lab.apk)** · [Privater Lab-Test mit Prüfsumme](https://github.com/chekento/politicsfeed/releases/tag/v0.1.51-lab) · [Änderungen](CHANGELOG.md)
+**[PoliticsFeed-0.1.52-lab.apk](https://github.com/chekento/politicsfeed/releases/download/v0.1.52-lab/PoliticsFeed-0.1.52-lab.apk)** · [Privater Lab-Test mit Prüfsumme](https://github.com/chekento/politicsfeed/releases/tag/v0.1.52-lab) · [Änderungen](CHANGELOG.md)
 
 Melden Sie sich mit dem GitHub-Konto an, das Zugriff auf dieses Repository hat. Öffnen Sie die APK unter Android, um eine vorhandene Lab-Installation mit übereinstimmender Signatur zu aktualisieren. Die [Alpha 0.1.25](https://github.com/chekento/politicsfeed/releases/tag/v0.1.25-alpha) ist eine eigene App.
+
+Blättern Sie auf der Startseite durch die Schlagzeilen oder wählen Sie ein Quellenland. Im **Ländervergleich** sehen Sie, wie häufig ein Thema im aktuellen Bestand der fünf Länder vorkommt. Tippen Sie auf eine Länderzeile, um die Titel zu lesen. Unter **Meine Suchen** merken Sie sich bis zu acht Suchanfragen für die laufende Sitzung.
 
 Über die **Lupe** finden Sie Meldungen, Quellenländer sowie Orte im [Deutschlandatlas](docs/DE-ATLAS.md). Der Politiküberblick zeigt zunächst bis zu sechs politische Titel verschiedener Anbieter. Unter **Filter** können Sie jederzeit zur zeitlichen Reihenfolge wechseln. Über **⋯** öffnen Sie das Original, kopieren den Link, vergleichen verwandte Titel oder filtern nach Quelle. Teilen ist auf unterstützten Geräten verfügbar.
 
@@ -20,7 +22,7 @@ In der Weltkarte vergrößern Sie einen Bereich mit zwei Fingern. Tippen Sie ein
 
 Diese Aufnahmen zeigen das Dashboard und den Atlas aus Lab 0.1.49 im mobilen Chromium-Test mit 390 Pixeln Breite. Die Android-Funktionen wurden im Browser simuliert.
 
-Lab 0.1.51 ist ein privater Android-Teststand. Der Prüfnachweis gehört zur jeweiligen APK. Bitte verwenden Sie für ein Update denselben Lab-Kanal.
+Lab 0.1.52 ist ein privater Android-Teststand. Der Prüfnachweis gehört zur jeweiligen APK. Bitte verwenden Sie für ein Update denselben Lab-Kanal.
 
 ## Themen und Datenabdeckung
 

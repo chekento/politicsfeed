@@ -54,10 +54,17 @@ with ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Quiet,directory=str(r
                 page.locator(".ed-query .pf-x").click()
                 expect(page.locator(".ed-query-open")).to_have_count(0)
                 page.locator(".ed-saved .pf-sheet-head button").click()
-                if width==390: assert first.bounding_box()["y"]<650,first.bounding_box()
+                if width==390: assert first.bounding_box()["y"]<420,first.bounding_box()
                 page.locator("#menu").click()
                 expect(page.locator(".pf-menu .pf-build")).to_contain_text("0.1.52-lab")
                 screenshot("menu")
+                page.locator(".ed-themes button").nth(1).click()
+                expect(page.locator("html")).to_have_attribute("data-theme","light")
+                page.locator(".pf-menu .pf-x").first.click()
+                screenshot("light")
+                page.locator("#menu").click()
+                page.locator(".ed-themes button").first.click()
+                expect(page.locator("html")).to_have_attribute("data-theme","dark")
                 assert page.evaluate("PoliticsUX.closeTop()")
                 expect(page.locator(".pf-menu")).to_have_count(0)
                 page.locator("#global-search-trigger").click()
@@ -79,9 +86,12 @@ with ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Quiet,directory=str(r
                 page.locator(".priority-mode").select_option("briefing")
                 page.locator(".pf-done").click()
                 expect(page.locator(".pf-filters")).not_to_be_visible()
+                page.locator(".ed-show").click()
+                screenshot("options")
                 page.locator(".pf-stats").click()
                 expect(page.locator(".pf-analysis .newsroom-feed-status")).to_be_visible()
                 page.keyboard.press("Escape")
+                page.locator(".ed-show").click()
                 page.locator(".pf-density").click()
                 expect(page.locator(".pf-density")).to_have_attribute("aria-pressed","true")
                 for code in ("DE","US","GB","AU","CA"):
@@ -90,14 +100,18 @@ with ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Quiet,directory=str(r
                     expect(chip).to_have_attribute("aria-pressed","true")
                     assert page.evaluate("visibleNews().length")>0,code
                     assert page.evaluate("visibleNews().every(a=>a.country===state.country)")
+                page.locator(".ed-show").click()
                 page.locator(".pf-political").click()
                 expect(page.locator(".pf-political")).to_have_attribute("aria-pressed","true")
                 assert page.evaluate("visibleNews().every(a=>PoliticsNewsFilters.political(a))")
+                page.locator(".ed-show").click()
                 page.locator(".pf-political").click()
                 page.locator('[data-pf-focus="ALL"]').click()
                 mark=page.locator(".articles .pf-article-tools button[aria-pressed]").first
                 expect(mark).to_be_visible(timeout=12000)
-                if width>850: page.locator(".pf-jump").click()
+                if width>850:
+                    page.locator(".ed-show").click()
+                    page.locator(".pf-jump").click()
                 else: first.evaluate("el=>el.scrollIntoView({block:'start'})")
                 page.wait_for_timeout(240)
                 screenshot("headlines")
@@ -216,6 +230,14 @@ with ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Quiet,directory=str(r
             assert old!=page.locator(".ed-title").inner_text()
             page.locator(".ed-arrow").first.click()
             assert old==page.locator(".ed-title").inner_text()
+            page.locator(".ed-feature").evaluate("""hero=>{
+              for(const [kind,x] of [['touchstart',300],['touchend',90]]){
+                const pt=new Touch({identifier:1,target:hero,clientX:x,clientY:440});
+                hero.dispatchEvent(new TouchEvent(kind,{changedTouches:[pt],touches:kind==='touchstart'?[pt]:[]}));
+              }
+            }""")
+            assert old!=page.locator(".ed-title").inner_text()
+            page.locator(".ed-arrow").first.click()
             assert page.evaluate("document.documentElement.scrollWidth")<=391
             page.locator("#menu").click()
             expect(page.locator('.pf-menu a[href="check-lab-file"]')).to_be_visible()

@@ -44,6 +44,7 @@
   }
   if(typeof module!=="undefined"&&module.exports){module.exports={subjects,compare,pick};return}
   const labels={
+    options:["Ansicht","View","Affichage","Vista"],
     today:["Überblick","Briefing","À la une","Portada"],
     focus:["Im Fokus","In focus","En vedette","En foco"],
     cover:["Symbolbild","Illustration","Illustration","Ilustración"],
@@ -283,8 +284,10 @@
   }
   function articleRow(a,box){
     const byline=E("span","ed-byline"),region=ISO.includes(a.country)?countryName(a.country):a.country;
-    const label=a.type==="official"?DeskUI.t("official"):DeskUI.t("media");
-    byline.append(E("strong","",source(a)),E("small","",[region,label,shortTime(a.published_at)].filter(Boolean).join(" · ")));
+    const label=a.imported?L("feedOwnType"):a.type==="official"?DeskUI.t("official"):DeskUI.t("media");
+    const area=source(a).toLowerCase().includes(region?.toLowerCase())?"":region;
+    byline.append(E("strong","",source(a)),E("small","",[area,label,shortTime(a.published_at)].filter(Boolean).join(" · ")));
+    if(catalogSource(a)?.attribution_name)box.querySelector(".meta>span")?.classList.add("ed-credit");
     byline.title=byline.textContent;box.append(byline);
   }
   function enhance(){
@@ -298,7 +301,19 @@
       }
       desk.querySelector(".pill-row").classList.add("ed-countries");
       const extra=tools();desk.after(extra);
-      view.querySelector(".pf-metric").title=news.checked_at?time(news.checked_at):"";
+      const {d,body}=PoliticsUX.dialog(t("options"),"ed-options",true);
+      const layout=desk.querySelector(".pf-layout"),metric=layout.querySelector(".pf-metric");
+      const heading=view.querySelector(".news-main .heading .note");
+      if(heading){metric.title=heading.textContent;heading.replaceChildren(metric)}
+      const open=shortcut(t("options"),"settings",()=>d.showModal(),"ed-short ed-show");
+      open.setAttribute("aria-haspopup","dialog");
+      const date=view.querySelector(".hero .page-status");
+      date.replaceWith(open);
+      if(news.checked_at)date.replaceChildren(PoliticsUX.tr("snapshot")+" · "+time(news.checked_at));
+      body.append(view.querySelector(".inst-news-tabs"),layout,info(DeskUI.t("focusNote")),date);
+      for(const b of layout.querySelectorAll("button"))b.addEventListener("click",()=>d.close(),true);
+      if(state.politicalOnly||state.newsHeadlinesOnly)open.classList.add("ed-in-use");
+
     }
     if(state.view==="world"){
       const atlas=view.querySelector(".atlas-workspace");

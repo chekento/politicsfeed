@@ -166,7 +166,8 @@
   function article(a,actions){
     const {d,body}=dialog(deskText(4),"pf-actions");
     const topic=Press.subjects(a)[0];
-    const compare=B(Press.t("compare")+(topic?" · "+Press.t(topic):""),()=>Press.compareDialog(topic||"all","","DE US GB AU CA".split(" ").includes(a.country)?a.country:null),"pf-tool ed-from-article");
+    const compare=B(Press.t("compare")+(topic?" · "+Press.t(topic):""),()=>Press.compareDialog(topic||"all","",releaseDesk.focus.includes(a.country)?a.country:null),"pf-tool ed-from-article");
+    compare.prepend(window.PoliticsDesign.icon("elections"));
     body.append(E("small","",a.source_name),E("strong","",a.title),...actions,compare);
     body.addEventListener("click",e=>{if(e.target.closest(".pf-tool"))d.close()},true);
     d.showModal();

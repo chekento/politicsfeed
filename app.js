@@ -685,11 +685,11 @@ function newsroomDesk(){
     },"pill"+(state.country===code?" selected":""));
     button.dataset.pfFocus=code;button.setAttribute("aria-pressed",String(state.country===code));focus.append(button);
   }
-  const action=B(deskText(state.newsHeadlinesOnly?3:2),()=>{state.newsHeadlinesOnly=!state.newsHeadlinesOnly;render();view.querySelector(".pf-density")?.focus({preventScroll:true});},"btn outline pf-density");
+  const action=B(deskText(state.newsHeadlinesOnly?3:2),()=>{state.newsHeadlinesOnly=!state.newsHeadlinesOnly;render();view.querySelector(".ed-show")?.focus({preventScroll:true});},"btn outline pf-density");
   action.setAttribute("aria-pressed",String(Boolean(state.newsHeadlinesOnly)));
   const toggle=B(window.DeskUI.t("politics"),()=>{
     state.politicalOnly=!state.politicalOnly;state.newsVisibleCount=null;render();
-    view.querySelector(".pf-political")?.focus({preventScroll:true});
+    view.querySelector(".ed-show")?.focus({preventScroll:true});
   },"pill pf-political");
   toggle.setAttribute("aria-pressed",String(Boolean(state.politicalOnly)));
   toggle.title=window.DeskUI.t("focusNote");
