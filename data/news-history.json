@@ -12498,14 +12498,50 @@
       "observed_new_titles": 614,
       "official_titles": 273,
       "without_publication_date": 8
+    },
+    "2026-12-18": {
+      "article_ids": [
+        "3f052718e937b262a5653a54",
+        "f8c388c7ceeddd68cec3ef3f",
+        "9fbe268af1031a5578847c4a",
+        "0eb6648e508aeb8eb997228c",
+        "02d33e50fcf6185f30444f7f",
+        "30f6be889ab1e1d18df17cc5",
+        "8d4e17afc85141ed46c915ff",
+        "d2848bc4537ba693286b239c",
+        "923f9a2db2354ecd36c01479",
+        "412c629f0adc444722c78ce9",
+        "d1fa79788950b4bc6108a97c",
+        "09e8e1cb5cd9788f5e4a8cea"
+      ],
+      "collector_runs": 1,
+      "media_titles": 6,
+      "new_titles_by_country": {
+        "BR": 2,
+        "CA": 1,
+        "DE": 4,
+        "US": 5
+      },
+      "new_titles_by_source": {
+        "br-agencia-politica": 2,
+        "ca-government-news": 1,
+        "ts-politics": 2,
+        "ts-state-sn": 1,
+        "ts-state-th": 1,
+        "us-govinfo-bills": 5
+      },
+      "new_titles_by_topic": {},
+      "observed_new_titles": 12,
+      "official_titles": 6,
+      "without_publication_date": 0
     }
   },
   "dedup_window_days": 180,
   "first_observed_date": "2026-11-10",
-  "last_run_new_titles": 46,
+  "last_run_new_titles": 12,
   "last_run_stale_skipped": 70,
   "notice": "Counts distinct new RSS URL hashes FIRST OBSERVED BY THIS COLLECTOR on each UTC date, not real-world event dates, election results, topic popularity, readers or total news output. Reappearing links after dedup window may be re-counted. Older days have aggregates but no individual URL hashes. Incomplete global RSS coverage.",
-  "observed_unique_title_count_in_retained_period": 10904,
+  "observed_unique_title_count_in_retained_period": 10916,
   "schema": 1,
-  "updated_at": "2026-12-17T23:33:41.312643Z"
+  "updated_at": "2026-12-18T02:41:42.391394Z"
 }
