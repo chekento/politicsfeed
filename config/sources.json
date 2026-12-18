@@ -956,6 +956,334 @@
       "rights_status": "review_before_publication"
     },
     {
+      "id": "ca-globalnews-politics",
+      "country": "CA",
+      "region": "CA",
+      "type": "media",
+      "enabled": true,
+      "name": "Global News · Politics",
+      "site": "globalnews.ca",
+      "url": "https://globalnews.ca/politics/feed/",
+      "evidence": "https://globalnews.ca/pages/feeds/",
+      "rights_status": "review_before_publication"
+    },
+    {
+      "id": "ca-ipolitics",
+      "country": "CA",
+      "region": "CA",
+      "type": "media",
+      "enabled": true,
+      "name": "iPolitics",
+      "site": "ipolitics.ca",
+      "url": "https://www.ipolitics.ca/feed",
+      "evidence": "https://ipolitics.ca/",
+      "rights_status": "review_before_publication"
+    },
+    {
+      "id": "au-pm",
+      "country": "AU",
+      "region": "AU",
+      "type": "official",
+      "enabled": true,
+      "name": "Australia · Prime Minister",
+      "site": "pm.gov.au",
+      "url": "https://www.pm.gov.au/rss.xml",
+      "evidence": "https://pm.gov.au/",
+      "rights_status": "review_before_publication"
+    },
+    {
+      "id": "au-conversation",
+      "country": "AU",
+      "region": "AU",
+      "type": "media",
+      "enabled": true,
+      "name": "The Conversation AU · Politics",
+      "site": "theconversation.com",
+      "url": "https://theconversation.com/au/politics/articles.atom",
+      "evidence": "https://theconversation.com/",
+      "rights_status": "review_before_publication"
+    },
+    {
+      "id": "au-crikey",
+      "country": "AU",
+      "region": "AU",
+      "type": "media",
+      "enabled": true,
+      "name": "Crikey · Politics",
+      "site": "crikey.com.au",
+      "url": "https://www.crikey.com.au/politics/feed/",
+      "evidence": "https://crikey.com.au/",
+      "rights_status": "review_before_publication"
+    },
+    {
+      "id": "gb-sky-politics",
+      "country": "GB",
+      "region": "GB",
+      "type": "media",
+      "enabled": true,
+      "name": "Sky News · Politics",
+      "site": "skynews.com",
+      "url": "https://feeds.skynews.com/feeds/rss/politics.xml",
+      "evidence": "https://skynews.com/",
+      "rights_status": "review_before_publication",
+      "link_hosts": [
+        "sky.com",
+        "skynews.com"
+      ]
+    },
+    {
+      "id": "gb-politicsuk",
+      "country": "GB",
+      "region": "GB",
+      "type": "media",
+      "enabled": true,
+      "name": "Politics.co.uk",
+      "site": "politics.co.uk",
+      "url": "https://www.politics.co.uk/feed/",
+      "evidence": "https://politics.co.uk/",
+      "rights_status": "review_before_publication"
+    },
+    {
+      "id": "us-states-az",
+      "country": "US",
+      "region": "US",
+      "type": "media",
+      "enabled": true,
+      "name": "Arizona Mirror",
+      "site": "azmirror.com",
+      "url": "https://azmirror.com/feed/localFeed",
+      "evidence": "https://statesnewsroom.com/rss-feeds/",
+      "rights_status": "review_before_publication"
+    },
+    {
+      "id": "us-states-pa",
+      "country": "US",
+      "region": "US",
+      "type": "media",
+      "enabled": true,
+      "name": "Pennsylvania Capital-Star",
+      "site": "penncapital-star.com",
+      "url": "https://penncapital-star.com/feed/localFeed",
+      "evidence": "https://statesnewsroom.com/rss-feeds/",
+      "rights_status": "review_before_publication"
+    },
+    {
+      "id": "us-states-mi",
+      "country": "US",
+      "region": "US",
+      "type": "media",
+      "enabled": true,
+      "name": "Michigan Advance",
+      "site": "michiganadvance.com",
+      "url": "https://michiganadvance.com/feed/localFeed",
+      "evidence": "https://statesnewsroom.com/rss-feeds/",
+      "rights_status": "review_before_publication"
+    },
+    {
+      "id": "us-states-ga",
+      "country": "US",
+      "region": "US",
+      "type": "media",
+      "enabled": true,
+      "name": "Georgia Recorder",
+      "site": "georgiarecorder.com",
+      "url": "https://georgiarecorder.com/feed/localFeed",
+      "evidence": "https://statesnewsroom.com/rss-feeds/",
+      "rights_status": "review_before_publication"
+    },
+    {
+      "id": "us-states-nc",
+      "country": "US",
+      "region": "US",
+      "type": "media",
+      "enabled": true,
+      "name": "NC Newsline",
+      "site": "ncnewsline.com",
+      "url": "https://ncnewsline.com/feed/localFeed",
+      "evidence": "https://statesnewsroom.com/rss-feeds/",
+      "rights_status": "review_before_publication"
+    },
+    {
+      "id": "us-states-oh",
+      "country": "US",
+      "region": "US",
+      "type": "media",
+      "enabled": true,
+      "name": "Ohio Capital Journal",
+      "site": "ohiocapitaljournal.com",
+      "url": "https://ohiocapitaljournal.com/feed/localFeed",
+      "evidence": "https://statesnewsroom.com/rss-feeds/",
+      "rights_status": "review_before_publication"
+    },
+    {
+      "id": "us-states-fl",
+      "country": "US",
+      "region": "US",
+      "type": "media",
+      "enabled": true,
+      "name": "Florida Phoenix",
+      "site": "floridaphoenix.com",
+      "url": "https://floridaphoenix.com/feed/localFeed",
+      "evidence": "https://statesnewsroom.com/rss-feeds/",
+      "rights_status": "review_before_publication"
+    },
+    {
+      "id": "us-states-wi",
+      "country": "US",
+      "region": "US",
+      "type": "media",
+      "enabled": true,
+      "name": "Wisconsin Examiner",
+      "site": "wisconsinexaminer.com",
+      "url": "https://wisconsinexaminer.com/feed/localFeed",
+      "evidence": "https://statesnewsroom.com/rss-feeds/",
+      "rights_status": "review_before_publication"
+    },
+    {
+      "id": "us-states-co",
+      "country": "US",
+      "region": "US",
+      "type": "media",
+      "enabled": true,
+      "name": "Colorado Newsline",
+      "site": "coloradonewsline.com",
+      "url": "https://coloradonewsline.com/feed/localFeed",
+      "evidence": "https://statesnewsroom.com/rss-feeds/",
+      "rights_status": "review_before_publication"
+    },
+    {
+      "id": "us-states-nv",
+      "country": "US",
+      "region": "US",
+      "type": "media",
+      "enabled": true,
+      "name": "Nevada Current",
+      "site": "nevadacurrent.com",
+      "url": "https://nevadacurrent.com/feed/localFeed",
+      "evidence": "https://statesnewsroom.com/rss-feeds/",
+      "rights_status": "review_before_publication"
+    },
+    {
+      "id": "us-states-mn",
+      "country": "US",
+      "region": "US",
+      "type": "media",
+      "enabled": true,
+      "name": "Minnesota Reformer",
+      "site": "minnesotareformer.com",
+      "url": "https://minnesotareformer.com/feed/localFeed",
+      "evidence": "https://statesnewsroom.com/rss-feeds/",
+      "rights_status": "review_before_publication"
+    },
+    {
+      "id": "us-stateline",
+      "country": "US",
+      "region": "US",
+      "type": "media",
+      "enabled": true,
+      "name": "Stateline",
+      "site": "stateline.org",
+      "url": "https://stateline.org/feed/",
+      "evidence": "https://stateline.org/",
+      "rights_status": "review_before_publication"
+    },
+    {
+      "id": "us-scotus",
+      "country": "US",
+      "region": "US",
+      "type": "media",
+      "enabled": true,
+      "name": "SCOTUSblog",
+      "site": "scotusblog.com",
+      "url": "https://www.scotusblog.com/feed/",
+      "evidence": "https://scotusblog.com/",
+      "rights_status": "review_before_publication"
+    },
+    {
+      "id": "us-politico",
+      "country": "US",
+      "region": "US",
+      "type": "media",
+      "enabled": true,
+      "name": "POLITICO · Politics",
+      "site": "politico.com",
+      "url": "https://rss.politico.com/politics-news.xml",
+      "evidence": "https://politico.com/",
+      "rights_status": "review_before_publication"
+    },
+    {
+      "id": "us-rollcall",
+      "country": "US",
+      "region": "US",
+      "type": "media",
+      "enabled": true,
+      "name": "Roll Call",
+      "site": "rollcall.com",
+      "url": "https://rollcall.com/feed/",
+      "evidence": "https://rollcall.com/",
+      "rights_status": "review_before_publication"
+    },
+    {
+      "id": "de-tagesspiegel",
+      "country": "DE",
+      "region": "DE",
+      "type": "media",
+      "enabled": true,
+      "name": "Tagesspiegel · Politik",
+      "site": "tagesspiegel.de",
+      "url": "https://www.tagesspiegel.de/contentexport/feed/politik",
+      "evidence": "https://tagesspiegel.de/",
+      "rights_status": "review_before_publication"
+    },
+    {
+      "id": "de-welt-de",
+      "country": "DE",
+      "region": "DE",
+      "type": "media",
+      "enabled": true,
+      "name": "WELT · Deutschland",
+      "site": "welt.de",
+      "url": "https://www.welt.de/feeds/section/politik/deutschland.rss",
+      "evidence": "https://welt.de/",
+      "rights_status": "review_before_publication"
+    },
+    {
+      "id": "de-taz",
+      "country": "DE",
+      "region": "DE",
+      "type": "media",
+      "enabled": true,
+      "name": "taz · Politik",
+      "site": "taz.de",
+      "url": "https://taz.de/Politik/!p4615;rss/",
+      "evidence": "https://taz.de/",
+      "rights_status": "review_before_publication"
+    },
+    {
+      "id": "de-correctiv",
+      "country": "DE",
+      "region": "DE",
+      "type": "media",
+      "enabled": true,
+      "name": "CORRECTIV · Faktencheck",
+      "site": "correctiv.org",
+      "url": "https://correctiv.org/faktencheck/feed/",
+      "evidence": "https://correctiv.org/",
+      "rights_status": "review_before_publication"
+    },
+    {
+      "id": "de-rnd",
+      "country": "DE",
+      "region": "DE",
+      "type": "media",
+      "enabled": true,
+      "name": "RND · Politik",
+      "site": "rnd.de",
+      "url": "https://www.rnd.de/arc/outboundfeeds/rss/category/politik/?outputType=xml",
+      "evidence": "https://rnd.de/",
+      "rights_status": "review_before_publication"
+    },
+    {
       "id": "bt-hib",
       "name": "Bundestag · Kurzmeldungen (hib)",
       "type": "official",
@@ -1351,6 +1679,66 @@
       "rights_status": "review_before_publication"
     },
     {
+      "id": "de-spiegel-ausland",
+      "country": "DE",
+      "region": "DE",
+      "type": "media",
+      "enabled": true,
+      "name": "DER SPIEGEL · Ausland",
+      "site": "spiegel.de",
+      "url": "https://www.spiegel.de/ausland/index.rss",
+      "evidence": "https://spiegel.de/",
+      "rights_status": "review_before_publication"
+    },
+    {
+      "id": "de-sz-wirtschaft",
+      "country": "DE",
+      "region": "DE",
+      "type": "media",
+      "enabled": true,
+      "name": "Süddeutsche Zeitung · Wirtschaft",
+      "site": "sueddeutsche.de",
+      "url": "https://rss.sueddeutsche.de/rss/Wirtschaft",
+      "evidence": "https://sueddeutsche.de/",
+      "rights_status": "review_before_publication"
+    },
+    {
+      "id": "ca-globalnews-canada",
+      "country": "CA",
+      "region": "CA",
+      "type": "media",
+      "enabled": true,
+      "name": "Global News · Canada",
+      "site": "globalnews.ca",
+      "url": "https://globalnews.ca/canada/feed/",
+      "evidence": "https://globalnews.ca/pages/feeds/",
+      "rights_status": "review_before_publication"
+    },
+    {
+      "id": "de-welt-politik",
+      "country": "DE",
+      "region": "DE",
+      "type": "media",
+      "enabled": true,
+      "name": "WELT · Politik",
+      "site": "welt.de",
+      "url": "https://www.welt.de/feeds/section/politik.rss",
+      "evidence": "https://welt.de/",
+      "rights_status": "review_before_publication"
+    },
+    {
+      "id": "de-taz-de",
+      "country": "DE",
+      "region": "DE",
+      "type": "media",
+      "enabled": true,
+      "name": "taz · Deutschland",
+      "site": "taz.de",
+      "url": "https://taz.de/Politik/Deutschland/!p4616;rss/",
+      "evidence": "https://taz.de/",
+      "rights_status": "review_before_publication"
+    },
+    {
       "id": "bt-press",
       "name": "Bundestag · Pressemitteilungen",
       "type": "official",
@@ -1660,6 +2048,18 @@
       "evidence": "https://www.theguardian.com/info/2013/aug/12/how-to-subscribe-guardian-australia"
     },
     {
+      "id": "us-hill-admin",
+      "country": "US",
+      "region": "US",
+      "type": "media",
+      "enabled": true,
+      "name": "The Hill · Administration",
+      "site": "thehill.com",
+      "url": "https://thehill.com/homenews/administration/feed/",
+      "evidence": "https://thehill.com/",
+      "rights_status": "review_before_publication"
+    },
+    {
       "id": "bt-wissenschaftlichedienste",
       "name": "Bundestag · Wissenschaftliche Dienste",
       "type": "official",
@@ -1894,6 +2294,18 @@
       "rights_status": "review_before_publication"
     },
     {
+      "id": "us-hill-campaign",
+      "country": "US",
+      "region": "US",
+      "type": "media",
+      "enabled": true,
+      "name": "The Hill · Campaign",
+      "site": "thehill.com",
+      "url": "https://thehill.com/homenews/campaign/feed/",
+      "evidence": "https://thehill.com/",
+      "rights_status": "review_before_publication"
+    },
+    {
       "id": "bt-drucksachen",
       "name": "Bundestag · Drucksachen",
       "type": "official",
@@ -2062,6 +2474,18 @@
       ]
     },
     {
+      "id": "au-guardian-australian-foreign-policy",
+      "country": "AU",
+      "region": "AU",
+      "type": "media",
+      "enabled": true,
+      "name": "The Guardian · Foreign policy",
+      "site": "theguardian.com",
+      "url": "https://www.theguardian.com/australia-news/australian-foreign-policy/rss",
+      "evidence": "https://theguardian.com/",
+      "rights_status": "review_before_publication"
+    },
+    {
       "id": "bt-plenarprotokolle",
       "name": "Bundestag · Plenarprotokolle",
       "type": "official",
@@ -2202,6 +2626,18 @@
       ]
     },
     {
+      "id": "au-guardian-indigenous-australians",
+      "country": "AU",
+      "region": "AU",
+      "type": "media",
+      "enabled": true,
+      "name": "The Guardian · Indigenous affairs",
+      "site": "theguardian.com",
+      "url": "https://www.theguardian.com/australia-news/indigenous-australians/rss",
+      "evidence": "https://theguardian.com/",
+      "rights_status": "review_before_publication"
+    },
+    {
       "id": "bt-tagesordnungen",
       "name": "Bundestag · Tagesordnungen der Ausschüsse",
       "type": "official",
@@ -2258,6 +2694,18 @@
       ],
       "rights_status": "permission_required_for_commercial_use",
       "evidence": "https://www.bbc.co.uk/news/10628494"
+    },
+    {
+      "id": "gb-uk-department-for-education",
+      "country": "GB",
+      "region": "GB",
+      "type": "official",
+      "enabled": true,
+      "name": "GOV.UK · Education",
+      "site": "gov.uk",
+      "url": "https://www.gov.uk/government/organisations/department-for-education.atom",
+      "evidence": "https://www.gov.uk/government/organisations/department-for-education",
+      "rights_status": "review_before_publication"
     },
     {
       "id": "us-congress-cdoc",
@@ -2388,6 +2836,18 @@
       "evidence": "https://www.bbc.co.uk/news/10628494"
     },
     {
+      "id": "gb-uk-department-of-health-and-social-care",
+      "country": "GB",
+      "region": "GB",
+      "type": "official",
+      "enabled": true,
+      "name": "GOV.UK · Health and Social Care",
+      "site": "gov.uk",
+      "url": "https://www.gov.uk/government/organisations/department-of-health-and-social-care.atom",
+      "evidence": "https://www.gov.uk/government/organisations/department-of-health-and-social-care",
+      "rights_status": "review_before_publication"
+    },
+    {
       "id": "us-congress-chrg",
       "type": "official",
       "region": "US",
@@ -2487,6 +2947,18 @@
         "bbc.com",
         "bbc.co.uk"
       ]
+    },
+    {
+      "id": "gb-uk-department-for-energy-security-and-net-zero",
+      "country": "GB",
+      "region": "GB",
+      "type": "official",
+      "enabled": true,
+      "name": "GOV.UK · Energy",
+      "site": "gov.uk",
+      "url": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero.atom",
+      "evidence": "https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero",
+      "rights_status": "review_before_publication"
     },
     {
       "id": "us-congress-crpt",
@@ -2590,6 +3062,18 @@
       ]
     },
     {
+      "id": "gb-uk-department-for-transport",
+      "country": "GB",
+      "region": "GB",
+      "type": "official",
+      "enabled": true,
+      "name": "GOV.UK · Transport",
+      "site": "gov.uk",
+      "url": "https://www.gov.uk/government/organisations/department-for-transport.atom",
+      "evidence": "https://www.gov.uk/government/organisations/department-for-transport",
+      "rights_status": "review_before_publication"
+    },
+    {
       "id": "us-congress-cmr",
       "type": "official",
       "region": "US",
@@ -2600,6 +3084,24 @@
       "enabled": true,
       "rights_status": "review_before_publication",
       "evidence": "https://www.govinfo.gov/feeds"
+    },
+    {
+      "id": "ca-agriculture",
+      "country": "CA",
+      "region": "CA",
+      "type": "official",
+      "enabled": true,
+      "name": "Canada · Agriculture",
+      "site": "canada.ca",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Agriculture+and+Agri-Food+Canada&dept=agricultureagrifood&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+      "evidence": "https://www.canada.ca/en/news/subscribe-emails.html",
+      "rights_status": "review_before_publication",
+      "feed_hosts": [
+        "api.io.canada.ca"
+      ],
+      "link_hosts": [
+        "canada.ca"
+      ]
     },
     {
       "id": "parl-de-sl",
@@ -2673,6 +3175,18 @@
       ]
     },
     {
+      "id": "gb-uk-ministry-of-justice",
+      "country": "GB",
+      "region": "GB",
+      "type": "official",
+      "enabled": true,
+      "name": "GOV.UK · Justice",
+      "site": "gov.uk",
+      "url": "https://www.gov.uk/government/organisations/ministry-of-justice.atom",
+      "evidence": "https://www.gov.uk/government/organisations/ministry-of-justice",
+      "rights_status": "review_before_publication"
+    },
+    {
       "id": "us-congress-ccal",
       "type": "official",
       "region": "US",
@@ -2683,6 +3197,24 @@
       "enabled": true,
       "rights_status": "review_before_publication",
       "evidence": "https://www.govinfo.gov/feeds"
+    },
+    {
+      "id": "ca-employment",
+      "country": "CA",
+      "region": "CA",
+      "type": "official",
+      "enabled": true,
+      "name": "Canada · Employment",
+      "site": "canada.ca",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Employment+and+Social+Development+Canada&dept=departmentofemploymentandsocialdevelopment&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+      "evidence": "https://www.canada.ca/en/news/subscribe-emails.html",
+      "rights_status": "review_before_publication",
+      "feed_hosts": [
+        "api.io.canada.ca"
+      ],
+      "link_hosts": [
+        "canada.ca"
+      ]
     },
     {
       "id": "parl-de-be",
@@ -2756,6 +3288,18 @@
       ]
     },
     {
+      "id": "gb-uk-cabinet-office",
+      "country": "GB",
+      "region": "GB",
+      "type": "official",
+      "enabled": true,
+      "name": "GOV.UK · Cabinet Office",
+      "site": "gov.uk",
+      "url": "https://www.gov.uk/government/organisations/cabinet-office.atom",
+      "evidence": "https://www.gov.uk/government/organisations/cabinet-office",
+      "rights_status": "review_before_publication"
+    },
+    {
       "id": "us-congress-crec",
       "type": "official",
       "region": "US",
@@ -2766,6 +3310,24 @@
       "enabled": true,
       "rights_status": "review_before_publication",
       "evidence": "https://www.govinfo.gov/feeds"
+    },
+    {
+      "id": "ca-health",
+      "country": "CA",
+      "region": "CA",
+      "type": "official",
+      "enabled": true,
+      "name": "Canada · Health",
+      "site": "canada.ca",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Health+Canada&dept=departmentofhealth&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+      "evidence": "https://www.canada.ca/en/news/subscribe-emails.html",
+      "rights_status": "review_before_publication",
+      "feed_hosts": [
+        "api.io.canada.ca"
+      ],
+      "link_hosts": [
+        "canada.ca"
+      ]
     },
     {
       "id": "parl-de-bb",
@@ -2823,6 +3385,18 @@
       "evidence": "https://www.consilium.europa.eu/de/about-site/rss/"
     },
     {
+      "id": "gb-uk-department-for-work-pensions",
+      "country": "GB",
+      "region": "GB",
+      "type": "official",
+      "enabled": true,
+      "name": "GOV.UK · Work and Pensions",
+      "site": "gov.uk",
+      "url": "https://www.gov.uk/government/organisations/department-for-work-pensions.atom",
+      "evidence": "https://www.gov.uk/government/organisations/department-for-work-pensions",
+      "rights_status": "review_before_publication"
+    },
+    {
       "id": "us-congress-hob",
       "type": "official",
       "region": "US",
@@ -2833,6 +3407,24 @@
       "enabled": true,
       "rights_status": "review_before_publication",
       "evidence": "https://www.govinfo.gov/feeds"
+    },
+    {
+      "id": "ca-housing",
+      "country": "CA",
+      "region": "CA",
+      "type": "official",
+      "enabled": true,
+      "name": "Canada · Housing",
+      "site": "canada.ca",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Housing+Infrastructure%2C+and+Communities+Canada&dept=officeinfrastructure&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+      "evidence": "https://www.canada.ca/en/news/subscribe-emails.html",
+      "rights_status": "review_before_publication",
+      "feed_hosts": [
+        "api.io.canada.ca"
+      ],
+      "link_hosts": [
+        "canada.ca"
+      ]
     },
     {
       "id": "parl-de-mv",
@@ -2890,6 +3482,18 @@
       "evidence": "https://www.consilium.europa.eu/de/about-site/rss/"
     },
     {
+      "id": "gb-uk-department-for-environment-food-rural-affairs",
+      "country": "GB",
+      "region": "GB",
+      "type": "official",
+      "enabled": true,
+      "name": "GOV.UK · Environment",
+      "site": "gov.uk",
+      "url": "https://www.gov.uk/government/organisations/department-for-environment-food-rural-affairs.atom",
+      "evidence": "https://www.gov.uk/government/organisations/department-for-environment-food-rural-affairs",
+      "rights_status": "review_before_publication"
+    },
+    {
       "id": "us-govinfo-budget",
       "country": "US",
       "region": "US",
@@ -2900,6 +3504,24 @@
       "url": "https://www.govinfo.gov/rss/budget.xml",
       "evidence": "https://www.govinfo.gov/feeds",
       "rights_status": "review_before_publication"
+    },
+    {
+      "id": "ca-indigenous",
+      "country": "CA",
+      "region": "CA",
+      "type": "official",
+      "enabled": true,
+      "name": "Canada · Indigenous",
+      "site": "canada.ca",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Indigenous+Services+Canada&dept=indigenousservicescanada&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+      "evidence": "https://www.canada.ca/en/news/subscribe-emails.html",
+      "rights_status": "review_before_publication",
+      "feed_hosts": [
+        "api.io.canada.ca"
+      ],
+      "link_hosts": [
+        "canada.ca"
+      ]
     },
     {
       "id": "parl-de-sn",
@@ -2969,6 +3591,24 @@
       "rights_status": "review_before_publication"
     },
     {
+      "id": "ca-industry",
+      "country": "CA",
+      "region": "CA",
+      "type": "official",
+      "enabled": true,
+      "name": "Canada · Industry",
+      "site": "canada.ca",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Innovation%2C+Science+and+Economic+Development+Canada&dept=departmentofindustry&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+      "evidence": "https://www.canada.ca/en/news/subscribe-emails.html",
+      "rights_status": "review_before_publication",
+      "feed_hosts": [
+        "api.io.canada.ca"
+      ],
+      "link_hosts": [
+        "canada.ca"
+      ]
+    },
+    {
       "id": "parl-de-st",
       "name": "parlamente.org · Sachsen-Anhalt",
       "type": "media",
@@ -3036,6 +3676,24 @@
       "rights_status": "review_before_publication"
     },
     {
+      "id": "ca-resources",
+      "country": "CA",
+      "region": "CA",
+      "type": "official",
+      "enabled": true,
+      "name": "Canada · Resources",
+      "site": "canada.ca",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Natural+Resources+Canada&dept=naturalresourcescanada&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+      "evidence": "https://www.canada.ca/en/news/subscribe-emails.html",
+      "rights_status": "review_before_publication",
+      "feed_hosts": [
+        "api.io.canada.ca"
+      ],
+      "link_hosts": [
+        "canada.ca"
+      ]
+    },
+    {
       "id": "parl-de-th",
       "name": "parlamente.org · Thüringen",
       "type": "media",
@@ -3089,6 +3747,24 @@
       "url": "https://www.govinfo.gov/rss/gpo-fcc.xml",
       "evidence": "https://www.govinfo.gov/feeds",
       "rights_status": "review_before_publication"
+    },
+    {
+      "id": "ca-transport",
+      "country": "CA",
+      "region": "CA",
+      "type": "official",
+      "enabled": true,
+      "name": "Canada · Transport",
+      "site": "canada.ca",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?atomtitle=Transport+Canada&dept=departmentoftransport&format=atom&orderBy=desc&pick=50&publishedDate%3E=2021-07-23&sort=publishedDate",
+      "evidence": "https://www.canada.ca/en/news/subscribe-emails.html",
+      "rights_status": "review_before_publication",
+      "feed_hosts": [
+        "api.io.canada.ca"
+      ],
+      "link_hosts": [
+        "canada.ca"
+      ]
     },
     {
       "id": "parl-de-bundestag",
