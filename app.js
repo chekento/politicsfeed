@@ -654,7 +654,7 @@ function articleItem(a,priorityInfo=null){
     }else details.append(E("p","note","Keine besonderen Signale innerhalb der aktuellen Auswahl. Reihenfolge nach Datum."));
     body.append(details);
   }
-  append(box,origin,body,articleDeskActions(a));return box;
+  append(box,origin,body,articleDeskActions(a));window.Press.articleRow(a,box);return box;
 }
 function articleDeskActions(a){return window.DeskUI.tools(a)}
 function paintReadingList(panel){
@@ -1242,7 +1242,7 @@ function world(){
     ["parties",L("parties"),window.DeskUI.t("mapParty"),partyRegistry.parties.map(a=>a.country)],
     ["governments",L("governments"),window.DeskUI.t("mapGov"),governmentRegistry.entities.map(a=>a.country_iso2)]
   ];
-  const selectCountry=code=>{state.country=code;state.region="DE";state.land="";state.locationCity="";state.locationMethod="none";persist();render()};
+  const selectCountry=code=>{state.flyToCountry=code;state.country=code;state.region="DE";state.land="";state.locationCity="";state.locationMethod="none";persist();render()};
   const controls=E("div","pill-row atlas-focus");
   for(const [key,label] of [["ALL",L("mapWorldFocus")],...releaseDesk.focus.map(code=>[code,flag(code)+" "+countryName(code)])]){
     const button=B(label,()=>{selectCountry(key);view.querySelector('[data-atlas-focus="'+key+'"]')?.focus({preventScroll:true})},"pill"+(state.country===key?" selected":""));
@@ -1262,11 +1262,12 @@ function world(){
     view.querySelector(".atlas-country-select")?.focus({preventScroll:true});
   });
   controls.prepend(countryPicker);
+  const autoFit=state.flyToCountry===state.country;state.flyToCountry=null;
   function activateLayer(key){
     const [id,,description,codes]=definitions.find(row=>row[0]===key)||definitions[0];
     state.atlasLayer=id;
     for(const button of layers.children){const selected=button.dataset.atlasLayer===id;button.classList.toggle("selected",selected);button.setAttribute("aria-pressed",String(selected))}
-    window.PoliticsMaps.mount(wm,{mode:"world",codes:ISO,selected:state.country,onSelect:code=>window.PoliticsUX.country(code,selectCountry),t:L,nameCountry:countryName,allowCountryFit:true,coverage:{counts:countCountries(codes),label:description}});
+    window.PoliticsMaps.mount(wm,{mode:"world",codes:ISO,selected:state.country,onSelect:code=>window.PoliticsUX.country(code,selectCountry),t:L,nameCountry:countryName,allowCountryFit:true,autoFit,coverage:{counts:countCountries(codes),label:description}});
   }
   for(const [id,label] of definitions){
     const button=B("",()=>activateLayer(id),"pill");button.dataset.atlasLayer=id;button.append(window.PoliticsDesign.icon(id),E("span","",label));layers.append(button);
@@ -2612,6 +2613,7 @@ function render(){
   window.PoliticsDesign?.enhance();
   window.PoliticsDE.decorate();
   window.PoliticsUX.enhance();
+  window.Press.enhance();
   catalogNeedsRender=false;paintLiveCatalog();
   renderNewsCache=null;renderSourceIndex=null;
 }

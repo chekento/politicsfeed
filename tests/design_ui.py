@@ -46,8 +46,8 @@ try:
     if route=='news':
      assert page.locator('.newsroom-feed-status').count()==1
      assert page.locator('.news-main .articles .item').first.bounding_box()['y']<(650 if device=='phone' else 1000),'Headlines must be visible before long analysis blocks'
-     assert page.locator('.news-origin-code').first.is_visible()
-     assert page.locator('.news-main .articles .item').first.locator('.meta').inner_text()
+     assert page.locator('.news-main .ed-byline strong').first.is_visible()
+     assert page.locator('.news-main .articles .item').first.locator('.ed-byline small').inner_text()
      page.locator(".pf-filter-toggle").click()
      week=page.locator('[data-quick-value="7d"]')
      week.click()

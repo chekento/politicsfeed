@@ -235,7 +235,7 @@
           ["DE",10,51,60,21],["GB",-3,54,-58,-29],["AU",133,-25,0,45]]){
          const [x,y]=proj(lon,lat,false),value=coverage.counts.get(code)||0;
          const g=el("g",{class:"pf-pin",role:"button",tabindex:"0","aria-label":opts.nameCountry(code)+" · "+value+" · "+coverage.label,transform:"translate("+x+" "+y+")"});
-         g.append(el("path",{d:"M0 0 L"+dx+" "+dy}),el("circle",{r:7}),
+         g.append(el("path",{d:"M0 0 L"+dx+" "+dy}),el("circle",{r:13,class:"ed-halo"}),el("circle",{r:7}),
            el("rect",{x:dx-54,y:dy-20,width:108,height:40,rx:14}),
            el("text",{x:dx,y:dy+8,"text-anchor":"middle"},code+" "+value));
          g.addEventListener("click",()=>opts.onSelect(code));
@@ -246,6 +246,7 @@
      }
      scroller.append(svg);
      navigation(svg,scroller,header,de,null,opts.t,focusBox,()=>{status.textContent=selectedLabel});
+     if(opts.autoFit&&focusBox)host.querySelector(".pf-fit")?.click();
      status.textContent=selectedLabel||String(count)+" "+(de?"Bundesländer":window.DeskUI?.t("areaCount")||"Länder und Gebiete");
      if(geo.detailMissing)offerRetry("atlasDetailMissing","Die Übersicht ist verfügbar. Die Detailflächen für kleine Staaten und Inseln fehlen.");
    }catch(err){

@@ -108,7 +108,7 @@
       b.append(window.PoliticsDesign.icon(id==="germany"?"world":id),E("span","",label));
       b.dataset.destination=id;b.setAttribute("aria-current",id===state.view?"page":"false");grid.append(b);
     }
-    body.append(grid,updates());d.showModal();
+    body.append(grid,Press.tools(),updates(),Press.themeTools());d.showModal();
   }
   function newsFor(code,query=""){
     for(const entry of activeNewsFilters())if(entry.id!=="disabled")entry.clear();
@@ -165,7 +165,9 @@
   }
   function article(a,actions){
     const {d,body}=dialog(deskText(4),"pf-actions");
-    body.append(E("small","",a.source_name),E("strong","",a.title),...actions);
+    const topic=Press.subjects(a)[0];
+    const compare=B(Press.t("compare")+(topic?" · "+Press.t(topic):""),()=>Press.compareDialog(topic||"all","","DE US GB AU CA".split(" ").includes(a.country)?a.country:null),"pf-tool ed-from-article");
+    body.append(E("small","",a.source_name),E("strong","",a.title),...actions,compare);
     body.addEventListener("click",e=>{if(e.target.closest(".pf-tool"))d.close()},true);
     d.showModal();
   }
@@ -177,6 +179,7 @@
       B(tr("details"),()=>{d.close();select(code)},"btn outline"),
       B(L("news"),()=>{d.close();newsFor(code)},"btn primary"),
       B(L("sources"),()=>{d.close();state.sourceRegistryCountry=code;changeView("sources")},"btn outline"));
+    if(releaseDesk.focus.includes(code))body.append(B(Press.t("compare"),()=>{d.close();Press.compareDialog("all","",code)},"btn outline"));
     for(const a of items.slice(0,3)){
       const link=A("",a.url,"pf-hit");link.append(E("strong","",a.title),E("small","",a.source_name+" · "+time(a.published_at)));body.append(link);
     }
@@ -242,5 +245,5 @@
       ev.preventDefault();search();
     }
   });
-  window.PoliticsUX=Object.freeze({tr,menu,search,article,country,updates,privateResult,openFilters,closeTop,enhance});
+  window.PoliticsUX=Object.freeze({dialog,newsFor,tr,menu,search,article,country,updates,privateResult,openFilters,closeTop,enhance});
 })();
