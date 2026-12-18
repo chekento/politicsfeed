@@ -93,10 +93,10 @@ public class NativeFeedRefreshTest {
 
     @Test public void acceptsLargerCatalogueButKeepsBound() throws Exception {
         JSONArray catalog = new JSONArray();
-        for(int i=0;i<216;i++)catalog.put(source("topic-"+i).put("enabled",i==0));
+        for(int i=0;i<384;i++)catalog.put(source("topic-"+i).put("enabled",i==0));
         JSONObject snapshot=NativeFeedRefresh.collect(catalog,null,now,s->xml(rss("Politics","https://example.org/policy")));
-        assertEquals(216,snapshot.getJSONArray("sources").length());
-        while(catalog.length()<=256)catalog.put(source("another-"+catalog.length()));
+        assertEquals(384,snapshot.getJSONArray("sources").length());
+        while(catalog.length()<=384)catalog.put(source("another-"+catalog.length()));
         try { NativeFeedRefresh.collect(catalog,null,now,s->{throw new AssertionError();}); fail(); }
         catch(IllegalArgumentException expected){assertEquals("Source limit",expected.getMessage());}
     }
