@@ -1237,12 +1237,12 @@ function world(){
   const atlas=E("section","atlas-workspace"),layers=E("div","pill-row atlas-layers"),wm=E("section","geo-host");
   layers.setAttribute("role","group");layers.setAttribute("aria-label",L("mapLayers"));
   const definitions=[
-    ["news",L("news"),window.DeskUI.t("mapNews"),news.articles.filter(a=>!a.stale&&allowedSource(a.source_id)).map(a=>a.country)],
+    ["news",L("news"),window.DeskUI.t("mapNews"),newsArticlePool().filter(a=>!a.stale&&allowedSource(a.source_id)).map(a=>a.country)],
     ["elections",L("calendarTab"),window.DeskUI.t("mapElection"),window.PoliticsElectionCalendar.rows(electionCalendar.events).map(a=>a.country)],
     ["parties",L("parties"),window.DeskUI.t("mapParty"),partyRegistry.parties.map(a=>a.country)],
     ["governments",L("governments"),window.DeskUI.t("mapGov"),governmentRegistry.entities.map(a=>a.country_iso2)]
   ];
-  const selectCountry=code=>{state.flyToCountry=code;state.country=code;state.region="DE";state.land="";state.locationCity="";state.locationMethod="none";persist();render()};
+  const selectCountry=code=>{if(code!=="ALL"&&!EuroAtlas.isMember(code))state.euMap=false;state.flyToCountry=code;state.country=code;state.region="DE";state.land="";state.locationCity="";state.locationMethod="none";persist();render()};
   const controls=E("div","pill-row atlas-focus");
   for(const [key,label] of [["ALL",L("mapWorldFocus")],...releaseDesk.focus.map(code=>[code,flag(code)+" "+countryName(code)])]){
     const button=B(label,()=>{selectCountry(key);view.querySelector('[data-atlas-focus="'+key+'"]')?.focus({preventScroll:true})},"pill"+(state.country===key?" selected":""));
@@ -1262,17 +1262,22 @@ function world(){
     view.querySelector(".atlas-country-select")?.focus({preventScroll:true});
   });
   controls.prepend(countryPicker);
-  const autoFit=state.flyToCountry===state.country;state.flyToCountry=null;
+  let autoFit=state.flyToCountry===state.country&&state.country!=="ALL";state.flyToCountry=null;
+  const scene=EuroAtlas.scene(atlas,wm,controls,layers,definitions,selectCountry,activateLayer);
+  const dataset=new Map(definitions.map(([id,,,codes])=>[id,countCountries(codes)]));
   function activateLayer(key){
     const [id,,description,codes]=definitions.find(row=>row[0]===key)||definitions[0];
     state.atlasLayer=id;
     for(const button of layers.children){const selected=button.dataset.atlasLayer===id;button.classList.toggle("selected",selected);button.setAttribute("aria-pressed",String(selected))}
-    window.PoliticsMaps.mount(wm,{mode:"world",codes:ISO,selected:state.country,onSelect:code=>window.PoliticsUX.country(code,selectCountry),t:L,nameCountry:countryName,allowCountryFit:true,autoFit,coverage:{counts:countCountries(codes),label:description}});
+    const counts=dataset.get(id);
+    const selection=scene.update(id,counts,description);
+    window.PoliticsMaps.mount(wm,{mode:"world",codes:ISO,selected:selection,onSelect:scene.open,t:L,nameCountry:countryName,allowCountryFit:true,autoFit,scene,coverage:{counts,label:description}});
+    autoFit=false;
   }
   for(const [id,label] of definitions){
     const button=B("",()=>activateLayer(id),"pill");button.dataset.atlasLayer=id;button.append(window.PoliticsDesign.icon(id),E("span","",label));layers.append(button);
   }
-  atlas.append(controls,layers,wm);view.append(atlas);activateLayer(state.atlasLayer);
+  view.append(atlas);activateLayer(state.atlasLayer);
   view.append(worldCountryDetail(selectCountry));
   if(state.country==="DE"&&state.region!=="DE"&&regionRegistry.nodes.some(n=>n.country===state.country&&n.feed_region===state.region))view.append(verifiedRegionPanel());
   const osmHost=E("div","osm-host");view.append(osmHost);

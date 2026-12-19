@@ -11,9 +11,10 @@
       const jump=lastX!==null&&Math.abs(x-lastX)>(de?450:350);
       d+=(d===""||jump?"M":"L")+x.toFixed(precision)+" "+y.toFixed(precision)+" ";lastX=x;
    }if(d)parts.push(d+"Z")}return parts.join(" ")}
- function grid(svg,de){if(de)return;const g=el("g",{class:"geo-grid"});
-   for(let lon=-150;lon<=150;lon+=30)g.append(el("line",{x1:proj(lon,-80,false)[0],x2:proj(lon,80,false)[0],y1:25,y2:495}));
-   for(let lat=-60;lat<=60;lat+=30)g.append(el("line",{x1:0,x2:1000,y1:proj(0,lat,false)[1],y2:proj(0,lat,false)[1]}));svg.append(g)}
+ function europe(lon,lat){return [500+(lon-12)*2,(89-lat)*520/180]}
+ function grid(svg,de,project=proj){if(de)return;const g=el("g",{class:"geo-grid"});
+   for(let lon=-150;lon<=150;lon+=project===europe?10:30)g.append(el("line",{x1:project(lon,-80,false)[0],x2:project(lon,80,false)[0],y1:25,y2:495}));
+   for(let lat=-60;lat<=60;lat+=project===europe?10:30)g.append(el("line",{x1:0,x2:1000,y1:project(0,lat,false)[1],y2:project(0,lat,false)[1]}));svg.append(g)}
  function collection(file){
    if(cache.has(file))return cache.get(file);
    const request=fetch(file).then(response=>{
@@ -35,32 +36,45 @@
    return {type:"FeatureCollection",detailMissing:!detail,features:[...(detail?.features||[]),...base.features]};
  }
  function link(label,url){const a=document.createElement("a");a.textContent=label;a.href=url;a.target="_blank";a.rel="noopener noreferrer";return a}
- function navigation(svg,scroller,header,de,bounds,translate,focusBox,onFit){
+ function navigation(svg,scroller,header,de,bounds,translate,focusBox,onFit,opts={}){
    const width=bounds?.width||(de?750:1000),height=bounds?.height||(de?790:520);
    const left=bounds?.x||0,top=bounds?.y||0;
    const t=(key,fallback)=>translate?translate(key):fallback;
-   let zoom=1,maxZoom=8,x=0,y=0,dragging=false,gesture=null,frame=0;
+   const scene=opts.scene,eu=!!scene?.eu,project=eu?europe:proj;
+   const minimum=eu?2:1,ceiling=scene?80:8;
+   let zoom=1,maxZoom=ceiling,x=0,y=0,dragging=false,gesture=null,frame=0;
+   let annotate=null;
+   function frameBox(box,padding){
+     const [w,s,e,n]=box,[x0,y0]=project(w,n,false),[x1,y1]=project(e,s,false);
+     const sw=svg.clientWidth||width,sh=svg.clientHeight||height;
+     const fit=scene?Math.min(sw/Math.max(.001,x1-x0),sh/Math.max(.001,y1-y0))/Math.min(sw/width,sh/height)
+       :Math.min(width/Math.max(.001,x1-x0),height/Math.max(.001,y1-y0));
+     zoom=Math.min(24000,Math.max(minimum,padding*fit));maxZoom=Math.max(ceiling,zoom);
+     x=(x0+x1-width/zoom)/2;y=(y0+y1-height/zoom)/2;
+   }
+   function home(){
+     zoom=1;maxZoom=ceiling;x=y=0;
+     if(eu)frameBox([-12,33.7,40,71.5],.87);
+     draw();
+   }
    const controls=div("geo-controls"),level=div("geo-zoom-level","100 %");
    controls.setAttribute("role","group");controls.setAttribute("aria-label",t("mapNav","Kartenausschnitt steuern"));
    function button(label,text,action){const b=document.createElement("button");b.type="button";b.className="geo-control";b.textContent=text;b.setAttribute("aria-label",label);b.addEventListener("click",action);controls.append(b);return b}
    function draw(){x=Math.max(0,Math.min(width-width/zoom,x));y=Math.max(0,Math.min(height-height/zoom,y));svg.setAttribute("viewBox",[left+x,top+y,width/zoom,height/zoom].join(" "));svg.classList.toggle("geo-detail-focus",zoom>8);scroller.classList.toggle("pf-zoomed",zoom>1);
-     svg.classList.toggle("pf-hide-pins",zoom>1.85);level.textContent=zoom>100?new Intl.NumberFormat(document.documentElement.lang||"de").format(Math.round(zoom))+"×":Math.round(zoom*100)+" %";plus.disabled=zoom>=maxZoom;minus.disabled=zoom<=1;}
+     svg.classList.toggle("pf-hide-pins",zoom>1.85);level.textContent=zoom>100?new Intl.NumberFormat(document.documentElement.lang||"de").format(Math.round(zoom))+"×":Math.round(zoom*100)+" %";plus.disabled=zoom>=maxZoom;minus.disabled=zoom<=minimum;
+     if(scene){scene.record({x,y,zoom,maxZoom});annotate?.()}
+   }
    function schedule(){if(!frame)frame=requestAnimationFrame(()=>{frame=0;draw()})}
-   function scale(factor){const next=Math.min(maxZoom,Math.max(1,zoom*factor));x+=width/zoom/2-width/next/2;y+=height/zoom/2-height/next/2;zoom=next;draw()}
+   function scale(factor){const next=Math.min(maxZoom,Math.max(minimum,zoom*factor));x+=width/zoom/2-width/next/2;y+=height/zoom/2-height/next/2;zoom=next;draw()}
    const plus=button(t("mapZoomIn","Karte vergrößern"),"+",()=>scale(1.5));
    const minus=button(t("mapZoomOut","Karte verkleinern"),"−",()=>scale(1/1.5));
-   button(t("mapReset","Kartenausschnitt zurücksetzen"),"↺",()=>{zoom=1;maxZoom=8;x=0;y=0;gesture=null;dragging=false;drag.setAttribute("aria-pressed","false");scroller.classList.remove("geo-drag-enabled");draw()});
+   button(t("mapReset","Kartenausschnitt zurücksetzen"),"↺",()=>{gesture=null;dragging=false;drag.setAttribute("aria-pressed","false");scroller.classList.remove("geo-drag-enabled");home()});
    const drag=button(t("mapPanEnable","Karte verschieben aktivieren"),t("mapPan","Verschieben"),()=>{dragging=!dragging;drag.setAttribute("aria-pressed",String(dragging));scroller.classList.toggle("geo-drag-enabled",dragging)});drag.setAttribute("aria-pressed","false");
    let fitCountry;
    if(focusBox){
      const fitLabel=t("mapCountryFit","Größte Landesfläche zeigen");
      fitCountry=()=>{
-       const [west,south,east,north]=focusBox;
-       const [x0,y0]=proj(west,north,false),[x1,y1]=proj(east,south,false);
-       zoom=Math.min(24000,Math.max(1,.72*Math.min(width/Math.max(.001,x1-x0),height/Math.max(.001,y1-y0))));
-       maxZoom=Math.max(8,zoom);
-       x=(x0+x1-width/zoom)/2;
-       y=(y0+y1-height/zoom)/2;
+       frameBox(focusBox,eu ? .64 : .72);
        draw();
        onFit?.();
      };
@@ -108,11 +122,48 @@
      });
      full.classList.add("atlas-max");full.title=window.DeskUI?.t("full")||"Vollbild";
      full.append(div("atlas-max-symbol"));
+     if(scene){
+       const overlay=div("ea-labels");scroller.append(overlay);
+       const labels=button(EuroAtlas.tr("labels"),"Aa",()=>{
+         overlay.hidden=!overlay.hidden;labels.setAttribute("aria-pressed",String(!overlay.hidden));annotate();
+       });
+       labels.classList.add("ea-toggle-labels");labels.setAttribute("aria-pressed","true");labels.title=labels.getAttribute("aria-label");
+       const note=button(EuroAtlas.tr("key"),"i",()=>scene.legend());note.classList.add("ea-open-key");
+       for(const item of controls.children)if(item.getAttribute("aria-label"))item.title=item.getAttribute("aria-label");
+       const anchors=eu?EuroAtlas.places:{US:[-101,38],CA:[-108,61],DE:[11,50],GB:[-4,56],AU:[133,-25]};
+       const entries=Object.entries(anchors).sort(([a],[b])=>Number(b===opts.selected)-Number(a===opts.selected));
+       const markers=entries.map(([code,pos])=>{
+         const value=opts.coverage.counts.get(code)||0,[px,py]=project(...pos);
+         const marker=document.createElement("button");marker.type="button";marker.className="ea-pin"+(eu?" ea-eupin":" pf-pin");
+         marker.dataset.code=code;marker.setAttribute("aria-label",opts.nameCountry(code)+" · "+value+" · "+opts.coverage.label);
+         marker.title=marker.getAttribute("aria-label");marker.classList.toggle("ea-current",code===opts.selected);
+         const key=document.createElement("b");key.textContent=code;
+         marker.append(key,document.createTextNode(String(value)));
+         marker.addEventListener("click",()=>opts.onSelect(code));overlay.append(marker);
+         return {code,px,py,marker,w:31+String(value).length*7};
+       });
+       annotate=()=>{
+         if(!host.isConnected||overlay.hidden)return;
+         const matrix=svg.getScreenCTM();if(!matrix)return;
+         const rect=scroller.getBoundingClientRect();
+         const points=markers.map(m=>({...m,x:m.px*matrix.a+matrix.e-rect.left,y:m.py*matrix.d+matrix.f-rect.top}));
+         const display=EuroAtlas.labels(points,rect.width,rect.height),ids=new Set(display.map(m=>m.code));
+         for(const m of markers)m.marker.hidden=!ids.has(m.code);
+         for(const {marker,x,y,dx,dy,w} of display){
+           marker.style.cssText="left:"+x+"px;top:"+y+"px;width:"+w+"px;--len:"+Math.hypot(dx,dy)+"px;--angle:"+Math.atan2(-dy,-dx)+"rad";
+         }
+       };
+       if(typeof ResizeObserver==="function"){
+         const observer=new ResizeObserver(()=>{if(!host.isConnected||!svg.isConnected){observer.disconnect();return}annotate()});
+         observer.observe(scroller);
+       }
+       scroller.addEventListener("dblclick",e=>{if(e.target===svg||e.target===scroller)scaleAt(1.7,e.clientX,e.clientY)});
+     }
    }
    function scaleAt(factor,cx,cy,origin){
      const matrix=svg.getScreenCTM();if(!matrix)return;
      const point=new DOMPoint(cx,cy).matrixTransform(matrix.inverse());
-     const next=Math.min(maxZoom,Math.max(1,zoom*factor)),target=origin||point;
+     const next=Math.min(maxZoom,Math.max(minimum,zoom*factor)),target=origin||point;
      x=target.x-left-(point.x-left-x)*zoom/next;
      y=target.y-top-(point.y-top-y)*zoom/next;
      zoom=next;draw();
@@ -151,7 +202,7 @@
    scroller.addEventListener("lostpointercapture",event=>{if(event.target===scroller)end(event)});
    scroller.addEventListener("pointerup",end);scroller.addEventListener("pointercancel",end);
    scroller.addEventListener("click",event=>{if(suppressClick){event.stopPropagation();event.preventDefault();suppressClick=false}},true);
-   draw();
+   if(scene?.camera){({x,y,zoom,maxZoom}=scene.camera);draw()}else home();
  }
  async function mount(host,opts){
    const de=opts.mode==="germany",election=de&&opts.dataKind==="election";host.classList.add("geo-card");host.replaceChildren();
@@ -199,10 +250,10 @@
      const geo=de?await collection("data/geo/germany-states.geojson"):(opts.worldGeometry||await worldData());if(!host.isConnected||latestMount.get(host)!==request)return;
      const svg=el("svg",{viewBox:de?"0 0 750 790":"0 0 1000 520",role:"group","aria-label":de?"Interaktive Karte der Bundesländer":"Interaktive politische Weltkarte",preserveAspectRatio:"xMidYMid meet",class:"geo-map"});
      svg.append(el("desc",{},"Die fokussierbaren Flächen lassen sich mit Enter auswählen. Alternativ steht die Textauswahl bereit."));
-     grid(svg,de);
+     const project=opts.scene?.eu?europe:proj;grid(svg,de,project);
      let count=0,focusBox=null,selectedLabel="";
      const details=document.createDocumentFragment();
-     for(const feature of geo.features){const props=feature.properties||{},code=de?props.iso_3166_2:props.iso_a2,name=(!de && opts.nameCountry && opts.codes.includes(code) && opts.nameCountry(code))||props.name||code||"Gebiet";const d=path(feature.geometry,de,proj,props.detail_scale?5:1);if(!d)continue;
+     for(const feature of geo.features){const props=feature.properties||{},code=de?props.iso_3166_2:props.iso_a2,name=(!de && opts.nameCountry && opts.codes.includes(code) && opts.nameCountry(code))||props.name||code||"Gebiet";const d=path(feature.geometry,de,project,props.detail_scale?5:opts.scene?3:1);if(!d)continue;
        const valid=de?Boolean(code):opts.codes.includes(code);
        const selected=opts.selected===(de?name:code);
        if(selected && opts.allowCountryFit){focusBox=window.PoliticsOSM.bounds(feature);selectedLabel=name;}
@@ -212,7 +263,8 @@
        const mapLabel=election?name+" · "+(opts.values?.[code]?.label||"keine Ergebnisdaten"):de?name+" · "+n+" Titel nennen diesen Ortsnamen (kein Ereignisort)":coverage?name+" · "+observed+" · "+coverage.label:name;
        const p=el("path",{d,class:"geo-region"+intensity+(selected?" selected":"")+(valid?" interactive":""),"data-id":code||"", "aria-label":mapLabel,"fill-rule":"evenodd"});p.append(el("title",{},mapLabel));
        if(coverage){
-         const band=!observed?"none":observed/peak>=.5?"high":observed/peak>=.15?"mid":"low";
+         if(opts.scene?.eu&&!EuroAtlas.isMember(code))p.classList.add("ea-outside");
+         const band=opts.scene?(observed>=50?"high":observed>=10?"mid":observed>0?"low":"none"):!observed?"none":observed/peak>=.5?"high":observed/peak>=.15?"mid":"low";
          p.dataset.coverageBand=band;p.dataset.coverageCount=String(observed);
        }
        if(election){p.classList.add("election-region");const color=opts.values?.[code]?.color;if(/^#[a-fA-F0-9]{6}$/.test(color||""))p.style.fill=color;}
@@ -228,7 +280,7 @@
      // Keep the header on the selected country. The map probe follows hover or
      // keyboard focus independently and returns to the selection on exit.
      svg.append(details);
-     if(coverage&&opts.allowCountryFit){
+     if(coverage&&opts.allowCountryFit&&!opts.scene){
        // Coverage labels count the current layer. Geographic anchors are not event locations.
        const pins=el("g",{class:"pf-pins"});
        for(const [code,lon,lat,dx,dy] of [["US",-101,38,-55,40],["CA",-106,58,-67,-38],
@@ -245,8 +297,14 @@
        svg.append(pins);
      }
      scroller.append(svg);
-     navigation(svg,scroller,header,de,null,opts.t,focusBox,()=>{status.textContent=selectedLabel});
+     navigation(svg,scroller,header,de,null,opts.t,focusBox,()=>{status.textContent=selectedLabel},opts);
      if(opts.autoFit&&focusBox)host.querySelector(".pf-fit")?.click();
+     if(opts.scene){
+       const scale=host.querySelector(".coverage-map-scale");scale.replaceChildren();
+       for(const [name,label] of [["none","0"],["low","1–9"],["mid","10–49"],["high","50+"]]){
+         const item=div("legend-item");item.append(div("legend-swatch "+name),div("",label));scale.append(item)
+       }
+     }
      status.textContent=selectedLabel||String(count)+" "+(de?"Bundesländer":window.DeskUI?.t("areaCount")||"Länder und Gebiete");
      if(geo.detailMissing)offerRetry("atlasDetailMissing","Die Übersicht ist verfügbar. Die Detailflächen für kleine Staaten und Inseln fehlen.");
    }catch(err){

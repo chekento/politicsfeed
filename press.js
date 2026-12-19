@@ -16,7 +16,7 @@
   function subjects(a){
     const old=memo.get(a);if(old&&old.title===a.title)return old.ids;
     const tokens=(a.title||"").normalize("NFKC").toLowerCase().replace(/\u00ad/g,"").match(/[\p{L}\p{N}]+/gu)||[];
-    const ids=Object.keys(sets).filter(k=>tokens.some(t=>sets[k].has(t)));memo.set(a,{title:a.title,ids});return ids;
+    const ids=Object.keys(sets).filter(k=>tokens.some(t=>sets[k].has(t)||root.EuroAtlas?.matches(k,t)));memo.set(a,{title:a.title,ids});return ids;
   }
   function compare(items,markets,topic,kind,custom){
     const groups=new Map(markets.map(code=>[code,{code,rows:[],total:0}]));
@@ -133,7 +133,7 @@
     form.append(field,go);body.append(form,info(t("friendly")),msg,list);paint();if(value)add(value);
     d.showModal();if(!value)field.focus();
   }
-  function compareDialog(preset="all",value="",market=null){
+  function compareDialog(preset="all",value="",market=null,eu=false){
     const {d,body}=PoliticsUX.dialog(t("compare"),"ed-compare");
     const form=E("form","pf-find"),search=E("input","field"),go=E("button","btn",L("searchAction"));
     search.type="search";search.maxLength=120;search.value=value;search.placeholder=t("custom");search.setAttribute("aria-label",t("custom"));
@@ -146,21 +146,28 @@
     for(const [hours,label] of [[0,t("full")],[24,L("last24h")],[168,L("last7d")]])range.add(new Option(label,hours));
     const graph=E("div","ed-graph"),output=E("div","ed-output"),title=E("strong","ed-label");
     const all=pool();let query=value,active=market;
+    let europe=eu||(EuroAtlas.isMember(market)&&market!=="DE");
+    const area=EuroAtlas.scopeSwitch(europe,next=>{europe=next;active=null;draw()});
+    const group=E("div","ea-rank");group.append(graph);
+    function markets(){return europe?EuroAtlas.members:releaseDesk.focus}
     function draw(){
       const hours=Number(range.value),stamp=Date.parse(news.checked_at);
       const items=hours?all.filter(a=>{const delta=stamp-Date.parse(a.published_at);return delta>=0&&delta<=hours*36e5}):all;
-      const result=compare(items,releaseDesk.focus,category.value,type.value,query?PoliticsNewsFilters.compileSearch(query):null);
+      const result=compare(items,markets(),category.value,type.value,query?PoliticsNewsFilters.compileSearch(query):null);
+      group.classList.toggle("ea-eu",europe);
+      if(europe)result.sort((a,b)=>b.rows.length-a.rows.length||countryName(a.code).localeCompare(countryName(b.code),uiLocale()));
       if(!active)active=result.find(g=>g.rows.length)?.code||"DE";
       title.textContent=(query||t(category.value))+" · "+result.reduce((sum,g)=>sum+g.rows.length,0)+" "+t("count");
       graph.replaceChildren();
       for(const g of result){
-        const b=B("",()=>{active=g.code;draw();graph.querySelector('[aria-pressed=true]')?.focus({preventScroll:true})},"ed-country-bar");
+        const b=B("",()=>{active=g.code;const scroll=group.scrollTop;draw();group.scrollTop=scroll;graph.querySelector('[aria-pressed=true]')?.focus({preventScroll:true});if(europe)output.scrollIntoView({block:"nearest"})},"ed-country-bar");
         b.dataset.market=g.code;b.setAttribute("aria-pressed",String(g.code===active));
         const meter=E("meter");meter.min=0;meter.max=100;meter.value=g.share||0;meter.setAttribute("aria-hidden","true");
         const percent=g.share===null?"—":g.share+" %";
         b.append(E("span","",flag(g.code)+" "+countryName(g.code)),E("strong","",g.rows.length+" / "+g.total),E("small","",percent),meter);graph.append(b);
       }
       const g=result.find(x=>x.code===active)||result[0];
+      if(europe&&!group.scrollTop){const sel=graph.querySelector("[aria-pressed=true]");if(sel)group.scrollTop=sel.offsetTop-4}
       output.replaceChildren(E("h3","",countryName(g.code)+" · "+g.feeds+" "+window.DeskUI.t("feeds")));
       if(!g.rows.length)output.append(info(t("empty")));
       let index=0;
@@ -178,7 +185,7 @@
     type.onchange=range.onchange=()=>{active=null;draw()};
     search.oninput=()=>{if(!search.value&&query){query="";draw()}};
     form.onsubmit=e=>{e.preventDefault();query=search.value.trim();if(query)category.value="all";active=null;draw()};
-    filters.append(category,type,range);body.append(form,filters,title,graph,info(t("edition")),output);
+    filters.append(category,type,range);body.append(area,form,filters,title,group,info(t("edition")),output);
     draw();d.showModal();
   }
   function leads(){
@@ -315,20 +322,7 @@
       if(state.politicalOnly||state.newsHeadlinesOnly)open.classList.add("ed-in-use");
 
     }
-    if(state.view==="world"){
-      const atlas=view.querySelector(".atlas-workspace");
-      const scope=atlas.querySelector(".atlas-focus"),country=scope.querySelector("select");
-      const line=E("div","ed-mapline");line.append(country,shortcut(t("compare"),"elections",()=>compareDialog(),"ed-short ed-open-compare"));
-      scope.before(line);
-      for(const b of scope.querySelectorAll("[data-atlas-focus]")){
-        const c=b.dataset.atlasFocus;b.title=b.textContent;b.setAttribute("aria-label",b.title);
-        b.replaceChildren(c==="ALL"?icon("world"):E("span","",flag(c)),E("b","",c==="ALL"?L("mapWorldFocus"):c));
-      }
-      scope.classList.add("ed-countries");
-      const rest=E("div","ed-map-actions");
-      for(const x of Array.from(scope.children))if(!x.dataset.atlasFocus)rest.append(x);
-      atlas.append(rest);
-    }
+    EuroAtlas.enhance();
   }
   root.Press=Object.freeze({enhance,compareDialog,tools,saved,themeTools,t,articleRow,subjects});
 })(globalThis);
