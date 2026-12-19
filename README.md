@@ -2,21 +2,25 @@
 
 Mit PoliticsFeed kannst du politische Nachrichten bis zum ursprünglichen Herausgeber verfolgen, Wahlergebnisse vergleichen und nachsehen, welche Institution für ein Land zuständig ist. Die App läuft auf Android und im Browser.
 
-**[PoliticsFeed-0.1.52-lab.apk](https://github.com/chekento/politicsfeed/releases/download/v0.1.52-lab/PoliticsFeed-0.1.52-lab.apk)** · [Lab 0.1.52 mit Prüfsumme](https://github.com/chekento/politicsfeed/releases/tag/v0.1.52-lab) · [Quellstand](https://github.com/chekento/politicsfeed/tree/v0.1.52-lab) · [Anleitung](https://github.com/chekento/politicsfeed/blob/v0.1.52-lab/docs/NEWSROOM-RELEASE-DESK.md)
+**[PoliticsFeed-0.1.53-lab.apk](https://github.com/chekento/politicsfeed/releases/download/v0.1.53-lab/PoliticsFeed-0.1.53-lab.apk)** · [Lab 0.1.53 mit Prüfsumme](https://github.com/chekento/politicsfeed/releases/tag/v0.1.53-lab) · [Quellstand](https://github.com/chekento/politicsfeed/tree/v0.1.53-lab) · [Anleitung](https://github.com/chekento/politicsfeed/blob/v0.1.53-lab/docs/NEWSROOM-RELEASE-DESK.md)
 
 **Privater Android-Test vom 19. Dezember 2026.** Melde dich mit einem GitHub-Konto an, das auf dieses Repository zugreifen kann. Öffne die heruntergeladene APK unter Android, um eine vorhandene Lab-Installation mit gleicher Signatur direkt zu aktualisieren. Im Menü oben rechts findest du die Versionsnummer und die manuelle Updateprüfung.
 
-Auf der **Startseite** kannst du durch die Titel wischen und ein Quellenland wählen. Im **Newsroom** findest du die erweiterten Optionen unter **Ansicht**. Über **Meine Suchen** merkst du dir bis zu acht Suchanfragen für die Sitzung.
+Mit **EU 27** öffnest du die Europakarte. Tippe auf ein Land oder seine Zahl, um Meldungen und Quellen zu sehen. Für kleinere Länder gibt es **Land suchen**. Mit dem Stern merkst du dir Länder. Du kannst im Vollbild mit zwei Fingern zoomen und zwischen Nachrichten, Wahlen, Parteien und Regierungen wechseln.
 
-Im **Ländervergleich** kannst du acht Themen oder eigene Suchbegriffe für Deutschland, die USA, Großbritannien, Australien und Kanada prüfen. Tippe auf eine Zeile, um die Titel zu öffnen. Die Anteile beziehen sich auf die gespeicherten Meldungen nach Quellenland.
+Im **Newsroom** führt dich die Flagge einer Meldung zum Land der Quelle. Der Ereignisort kann davon abweichen. Über **Ansicht → Kompakte Liste** siehst du mehr Schlagzeilen auf einmal. Lesezeichen und das Menü **⋯** bleiben direkt erreichbar.
+
+Im **Ländervergleich** wählst du die EU oder die fünf Schwerpunktländer Deutschland, USA, Großbritannien, Australien und Kanada. Vergleiche acht Themen oder eigene Suchbegriffe und öffne die Titel in der jeweiligen Länderzeile. Beachte dabei die Zahl der insgesamt verfügbaren Titel pro Land.
 
 <p>
-  <img src="docs/repository/lab52-home.jpg" alt="Startseite mit blätterbaren Schlagzeilen" width="226">
-  <img src="docs/repository/lab52-desk.jpg" alt="Newsroom mit Länderwahl und Artikelaktionen" width="226">
-  <img src="docs/repository/lab52-compare.jpg" alt="Wirtschaft und Haushalt in den fünf Quellenländern" width="226">
+  <a href="docs/repository/lab53-eu.jpg"><img src="docs/repository/lab53-eu.jpg" alt="Interaktive Europakarte nach Quellenland" width="226"></a>
+  <a href="docs/repository/lab53-desk.jpg"><img src="docs/repository/lab53-desk.jpg" alt="Meldungskarten mit Lesezeichen und Sprung zur Karte" width="226"></a>
+  <a href="docs/repository/lab53-eucompare.jpg"><img src="docs/repository/lab53-eucompare.jpg" alt="EU-Vergleich für Parlament und Recht" width="226"></a>
 </p>
 
-Lab 0.1.52 im mobilen Chromium-Test. Die APK enthält 1.500 Titel vom 18. Dezember aus 277 Feeds. 291 Feeds sind aktiviert, davon 52 neu. Über **Feeds abrufen** aktualisierst du die Meldungen. Das Update von 0.1.51 wurde [im Android-15-Emulator geprüft](https://github.com/chekento/politicsfeed/actions/runs/50355375960). Die [Alpha 0.1.25](https://github.com/chekento/politicsfeed/releases/tag/v0.1.25-alpha) bleibt ein eigener Installationskanal. [Früherer Entwicklungszweig](https://github.com/chekento/politicsfeed/tree/development/election-archives-source-20261123)
+Lab 0.1.53 im mobilen Chromium-Test. Die APK enthält 1.500 Titel vom 19. Dezember aus 336 Feeds. 59 Feeds aus 26 EU-Staaten sind hinzugekommen. Aus allen 27 Mitgliedstaaten liegen zusammen 1.116 Titel vor. Weltweit gelangen 341 von 350 Abrufen. Über **Feeds abrufen** aktualisierst du die Meldungen.
+
+Das Update von 0.1.52 wurde [im Android-15-Emulator geprüft](https://github.com/chekento/politicsfeed/actions/runs/50501251299). Die [Alpha 0.1.25](https://github.com/chekento/politicsfeed/releases/tag/v0.1.25-alpha) bleibt ein eigener Installationskanal. [Früherer Entwicklungszweig](https://github.com/chekento/politicsfeed/tree/development/election-archives-source-20261123)
 
 ## Weitere Ansichten vom 25. November 2026
 
