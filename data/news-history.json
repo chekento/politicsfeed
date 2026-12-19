@@ -13106,14 +13106,53 @@
       "observed_new_titles": 539,
       "official_titles": 215,
       "without_publication_date": 6
+    },
+    "2026-12-19": {
+      "article_ids": [
+        "1736a2bc5c277cd8b79961ac",
+        "70c93d642291188589075f7b",
+        "45f326170d1a240d68ca8704",
+        "b0314caf7b2c1be11ae17608",
+        "4fbfc089287a93083bb9cf73",
+        "7659adc9c30bd6e1b53ab910",
+        "4c4183fa98600f7d2333981a",
+        "39b45b9d32a94ea6a6c12a80",
+        "fdd99abecc624e708d007b17",
+        "5862ad0ffb4ae01e9ba1c906",
+        "39e4601c958c35675d4c66f5",
+        "db68d02af331106af604ce37",
+        "d892e80f638e08769726c246",
+        "fe2f44f43969c77e26c4ee27"
+      ],
+      "collector_runs": 1,
+      "media_titles": 13,
+      "new_titles_by_country": {
+        "BR": 1,
+        "DE": 11,
+        "FR": 1,
+        "GLOBAL": 1
+      },
+      "new_titles_by_source": {
+        "br-agencia-politica": 1,
+        "fr-service-public": 1,
+        "ts-inland": 1,
+        "ts-politics": 1,
+        "ts-state-nw": 7,
+        "ts-state-st": 2,
+        "ts-world": 1
+      },
+      "new_titles_by_topic": {},
+      "observed_new_titles": 14,
+      "official_titles": 1,
+      "without_publication_date": 0
     }
   },
   "dedup_window_days": 180,
   "first_observed_date": "2026-11-10",
-  "last_run_new_titles": 16,
+  "last_run_new_titles": 14,
   "last_run_stale_skipped": 100,
   "notice": "Counts distinct new RSS URL hashes FIRST OBSERVED BY THIS COLLECTOR on each UTC date, not real-world event dates, election results, topic popularity, readers or total news output. Reappearing links after dedup window may be re-counted. Older days have aggregates but no individual URL hashes. Incomplete global RSS coverage.",
-  "observed_unique_title_count_in_retained_period": 11443,
+  "observed_unique_title_count_in_retained_period": 11457,
   "schema": 1,
-  "updated_at": "2026-12-18T23:52:15.638667Z"
+  "updated_at": "2026-12-19T04:58:23.960472Z"
 }
