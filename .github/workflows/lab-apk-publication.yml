@@ -1,0 +1,70 @@
+name: Publish verified private Lab 0.1.53
+on:
+  push:
+    branches: ['builds/publish-lab-53-a08d8861ba']
+permissions:
+  contents: write
+jobs:
+  verify:
+    if: github.event.repository.private && github.repository == 'chekento/politicsfeed'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check signing certificate, APK alignment, variant, embedded content and checksums
+        run: |
+          set -eu
+          sdk="$ANDROID_HOME/build-tools/35.0.0"
+          if ! test -f "$sdk/apksigner"; then
+            "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --install "build-tools;35.0.0"
+          fi
+          apk=staging/PoliticsFeed-0.1.53-lab.apk
+          echo "4e1ca21d3f4c32dbb2944f2fa8a654df490661c3d1c0744b604a213c2192ca34  $apk" | sha256sum --check
+          "$sdk/zipalign" -c 4 "$apk"
+          "$sdk/apksigner" verify --verbose --print-certs "$apk" | tee /tmp/check.txt
+          grep -q '60e7f6ab6625f841fb353ea88b7597bf31ecc75aa913bc47444994d6298da3ef' /tmp/check.txt
+          "$sdk/aapt" dump badging "$apk" > /tmp/metadata
+          head -1 /tmp/metadata
+          if grep -Eq 'application-debuggable|REQUEST_INSTALL_PACKAGES|INSTALL_PACKAGES' /tmp/metadata; then exit 1; fi
+          grep -q 'Verified using v2 scheme .*: true' /tmp/check.txt
+          python3 scripts/release_manifest.py --apk "$apk" --variant lab --aapt "$sdk/aapt" --commit a08d8861ba4973c9b67f09a627dde055ad764b67 --output staging/manifest.json
+          cat staging/manifest.json
+          python3 scripts/package_android_assets.py --output /tmp/embedded
+          python3 - <<'PY'
+          from zipfile import ZipFile
+          from pathlib import Path
+          root=Path("/tmp/embedded")
+          with ZipFile("staging/PoliticsFeed-0.1.53-lab.apk") as apk:
+              expected={'assets/politicsfeed/'+p.relative_to(root).as_posix():p for p in root.rglob('*') if p.is_file()}
+              assert set(expected)=={k for k in apk.namelist() if k.startswith('assets/politicsfeed/')}
+              for name,path in expected.items():
+                  assert path.read_bytes()==apk.read(name),name
+              print("Verified",len(expected),"assets against source")
+          PY
+      - name: Publish the checked APK to the existing private repository
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test "$(gh api "repos/$GITHUB_REPOSITORY" --jq .private)" = true
+          tag=v0.1.53-lab
+          if gh release view "$tag" > /dev/null 2>&1; then echo "Release exists, refusing to replace it"; exit 1; fi
+          cd staging
+          sha256sum PoliticsFeed-0.1.53-lab.apk > SHA256SUMS.txt
+          cat > /tmp/notes.md <<'END'
+          **Privates Android-Testupdate für PoliticsFeed Lab · Version 0.1.53 · Code 53**
+
+          Laden Sie die APK unter Assets herunter und öffnen Sie sie in Android. Eine vorhandene Lab-Installation mit übereinstimmender Signatur kann direkt aktualisiert werden. Die frühere Alpha hat eine andere Paketkennung.
+
+          - Unter „EU 27“ finden Sie die interaktive Europakarte mit Länderzahlen, Zoom, Suche und Merkliste. Die Nachrichtenebene zeigt das Land der Quelle. Der Ereignisort kann abweichen.
+          - Im Newsroom wechseln Sie unter „Ansicht“ zwischen Meldungskarten und der kompakten Liste. Über die Flagge gelangen Sie zum Quellenland auf der Karte.
+          - Der Ländervergleich umfasst die EU und die bisherige Gruppe von fünf Schwerpunktländern. Sie können acht Themen oder eigene Suchbegriffe vergleichen.
+          - 59 zusätzliche Feeds aus 26 Mitgliedstaaten. 197 aktive Feeds aus der EU, 1.116 Titel aus allen 27 Mitgliedstaaten. Weltweit gelangen 341 von 350 Abrufen. 336 Feeds sind mit Titeln vertreten. Die Obergrenze von 1.500 Titeln und unterschiedliche Stichprobengrößen beeinflussen den Vergleich.
+          - Menü mit Versionsnummer, manueller GitHub-Prüfung und lokaler APK-Prüfung. Kein automatischer App-Download und keine automatische Installation.
+          
+          Diese Lab-Version ist ein Teststand. Die reguläre Android-Prüfung bleibt aktiv. Die mitgelieferten Meldungen haben den Stand 19.12.2026. Über „Feeds abrufen“ können Sie sie aktualisieren.
+          
+          SHA-256 der APK · 4e1ca21d3f4c32dbb2944f2fa8a654df490661c3d1c0744b604a213c2192ca34
+          END
+          gh release create "$tag" --repo "$GITHUB_REPOSITORY" --target "a08d8861ba4973c9b67f09a627dde055ad764b67" --prerelease --title "PoliticsFeed Lab 0.1.53 · EU-Karte und 59 zusätzliche Feeds" --notes-file /tmp/notes.md PoliticsFeed-0.1.53-lab.apk SHA256SUMS.txt manifest.json
