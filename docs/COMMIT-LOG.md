@@ -3,9 +3,32 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **802**
+Anzahl dokumentierter Commits: **804**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-12-19T15:56:27+01:00 · `02653e46b199`
+
+**Commit:** Link 0.1.53 Lab APK and EU atlas previews
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/02653e46b1999bb6fbc39d69697fd523b5c714f4)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `README.md` |
+| A | `docs/repository/lab53-desk.jpg` |
+| A | `docs/repository/lab53-eu.jpg` |
+| A | `docs/repository/lab53-eucompare.jpg` |
+
+## 2026-12-19T14:26:32Z · `39b66c73ed93`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/39b66c73ed937647d35c0c7be4da1a34f5f41868)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-12-19T15:26:14+01:00 · `55e24ef7f3d5`
 
