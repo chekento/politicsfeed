@@ -1,4 +1,13 @@
-# PoliticsFeed Lab 0.1.52
+# PoliticsFeed Lab 0.1.53
+
+## Die EU-Karte
+
+Tippen Sie auf **EU 27** im Newsroom oder auf der Startseite. In der Karte wechseln Sie zwischen **Welt** und **EU 27**. Die Ebene bestimmt, was gezählt wird. Wählen Sie Nachrichten, Wahlkalender, Parteien oder Regierungen. Bei einem Wechsel der Ebene bleibt der Ausschnitt erhalten. Eine leere Fläche kann auch eine Lücke im Datenbestand bedeuten.
+
+- Tippen Sie auf ein Land oder die Zahl daneben. Über **Land suchen** finden Sie auch Malta und Luxemburg. Ein Stern merkt das Land in der Liste. Ohne aktivierte Speicherung gilt die Auswahl nur für die Sitzung.
+- Ziehen Sie die Karte zum Verschieben, zoomen Sie mit zwei Fingern oder **+** und **−**. **↺** stellt die Übersicht wieder her. **Aa** blendet Beschriftungen ein oder aus. Bei Platzmangel sehen Sie weitere Zahlen nach dem Vergrößern. Die Taste ganz oben rechts öffnet das Vollbild.
+- Die Färbung steht für die Zahl der Einträge. Gold markiert die Auswahl. Die Länder in der Liste unter oder neben der Karte lassen sich einzeln öffnen. **Vergleichen** öffnet die Themenauswertung.
+- Im Newsroom springen Sie mit der Flagge oder über **⋯ → Quellenland auf der Karte** direkt zum Land des Anbieters. Unter **Ansicht → Kompakte Liste** reduzieren Sie den Platzbedarf. Über **Kartenansicht** stellen Sie die ausführliche Ansicht wieder her.
 
 ## Startseite und Ländervergleich
 
@@ -20,18 +29,45 @@ Der **Politiküberblick** stellt bis zu sechs politische Titel unterschiedlicher
 
 Mit dem Lesezeichen oben rechts merken Sie einen Beitrag. Die Merkliste umfasst bis zu 100 Titel und endet beim Neuladen der App. Über **⋯** öffnen Sie das Original, kopieren oder teilen den Link auf unterstützten Geräten, filtern nach Quelle oder vergleichen ähnliche Meldungen anderer Anbieter. Die Ähnlichkeitssuche vergleicht Wörter. Ein Treffer belegt keine inhaltliche Übereinstimmung.
 
-## Abruf am 18. Dezember 2026 um 18.48 Uhr MEZ
+## Abruf am 19. Dezember 2026 um 15.37 Uhr MEZ
 
 | Quellengebiet | Aktiviert | Hinzugefügt | Abruf erfolgreich | Mit gespeicherten Titeln | Titel |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Deutschland | 125 | 9 | 123 | 120 | 789 |
-| USA | 46 | 17 | 45 | 45 | 210 |
-| Großbritannien | 25 | 10 | 24 | 23 | 258 |
-| Australien | 18 | 5 | 18 | 17 | 31 |
-| Kanada | 25 | 11 | 24 | 23 | 87 |
-| Weltweit einschließlich weiterer Gebiete | 291 | 52 | 283 | 277 | 1.500 |
+| Belgien | 4 | 3 | 3 | 3 | 30 |
+| Bulgarien | 2 | 2 | 2 | 2 | 32 |
+| Dänemark | 2 | 2 | 2 | 2 | 9 |
+| Deutschland | 125 | 0 | 123 | 120 | 498 |
+| Estland | 2 | 2 | 2 | 2 | 2 |
+| Finnland | 3 | 2 | 3 | 3 | 5 |
+| Frankreich | 4 | 2 | 4 | 4 | 26 |
+| Griechenland | 2 | 1 | 1 | 1 | 3 |
+| Irland | 2 | 1 | 2 | 2 | 4 |
+| Italien | 3 | 3 | 3 | 3 | 33 |
+| Kroatien | 3 | 3 | 3 | 3 | 56 |
+| Lettland | 2 | 2 | 2 | 2 | 2 |
+| Litauen | 3 | 3 | 3 | 3 | 22 |
+| Luxemburg | 2 | 1 | 2 | 2 | 3 |
+| Malta | 3 | 3 | 3 | 3 | 33 |
+| Niederlande | 3 | 3 | 3 | 3 | 5 |
+| Österreich | 3 | 2 | 3 | 3 | 12 |
+| Polen | 4 | 4 | 4 | 4 | 68 |
+| Portugal | 2 | 2 | 2 | 2 | 56 |
+| Rumänien | 3 | 2 | 3 | 3 | 16 |
+| Schweden | 5 | 3 | 5 | 5 | 32 |
+| Slowakei | 2 | 2 | 2 | 2 | 23 |
+| Slowenien | 2 | 2 | 2 | 2 | 13 |
+| Spanien | 4 | 3 | 4 | 4 | 33 |
+| Tschechien | 3 | 2 | 3 | 3 | 26 |
+| Ungarn | 3 | 3 | 3 | 3 | 54 |
+| Zypern | 1 | 1 | 1 | 1 | 20 |
+| EU einschließlich Deutschland | 197 | 59 | 193 | 190 | 1116 |
+| USA | 46 | 0 | 46 | 46 | 153 |
+| Großbritannien | 25 | 0 | 23 | 23 | 95 |
+| Australien | 18 | 0 | 18 | 17 | 18 |
+| Kanada | 25 | 0 | 24 | 23 | 63 |
+| Weltweit einschließlich weiterer Gebiete | 350 | 59 | 341 | 336 | 1500 |
 
-Mehrere Feeds können von demselben Herausgeber stammen. Volltexte können Zugangsbeschränkungen unterliegen. Beim Abruf fielen acht Feeds aus. Alle 1.500 gespeicherten Titel stammen aus der neuen Abfrage. Damit ist die Obergrenze für diese Ausgabe erreicht.
+59 zusätzliche Feeds verteilen sich auf die 26 EU-Mitgliedstaaten neben Deutschland. Alle haben Titel für diese Ausgabe geliefert. Das Land der Quelle wird getrennt vom Ort eines Ereignisses betrachtet. Mehrere Feeds können von demselben Herausgeber stammen. Volltexte können Zugangsbeschränkungen unterliegen. Beim weltweiten Abruf fielen neun Feeds aus. Alle 1.500 gespeicherten Titel stammen aus der neuen Abfrage. Damit ist die Obergrenze für diese Ausgabe erreicht. Die unterschiedlich großen Stichproben sind bei Vergleichen zu beachten.
 
 ## Sprache und Aktualisierungen
 

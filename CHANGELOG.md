@@ -1,3 +1,10 @@
+# Lab 0.1.53 · 19.12.2026
+
+- Die neue EU-Karte zeigt Zahlen je Quellenland. Beschriftungen passen sich dem Zoom an. Über die Suche und den Stern erreichen Sie auch kleine Länder schnell wieder. Die Karte behält beim Wechsel der Ebene ihren Ausschnitt.
+- Im Newsroom haben Sie die Wahl zwischen Meldungskarten und einer kompakten Liste. Die Flagge führt zur Karte. Im Ländervergleich wechseln Sie zwischen den fünf Schwerpunktländern und den 27 EU-Staaten.
+- 59 zusätzliche Feeds aus 26 EU-Staaten. Beim Abruf lieferten alle 27 Mitgliedstaaten Überschriften. Weltweit gelangen 341 von 350 Abrufen. 336 Feeds sind mit Titeln vertreten. Die Themenfilter kennen weitere europäische Begriffe.
+- Android Lab mit manueller Versionsprüfung. [Anleitung und Datenstand](docs/NEWSROOM-RELEASE-DESK.md)
+
 # Lab 0.1.52 · 18.12.2026
 
 - Die Startseite zeigt zuerst eine blätterbare Titelauswahl und weitere Schlagzeilen. Quelle, Land und Zeit stehen direkt bei der Meldung. Im Menü können Sie das Farbschema wechseln.
