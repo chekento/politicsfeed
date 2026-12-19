@@ -202,8 +202,11 @@
     function step(by){index=(index+by+rows.length)%rows.length;paint()}
     function paint(){
       const a=rows[index];
-      visual.dataset.land=["DE","GB","US","CA","AU"].includes(a.country)?a.country:"GLOBAL";
+      visual.dataset.land=a.country;
+      visual.style.backgroundImage='url("'+civicImage(a.country)+'")';
+      PoliticsMaps.artwork(visual,a.country);
       tag.replaceChildren(E("span","ed-kicker",t("focus")),E("span","ed-art-label",t("cover")));
+      if(!["DE","GB","US","CH","JP","FR"].includes(a.country)&&ISO.includes(a.country))tag.lastChild.textContent=countryName(a.country);
       const link=A(a.title,a.url,"ed-title");
       const sourceLine=E("div","ed-origin");
       sourceLine.append(E("b","",flag(a.country)+" "+source(a)),E("time","",shortTime(a.published_at)));
@@ -293,6 +296,11 @@
     const byline=E("span","ed-byline"),region=ISO.includes(a.country)?countryName(a.country):a.country;
     const label=a.imported?L("feedOwnType"):a.type==="official"?DeskUI.t("official"):DeskUI.t("media");
     const area=source(a).toLowerCase().includes(region?.toLowerCase())?"":region;
+    if(ISO.includes(a.country)){
+      const place=B(flag(a.country),()=>EuroAtlas.jump(a.country),"ea-origin");
+      place.title=EuroAtlas.tr("source")+" · "+region;
+      place.setAttribute("aria-label",place.title);byline.append(place);
+    }
     byline.append(E("strong","",source(a)),E("small","",[area,label,shortTime(a.published_at)].filter(Boolean).join(" · ")));
     if(catalogSource(a)?.attribution_name)box.querySelector(".meta>span")?.classList.add("ed-credit");
     byline.title=byline.textContent;box.append(byline);

@@ -22,7 +22,7 @@ with ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Quiet,directory=str(r
                     print(str(error),error.stack,flush=True)
                 def screenshot(name):
                     if width==390 and os.environ.get("PF_SHOW_UI")=="true":
-                        data=base64.b64encode(page.screenshot(type="jpeg",quality=73)).decode()
+                        data=base64.b64encode(page.screenshot(type="jpeg",quality=69)).decode()
                         for n in range(0,len(data),3000): print("PFTEST_"+name+" "+data[n:n+3000],flush=True)
                 page.on("pageerror",log_error)
                 page.route("**/*",lambda route: route.continue_() if route.request.url.startswith(origin) else route.abort())
@@ -33,6 +33,13 @@ with ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Quiet,directory=str(r
                 first=page.locator(".news-main .articles .item").first
                 expect(first).to_be_visible(timeout=12000)
                 screenshot("desk")
+                page.locator(".ed-show").click()
+                page.locator('[data-density="list"]').click()
+                expect(page.locator("#view.ea-compact")).to_have_count(1)
+                screenshot("compact")
+                page.locator(".ed-show").click()
+                page.locator('[data-density="cards"]').click()
+                expect(first.locator(".ea-origin")).to_be_visible()
                 if width==1440 and os.environ.get("PF_SHOW_UI")=="true":
                     data=base64.b64encode(page.screenshot(type="jpeg",quality=70)).decode()
                     for n in range(0,len(data),3000): print("PFTEST_wide "+data[n:n+3000],flush=True)
@@ -165,6 +172,11 @@ with ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Quiet,directory=str(r
                 page.locator(".pf-country .ea-watch").click()
                 expect(page.locator(".pf-country .ea-watch")).to_have_attribute("aria-pressed","true")
                 screenshot("malta")
+                page.locator(".pf-country .btn.outline").first.click()
+                expect(page.locator(".atlas-country-select")).to_have_value("MT")
+                expect(scope).not_to_have_attribute("viewBox",euview)
+                page.locator(".ea-card .ea-eupin[data-code=MT]").click()
+                expect(page.locator(".pf-country")).to_be_visible()
                 page.keyboard.press("Escape")
                 page.locator(".ea-stars").click()
                 expect(page.locator(".ea-countries .ea-result")).to_have_count(1)
@@ -234,6 +246,9 @@ with ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Quiet,directory=str(r
                 page.locator(".pf-release-desk>button").click()
                 expect(page.locator(".pf-release-desk>[role=status]")).to_have_text(page.evaluate("deskText(19)"))
                 expect(page.locator(".pf-release-desk>[role=status] a")).to_have_count(0)
+                page.evaluate("changeView('news')")
+                first.locator(".ea-origin").click()
+                expect(page.locator(".ea-atlas")).to_be_visible()
                 assert not errors,errors
                 page.close()
             # Simulate the packaged origin, including the native metadata callback.

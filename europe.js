@@ -26,27 +26,21 @@
     for(const p of points){
       if(p.x<0||p.y<0||p.x>width||p.y>height)continue;
       const w=p.w,dx=w/2+8;
-      for(const [a,b] of [[0,0],[0,-30],[0,30],[-dx,0],[dx,0],[-dx,28],[dx,-28]]){
+      for(const [a,b] of [[0,0],[0,-30],[0,30],[-dx,0],[dx,0],[-dx,28],[dx,-28],[-dx*2,0],[0,59]]){
         const x=p.x+a,y=p.y+b;
-        if(x<w/2+5||y<18||x+w/2>width-5||y>height-36)continue;
-        if(x+w/2>width-57&&y<261)continue;
+        if(x<w/2+5||y<56||x+w/2>width-5||y>height-36)continue;
+        if(x+w/2>width-57&&y<317)continue;
         if(used.some(q=>Math.abs(x-q.x)<(q.w+w)/2+4&&Math.abs(y-q.y)<33))continue;
         used.push({...p,x,y,dx:a,dy:b});break;
       }
     }
     return used;
   }
-  function collect(rows,codes,match){
-    const bins=new Map(codes.map(c=>[c,[]])),seen=new Set();
-    for(const row of rows){
-      if(row.stale||!bins.has(row.country)||seen.has(row.id)||!match(row))continue;
-      seen.add(row.id);bins.get(row.country).push(row);
-    }
-    return bins;
-  }
-  const api={isMember,members,labels,collect,matches};
+  const api={isMember,members,labels,matches};
   if(typeof module!=="undefined"&&module.exports){module.exports=api;return}
   const copy={
+    dense:["Kompakte Liste","Compact list","Liste compacte","Lista compacta"],
+    cards:["Kartenansicht","Card view","Vue en fiches","Vista de tarjetas"],
     eu:["EU 27","EU 27","UE 27","UE 27"],world:["Welt","World","Monde","Mundo"],
     focus:["Fünf Fokusländer","Five focus countries","Cinq pays suivis","Cinco países principales"],
     source:["Quellenland auf der Karte","Source country on map","Pays de la source sur la carte","País de la fuente en el mapa"],
@@ -212,6 +206,19 @@
       const all=view.querySelectorAll(".country-list");
       for(const list of all){const p=list.closest(".panel");if(p){const wrapper=E("details","ea-secondary");wrapper.append(E("summary","",tr("all")));p.before(wrapper);wrapper.append(p)}}
     }
+    view.classList.toggle("ea-compact",state.view==="news"&&!!state.compactNews);
+    if(state.view==="news"&&!state.newsInternational){
+      const modes=E("div","ea-scope");
+      for(const dense of [false,true]){
+        const b=B(tr(dense?"dense":"cards"),()=>{
+          state.compactNews=dense;view.classList.toggle("ea-compact",dense);
+          for(const btn of modes.children)btn.setAttribute("aria-pressed",String(btn===b));
+          modes.closest("dialog").close();
+        },"ea-tab");
+        b.dataset.density=dense?"list":"cards";b.setAttribute("aria-pressed",String(dense===!!state.compactNews));modes.append(b)
+      }
+      view.querySelector(".ed-options .pf-sheet-body")?.prepend(modes);
+    }
     if(state.view==="dashboard"||state.view==="news"&&!state.newsInternational){
       const strip=view.querySelector(".ed-countries");if(!strip)return;
       strip.classList.add("ea-strip");
@@ -219,5 +226,5 @@
       b.append(E("span","",flag("EU")),E("b","",tr("eu")));b.title=tr("map");b.setAttribute("aria-label",tr("map"));strip.firstElementChild.after(b);
     }
   }
-  root.EuroAtlas=Object.freeze({...api,scene,tr,scopeSwitch,enhance,openEU,articleMap,countryActions,places:Object.freeze(places)});
+  root.EuroAtlas=Object.freeze({...api,scene,tr,scopeSwitch,enhance,openEU,jump,articleMap,countryActions,places:Object.freeze(places)});
 })(globalThis);

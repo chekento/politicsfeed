@@ -95,13 +95,22 @@
      osd.append(readout);scroller.append(osd);
      const update=shape=>{
        const name=shape?.getAttribute("aria-label")||"";
-       readout.textContent=name;osd.hidden=!name;
+       if(readout.textContent!==name)readout.textContent=name;
+       osd.hidden=!name;
      };
      update(svg.querySelector("path.selected"));
-     scroller.addEventListener("pointerover",e=>{
-       if(e.pointerType==="mouse"&&!gesture)update(e.target.matches("path.interactive")?e.target:svg.querySelector("path.selected"));
-     });
-     scroller.addEventListener("pointerleave",()=>update(svg.querySelector("path.selected")));
+     // Keep the selected readout at the window edge and below the floating header.
+     let hover=null;
+     const probe=e=>{
+       if(e.pointerType!=="mouse"||gesture)return;
+       const r=scroller.getBoundingClientRect();
+       const inside=e.clientX>r.left+12&&e.clientX<r.right-12&&e.clientY>r.top+44&&e.clientY<r.bottom-12;
+       const shape=inside&&e.target.matches("path.interactive")?e.target:null;
+       if(shape===hover)return;
+       hover=shape;update(shape||svg.querySelector("path.selected"));
+     };
+     scroller.addEventListener("pointermove",probe);
+     scroller.addEventListener("pointerleave",()=>{hover=null;update(svg.querySelector("path.selected"))});
      scroller.addEventListener("focusin",e=>{if(e.target.matches("path.interactive"))update(e.target)});
      host.addEventListener("atlasmetric",()=>update(svg.querySelector("path.selected")));
      const full=button(window.DeskUI?.t("full")||"Karte im Vollbild öffnen","",()=>{
@@ -150,7 +159,7 @@
          const display=EuroAtlas.labels(points,rect.width,rect.height),ids=new Set(display.map(m=>m.code));
          for(const m of markers)m.marker.hidden=!ids.has(m.code);
          for(const {marker,x,y,dx,dy,w} of display){
-           marker.style.cssText="left:"+x+"px;top:"+y+"px;width:"+w+"px;--len:"+Math.hypot(dx,dy)+"px;--angle:"+Math.atan2(-dy,-dx)+"rad";
+           marker.style.cssText="left:"+x+"px;top:"+y+"px;width:"+w+"px;--len:"+Math.hypot(dx,dy)+"px;--gap:"+Math.min(dx?w/2:Infinity,dy?13*Math.hypot(dx,dy)/Math.abs(dy):Infinity,Math.hypot(dx,dy))+"px;--angle:"+Math.atan2(-dy,-dx)+"rad";
          }
        };
        if(typeof ResizeObserver==="function"){
@@ -386,6 +395,33 @@
      selected:entries.find(node=>node.id===selected?.id),municipal:true},choose,t);
    if(entries.length<nodes.length)host.append(div("geo-note region-coverage-note",t("municipalityPartial",{count:nodes.length-entries.length})));
  }
- window.PoliticsMaps=Object.freeze({mount,mountDistricts,mountMunicipalities,worldData});
+ // The headline card illustrates publisher location, not the event. Reuse local geometry.
+ const outlines=new Map();
+ async function artwork(container,code){
+   container.replaceChildren();container.dataset.place=code;
+   if(!/^[A-Z]{2}$/.test(code)||["DE","US","GB","FR","CH","JP"].includes(code))return;
+   const data=await worldData().catch(()=>null);
+   if(!data||!container.isConnected||container.dataset.place!==code)return;
+   if(!outlines.has(code)){
+     const feature=data.features.find(f=>f.properties.iso_a2===code),box=window.PoliticsOSM.bounds(feature);
+     if(!box)return;
+     const [w,s,e,n]=box,mid=(w+e)/2,lat=(n+s)/2,squash=Math.max(.31,Math.cos(lat*Math.PI/180));
+     const k=Math.min(174/Math.max(.001,(e-w)*squash),90/Math.max(.001,n-s));
+     const project=(x,y)=>[(x-mid)*k*squash+214,(lat-y)*k+55];
+     const art=el("svg",{viewBox:"0 0 390 120",preserveAspectRatio:"xMidYMid slice",class:"ea-cover-map","aria-hidden":"true"});
+     // Only draw nearby neighbours. Bound complexity when zooming to small island states.
+     for(const f of data.features){
+       const g=f.geometry;if(!g||f===feature)continue;
+       const bounds=window.PoliticsOSM.bounds(f);if(!bounds)continue;
+       if(bounds[0]>mid+215/(k*squash)||bounds[2]<mid-215/(k*squash)||bounds[1]>lat+64/k||bounds[3]<lat-64/k)continue;
+       art.append(el("path",{d:path(g,false,project,2),"fill-rule":"evenodd"}));
+     }
+     art.append(el("path",{d:path(feature.geometry,false,project,2),class:"ea-highlight","fill-rule":"evenodd"}));
+     if(outlines.size>=16)outlines.delete(outlines.keys().next().value);
+     outlines.set(code,art);
+   }
+   container.append(outlines.get(code).cloneNode(true));
+ }
+ window.PoliticsMaps=Object.freeze({artwork,mount,mountDistricts,mountMunicipalities,worldData});
 })();
 
