@@ -8,6 +8,19 @@ from refresh import collect, allowed_link, parse_feed, publish_snapshot, records
 
 
 class FeedTests(unittest.TestCase):
+    def test_small_publisher_countries_under_load(self):
+        def row(code, i, day):
+            return dict(country=code,region=code,source_id=code,id=code+str(i),
+                        stale=False,published_at=f"2026-12-{day:02d}T12:00:00Z")
+        data=[row("DE",i,21) for i in range(1600)]+[row("EE",i,19) for i in range(20)]
+        data.extend(row("LV",i,10) for i in range(19))
+        chosen=snapshot_articles(data)
+        self.assertEqual(len(chosen),1500)
+        self.assertEqual(sum(r["country"]=="EE" for r in chosen),12)
+        self.assertEqual(sum(r["country"]=="LV" for r in chosen),1)
+        self.assertEqual(len(set(r["id"] for r in chosen)),1500)
+        self.assertEqual(chosen,sorted(chosen,key=lambda r:r["published_at"],reverse=True))
+
     def test_rss(self):
         xml = b'<rss><channel><item><title>Parliament decision</title><link>https://example.org/a</link><pubDate>Tue, 10 Nov 2026 19:00:00 GMT</pubDate><description>Not collected</description></item></channel></rss>'
         rows = list(parse_feed(xml))

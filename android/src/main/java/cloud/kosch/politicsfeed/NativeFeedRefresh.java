@@ -46,7 +46,7 @@ public final class NativeFeedRefresh {
             HttpURLConnection connection=(HttpURLConnection)new URL(target).openConnection();
             connection.setInstanceFollowRedirects(false);
             connection.setConnectTimeout(10000);connection.setReadTimeout(10000);
-            connection.setRequestProperty("User-Agent","PoliticsFeed/0.1.53-lab (+https://kosch.cloud)");
+            connection.setRequestProperty("User-Agent","PoliticsFeed/0.1.54-lab (+https://kosch.cloud)");
             connection.setRequestProperty("Accept","application/rss+xml, application/atom+xml, application/xml, text/xml");
             try {
                 int code=connection.getResponseCode();
@@ -147,6 +147,27 @@ public final class NativeFeedRefresh {
             String source = article.optString("source_id");
             if (!article.optBoolean("stale") && !source.isEmpty() && feeds.add(source))
                 reserved.add(article.optString("id"));
+        }
+        // Supplement thin country samples with recent dated titles. Preserve
+        // national and feed reservations, chronological output and the cap.
+        if (limit >= 1200) {
+            Map<String,Integer> byCountry=new HashMap<>();
+            Instant cutoff=null;
+            for (JSONObject article:articles) {
+                if (reserved.size()>=limit) break;
+                String code=article.optString("country");
+                if (article.optBoolean("stale") || !code.matches("[A-Z]{2}")) continue;
+                Instant date;
+                try { date=Instant.parse(article.optString("published_at","")); }
+                catch (DateTimeException ignored) { continue; }
+                if (cutoff==null) cutoff=date.minus(Duration.ofDays(7));
+                if (date.isBefore(cutoff)) continue;
+                int count=byCountry.getOrDefault(code,0);
+                if (count<12) {
+                    byCountry.put(code,count+1);
+                    reserved.add(article.optString("id"));
+                }
+            }
         }
         List<JSONObject> selected=new ArrayList<>(limit);
         int remaining=limit-reserved.size();

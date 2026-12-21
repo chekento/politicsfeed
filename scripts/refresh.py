@@ -259,6 +259,26 @@ def snapshot_articles(articles, limit=MAX_TOTAL):
         if source and not row["stale"] and source not in feeds:
             feeds.add(source)
             reserved.add(row["id"])
+    # Match the Android collector. Add up to twelve recent headlines per
+    # publisher country, without sacrificing the one-per-feed reservations.
+    if limit >= 1200:
+        coverage = {}
+        cutoff = None
+        for row in ordered:
+            if len(reserved) >= limit:
+                break
+            code = row["country"]
+            if row["stale"] or not COUNTRY_CODE.fullmatch(code):
+                continue
+            stamp = parse_timestamp(row.get("published_at"))
+            if not stamp:
+                continue
+            date = dt.datetime.fromisoformat(stamp.replace("Z", "+00:00"))
+            if cutoff is None:
+                cutoff = date - dt.timedelta(days=7)
+            if date >= cutoff and coverage.get(code, 0) < 12:
+                coverage[code] = coverage.get(code, 0) + 1
+                reserved.add(row["id"])
     remaining = limit - len(reserved)
     selected = []
     for article in ordered:
