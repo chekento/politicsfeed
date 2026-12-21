@@ -91,9 +91,9 @@
     }
     paint();return b;
   }
-  function openEU(){state.euMap=true;state.flyToCountry=null;state.atlasLayer="news";changeView("world")}
+  function openEU(){state.atlasQuery=Brief.defaults();state.euMap=true;state.flyToCountry=null;state.atlasLayer="news";changeView("world")}
   function jump(code){
-    state.euMap=isMember(code);state.atlasLayer="news";state.flyToCountry=code;
+    state.atlasQuery=Brief.defaults();state.euMap=isMember(code);state.atlasLayer="news";state.flyToCountry=code;
     state.country=code;state.region="DE";state.land="";state.locationCity="";state.locationMethod="none";persist();changeView("world");
   }
   function articleMap(code){
@@ -118,6 +118,7 @@
     let eu=!!state.euMap,counts=new Map(),mode="news",label="",camera=null,onlyStars=false;
     const selection=()=>eu&&!isMember(state.country)?"ALL":state.country;
     const open=code=>PoliticsUX.country(code,selectCountry,{key:mode,count:counts.get(code)||0,label,title:definitions.find(x=>x[0]===mode)[1]});
+    const filter=Brief.mapBar(()=>activate("news"),()=>eu);
     const geo=E("section","ea-surface"),side=E("section","ea-panel");
     atlas.classList.add("ea-atlas");wm.classList.add("ea-card");
     const bar=E("div","ea-bar"),scope=scopeSwitch(eu,active=>{
@@ -139,7 +140,7 @@
     const body=E("div","ea-countries"),query=E("input","field ea-query");query.type="search";query.placeholder=tr("search");query.setAttribute("aria-label",query.placeholder);
     query.addEventListener("input",paint);
     panelHead.append(heading,star);
-    const summary=E("div","ea-facts"),compare=B("",()=>Press.compareDialog("all","",null,eu),"ea-compare");
+    const summary=E("div","ea-facts"),compare=B("",()=>{const q=mode==="news"?state.atlasQuery:Brief.defaults();Press.compareDialog(q.topic,q.term,null,eu,q)},"ea-compare");
     compare.append(PoliticsDesign.icon("elections"),E("span","",tr("compare")));
     const line=E("div","ea-line");line.append(summary,compare);
     const infoButton=B("ⓘ",()=>legend(),"ea-help");infoButton.title=tr("key");infoButton.setAttribute("aria-label",tr("key"));
@@ -148,7 +149,7 @@
     side.append(line,panelHead,listTop,body,controls,more);
     // Keep the original country selector and destinations within reach for assistive technology.
     more.open=true;
-    geo.append(bar,layers,wm);atlas.append(geo,side);
+    geo.append(bar,layers,filter.box,wm);atlas.append(geo,side);
     atlas.addEventListener("watchchange",paint);
     function legend(){
       const {d,body}=PoliticsUX.dialog(tr("key"),"ea-key");
@@ -193,7 +194,7 @@
     }
     return {get eu(){return eu},get camera(){return camera},record:pos=>{camera=pos},open,legend,
       update(key,data,caption){
-        counts=data;mode=key;label=caption;wm.dataset.scope=eu?"eu":"world";wm.dataset.layer=key;
+        counts=data;mode=key;label=caption;filter.update(key);wm.dataset.scope=eu?"eu":"world";wm.dataset.layer=key;
         controls.hidden=eu;country.value=selection();paint();return selection();
       }};
   }
@@ -211,7 +212,7 @@
       const modes=E("div","ea-scope");
       for(const dense of [false,true]){
         const b=B(tr(dense?"dense":"cards"),()=>{
-          state.compactNews=dense;view.classList.toggle("ea-compact",dense);
+          state.compactNews=dense;persist();view.classList.toggle("ea-compact",dense);
           for(const btn of modes.children)btn.setAttribute("aria-pressed",String(btn===b));
           modes.closest("dialog").close();
         },"ea-tab");

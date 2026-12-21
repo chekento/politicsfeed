@@ -169,6 +169,7 @@
     const compare=B(Press.t("compare")+(topic?" · "+Press.t(topic):""),()=>Press.compareDialog(topic||"all","",(releaseDesk.focus.includes(a.country)||EuroAtlas.isMember(a.country))?a.country:null),"pf-tool ed-from-article");
     compare.prepend(window.PoliticsDesign.icon("elections"));
     body.append(E("small","",a.source_name),E("strong","",a.title),...actions,compare);
+    if(!a.imported)body.insertBefore(Brief.follow(a),compare);
     if(ISO.includes(a.country))body.append(EuroAtlas.articleMap(a.country));
     body.addEventListener("click",e=>{if(e.target.closest(".pf-tool"))d.close()},true);
     d.showModal();
@@ -176,14 +177,16 @@
   function country(code,select,layer){
     const {d,body}=dialog(flag(code)+" "+countryName(code),"pf-country");
     const enabled=new Set(newsSourcePool().filter(f=>!state.disabledSources.has(f.id)&&f.enabled&&(state.sourceType==="all"||state.sourceType===f.type)).map(f=>f.id));
-    const items=newsArticlePool().filter(a=>a.country===code&&enabled.has(a.source_id)&&!a.stale);
+    const onMap=layer?.key==="news";
+    const items=onMap?Brief.mapRows().filter(a=>a.country===code):newsArticlePool().filter(a=>a.country===code&&enabled.has(a.source_id)&&!a.stale);
     EuroAtlas.countryActions(d,body,code,layer);
     const count=new Set(items.map(a=>a.source_id)).size;
     body.append(info(items.length+" "+window.DeskUI.t("results")+" · "+count+" "+window.DeskUI.t("feeds")),
       B(tr("details"),()=>{d.close();select(code)},"btn outline"),
-      B(L("news"),()=>{d.close();newsFor(code)},"btn primary"),
+      B(onMap?Brief.t("results")+" · "+items.length:L("news"),()=>{d.close();if(onMap)Brief.sheet(items,countryName(code)+" · "+(Brief.titleOf(state.atlasQuery)||L("news")));else newsFor(code)},"btn primary"),
       B(L("sources"),()=>{d.close();state.sourceRegistryCountry=code;changeView("sources")},"btn outline"));
-    if(releaseDesk.focus.includes(code)||EuroAtlas.isMember(code))body.append(B(Press.t("compare"),()=>{d.close();Press.compareDialog("all","",code,Boolean(state.euMap&&EuroAtlas.isMember(code)))},"btn outline"));
+    if(onMap)body.append(B(Press.t("countryNews"),()=>{d.close();newsFor(code)},"btn outline"));
+    if(releaseDesk.focus.includes(code)||EuroAtlas.isMember(code))body.append(B(Press.t("compare"),()=>{d.close();const q=onMap?state.atlasQuery:Brief.defaults();Press.compareDialog(q.topic,q.term,code,Boolean(state.euMap&&EuroAtlas.isMember(code)),q)},"btn outline"));
     for(const a of items.slice(0,3)){
       const link=A("",a.url,"pf-hit");link.append(E("strong","",a.title),E("small","",a.source_name+" · "+time(a.published_at)));body.append(link);
     }
