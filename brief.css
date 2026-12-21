@@ -22,11 +22,21 @@
 #view .bf-card{scroll-snap-align:start;flex:0 0 146px;display:grid;grid-template-columns:1fr 50px;grid-template-rows:auto 27px;text-align:left;gap:7px;padding:11px 12px;background:linear-gradient(135deg,#36b5bc16,#7283f410),var(--tile)}
 #view .bf-card span{grid-column:1/3;min-height:30px;font-size:13px;align-self:start}
 #view .bf-card b{font-size:23px;letter-spacing:-.4px;font-variant-numeric:tabular-nums}
-#view .bf-bars{display:flex;gap:3px;align-items:flex-end;align-self:end;height:26px;padding-bottom:2px}
-#view .bf-bars i{border-radius:3px 3px 1px 1px;flex:1;background:linear-gradient(#6ff6de,#218b94)}
-#view .bf-bars i.empty{opacity:.32}
-#view .bf-card:nth-child(even) i{background:linear-gradient(#94daff,#5376d5)}
-#view .bf-card:nth-child(3n) i{background:linear-gradient(#ffc770,#cd8542)}
+#view svg.bf-bars{display:block;width:51px;height:26px;fill:var(--active);overflow:visible}
+#view .bf-card:nth-child(even) .bf-bars{fill:#649ae8}
+#view .bf-card:nth-child(3n) .bf-bars{fill:#df9a4a}
+#view .bf-help{font:italic 700 16px Georgia,serif;color:var(--active);border:1px solid var(--edge);border-radius:50%;min-width:30px;min-height:30px}
+#view .bf-place{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:7px}
+#view .bf-place .pf-hit{width:100%;min-width:0;word-break:normal;overflow-wrap:anywhere;line-height:1.24}
+#view .bf-mapbar .bf-choose span{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;font-size:13px;text-align:left}
+#view .bf-place-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
+#view .bf-place-top select{width:100%;min-width:0}
+#view .bf-region .bf-tabs{grid-template-columns:repeat(auto-fit,minmax(65px,1fr))}
+#view .bf-region .bf-tab{flex-direction:column;gap:5px}
+#view .bf-region .bf-tab b{font-size:21px}
+#view .bf-place-notes summary{cursor:pointer;font-size:14px;color:var(--hint);line-height:1.45}
+#view .bf-region-open{display:flex;align-items:center;gap:6px;min-height:44px;font-size:13px}
+#view .bf-region-open svg{height:17px;width:17px;color:var(--active)}
 #view .bf-mapbar{display:flex;align-items:center;gap:6px;min-width:0}
 #view .bf-choose{flex:1;justify-content:flex-start;min-width:0;gap:6px}
 #view .bf-choose span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:block}

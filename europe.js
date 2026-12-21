@@ -143,7 +143,7 @@
     const summary=E("div","ea-facts"),compare=B("",()=>{const q=mode==="news"?state.atlasQuery:Brief.defaults();Press.compareDialog(q.topic,q.term,null,eu,q)},"ea-compare");
     compare.append(PoliticsDesign.icon("elections"),E("span","",tr("compare")));
     const line=E("div","ea-line");line.append(summary,compare);
-    const infoButton=B("ⓘ",()=>legend(),"ea-help");infoButton.title=tr("key");infoButton.setAttribute("aria-label",tr("key"));
+    const infoButton=B("i",()=>legend(),"ea-help");infoButton.title=tr("key");infoButton.setAttribute("aria-label",tr("key"));
     const listTop=E("div","ea-finder");listTop.append(query,infoButton);
     const more=E("details","ea-other");more.append(E("summary","",tr("all")),country,actions);
     side.append(line,panelHead,listTop,body,controls,more);

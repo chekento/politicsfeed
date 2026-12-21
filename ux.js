@@ -141,7 +141,10 @@
       if(places.length)results.append(E("h3","",tr("towns")));
       for(const {node,path,zip} of places){
         const b=B("",()=>{d.close();window.PoliticsDE.openPlace(node)},"pf-hit");
-        b.append(E("strong","",node.name),E("small","",[zip,...path.slice(0,-1).map(n=>n.name)].filter(Boolean).join(" · ")));results.append(b);
+        b.append(E("strong","",node.name),E("small","",[zip,...path.slice(0,-1).map(n=>n.name)].filter(Boolean).join(" · ")));
+        const line=E("div","bf-place");line.append(b);
+        if(node.level!=="country")line.append(Brief.regionalButton(node));
+        results.append(line);
       }
       const hits=pool.filter(window.PoliticsNewsFilters.compileSearch(value));
       status.textContent=hits.length+" "+window.DeskUI.t("results");

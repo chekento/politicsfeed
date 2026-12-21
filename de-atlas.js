@@ -384,7 +384,7 @@
     if(state.view==="germany"){
       hero.after(finder());
       if(races.length)view.querySelector(".hyperlocal-picker")?.after(electionPanel());
-      const banner=view.querySelector(".region-banner");if(banner)banner.after(stats(selected));
+      const banner=view.querySelector(".region-banner");if(banner){banner.after(stats(selected));if(selected&&selected.level!=="country")banner.append(Brief.regionalButton(selected))}
       else {const map=view.querySelector(".district-map");map?.after(stats(null),directory())}
     }
     if(state.view==="news"&&!state.newsInternational){

@@ -38,6 +38,12 @@
   const api={select,activity,restore,defaults,topics};
   if(typeof module!=="undefined"&&module.exports){module.exports=api;return}
   const i18n={
+    area:["Region","Region","Région","Región"],
+    local:["Ortsbezug","Local mentions","Mentions locales","Menciones locales"],
+    district:["Kreis","District","District","Distrito"],
+    federal:["Bundesland","State","Land","Estado"],
+    political:["Nur Politik","Politics only","Politique uniquement","Solo política"],
+    placeNote:["Orts- und Kreisnamen sind Texttreffer in Überschriften. Die Landesauswahl zeigt weitere Meldungen aus regionalen Feeds. Der Ereignisort ist ungeprüft.","Local and district matches are names in headlines. State results are other headlines from regional feeds. Event locations are unverified.","Les noms locaux et de districts sont recherchés dans les titres. Le Land présente les autres titres régionaux. Les lieux ne sont pas vérifiés.","Los resultados locales y del distrito buscan nombres en titulares. El estado muestra otros titulares regionales. El lugar del suceso no está verificado."],
     mine:["Mein Feed","My feed","Mon fil","Mi portada"],
     now:["Themen der letzten 24 Stunden","Topics over 24 hours","Thèmes des dernières 24 h","Temas de las últimas 24 h"],
     lens:["Themenkarte","Topic map","Carte thématique","Mapa temático"],
@@ -57,7 +63,7 @@
     hint:["Wählen Sie Themen und Länder aus. Ohne Auswahl sehen Sie alle. Der Stern auf der Karte übernimmt dieselben Länder.","Select topics and countries. Leave either empty to include all. Countries sync with your map stars.","Choisissez des thèmes et des pays. Sans sélection, tout est inclus. Les pays sont liés aux favoris sur la carte.","Elija temas y países. Sin selección se incluyen todos. Los países se comparten con los favoritos del mapa."],
     following:["Über ⋯ bei einer Meldung können Sie der Quelle folgen.","Use ⋯ on a headline to follow the source.","Utilisez ⋯ sur un titre pour suivre la source.","Use ⋯ en un titular para seguir la fuente."],
     temporary:["Ihre Auswahl gilt für diese Sitzung.","These choices last for this session.","Sélection valable pour cette session.","La selección dura esta sesión."],
-    local:["Themen, Länder und Quellen werden lokal gespeichert.","Topics, countries and sources are saved locally.","Thèmes, pays et sources sont enregistrés localement.","Los temas, países y fuentes se guardan en este dispositivo."],
+    kept:["Themen, Länder und Quellen werden lokal gespeichert.","Topics, countries and sources are saved locally.","Thèmes, pays et sources sont enregistrés localement.","Los temas, países y fuentes se guardan en este dispositivo."],
     savedHint:["Mit dem Lesezeichen merken Sie Artikel bis zum Neuladen.","Use the bookmark to save articles until reload.","Les favoris sont conservés jusqu’au rechargement.","Guarde titulares hasta volver a cargar la aplicación."],
     noDate:["Ohne Zeitangabe","Undated","Sans date","Sin fecha"],
     filter:["In Titeln suchen","Search headlines","Rechercher les titres","Buscar titulares"],
@@ -144,7 +150,7 @@
       tags.clear();codes.clear();query.value="";query.oninput();for(const b of body.querySelectorAll(".bf-pill"))b.setAttribute("aria-pressed","false");calc();
     },"btn outline bf-reset");
     const foot=E("div","bf-foot");foot.append(preview,reset,action);
-    body.append(info(t("hint")),E("h3","",t("topics")),topicsPanel,E("h3","",t("byCountry")),query,countries,info(t(state.persist?"local":"temporary")),foot);
+    body.append(info(t("hint")),E("h3","",t("topics")),topicsPanel,E("h3","",t("byCountry")),query,countries,info(t(state.persist?"kept":"temporary")),foot);
     calc();d.showModal();
   }
   function follow(a){
@@ -240,7 +246,7 @@
     function update(key){
       box.hidden=key!=="news";
       if(box.hidden)return;
-      const title=titleOf(state.atlasQuery);b.querySelector("span").textContent=title||t("choose");
+      const title=titleOf(state.atlasQuery);b.querySelector("span").textContent=title?title.replace(rangeTitle(24),"24 h").replace(rangeTitle(6),"6 h").replace(rangeTitle(168),"168 h"):t("choose");
       b.title=title||t("choose");b.setAttribute("aria-label",t("choose")+" · "+b.title);
       clear.hidden=!title;box.classList.toggle("bf-active",!!title);
       const n=mapRows().filter(a=>isEU()?EuroAtlas.isMember(a.country):ISO.includes(a.country)).length;
@@ -253,11 +259,56 @@
     const {d,body}=PoliticsUX.dialog(title,"bf-detail"),out=E("div","bf-list");
     body.append(E("strong","bf-count",score(rows)),out);list(out,rows);d.showModal();
   }
+  function region(node){
+    const chain=PoliticsRegions.chain(regionRegistry.nodes,node.id);
+    const land=chain.find(n=>n.level==="state");
+    if(!land)return;
+    const district=chain.find(n=>n.level==="district"&&n!==node);
+    const {d,body}=PoliticsUX.dialog(PoliticsDE.place(node),"bf-region");
+    const notes=E("details","bf-place-notes"),top=E("div","bf-place-top");
+    notes.append(E("summary","",chain.filter(n=>n.level!=="country").map(n=>n.name).join(" › ")),info(t("placeNote")));
+    const cells=E("div","bf-tabs"),out=E("div","bf-list"),stat=E("small","bf-stat");
+    stat.setAttribute("role","status");
+    let political=false,chosen=null;
+    const toggle=B(t("political"),()=>{political=!political;chosen=null;paint()},"bf-pill bf-political");
+    const timebox=range(0);
+    const place=target=>{
+      const match=PoliticsDE.mentionMatcher(regionRegistry.nodes,target);
+      return a=>target&&a.country==="DE"&&(a.region===target.feed_region||match(a));
+    };
+    const exact=place(node),near=place(district);
+    const rows=pool().filter(a=>a.country==="DE");
+    function paint(){
+      const buckets={local:[],district:[],federal:[]};
+      for(const row of filter(rows,{hours:Number(timebox.value)})){
+        if(political&&!PoliticsNewsFilters.political(row))continue;
+        if(node.level!=="state"&&exact(row))buckets.local.push(row);
+        else if(district&&near(row))buckets.district.push(row);
+        else if(row.region===land.feed_region)buckets.federal.push(row);
+      }
+      toggle.setAttribute("aria-pressed",String(political));
+      const keys=node.level==="state"?["federal"]:district?["local","district","federal"]:["local","federal"];
+      chosen=chosen||keys.find(k=>buckets[k].length)||keys[0];
+      cells.replaceChildren();
+      for(const k of keys){
+        const b=B("",()=>{chosen=k;paint();cells.querySelector('[aria-pressed=true]').focus({preventScroll:true})},"bf-tab");
+        b.dataset.key=k;b.setAttribute("aria-pressed",String(chosen===k));
+        b.append(E("span","",t(k)),E("b","",fmt(buckets[k].length)));cells.append(b);
+      }
+      const label=chosen==="local"?node.name:chosen==="district"?district.name:land.name;
+      stat.textContent=label+" · "+score(buckets[chosen]);list(out,buckets[chosen]);
+    }
+    top.append(toggle,timebox);timebox.onchange=()=>{chosen=null;paint()};
+    body.append(notes,cells,top,stat,out);paint();d.showModal();
+  }
+  function regionalButton(node){
+    return control(t("area"),()=>region(node),"btn outline bf-region-open","world");
+  }
   function trail(){
     const chart=E("section","bf-trail"),cards=E("div","bf-reel");
     const rows=pool(),data=activity(rows,news.checked_at,Press.subjects);
     if(!data[0]?.total)return chart;
-    const label=E("div","bf-kicker"),help=B("ⓘ",()=>{
+    const label=E("div","bf-kicker"),help=B("i",()=>{
       const {d,body}=PoliticsUX.dialog(t("now"),"bf-about");
       body.append(info(t("caption")),info(Press.t("edition")),info(time(news.checked_at)));d.showModal();
     },"bf-help");
@@ -272,11 +323,18 @@
         body.append(E("strong","bf-count",score(items)+" · "+L("last24h")),map,out);list(out,items);d.showModal();
       },"bf-card");
       button.dataset.topic=id;
-      const bars=E("div","bf-bars");bars.setAttribute("aria-hidden","true");
-      for(const n of bins){const bar=E("i");bar.style.height=Math.max(2,Math.round(n/Math.max(...bins)*24))+"px";bar.classList.toggle("empty",!n);bars.append(bar)}
+      const bars=document.createElementNS("http://www.w3.org/2000/svg","svg");
+      bars.setAttribute("viewBox","0 0 56 26");bars.classList.add("bf-bars");bars.setAttribute("aria-hidden","true");
+      button.title=Press.t(id)+" · "+bins.join(" / ");
+      button.setAttribute("aria-label",Press.t(id)+" · "+total+" "+Press.t("count")+" · "+bins.join(", "));
+      bins.forEach((n,j)=>{
+        const bar=document.createElementNS(bars.namespaceURI,"rect"),height=Math.max(2,Math.round(n/Math.max(...bins)*25));
+        for(const [k,v] of Object.entries({x:j*9.5,y:26-height,width:6.5,height,rx:1.6,opacity:n?1:.22}))bar.setAttribute(k,v);
+        bars.append(bar);
+      });
       button.append(E("span","",Press.t(id)),E("b","",fmt(total)),bars);cards.append(button);
     }
     chart.append(label,cards);return chart;
   }
-  root.Brief=Object.freeze({...api,t,personal,launcher,mapBar,mapRows,trail,follow,sheet,titleOf});
+  root.Brief=Object.freeze({...api,t,regionalButton,personal,launcher,mapBar,mapRows,trail,follow,sheet,titleOf});
 })(globalThis);
