@@ -1,4 +1,18 @@
-# PoliticsFeed Lab 0.1.53
+# PoliticsFeed Lab 0.1.54
+
+## Mein Feed und Quellen
+
+Öffnen Sie auf der Startseite oder im Newsroom **Mein Feed → Anpassen**. Wählen Sie beliebig viele Themen und Länder. Innerhalb einer Gruppe genügt ein Treffer. Zwischen beiden Gruppen gilt eine UND-Verknüpfung. Ohne Auswahl bleibt die jeweilige Gruppe uneingeschränkt. Die Länderauswahl ist dieselbe wie die Sternliste der Karte. Die Vorschau zeigt sofort, wie viele Titel und Feeds passen.
+
+Über **⋯ → Quelle folgen** nehmen Sie einen Anbieter in **Meine Quellen** auf. Bis zu 60 Feeds aus dem Katalog sind möglich. Mit **×** beenden Sie die Auswahl. Diese Liste lässt sich unabhängig von den bevorzugten Themen und Ländern auswerten. Importe lassen sich separat verwalten. Die persönliche Ansicht berücksichtigt alle aktivierten Quellen und schließt alte Ersatzdaten aus.
+
+Die Auswahl und die kompakte Darstellung bleiben bei aktivierter lokaler Speicherung erhalten. Die Merkliste und eigene Suchbegriffe gelten weiterhin nur für die Sitzung. Der Zeitraum der thematischen Auswertung endet beim letzten Abruf. Die Balken zeigen sechs aufeinanderfolgende Vierstundenabschnitte. Fehlende Zeitstempel zählen nur bei der Option **Ganze Ausgabe**. Titel können zu mehreren Themen gehören.
+
+## Von der Schlagzeile zur Karte
+
+Tippen Sie auf eine Themenkarte der Startseite, um die zugehörigen Meldungen zu lesen. **Treffer auf der Karte** öffnet die Weltkarte mit derselben Themenauswahl und dem Zeitraum von 24 Stunden. Die Karte berücksichtigt nur Feeds mit einem zugeordneten Staat. Unter **Thema und Zeit** können Sie Rubrik, Suchbegriff, Zeitraum und Quellenart kombinieren. Die Vorschau und die Karte verwenden dieselben Kriterien. Über die Gesamtzahl öffnen Sie die Trefferliste für den aktuellen Bereich. Wählen Sie ein Land und anschließend **Treffer**, um die gefilterten Titel einzeln zu lesen. **Zum Länderfeed** öffnet den kompletten Newsroom dieses Landes.
+
+Die **Lupe** sucht deutsche Ortsnamen, Gemeindeschlüssel und Postleitzahlen der Verwaltungssitze. Neben dem Treffer führt **Region** zu getrennten Gruppen für Ort, Kreis und Land. Die App zeigt zunächst die kleinste Ebene mit Treffern. Der Schalter **Nur Politik** filtert die Titel mit dem Politikfokus. Ortsnamen sind wörtliche Treffer. Meldungen aus einem Landesfeed allein belegen keinen Bezug zu einer bestimmten Gemeinde.
 
 ## Die EU-Karte
 
@@ -29,45 +43,47 @@ Der **Politiküberblick** stellt bis zu sechs politische Titel unterschiedlicher
 
 Mit dem Lesezeichen oben rechts merken Sie einen Beitrag. Die Merkliste umfasst bis zu 100 Titel und endet beim Neuladen der App. Über **⋯** öffnen Sie das Original, kopieren oder teilen den Link auf unterstützten Geräten, filtern nach Quelle oder vergleichen ähnliche Meldungen anderer Anbieter. Die Ähnlichkeitssuche vergleicht Wörter. Ein Treffer belegt keine inhaltliche Übereinstimmung.
 
-## Abruf am 19. Dezember 2026 um 15.37 Uhr MEZ
+## Abruf am 21. Dezember 2026 um 22.48 Uhr MEZ
 
 | Quellengebiet | Aktiviert | Hinzugefügt | Abruf erfolgreich | Mit gespeicherten Titeln | Titel |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Belgien | 4 | 3 | 3 | 3 | 30 |
-| Bulgarien | 2 | 2 | 2 | 2 | 32 |
-| Dänemark | 2 | 2 | 2 | 2 | 9 |
-| Deutschland | 125 | 0 | 123 | 120 | 498 |
-| Estland | 2 | 2 | 2 | 2 | 2 |
-| Finnland | 3 | 2 | 3 | 3 | 5 |
-| Frankreich | 4 | 2 | 4 | 4 | 26 |
-| Griechenland | 2 | 1 | 1 | 1 | 3 |
-| Irland | 2 | 1 | 2 | 2 | 4 |
-| Italien | 3 | 3 | 3 | 3 | 33 |
-| Kroatien | 3 | 3 | 3 | 3 | 56 |
-| Lettland | 2 | 2 | 2 | 2 | 2 |
-| Litauen | 3 | 3 | 3 | 3 | 22 |
-| Luxemburg | 2 | 1 | 2 | 2 | 3 |
-| Malta | 3 | 3 | 3 | 3 | 33 |
-| Niederlande | 3 | 3 | 3 | 3 | 5 |
-| Österreich | 3 | 2 | 3 | 3 | 12 |
-| Polen | 4 | 4 | 4 | 4 | 68 |
-| Portugal | 2 | 2 | 2 | 2 | 56 |
-| Rumänien | 3 | 2 | 3 | 3 | 16 |
-| Schweden | 5 | 3 | 5 | 5 | 32 |
-| Slowakei | 2 | 2 | 2 | 2 | 23 |
-| Slowenien | 2 | 2 | 2 | 2 | 13 |
-| Spanien | 4 | 3 | 4 | 4 | 33 |
-| Tschechien | 3 | 2 | 3 | 3 | 26 |
-| Ungarn | 3 | 3 | 3 | 3 | 54 |
-| Zypern | 1 | 1 | 1 | 1 | 20 |
-| EU einschließlich Deutschland | 197 | 59 | 193 | 190 | 1116 |
-| USA | 46 | 0 | 46 | 46 | 153 |
-| Großbritannien | 25 | 0 | 23 | 23 | 95 |
-| Australien | 18 | 0 | 18 | 17 | 18 |
-| Kanada | 25 | 0 | 24 | 23 | 63 |
-| Weltweit einschließlich weiterer Gebiete | 350 | 59 | 341 | 336 | 1500 |
+| Belgien | 4 | 0 | 3 | 3 | 19 |
+| Bulgarien | 2 | 0 | 2 | 2 | 31 |
+| Dänemark | 3 | 1 | 3 | 3 | 12 |
+| Deutschland | 133 | 8 | 130 | 127 | 563 |
+| Estland | 3 | 1 | 3 | 3 | 13 |
+| Finnland | 3 | 0 | 3 | 3 | 12 |
+| Frankreich | 4 | 0 | 4 | 4 | 14 |
+| Griechenland | 3 | 1 | 2 | 2 | 18 |
+| Irland | 3 | 1 | 3 | 3 | 13 |
+| Italien | 3 | 0 | 3 | 3 | 28 |
+| Kroatien | 3 | 0 | 2 | 2 | 55 |
+| Lettland | 3 | 1 | 3 | 3 | 35 |
+| Litauen | 3 | 0 | 1 | 1 | 1 |
+| Luxemburg | 3 | 1 | 3 | 3 | 23 |
+| Malta | 3 | 0 | 1 | 1 | 16 |
+| Niederlande | 3 | 0 | 3 | 3 | 12 |
+| Österreich | 3 | 0 | 3 | 3 | 13 |
+| Polen | 4 | 0 | 4 | 4 | 35 |
+| Portugal | 2 | 0 | 2 | 2 | 48 |
+| Rumänien | 3 | 0 | 3 | 3 | 25 |
+| Schweden | 5 | 0 | 5 | 5 | 26 |
+| Slowakei | 2 | 0 | 2 | 2 | 21 |
+| Slowenien | 2 | 0 | 1 | 1 | 12 |
+| Spanien | 4 | 0 | 4 | 4 | 26 |
+| Tschechien | 3 | 0 | 3 | 3 | 24 |
+| Ungarn | 3 | 0 | 3 | 3 | 47 |
+| Zypern | 1 | 0 | 1 | 1 | 20 |
+| EU einschließlich Deutschland | 211 | 14 | 200 | 197 | 1162 |
+| USA | 49 | 3 | 49 | 49 | 115 |
+| Großbritannien | 25 | 0 | 24 | 23 | 61 |
+| Australien | 18 | 0 | 18 | 16 | 23 |
+| Kanada | 25 | 0 | 24 | 23 | 47 |
+| Weltweit einschließlich weiterer Gebiete | 367 | 17 | 351 | 344 | 1500 |
 
-59 zusätzliche Feeds verteilen sich auf die 26 EU-Mitgliedstaaten neben Deutschland. Alle haben Titel für diese Ausgabe geliefert. Das Land der Quelle wird getrennt vom Ort eines Ereignisses betrachtet. Mehrere Feeds können von demselben Herausgeber stammen. Volltexte können Zugangsbeschränkungen unterliegen. Beim weltweiten Abruf fielen neun Feeds aus. Alle 1.500 gespeicherten Titel stammen aus der neuen Abfrage. Damit ist die Obergrenze für diese Ausgabe erreicht. Die unterschiedlich großen Stichproben sind bei Vergleichen zu beachten.
+Alle 17 neuen Feeds haben Titel geliefert. Von 367 Abrufen schlugen 16 fehl. Unter den 351 erfolgreichen Feeds trugen 344 mindestens einen Titel zur Ausgabe bei. Mehrere Feeds können von demselben Herausgeber stammen. Die Ausgabe enthält Titel und Links, keine Volltexte. Die Herausgeber können den Zugang beschränken.
+
+Bei mehr als 1.500 Titeln reserviert die Auswahl zunächst nationale Meldungen und anschließend einen aktuellen Titel je lieferndem Feed. Danach berücksichtigt sie je Quellenland die bis zu zwölf neuesten Titel aus den sieben Tagen vor der jüngsten datierten Meldung, soweit vorhanden. Weitere Plätze werden nach Zeitstempel vergeben. Diese Regel garantiert keine Mindestzahl. Beim aktuellen Abruf lieferten zwei litauische Feeds HTTP 403. Für Litauen ist daher nur ein Titel enthalten.
 
 ## Sprache und Aktualisierungen
 

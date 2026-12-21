@@ -1,3 +1,10 @@
+# Lab 0.1.54 · 21.12.2026
+
+- **Mein Feed** verbindet Themen und gemerkte Länder. Über das Artikelmenü folgen Sie einzelnen Quellen. Die Leseliste ist direkt erreichbar.
+- Die Startseite zeigt den Themenverlauf der letzten 24 Stunden. In der Karte lassen sich Thema, Suchbegriff, Zeitraum und Quellenart kombinieren. Jede Länderzahl führt zu den zugehörigen Titeln.
+- Die Ortssuche trennt Meldungen nach Ort, Kreis und Bundesland. Ein zusätzlicher Filter schränkt die Ergebnisse auf politische Titel ein.
+- 17 zusätzliche Feeds und einheitliche Auswahlregeln für kleinere Stichproben auf Android und im Serverabruf. 1.500 Titel aus 344 Feeds. [Anleitung und Datenstand](docs/NEWSROOM-RELEASE-DESK.md)
+
 # Lab 0.1.53 · 19.12.2026
 
 - Die neue EU-Karte zeigt Zahlen je Quellenland. Beschriftungen passen sich dem Zoom an. Über die Suche und den Stern erreichen Sie auch kleine Länder schnell wieder. Die Karte behält beim Wechsel der Ebene ihren Ausschnitt.
