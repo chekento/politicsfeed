@@ -2,25 +2,27 @@
 
 Mit PoliticsFeed kannst du politische Nachrichten bis zum ursprünglichen Herausgeber verfolgen, Wahlergebnisse vergleichen und nachsehen, welche Institution für ein Land zuständig ist. Die App läuft auf Android und im Browser.
 
-**[PoliticsFeed-0.1.53-lab.apk](https://github.com/chekento/politicsfeed/releases/download/v0.1.53-lab/PoliticsFeed-0.1.53-lab.apk)** · [Lab 0.1.53 mit Prüfsumme](https://github.com/chekento/politicsfeed/releases/tag/v0.1.53-lab) · [Quellstand](https://github.com/chekento/politicsfeed/tree/v0.1.53-lab) · [Anleitung](https://github.com/chekento/politicsfeed/blob/v0.1.53-lab/docs/NEWSROOM-RELEASE-DESK.md)
+**[PoliticsFeed-0.1.54-lab.apk](https://github.com/chekento/politicsfeed/releases/download/v0.1.54-lab/PoliticsFeed-0.1.54-lab.apk)** · [Lab 0.1.54 mit Prüfsumme](https://github.com/chekento/politicsfeed/releases/tag/v0.1.54-lab) · [Quellstand](https://github.com/chekento/politicsfeed/tree/v0.1.54-lab) · [Anleitung](https://github.com/chekento/politicsfeed/blob/v0.1.54-lab/docs/NEWSROOM-RELEASE-DESK.md)
 
-**Privater Android-Test vom 19. Dezember 2026.** Melde dich mit einem GitHub-Konto an, das auf dieses Repository zugreifen kann. Öffne die heruntergeladene APK unter Android, um eine vorhandene Lab-Installation mit gleicher Signatur direkt zu aktualisieren. Im Menü oben rechts findest du die Versionsnummer und die manuelle Updateprüfung.
+**Privater Android-Test vom 21. Dezember 2026.** Melde dich mit einem GitHub-Konto an, das auf dieses Repository zugreifen kann. Öffne die heruntergeladene APK unter Android, um eine vorhandene Lab-Installation mit gleicher Signatur direkt zu aktualisieren. Im Menü oben rechts findest du die Versionsnummer und die manuelle Updateprüfung.
 
-Mit **EU 27** öffnest du die Europakarte. Tippe auf ein Land oder seine Zahl, um Meldungen und Quellen zu sehen. Für kleinere Länder gibt es **Land suchen**. Mit dem Stern merkst du dir Länder. Du kannst im Vollbild mit zwei Fingern zoomen und zwischen Nachrichten, Wahlen, Parteien und Regierungen wechseln.
+## Was dich in Lab 0.1.54 erwartet
 
-Im **Newsroom** führt dich die Flagge einer Meldung zum Land der Quelle. Der Ereignisort kann davon abweichen. Über **Ansicht → Kompakte Liste** siehst du mehr Schlagzeilen auf einmal. Lesezeichen und das Menü **⋯** bleiben direkt erreichbar.
+**Mein Feed** ist von der Startseite und aus dem Newsroom erreichbar. Unter **Anpassen** kombinierst du Themen und Länder. Mit **⋯ → Quelle folgen** stellst du unter **Meine Quellen** eine eigene Liste zusammen. Die Merkliste enthält deine Lesezeichen für diese Sitzung.
 
-Im **Ländervergleich** wählst du die EU oder die fünf Schwerpunktländer Deutschland, USA, Großbritannien, Australien und Kanada. Vergleiche acht Themen oder eigene Suchbegriffe und öffne die Titel in der jeweiligen Länderzeile. Beachte dabei die Zahl der insgesamt verfügbaren Titel pro Land.
+**Auf der Startseite** zeigen die kleinen Diagramme je sechs Vierstundenabschnitte bis zum letzten Abruf. Tippe auf ein Thema für die Titel und dann auf **Treffer auf der Karte**. Unter **Thema und Zeit** kannst du Suchbegriff, Rubrik, Zeitraum und Quellenart kombinieren. Die Weltkarte und **EU 27** zeigen das Land der Quelle. Der Ereignisort kann abweichen.
+
+**Über die Lupe** suchst du einen deutschen Ort oder eine Postleitzahl. Neben dem gewünschten Treffer öffnet **Region** die getrennten Listen für Ort, Kreis und Bundesland. Gleiche Überschriften werden in den Trefferlisten gebündelt. Die zusätzlichen Links findest du unter **Weitere Fundstellen**.
 
 <p>
-  <a href="docs/repository/lab53-eu.jpg"><img src="docs/repository/lab53-eu.jpg" alt="Interaktive Europakarte nach Quellenland" width="226"></a>
-  <a href="docs/repository/lab53-desk.jpg"><img src="docs/repository/lab53-desk.jpg" alt="Meldungskarten mit Lesezeichen und Sprung zur Karte" width="226"></a>
-  <a href="docs/repository/lab53-eucompare.jpg"><img src="docs/repository/lab53-eucompare.jpg" alt="EU-Vergleich für Parlament und Recht" width="226"></a>
+  <a href="docs/repository/lab54-home.jpg"><img src="docs/repository/lab54-home.jpg" alt="Start mit Themenverlauf" width="226"></a>
+  <a href="docs/repository/lab54-mine.jpg"><img src="docs/repository/lab54-mine.jpg" alt="Mein Feed für ein Thema und ein Quellenland" width="226"></a>
+  <a href="docs/repository/lab54-lawmap.jpg"><img src="docs/repository/lab54-lawmap.jpg" alt="EU-Themenkarte für Parlament und Recht über 24 Stunden" width="226"></a>
 </p>
 
-Lab 0.1.53 im mobilen Chromium-Test. Die APK enthält 1.500 Titel vom 19. Dezember aus 336 Feeds. 59 Feeds aus 26 EU-Staaten sind hinzugekommen. Aus allen 27 Mitgliedstaaten liegen zusammen 1.116 Titel vor. Weltweit gelangen 341 von 350 Abrufen. Über **Feeds abrufen** aktualisierst du die Meldungen.
+Diese Ansichten stammen aus dem mobilen Chromium-Test. Die Ausgabe vom 21. Dezember enthält 1.500 Titel aus 344 Feeds, davon 1.162 Titel aus allen 27 Mitgliedstaaten der EU. Von 367 Abrufen waren 351 erfolgreich. 17 Feeds sind neu. Unter **Feeds abrufen** aktualisierst du die Ausgabe.
 
-Das Update von 0.1.52 wurde [im Android-15-Emulator geprüft](https://github.com/chekento/politicsfeed/actions/runs/50501251299). Die [Alpha 0.1.25](https://github.com/chekento/politicsfeed/releases/tag/v0.1.25-alpha) bleibt ein eigener Installationskanal. [Früherer Entwicklungszweig](https://github.com/chekento/politicsfeed/tree/development/election-archives-source-20261123)
+Das [Update von 0.1.53 im Android-15-Emulator](https://github.com/chekento/politicsfeed/actions/runs/50909269610) und die [Paketprüfung](https://github.com/chekento/politicsfeed/actions/runs/50909269616) sind auf GitHub dokumentiert. Die [Alpha 0.1.25](https://github.com/chekento/politicsfeed/releases/tag/v0.1.25-alpha) bleibt ein eigener Installationskanal. [Früherer Entwicklungszweig](https://github.com/chekento/politicsfeed/tree/development/election-archives-source-20261123)
 
 ## Weitere Ansichten vom 25. November 2026
 
