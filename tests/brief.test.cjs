@@ -31,3 +31,13 @@ test("opt-in preferences contain no URLs or arbitrary queries",()=>{
   assert.deepEqual(brief.restore({myTopics:["law","law","x"],mySources:["de-abc","https://bad.invalid"],term:"my search",compactNews:"true"}),{myTopics:["law"],mySources:["de-abc"],compactNews:false});
   assert.equal(brief.restore({mySources:Array.from({length:90},(_,i)=>"feed-"+i)}).mySources.length,60);
 });
+
+test("identical titles preserve all records and keep other dates, imports and cache status distinct",()=>{
+  const headline=data[0],again={...headline,id:22,source_id:"second",title:"  "+headline.title+" "};
+  const items=[headline,data[1],again,{...again,stale:true},{...again,imported:true},{...again,title:again.title+" 2027"}];
+  const grouped=brief.groupTitles(items);
+  assert.equal(grouped.length,5);assert.equal(grouped[0].first,headline);
+  assert.deepEqual(grouped[0].others,[again]);
+  assert.equal(grouped.reduce((sum,g)=>sum+1+g.others.length,0),items.length);
+  assert.equal(brief.groupTitles(items.map(article=>({article})),x=>x.article).length,5);
+});

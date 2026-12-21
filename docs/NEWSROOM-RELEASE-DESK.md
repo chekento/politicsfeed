@@ -2,6 +2,8 @@
 
 ## Mein Feed und Quellen
 
+Gleiche Überschriften erscheinen im Newsroom und in den Trefferlisten einmal. Unter **Weitere Fundstellen** öffnen Sie die zusätzlichen Links. Für den Vergleich und die Kartenwerte zählt jeder Beitrag einzeln.
+
 Öffnen Sie auf der Startseite oder im Newsroom **Mein Feed → Anpassen**. Wählen Sie beliebig viele Themen und Länder. Innerhalb einer Gruppe genügt ein Treffer. Zwischen beiden Gruppen gilt eine UND-Verknüpfung. Ohne Auswahl bleibt die jeweilige Gruppe uneingeschränkt. Die Länderauswahl ist dieselbe wie die Sternliste der Karte. Die Vorschau zeigt sofort, wie viele Titel und Feeds passen.
 
 Über **⋯ → Quelle folgen** nehmen Sie einen Anbieter in **Meine Quellen** auf. Bis zu 60 Feeds aus dem Katalog sind möglich. Mit **×** beenden Sie die Auswahl. Diese Liste lässt sich unabhängig von den bevorzugten Themen und Ländern auswerten. Importe lassen sich separat verwalten. Die persönliche Ansicht berücksichtigt alle aktivierten Quellen und schließt alte Ersatzdaten aus.

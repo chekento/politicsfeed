@@ -1,5 +1,7 @@
 # Lab 0.1.54 · 21.12.2026
 
+- Gleiche Überschriften erscheinen im Newsroom und in den Trefferlisten einmal. Unter **Weitere Fundstellen** öffnen Sie die zusätzlichen Links. Für den Vergleich und die Kartenwerte zählt jeder Beitrag einzeln.
+
 - **Mein Feed** verbindet Themen und gemerkte Länder. Über das Artikelmenü folgen Sie einzelnen Quellen. Die Leseliste ist direkt erreichbar.
 - Die Startseite zeigt den Themenverlauf der letzten 24 Stunden. In der Karte lassen sich Thema, Suchbegriff, Zeitraum und Quellenart kombinieren. Jede Länderzahl führt zu den zugehörigen Titeln.
 - Die Ortssuche trennt Meldungen nach Ort, Kreis und Bundesland. Ein zusätzlicher Filter schränkt die Ergebnisse auf politische Titel ein.

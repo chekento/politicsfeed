@@ -87,3 +87,7 @@
   }
   #view .bf-link:hover strong{color:var(--active)}
 }
+
+#view .bf-copies{grid-column:1/-1;margin:4px 0 0;padding:0;min-width:0;font-size:13px;border:0;background:transparent}
+#view .bf-copies summary{cursor:pointer;color:var(--active);font-size:13px;font-weight:600;min-height:38px;line-height:1.35;padding:9px 0}
+#view .bf-copies .bf-link{border-top:1px solid var(--edge);padding:10px 0;display:grid;grid-template-columns:1fr;gap:4px;font-size:14px}

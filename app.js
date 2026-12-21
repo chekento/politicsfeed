@@ -1181,18 +1181,18 @@ function newsroom(){
   }
   view.append(headline(L("sourceHeadlines"),window.DeskUI.t("ago")+" · "+(news.last_success_at?time(news.last_success_at):L("unknownSnapshot"))));
   if(news.status!=="ok")view.append(E("div","warning",news.status==="not_yet_fetched"?"Noch keine Daten geladen: Der Feed-Workflow muss zunächst ausgeführt werden.":"Quellenhinweis: "+news.errors.length+" Quelle(n) nicht verfügbar. Andere Quellen laufen weiter; gespeicherte Titel sind mit ALT markiert. Sperren und Rate-Limits werden nicht umgangen."));
-  const items=rankedNews(visibleNews());
+  const items=Brief.groupTitles(rankedNews(visibleNews()),row=>row.article);
   const list=E("div","articles"+(state.newsDensity==="compact"?" news-compact":""));
   const pageSize=window.PoliticsSetup?.pageSize(state.newsDensity)||100;
   const displayed=Math.min(items.length,Math.max(pageSize,state.newsVisibleCount||0));
   if(!items.length){const empty=E("div","empty news-empty");empty.append(E("h3","",L("emptyNewsTitle")),info(L("emptyNewsHelp")));const actions=E("div","news-empty-actions");if(activeNewsFilters().length)actions.append(B(L("resetNewsSelection"),resetNewsFilters,"btn outline"));actions.append(B(L("prepareLive"),()=>window.PoliticsLiveResearch?.prepare(state.search||((state.country==="ALL"?"":countryName(state.country)+" ")+"politics"),state.country),"btn outline"));empty.append(actions);list.append(empty)}
-  else for(const item of items.slice(0,displayed))list.append(articleItem(item.article,item));
+  else for(const item of items.slice(0,displayed))list.append(Brief.groupedArticle(item));
   view.append(list);
   const more=E("div","more-news"),count=info(""),announcement=E("span","sr-only"),moreButton=B("",()=>{
     const readingY=window.scrollY;
     const start=list.querySelectorAll(".item").length;
     const end=Math.min(start+pageSize,items.length),fragment=document.createDocumentFragment();
-    for(const item of items.slice(start,end))fragment.append(articleItem(item.article,item));
+    for(const item of items.slice(start,end))fragment.append(Brief.groupedArticle(item));
     list.append(fragment);state.newsVisibleCount=end;
     updateMore(end);announcement.textContent=(end-start)+" weitere Meldungen geladen. "+end+" von "+items.length+" angezeigt.";
     // Move focus to the first added headline, preserving the existing list and open details.

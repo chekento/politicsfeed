@@ -100,6 +100,10 @@ with ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Quiet,directory=str(r
                 page.locator(".pf-search .bf-region-open").first.click()
                 expect(page.locator(".bf-region .bf-row").first).to_be_visible()
                 expect(page.locator(".bf-region [data-key=federal]")).to_be_visible()
+                duplicates=page.locator(".bf-region .bf-copies")
+                if duplicates.count():
+                    duplicates.first.locator("summary").click()
+                    expect(duplicates.first.locator("a").first).to_be_visible()
                 screenshot("region")
                 page.locator(".bf-region .bf-political").click()
                 expect(page.locator(".bf-region .bf-political")).to_have_attribute("aria-pressed","true")
