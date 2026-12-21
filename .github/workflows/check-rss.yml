@@ -1,0 +1,25 @@
+name: Regional and European RSS check
+on:
+  push:
+    branches: ['builds/check-lab-54-feeds']
+permissions:
+  contents: read
+jobs:
+  feeds:
+    if: github.event.repository.private
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          PYTHONPATH=scripts python - <<'PY'
+          import json,refresh,concurrent.futures as cf
+          def test(f):
+              try:
+                  rows=refresh.fetch_source(f)
+                  latest=max((x['published_at'] or '' for x in rows),default='')
+                  print("CHECK",f["id"],len(rows),latest[:10],flush=True)
+              except Exception as e: print("ERROR",f["id"],type(e).__name__,flush=True)
+          with cf.ThreadPoolExecutor(5) as pool:list(pool.map(test,json.load(open("candidates.json"))))
+          PY
