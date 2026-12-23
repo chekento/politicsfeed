@@ -204,7 +204,7 @@ public final class NativeFeedRefresh {
 
     static JSONObject collect(JSONArray catalog, JSONObject previous, Instant now, Transport transport,
                               Set<String> requested, Progress progress)throws Exception{
-        if(catalog.length()>384)throw new IllegalArgumentException("Catalog limit");
+        if(catalog.length()>384)throw new IllegalArgumentException("Source limit");
         JSONArray sources=new JSONArray();
         int count=0;
         for(int i=0;i<catalog.length();i++){
