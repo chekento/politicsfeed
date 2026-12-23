@@ -1,0 +1,68 @@
+name: Publish verified private Lab 0.1.55
+on:
+  push:
+    branches: ['builds/publish-lab-55-8fc311d42e']
+permissions:
+  contents: write
+jobs:
+  verify:
+    if: github.event.repository.private && github.repository == 'chekento/politicsfeed'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check signing certificate, APK alignment, variant, embedded content and checksums
+        run: |
+          set -eu
+          sdk="$ANDROID_HOME/build-tools/35.0.0"
+          if ! test -f "$sdk/apksigner"; then
+            "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --install "build-tools;35.0.0"
+          fi
+          apk=staging/PoliticsFeed-0.1.55-lab.apk
+          echo "916bf71ae74ee9857b22af4a7aa8b35e71690890d23b61f0fa94d23a13baa7d4  $apk" | sha256sum --check
+          "$sdk/zipalign" -c 4 "$apk"
+          "$sdk/apksigner" verify --verbose --print-certs "$apk" | tee /tmp/check.txt
+          grep -q '60e7f6ab6625f841fb353ea88b7597bf31ecc75aa913bc47444994d6298da3ef' /tmp/check.txt
+          "$sdk/aapt" dump badging "$apk" > /tmp/metadata
+          head -1 /tmp/metadata
+          if grep -Eq 'application-debuggable|REQUEST_INSTALL_PACKAGES|INSTALL_PACKAGES' /tmp/metadata; then exit 1; fi
+          grep -q 'Verified using v2 scheme .*: true' /tmp/check.txt
+          python3 scripts/release_manifest.py --apk "$apk" --variant lab --aapt "$sdk/aapt" --commit 8fc311d42e5ee47a2fd117404bc4f7ee9486b612 --output staging/manifest.json
+          cat staging/manifest.json
+          python3 scripts/package_android_assets.py --output /tmp/embedded
+          python3 - <<'PY'
+          from zipfile import ZipFile
+          from pathlib import Path
+          root=Path("/tmp/embedded")
+          with ZipFile("staging/PoliticsFeed-0.1.55-lab.apk") as apk:
+              expected={'assets/politicsfeed/'+p.relative_to(root).as_posix():p for p in root.rglob('*') if p.is_file()}
+              assert set(expected)=={k for k in apk.namelist() if k.startswith('assets/politicsfeed/')}
+              for name,path in expected.items():
+                  assert path.read_bytes()==apk.read(name),name
+              print("Verified",len(expected),"assets against source")
+          PY
+      - name: Publish the checked APK to the existing private repository
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test "$(gh api "repos/$GITHUB_REPOSITORY" --jq .private)" = true
+          tag=v0.1.55-lab
+          if gh release view "$tag" > /dev/null 2>&1; then echo "Release exists, refusing to replace it"; exit 1; fi
+          cd staging
+          sha256sum PoliticsFeed-0.1.55-lab.apk > SHA256SUMS.txt
+          cat > /tmp/notes.md <<'END'
+          **Privates Android-Testupdate für PoliticsFeed Lab · Version 0.1.55 · Code 55**
+
+          Laden Sie die APK unter Assets herunter und öffnen Sie sie in Android. Eine vorhandene Lab-Installation mit übereinstimmender Signatur kann direkt aktualisiert werden. Die frühere Alpha hat eine andere Paketkennung.
+
+          - **Aktualisieren** ist auf Startseite und im Newsroom direkt erreichbar. Ziehen Sie am Seitenanfang die Überschrift nach unten oder tippen Sie auf den Pfeil neben der Schaltfläche, um die ausgewählten Quellen zu sehen.
+          - Der Schnellabruf fragt bis zu zwölf passende Katalogfeeds ab. Für alle 367 aktiven Feeds wählen Sie **Gesamten Katalog abrufen**. Die Anbieter sehen beim HTTPS-Abruf Ihre IP-Adresse.
+          - Der Fortschritt bleibt sichtbar. **Neu im Feed** öffnet die gesammelten Neuzugänge. Wenn Sie gerade lesen, können Sie den Wechsel auf die neue Ausgabe aufschieben.
+          - Die mitgelieferte Ausgabe vom 23. Dezember 2026 um 02.12 Uhr MEZ enthält 1.500 Titel aus 349 Feeds. 358 von 367 Abrufen waren erfolgreich.
+          - Die App prüft neue APK-Versionen auf Wunsch. Download und Installation starten Sie selbst.
+
+          SHA-256 der APK · 916bf71ae74ee9857b22af4a7aa8b35e71690890d23b61f0fa94d23a13baa7d4
+          END
+          gh release create "$tag" --repo "$GITHUB_REPOSITORY" --target "8fc311d42e5ee47a2fd117404bc4f7ee9486b612" --prerelease --title "PoliticsFeed Lab 0.1.55 · Nachrichten auf Knopfdruck" --notes-file /tmp/notes.md PoliticsFeed-0.1.55-lab.apk SHA256SUMS.txt manifest.json
