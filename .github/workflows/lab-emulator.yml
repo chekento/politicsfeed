@@ -1,0 +1,193 @@
+name: Confirm quick refresh and pull gesture on Android 15
+on:
+  push:
+    branches: ['builds/refresh-lab-55-b63bd7f077']
+permissions:
+  contents: read
+jobs:
+  emulator:
+    if: github.event.repository.private
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Prepare temporary Android 15 emulator
+        run: |
+          set -eu
+          export PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/emulator:$ANDROID_HOME/platform-tools:$PATH"
+          test -c /dev/kvm
+          if ! test -w /dev/kvm; then sudo setfacl -m "u:$(id -un):rw" /dev/kvm; fi
+          sdkmanager --install 'emulator' 'platform-tools' 'system-images;android-35;google_apis;x86_64' > /tmp/sdk.log 2>&1 || { tail -c 900 /tmp/sdk.log; exit 1; }
+          export ANDROID_USER_HOME="$HOME/.android"
+          export ANDROID_AVD_HOME="$HOME/.android/avd"
+          export ANDROID_EMULATOR_HOME="$ANDROID_USER_HOME"
+          mkdir -p "$ANDROID_AVD_HOME"
+          echo no | avdmanager create avd --name pf --device pixel_6 --package 'system-images;android-35;google_apis;x86_64' --path "$ANDROID_AVD_HOME/pf.avd" --force
+          test -f "$ANDROID_AVD_HOME/pf.avd/config.ini"
+          printf 'avd.ini.encoding=UTF-8\npath=%s/pf.avd\npath.rel=avd/pf.avd\ntarget=android-35\n' "$ANDROID_AVD_HOME" > "$ANDROID_AVD_HOME/pf.ini"
+          emulator -list-avds | grep -w pf
+          emulator -avd pf -no-window -no-boot-anim -no-audio -no-snapshot -gpu swiftshader_indirect -memory 3072 -cores 3 -no-metrics > /tmp/emu.log 2>&1 &
+          trap 'adb emu kill || true' EXIT
+          emupid=$!
+          sleep 6
+          kill -0 "$emupid" || { tail -c 1700 /tmp/emu.log; exit 1; }
+          timeout 65 adb wait-for-device || { tail -c 1400 /tmp/emu.log; exit 1; }
+          timeout 285 sh -c 'until adb shell getprop sys.boot_completed | grep -q 1; do sleep 2; done'
+          adb shell settings put system screen_off_timeout 1800000
+          adb shell svc power stayon true
+          adb shell input keyevent KEYCODE_WAKEUP
+          adb shell input keyevent 82
+          adb shell wm size 720x1520
+          adb shell wm density 300
+          adb shell settings put global window_animation_scale 0
+          adb shell settings put global transition_animation_scale 0
+          adb shell settings put global animator_duration_scale 0
+          adb shell wm dismiss-keyguard
+          adb shell dumpsys webviewupdate | head -8
+          adb shell svc wifi disable
+          adb shell svc data disable
+          apk=staging/PoliticsFeed-0.1.55-lab.apk
+          echo "5a6ff829d59cd821725af563f83aaf4aa6bcf09abffd3697828c68521e64bcc5  $apk" | sha256sum --check
+          echo 'c5dedd8e917d1e8b45484188a817bd6f93b3f639f345b12151422e093c59577c  staging/previous-lab.apk' | sha256sum --check
+          adb install -t staging/previous-lab.apk
+          adb shell dumpsys package cloud.kosch.politicsfeed.lab | grep versionName
+          adb shell dumpsys package cloud.kosch.politicsfeed.lab | grep versionName=0.1.54-lab
+          adb install -r "$apk"
+          adb shell dumpsys package cloud.kosch.politicsfeed.lab | grep versionName
+          adb logcat -c
+          adb shell am start -W -n cloud.kosch.politicsfeed.lab/cloud.kosch.politicsfeed.MainActivity
+          sleep 22
+          adb shell pidof cloud.kosch.politicsfeed.lab || { adb logcat -b crash -d | tail -28; exit 1; }
+          adb shell input keyevent KEYCODE_WAKEUP
+          adb shell wm dismiss-keyguard
+          adb shell dumpsys window | grep mCurrentFocus | head -3
+          adb logcat -d -s 'chromium:E' 'AndroidRuntime:E' | tail -15
+
+          sleep 14
+          adb shell pidof cloud.kosch.politicsfeed.lab
+          adb shell dumpsys package cloud.kosch.politicsfeed.lab | grep 'versionName=0.1.55-lab'
+          adb shell dumpsys window | grep mCurrentFocus | head -3
+          # Use a fresh, isolated emulator. Only inspect the UI under test.
+          for n in 1 2 3 4; do
+            focus="$(adb shell dumpsys window | grep mCurrentFocus | head -1)"
+            echo "$focus"
+            case "$focus" in
+              *"Application Not Responding: com.google.android.googlesdksetup"*|*"Application Not Responding: com.google.android.apps.nexuslauncher"*) adb shell input tap 360 807; sleep 6 ;;
+              *"cloud.kosch.politicsfeed.lab/cloud.kosch.politicsfeed.MainActivity"*) break ;;
+              *) sleep 5 ;;
+            esac
+          done
+          adb shell input keyevent KEYCODE_WAKEUP
+          adb shell wm dismiss-keyguard
+          adb shell wm size
+          timeout 16 adb shell uiautomator dump /sdcard/before.xml || true
+          adb exec-out cat /sdcard/before.xml > /tmp/before.xml || true
+          python - <<'PY'
+          import re
+          s=open('/tmp/before.xml').read()
+          for text in re.findall(r'<node [^>]+>',s):
+              if any(i in text.lower() for i in ['open menu','menu öffnen','0.1.55','menu button']):print(text[:480])
+          PY
+          adb exec-out screencap -p > /tmp/home.png
+          adb shell input touchscreen tap 642 150
+          sleep 6
+          adb exec-out screencap -p > /tmp/menu.png
+          timeout 16 adb shell uiautomator dump /sdcard/after.xml || true
+          adb exec-out cat /sdcard/after.xml > /tmp/after.xml || true
+          python - <<'PY'
+          import re
+          s=open('/tmp/after.xml').read()
+          print("Menu keywords",[k for k in ['GitHub','repository','Check downloaded','APK','0.1.55-lab'] if k in s])
+          PY
+          adb shell dumpsys window | grep mCurrentFocus | head -2
+          if cmp -s /tmp/home.png /tmp/menu.png; then
+            adb shell input tap 637 145
+            sleep 6
+            adb exec-out screencap -p > /tmp/menu.png
+          fi
+          adb shell input keyevent KEYCODE_BACK
+          sleep 4
+          adb shell pidof cloud.kosch.politicsfeed.lab
+          adb shell dumpsys window | grep mCurrentFocus | head -2
+          adb exec-out screencap -p > /tmp/return.png
+          # Test quick refresh in the foreground on the installed build.
+          # The emulator has no session, profiles or user accounts.
+          focus="$(adb shell dumpsys window | grep mCurrentFocus | head -1)"
+          case "$focus" in
+            *"Application Not Responding: com.google.android.apps.nexuslauncher"*) adb shell input tap 360 807; sleep 6 ;;
+          esac
+          adb shell input tap 512 290
+          sleep 3
+          adb exec-out screencap -p > /tmp/confirm.png
+          timeout 16 adb shell uiautomator dump /sdcard/confirm.xml || true
+          adb exec-out cat /sdcard/confirm.xml > /tmp/confirm.xml || true
+          python - <<'PY'
+          import re,subprocess
+          s=open('/tmp/confirm.xml').read()
+          print('Quick refresh prompt', 'Quick refresh' in s, 'Refresh now' in s)
+          button=next((x for x in re.findall(r'<node [^>]+>',s) if 'android:id/button1' in x and 'refresh' in x.lower()),None)
+          if button:
+              x,y,x2,y2=map(int,re.search('bounds="([^"]+)"',button)[1].replace('][',',').strip('[]').split(','))
+              subprocess.run(['adb','shell','input','tap',str((x+x2)//2),str((y+y2)//2)],check=True)
+          PY
+          sleep 9
+          adb exec-out screencap -p > /tmp/offline.png
+          adb shell svc wifi enable
+          adb shell svc data enable
+          sleep 9
+          focus="$(adb shell dumpsys window | grep mCurrentFocus | head -1)"
+          case "$focus" in
+            *"Application Not Responding: com.google.android.apps.nexuslauncher"*) adb shell input tap 360 807; sleep 6 ;;
+          esac
+          adb shell input tap 512 290
+          sleep 3
+          timeout 16 adb shell uiautomator dump /sdcard/online.xml || true
+          adb exec-out cat /sdcard/online.xml > /tmp/online.xml || true
+          python - <<'PY'
+          import re,subprocess
+          s=open('/tmp/online.xml').read()
+          button=next((x for x in re.findall(r'<node [^>]+>',s) if 'android:id/button1' in x and 'refresh' in x.lower()),None)
+          if button:
+              x,y,x2,y2=map(int,re.search('bounds="([^"]+)"',button)[1].replace('][',',').strip('[]').split(','))
+              subprocess.run(['adb','shell','input','tap',str((x+x2)//2),str((y+y2)//2)],check=True)
+          PY
+          sleep 2
+          adb exec-out screencap -p > /tmp/transfer.png
+          sleep 23
+          adb shell pidof cloud.kosch.politicsfeed.lab
+          adb shell dumpsys window | grep mCurrentFocus | head -2
+          adb exec-out screencap -p > /tmp/online.png
+          timeout 16 adb shell uiautomator dump /sdcard/result.xml || true
+          adb exec-out cat /sdcard/result.xml > /tmp/result.xml || true
+          python - <<'PY'
+          import re
+          s=open('/tmp/result.xml').read()
+          print("On-screen refresh messages",[x for x in re.findall('text="([^"]*)"',s) if any(w in x for w in ['reached','failed','New in feed','As of','Refresh','No new headlines','Refresh now'])])
+          PY
+          adb logcat -d -s 'chromium:E' 'AndroidRuntime:E' | tail -12
+          adb shell input touchscreen swipe 102 303 104 610 550
+          sleep 3
+          adb exec-out screencap -p > /tmp/pull.png
+          adb shell input keyevent KEYCODE_BACK
+          python -m pip install -q Pillow
+          python - <<'PY'
+          from PIL import Image
+          import base64,io
+          for page,name in [('home','phone'),('menu','deviceMenu'),('return','back'),('confirm','confirm'),('offline','offline'),('online','online'),('transfer','transfer'),('pull','pull')]:
+              im=Image.open('/tmp/'+page+'.png').convert("RGB")
+              im.thumbnail((400,850))
+              buf=io.BytesIO()
+              im.save(buf,'JPEG',quality=78)
+              data=base64.b64encode(buf.getvalue()).decode()
+              for n in range(0,len(data),3000): print('PFTEST_'+name+' '+data[n:n+3000])
+          PY
+
+          python - <<'PY'
+          s=open('/tmp/confirm.xml').read().lower()
+          assert "quick refresh" in s and "refresh now" in s,"Refresh dialog was not reached"
+          PY
