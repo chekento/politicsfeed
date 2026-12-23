@@ -380,6 +380,8 @@ with ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Quiet,directory=str(r
             expect(page.locator(".de-explore")).to_be_visible(timeout=16000)
             width=390
             expect(page.locator(".bf-card").first.locator(".bf-bars rect")).to_have_count(6)
+            expect(page.locator(".ed-feature .fr-locator")).to_be_visible()
+            expect(page.locator(".ed-feature .ea-highlight")).to_be_visible()
             screenshot("home")
             quick=page.locator(".fr-hero .fr-action").get_attribute("href")
             assert quick.startswith("feeds-refresh?lang=de&ids=") and quick.count("%2C")==11,quick
@@ -389,7 +391,8 @@ with ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Quiet,directory=str(r
             screenshot("refresh")
             page.keyboard.press("Escape")
             page.evaluate("PoliticsRefresh.nativeEvent(0,0,12,0);PoliticsRefresh.nativeEvent(0,8,12,0);PoliticsRefresh.nativeEvent(0,6,12,0)")
-            expect(page.locator(".fr-hero .fr-action")).to_have_text("8 / 12")
+            expect(page.locator(".fr-status")).to_contain_text("8 / 12")
+            expect(page.locator(".fr-hero progress")).to_have_attribute("value","8")
             screenshot("progress")
             page.evaluate("PoliticsRefresh.nativeEvent(3,0,0,0)")
             expect(page.locator(".fr-failed")).to_be_visible()
@@ -425,6 +428,10 @@ with ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Quiet,directory=str(r
               PoliticsUX.privateResult(JSON.stringify([{draft:false,prerelease:true,tag_name:'v0.1.56-lab',published_at:'2025-01-01',assets:[{state:'uploaded',size:5000000,name:'PoliticsFeed-0.1.56-lab.apk'}]}]));
             }""")
             expect(page.locator(".pf-download")).to_be_visible()
+            assert not errors,errors
+            page.keyboard.press("Escape")
+            page.locator(".fr-locator").click()
+            expect(page.locator(".ea-atlas")).to_be_visible()
             assert not errors,errors
             print("Packaged origin and manual metadata callback passed")
             page.close()

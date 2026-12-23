@@ -207,8 +207,15 @@
       visual.dataset.land=a.country;
       visual.style.backgroundImage='url("'+civicImage(a.country)+'")';
       PoliticsMaps.artwork(visual,a.country);
-      tag.replaceChildren(E("span","ed-kicker",t("focus")),E("span","ed-art-label",t("cover")));
-      if(!["DE","GB","US","CH","JP","FR"].includes(a.country)&&ISO.includes(a.country))tag.lastChild.textContent=countryName(a.country);
+      const label=E("span","ed-art-label",t("cover"));
+      tag.replaceChildren(E("span","ed-kicker",t("focus")));
+      if(ISO.includes(a.country)){
+        const jump=B("",()=>EuroAtlas.jump(a.country),"fr-locator");
+        jump.title=EuroAtlas.tr("source")+" · "+countryName(a.country);
+        jump.setAttribute("aria-label",jump.title);
+        jump.append(icon("world"),E("span","",countryName(a.country)));
+        tag.append(jump);
+      }else tag.append(label);
       const link=A(a.title,a.url,"ed-title");
       const sourceLine=E("div","ed-origin");
       sourceLine.append(E("b","",flag(a.country)+" "+source(a)),E("time","",shortTime(a.published_at)));

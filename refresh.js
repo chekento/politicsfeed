@@ -19,6 +19,10 @@
       const s=pool.find(x=>x.country===c&&x.type==="media")||pool.find(x=>x.country===c);
       if(s)take(s.id);
     }
+    // Prefer working national alternatives for the default mix. An explicit
+    // individual, regional or followed feed can always be retried.
+    for(const id of featured)if(!ctx.unavailable?.has(id))take(id);
+    for(const s of pool)if(s.region===s.country&&!ctx.unavailable?.has(s.id))take(s.id);
     featured.forEach(take);
     for(const s of pool)if(s.region===s.country)take(s.id);
     for(const s of pool)take(s.id);
@@ -76,7 +80,8 @@
       timer=0,position=0,drag=null,feedback,armed=false,lastAttempt=0;
   const busy=()=>activity==="loading"||rssRefreshBusy;
   const supported=()=>state.view==="dashboard"||state.view==="news"&&!state.newsInternational;
-  const scope=()=>choose(localNewsEdition?.catalog?.sources||[],state);
+  const scope=()=>choose(localNewsEdition?.catalog?.sources||[],{...state,unavailable:
+    new Set((localNewsEdition?.snapshot?.sources||[]).filter(s=>s.state!=="ok").map(s=>s.id))});
   const localTime=(stamp,date=false)=>{
     if(!stamp||!Number.isFinite(Date.parse(stamp)))return "–";
     const value=new Date(stamp),today=value.toDateString()===new Date().toDateString();
@@ -159,7 +164,7 @@
     }
     if(!bar?.isConnected)return;
     const running=busy(),pending=!!pendingNewsSnapshot,rows=received.length?newRows():[];
-    const label=running?(total?done+" / "+total:t("loading")):t("refresh");
+    const label=running?t("loading"):t("refresh");
     for(const cmd of [bar.querySelector(".fr-action"),floating]){
       cmd.classList.toggle("fr-running",running);
       cmd.setAttribute("aria-disabled",String(running));

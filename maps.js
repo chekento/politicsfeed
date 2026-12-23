@@ -399,7 +399,7 @@
  const outlines=new Map();
  async function artwork(container,code){
    container.replaceChildren();container.dataset.place=code;
-   if(!/^[A-Z]{2}$/.test(code)||["DE","US","GB","FR","CH","JP"].includes(code))return;
+   if(!/^[A-Z]{2}$/.test(code))return;
    const data=await worldData().catch(()=>null);
    if(!data||!container.isConnected||container.dataset.place!==code)return;
    if(!outlines.has(code)){
@@ -409,9 +409,13 @@
      const k=Math.min(174/Math.max(.001,(e-w)*squash),90/Math.max(.001,n-s));
      const project=(x,y)=>[(x-mid)*k*squash+214,(lat-y)*k+55];
      const art=el("svg",{viewBox:"0 0 390 120",preserveAspectRatio:"xMidYMid slice",class:"ea-cover-map","aria-hidden":"true"});
+     const grid=el("g",{class:"fr-locator-grid","aria-hidden":"true"});
+     for(let i=0;i<390;i+=22)grid.append(el("line",{x1:i,x2:i,y1:0,y2:120}));
+     for(let i=0;i<120;i+=22)grid.append(el("line",{x1:0,x2:390,y1:i,y2:i}));
+     art.append(grid);
      // Only draw nearby neighbours. Bound complexity when zooming to small island states.
      for(const f of data.features){
-       const g=f.geometry;if(!g||f===feature)continue;
+       const g=f.geometry;if(!g||f===feature||f.properties.iso_a2===code)continue;
        const bounds=window.PoliticsOSM.bounds(f);if(!bounds)continue;
        if(bounds[0]>mid+215/(k*squash)||bounds[2]<mid-215/(k*squash)||bounds[1]>lat+64/k||bounds[3]<lat-64/k)continue;
        art.append(el("path",{d:path(g,false,project,2),"fill-rule":"evenodd"}));

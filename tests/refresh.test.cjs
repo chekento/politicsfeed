@@ -23,3 +23,10 @@ test("unchanged URLs, duplicate titles by URL and stale copies do not count as n
  const a=(id,url,stale=false)=>({id,url,stale});
  assert.deepEqual([...delta([a("1","a")],[a("2","a"),a("1","b"),a("3","c",true),a("4","d"),a("5","d")])],["4"]);
 });
+test("automatic selection uses healthy alternatives without preventing an explicit retry",()=>{
+ const ctx={country:"ALL",unavailable:new Set(["ca-cbc-politics"])};
+ const batch=choose(sources,ctx);
+ assert(!batch.some(s=>s.id==="ca-cbc-politics"));
+ assert(batch.some(s=>s.country==="CA"));
+ assert.equal(choose(sources,{...ctx,newsFeed:"ca-cbc-politics"})[0].id,"ca-cbc-politics");
+});
