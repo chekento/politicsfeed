@@ -14424,14 +14424,52 @@
       "observed_new_titles": 459,
       "official_titles": 135,
       "without_publication_date": 2
+    },
+    "2026-12-23": {
+      "article_ids": [
+        "2e6c03aa26521015a1972900",
+        "d664e355c85c8550da395b27",
+        "5b50cda7d3a4082f58e59ea0",
+        "d4a1cad0a66b80b3702cfb1c",
+        "affc90ee497a50b0c91e9f17",
+        "81b510e9a49d3015f1e7de5f",
+        "038cded5e400ad60cfd3fdf2",
+        "abf332485b5564d45be08656",
+        "fe6f974d91dea1cfc49f7efe",
+        "51bdf16d73325c8792309c74",
+        "5ac4cc25fd3dfcc2fbeb56f5",
+        "a8a7e2e064546aed1b223514",
+        "e096fc0acb310a4dd390b2ff"
+      ],
+      "collector_runs": 1,
+      "media_titles": 4,
+      "new_titles_by_country": {
+        "CA": 3,
+        "DE": 3,
+        "GB": 3,
+        "GLOBAL": 4
+      },
+      "new_titles_by_source": {
+        "ca-government-news": 3,
+        "ts-europe": 1,
+        "ts-state-hh": 1,
+        "ts-state-mv": 1,
+        "ts-state-ni": 1,
+        "uk-government-news": 3,
+        "un-world": 3
+      },
+      "new_titles_by_topic": {},
+      "observed_new_titles": 13,
+      "official_titles": 9,
+      "without_publication_date": 0
     }
   },
   "dedup_window_days": 180,
   "first_observed_date": "2026-11-10",
-  "last_run_new_titles": 112,
+  "last_run_new_titles": 13,
   "last_run_stale_skipped": 70,
   "notice": "Counts distinct new RSS URL hashes FIRST OBSERVED BY THIS COLLECTOR on each UTC date, not real-world event dates, election results, topic popularity, readers or total news output. Reappearing links after dedup window may be re-counted. Older days have aggregates but no individual URL hashes. Incomplete global RSS coverage.",
-  "observed_unique_title_count_in_retained_period": 12533,
+  "observed_unique_title_count_in_retained_period": 12546,
   "schema": 1,
-  "updated_at": "2026-12-22T20:48:15.024318Z"
+  "updated_at": "2026-12-23T01:16:13.980121Z"
 }
