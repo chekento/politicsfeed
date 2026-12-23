@@ -2,7 +2,7 @@
 
 ## Nachrichten aktualisieren
 
-Tippen Sie auf **Aktualisieren** oder ziehen Sie die Nachrichten am Seitenanfang nach unten. Der Pfeil daneben zeigt die Auswahl und öffnet den vollständigen Abruf. Im Newsroom finden Sie die Darstellung am Zahnrad. **Neu im Feed** öffnet die seit dem Abruf hinzugekommenen Titel.
+Tippen Sie auf **Aktualisieren**. Auf Android öffnen Sie die Abrufoptionen über den Pfeil daneben oder indem Sie am Seitenanfang die Überschrift nach unten ziehen. Im Newsroom finden Sie die Darstellung am Zahnrad. **Neu im Feed** öffnet die seit dem Abruf hinzugekommenen Titel.
 
 - Auf Android fragt der Schnellabruf bis zu zwölf aktivierte Katalogfeeds ab. Die Auswahl berücksichtigt die Filter für Land, Region, Quellentyp und Einzelquelle. Gefolgte Quellen haben Vorrang. Beim weltweiten Überblick berücksichtigt die App auch gemerkte Länder. Eigene Feed-URLs sind ausgenommen.
 - Bestätigen Sie den direkten HTTPS-Abruf. Die Herausgeber sehen Ihre IP-Adresse. Sie können die Bestätigung für genau diese Auswahl bis zum Schließen der App merken. Der vollständige Abruf benötigt eine gesonderte Bestätigung und umfasst auch ausgeblendete Quellen.

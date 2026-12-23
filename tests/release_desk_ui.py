@@ -390,6 +390,18 @@ with ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Quiet,directory=str(r
             expect(page.locator(".fr-all")).to_have_attribute("href","feeds-refresh?lang=de")
             screenshot("refresh")
             page.keyboard.press("Escape")
+            cdp=page.context.new_cdp_session(page)
+            def swipe(dy):
+                for i in range(7):
+                    cdp.send("Input.dispatchTouchEvent",{"type":"touchMove" if i else "touchStart","touchPoints":[{"x":56,"y":98+dy*i/6}]})
+                cdp.send("Input.dispatchTouchEvent",{"type":"touchEnd","touchPoints":[]})
+            swipe(45)
+            expect(page.locator("dialog.fr-sheet[open]")).to_have_count(0)
+            swipe(175)
+            expect(page.locator("dialog.fr-sheet[open]")).to_be_visible()
+            expect(page.locator(".fr-sheet .fr-action")).to_have_attribute("href",quick)
+            page.keyboard.press("Escape")
+            print("Packaged touch: short swipe cancelled, long swipe opens the exact source selection",flush=True)
             page.evaluate("PoliticsRefresh.nativeEvent(0,0,12,0);PoliticsRefresh.nativeEvent(0,8,12,0);PoliticsRefresh.nativeEvent(0,6,12,0)")
             expect(page.locator(".fr-status")).to_contain_text("8 / 12")
             expect(page.locator(".fr-hero progress")).to_have_attribute("value","8")

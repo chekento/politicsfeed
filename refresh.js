@@ -277,17 +277,17 @@
   }
   document.addEventListener("touchstart",ev=>{
     cancel();
-    if(!supported()||!bar?.isConnected||ev.touches.length!==1||scrollY>0||busy()||
-      !view.contains(ev.target)||ev.target.closest("dialog,button,input,textarea,select,.geo-host,.geo-scroller,.atlas-map,[contenteditable]"))return;
+    if(!supported()||!bar?.isConnected||ev.touches.length!==1||scrollY>1||busy()||
+      !view.contains(ev.target)||ev.target.closest("dialog,input,textarea,select,.geo-host,.geo-scroller,.atlas-map,[contenteditable]"))return;
     drag={x:ev.touches[0].clientX,y:ev.touches[0].clientY};
   },{passive:true});
   document.addEventListener("touchmove",ev=>{
     if(!drag)return;
-    if(ev.touches.length!==1||scrollY>0||!bar?.isConnected){cancel();return}
+    if(ev.touches.length!==1||scrollY>1||!bar?.isConnected){cancel();return}
     const dx=Math.abs(ev.touches[0].clientX-drag.x),dy=ev.touches[0].clientY-drag.y;
     if(dx>20&&dx>dy*.75||dy< -5){cancel();return}
+    if(dy>0&&ev.cancelable)ev.preventDefault();
     if(dy<10&&!feedback)return;
-    if(ev.cancelable)ev.preventDefault();
     if(!feedback){
       feedback=E("div","fr-pull");feedback.append(icon(),E("span"));view.append(feedback);
     }
@@ -297,9 +297,15 @@
     feedback.firstChild.style.transform="rotate("+Math.min(1,Math.max(0,dy)/88)*300+"deg)";
   },{passive:false});
   document.addEventListener("touchend",ev=>{
-    const trigger=armed&&ev.touches.length===0&&bar?.isConnected&&!busy()&&scrollY<=0;
+    const trigger=armed&&ev.touches.length===0&&bar?.isConnected&&!busy()&&scrollY<=1;
     cancel();
-    if(trigger){if(ev.cancelable)ev.preventDefault();bar.querySelector(".fr-action").click()}
+    if(trigger){
+      if(ev.cancelable)ev.preventDefault();
+      // A WebView swipe is not an Android navigation gesture. Keep the
+      // foreground gesture check and offer explicit, trusted tap targets.
+      if(android)options();
+      else bar.querySelector(".fr-action").click();
+    }
   },{passive:false});
   document.addEventListener("touchcancel",cancel,{passive:true});
   root.addEventListener("scroll",onScroll,{passive:true});

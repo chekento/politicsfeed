@@ -6,7 +6,7 @@ PoliticsFeed verbindet Nachrichten und Originalquellen mit Karten, Wahlstatistik
 
 Melden Sie sich mit dem GitHub-Konto an, das Zugriff auf dieses Repository hat. Öffnen Sie die APK unter Android, um eine vorhandene Lab-Installation mit übereinstimmender Signatur zu aktualisieren. Die [Alpha 0.1.25](https://github.com/chekento/politicsfeed/releases/tag/v0.1.25-alpha) ist eine eigene App.
 
-**Neu in Lab 0.1.55** · Tippen Sie auf **Aktualisieren** oder ziehen Sie die Nachrichten am Seitenanfang nach unten. Der Pfeil daneben zeigt die Auswahl und öffnet den vollständigen Abruf. Im Newsroom finden Sie die Darstellung am Zahnrad. **Neu im Feed** öffnet die seit dem Abruf hinzugekommenen Titel.
+**Neu in Lab 0.1.55** · Tippen Sie auf **Aktualisieren**. Auf Android öffnen Sie die Abrufoptionen über den Pfeil daneben oder indem Sie am Seitenanfang die Überschrift nach unten ziehen. Im Newsroom finden Sie die Darstellung am Zahnrad. **Neu im Feed** öffnet die seit dem Abruf hinzugekommenen Titel.
 
 Öffnen Sie **Mein Feed → Anpassen**, um Themen und Quellenländer auszuwählen. Mit **⋯ → Quelle folgen** stellen Sie eine eigene Quellenauswahl zusammen. Auf der Startseite führt eine Themenkarte zu den Titeln der letzten 24 Stunden und zur Kartenansicht.
 

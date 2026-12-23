@@ -148,3 +148,6 @@ html[data-theme=light] .sidebar .nav-link.active :is(span,svg){color:#005a50}
   html[lang=fr] body .sidebar nav button.nav-link{font-size:9px;white-space:normal;overflow-wrap:normal;line-height:1.05}
   #view .ed-feature .fr-locator{max-width:54%}
 }
+
+#view .fr-hero :is(.title,.fr-stamp){touch-action:pan-x pinch-zoom;user-select:none;-webkit-user-select:none}
+#view .fr-pull{pointer-events:none}

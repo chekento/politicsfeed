@@ -1,6 +1,6 @@
 # Lab 0.1.55 · 23.12.2026
 
-- **Aktualisieren** ist auf Startseite und im Newsroom direkt erreichbar. Am Seitenanfang lässt sich die Liste zum Abruf nach unten ziehen. Über den Pfeil öffnen Sie die Quellenliste und den vollständigen Abruf.
+- **Aktualisieren** ist auf Startseite und im Newsroom direkt erreichbar. Auf Android öffnet das Herunterziehen der Überschrift die Abrufoptionen. Über den Pfeil öffnen Sie die Quellenliste und den vollständigen Abruf.
 - Android bietet einen Schnellabruf für bis zu zwölf passende Katalogfeeds mit Fortschritt und Fehleranzeige. Der Browser prüft die Serverausgabe. Die Versionsprüfung bleibt getrennt.
 - Neue Meldungen lassen sich gesammelt öffnen. Beim Lesen können Sie den Wechsel auf die neue Ausgabe aufschieben. Die Darstellung unterscheidet amtliche und journalistische Quellen auch farblich.
 - Die Ausgabe enthält 1.500 Titel. 358 von 367 aktiven Feeds waren erreichbar. [Anleitung und Datenstand](docs/NEWSROOM-RELEASE-DESK.md)
