@@ -212,7 +212,7 @@
       const link=A(a.title,a.url,"ed-title");
       const sourceLine=E("div","ed-origin");
       sourceLine.append(E("b","",flag(a.country)+" "+source(a)),E("time","",shortTime(a.published_at)));
-      const title=E("h2");title.append(link);
+      const title=E("h2");title.append(link);window.PoliticsRefresh?.badge(a,title);
       story.replaceChildren(sourceLine,title);
       if(a.stale)sourceLine.prepend(E("strong","",window.DeskUI.t("cache")));
       actions.replaceChildren(articleDeskActions(a));

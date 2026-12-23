@@ -366,9 +366,7 @@
       const status=hero.querySelector(".page-status");
       const old=Date.now()-Date.parse(news.last_success_at)>90*60*1000;
       if(old&&status){status.classList.add("de-aged");status.lastChild.textContent="Archiv · "+new Date(news.last_success_at).toLocaleDateString(uiLocale())}
-      if(state.view!=="world"&&location.hostname==="appassets.androidplatform.net"){
-        const refresh=E("a","de-sync",window.DeskUI.t("refresh"));refresh.href="feeds-refresh";hero.append(refresh);
-      }
+
     }
     if(state.view==="dashboard"){
       const row=E("div","de-launch");

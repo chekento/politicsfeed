@@ -24,7 +24,7 @@ jobs:
         run: |
           node --check app.js
           node tests/test_de_atlas.cjs
-          node --test tests/brief.test.cjs tests/europe.test.cjs tests/press.test.cjs tests/release-desk.test.cjs tests/newsroom-search-variants.test.cjs
+          node --test tests/refresh.test.cjs tests/brief.test.cjs tests/europe.test.cjs tests/press.test.cjs tests/release-desk.test.cjs tests/newsroom-search-variants.test.cjs
           python tests/test_android_packaging.py
           python tests/test_release_index.py
       - name: Probe live feeds (separate from local UI)

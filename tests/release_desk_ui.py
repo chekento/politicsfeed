@@ -32,7 +32,59 @@ with ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Quiet,directory=str(r
                 expect(page.locator("html")).to_have_attribute("lang",lang[:2])
                 first=page.locator(".news-main .articles .item").first
                 expect(first).to_be_visible(timeout=12000)
+                manual=page.locator(".fr-hero .fr-action")
+                expect(manual).to_be_visible()
+                expect(manual).to_have_text({"de":"Aktualisieren","en":"Refresh","fr":"Actualiser","es":"Actualizar"}[lang[:2]])
+                assert manual.bounding_box()["height"]>=44 and manual.bounding_box()["y"]<170
+                assert page.evaluate("document.documentElement.scrollWidth")<=width+1
                 screenshot("desk")
+                if width==390:
+                    held=[]
+                    page.route("**/data/news.json",lambda route: held.append(route))
+                    def upcoming():
+                        for j in range(100):
+                            if held:break
+                            page.wait_for_timeout(40)
+                        assert len(held)==1,len(held)
+                        return held.pop()
+                    manual.click()
+                    expect(manual).to_have_attribute("aria-busy","true")
+                    manual.evaluate("e=>e.click()")
+                    upcoming().fulfill(status=503,body="unavailable")
+                    expect(page.locator(".fr-failed")).to_be_visible()
+                    expect(first).to_be_visible()
+                    page.locator(".fr-hide").click()
+                    manual.click()
+                    upcoming().fulfill(path=root/"data/news.json",content_type="application/json")
+                    expect(page.locator(".fr-success")).to_contain_text("Keine neuen Titel")
+                    page.locator(".fr-hide").click()
+                    page.evaluate("""() => {
+                      const el=document.querySelector('.fr-hero h1');
+                      for(const [type,y] of [['touchstart',110],['touchmove',230],['touchend',230]]){
+                        const pt=new Touch({identifier:1,target:el,clientX:40,clientY:y});
+                        el.dispatchEvent(new TouchEvent(type,{bubbles:true,cancelable:true,touches:type==='touchend'?[]:[pt],changedTouches:[pt]}));
+                      }
+                    }""")
+                    req=upcoming()
+                    new=page.evaluate("""() => {
+                        const s=structuredClone(localNewsEdition.snapshot);
+                        s.checked_at=s.last_success_at=new Date(Date.parse(s.checked_at)+1000).toISOString();
+                        s.articles.unshift({...s.articles[0],id:"manual-test",title:"Refresh Test",url:"https://example.org/new",published_at:s.checked_at});
+                        window.keptCard=document.querySelector('.news-main .item');
+                        window.scrollTo({top:500,behavior:'instant'});return s;
+                    }""")
+                    req.fulfill(json=new)
+                    page.wait_for_function("() => !rssRefreshBusy && !!pendingNewsSnapshot")
+                    assert page.evaluate("window.scrollY>300&&window.keptCard===document.querySelector('.news-main .item')")
+                    page.locator(".fr-float").click()
+                    expect(page.locator(".fr-open")).to_contain_text("Neu im Feed · 1")
+                    page.locator(".fr-open").click()
+                    expect(page.locator(".bf-detail")).to_contain_text("Refresh Test")
+                    page.keyboard.press("Escape")
+                    page.unroute("**/data/news.json")
+                    page.reload(wait_until="domcontentloaded")
+                    expect(first).to_be_visible(timeout=16000)
+                    print("Manual refresh, retry, deduplication, pull, reading position and new-only sheet passed",flush=True)
                 page.locator(".ed-launchers .bf-open").first.click()
                 page.locator(".bf-manage").click()
                 page.locator('.bf-tags [data-key="law"]').click()
@@ -323,6 +375,20 @@ with ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Quiet,directory=str(r
             width=390
             expect(page.locator(".bf-card").first.locator(".bf-bars rect")).to_have_count(6)
             screenshot("home")
+            expect(page.locator(".fr-hero .fr-action")).to_have_attribute("href",page.evaluate("document.querySelector('.fr-action').getAttribute('href')"))
+            quick=page.locator(".fr-hero .fr-action").get_attribute("href")
+            assert quick.startswith("feeds-refresh?lang=de&ids=") and quick.count("%2C")==11,quick
+            page.locator(".fr-more").click()
+            expect(page.locator(".fr-sources span")).to_have_count(12)
+            expect(page.locator(".fr-all")).to_have_attribute("href","feeds-refresh?lang=de")
+            screenshot("refresh")
+            page.keyboard.press("Escape")
+            page.evaluate("PoliticsRefresh.nativeEvent(0,0,12,0);PoliticsRefresh.nativeEvent(0,8,12,0);PoliticsRefresh.nativeEvent(0,6,12,0)")
+            expect(page.locator(".fr-hero .fr-action")).to_have_text("8 / 12")
+            screenshot("progress")
+            page.evaluate("PoliticsRefresh.nativeEvent(3,0,0,0)")
+            expect(page.locator(".fr-failed")).to_be_visible()
+            page.locator(".fr-hide").click()
             page.locator(".bf-card").first.click()
             expect(page.locator(".bf-detail .bf-go-map")).to_be_visible()
             screenshot("topic")

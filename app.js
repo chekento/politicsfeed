@@ -654,7 +654,10 @@ function articleItem(a,priorityInfo=null){
     }else details.append(E("p","note","Keine besonderen Signale innerhalb der aktuellen Auswahl. Reihenfolge nach Datum."));
     body.append(details);
   }
-  append(box,origin,body,articleDeskActions(a));window.Press.articleRow(a,box);return box;
+  append(box,origin,body,articleDeskActions(a));window.Press.articleRow(a,box);
+  box.dataset.sourceKind=a.type;
+  window.PoliticsRefresh?.badge(a,title);
+  return box;
 }
 function articleDeskActions(a){return window.DeskUI.tools(a)}
 function paintReadingList(panel){
@@ -1157,7 +1160,6 @@ function governmentTimeline(){
 function newsroom(){
   const h=hero("GLOBAL NEWS INTELLIGENCE","Newsroom","Politische Schlagzeilen aus kuratierten, öffentlich angebotenen RSS-Feeds. Quellen und Abrufzeiten bleiben sichtbar. Keine Artikelvolltexte, keine synthetischen Nachrichten und keine vermeintlichen Live-Wahlergebnisse.");
   const actions=E("div","hero-actions");append(actions,B(L("configureDashboard"),()=>changeView("dashboard"),"btn primary"),B(L("newsRadar"),()=>changeView("elections"),"btn outline"),B(L("countryMap"),()=>changeView("world"),"btn outline"),B(L("sourceStatus"),()=>changeView("sources"),"btn outline"));
-  if(location.hostname==="appassets.androidplatform.net"){const live=E("a","btn outline",L("nativeFeedRefresh"));live.href="feeds-refresh";actions.append(live)}
   h.append(actions);view.append(h);
   const nav=E("div","pill-row inst-news-tabs");nav.setAttribute("role","group");nav.setAttribute("aria-label",L("news"));
   for(const [institutional,label] of [[false,L("instHeadlines")],[true,L("instTab")]]){
@@ -2344,11 +2346,19 @@ async function refreshNewsSnapshot({automatic=false,nativeStored=false}={}) {
     if(rssLastAttempt&&Date.now()-rssLastAttempt<RSS_AUTO_INTERVAL_MS)return;
   }
   rssRefreshBusy=true;rssLastAttempt=Date.now();showRssStatus();
+  const ui=window.PoliticsRefresh;
+  let outcome="failed";
+  ui?.begin();
   try{
     const result=await window.PoliticsSnapshotSync.refresh({fetcher:fetch,prior:pendingNewsSnapshot||localNewsEdition.snapshot});
+    outcome="success";
     if(result.status==="updated"){
+      ui?.updated(localNewsEdition.snapshot,result.snapshot);
       const editing=document.activeElement?.matches("input,select,textarea,[contenteditable]");
-      if(automatic&&((state.view==="news"&&window.scrollY>=250)||editing)){
+      const reading=(state.view==="news"||state.view==="dashboard")&&window.scrollY>=160;
+      const unsent=view.querySelector("#news-search");
+      if(reading||editing||document.querySelector("dialog[open]")||
+          (unsent&&unsent.value!==state.search)||(!automatic&&!["news","dashboard"].includes(state.view))){
         pendingNewsSnapshot=result.snapshot;rssRefreshMessage=L("pendingRssTitle");paintPendingRss();
       }else{
         localNewsEdition.snapshot=result.snapshot;pendingNewsSnapshot=null;useNewsEditions();
@@ -2357,17 +2367,19 @@ async function refreshNewsSnapshot({automatic=false,nativeStored=false}={}) {
       }
       showRssStatus();
     }else{
-      if(!automatic&&pendingNewsSnapshot)applyPendingRss();
-      else rssRefreshMessage="Quellenstand unverändert; bisheriger Snapshot bleibt sichtbar.";
+      if(!pendingNewsSnapshot)ui?.updated(localNewsEdition.snapshot,localNewsEdition.snapshot);
+      rssRefreshMessage="Quellenstand unverändert; bisheriger Snapshot bleibt sichtbar.";
       showRssStatus();
     }
   }catch(error){
+    outcome="failed";
     rssRefreshMessage="Abgleich fehlgeschlagen; bisherige Nachrichten bleiben verfügbar.";
     showRssStatus();
     console.warn("PoliticsFeed RSS refresh blocked:",error?.message||"Ungültiger Snapshot");
   }finally{
     rssRefreshBusy=false;
     showRssStatus();
+    ui?.finish(outcome);
   }
 }
 
@@ -2619,6 +2631,7 @@ function render(){
   window.PoliticsDE.decorate();
   window.PoliticsUX.enhance();
   window.Press.enhance();
+  window.PoliticsRefresh?.mount();
   catalogNeedsRender=false;paintLiveCatalog();
   renderNewsCache=null;renderSourceIndex=null;
 }
