@@ -2,27 +2,27 @@
 
 Mit PoliticsFeed kannst du politische Nachrichten bis zum ursprünglichen Herausgeber verfolgen, Wahlergebnisse vergleichen und nachsehen, welche Institution für ein Land zuständig ist. Die App läuft auf Android und im Browser.
 
-**[PoliticsFeed-0.1.54-lab.apk](https://github.com/chekento/politicsfeed/releases/download/v0.1.54-lab/PoliticsFeed-0.1.54-lab.apk)** · [Lab 0.1.54 mit Prüfsumme](https://github.com/chekento/politicsfeed/releases/tag/v0.1.54-lab) · [Quellstand](https://github.com/chekento/politicsfeed/tree/v0.1.54-lab) · [Anleitung](https://github.com/chekento/politicsfeed/blob/v0.1.54-lab/docs/NEWSROOM-RELEASE-DESK.md)
+**[PoliticsFeed-0.1.55-lab.apk](https://github.com/chekento/politicsfeed/releases/download/v0.1.55-lab/PoliticsFeed-0.1.55-lab.apk)** · [Lab 0.1.55 mit Prüfsumme](https://github.com/chekento/politicsfeed/releases/tag/v0.1.55-lab) · [Quellstand](https://github.com/chekento/politicsfeed/tree/v0.1.55-lab) · [Anleitung](https://github.com/chekento/politicsfeed/blob/v0.1.55-lab/docs/NEWSROOM-RELEASE-DESK.md)
 
-**Privater Android-Test vom 21. Dezember 2026.** Melde dich mit einem GitHub-Konto an, das auf dieses Repository zugreifen kann. Öffne die heruntergeladene APK unter Android, um eine vorhandene Lab-Installation mit gleicher Signatur direkt zu aktualisieren. Im Menü oben rechts findest du die Versionsnummer und die manuelle Updateprüfung.
+**Privater Android-Test vom 23. Dezember 2026.** Melde dich mit einem GitHub-Konto an, das auf dieses Repository zugreifen kann. Öffne die heruntergeladene APK unter Android, um eine vorhandene Lab-Installation mit gleicher Signatur direkt zu aktualisieren. Im Menü oben rechts findest du die Versionsnummer und die manuelle Updateprüfung.
 
-## Was dich in Lab 0.1.54 erwartet
+## Nachrichten auf Knopfdruck
 
-**Mein Feed** ist von der Startseite und aus dem Newsroom erreichbar. Unter **Anpassen** kombinierst du Themen und Länder. Mit **⋯ → Quelle folgen** stellst du unter **Meine Quellen** eine eigene Liste zusammen. Die Merkliste enthält deine Lesezeichen für diese Sitzung.
+Tippe auf **Aktualisieren**. Auf Android fragt der Schnellabruf bis zu zwölf passende Quellen ab. Tippe auf den Pfeil neben der Schaltfläche oder ziehe die Überschrift am Seitenanfang nach unten, um die Auswahl zu sehen. Dort kannst du auch **Gesamten Katalog abrufen** wählen. Das kostet mehr Daten und Zeit. Der Browser prüft die aktuelle Ausgabe des Webservers.
 
-**Auf der Startseite** zeigen die kleinen Diagramme je sechs Vierstundenabschnitte bis zum letzten Abruf. Tippe auf ein Thema für die Titel und dann auf **Treffer auf der Karte**. Unter **Thema und Zeit** kannst du Suchbegriff, Rubrik, Zeitraum und Quellenart kombinieren. Die Weltkarte und **EU 27** zeigen das Land der Quelle. Der Ereignisort kann abweichen.
+**Neu im Feed** fasst die Titel zusammen, die in der vorigen Ausgabe noch fehlten. Wenn du gerade weiter unten liest, kannst du mit **Später** an deiner Stelle bleiben. Über das runde Symbol öffnest du die bereitliegende Ausgabe. Bei einem vollständigen Ausfall bleibt die bisherige Ausgabe verfügbar.
 
-**Über die Lupe** suchst du einen deutschen Ort oder eine Postleitzahl. Neben dem gewünschten Treffer öffnet **Region** die getrennten Listen für Ort, Kreis und Bundesland. Gleiche Überschriften werden in den Trefferlisten gebündelt. Die zusätzlichen Links findest du unter **Weitere Fundstellen**.
+Auf der Startseite zeigt dir die Karte über der Schlagzeile, aus welchem Land die Quelle stammt. Tippe auf den Ländernamen, um die zugehörigen Meldungen auf der Karte zu öffnen.
 
 <p>
-  <a href="docs/repository/lab54-home.jpg"><img src="docs/repository/lab54-home.jpg" alt="Start mit Themenverlauf" width="226"></a>
-  <a href="docs/repository/lab54-mine.jpg"><img src="docs/repository/lab54-mine.jpg" alt="Mein Feed für ein Thema und ein Quellenland" width="226"></a>
-  <a href="docs/repository/lab54-lawmap.jpg"><img src="docs/repository/lab54-lawmap.jpg" alt="EU-Themenkarte für Parlament und Recht über 24 Stunden" width="226"></a>
+  <a href="docs/repository/lab55-home.jpg"><img src="docs/repository/lab55-home.jpg" alt="Startseite mit Aktualisieren und Quellenland" width="226"></a>
+  <a href="docs/repository/lab55-refresh.jpg"><img src="docs/repository/lab55-refresh.jpg" alt="Schnellabruf und Gesamtkatalog" width="226"></a>
+  <a href="docs/repository/lab55-desk.jpg"><img src="docs/repository/lab55-desk.jpg" alt="Newsroom mit Nachrichten und Quellen" width="226"></a>
 </p>
 
-Diese Ansichten stammen aus dem mobilen Chromium-Test. Die Ausgabe vom 21. Dezember enthält 1.500 Titel aus 344 Feeds, davon 1.162 Titel aus allen 27 Mitgliedstaaten der EU. Von 367 Abrufen waren 351 erfolgreich. 17 Feeds sind neu. Unter **Feeds abrufen** aktualisierst du die Ausgabe.
+Diese Ansichten stammen aus dem mobilen Chromium-Test. Die Ausgabe vom 23. Dezember 2026 enthält 1.500 Titel aus 349 Feeds, davon 1.119 Titel aus allen 27 Mitgliedstaaten der EU. Von 367 Abrufen waren 358 erfolgreich. Beim Schnellabruf behalten die übrigen Quellen ihren vorherigen Stand.
 
-Das [Update von 0.1.53 im Android-15-Emulator](https://github.com/chekento/politicsfeed/actions/runs/50909269610) und die [Paketprüfung](https://github.com/chekento/politicsfeed/actions/runs/50909269616) sind auf GitHub dokumentiert. Die [Alpha 0.1.25](https://github.com/chekento/politicsfeed/releases/tag/v0.1.25-alpha) bleibt ein eigener Installationskanal. [Früherer Entwicklungszweig](https://github.com/chekento/politicsfeed/tree/development/election-archives-source-20261123)
+Das [Update von 0.1.54 im Android-15-Emulator](https://github.com/chekento/politicsfeed/actions/runs/51218997117), die [Browserprüfung](https://github.com/chekento/politicsfeed/actions/runs/51218935316) und die [Paketprüfung](https://github.com/chekento/politicsfeed/actions/runs/51218997128) sind auf GitHub dokumentiert. Die [Alpha 0.1.25](https://github.com/chekento/politicsfeed/releases/tag/v0.1.25-alpha) bleibt ein eigener Installationskanal. [Früherer Entwicklungszweig](https://github.com/chekento/politicsfeed/tree/development/election-archives-source-20261123)
 
 ## Weitere Ansichten vom 25. November 2026
 
