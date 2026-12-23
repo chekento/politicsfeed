@@ -818,6 +818,7 @@ function newsCollectionHistory(){
 
 function dashboard(){
   view.append(hero("GLOBAL POLITICAL INTELLIGENCE",L("dashboard"),L("dashboardLead")));
+  const updateNotice=E("section","panel rss-update-notice");updateNotice.hidden=true;view.append(updateNotice);paintPendingRss();
   const cards=E("section","dashboard-grid");cards.setAttribute("aria-label","Interaktive Datenübersicht");
   const archiveEditions=[...internationalElections.values()].reduce((total,record)=>total+record.editions.length,0);
   const rows=[["Nachrichtenquellen",catalog.sources.filter(s=>s.enabled).length,"Aktiv konfigurierte Feeds","news"],
@@ -2311,7 +2312,7 @@ function paintPendingRss(){
  const notice=view.querySelector('.rss-update-notice');if(!notice)return;
  notice.replaceChildren();notice.hidden=!pendingNewsSnapshot;if(!pendingNewsSnapshot)return;
  notice.setAttribute("aria-label",L("pendingRssTitle"));notice.setAttribute("role","status");
- notice.append(E("strong","",L("pendingRssTitle")),info(L("pendingRssHelp")),B(L("showNewRss"),applyPendingRss,"btn primary"),B(L("later"),()=>{notice.hidden=true},"btn outline"));
+ notice.append(E("strong","",L("pendingRssTitle")),info(L("pendingRssHelp")),B(L("showNewRss"),applyPendingRss,"btn primary"),B(L("later"),()=>{notice.hidden=true;window.PoliticsRefresh?.paint()},"btn outline"));
 }
 function useNewsEditions(){
  const current=window.PoliticsSnapshotSync.mergeEdition(localNewsEdition,liveNewsEdition);
@@ -2559,7 +2560,7 @@ function settings(){
     p.append(headline("Android · Nachrichten-Abgleich"),
       info(L("nativeFeedNote")));
     for(const [path,label] of [
-      ["feeds-refresh",L("nativeFeedRefresh")],
+      ["feeds-refresh?lang="+uiLocale(),L("nativeFeedRefresh")],
       ["snapshot-sync","Jetzt online abgleichen"],
       ["snapshot-auto","Automatischen Abgleich aktivieren / einstellen"],
       ["snapshot-opt-out","Automatischen Abgleich deaktivieren"],

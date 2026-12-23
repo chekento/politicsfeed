@@ -1,4 +1,15 @@
-# PoliticsFeed Lab 0.1.54
+# PoliticsFeed Lab 0.1.55
+
+## Nachrichten aktualisieren
+
+Tippen Sie auf **Aktualisieren** oder ziehen Sie die Nachrichten am Seitenanfang nach unten. Der Pfeil daneben zeigt die Auswahl und öffnet den vollständigen Abruf. Im Newsroom finden Sie die Darstellung am Zahnrad. **Neu im Feed** öffnet die seit dem Abruf hinzugekommenen Titel.
+
+- Auf Android fragt der Schnellabruf bis zu zwölf aktivierte Katalogfeeds ab. Die Auswahl berücksichtigt die Filter für Land, Region, Quellentyp und Einzelquelle. Gefolgte Quellen haben Vorrang. Beim weltweiten Überblick berücksichtigt die App auch gemerkte Länder. Eigene Feed-URLs sind ausgenommen.
+- Bestätigen Sie den direkten HTTPS-Abruf. Die Herausgeber sehen Ihre IP-Adresse. Sie können die Bestätigung für genau diese Auswahl bis zum Schließen der App merken. Der vollständige Abruf benötigt eine gesonderte Bestätigung und umfasst auch ausgeblendete Quellen.
+- Der Schnellabruf hat ein Zeitbudget von 15 Sekunden für die Quellenanfragen, der Gesamtabruf zwei Minuten. Verarbeitung und Speicherung kommen hinzu. Die Fortschrittsanzeige zählt abgeschlossene Anfragen, das Ergebnis zeigt erfolgreiche Abrufe. Bei einem Ausfall bleiben gespeicherte Titel im Rahmen der Begrenzung erhalten. Bei einem vollständigen Fehlschlag bleibt die gesamte bisherige Ausgabe bestehen.
+- **Stand** gibt den Zeitpunkt der Ausgabe an. Beim Schnellabruf behalten die übrigen Quellen ihren älteren Datenstand. **Neu** bedeutet, dass Link und Kennung in der vorigen Ausgabe fehlten. Die Liste enthält Titel des aktuellen Abrufs aus allen eingeblendeten Quellen. Ein neu erfasster Titel kann schon früher veröffentlicht worden sein.
+- Wenn Sie weiter unten lesen oder gerade etwas eingeben, erscheint die neue Ausgabe zunächst als Hinweis. Sie entscheiden, wann Sie wechseln. Beim Zurückscrollen erscheint das runde Aktualisierungssymbol.
+- Im Browser fragt die Schaltfläche die aktuelle Ausgabe des Webservers ab. Die Prüfung auf neue APK-Versionen bleibt getrennt im Menü.
 
 ## Mein Feed und Quellen
 
@@ -45,45 +56,45 @@ Der **Politiküberblick** stellt bis zu sechs politische Titel unterschiedlicher
 
 Mit dem Lesezeichen oben rechts merken Sie einen Beitrag. Die Merkliste umfasst bis zu 100 Titel und endet beim Neuladen der App. Über **⋯** öffnen Sie das Original, kopieren oder teilen den Link auf unterstützten Geräten, filtern nach Quelle oder vergleichen ähnliche Meldungen anderer Anbieter. Die Ähnlichkeitssuche vergleicht Wörter. Ein Treffer belegt keine inhaltliche Übereinstimmung.
 
-## Abruf am 21. Dezember 2026 um 22.48 Uhr MEZ
+## Abruf am 23. Dezember 2026 um 02.12 Uhr MEZ
 
-| Quellengebiet | Aktiviert | Hinzugefügt | Abruf erfolgreich | Mit gespeicherten Titeln | Titel |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| Belgien | 4 | 0 | 3 | 3 | 19 |
-| Bulgarien | 2 | 0 | 2 | 2 | 31 |
-| Dänemark | 3 | 1 | 3 | 3 | 12 |
-| Deutschland | 133 | 8 | 130 | 127 | 563 |
-| Estland | 3 | 1 | 3 | 3 | 13 |
-| Finnland | 3 | 0 | 3 | 3 | 12 |
-| Frankreich | 4 | 0 | 4 | 4 | 14 |
-| Griechenland | 3 | 1 | 2 | 2 | 18 |
-| Irland | 3 | 1 | 3 | 3 | 13 |
-| Italien | 3 | 0 | 3 | 3 | 28 |
-| Kroatien | 3 | 0 | 2 | 2 | 55 |
-| Lettland | 3 | 1 | 3 | 3 | 35 |
-| Litauen | 3 | 0 | 1 | 1 | 1 |
-| Luxemburg | 3 | 1 | 3 | 3 | 23 |
-| Malta | 3 | 0 | 1 | 1 | 16 |
-| Niederlande | 3 | 0 | 3 | 3 | 12 |
-| Österreich | 3 | 0 | 3 | 3 | 13 |
-| Polen | 4 | 0 | 4 | 4 | 35 |
-| Portugal | 2 | 0 | 2 | 2 | 48 |
-| Rumänien | 3 | 0 | 3 | 3 | 25 |
-| Schweden | 5 | 0 | 5 | 5 | 26 |
-| Slowakei | 2 | 0 | 2 | 2 | 21 |
-| Slowenien | 2 | 0 | 1 | 1 | 12 |
-| Spanien | 4 | 0 | 4 | 4 | 26 |
-| Tschechien | 3 | 0 | 3 | 3 | 24 |
-| Ungarn | 3 | 0 | 3 | 3 | 47 |
-| Zypern | 1 | 0 | 1 | 1 | 20 |
-| EU einschließlich Deutschland | 211 | 14 | 200 | 197 | 1162 |
-| USA | 49 | 3 | 49 | 49 | 115 |
-| Großbritannien | 25 | 0 | 24 | 23 | 61 |
-| Australien | 18 | 0 | 18 | 16 | 23 |
-| Kanada | 25 | 0 | 24 | 23 | 47 |
-| Weltweit einschließlich weiterer Gebiete | 367 | 17 | 351 | 344 | 1500 |
+| Quellengebiet | Aktiviert | Abruf erfolgreich | Mit gespeicherten Titeln | Titel |
+| --- | ---: | ---: | ---: | ---: |
+| Belgien | 4 | 3 | 3 | 20 |
+| Bulgarien | 2 | 2 | 2 | 32 |
+| Dänemark | 3 | 3 | 3 | 12 |
+| Deutschland | 133 | 131 | 126 | 521 |
+| Estland | 3 | 2 | 2 | 6 |
+| Finnland | 3 | 3 | 3 | 12 |
+| Frankreich | 4 | 4 | 4 | 14 |
+| Griechenland | 3 | 2 | 2 | 23 |
+| Irland | 3 | 3 | 3 | 13 |
+| Italien | 3 | 3 | 3 | 31 |
+| Kroatien | 3 | 3 | 3 | 52 |
+| Lettland | 3 | 3 | 3 | 26 |
+| Litauen | 3 | 3 | 3 | 14 |
+| Luxemburg | 3 | 3 | 3 | 29 |
+| Malta | 3 | 3 | 3 | 26 |
+| Niederlande | 3 | 3 | 3 | 12 |
+| Österreich | 3 | 3 | 3 | 12 |
+| Polen | 4 | 4 | 4 | 47 |
+| Portugal | 2 | 2 | 2 | 54 |
+| Rumänien | 3 | 3 | 3 | 18 |
+| Schweden | 5 | 5 | 5 | 27 |
+| Slowakei | 2 | 2 | 2 | 18 |
+| Slowenien | 2 | 2 | 2 | 14 |
+| Spanien | 4 | 4 | 4 | 25 |
+| Tschechien | 3 | 3 | 3 | 23 |
+| Ungarn | 3 | 2 | 2 | 19 |
+| Zypern | 1 | 1 | 1 | 19 |
+| EU einschließlich Deutschland | 211 | 205 | 200 | 1119 |
+| USA | 49 | 49 | 49 | 141 |
+| Großbritannien | 25 | 24 | 23 | 89 |
+| Australien | 18 | 18 | 16 | 24 |
+| Kanada | 25 | 24 | 23 | 39 |
+| Weltweit einschließlich weiterer Gebiete | 367 | 358 | 349 | 1500 |
 
-Alle 17 neuen Feeds haben Titel geliefert. Von 367 Abrufen schlugen 16 fehl. Unter den 351 erfolgreichen Feeds trugen 344 mindestens einen Titel zur Ausgabe bei. Mehrere Feeds können von demselben Herausgeber stammen. Die Ausgabe enthält Titel und Links, keine Volltexte. Die Herausgeber können den Zugang beschränken.
+Von 367 Abrufen schlugen neun fehl. Unter den 358 erfolgreichen Feeds trugen 349 mindestens einen Titel zur Ausgabe bei. Mehrere Feeds können von demselben Herausgeber stammen. Die Ausgabe enthält Überschriften und Verweise auf die Originalseiten.
 
 Bei mehr als 1.500 Titeln reserviert die Auswahl zunächst nationale Meldungen und anschließend einen aktuellen Titel je lieferndem Feed. Danach berücksichtigt sie je Quellenland die bis zu zwölf neuesten Titel aus den sieben Tagen vor der jüngsten datierten Meldung, soweit vorhanden. Weitere Plätze werden nach Zeitstempel vergeben. Diese Regel garantiert keine Mindestzahl. Beim aktuellen Abruf lieferten zwei litauische Feeds HTTP 403. Für Litauen ist daher nur ein Titel enthalten.
 

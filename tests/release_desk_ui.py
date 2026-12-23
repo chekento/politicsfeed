@@ -38,6 +38,9 @@ with ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Quiet,directory=str(r
                 assert manual.bounding_box()["height"]>=44 and manual.bounding_box()["y"]<170
                 assert page.evaluate("document.documentElement.scrollWidth")<=width+1
                 screenshot("desk")
+                if width==320 and os.environ.get("PF_SHOW_UI")=="true":
+                    data=base64.b64encode(page.screenshot(type="jpeg",quality=75)).decode()
+                    for n in range(0,len(data),3000): print("PFTEST_small "+data[n:n+3000],flush=True)
                 if width==390:
                     held=[]
                     page.route("**/data/news.json",lambda route: held.append(route))
@@ -76,6 +79,9 @@ with ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Quiet,directory=str(r
                     req.fulfill(json=new)
                     page.wait_for_function("() => !rssRefreshBusy && !!pendingNewsSnapshot")
                     assert page.evaluate("window.scrollY>300&&window.keptCard===document.querySelector('.news-main .item')")
+                    expect(page.locator(".rss-update-notice .btn.primary")).to_be_visible()
+                    expect(page.locator(".fr-float")).to_be_hidden()
+                    page.locator(".rss-update-notice .btn.outline").click()
                     page.locator(".fr-float").click()
                     expect(page.locator(".fr-open")).to_contain_text("Neu im Feed · 1")
                     page.locator(".fr-open").click()
@@ -375,7 +381,6 @@ with ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Quiet,directory=str(r
             width=390
             expect(page.locator(".bf-card").first.locator(".bf-bars rect")).to_have_count(6)
             screenshot("home")
-            expect(page.locator(".fr-hero .fr-action")).to_have_attribute("href",page.evaluate("document.querySelector('.fr-action').getAttribute('href')"))
             quick=page.locator(".fr-hero .fr-action").get_attribute("href")
             assert quick.startswith("feeds-refresh?lang=de&ids=") and quick.count("%2C")==11,quick
             page.locator(".fr-more").click()

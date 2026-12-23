@@ -2,11 +2,13 @@
 
 PoliticsFeed verbindet Nachrichten und Originalquellen mit Karten, Wahlstatistiken und Parlamentsdaten. Die App läuft auf Android und im Browser.
 
-**[PoliticsFeed-0.1.54-lab.apk](https://github.com/chekento/politicsfeed/releases/download/v0.1.54-lab/PoliticsFeed-0.1.54-lab.apk)** · [Privater Lab-Test mit Prüfsumme](https://github.com/chekento/politicsfeed/releases/tag/v0.1.54-lab) · [Änderungen](CHANGELOG.md)
+**[PoliticsFeed-0.1.55-lab.apk](https://github.com/chekento/politicsfeed/releases/download/v0.1.55-lab/PoliticsFeed-0.1.55-lab.apk)** · [Privater Lab-Test mit Prüfsumme](https://github.com/chekento/politicsfeed/releases/tag/v0.1.55-lab) · [Änderungen](CHANGELOG.md)
 
 Melden Sie sich mit dem GitHub-Konto an, das Zugriff auf dieses Repository hat. Öffnen Sie die APK unter Android, um eine vorhandene Lab-Installation mit übereinstimmender Signatur zu aktualisieren. Die [Alpha 0.1.25](https://github.com/chekento/politicsfeed/releases/tag/v0.1.25-alpha) ist eine eigene App.
 
-**Neu in Lab 0.1.54** · Öffnen Sie **Mein Feed → Anpassen**, um Themen und Quellenländer auszuwählen. Mit **⋯ → Quelle folgen** stellen Sie eine eigene Quellenauswahl zusammen. Auf der Startseite führt eine Themenkarte zu den Titeln der letzten 24 Stunden und zur Kartenansicht.
+**Neu in Lab 0.1.55** · Tippen Sie auf **Aktualisieren** oder ziehen Sie die Nachrichten am Seitenanfang nach unten. Der Pfeil daneben zeigt die Auswahl und öffnet den vollständigen Abruf. Im Newsroom finden Sie die Darstellung am Zahnrad. **Neu im Feed** öffnet die seit dem Abruf hinzugekommenen Titel.
+
+Öffnen Sie **Mein Feed → Anpassen**, um Themen und Quellenländer auszuwählen. Mit **⋯ → Quelle folgen** stellen Sie eine eigene Quellenauswahl zusammen. Auf der Startseite führt eine Themenkarte zu den Titeln der letzten 24 Stunden und zur Kartenansicht.
 
 Unter **Karte → Nachrichten → Thema und Zeit** kombinieren Sie eine Rubrik mit einem Suchbegriff, dem Zeitraum und der Quellenart. Die Lupe zeigt neben der Ortsauswahl den Zugang **Region**, der lokale Nennungen und Landesmeldungen getrennt aufführt.
 
@@ -28,7 +30,7 @@ In der Weltkarte vergrößern Sie einen Bereich mit zwei Fingern. Tippen Sie ein
 
 Diese Aufnahmen zeigen das Dashboard und den Atlas aus Lab 0.1.49 im mobilen Chromium-Test mit 390 Pixeln Breite. Die Android-Funktionen wurden im Browser simuliert.
 
-Lab 0.1.54 ist ein privater Android-Teststand. Der Prüfnachweis gehört zur jeweiligen APK. Bitte verwenden Sie für ein Update denselben Lab-Kanal.
+Lab 0.1.55 ist ein privater Android-Teststand. Der Prüfnachweis gehört zur jeweiligen APK. Bitte verwenden Sie für ein Update denselben Lab-Kanal.
 
 ## Themen und Datenabdeckung
 

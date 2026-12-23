@@ -150,6 +150,13 @@
     return "";
   }
   function paint(){
+    const aux=view.querySelector(".android-sync");
+    if(aux){
+      let note=aux.querySelector(".fr-aux");
+      if(!note){note=E("div","fr-aux");note.setAttribute("role","status");aux.querySelector("a")?.after(note)}
+      note.replaceChildren(E("span","",message()));
+      if(pendingNewsSnapshot)note.append(B(t("pending"),applyPendingRss,"btn outline"));
+    }
     if(!bar?.isConnected)return;
     const running=busy(),pending=!!pendingNewsSnapshot,rows=received.length?newRows():[];
     const label=running?(total?done+" / "+total:t("loading")):t("refresh");
@@ -183,7 +190,7 @@
   function onScroll(fromPaint=false){
     if(!floating?.isConnected)return;
     const y=window.scrollY;
-    if(y<190)floating.hidden=true;
+    if(y<160||view.querySelector(".rss-update-notice:not([hidden])"))floating.hidden=true;
     else if(busy()||pendingNewsSnapshot||y<position-2||fromPaint===true)floating.hidden=false;
     else if(y>position+2)floating.hidden=true;
     position=y;
@@ -229,7 +236,7 @@
     cancel();
     floating?.remove();bar=null;floating=null;
     document.documentElement.classList.toggle("fr-page",supported());
-    if(!supported())return;
+    if(!supported()){paint();return}
     const hero=view.querySelector(".hero");if(!hero)return;
     bar=hero;hero.classList.add("fr-hero");
     hero.querySelector(".page-status")?.remove();
