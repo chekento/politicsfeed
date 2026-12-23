@@ -107,4 +107,37 @@ public class NativeFeedRefreshTest {
         input.add(headline("three",11,"DE","HE",false).put("source_id","state"));
         assertEquals("three", NativeFeedRefresh.snapshotArticles(input,2).get(1).getString("id"));
     }
+
+    @Test public void quickRefreshOnlyContactsSelectionAndPreservesOtherSources()throws Exception {
+        JSONArray catalog=new JSONArray().put(source("left")).put(source("right")).put(source("third"));
+        JSONObject prior=NativeFeedRefresh.collect(catalog,null,now,s->xml(rss("Old", "https://example.org/"+s.getString("id"))));
+        AtomicInteger completed=new AtomicInteger();
+        JSONObject after=NativeFeedRefresh.collect(catalog,prior,now.plusSeconds(60),s->{
+            String id=s.getString("id");
+            if("third".equals(id))throw new AssertionError("Unexpected network call");
+            if("right".equals(id))throw new IOException("HTTP 403");
+            return xml(rss("New","https://example.org/new"));
+        },NativeFeedRefresh.selection("left,right"),(done,total)->{
+            assertEquals(2,total);completed.accumulateAndGet(done,Math::max);
+        });
+        assertEquals(2,completed.get());
+        assertEquals(1,after.getJSONObject("refresh").getInt("succeeded"));
+        assertEquals(3,after.getJSONArray("articles").length());
+        assertEquals(1,after.getJSONObject("summary").getInt("stale_articles"));
+        assertEquals(now.toString(),after.getJSONArray("sources").getJSONObject(2).getString("last_success_at"));
+        assertEquals(now.toString(),after.getJSONArray("sources").getJSONObject(1).getString("last_success_at"));
+        assertFalse(prior.getJSONArray("articles").getJSONObject(1).getBoolean("stale"));
+    }
+    @Test public void invalidQuickScopeDoesNotFallBackToFullRefresh()throws Exception {
+        for(String bad:new String[]{"","bad,","x","x1,x1","https://example.org","a1,a2,a3,a4,a5,a6,a7,a8,a9,b1,b2,b3,b4"}){
+            try{NativeFeedRefresh.selection(bad);fail(bad);}catch(IllegalArgumentException expected){}
+        }
+        for(String id:new String[]{"other","off"}){
+            try{
+                NativeFeedRefresh.collect(new JSONArray().put(source("on")).put(source("off").put("enabled",false)),null,now,
+                    s->{throw new AssertionError("Unexpected network call");},NativeFeedRefresh.selection(id),(d,t)->{});
+                fail();
+            }catch(IllegalArgumentException expected){}
+        }
+    }
 }

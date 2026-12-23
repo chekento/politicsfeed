@@ -191,7 +191,9 @@ public final class MainActivity extends Activity {
                     return true;
                 }
                 if (isPackagedAppUrl(uri) && (ASSET_ROOT + "feeds-refresh").equals(uri.getPath())) {
-                    if (request.hasGesture()) confirmDirectFeedRefresh();
+                    if (request.isForMainFrame() && request.hasGesture() && foreground
+                            && view.getUrl()!=null && isPackagedAppUrl(Uri.parse(view.getUrl())))
+                        confirmDirectFeedRefresh(uri);
                     return true;
                 }
                 if (isPackagedAppUrl(uri) && (ASSET_ROOT + "settings-export").equals(uri.getPath())) {
@@ -383,28 +385,79 @@ public final class MainActivity extends Activity {
         },"politicsfeed-user-feed").start();
     }
 
-    private void confirmDirectFeedRefresh() {
-        if (snapshotBusy) {Toast.makeText(this,"Ein Nachrichten-Abgleich läuft bereits",Toast.LENGTH_SHORT).show();return;}
-        new AlertDialog.Builder(this).setTitle("Amtliche und journalistische Feeds jetzt abrufen?")
-            .setMessage("Einmaliger direkter HTTPS-Abruf der aktivierten Feeds im eingebauten Quellenkatalog. Die Anbieter sehen Ihre IP-Adresse. Standort, Suchbegriffe, Merklisten und persönliche Quellenlinks werden nicht übertragen. Der Abruf kann mobiles Datenvolumen verwenden und bis zu einigen Minuten dauern. Fehler einzelner Quellen bleiben sichtbar; bei vollständigem Ausfall bleibt der bisherige Snapshot erhalten. Kein automatischer Hintergrundabruf.")
-            .setPositiveButton("Jetzt Feeds abrufen",(d,w)->refreshDirectFeeds()).setNegativeButton("Abbrechen",null).show();
+    private java.util.Set<String> approvedQuick;
+    private int directSequence;
+
+    // Fixed event codes and integers only, sent to the packaged page.
+    private void feedEvent(int code,int completed,int total,int successful) {
+        if(webView==null||isFinishing()||isDestroyed()||webView.getUrl()==null||
+                !isPackagedAppUrl(Uri.parse(webView.getUrl())))return;
+        webView.evaluateJavascript("window.PoliticsRefresh&&window.PoliticsRefresh.nativeEvent("
+                +code+","+completed+","+total+","+successful+")",null);
     }
 
-    private void refreshDirectFeeds() {
-        if(snapshotBusy)return;snapshotBusy=true;
-        Toast.makeText(this,"Feeds werden abgerufen. Sie können die App weiter bedienen.",Toast.LENGTH_LONG).show();
+    private void confirmDirectFeedRefresh(Uri uri) {
+        if(snapshotBusy){feedEvent(4,0,0,0);return;}
+        final java.util.Set<String> ids;
+        try{ids=NativeFeedRefresh.selection(uri.getQueryParameter("ids"));}
+        catch(IllegalArgumentException invalid){feedEvent(3,0,0,0);return;}
+        if(ids!=null&&ids.equals(approvedQuick)){refreshDirectFeeds(ids);return;}
+        String lang=uri.getQueryParameter("lang");
+        int l="en".equals(lang)?1:"fr".equals(lang)?2:"es".equals(lang)?3:0;
+        String[] small={"Schnellabruf","Quick refresh","Actualisation rapide","Actualización rápida"};
+        String[] full={"Alle Katalogfeeds","All catalog feeds","Tous les flux du catalogue","Todos los canales del catálogo"};
+        String[] msg={
+            "Die App ruft die Feeds jetzt direkt per HTTPS ab. Die Anbieter sehen Ihre IP-Adresse. Standort, Suche und Merkliste bleiben auf Ihrem Gerät. Mobildaten können anfallen.",
+            "The app contacts publishers directly via HTTPS. They see your IP address. Your location, searches and reading list stay on your device. Mobile data charges may apply.",
+            "Les flux sont consultés directement par HTTPS. Les éditeurs voient votre adresse IP. Position, recherches et favoris restent sur cet appareil. Des frais de données peuvent s’appliquer.",
+            "La aplicación consulta las fuentes por HTTPS. Los editores ven su dirección IP. La ubicación, las búsquedas y los favoritos permanecen en su dispositivo. Pueden aplicarse tarifas de datos."};
+        String[] once={"Diese Auswahl bis zum Schließen der App merken","Remember this selection until the app closes","Mémoriser ce choix pour cette session","Recordar esta selección durante esta sesión"};
+        String[] go={"Jetzt abrufen","Refresh now","Actualiser","Actualizar"};
+        String[] cancel={"Abbrechen","Cancel","Annuler","Cancelar"};
+        android.widget.CheckBox remember=new android.widget.CheckBox(this);
+        remember.setText(once[l]);
+        AlertDialog.Builder prompt=new AlertDialog.Builder(this)
+            .setTitle(ids==null?full[l]:small[l]+" · "+ids.size())
+            .setMessage(msg[l])
+            .setPositiveButton(go[l],(d,w)->{
+                if(!foreground||snapshotBusy)return;
+                approvedQuick=ids!=null&&remember.isChecked()?ids:null;
+                refreshDirectFeeds(ids);
+            }).setNegativeButton(cancel[l],null);
+        if(ids!=null)prompt.setView(remember);
+        prompt.show();
+    }
+
+    private void refreshDirectFeeds(java.util.Set<String> ids) {
+        if(snapshotBusy||!foreground)return;
+        snapshotBusy=true;
+        final int seq=++directSequence;
+        feedEvent(0,0,ids==null?0:ids.size(),0);
         new Thread(()->{
-            boolean success=false,changed=false;
             try {
                 JSONObject catalog;
                 try(InputStream config=getAssets().open("politicsfeed/config/sources.json")){catalog=new JSONObject(new String(readSnapshot(config),StandardCharsets.UTF_8));}
                 byte[] cachedEdition = newestCachedEdition();
                 JSONObject previous = cachedEdition == null ? null : SnapshotValidator.validate(cachedEdition);
                 if(previous==null)try(InputStream input=getAssets().open("politicsfeed/data/news.json")){previous=SnapshotValidator.validate(readSnapshot(input));}catch(Exception ignored){}
-                JSONObject next=NativeFeedRefresh.refresh(catalog,previous);
-                changed=storeSnapshot(next.toString().getBytes(StandardCharsets.UTF_8));success=true;
-            }catch(Exception ignored){/* Atomic, last-good storage is preserved. */}
-            finally{finishSnapshot(success,changed,true);}
+                JSONObject next=NativeFeedRefresh.refresh(catalog,previous,ids,(done,total)->{
+                    if(done!=total&&done%Math.max(1,total/40)!=0)return;
+                    runOnUiThread(()->{
+                        if(seq==directSequence&&snapshotBusy)feedEvent(0,done,total,0);
+                    });
+                });
+                int total=next.getJSONObject("refresh").getInt("attempted");
+                int ok=next.getJSONObject("refresh").getInt("succeeded");
+                boolean changed=storeSnapshot(next.toString().getBytes(StandardCharsets.UTF_8));
+                runOnUiThread(()->{
+                    directSequence++;
+                    snapshotBusy=false;
+                    if(!foreground&&changed)reloadOnResume=true;
+                    else feedEvent(changed?1:2,total,total,ok);
+                });
+            }catch(Exception failure){
+                runOnUiThread(()->{directSequence++;snapshotBusy=false;feedEvent(3,0,0,0);});
+            }
         },"politicsfeed-direct-feeds").start();
     }
 

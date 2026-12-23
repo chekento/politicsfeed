@@ -44,9 +44,10 @@ public final class NativeFeedRefresh {
         for(int redirects=0;redirects<=3;redirects++) {
             if (!allowed(target,source,"feed_hosts") || System.nanoTime()>deadline) throw new IOException("Blocked feed target");
             HttpURLConnection connection=(HttpURLConnection)new URL(target).openConnection();
+            connection.setUseCaches(false);
             connection.setInstanceFollowRedirects(false);
             connection.setConnectTimeout(10000);connection.setReadTimeout(10000);
-            connection.setRequestProperty("User-Agent","PoliticsFeed/0.1.54-lab (+https://kosch.cloud)");
+            connection.setRequestProperty("User-Agent","PoliticsFeed/0.1.55-lab (+https://kosch.cloud)");
             connection.setRequestProperty("Accept","application/rss+xml, application/atom+xml, application/xml, text/xml");
             try {
                 int code=connection.getResponseCode();
@@ -183,6 +184,40 @@ public final class NativeFeedRefresh {
     }
 
     static JSONObject collect(JSONArray sources, JSONObject previous, Instant now, Transport transport)throws Exception{
+        return collect(sources,previous,now,transport,null,(completed,total)->{});
+    }
+
+    interface Progress { void step(int completed,int total); }
+
+    // Only catalog IDs may cross the app boundary. An invalid or empty selection
+    // must never turn a small request into a full download.
+    static Set<String> selection(String ids){
+        if(ids==null)return null;
+        if(ids.length()>1092)throw new IllegalArgumentException("Feed limit");
+        Set<String> result=new LinkedHashSet<>();
+        for(String id:ids.split(",",-1)){
+            if(!id.matches("[a-z0-9._-]{2,90}")||!result.add(id)||result.size()>12)
+                throw new IllegalArgumentException("Invalid selection");
+        }
+        return result;
+    }
+
+    static JSONObject collect(JSONArray catalog, JSONObject previous, Instant now, Transport transport,
+                              Set<String> requested, Progress progress)throws Exception{
+        if(catalog.length()>384)throw new IllegalArgumentException("Catalog limit");
+        JSONArray sources=new JSONArray();
+        int count=0;
+        for(int i=0;i<catalog.length();i++){
+            JSONObject source=catalog.getJSONObject(i);
+            boolean enabled=source.optBoolean("enabled");
+            if(requested!=null&&(!enabled||!requested.contains(source.getString("id"))))continue;
+            sources.put(source);
+            if(enabled)count++;
+        }
+        if(requested!=null&&(requested.size()!=count||count>12))throw new IllegalArgumentException("Unknown source");
+        final int total=count;
+        final java.util.concurrent.atomic.AtomicInteger completed=new java.util.concurrent.atomic.AtomicInteger();
+        progress.step(0,total);
         if(sources.length()<1||sources.length()>384)throw new IllegalArgumentException("Source limit");
         ExecutorService pool=Executors.newFixedThreadPool(4);List<Future<JSONObject>> tasks=new ArrayList<>();
         Map<String,JSONObject> states=new LinkedHashMap<>();List<JSONObject> articles=new ArrayList<>();JSONArray errors=new JSONArray();Set<String> articleIds=new HashSet<>();int ok=0,active=0;
@@ -193,9 +228,10 @@ public final class NativeFeedRefresh {
                     if(!source.optBoolean("enabled"))return row.put("state","disabled").put("items",new JSONArray());
                     try{return row.put("items",parse(transport.read(source),source,now)).put("state","ok").put("last_success_at",now.toString());}
                     catch(Exception e){String message=String.valueOf(e.getMessage());String status=message.contains("HTTP 403")?"blocked":message.contains("HTTP 429")?"rate_limited":"failed";return row.put("state",status).put("items",new JSONArray()).put("error",message.substring(0,Math.min(message.length(),160)));}
+                    finally{progress.step(completed.incrementAndGet(),total);}
                 }));
             }
-            long collectionDeadline=System.nanoTime()+TimeUnit.SECONDS.toNanos(120);
+            long collectionDeadline=System.nanoTime()+TimeUnit.SECONDS.toNanos(requested==null?120:15);
             for(int index=0;index<tasks.size();index++){Future<JSONObject> task=tasks.get(index);JSONObject row;
                 try{row=task.get(Math.max(1,collectionDeadline-System.nanoTime()),TimeUnit.NANOSECONDS);}
                 catch(TimeoutException timeout){task.cancel(true);JSONObject source=sources.getJSONObject(index);row=new JSONObject().put("id",source.getString("id")).put("name",source.getString("name")).put("state","failed").put("attempts",1).put("last_success_at",JSONObject.NULL).put("error","Refresh time budget exceeded").put("items",new JSONArray());}
@@ -206,8 +242,44 @@ public final class NativeFeedRefresh {
             }
         } finally {pool.shutdownNow();}
         if(ok==0)throw new IOException("No successful source; previous snapshot retained");
+        int refreshedOk=ok;
+        Set<String> retained=new HashSet<>();
+        if(previous!=null&&previous.optJSONArray("sources")!=null){
+            JSONArray before=previous.getJSONArray("sources");
+            for(int i=0;i<before.length();i++){
+                JSONObject old=before.getJSONObject(i);
+                String id=old.getString("id");
+                JSONObject row=states.get(id);
+                if(row!=null){
+                    if(!row.optString("state").equals("ok")&&!old.isNull("last_success_at"))
+                        row.put("last_success_at",old.get("last_success_at"));
+                    continue;
+                }
+                if(requested==null)continue;
+                // Keep untouched titles and their real observation times. Never
+                // report them as a success in this run's progress/result.
+                retained.add(id);
+                JSONObject saved=new JSONObject(old.toString());
+                if(!saved.has("checked_at"))saved.put("checked_at",previous.optString("checked_at"));
+                states.put(id,saved);
+                if("disabled".equals(saved.optString("state")))continue;
+                active++;
+                if("ok".equals(saved.optString("state")))ok++;
+                else errors.put(new JSONObject().put("id",id).put("error",saved.optString("error",saved.optString("state"))));
+            }
+        }
         JSONArray prior=previous==null?null:previous.optJSONArray("articles");
-        if(prior!=null)for(int i=0;i<prior.length();i++){JSONObject article=prior.getJSONObject(i),status=states.get(article.optString("source_id"));if(status!=null&&!Arrays.asList("ok","disabled").contains(status.optString("state"))&&articleIds.add(article.getString("id"))){JSONObject cached=new JSONObject(article.toString()).put("stale",true);articles.add(cached);}}
+        if(prior!=null)for(int i=0;i<prior.length();i++){
+            JSONObject article=prior.getJSONObject(i);
+            String id=article.optString("source_id");
+            JSONObject status=states.get(id);
+            if(status==null||"disabled".equals(status.optString("state")))continue;
+            if(retained.contains(id)){
+                if(articleIds.add(article.getString("id")))articles.add(article);
+            }else if(!"ok".equals(status.optString("state"))&&articleIds.add(article.getString("id"))){
+                articles.add(new JSONObject(article.toString()).put("stale",true));
+            }
+        }
         JSONArray output=new JSONArray();int stale=0;
         for(JSONObject article:snapshotArticles(articles,MAX_ARTICLES)){
             output.put(article);
@@ -215,13 +287,14 @@ public final class NativeFeedRefresh {
         }
         JSONArray statuses=new JSONArray();for(JSONObject row:states.values())statuses.put(row);
         JSONObject result=new JSONObject().put("schema",3).put("status",errors.length()==0?"ok":"partial").put("checked_at",now.toString()).put("last_success_at",now.toString())
+            .put("refresh",new JSONObject().put("quick",requested!=null).put("attempted",total).put("succeeded",refreshedOk))
             .put("articles",output).put("sources",statuses).put("errors",errors).put("headline_groups",new JSONArray())
             .put("notice","On-device curated RSS metadata refresh. No verified event coordinates or complete country coverage. Per-source errors and cached titles remain visible.")
             .put("summary",new JSONObject().put("active",active).put("ok",ok).put("failed",errors.length()).put("retried",0).put("stale_articles",stale));
         byte[] bytes=result.toString().getBytes(StandardCharsets.UTF_8);SnapshotValidator.validate(bytes);return result;
     }
 
-    public static JSONObject refresh(JSONObject catalog, JSONObject previous)throws Exception {
-        return collect(catalog.getJSONArray("sources"),previous,Instant.now(),NativeFeedRefresh::download);
+    public static JSONObject refresh(JSONObject catalog, JSONObject previous, Set<String> ids, Progress progress)throws Exception {
+        return collect(catalog.getJSONArray("sources"),previous,Instant.now(),NativeFeedRefresh::download,ids,progress);
     }
 }

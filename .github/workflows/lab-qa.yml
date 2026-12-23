@@ -1,7 +1,7 @@
 name: PoliticsFeed · Release Desk checks
 on:
   push:
-    branches: ['release/lab-0.1.54']
+    branches: ['release/lab-0.1.55']
     paths-ignore: ['data/**','docs/**','README.md']
   workflow_dispatch:
 permissions:
@@ -50,7 +50,7 @@ jobs:
         env:
           PF_SHOW_UI: ${{ contains(github.event.head_commit.message, '[screens]') }}
   lab:
-    if: github.event.repository.private && github.ref == 'refs/heads/release/lab-0.1.54' && contains(github.event.head_commit.message, '[lab-build]')
+    if: github.event.repository.private && github.ref == 'refs/heads/release/lab-0.1.55' && contains(github.event.head_commit.message, '[lab-build]')
     permissions:
       contents: write
     runs-on: ubuntu-latest
@@ -114,7 +114,7 @@ jobs:
           gh auth setup-git
           git push origin "HEAD:refs/heads/builds/lab-native-$GITHUB_RUN_ID"
   edition:
-    if: github.event.repository.private && github.ref == 'refs/heads/release/lab-0.1.54' && contains(github.event.head_commit.message, '[edition]')
+    if: github.event.repository.private && github.ref == 'refs/heads/release/lab-0.1.55' && contains(github.event.head_commit.message, '[edition]')
     permissions:
       contents: write
     runs-on: ubuntu-latest
