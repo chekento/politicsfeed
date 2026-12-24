@@ -15,6 +15,7 @@ with sync_playwright() as pw:
         def packaged(route):
             url=route.request.url
             if not url.startswith(app):route.abort();return
+            if url==app+"user-feed-revoke-all":route.fulfill(status=204,body="");return
             path=(root/urlparse(url[len(app):]).path).resolve()
             if root in path.parents and path.is_file():
                 route.fulfill(path=path,content_type=mimetypes.guess_type(str(path))[0] or "application/octet-stream")

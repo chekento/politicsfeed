@@ -45,9 +45,10 @@ jobs:
         run: |
           python -m pip install playwright
           python -m playwright install chromium
-          python tests/headlines_ui.py
+          python tests/headlines_ui.py & deskpid=$!
           python tests/release_desk_ui.py
           python tests/de_atlas_ui.py
+          wait "$deskpid"
         env:
           PF_SHOW_UI: ${{ contains(github.event.head_commit.message, '[screens]') }}
   lab:
