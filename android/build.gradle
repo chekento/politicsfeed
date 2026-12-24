@@ -21,12 +21,13 @@ android {
         minSdk 26
         targetSdk 35
         versionCode 26
-        if (labBuild) versionCode 56
+        if (labBuild) versionCode 57
         versionName '0.1.26-alpha'
-        if (labBuild) versionName '0.1.56-lab'
+        if (labBuild) versionName '0.1.57-lab'
         manifestPlaceholders = [appLabel: labBuild ? 'PoliticsFeed Lab' : previewBuild ? 'PoliticsFeed Test' : 'PoliticsFeed Alpha']
     }
 
+    packaging { jniLibs { useLegacyPackaging = true } }
     buildFeatures { buildConfig true }
     defaultConfig {
         // Supply only a deployed public HTTPS metadata endpoint. Empty keeps private builds offline.
@@ -91,6 +92,8 @@ android {
 
 dependencies {
     implementation 'androidx.webkit:webkit:1.12.1'
+    implementation 'com.google.mlkit:translate:17.0.3'
+    implementation 'com.google.mlkit:language-id:17.0.6'
     testImplementation 'junit:junit:4.13.2'
     testImplementation 'org.json:json:20240303'
 }

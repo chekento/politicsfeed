@@ -38,7 +38,7 @@ import androidx.webkit.WebViewClientCompat;
 
 /**
  * Offline PoliticsFeed PWA preview, packaged with source-attributed snapshot JSON.
- * Optional user-triggered HTTPS JSON sync, no analytics or JS bridge. Approximate location
+ * Optional user-triggered HTTPS JSON sync, origin-limited local translation messages. Approximate location
  * is requested only after the user presses the in-app location button.
  * Links to governmental/press sources leave the app via Android's default browser.
  */
@@ -47,6 +47,7 @@ public final class MainActivity extends Activity {
     private static final String ASSET_ROOT = "/assets/politicsfeed/";
     private static final String HOME = "https://" + ASSET_HOST + ASSET_ROOT + "index.html";
     private WebView webView;
+    private HeadlineTranslator headlineTranslator;
     private boolean snapshotBusy;
     private boolean userFeedBusy;
     private final java.util.Map<String,Long> ownFeedAttempts=new java.util.HashMap<>();
@@ -83,6 +84,7 @@ public final class MainActivity extends Activity {
             .build();
 
         webView = new WebView(this);
+        headlineTranslator=new HeadlineTranslator(webView,()->foreground);
         webView.setBackgroundColor(Color.rgb(7, 17, 31));
 
         WebSettings settings = webView.getSettings();
@@ -794,6 +796,7 @@ public final class MainActivity extends Activity {
         if(pendingFileCallback!=null){pendingFileCallback.onReceiveValue(null);pendingFileCallback=null;}
         pendingSettingsExport=null;
         userFeedResults.clear();
+        if(headlineTranslator!=null)headlineTranslator.close();
         if (webView != null) {
             webView.destroy();
             webView = null;
