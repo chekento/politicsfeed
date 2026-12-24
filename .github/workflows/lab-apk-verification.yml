@@ -1,0 +1,45 @@
+name: Check signed Lab package
+on:
+  push:
+    branches: ['builds/verify-lab-57-2cf1a1f7f5']
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.event.repository.private
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 staging/join57.py
+      - name: Check signing certificate, APK alignment, variant, embedded content and checksums
+        run: |
+          set -eu
+          sdk="$ANDROID_HOME/build-tools/35.0.0"
+          if ! test -f "$sdk/apksigner"; then
+            "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --install "build-tools;35.0.0"
+          fi
+          apk=staging/PoliticsFeed-0.1.57-lab.apk
+          echo "eabe335c3c0e7fc31a09e1538d4edb7655f76a8d764a9d1aa8bdefc538b47edd  $apk" | sha256sum --check
+          "$sdk/zipalign" -c 4 "$apk"
+          "$sdk/apksigner" verify --verbose --print-certs "$apk" | tee /tmp/check.txt
+          grep -q '60e7f6ab6625f841fb353ea88b7597bf31ecc75aa913bc47444994d6298da3ef' /tmp/check.txt
+          "$sdk/aapt" dump badging "$apk" > /tmp/metadata
+          head -1 /tmp/metadata
+          if grep -Eq 'application-debuggable|REQUEST_INSTALL_PACKAGES|INSTALL_PACKAGES' /tmp/metadata; then exit 1; fi
+          grep -q 'Verified using v2 scheme .*: true' /tmp/check.txt
+          python3 scripts/release_manifest.py --apk "$apk" --variant lab --aapt "$sdk/aapt" --commit 2cf1a1f7f5e192822db1eacba4f45845b04e7534 --output staging/manifest.json
+          cat staging/manifest.json
+          python3 scripts/package_android_assets.py --output /tmp/embedded
+          python3 - <<'PY'
+          from zipfile import ZipFile
+          from pathlib import Path
+          root=Path("/tmp/embedded")
+          with ZipFile("staging/PoliticsFeed-0.1.57-lab.apk") as apk:
+              expected={'assets/politicsfeed/'+p.relative_to(root).as_posix():p for p in root.rglob('*') if p.is_file()}
+              assert set(expected)=={k for k in apk.namelist() if k.startswith('assets/politicsfeed/')}
+              for name,path in expected.items():
+                  assert path.read_bytes()==apk.read(name),name
+              print("Verified",len(expected),"assets against source")
+          PY

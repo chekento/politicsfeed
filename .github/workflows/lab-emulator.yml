@@ -1,0 +1,177 @@
+name: Android 15 upgrade and live on-device translation
+on:
+  push:
+    branches: ['builds/verify-lab-57-2cf1a1f7f5']
+permissions:
+  contents: read
+jobs:
+  emulator:
+    if: github.event.repository.private
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 staging/join57.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Prepare temporary Android 15 emulator
+        run: |
+          set -eu
+          export PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/emulator:$ANDROID_HOME/platform-tools:$PATH"
+          test -c /dev/kvm
+          if ! test -w /dev/kvm; then sudo setfacl -m "u:$(id -un):rw" /dev/kvm; fi
+          sdkmanager --install 'emulator' 'platform-tools' 'system-images;android-35;google_apis;x86_64' > /tmp/sdk.log 2>&1 || { tail -c 900 /tmp/sdk.log; exit 1; }
+          export ANDROID_USER_HOME="$HOME/.android"
+          export ANDROID_AVD_HOME="$HOME/.android/avd"
+          export ANDROID_EMULATOR_HOME="$ANDROID_USER_HOME"
+          mkdir -p "$ANDROID_AVD_HOME"
+          echo no | avdmanager create avd --name pf --device pixel_6 --package 'system-images;android-35;google_apis;x86_64' --path "$ANDROID_AVD_HOME/pf.avd" --force
+          test -f "$ANDROID_AVD_HOME/pf.avd/config.ini"
+          printf 'avd.ini.encoding=UTF-8\npath=%s/pf.avd\npath.rel=avd/pf.avd\ntarget=android-35\n' "$ANDROID_AVD_HOME" > "$ANDROID_AVD_HOME/pf.ini"
+          emulator -list-avds | grep -w pf
+          emulator -avd pf -no-window -no-boot-anim -no-audio -no-snapshot -gpu swiftshader_indirect -memory 3072 -cores 2 -no-metrics > /tmp/emu.log 2>&1 &
+          trap 'adb emu kill || true' EXIT
+          emupid=$!
+          sleep 6
+          kill -0 "$emupid" || { tail -c 1700 /tmp/emu.log; exit 1; }
+          timeout 65 adb wait-for-device || { tail -c 1400 /tmp/emu.log; exit 1; }
+          timeout 285 sh -c 'until adb shell getprop sys.boot_completed | grep -q 1; do sleep 2; done'
+          adb shell settings put system screen_off_timeout 1800000
+          adb shell svc power stayon true
+          adb shell input keyevent KEYCODE_WAKEUP
+          adb shell input keyevent 82
+          adb shell wm size 720x1520
+          adb shell wm density 300
+          adb shell settings put global window_animation_scale 0
+          adb shell settings put global transition_animation_scale 0
+          adb shell settings put global animator_duration_scale 0
+          adb shell wm dismiss-keyguard
+          adb shell dumpsys webviewupdate | head -8
+          adb shell svc wifi disable
+          adb shell svc data disable
+          apk=staging/PoliticsFeed-0.1.57-lab.apk
+          echo "eabe335c3c0e7fc31a09e1538d4edb7655f76a8d764a9d1aa8bdefc538b47edd  $apk" | sha256sum --check
+          echo 'b84e1d7757fe5b6ca4fa1d56999d8eea2c0aaf2630676e2b5f13639b466a6902  staging/previous-lab.apk' | sha256sum --check
+          adb install -t staging/previous-lab.apk
+          adb shell dumpsys package cloud.kosch.politicsfeed.lab | grep versionName
+          adb shell dumpsys package cloud.kosch.politicsfeed.lab | grep versionName=0.1.56-lab
+          adb install -r "$apk"
+          adb shell dumpsys package cloud.kosch.politicsfeed.lab | grep versionName
+          adb shell cmd locale set-app-locales cloud.kosch.politicsfeed.lab --user 0 --locales de-DE || true
+          adb logcat -c
+          adb shell am start -W -n cloud.kosch.politicsfeed.lab/cloud.kosch.politicsfeed.MainActivity
+          sleep 22
+          adb shell pidof cloud.kosch.politicsfeed.lab || { adb logcat -b crash -d | tail -28; exit 1; }
+          adb shell input keyevent KEYCODE_WAKEUP
+          adb shell wm dismiss-keyguard
+          adb shell dumpsys window | grep mCurrentFocus | head -3
+          adb logcat -d -s 'chromium:E' 'AndroidRuntime:E' | tail -15
+
+          sleep 14
+          adb shell pidof cloud.kosch.politicsfeed.lab
+          adb shell dumpsys package cloud.kosch.politicsfeed.lab | grep 'versionName=0.1.57-lab'
+          adb shell dumpsys window | grep mCurrentFocus | head -3
+          # Use a fresh, isolated emulator. Only inspect the UI under test.
+          for n in 1 2 3 4; do
+            focus="$(adb shell dumpsys window | grep mCurrentFocus | head -1)"
+            echo "$focus"
+            case "$focus" in
+              *"Application Not Responding: com.google.android.googlesdksetup"*|*"Application Not Responding: com.google.android.apps.nexuslauncher"*) adb shell input tap 360 807; sleep 6 ;;
+              *"cloud.kosch.politicsfeed.lab/cloud.kosch.politicsfeed.MainActivity"*) break ;;
+              *) sleep 5 ;;
+            esac
+          done
+          adb shell input keyevent KEYCODE_WAKEUP
+          adb shell wm dismiss-keyguard
+          adb shell wm size
+          timeout 16 adb shell uiautomator dump /sdcard/before.xml || true
+          adb exec-out cat /sdcard/before.xml > /tmp/before.xml || true
+          python - <<'PY'
+          import re
+          s=open('/tmp/before.xml').read()
+          for text in re.findall(r'<node [^>]+>',s):
+              if any(i in text.lower() for i in ['open menu','menu öffnen','0.1.57','menu button']):print(text[:480])
+          PY
+          adb exec-out screencap -p > /tmp/home.png
+          adb shell svc wifi enable
+          adb shell svc data enable
+          python -m pip install -q Pillow
+          python - <<'PY'
+          import re, subprocess, time, io, base64
+          from PIL import Image
+          def adb(*args):
+              return subprocess.check_output(['adb',*map(str,args)],timeout=25)
+          def capture(name):
+              img=Image.open(io.BytesIO(adb("exec-out","screencap","-p"))).convert("RGB")
+              img.thumbnail((400,850))
+              buf=io.BytesIO()
+              img.save(buf,'JPEG',quality=78)
+              data=base64.b64encode(buf.getvalue()).decode()
+              for n in range(0,len(data),3000): print('PFTEST_'+name+' '+data[n:n+3000],flush=True)
+          def dump():
+              try:
+                  adb("shell","uiautomator","dump","/sdcard/read.xml")
+                  return adb("exec-out","cat","/sdcard/read.xml").decode()
+              except Exception: return ''
+          def tap(xml,terms,x,y):
+              found=False
+              for node in re.findall(r'<node [^>]+>',xml):
+                  values=re.findall(r'(?:text|content-desc)="([^"]+)"',node.lower())
+                  if any(word==v or len(word)>4 and word in v for word in terms for v in values):
+                      a,b,c,d=map(int,re.findall('[0-9]+',re.search('bounds="([^"]+)"',node)[1]))
+                      if c>a and d>b:
+                          x,y=(a+c)//2,(b+d)//2
+                          found=True
+                          break
+              print("Control",terms[0],"found",found,x,y,flush=True)
+              adb("shell","input","tap",x,y)
+              time.sleep(3)
+          xml=dump().lower()
+          de='translate' not in xml and 'german sources' not in xml
+          print("German locale",de,len(xml),flush=True)
+          capture("phone")
+          # Activate a source market with headlines in the opposite language.
+          tap('',[],360 if de else 261,403)
+          xml=dump()
+          capture('foreign')
+          tap(xml,['übersetzen','translate','headline language','sprache der schlagzeilen'],554,517)
+          xml=dump()
+          capture("deviceLanguage")
+          adb('shell','input','tap','56','942')
+          time.sleep(1)
+          capture("choice")
+          tap(xml,['mit google übersetzen','translate with google'],360,1055)
+          capture("liveStart")
+          for i,wait in enumerate([12,32,50]):
+              time.sleep(wait)
+              xml=dump().lower()
+              print("Translation indicators",i,[w for w in ['powered by google','original','wi-fi','wlan','failed','fehlgeschlagen','unavailable','sprache','download','paket'] if w in xml],flush=True)
+              capture('live'+str(i))
+              if 'powered by google' in xml or 'text="original"' in xml and 'erneut versuchen' not in xml:break
+              if i==0 and ('erneut versuchen' in xml or 'try again' in xml):tap(xml,['erneut versuchen','try again'],117,1000)
+          capture('liveTranslation')
+          if 'powered by google' in xml or 'text="original"' in xml and 'erneut versuchen' not in xml:
+              tap(xml,['original'],577,1100)
+              capture('deviceOriginal')
+              xml=dump()
+              tap(xml,['deutsch' if de else 'english'],577,1100)
+              capture('deviceRestored')
+          adb('shell','svc','wifi','disable')
+          adb('shell','svc','data','disable')
+          time.sleep(3)
+          adb('shell','am','force-stop','cloud.kosch.politicsfeed.lab')
+          time.sleep(2)
+          adb('shell','am','start','-W','-n','cloud.kosch.politicsfeed.lab/cloud.kosch.politicsfeed.MainActivity')
+          time.sleep(13)
+          tap('',[],360 if de else 261,403)
+          time.sleep(6)
+          capture("coldOffline")
+          xml=dump().lower()
+          print("Offline translation indicators",[w for w in ['powered by google','original','wi-fi','wlan','failed','fehlgeschlagen','unavailable','sprache','download','paket'] if w in xml],flush=True)
+          PY
+          adb shell pidof cloud.kosch.politicsfeed.lab
+          adb logcat -d -s 'chromium:E' 'AndroidRuntime:E' 'TranslationModelDownloadManager:E' 'ModelDownloadManager:E' | tail -15
+          adb shell dumpsys window | grep mCurrentFocus | head -2
