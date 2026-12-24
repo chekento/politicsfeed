@@ -82,7 +82,7 @@ Bei mehr als 1.500 Titeln reserviert die Auswahl zunächst nationale Meldungen u
 
 ## Sprache und Aktualisierungen
 
-Die App liest die Sprachen des Browsers oder der Android-WebView in ihrer Reihenfolge. Eine manuelle Auswahl hat Vorrang. Für die Hauptnavigation und die neuen Schnellaktionen sind Deutsch, Englisch, Französisch und Spanisch enthalten. Teile der Fachansichten bleiben deutsch. Überschriften bleiben im Original.
+Die App liest die Sprachen des Browsers oder der Android-WebView in ihrer Reihenfolge. Eine manuelle Auswahl hat Vorrang. Für die Hauptnavigation und die neuen Schnellaktionen sind Deutsch, Englisch, Französisch und Spanisch enthalten. Teile der Fachansichten bleiben deutsch. Die Sprache der Schlagzeilen wählen Sie separat über **Übersetzen**.
 
 ### Updates selbst prüfen
 

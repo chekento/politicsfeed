@@ -253,16 +253,29 @@
   }
   document.addEventListener("visibilitychange",retryWaiting);
   root.addEventListener("online",retryWaiting);
+  function glyph(){
+    const holder=E("span","hr-glyph");
+    holder.setAttribute("aria-hidden","true");
+    const svg=document.createElementNS("http://www.w3.org/2000/svg","svg");
+    svg.setAttribute("viewBox","0 0 24 24");
+    for(const [k,v] of Object.entries({fill:"none",stroke:"currentColor","stroke-linecap":"round","stroke-linejoin":"round","stroke-width":1.8,width:22,height:22}))svg.setAttribute(k,v);
+    const path=document.createElementNS(svg.namespaceURI,"path");
+    path.setAttribute("d","M2 5h12M8 2v3M12 5c-1 5-4.1 8.6-9 11M5 8c1.4 2.8 3.4 5 6 6.3M12 21l5-12 5 12M14 17h6");
+    svg.append(path);holder.append(svg);return holder;
+  }
   function openButton(){
     const b=B("",()=>panel(),"hr-open");
-    const icon=E("span","hr-glyph","文A");icon.setAttribute("aria-hidden","true");
-    b.append(icon,E("span","",opts.mode==="auto"?name(to()):opts.mode==="original"?original():readyLabel()));
-    b.setAttribute("aria-haspopup","dialog");b.setAttribute("aria-label",label()+" · "+b.textContent.slice(2));
+    const text=opts.mode==="auto"?name(to()):opts.mode==="original"?original():readyLabel();
+    b.append(glyph(),E("span","",text));
+    b.setAttribute("aria-haspopup","dialog");b.setAttribute("aria-label",label()+" · "+text);
     b.classList.toggle("hr-enabled",opts.mode==="auto");return b;
   }
   function mount(){
     const entry=view.querySelector(".ds-open");
-    if(!entry)return;
+    if(!entry){
+      if(state.view==="news"&&state.newsInternational)view.querySelector(".inst-news-tabs")?.after(openButton());
+      return;
+    }
     const holder=E("div","hr-row");
     entry.before(holder);holder.append(entry,openButton());
   }
@@ -278,7 +291,7 @@
     remember.append(check,E("span","",t("Sprachwahl auf diesem Gerät speichern","Remember on this device","Mémoriser sur cet appareil","Recordar en este dispositivo")));
     const dest=()=>target(select.value,state.preferredLocale,navigator.languages||[],uiLocale());
     const refresh=()=>{
-      intro.replaceChildren(E("span","hr-glyph","文A"),E("strong","",name(dest())));
+      intro.replaceChildren(glyph(),E("strong","",name(dest())));
     };
     select.onchange=refresh;refresh();
     const ask=E("p","hr-copy",t("Sichtbare Schlagzeilen werden beim Lesen übersetzt. Das Original bleibt zum Vergleich verfügbar. Artikel öffnen sich beim Anbieter.",

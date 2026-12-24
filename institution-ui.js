@@ -157,7 +157,9 @@
     }
     if(section==="news"){
       const enabled=new Set(newsSourcePool().filter(s=>s.enabled&&!state.disabledSources.has(s.id)).map(s=>s.id));
-      const rows=window.PoliticsInstitutions.newsRows(directory,b?.id,newsArticlePool(),enabled);
+      const pool=newsArticlePool();
+      const indexed=new Map(pool.map(article=>[article.url,article]));
+      const rows=window.PoliticsInstitutions.newsRows(directory,b?.id,pool,enabled);
       area.append(info(L("instNewsScope",{count:rows.length})));
       const list=E("ol","inst-news-list");
       area.append(list);
@@ -167,7 +169,7 @@
         const first=next;
         const old=list.querySelector(".inst-more");old?.remove();
         for(const row of rows.slice(next,next+20)){
-          const li=E("li","inst-news-row"),link=A(row.title,row.url,"inst-headline");
+          const li=E("li","inst-news-row"),link=HeadlineReader.link({...indexed.get(row.url),title:row.title,url:row.url},"inst-headline");
           const owner=sorted.find(x=>x.id===row.body);
           li.append(link,E("small","",date(row.day)+" · "+(row.publisher||name(owner.names))+" · "+L(key(row.kind))+(row.stale?" · "+L("instCached"):"")));
           list.append(li);next++;
