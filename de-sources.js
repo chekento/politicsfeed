@@ -108,7 +108,7 @@ window.DeSources=(()=>{
         const row=E("article","ds-row"),meta=E("div","ds-meta"),details=E("div","ds-info");
         const isFeed=r.mode==="feeds",kind=group(r),off=state.disabledSources.has(r.id);
         const area=areas.get(r.region);
-        const origin=r.evidence||r.publisher_feed_index||r.url;
+        const origin=r.evidence||r.publisher_feed_index||r.directory_de||r.url;
         const name=A(r.name+" ↗",origin,"ds-name");
         const label=r.kind==="OParl"?"OParl":labels[kind];
         const stamp=status.get(r.id),badge=off?t("Ausgeblendet","Hidden","Masqué","Oculto"):
@@ -168,7 +168,7 @@ window.DeSources=(()=>{
     const anchor=view.querySelector(".ed-countries:not(.atlas-focus)")||view.querySelector(".hero");
     if(!anchor)return;
     const entry=B("",()=>show(),"ds-open");entry.setAttribute("aria-haspopup","dialog");
-    entry.append(E("span","ds-flag"),E("strong","",title()),E("span","ds-total",feeds().filter(x=>!x.format).length+" Feeds"),E("span","ds-chevron","›"));
+    entry.append(E("span","ds-flag"),E("strong","",title()),E("span","ds-total",feeds().filter(x=>!x.format).length+" Feeds + API"),E("span","ds-chevron","›"));
     anchor.after(entry);
   }
   function category(r){
@@ -176,5 +176,5 @@ window.DeSources=(()=>{
     const k=group(r);
     return ["vote","party","research","civil","check"].includes(k)?kinds()[k]:"";
   }
-  return Object.freeze({mount,show,category});
+  return Object.freeze({mount,show,category,regionLabel:()=>t("Quellen","Sources","Sources","Fuentes")});
 })();

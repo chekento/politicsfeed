@@ -1,5 +1,5 @@
 /* Compact launch row and phone-first source browser */
-#view .ds-open,#view .ds-sheet :is(button:not(.pf-x),.ds-batch,.ds-single,select,input){
+#view .ds-open,#view .ds-sheet :is(:where(button:not(.pf-x)),.ds-batch,.ds-single,select,input){
   font:inherit;font-weight:650;font-size:14px;cursor:pointer;min-height:44px;min-width:0;border:1px solid var(--edge);
   border-radius:12px;background:var(--tile);color:var(--text);box-shadow:var(--lift);line-height:1.28;
   touch-action:manipulation;transition:background .16s,box-shadow .16s;
@@ -13,7 +13,8 @@
 #view .ds-sheet .pf-sheet-head{padding:9px 16px}
 #view .ds-sheet .pf-sheet-head h2{font-size:19px}
 #view .ds-sheet :is(.ds-tabs,.ds-controls){display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
-#view .ds-sheet .ds-controls{grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px}
+#view .ds-sheet .ds-controls{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+#view .ds-controls:has(select:last-child[hidden]) select:first-of-type{grid-column:1/-1}
 #view .ds-sheet .ds-controls :is(select,input){padding:8px 9px;width:100%;box-shadow:none;font-weight:500;overflow:hidden;text-overflow:ellipsis}
 #view .ds-sheet input.ds-find{grid-column:1/-1;font-size:16px;cursor:text}
 #view .ds-sheet .ds-tab{padding:6px 2px;font-size:13px}
@@ -39,10 +40,10 @@
 #view .ds-meta b::before{content:"";border-radius:50%;width:7px;height:7px;background:currentColor;flex:none}
 #view .ds-name{font-size:16px;font-weight:700;line-height:1.33;color:var(--text);display:block;text-decoration:none;padding:7px 0 5px}
 #view .ds-links .ds-host{font-size:12px}
-#view .ds-sheet .ds-links .ds-link{color:var(--active);font-size:13px;font-weight:600;box-shadow:none;padding:4px 0;border:none;text-decoration:none;min-height:32px;display:inline-flex;align-items:center}
+#view .ds-sheet .ds-links .ds-link{color:var(--active);font-size:13px;font-weight:600;box-shadow:none;padding:5px 0;border:none;text-decoration:none;min-height:38px;display:inline-flex;align-items:center}
 #view .ds-actions{display:grid;justify-items:end;align-content:center;gap:3px}
 #view .ds-sheet .ds-star{font-size:24px;min-width:44px;min-height:44px;padding:0;box-shadow:none;border:0;background:transparent;color:var(--hint)}
-#view .ds-sheet .ds-star[aria-pressed=true]{color:light-dark(#935000,#ffce68)}
+#view .ds-sheet .ds-star[aria-pressed=true]{color:light-dark(#935000,#ffce68);background:color-mix(in srgb,var(--active) 9%,transparent)}
 @media(hover:hover){
  #view .ds-open:hover,#view .ds-sheet :is(.ds-tab,.ds-page,.ds-single,.ds-star):enabled:hover,#view .ds-sheet a.ds-single:hover{border-color:var(--active);background:color-mix(in srgb,var(--active) 16%,var(--tile))}
  #view .ds-name:hover,#view .ds-link:hover{text-decoration:underline}
@@ -57,3 +58,7 @@
  #view .ds-open strong{font-size:13px}
  #view .ds-sheet .ds-row{padding:10px;gap:6px}
 }
+
+#view .ds-sheet .ds-star{border:1px solid var(--edge);display:grid;place-items:center}
+#view .ds-sheet .ds-controls [hidden]{display:none}
+@media (max-width:370px){#view .ds-open .ds-total{font-size:11px}}

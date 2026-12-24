@@ -329,7 +329,7 @@
       stat.textContent=label+" · "+score(buckets[chosen]);list(out,buckets[chosen]);
     }
     top.append(toggle,timebox);timebox.onchange=()=>{chosen=null;paint()};
-    const localFeeds=B(DeskUI.t("feeds")+" · "+land.name+" ›",()=>DeSources.show(land.feed_region),"btn outline bf-local-feeds");
+    const localFeeds=B(DeSources.regionLabel()+" · "+land.name+" ›",()=>DeSources.show(land.feed_region),"btn outline bf-local-feeds");
     body.append(notes,cells,top,stat,localFeeds,out);paint();d.showModal();
   }
   function regionalButton(node){
