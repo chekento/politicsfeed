@@ -1,6 +1,6 @@
-# Deutschlandatlas · PoliticsFeed Lab 0.1.56
+# Deutschlandatlas · PoliticsFeed Lab 0.1.57
 
-**Privates Testupdate vom 24. Dezember 2026.** Die Datei gehört zum Android-Testkanal PoliticsFeed Lab. Wer bereits Lab 0.1.55 installiert hat, kann das Paket als Update öffnen. Eine vorhandene Alpha hat eine eigene App-Kennung. Bitte behalten Sie Ihre bisherige Installation, falls Android eine abweichende Signatur meldet.
+**Privates Testupdate vom 25. Dezember 2026.** Die Datei gehört zum Android-Testkanal PoliticsFeed Lab. Wer bereits Lab 0.1.56 installiert hat, kann das Paket als Update öffnen. Eine vorhandene Alpha hat eine eigene App-Kennung. Bitte behalten Sie Ihre bisherige Installation, falls Android eine abweichende Signatur meldet.
 
 ## Deutschland erkunden
 

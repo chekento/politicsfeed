@@ -1,6 +1,6 @@
 "use strict";
-/* Offline-first app-owned UI localization. NO browser Google credentials or live
-   translation of third-party text. Generated packs require editorial review. */
+/* Offline-first app-owned UI localization. No browser API credentials.
+   Local headline rendering is isolated in headlines.js. Generated packs require editorial review. */
 (function(){
   const UI=typeof module!=="undefined"&&module.exports?require("./ui-strings.js"):window.PoliticsUIStrings;
   const navigationKeys="dashboard news map governments settings parties sources elections search locale translateDisclaimer".split(" ");

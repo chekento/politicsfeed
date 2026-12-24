@@ -141,7 +141,7 @@
       for(const {first:a,others} of items.slice(cursor,cursor+10)){
         const row=E("article","bf-row"),link=A("",a.url,"bf-link");
         const meta=[ISO.includes(a.country)?flag(a.country):"",a.source_name||a.source_id,a.published_at?newsTime(a):t("noDate")].filter(Boolean).join(" · ");
-        link.append(E("small","",meta),E("strong","",a.title));
+        link.append(E("small","",meta),HeadlineReader.strong(a));
         row.append(link,DeskUI.tools(a));also(row,others);target.append(row);
       }
       cursor+=10;if(cursor<items.length)target.append(more);
@@ -215,7 +215,7 @@
         head.append(info(t("savedHint")));stat.textContent=sessionReading.size+" / 100";
         for(const [id,a] of [...sessionReading].reverse()){
           const r=E("div","bf-row"),link=A("",a.url,"bf-link");
-          link.append(E("small","",a.source),E("strong","",a.title));
+          link.append(E("small","",a.source),HeadlineReader.strong(a));
           const remove=B("×",()=>{sessionReading.delete(id);DeskUI.syncMarks(id);paintReadingList(view.querySelector(".pf-reading-list"));paint()},"pf-x");
           remove.setAttribute("aria-label",DeskUI.t("remove")+" · "+a.title);r.append(link,remove);out.append(r);
         }

@@ -1,0 +1,38 @@
+/* Reading controls remain beside the German source directory, even at 320px. */
+#view .hr-row{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:8px;margin:0 0 8px;align-items:stretch}
+#view .hr-row .ds-open{margin:0;padding:5px 10px;gap:7px;min-height:44px}
+#view .hr-row .ds-open strong{font-size:13px;line-height:1.18}
+#view .hr-row .ds-open .ds-total{display:none}
+#view .hr-open{min-height:44px;min-width:0;display:flex;justify-content:center;align-items:center;gap:8px;text-align:center;padding:5px 9px;border:1px solid var(--edge);
+  background:linear-gradient(130deg,color-mix(in srgb,var(--active) 12%,var(--tile)),var(--tile));color:var(--active);box-shadow:var(--lift);
+  border-radius:12px;cursor:pointer;font:650 14px/1.2 system-ui,sans-serif;overflow-wrap:anywhere;touch-action:manipulation}
+#view .hr-open.hr-enabled{border-color:var(--active)}
+.hr-glyph{display:inline-flex;align-items:center;justify-content:center;font:700 14px/1.25 system-ui,sans-serif;letter-spacing:-.03em;color:var(--active);min-width:27px}
+#view .hr-dialog .pf-sheet-body{padding:16px;gap:13px}
+#view .hr-dialog .pf-sheet-head{padding:10px 16px}
+#view .hr-dialog .pf-sheet-head h2{font-size:19px}
+#view .hr-intro{display:flex;gap:12px;align-items:center;padding:13px;border:1px solid var(--edge);background:linear-gradient(116deg,color-mix(in srgb,var(--active) 14%,var(--tile)),var(--tile));border-radius:16px}
+#view .hr-intro .hr-glyph{min-width:40px;height:40px;border-radius:12px;background:var(--active);color:var(--surface-raised);font-size:19px}
+#view .hr-intro strong{font-size:21px;line-height:1.2}
+#view .hr-dialog .hr-language{width:100%;height:48px;min-width:0;font:500 15px system-ui;cursor:pointer;text-overflow:ellipsis}
+#view .hr-dialog .hr-copy{font-size:14px;line-height:1.47}
+#view .hr-dialog .hr-privacy{font-size:12px;line-height:1.48}
+#view .hr-dialog .hr-remember,.hr-pack{display:flex;align-items:center;gap:10px;min-height:44px;font-size:14px;cursor:pointer}
+#view .hr-dialog .hr-remember input{width:21px;height:21px;accent-color:var(--active);flex:none}
+#view .hr-dialog :is(.hr-enable,.hr-disable){font-size:15px;min-height:48px;justify-content:center;border-radius:14px}
+#view .hr-dialog .hr-enable{color:#052f34;background:linear-gradient(158deg,#88f4d5,#40d2c3);border:1px solid #35bfa9;box-shadow:inset 0 1px #fff8,0 2px 6px #0001}
+.hr-pack{justify-content:space-between;margin:6px 0}
+#view .hr-details summary{cursor:pointer;padding:12px 0;color:var(--active);font-size:14px}
+.hr-details a{display:inline-block;margin:4px 12px 6px 0}
+.hr-credits,#view .hr-credits{display:flex;gap:3px 12px;align-items:center;justify-content:flex-start;flex-wrap:wrap;font:500 12px/1.3 system-ui,sans-serif;letter-spacing:normal;color:var(--hint);margin:2px 0 4px;min-width:0;text-transform:none}
+.hr-brand,#view .hr-credits a.hr-brand{padding:0;min-height:28px;display:inline-flex;flex:0 1 176px;align-items:center;border:0;background:transparent;box-shadow:none}
+.hr-credits .hr-brand img,#view .hr-credits .hr-brand img{display:block;width:176px;max-width:100%;height:auto;margin:0;position:static;border:0;object-fit:contain;opacity:1;border-radius:0}
+.hr-credits .hr-text,#view .hr-credits .hr-text{margin:0;padding:4px 7px;min-width:44px;min-height:36px;border-radius:10px;border:1px solid var(--edge);background:var(--tile);color:var(--active);font:600 12px/1.25 system-ui;box-shadow:none;cursor:pointer}
+#view .ed-story .hr-credits .hr-text{background:#18344c;color:#a0f4e3;border-color:#41617a}
+#view .ed-story .hr-credits{color:#d8e6f4}
+#view .ed-story:has(.hr-credits) h2{margin-bottom:3px}
+#view [data-read]:not([data-read=original],[data-read=translated]){font-family:system-ui,sans-serif;font-weight:550;font-size:15px;line-height:1.4}
+#view .ed-story [data-read=loading]{display:inline-block;min-height:42px}
+#view .hr-row .hr-open:hover,.hr-credits .hr-text:hover{border-color:var(--active)}
+@media(min-width:570px){#view .hr-row{grid-template-columns:1fr minmax(164px,28%)}#view .hr-row .ds-open .ds-total{display:inline}}
+@media(max-width:370px){#view .hr-row{gap:5px}#view .hr-open{gap:5px;padding:5px;font-size:13px}#view .hr-row .ds-open{padding:4px 7px}#view .hr-row .ds-open strong{font-size:12px}}

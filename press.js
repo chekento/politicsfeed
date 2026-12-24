@@ -177,7 +177,7 @@
       function batch(){
         more.remove();
         for(const a of g.rows.slice(index,index+6)){
-          const hit=A("",a.url,"pf-hit");hit.append(E("strong","",a.title),E("small","",source(a)+" · "+newsTime(a,shortTime)));output.append(hit);
+          const hit=A("",a.url,"pf-hit");hit.append(HeadlineReader.strong(a),E("small","",source(a)+" · "+newsTime(a,shortTime)));output.append(hit);
         }
         index+=6;if(index<g.rows.length)output.append(more);
       }
@@ -216,7 +216,7 @@
         jump.append(icon("world"),E("span","",countryName(a.country)));
         tag.append(jump);
       }else tag.append(label);
-      const link=A(a.title,a.url,"ed-title");
+      const link=HeadlineReader.link(a,"ed-title");
       const sourceLine=E("div","ed-origin");
       sourceLine.append(E("b","",flag(a.country)+" "+source(a)),E("time","",newsTime(a,shortTime)));
       const title=E("h2");title.append(link);window.PoliticsRefresh?.badge(a,title);
@@ -271,7 +271,7 @@
     head.append(E("h2","",t("headline")),B(t("more")+" ↗",()=>changeView("news"),"ed-text"));
     for(const row of rows.slice(1,4)){
       const line=A("",row.url,"ed-line");
-      line.append(E("small","",flag(row.country)+" "+source(row)+"  ·  "+newsTime(row,shortTime)),E("strong","",row.title));list.append(line);
+      line.append(E("small","",flag(row.country)+" "+source(row)+"  ·  "+newsTime(row,shortTime)),HeadlineReader.strong(row));list.append(line);
     }
     panel.append(buttons);if(hasNews)panel.append(Brief.trail());
     if(rows.length>1)panel.append(head,list);

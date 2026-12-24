@@ -1,4 +1,15 @@
-# PoliticsFeed Lab 0.1.56
+# PoliticsFeed Lab 0.1.57
+
+## Schlagzeilen übersetzen
+
+1. Tippen Sie auf **Übersetzen** und prüfen Sie die angezeigte Sprache. Die App übernimmt die eingestellte App-Sprache oder eine unterstützte Sprache Ihres Geräts. Alternativ wählen Sie die Zielsprache selbst.
+2. Aktivieren Sie bei Bedarf **Sprachwahl auf diesem Gerät speichern** und tippen Sie im WLAN auf **Mit Google übersetzen**. Es ist kein Schlüssel erforderlich. Die Übersetzung startet für sichtbare Schlagzeilen und läuft beim Scrollen und nach dem Aktualisieren weiter.
+3. **Original** zeigt den Ausgangstext. Tippen Sie auf die Sprache, um zur Übersetzung zurückzukehren. Der Artikel selbst öffnet sich beim Anbieter. Bei politischen Zitaten und Namen empfiehlt sich ein Vergleich mit dem Original.
+4. Über die Sprachtaste und **Sprachpakete und Datenschutz** können Sie geladene Pakete löschen. Das beendet die automatische Übersetzung. **Originaltitel anzeigen** deaktiviert die Übersetzung ohne Löschen.
+
+Android verwendet [Google Translate](https://cloud.google.com/translate) über [Google ML Kit](https://developers.google.com/ml-kit/language/translation/android). Die Texte werden auf dem Gerät verarbeitet. Für fehlende Sprachpakete benötigt die App WLAN und etwa 30 MB pro Sprache. Google kann technische Nutzungsdaten empfangen. [Hinweise zum Datenschutz](https://developers.google.com/ml-kit/terms). Übersetzte Titel bleiben nur im Arbeitsspeicher. Wenn ein Paket fehlt, können Sie den Originaltitel einblenden oder den Vorgang erneut versuchen.
+
+Im Web ist ein Browser mit integrierter Translator-API erforderlich. Je nach Browser kann pro Sprachpaar ein weiterer Klick nötig sein. Die App sendet Schlagzeilen an keinen externen Übersetzungsdienst.
 
 ## Nachrichten aktualisieren
 
@@ -56,7 +67,7 @@ Der **Politiküberblick** stellt bis zu sechs politische Titel unterschiedlicher
 
 Mit dem Lesezeichen oben rechts merken Sie einen Beitrag. Die Merkliste umfasst bis zu 100 Titel und endet beim Neuladen der App. Über **⋯** öffnen Sie das Original, kopieren oder teilen den Link auf unterstützten Geräten, filtern nach Quelle oder vergleichen ähnliche Meldungen anderer Anbieter. Die Ähnlichkeitssuche vergleicht Wörter. Ein Treffer belegt keine inhaltliche Übereinstimmung.
 
-## Deutschland am 24. Dezember 2026
+## Deutschland am 25. Dezember 2026
 
 **Quellen für Deutschland** öffnet die Auswahl für alle 16 Länder und bundesweite Angebote. Filtern Sie nach Bundesland, Bereich, Ort oder Name. Der obere Abrufknopf lädt die aktiven Quellen der sichtbaren Seite, höchstens zwölf. Eine einzelne Quelle lässt sich über den Knopf an ihrer Karte abrufen. Der Stern gibt ihr beim allgemeinen Schnellabruf Vorrang.
 
@@ -65,9 +76,9 @@ Mit dem Lesezeichen oben rechts merken Sie einen Beitrag. Die Merkliste umfasst 
 - Die mitgelieferten deutschen Nachrichten stammen ausschließlich aus der [Abstimmungs-API von abgeordnetenwatch.de](https://www.abgeordnetenwatch.de/api) unter [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Die App zeigt Abstimmungstag, Bezeichnung und Verweis. Andere Inhalte der Website sind nicht Teil dieser Freigabe.
 - Deutsche Presseüberschriften werden weder im zentralen Abruf verarbeitet noch mit der APK ausgeliefert. Im privaten Abruf speichert die App Titel, Verweis, Datum und Herkunft auf dem Gerät. Eine technische Erreichbarkeitsprüfung ist keine Nutzungserlaubnis. Für eine öffentliche Fassung ist die Einzelprüfung der Rechte offen.
 
-Bei der Erstellung der Ausgabe am 24. Dezember 2026 um 19.12 Uhr MEZ antworteten 227 von 235 zentral abgefragten Kanälen erfolgreich. 223 Quellen trugen zu den 1.500 gespeicherten Titeln bei. Die 289 deutschen Privatfeeds sind in dieser Quote nicht enthalten.
+Bei der Erstellung der Ausgabe am 25. Dezember 2026 um 00.05 Uhr MEZ antworteten 227 von 235 zentral abgefragten Kanälen erfolgreich. 224 Quellen trugen zu den 1.500 gespeicherten Titeln bei. Die 289 deutschen Privatfeeds sind in dieser Quote nicht enthalten.
 
-Bei mehr als 1.500 Titeln reserviert die Auswahl zunächst nationale Meldungen und anschließend einen aktuellen Titel je lieferndem Feed. Danach berücksichtigt sie je Quellenland die bis zu zwölf neuesten Titel aus den sieben Tagen vor der jüngsten datierten Meldung, soweit vorhanden. Weitere Plätze werden nach Zeitstempel vergeben. Diese Regel garantiert keine Mindestzahl. Beim aktuellen Abruf lieferten zwei litauische Feeds HTTP 403. Für Litauen ist daher nur ein Titel enthalten.
+Bei mehr als 1.500 Titeln reserviert die Auswahl zunächst nationale Meldungen und anschließend einen aktuellen Titel je lieferndem Feed. Danach berücksichtigt sie je Quellenland die bis zu zwölf neuesten Titel aus den sieben Tagen vor der jüngsten datierten Meldung, soweit vorhanden. Weitere Plätze werden nach Zeitstempel vergeben. Diese Regel garantiert keine Mindestzahl.
 
 ## Sprache und Aktualisierungen
 

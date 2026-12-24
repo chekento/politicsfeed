@@ -74,11 +74,11 @@
     const links=window.PoliticsNewsFilters.related(a,candidates),dlg=E("dialog","pf-related"),head=E("div","heading");
     const title=E("h2","",t("related"));title.id="pf-related-title";dlg.setAttribute("aria-labelledby",title.id);
     const close=B(t("close"),()=>dlg.close(),"btn outline");
-    head.append(title,close);dlg.append(head,E("strong","",a.title),info(t("relatedNote")));
+    head.append(title,close);dlg.append(head,HeadlineReader.strong(a),info(t("relatedNote")));
     if(!links.length)dlg.append(info(t("noMatch")));
     for(const entry of links){
       const row=E("article","pf-related-item");
-      row.append(E("small","",entry.article.source_name+" · "+time(entry.article.published_at)),A(entry.article.title,entry.article.url),E("small","",entry.words.join(" · ")));
+      row.append(E("small","",entry.article.source_name+" · "+time(entry.article.published_at)),HeadlineReader.link(entry.article),E("small","",entry.words.join(" · ")));
       dlg.append(row);
     }
     dlg.addEventListener("close",()=>{dlg.remove();if(button.isConnected)button.focus({preventScroll:true})},{once:true});
@@ -116,7 +116,7 @@
     const mark=add("save",deskText(8),()=>{
       if(sessionReading.has(a.id)){sessionReading.delete(a.id);toast(t("remove"))}
       else if(sessionReading.size>=100){toast(t("limit"));return}
-      else{sessionReading.set(a.id,{title:a.title,url,source:a.source_name});toast(deskText(9))}
+      else{sessionReading.set(a.id,{title:a.title,url,source:a.source_name,source_id:a.source_id,country:a.country,imported:a.imported});toast(deskText(9))}
       syncMarks(a.id);paintReadingList(view.querySelector(".pf-reading-list"));
     });
     mark.disabled=!url;mark.dataset.newsId=a.id;

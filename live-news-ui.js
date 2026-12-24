@@ -54,7 +54,7 @@
     if(model.status!=="ok")box.append(E("p","warning",L("previousResults")));
     if(!result.articles.length)box.append(info(L("liveEmpty")));
     const list=E("div","live-research-list");
-    for(const article of result.articles){const card=E("article","live-research-item");const title=E("h4");title.append(A(article.title,article.url));card.append(title,E("p","muted",article.domain+(article.language?" · "+article.language:"")+(article.source_country?" · "+L("liveSourceCountry",{country:article.source_country}):"")+" · "+L("liveObserved",{time:article.seen_at?time(article.seen_at):L("unknown")})));list.append(card)}
+    for(const article of result.articles){const card=E("article","live-research-item");const title=E("h4");title.append(HeadlineReader.link(article));card.append(title,E("p","muted",article.domain+(article.language?" · "+article.language:"")+(article.source_country?" · "+L("liveSourceCountry",{country:article.source_country}):"")+" · "+L("liveObserved",{time:article.seen_at?time(article.seen_at):L("unknown")})));list.append(card)}
     box.append(list);host.append(box);
   }
   function mount(target,context){host=target;ui=context;host.addEventListener("toggle",()=>{if(host===target&&target.isConnected)model.expanded=target.open});paint()}

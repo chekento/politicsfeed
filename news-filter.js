@@ -28,7 +28,7 @@
       if(!clauses.length)return true;
       const mentions=Array.isArray(article.geo_mentions)?article.geo_mentions.slice(0,12)
         .filter(row=>typeof row?.name==="string").map(row=>row.name):[];
-      const fields=[article.title,article.source_name,...mentions].flatMap(forms);
+      const fields=[article.title,article.source_name,globalThis.HeadlineReader?.lookup(article),...mentions].flatMap(forms);
       return clauses.some(group=>group.every(({terms,exclude})=>fields.some(field=>terms.some(term=>acronyms.has(term)?field.split(/[^\p{L}\p{N}]+/u).includes(term):field.includes(term)))!==exclude));
     };
   }
