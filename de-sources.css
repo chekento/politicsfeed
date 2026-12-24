@@ -4,7 +4,7 @@
   border-radius:12px;background:var(--tile);color:var(--text);box-shadow:var(--lift);line-height:1.28;
   touch-action:manipulation;transition:background .16s,box-shadow .16s;
 }
-#view .ds-open{display:flex;align-items:center;width:100%;margin:1px 0 11px;gap:10px;padding:6px 12px;text-align:left;background:linear-gradient(110deg,color-mix(in srgb,var(--active) 9%,var(--tile)),var(--tile))}
+#view .ds-open{display:flex;align-items:center;width:100%;margin:0 0 8px;gap:10px;padding:6px 12px;text-align:left;background:linear-gradient(110deg,color-mix(in srgb,var(--active) 9%,var(--tile)),var(--tile))}
 #view .ds-open strong{font-size:14px;flex:1}
 #view .ds-chevron{font-size:24px;color:var(--active);line-height:1}
 .ds-flag{width:20px;height:14px;flex:none;border-radius:3px;background:linear-gradient(#131419 33%,#ef4e48 33%,#ef4e48 66%,#ffd34d 66%);box-shadow:0 0 0 1px #80879259}

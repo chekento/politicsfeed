@@ -161,7 +161,22 @@ with ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Quiet,directory=str(r
                 page.locator(".pf-search input").fill("22926")
                 expect(page.locator(".pf-matches button.pf-hit").first).to_contain_text("Ahrensburg")
                 page.locator(".pf-search .bf-region-open").first.click()
+                # No German regional press is distributed. Verify the empty-state path
+                # and the region auto-selection, then exercise a synthetic on-device feed.
+                expect(page.locator(".bf-region .bf-local-feeds")).to_be_visible()
+                page.locator(".bf-region .bf-local-feeds").click()
+                expect(page.locator(".ds-controls select").first).to_have_value("SH")
+                expect(page.locator(".ds-row").first).to_be_visible()
+                page.locator(".ds-sheet .pf-x").click()
+                page.locator(".bf-region .pf-x").click()
+                page.evaluate("""() => {
+                  const f=catalog.sources.find(x=>x.id==="sh-press");
+                  news.articles.push({id:"test-sh",title:"Testmeldung aus dem Landtag",source_name:f.name,source_id:f.id,
+                     country:"DE",region:"SH",type:"official",published_at:news.checked_at,stale:false,url:"https://example.org/test"});
+                }""")
+                page.locator(".pf-search .bf-region-open").first.click()
                 expect(page.locator(".bf-region .bf-row").first).to_be_visible()
+                page.evaluate("news.articles.pop()")
                 expect(page.locator(".bf-region [data-key=federal]")).to_be_visible()
                 duplicates=page.locator(".bf-region .bf-copies")
                 if duplicates.count():

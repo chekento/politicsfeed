@@ -303,7 +303,7 @@
   }
   function articleRow(a,box){
     const byline=E("span","ed-byline"),region=ISO.includes(a.country)?countryName(a.country):a.country;
-    const label=a.imported?L("feedOwnType"):a.type==="official"?DeskUI.t("official"):DeskUI.t("media");
+    const label=a.imported?L("feedOwnType"):DeSources.category(catalogSource(a))||(a.type==="official"?DeskUI.t("official"):DeskUI.t("media"));
     const area=source(a).toLowerCase().includes(region?.toLowerCase())?"":region;
     if(ISO.includes(a.country)){
       const place=B(flag(a.country),()=>EuroAtlas.jump(a.country),"ea-origin");

@@ -38,7 +38,7 @@ Lab 0.1.56 ist ein privater Android-Teststand. Der Prüfnachweis gehört zur jew
 
 | Bereich | Was du im Entwicklungsstand findest |
 | --- | --- |
-| Nachrichten | Suche nach Land, Quelle, Stichwort und frei wählbarem Veröffentlichungsdatum. Jeder Titel führt zum Herausgeber. 202 Feeds sind aktiviert, davon 108 für Deutschland. Beim Abruf am 17.12.2026 lieferten 188 Feeds insgesamt 1.500 gespeicherte Titel. Unter Android aktualisiert **Feeds abrufen** die Meldungen nach Bestätigung. |
+| Nachrichten | Weltweit 524 aktive Kanäle einschließlich 289 deutscher RSS- und Atom-Kanäle und einer deutschen Abstimmungs-API. Die Ausgabe vom 24.12.2026 enthält 1.500 Titel. Deutsche RSS-Feeds werden erst auf Android nach Bestätigung geladen. |
 | Parlamente und Regierungen | Amtliche Institutionsquellen in 195 Projektländern, dazu 278 Kammern in 193 Ländern. Bei Mitgliederzahlen stehen Quelle und Datenstand. Die Bezeichnung der Behörde zeigt, ob ein Link etwa zum Kabinett, zum Präsidialamt oder zu einem Ministerium führt. |
 | Wahlen und Parteien | Zehn Europawahlen seit 1979, nationale Parlamentswahlberichte für 193 Länder und 1.672 quellenbelegte Einträge im Parteienkatalog aus 149 Ländern. Der Wahlkalender umfasst 25 belegte Termine in 13 Ländern. Historische Wahlbezeichnungen bleiben als solche erkennbar. |
 | Internationale Institutionen | 20 Profile in Nachrichten und Wahlzentrum, darunter EU-Parlament, UNO, NATO, G7, G20, G24 und G77. Wahlen, Sitzungen und Gipfel lassen sich getrennt auswählen. |

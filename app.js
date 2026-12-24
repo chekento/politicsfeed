@@ -630,7 +630,7 @@ function articleItem(a,priorityInfo=null){
   origin.title=window.DeskUI.t("source");
   const body=E("div","news-item-body");const topline=E("div","pill-row");
   if(a.imported)topline.append(badge(L(a.fetched?"feedFetched":"feedImported"),"feed-import-badge"));
-  append(topline,badge(a.imported?L("feedOwnType"):window.DeskUI.t(a.source_id.startsWith("parl-de-")?"papers":a.type==="official"?"official":"media"),a.type==="official"?"":"muted"),badge(window.DeskUI.t("source")+" · "+(a.region==="GLOBAL"?"International":a.region==="SH"?"Schleswig-Holstein":a.country==="DE"&&a.region!=="DE"?(regionRegistry.nodes.find(n=>n.level==="state"&&n.feed_region===a.region)?.name||a.region):countryName(a.country))));if(a.stale)topline.append(badge(window.DeskUI.t("cache"),"warn"));
+  append(topline,badge(a.imported?L("feedOwnType"):DeSources.category(catalogSource(a))||window.DeskUI.t(a.source_id.startsWith("parl-de-")?"papers":a.type==="official"?"official":"media"),a.type==="official"?"":"muted"),badge(window.DeskUI.t("source")+" · "+(a.region==="GLOBAL"?"International":a.region==="SH"?"Schleswig-Holstein":a.country==="DE"&&a.region!=="DE"?(regionRegistry.nodes.find(n=>n.level==="state"&&n.feed_region===a.region)?.name||a.region):countryName(a.country))));if(a.stale)topline.append(badge(window.DeskUI.t("cache"),"warn"));
   if(window.PoliticsParties&&partyRegistry.parties.length){
     const mentions=getPartyMatcher().find(a.title,{limit:2});
     for(const m of mentions)topline.append(badge(window.DeskUI.t("parties")+" · "+m.name.slice(0,36),"muted"));
@@ -2288,12 +2288,13 @@ function sources(){
   if(!selected.length)p.append(E("div","empty","Keine Quellen für diese Auswahl. Filter oder Suchbegriff ändern."));
   for(const source of selected){
     const status=news.sources.find(s=>s.id===source.id);
-    const row=E("div","source-row compact-source-row");row.dataset.sourceState=statusOf(source);row.dataset.sourceId=source.id;const label=E("div","source-description");append(label,E("strong","",source.name),E("small","",source.url));const tags=E("div","pill-row");append(tags,badge(source.type==="official"?"Institution":"Medienquelle",source.type==="official"?"":"muted"),badge(status?.state==="ok"?L("fetchOk"):status?.state==="blocked"?"Gesperrt":status?.state==="rate_limited"?"Rate-Limit":status?.state==="failed"?"Fehler":!source.enabled?"Rechteprüfung":"Kein Abruf",status&&status.state==="ok"?"":"warn"));if(status?.attempts===2)tags.append(badge("2. Versuch","muted"));if(status?.error)tags.append(badge(status.error,"warn"));if((status?.consecutive_failures||0)>=3)tags.append(badge(status.consecutive_failures+" Fehlerläufe","warn"));if(status?.observed_checks)tags.append(badge(status.observed_success_pct+" % Abrufe · "+status.observed_checks+" Messungen","muted"));label.append(tags);
+    const row=E("div","source-row compact-source-row");row.dataset.sourceState=statusOf(source);row.dataset.sourceId=source.id;const label=E("div","source-description");append(label,E("strong","",source.name),E("small","",source.url));const tags=E("div","pill-row");append(tags,badge(DeSources.category(source)||(source.type==="official"?"Institution":"Medienquelle"),source.type==="official"?"":"muted"),badge(status?.state==="ok"?L("fetchOk"):status?.state==="blocked"?"Gesperrt":status?.state==="rate_limited"?"Rate-Limit":status?.state==="failed"?"Fehler":!source.enabled?"Rechteprüfung":"Kein Abruf",status&&status.state==="ok"?"":"warn"));if(status?.attempts===2)tags.append(badge("2. Versuch","muted"));if(status?.error)tags.append(badge(status.error,"warn"));if((status?.consecutive_failures||0)>=3)tags.append(badge(status.consecutive_failures+" Fehlerläufe","warn"));if(status?.observed_checks)tags.append(badge(status.observed_success_pct+" % Abrufe · "+status.observed_checks+" Messungen","muted"));if(source.device_only)tags.append(badge("Privatabruf · Rechteprüfung offen","muted"));
+    label.append(tags);
     const metrics=E("div","source-measurements");
     const count=news.articles.filter(a=>a.source_id===source.id).length;
     for(const [title,value] of [["Quellengebiet",source.country==="GLOBAL"?"International":countryName(source.country)],["Letzter Erfolg",status?.last_success_at?time(status.last_success_at):"Nicht erfasst"],["RSS-Titel im Snapshot",count]]){const c=E("div");c.append(E("span","",title),E("strong","",value));metrics.append(c)}
     const provenance=E("div","source-provenance");
-    provenance.append(A(L("sourceOpenFeed")+" ↗",source.url));
+    provenance.append(A((source.format==="aw-polls"?"JSON · API":L("sourceOpenFeed"))+" ↗",source.url));
     for(const [key,url] of [["sourcePublisherEvidence",source.evidence],["sourceUsageTerms",source.licence_url]]){
       if(url&&url!==source.url){
         const link=A(L(key)+" ↗",url);

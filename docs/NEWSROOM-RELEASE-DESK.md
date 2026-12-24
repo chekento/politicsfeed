@@ -1,4 +1,4 @@
-# PoliticsFeed Lab 0.1.55
+# PoliticsFeed Lab 0.1.56
 
 ## Nachrichten aktualisieren
 
@@ -56,45 +56,16 @@ Der **Politiküberblick** stellt bis zu sechs politische Titel unterschiedlicher
 
 Mit dem Lesezeichen oben rechts merken Sie einen Beitrag. Die Merkliste umfasst bis zu 100 Titel und endet beim Neuladen der App. Über **⋯** öffnen Sie das Original, kopieren oder teilen den Link auf unterstützten Geräten, filtern nach Quelle oder vergleichen ähnliche Meldungen anderer Anbieter. Die Ähnlichkeitssuche vergleicht Wörter. Ein Treffer belegt keine inhaltliche Übereinstimmung.
 
-## Abruf am 23. Dezember 2026 um 02.12 Uhr MEZ
+## Deutschland am 24. Dezember 2026
 
-| Quellengebiet | Aktiviert | Abruf erfolgreich | Mit gespeicherten Titeln | Titel |
-| --- | ---: | ---: | ---: | ---: |
-| Belgien | 4 | 3 | 3 | 20 |
-| Bulgarien | 2 | 2 | 2 | 32 |
-| Dänemark | 3 | 3 | 3 | 12 |
-| Deutschland | 133 | 131 | 126 | 521 |
-| Estland | 3 | 2 | 2 | 6 |
-| Finnland | 3 | 3 | 3 | 12 |
-| Frankreich | 4 | 4 | 4 | 14 |
-| Griechenland | 3 | 2 | 2 | 23 |
-| Irland | 3 | 3 | 3 | 13 |
-| Italien | 3 | 3 | 3 | 31 |
-| Kroatien | 3 | 3 | 3 | 52 |
-| Lettland | 3 | 3 | 3 | 26 |
-| Litauen | 3 | 3 | 3 | 14 |
-| Luxemburg | 3 | 3 | 3 | 29 |
-| Malta | 3 | 3 | 3 | 26 |
-| Niederlande | 3 | 3 | 3 | 12 |
-| Österreich | 3 | 3 | 3 | 12 |
-| Polen | 4 | 4 | 4 | 47 |
-| Portugal | 2 | 2 | 2 | 54 |
-| Rumänien | 3 | 3 | 3 | 18 |
-| Schweden | 5 | 5 | 5 | 27 |
-| Slowakei | 2 | 2 | 2 | 18 |
-| Slowenien | 2 | 2 | 2 | 14 |
-| Spanien | 4 | 4 | 4 | 25 |
-| Tschechien | 3 | 3 | 3 | 23 |
-| Ungarn | 3 | 2 | 2 | 19 |
-| Zypern | 1 | 1 | 1 | 19 |
-| EU einschließlich Deutschland | 211 | 205 | 200 | 1119 |
-| USA | 49 | 49 | 49 | 141 |
-| Großbritannien | 25 | 24 | 23 | 89 |
-| Australien | 18 | 18 | 16 | 24 |
-| Kanada | 25 | 24 | 23 | 39 |
-| Weltweit einschließlich weiterer Gebiete | 367 | 358 | 349 | 1500 |
+**Quellen für Deutschland** öffnet die Auswahl für alle 16 Länder und bundesweite Angebote. Filtern Sie nach Bundesland, Bereich, Ort oder Name. Der obere Abrufknopf lädt die aktiven Quellen der sichtbaren Seite, höchstens zwölf. Eine einzelne Quelle lässt sich über den Knopf an ihrer Karte abrufen. Der Stern gibt ihr beim allgemeinen Schnellabruf Vorrang.
 
-Von 367 Abrufen schlugen neun fehl. Unter den 358 erfolgreichen Feeds trugen 349 mindestens einen Titel zur Ausgabe bei. Mehrere Feeds können von demselben Herausgeber stammen. Die Ausgabe enthält Überschriften und Verweise auf die Originalseiten.
+- 289 RSS- und Atom-Kanäle sind für den privaten, nichtkommerziellen Abruf auf Android hinterlegt. Bei den 156 Ergänzungen enthielt der Stichprobentest jeweils mindestens einen Eintrag mit einem Link auf eine zugelassene Domain. Weder dauerhafte Erreichbarkeit noch ein politischer Bezug jedes Titels sind gewährleistet. Es gelten die jeweiligen Bedingungen, etwa die [RSS-Hinweise der Tagesschau](https://www.tagesschau.de/infoservices/rssfeeds).
+- Das Verzeichnis ergänzt 406 Links. Davon gehören 21 zu Foren und Beteiligungsangeboten und 14 zu historischen Usenet-Gruppen. Inhalte, Nutzernamen und Kommentare werden nicht eingelesen. Unter **Portale** finden Sie auch Links zu Datenangeboten. Zugangs- und Lizenzbedingungen gelten je Datensatz.
+- Die mitgelieferten deutschen Nachrichten stammen ausschließlich aus der [Abstimmungs-API von abgeordnetenwatch.de](https://www.abgeordnetenwatch.de/api) unter [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Die App zeigt Abstimmungstag, Bezeichnung und Verweis. Andere Inhalte der Website sind nicht Teil dieser Freigabe.
+- Deutsche Presseüberschriften werden weder im zentralen Abruf verarbeitet noch mit der APK ausgeliefert. Im privaten Abruf speichert die App Titel, Verweis, Datum und Herkunft auf dem Gerät. Eine technische Erreichbarkeitsprüfung ist keine Nutzungserlaubnis. Für eine öffentliche Fassung ist die Einzelprüfung der Rechte offen.
+
+Bei der Erstellung der Ausgabe am 24. Dezember 2026 um 19.12 Uhr MEZ antworteten 227 von 235 zentral abgefragten Kanälen erfolgreich. 223 Quellen trugen zu den 1.500 gespeicherten Titeln bei. Die 289 deutschen Privatfeeds sind in dieser Quote nicht enthalten.
 
 Bei mehr als 1.500 Titeln reserviert die Auswahl zunächst nationale Meldungen und anschließend einen aktuellen Titel je lieferndem Feed. Danach berücksichtigt sie je Quellenland die bis zu zwölf neuesten Titel aus den sieben Tagen vor der jüngsten datierten Meldung, soweit vorhanden. Weitere Plätze werden nach Zeitstempel vergeben. Diese Regel garantiert keine Mindestzahl. Beim aktuellen Abruf lieferten zwei litauische Feeds HTTP 403. Für Litauen ist daher nur ein Titel enthalten.
 

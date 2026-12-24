@@ -29,7 +29,7 @@ window.DeSources=(()=>{
     return "regional";
   };
   let directory=null;
-  async function show(){
+  async function show(preferred){
     const {d,body}=PoliticsUX.dialog(title(),"ds-sheet"),labels=kinds();
     const tabs=E("div","ds-tabs"),controls=E("div","ds-controls"),search=E("input","ds-find"),region=E("select"),type=E("select");
     const top=E("div","ds-bar"),list=E("div","ds-list"),hint=E("p","ds-hint"),nav=E("div","ds-pages");
@@ -44,7 +44,8 @@ window.DeSources=(()=>{
     for(const [code,label] of areas)region.append(new Option(label,code));
     const local=state.country==="DE"&&PoliticsDE.current();
     const code=local&&PoliticsRegions.chain(regionRegistry.nodes,local.id).find(n=>n.level==="state")?.feed_region;
-    if(code&&areas.has(code))region.value=code;
+    if(typeof preferred==="string"&&areas.has(preferred))region.value=preferred;
+    else if(code&&areas.has(code))region.value=code;
     const allTypes=t("Alle Bereiche","All categories","Tous les domaines","Todas las categorías");
     type.setAttribute("aria-label",allTypes);
     search.type="search";search.placeholder=t("Quelle, Thema oder Ort","Source, topic or place","Source, sujet ou lieu","Fuente, tema o lugar");search.setAttribute("aria-label",search.placeholder);
@@ -166,9 +167,14 @@ window.DeSources=(()=>{
     if(!["news","dashboard","germany","sources"].includes(state.view)||state.view==="news"&&state.newsInternational)return;
     const anchor=view.querySelector(".ed-countries:not(.atlas-focus)")||view.querySelector(".hero");
     if(!anchor)return;
-    const entry=B("",show,"ds-open");entry.setAttribute("aria-haspopup","dialog");
+    const entry=B("",()=>show(),"ds-open");entry.setAttribute("aria-haspopup","dialog");
     entry.append(E("span","ds-flag"),E("strong","",title()),E("span","ds-total",feeds().filter(x=>!x.format).length+" Feeds"),E("span","ds-chevron","›"));
     anchor.after(entry);
   }
-  return Object.freeze({mount,show});
+  function category(r){
+    if(!r||r.country!=="DE")return "";
+    const k=group(r);
+    return ["vote","party","research","civil","check"].includes(k)?kinds()[k]:"";
+  }
+  return Object.freeze({mount,show,category});
 })();

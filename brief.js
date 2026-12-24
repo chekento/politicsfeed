@@ -329,7 +329,8 @@
       stat.textContent=label+" · "+score(buckets[chosen]);list(out,buckets[chosen]);
     }
     top.append(toggle,timebox);timebox.onchange=()=>{chosen=null;paint()};
-    body.append(notes,cells,top,stat,out);paint();d.showModal();
+    const localFeeds=B(DeskUI.t("feeds")+" · "+land.name+" ›",()=>DeSources.show(land.feed_region),"btn outline bf-local-feeds");
+    body.append(notes,cells,top,stat,localFeeds,out);paint();d.showModal();
   }
   function regionalButton(node){
     return control(t("area"),()=>region(node),"btn outline bf-region-open","world");
