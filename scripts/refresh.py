@@ -167,6 +167,30 @@ def parse_feed_stream(stream):
     parser.close()  # Reject truncated XML if the consumer needed the whole response.
 
 
+def poll_items(payload):
+    """CC0 parliamentary vote index, without full text or personal data."""
+    if len(payload) > LIMIT_BYTES:
+        raise ValueError("Poll size limit")
+    seen = set()
+    for item in json.loads(payload)["data"]:
+        if not isinstance(item, dict):
+            continue
+        link = str(item.get("abgeordnetenwatch_url") or "").replace(
+            "https://api.abgeordnetenwatch.de/", "https://www.abgeordnetenwatch.de/")
+        if link in seen or len(link) > 1200 or "/abstimmungen/" not in link or not allowed_link(link, ["abgeordnetenwatch.de"]):
+            continue
+        try:
+            day = dt.date.fromisoformat(str(item.get("field_poll_date")))
+        except ValueError:
+            continue
+        label = str(item.get("label") or "").strip()
+        if not label or day > dt.datetime.now(dt.timezone.utc).date():
+            continue
+        seen.add(link)
+        term = (item.get("field_legislature") or {}).get("label") or "Abstimmung"
+        yield {"title": f"{term} · {label}", "link": link, "published_at": f"{day}T00:00:00Z"}
+
+
 def fetch_source(source, opener=None):
     """Return article metadata. Raises on failed network/XML/parsing access."""
     feed_hosts = hostnames(source, "feed_hosts", source["site"])
@@ -178,9 +202,14 @@ def fetch_source(source, opener=None):
         opener = safe_opener.open
     req = urllib.request.Request(
         source["url"],
-        headers={"User-Agent": USER_AGENT, "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml"},
+        headers={"User-Agent": USER_AGENT, "Accept": "application/json" if source.get("format") == "aw-polls" else "application/rss+xml, application/atom+xml, application/xml, text/xml"},
     )
     with opener(req, timeout=TIMEOUT) as res:
+        if source.get("format") == "aw-polls":
+            rows = records_from_items(source, poll_items(res.read(LIMIT_BYTES + 1)), link_hosts)
+            if not rows:
+                raise ValueError("No safe polls")
+            return rows
         return records_from_items(source, parse_feed_stream(res), link_hosts)
 
 
@@ -419,7 +448,10 @@ def refresh_snapshot(sources, output, health_path, history_path, collector=colle
 
 def main():
     config = json.loads(CONFIG.read_text(encoding="utf-8"))
-    result = refresh_snapshot(config["sources"], OUTPUT, HISTORY_PATH, NEWS_HISTORY)
+    # A missing rights flag must not silently opt a German feed into distribution.
+    allowed = [s for s in config["sources"] if not s.get("device_only")
+               and (s["country"] != "DE" or (s["id"] == "de-aw-votes" and s.get("format") == "aw-polls" and s.get("rights_status") == "CC0"))]
+    result = refresh_snapshot(allowed, OUTPUT, HISTORY_PATH, NEWS_HISTORY)
     if result["status"] == "stale":
         print("PoliticsFeed: all sources unavailable, previous snapshot retained")
     print("PoliticsFeed:", result["summary"], "status=", result["status"])

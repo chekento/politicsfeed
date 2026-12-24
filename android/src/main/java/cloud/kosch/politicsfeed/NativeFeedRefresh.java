@@ -47,8 +47,8 @@ public final class NativeFeedRefresh {
             connection.setUseCaches(false);
             connection.setInstanceFollowRedirects(false);
             connection.setConnectTimeout(10000);connection.setReadTimeout(10000);
-            connection.setRequestProperty("User-Agent","PoliticsFeed/0.1.55-lab (+https://kosch.cloud)");
-            connection.setRequestProperty("Accept","application/rss+xml, application/atom+xml, application/xml, text/xml");
+            connection.setRequestProperty("User-Agent","PoliticsFeed/0.1.56-lab (+https://kosch.cloud)");
+            connection.setRequestProperty("Accept","aw-polls".equals(source.optString("format"))?"application/json":"application/rss+xml, application/atom+xml, application/xml, text/xml");
             try {
                 int code=connection.getResponseCode();
                 if(code==301||code==302||code==303||code==307||code==308){
@@ -81,8 +81,37 @@ public final class NativeFeedRefresh {
         for(int i=0;i<12;i++)out.append(String.format(Locale.ROOT,"%02x",digest[i]));return out.toString();
     }
 
+    // CC0 poll metadata only. Never copy biographies, texts or questions.
+    static JSONArray polls(byte[] bytes, JSONObject source, Instant now) throws Exception {
+        JSONArray data = new JSONObject(new String(bytes,StandardCharsets.UTF_8)).getJSONArray("data");
+        JSONArray out = new JSONArray();
+        Set<String> seen = new HashSet<>();
+        for (int i=0; i<data.length() && out.length()<PER_SOURCE; i++) {
+            JSONObject item = data.optJSONObject(i);
+            if (item==null) continue;
+            String href = item.optString("abgeordnetenwatch_url","")
+                .replace("https://api.abgeordnetenwatch.de/","https://www.abgeordnetenwatch.de/");
+            if (!allowed(href,source,"link_hosts") || !href.contains("/abstimmungen/") || href.length()>1200) continue;
+            LocalDate day;
+            try { day=LocalDate.parse(item.optString("field_poll_date","")); }
+            catch(DateTimeException invalid){ continue; }
+            if (day.isAfter(now.atZone(ZoneOffset.UTC).toLocalDate())) continue;
+            JSONObject term = item.optJSONObject("field_legislature");
+            String label = item.optString("label","").trim();
+            if (label.isEmpty() || !seen.add(href)) continue;
+            String title = (term==null?"Abstimmung":term.optString("label","Abstimmung"))+" · "+label;
+            out.put(new JSONObject().put("id",hash(href)).put("title",title.substring(0,Math.min(title.length(),240)))
+                .put("url",href).put("source_id",source.getString("id")).put("source_name",source.getString("name"))
+                .put("type",source.getString("type")).put("country","DE").put("region","DE").put("stale",false)
+                .put("published_at",day+"T00:00:00Z").put("geo_mentions",new JSONArray()));
+        }
+        if(out.length()==0) throw new IOException("No safe polls");
+        return out;
+    }
+
     static JSONArray parse(byte[] bytes, JSONObject source, Instant now) throws Exception {
         if(bytes==null||bytes.length==0||bytes.length>MAX_FEED_BYTES)throw new IOException("Feed size limit");
+        if ("aw-polls".equals(source.optString("format"))) return polls(bytes,source,now);
         // Reject DTD/entities before handing bytes to any platform XML parser.
         // NUL rejects UTF-16/32 encodings that could hide declaration tokens.
         String raw=new String(bytes,StandardCharsets.ISO_8859_1);
@@ -204,7 +233,7 @@ public final class NativeFeedRefresh {
 
     static JSONObject collect(JSONArray catalog, JSONObject previous, Instant now, Transport transport,
                               Set<String> requested, Progress progress)throws Exception{
-        if(catalog.length()>384)throw new IllegalArgumentException("Source limit");
+        if(catalog.length()>640)throw new IllegalArgumentException("Source limit");
         JSONArray sources=new JSONArray();
         int count=0;
         for(int i=0;i<catalog.length();i++){
@@ -218,7 +247,7 @@ public final class NativeFeedRefresh {
         final int total=count;
         final java.util.concurrent.atomic.AtomicInteger completed=new java.util.concurrent.atomic.AtomicInteger();
         progress.step(0,total);
-        if(sources.length()<1||sources.length()>384)throw new IllegalArgumentException("Source limit");
+        if(sources.length()<1||sources.length()>640)throw new IllegalArgumentException("Source limit");
         ExecutorService pool=Executors.newFixedThreadPool(4);List<Future<JSONObject>> tasks=new ArrayList<>();
         Map<String,JSONObject> states=new LinkedHashMap<>();List<JSONObject> articles=new ArrayList<>();JSONArray errors=new JSONArray();Set<String> articleIds=new HashSet<>();int ok=0,active=0;
         try {

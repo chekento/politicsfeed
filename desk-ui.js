@@ -138,7 +138,7 @@
   function syncMarks(id){for(const b of view.querySelectorAll("[data-news-id]"))if(b.dataset.newsId===id)paintMark(b)}
   function verifyLocal(panel,version){
     const shell=E("details","pf-local-check"),form=E("form","inline-form"),field=E("input","field");
-    field.type="text";field.autocomplete="off";field.maxLength=220;field.placeholder="v0.1.55-lab";field.setAttribute("aria-label",t("paste"));
+    field.type="text";field.autocomplete="off";field.maxLength=220;field.placeholder="v0.1.56-lab";field.setAttribute("aria-label",t("paste"));
     const action=E("button","btn outline",t("compare")),message=E("p","note");message.setAttribute("role","status");
     form.addEventListener("submit",ev=>{
       ev.preventDefault();const result=releaseDesk.compareLink(version,field.value);

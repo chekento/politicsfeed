@@ -93,10 +93,10 @@ public class NativeFeedRefreshTest {
 
     @Test public void acceptsLargerCatalogueButKeepsBound() throws Exception {
         JSONArray catalog = new JSONArray();
-        for(int i=0;i<384;i++)catalog.put(source("topic-"+i).put("enabled",i==0));
+        for(int i=0;i<640;i++)catalog.put(source("topic-"+i).put("enabled",i==0));
         JSONObject snapshot=NativeFeedRefresh.collect(catalog,null,now,s->xml(rss("Politics","https://example.org/policy")));
-        assertEquals(384,snapshot.getJSONArray("sources").length());
-        while(catalog.length()<=384)catalog.put(source("another-"+catalog.length()));
+        assertEquals(640,snapshot.getJSONArray("sources").length());
+        while(catalog.length()<=640)catalog.put(source("another-"+catalog.length()));
         try { NativeFeedRefresh.collect(catalog,null,now,s->{throw new AssertionError();}); fail(); }
         catch(IllegalArgumentException expected){assertEquals("Source limit",expected.getMessage());}
     }
@@ -139,5 +139,16 @@ public class NativeFeedRefreshTest {
                 fail();
             }catch(IllegalArgumentException expected){}
         }
+    }
+    @Test public void apiPollsRejectOffsiteLinksAndInvalidDates() throws Exception {
+        JSONObject s=source("de-aw-votes").put("site","abgeordnetenwatch.de").put("format","aw-polls");
+        JSONObject good=new JSONObject().put("abgeordnetenwatch_url","https://api.abgeordnetenwatch.de/bundestag/21/abstimmungen/test")
+            .put("label","Beispiel").put("field_poll_date","2026-11-16").put("field_legislature",new JSONObject().put("label","Bundestag"));
+        JSONArray values=new JSONArray().put(new JSONObject(good.toString()).put("field_poll_date","2028-01-01"))
+            .put(new JSONObject(good.toString()).put("abgeordnetenwatch_url","https://bad.example/abstimmungen/1")).put(good).put(good);
+        JSONArray result=NativeFeedRefresh.parse(xml(new JSONObject().put("data",values).toString()),s,now);
+        assertEquals(1,result.length());
+        assertEquals("Bundestag · Beispiel",result.getJSONObject(0).getString("title"));
+        assertTrue(result.getJSONObject(0).getString("url").startsWith("https://www.abgeordnetenwatch.de/"));
     }
 }

@@ -7,7 +7,7 @@ test("EU scope has a configured feed in each member state",()=>{
   const {sources}=require("../config/sources.json");
   assert.deepEqual([...eu.members].sort(),"AT BE BG CY CZ DE DK EE ES FI FR GR HR HU IE IT LT LU LV MT NL PL PT RO SE SI SK".split(" "));
   const selected=sources.filter(s=>s.enabled);
-  assert.ok(selected.length<=384);
+  assert.ok(selected.length<=640);
   for(const code of eu.members)assert.ok(selected.some(s=>s.country===code&&s.url.startsWith("https://")),code);
 });
 test("label layout reserves space and omits crowded or off-screen points",()=>{

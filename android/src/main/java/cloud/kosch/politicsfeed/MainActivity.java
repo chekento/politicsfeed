@@ -407,10 +407,10 @@ public final class MainActivity extends Activity {
         String[] small={"Schnellabruf","Quick refresh","Actualisation rapide","Actualización rápida"};
         String[] full={"Alle Katalogfeeds","All catalog feeds","Tous les flux du catalogue","Todos los canales del catálogo"};
         String[] msg={
-            "Die App ruft die Feeds jetzt direkt per HTTPS ab. Die Anbieter sehen Ihre IP-Adresse. Standort, Suche und Merkliste bleiben auf Ihrem Gerät. Mobildaten können anfallen.",
-            "The app contacts publishers directly via HTTPS. They see your IP address. Your location, searches and reading list stay on your device. Mobile data charges may apply.",
-            "Les flux sont consultés directement par HTTPS. Les éditeurs voient votre adresse IP. Position, recherches et favoris restent sur cet appareil. Des frais de données peuvent s’appliquer.",
-            "La aplicación consulta las fuentes por HTTPS. Los editores ven su dirección IP. La ubicación, las búsquedas y los favoritos permanecen en su dispositivo. Pueden aplicarse tarifas de datos."};
+            "Nur zur privaten, nichtkommerziellen Nutzung gemäß den Bedingungen der Quellen. Direkter Abruf per HTTPS. Die Anbieter sehen Ihre IP-Adresse. Standort, Suche und Merkliste bleiben auf Ihrem Gerät. Mobildaten können anfallen.",
+            "Private, non-commercial use under publisher terms only. Direct HTTPS requests. They see your IP address. Your location, searches and reading list stay on your device. Mobile data charges may apply.",
+            "Usage privé non commercial selon les conditions des éditeurs. Accès direct par HTTPS. Les éditeurs voient votre adresse IP. Position, recherches et favoris restent sur cet appareil. Des frais de données peuvent s’appliquer.",
+            "Solo uso privado no comercial según las condiciones del editor. Acceso directo por HTTPS. Los editores ven su dirección IP. La ubicación, las búsquedas y los favoritos permanecen en su dispositivo. Pueden aplicarse tarifas de datos."};
         String[] once={"Diese Auswahl bis zum Schließen der App merken","Remember this selection until the app closes","Mémoriser ce choix pour cette session","Recordar esta selección durante esta sesión"};
         String[] go={"Jetzt abrufen","Refresh now","Actualiser","Actualizar"};
         String[] cancel={"Abbrechen","Cancel","Annuler","Cancelar"};
