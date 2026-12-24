@@ -7,9 +7,10 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-FILES = ("index.html", "refresh.css", "brief.css", "europe.css", "press.css", "ux.css", "atlas.css", "styles.css", "design.css", "live-news.css", "extensions.css", "manifest.webmanifest", "CHANGELOG.md")
+FILES = ("index.html", "de-sources.css", "refresh.css", "brief.css", "europe.css", "press.css", "ux.css", "atlas.css", "styles.css", "design.css", "live-news.css", "extensions.css", "manifest.webmanifest", "CHANGELOG.md")
 DIRS = ("assets", "config", "data", "docs", "locales")
 REQUIRED = (
+    "de-sources.js", "de-sources.css", "data/de-media.json",
     "refresh.js", "refresh.css", "brief.js", "brief.css",
     "europe.css", "press.css", "ux.css", "ux.js", "press.js", "europe.js",
     "atlas.css", "de-atlas.js", "data/de-profiles.json", "data/de-directory.json", "data/elections/de-states.json",
@@ -82,6 +83,14 @@ def package(output: Path):
     output = output.resolve()
     if output == ROOT or output in ROOT.parents or (ROOT in output.parents and output != ROOT / "android/src/main/assets/politicsfeed"):
         raise ValueError("Refusing to overwrite project root or data directory")
+    news = json.loads((ROOT / "data/news.json").read_text())
+    feeds = json.loads((ROOT / "config/sources.json").read_text())["sources"]
+    permitted = {f["id"] for f in feeds if not f.get("device_only") and
+                 (f["country"] != "DE" or (f["id"] == "de-aw-votes" and f.get("rights_status") == "CC0"
+                                            and f.get("format") == "aw-polls"))}
+    for item in news["articles"]:
+        if item["source_id"] not in permitted or (item["country"] == "DE" and item["source_id"] != "de-aw-votes"):
+            raise ValueError("Unapproved source in Android news edition")
     if output.exists():
         shutil.rmtree(output)
     output.mkdir(parents=True)

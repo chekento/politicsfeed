@@ -125,7 +125,7 @@
       const controls=E("div","de-directory-tools"),search=E("input","field"),region=E("select","field"),type=E("select","field");
       const list=E("div","de-links"),count=E("div","note"),status=new Map(news.sources.map(x=>[x.id,x.state]));
       count.setAttribute("role","status");
-      const all=[...portals,...races.map(r=>({name:"Wahlergebnis · "+r.state,kind:"Wahlen",url:r.url,region:regionRegistry.nodes.find(n=>n.official_code===r.code)?.feed_region})),...catalog.sources.filter(x=>x.enabled&&x.country==="DE").map(s=>({...s,kind:"RSS",measured:status.get(s.id)}))];
+      const all=[...portals,...races.map(r=>({name:"Wahlergebnis · "+r.state,kind:"Wahlen",url:r.url,region:regionRegistry.nodes.find(n=>n.official_code===r.code)?.feed_region})),...catalog.sources.filter(x=>x.enabled&&x.country==="DE").map(s=>({...s,kind:s.format==="aw-polls"?"API · CC0":"RSS",measured:status.get(s.id)}))];
       region.setAttribute("aria-label","Quellengebiet auswählen");type.setAttribute("aria-label","Angebot auswählen");
       search.type="search";search.placeholder="Quelle, Thema oder Ort";search.setAttribute("aria-label","Quellen in Deutschland durchsuchen");
       region.append(new Option("Alle Gebiete","ALL"),new Option("Bund","DE"));
@@ -143,7 +143,7 @@
           const card=E("div","de-source");
           const link=A(row.name+" ↗",row.url);
           const extra=row.kind==="OParl"?" · API · Verzeichnis":row.kind==="RSS"?(!row.measured?" · noch nicht gemessen":row.measured==="ok"?" · letzter Abruf erfolgreich":" · letzter Abruf ohne Erfolg"):" · Web";
-          const section=row.kind!=="RSS"?row.kind:row.type==="media"?"RSS · Redaktion":"RSS · Institution";
+          const section=row.kind!=="RSS"?row.kind:["party","civil"].includes(row.category)?"RSS · Position":row.category==="research"?"RSS · Forschung":row.type==="media"?"RSS · Medien":"RSS · Institution";
           card.append(link,E("small","",section+" · "+(labels.get(row.region)||"Bund")+extra));
           if(row.directory_de)card.append(A("Feed-Verzeichnis",row.directory_de,"de-reference"));
           list.append(card);
@@ -402,5 +402,5 @@
       }
     }
   }
-  window.PoliticsDE=Object.freeze({...api,load,decorate,addLinks,mapData,current,openPlace});
+  window.PoliticsDE=Object.freeze({...api,load,decorate,addLinks,mapData,current,openPlace,portals:()=>portals.slice()});
 })();

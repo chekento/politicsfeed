@@ -11,7 +11,7 @@
       "url": "https://www.bundestag.de/static/appdata/includes/rss/aktuellethemen.rss",
       "site": "bundestag.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "device_only": true
     },
     {
@@ -23,7 +23,7 @@
       "url": "https://www.bundesregierung.de/service/rss/breg-de/1151242/feed.xml",
       "site": "bundesregierung.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "device_only": true
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://www.schleswig-holstein.de/DE/landesportal/service/RSS/RSS_PI_alle/RSSNewsfeed_PI_alle.xml?nn=a538b314-dfbb-490b-8875-8150c3745a98",
       "site": "schleswig-holstein.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.schleswig-holstein.de/DE/landesportal/service/RSS/rss_node",
       "usage_note": "Exact feed URL discovered on the official Landesportal page (including nn query parameter). If unreachable, do not block any other feed; respect access controls.",
       "device_only": true
@@ -49,7 +49,7 @@
       "url": "https://www.tagesschau.de/inland/innenpolitik/index~rss2.xml",
       "site": "tagesschau.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "device_only": true
     },
     {
@@ -132,7 +132,7 @@
       "url": "https://www.ndr.de/nachrichten/schleswig-holstein/index~rss2.xml",
       "site": "ndr.de",
       "enabled": false,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.ndr.de/service/technische_hilfe/RSS-NDR-Schlagzeilen-per-Feed-abonnieren%2Crssndr101.html",
       "device_only": true
     },
@@ -600,7 +600,7 @@
       "url": "https://www.bpb.de/rss-feed/133223.rss",
       "site": "bpb.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.bpb.de/die-bpb/ueber-uns/service/rss/",
       "device_only": true
     },
@@ -613,7 +613,7 @@
       "url": "https://www.berlin.de/sen/finanzen/presse/index.php/rss",
       "site": "berlin.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.berlin.de/sen/finanzen/presse/artikel.86786.php",
       "device_only": true
     },
@@ -626,7 +626,7 @@
       "url": "https://www.deutschlandfunk.de/nachrichten-100.rss",
       "site": "deutschlandfunk.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.deutschlandfunk.de/rss-angebot-102.html",
       "link_hosts": [
         "deutschlandfunkkultur.de",
@@ -643,7 +643,7 @@
       "url": "https://www.parlamentsdokumentation.brandenburg.de/cgi-bin/pardok-cache.pl?id=98",
       "site": "parlamentsdokumentation.brandenburg.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.landtag.brandenburg.de/de/rss-infodienste/12411",
       "link_hosts": [
         "landtag.brandenburg.de",
@@ -660,7 +660,7 @@
       "url": "https://www.stmi.bayern.de/news/rss/pressemitteilungen?type=9818",
       "site": "stmi.bayern.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.stmi.bayern.de/service/rss-service/",
       "device_only": true
     },
@@ -673,7 +673,7 @@
       "url": "https://www.landtag.brandenburg.de/cms/detail.php?template=ltbrb_rss_d",
       "site": "landtag.brandenburg.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.landtag.brandenburg.de/de/rss-infodienste/12411",
       "link_hosts": [
         "landtag.brandenburg.de",
@@ -690,7 +690,7 @@
       "url": "https://www.deutschlandfunkkultur.de/politik-114.rss",
       "site": "deutschlandfunkkultur.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.deutschlandfunk.de/rss-angebot-102.html",
       "link_hosts": [
         "deutschlandfunkkultur.de",
@@ -707,7 +707,7 @@
       "url": "https://www.destatis.de/SiteGlobals/Functions/RSSFeed/DE/RSSNewsfeed/Aktuell.xml",
       "site": "destatis.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.destatis.de/DE/Service/RSS/_inhalt.html",
       "device_only": true
     },
@@ -720,7 +720,7 @@
       "url": "https://netzpolitik.org/feed",
       "site": "netzpolitik.org",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://netzpolitik.org/ticker/",
       "device_only": true
     },
@@ -733,7 +733,7 @@
       "url": "https://datenschutz.hessen.de/presse-feed/all",
       "site": "datenschutz.hessen.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://datenschutz.hessen.de/presse-0",
       "device_only": true
     },
@@ -746,7 +746,7 @@
       "url": "https://www.bundesbank.de/service/rss/de/633290/feed.rss",
       "site": "bundesbank.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "publisher_feed_index": "https://www.bundesbank.de/de/startseite/rss",
       "evidence": "https://www.bundesbank.de/de/startseite/rss",
       "device_only": true
@@ -812,7 +812,7 @@
       "url": "https://sh.parlamente.org/feed.xml",
       "site": "parlamente.org",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://nrw.parlamente.org/feeds",
       "link_hosts": [
         "parlamente.org",
@@ -946,7 +946,7 @@
       "site": "spiegel.de",
       "url": "https://www.spiegel.de/politik/deutschland/index.rss",
       "evidence": "https://www.spiegel.de/politik/deutschland/",
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "device_only": true
     },
     {
@@ -959,7 +959,7 @@
       "site": "zeit.de",
       "url": "https://newsfeed.zeit.de/politik/index",
       "evidence": "https://www.zeit.de/politik/",
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "device_only": true
     },
     {
@@ -972,7 +972,7 @@
       "site": "sueddeutsche.de",
       "url": "https://rss.sueddeutsche.de/rss/Politik",
       "evidence": "https://www.sueddeutsche.de/politik",
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "device_only": true
     },
     {
@@ -1253,7 +1253,7 @@
       "site": "tagesspiegel.de",
       "url": "https://www.tagesspiegel.de/contentexport/feed/politik",
       "evidence": "https://tagesspiegel.de/",
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "device_only": true
     },
     {
@@ -1266,7 +1266,7 @@
       "site": "welt.de",
       "url": "https://www.welt.de/feeds/section/politik/deutschland.rss",
       "evidence": "https://welt.de/",
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "device_only": true
     },
     {
@@ -1279,7 +1279,7 @@
       "site": "taz.de",
       "url": "https://taz.de/Politik/!p4615;rss/",
       "evidence": "https://taz.de/",
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "device_only": true
     },
     {
@@ -1292,7 +1292,7 @@
       "site": "correctiv.org",
       "url": "https://correctiv.org/faktencheck/feed/",
       "evidence": "https://correctiv.org/",
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "device_only": true
     },
     {
@@ -1305,7 +1305,7 @@
       "site": "rnd.de",
       "url": "https://www.rnd.de/arc/outboundfeeds/rss/category/politik/?outputType=xml",
       "evidence": "https://rnd.de/",
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "device_only": true
     },
     {
@@ -1991,7 +1991,7 @@
       "url": "https://www.bundestag.de/static/appdata/includes/rss/hib.rss",
       "site": "bundestag.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "device_only": true
     },
     {
@@ -2003,7 +2003,7 @@
       "url": "https://www.bundesregierung.de/service/rss/breg-de/1151244/feed.xml",
       "site": "bundesregierung.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.bundesregierung.de/breg-de/service/newsletter-und-abos/rss-newsfeed",
       "device_only": true
     },
@@ -2016,7 +2016,7 @@
       "url": "https://www.schleswig-holstein.de/DE/landesportal/service/RSS/RSS_Startseitenmeldungen/RSSNewsfeed_Startseitenmeldungen.xml?nn=a538b314-dfbb-490b-8875-8150c3745a98",
       "site": "schleswig-holstein.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.schleswig-holstein.de/DE/landesportal/service/RSS/rss_node",
       "usage_note": "Exact feed URL discovered on the official Landesportal page (including nn query parameter). If unreachable, do not block any other feed; respect access controls.",
       "device_only": true
@@ -2064,7 +2064,7 @@
       "url": "https://www.ndr.de/nachrichten/hamburg/index~rss2.xml",
       "site": "ndr.de",
       "enabled": false,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.ndr.de/service/technische_hilfe/RSS-NDR-Schlagzeilen-per-Feed-abonnieren%2Crssndr101.html",
       "device_only": true
     },
@@ -2225,7 +2225,7 @@
       "url": "https://www.bpb.de/rss-feed/230153.rss",
       "site": "bpb.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.bpb.de/die-bpb/ueber-uns/service/rss/",
       "device_only": true
     },
@@ -2238,7 +2238,7 @@
       "url": "https://www.berlin.de/sen/finanzen/haushalt/index.php/rss",
       "site": "berlin.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.berlin.de/sen/finanzen/presse/artikel.86786.php",
       "device_only": true
     },
@@ -2251,7 +2251,7 @@
       "url": "https://www.deutschlandfunk.de/politikportal-100.rss",
       "site": "deutschlandfunk.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.deutschlandfunk.de/rss-angebot-102.html",
       "link_hosts": [
         "deutschlandfunkkultur.de",
@@ -2268,7 +2268,7 @@
       "url": "https://www.parlamentsdokumentation.brandenburg.de/cgi-bin/pardok-cache.pl?id=101",
       "site": "parlamentsdokumentation.brandenburg.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.landtag.brandenburg.de/de/rss-infodienste/12411",
       "link_hosts": [
         "landtag.brandenburg.de",
@@ -2285,7 +2285,7 @@
       "url": "https://www.stmi.bayern.de/news/rss/aktuelle-meldungen?type=9818",
       "site": "stmi.bayern.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.stmi.bayern.de/service/rss-service/",
       "device_only": true
     },
@@ -2298,7 +2298,7 @@
       "url": "https://www.landtag.brandenburg.de/cms/detail.php?template=ltbrb_rss_termine_d",
       "site": "landtag.brandenburg.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.landtag.brandenburg.de/de/rss-infodienste/12411",
       "link_hosts": [
         "landtag.brandenburg.de",
@@ -2315,7 +2315,7 @@
       "url": "https://www.deutschlandfunkkultur.de/umwelt-104.rss",
       "site": "deutschlandfunkkultur.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.deutschlandfunk.de/rss-angebot-102.html",
       "link_hosts": [
         "deutschlandfunkkultur.de",
@@ -2345,7 +2345,7 @@
       "url": "https://hamburg.parlamente.org/feed.xml",
       "site": "parlamente.org",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://nrw.parlamente.org/feeds",
       "link_hosts": [
         "parlamente.org",
@@ -2411,7 +2411,7 @@
       "site": "spiegel.de",
       "url": "https://www.spiegel.de/ausland/index.rss",
       "evidence": "https://spiegel.de/",
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "device_only": true
     },
     {
@@ -2424,7 +2424,7 @@
       "site": "sueddeutsche.de",
       "url": "https://rss.sueddeutsche.de/rss/Wirtschaft",
       "evidence": "https://sueddeutsche.de/",
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "device_only": true
     },
     {
@@ -2449,7 +2449,7 @@
       "site": "welt.de",
       "url": "https://www.welt.de/feeds/section/politik.rss",
       "evidence": "https://welt.de/",
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "device_only": true
     },
     {
@@ -2462,7 +2462,7 @@
       "site": "taz.de",
       "url": "https://taz.de/Politik/Deutschland/!p4616;rss/",
       "evidence": "https://taz.de/",
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "device_only": true
     },
     {
@@ -2498,7 +2498,7 @@
       "url": "https://www.bundestag.de/static/appdata/includes/rss/pressemitteilungen.rss",
       "site": "bundestag.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "device_only": true
     },
     {
@@ -2510,7 +2510,7 @@
       "url": "https://www.bundesregierung.de/service/rss/breg-de/1151246/feed.xml",
       "site": "bundesregierung.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.bundesregierung.de/breg-de/service/newsletter-und-abos/rss-newsfeed",
       "device_only": true
     },
@@ -2546,7 +2546,7 @@
       "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/index~rss2.xml",
       "site": "ndr.de",
       "enabled": false,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.ndr.de/service/technische_hilfe/RSS-NDR-Schlagzeilen-per-Feed-abonnieren%2Crssndr101.html",
       "device_only": true
     },
@@ -2661,7 +2661,7 @@
       "url": "https://www.bpb.de/rss-feed/230868.rss",
       "site": "bpb.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.bpb.de/die-bpb/ueber-uns/service/rss/",
       "device_only": true
     },
@@ -2674,7 +2674,7 @@
       "url": "https://www.berlin.de/sen/finanzen/steuern/index.php/rss",
       "site": "berlin.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.berlin.de/sen/finanzen/presse/artikel.86786.php",
       "device_only": true
     },
@@ -2687,7 +2687,7 @@
       "url": "https://www.deutschlandfunk.de/wirtschaft-106.rss",
       "site": "deutschlandfunk.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.deutschlandfunk.de/rss-angebot-102.html",
       "link_hosts": [
         "deutschlandfunkkultur.de",
@@ -2704,7 +2704,7 @@
       "url": "https://www.parlamentsdokumentation.brandenburg.de/cgi-bin/pardok-cache.pl?id=103",
       "site": "parlamentsdokumentation.brandenburg.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.landtag.brandenburg.de/de/rss-infodienste/12411",
       "link_hosts": [
         "landtag.brandenburg.de",
@@ -2721,7 +2721,7 @@
       "url": "https://www.stmi.bayern.de/kommunale-vergaben?type=9818",
       "site": "stmi.bayern.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.stmi.bayern.de/service/rss-service/",
       "device_only": true
     },
@@ -2734,7 +2734,7 @@
       "url": "https://www.landtag.brandenburg.de/cms/detail.php?template=ltbrb_rss_beschlossene_gesetze_d",
       "site": "landtag.brandenburg.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.landtag.brandenburg.de/de/rss-infodienste/12411",
       "link_hosts": [
         "landtag.brandenburg.de",
@@ -2752,7 +2752,7 @@
       "site": "deutschlandfunkkultur.de",
       "url": "https://www.deutschlandfunkkultur.de/meinung-debatte-100.rss",
       "evidence": "https://www.deutschlandfunk.de/rss-angebot-102.html",
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "device_only": true
     },
     {
@@ -2777,7 +2777,7 @@
       "url": "https://niedersachsen.parlamente.org/feed.xml",
       "site": "parlamente.org",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://nrw.parlamente.org/feeds",
       "link_hosts": [
         "parlamente.org",
@@ -2842,7 +2842,7 @@
       "url": "https://www.bundestag.de/static/appdata/includes/rss/wissenschaftlichedienste.rss",
       "site": "bundestag.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.bundestag.de/services/rss/",
       "link_hosts": [
         "bundestag.de"
@@ -2858,7 +2858,7 @@
       "url": "https://www.bundesregierung.de/service/rss/breg-de/2318648/feed.xml",
       "site": "bundesregierung.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.bundesregierung.de/breg-de/service/newsletter-und-abos/rss-newsfeed",
       "device_only": true
     },
@@ -2871,7 +2871,7 @@
       "url": "https://www.tagesschau.de/inland/regional/schleswigholstein/index~rss2.xml",
       "site": "tagesschau.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "device_only": true
     },
     {
@@ -2895,7 +2895,7 @@
       "url": "https://www.ndr.de/nachrichten/niedersachsen/index~rss2.xml",
       "site": "ndr.de",
       "enabled": false,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.ndr.de/service/technische_hilfe/RSS-NDR-Schlagzeilen-per-Feed-abonnieren%2Crssndr101.html",
       "device_only": true
     },
@@ -2984,7 +2984,7 @@
       "url": "https://www.bpb.de/rss-feed/325589.rss",
       "site": "bpb.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.bpb.de/die-bpb/ueber-uns/service/rss/",
       "device_only": true
     },
@@ -2997,7 +2997,7 @@
       "url": "https://www.berlin.de/sen/finanzen/vermoegen/index.php/rss",
       "site": "berlin.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.berlin.de/sen/finanzen/presse/artikel.86786.php",
       "device_only": true
     },
@@ -3010,7 +3010,7 @@
       "url": "https://www.deutschlandfunk.de/europa-112.rss",
       "site": "deutschlandfunk.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.deutschlandfunk.de/rss-angebot-102.html",
       "link_hosts": [
         "deutschlandfunkkultur.de",
@@ -3027,7 +3027,7 @@
       "url": "https://www.parlamentsdokumentation.brandenburg.de/cgi-bin/pardok-cache.pl?id=104",
       "site": "parlamentsdokumentation.brandenburg.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.landtag.brandenburg.de/de/rss-infodienste/12411",
       "link_hosts": [
         "landtag.brandenburg.de",
@@ -3056,7 +3056,7 @@
       "url": "https://bremen.parlamente.org/feed.xml",
       "site": "parlamente.org",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://nrw.parlamente.org/feeds",
       "link_hosts": [
         "parlamente.org",
@@ -3097,7 +3097,7 @@
       "url": "https://www.bundestag.de/static/appdata/includes/rss/drucksachen.rss",
       "site": "bundestag.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.bundestag.de/services/rss/",
       "link_hosts": [
         "bundestag.de"
@@ -3113,7 +3113,7 @@
       "url": "https://www.tagesschau.de/faktenfinder/index~rss2.xml",
       "site": "tagesschau.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "device_only": true
     },
     {
@@ -3199,7 +3199,7 @@
       "url": "https://www.bpb.de/rss-feed/511378.rss",
       "site": "bpb.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.bpb.de/die-bpb/ueber-uns/service/rss/",
       "device_only": true
     },
@@ -3212,7 +3212,7 @@
       "url": "https://www.berlin.de/sen/finanzen/personal/index.php/rss",
       "site": "berlin.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.berlin.de/sen/finanzen/presse/artikel.86786.php",
       "device_only": true
     },
@@ -3225,7 +3225,7 @@
       "url": "https://www.deutschlandfunk.de/gesellschaft-106.rss",
       "site": "deutschlandfunk.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.deutschlandfunk.de/rss-angebot-102.html",
       "link_hosts": [
         "deutschlandfunkkultur.de",
@@ -3254,7 +3254,7 @@
       "url": "https://nrw.parlamente.org/feed.xml",
       "site": "parlamente.org",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://nrw.parlamente.org/feeds",
       "link_hosts": [
         "parlamente.org",
@@ -3283,7 +3283,7 @@
       "url": "https://www.bundestag.de/static/appdata/includes/rss/plenarprotokolle.rss",
       "site": "bundestag.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.bundestag.de/services/rss/",
       "link_hosts": [
         "bundestag.de"
@@ -3299,7 +3299,7 @@
       "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/index~rss2.xml",
       "site": "tagesschau.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.tagesschau.de/infoservices/rssfeeds",
       "device_only": true
     },
@@ -3385,7 +3385,7 @@
       "url": "https://www.bpb.de/rss-feed/518453.rss",
       "site": "bpb.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.bpb.de/die-bpb/ueber-uns/service/rss/",
       "device_only": true
     },
@@ -3410,7 +3410,7 @@
       "url": "https://hessen.parlamente.org/feed.xml",
       "site": "parlamente.org",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://nrw.parlamente.org/feeds",
       "link_hosts": [
         "parlamente.org",
@@ -3439,7 +3439,7 @@
       "url": "https://www.bundestag.de/static/appdata/includes/rss/tagesordnungen.rss",
       "site": "bundestag.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.bundestag.de/services/rss/",
       "link_hosts": [
         "bundestag.de"
@@ -3455,7 +3455,7 @@
       "url": "https://www.tagesschau.de/inland/regional/bayern/index~rss2.xml",
       "site": "tagesschau.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.tagesschau.de/infoservices/rssfeeds",
       "device_only": true
     },
@@ -3541,7 +3541,7 @@
       "url": "https://www.bpb.de/rss-feed/203612.rss",
       "site": "bpb.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.bpb.de/die-bpb/ueber-uns/service/rss/",
       "device_only": true
     },
@@ -3566,7 +3566,7 @@
       "url": "https://rlp.parlamente.org/feed.xml",
       "site": "parlamente.org",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://nrw.parlamente.org/feeds",
       "link_hosts": [
         "parlamente.org",
@@ -3583,7 +3583,7 @@
       "url": "https://www.bundestag.de/static/appdata/includes/rss/arbeitsoziales.rss",
       "site": "bundestag.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.bundestag.de/services/rss/",
       "link_hosts": [
         "bundestag.de"
@@ -3599,7 +3599,7 @@
       "url": "https://www.tagesschau.de/inland/regional/berlin/index~rss2.xml",
       "site": "tagesschau.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.tagesschau.de/infoservices/rssfeeds",
       "device_only": true
     },
@@ -3685,7 +3685,7 @@
       "url": "https://bw.parlamente.org/feed.xml",
       "site": "parlamente.org",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://nrw.parlamente.org/feeds",
       "link_hosts": [
         "parlamente.org",
@@ -3702,7 +3702,7 @@
       "url": "https://www.bundestag.de/static/appdata/includes/rss/auswaertiges.rss",
       "site": "bundestag.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.bundestag.de/services/rss/",
       "link_hosts": [
         "bundestag.de"
@@ -3718,7 +3718,7 @@
       "url": "https://www.tagesschau.de/inland/regional/brandenburg/index~rss2.xml",
       "site": "tagesschau.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.tagesschau.de/infoservices/rssfeeds",
       "device_only": true
     },
@@ -3801,7 +3801,7 @@
       "url": "https://bayern.parlamente.org/feed.xml",
       "site": "parlamente.org",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://nrw.parlamente.org/feeds",
       "link_hosts": [
         "parlamente.org",
@@ -3818,7 +3818,7 @@
       "url": "https://www.bundestag.de/static/appdata/includes/rss/familie.rss",
       "site": "bundestag.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.bundestag.de/services/rss/",
       "link_hosts": [
         "bundestag.de"
@@ -3834,7 +3834,7 @@
       "url": "https://www.tagesschau.de/inland/regional/bremen/index~rss2.xml",
       "site": "tagesschau.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.tagesschau.de/infoservices/rssfeeds",
       "device_only": true
     },
@@ -3917,7 +3917,7 @@
       "url": "https://saarland.parlamente.org/feed.xml",
       "site": "parlamente.org",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://nrw.parlamente.org/feeds",
       "link_hosts": [
         "parlamente.org",
@@ -3934,7 +3934,7 @@
       "url": "https://www.bundestag.de/static/appdata/includes/rss/digitales.rss",
       "site": "bundestag.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.bundestag.de/services/rss/",
       "link_hosts": [
         "bundestag.de"
@@ -3950,7 +3950,7 @@
       "url": "https://www.tagesschau.de/inland/regional/hamburg/index~rss2.xml",
       "site": "tagesschau.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.tagesschau.de/infoservices/rssfeeds",
       "device_only": true
     },
@@ -4033,7 +4033,7 @@
       "url": "https://berlin.parlamente.org/feed.xml",
       "site": "parlamente.org",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://nrw.parlamente.org/feeds",
       "link_hosts": [
         "parlamente.org",
@@ -4050,7 +4050,7 @@
       "url": "https://www.bundestag.de/static/appdata/includes/rss/eu.rss",
       "site": "bundestag.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.bundestag.de/services/rss/",
       "link_hosts": [
         "bundestag.de"
@@ -4066,7 +4066,7 @@
       "url": "https://www.tagesschau.de/inland/regional/hessen/index~rss2.xml",
       "site": "tagesschau.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.tagesschau.de/infoservices/rssfeeds",
       "device_only": true
     },
@@ -4149,7 +4149,7 @@
       "url": "https://brandenburg.parlamente.org/feed.xml",
       "site": "parlamente.org",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://nrw.parlamente.org/feeds",
       "link_hosts": [
         "parlamente.org",
@@ -4166,7 +4166,7 @@
       "url": "https://www.bundestag.de/static/appdata/includes/rss/finanzen.rss",
       "site": "bundestag.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.bundestag.de/services/rss/",
       "link_hosts": [
         "bundestag.de"
@@ -4182,7 +4182,7 @@
       "url": "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/index~rss2.xml",
       "site": "tagesschau.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.tagesschau.de/infoservices/rssfeeds",
       "device_only": true
     },
@@ -4249,7 +4249,7 @@
       "url": "https://mv.parlamente.org/feed.xml",
       "site": "parlamente.org",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://nrw.parlamente.org/feeds",
       "link_hosts": [
         "parlamente.org",
@@ -4266,7 +4266,7 @@
       "url": "https://www.bundestag.de/static/appdata/includes/rss/bildung.rss",
       "site": "bundestag.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.bundestag.de/services/rss/",
       "link_hosts": [
         "bundestag.de"
@@ -4282,7 +4282,7 @@
       "url": "https://www.tagesschau.de/inland/regional/niedersachsen/index~rss2.xml",
       "site": "tagesschau.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.tagesschau.de/infoservices/rssfeeds",
       "device_only": true
     },
@@ -4349,7 +4349,7 @@
       "url": "https://sachsen.parlamente.org/feed.xml",
       "site": "parlamente.org",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://nrw.parlamente.org/feeds",
       "link_hosts": [
         "parlamente.org",
@@ -4366,7 +4366,7 @@
       "url": "https://www.bundestag.de/static/appdata/includes/rss/gesundheit.rss",
       "site": "bundestag.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.bundestag.de/services/rss/",
       "link_hosts": [
         "bundestag.de"
@@ -4382,7 +4382,7 @@
       "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/index~rss2.xml",
       "site": "tagesschau.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.tagesschau.de/infoservices/rssfeeds",
       "device_only": true
     },
@@ -4437,7 +4437,7 @@
       "url": "https://sachsen-anhalt.parlamente.org/feed.xml",
       "site": "parlamente.org",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://nrw.parlamente.org/feeds",
       "link_hosts": [
         "parlamente.org",
@@ -4454,7 +4454,7 @@
       "url": "https://www.bundestag.de/static/appdata/includes/rss/haushalt.rss",
       "site": "bundestag.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.bundestag.de/services/rss/",
       "link_hosts": [
         "bundestag.de"
@@ -4470,7 +4470,7 @@
       "url": "https://www.tagesschau.de/inland/regional/rheinlandpfalz/index~rss2.xml",
       "site": "tagesschau.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.tagesschau.de/infoservices/rssfeeds",
       "device_only": true
     },
@@ -4525,7 +4525,7 @@
       "url": "https://thueringen.parlamente.org/feed.xml",
       "site": "parlamente.org",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://nrw.parlamente.org/feeds",
       "link_hosts": [
         "parlamente.org",
@@ -4542,7 +4542,7 @@
       "url": "https://www.bundestag.de/static/appdata/includes/rss/inneres.rss",
       "site": "bundestag.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.bundestag.de/services/rss/",
       "link_hosts": [
         "bundestag.de"
@@ -4558,7 +4558,7 @@
       "url": "https://www.tagesschau.de/inland/regional/saarland/index~rss2.xml",
       "site": "tagesschau.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.tagesschau.de/infoservices/rssfeeds",
       "device_only": true
     },
@@ -4601,7 +4601,7 @@
       "url": "https://bundestag.parlamente.org/feed.xml",
       "site": "parlamente.org",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://nrw.parlamente.org/feeds",
       "link_hosts": [
         "parlamente.org",
@@ -4618,7 +4618,7 @@
       "url": "https://www.bundestag.de/static/appdata/includes/rss/kultur.rss",
       "site": "bundestag.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.bundestag.de/services/rss/",
       "link_hosts": [
         "bundestag.de"
@@ -4634,7 +4634,7 @@
       "url": "https://www.tagesschau.de/inland/regional/sachsen/index~rss2.xml",
       "site": "tagesschau.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.tagesschau.de/infoservices/rssfeeds",
       "device_only": true
     },
@@ -4659,7 +4659,7 @@
       "url": "https://kleineanfragen.parlamente.org/feed.xml",
       "site": "parlamente.org",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://nrw.parlamente.org/feeds",
       "link_hosts": [
         "parlamente.org",
@@ -4676,7 +4676,7 @@
       "url": "https://www.bundestag.de/static/appdata/includes/rss/landwirtschafternaehrung.rss",
       "site": "bundestag.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.bundestag.de/services/rss/",
       "link_hosts": [
         "bundestag.de"
@@ -4692,7 +4692,7 @@
       "url": "https://www.tagesschau.de/inland/regional/sachsenanhalt/index~rss2.xml",
       "site": "tagesschau.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.tagesschau.de/infoservices/rssfeeds",
       "device_only": true
     },
@@ -4705,7 +4705,7 @@
       "url": "https://www.bundestag.de/static/appdata/includes/rss/menschenrechte.rss",
       "site": "bundestag.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.bundestag.de/services/rss/",
       "link_hosts": [
         "bundestag.de"
@@ -4721,7 +4721,7 @@
       "url": "https://www.tagesschau.de/inland/regional/thueringen/index~rss2.xml",
       "site": "tagesschau.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.tagesschau.de/infoservices/rssfeeds",
       "device_only": true
     },
@@ -4734,7 +4734,7 @@
       "url": "https://www.bundestag.de/static/appdata/includes/rss/petitionen.rss",
       "site": "bundestag.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.bundestag.de/services/rss/",
       "link_hosts": [
         "bundestag.de"
@@ -4750,7 +4750,7 @@
       "url": "https://www.tagesschau.de/inland/index~rss2.xml",
       "site": "tagesschau.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.tagesschau.de/infoservices/rssfeeds",
       "device_only": true
     },
@@ -4763,7 +4763,7 @@
       "url": "https://www.bundestag.de/static/appdata/includes/rss/recht.rss",
       "site": "bundestag.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.bundestag.de/services/rss/",
       "link_hosts": [
         "bundestag.de"
@@ -4779,7 +4779,7 @@
       "url": "https://www.tagesschau.de/investigativ/index~rss2.xml",
       "site": "tagesschau.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.tagesschau.de/infoservices/rssfeeds",
       "device_only": true
     },
@@ -4792,7 +4792,7 @@
       "url": "https://www.bundestag.de/static/appdata/includes/rss/sport.rss",
       "site": "bundestag.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.bundestag.de/services/rss/",
       "link_hosts": [
         "bundestag.de"
@@ -4820,7 +4820,7 @@
       "url": "https://www.bundestag.de/static/appdata/includes/rss/tourismus.rss",
       "site": "bundestag.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.bundestag.de/services/rss/",
       "link_hosts": [
         "bundestag.de"
@@ -4848,7 +4848,7 @@
       "url": "https://www.bundestag.de/static/appdata/includes/rss/umwelt.rss",
       "site": "bundestag.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.bundestag.de/services/rss/",
       "link_hosts": [
         "bundestag.de"
@@ -4876,7 +4876,7 @@
       "url": "https://www.bundestag.de/static/appdata/includes/rss/verkehr.rss",
       "site": "bundestag.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.bundestag.de/services/rss/",
       "link_hosts": [
         "bundestag.de"
@@ -4904,7 +4904,7 @@
       "url": "https://www.bundestag.de/static/appdata/includes/rss/verteidigung.rss",
       "site": "bundestag.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.bundestag.de/services/rss/",
       "link_hosts": [
         "bundestag.de"
@@ -4921,7 +4921,7 @@
       "site": "tagesschau.de",
       "url": "https://www.tagesschau.de/inland/gesellschaft/index~rss2.xml",
       "evidence": "https://www.tagesschau.de/infoservices/rssfeeds",
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "device_only": true
     },
     {
@@ -4933,7 +4933,7 @@
       "url": "https://www.bundestag.de/static/appdata/includes/rss/wahlpruefung.rss",
       "site": "bundestag.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.bundestag.de/services/rss/",
       "link_hosts": [
         "bundestag.de"
@@ -4950,7 +4950,7 @@
       "site": "tagesschau.de",
       "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/index~rss2.xml",
       "evidence": "https://www.tagesschau.de/infoservices/rssfeeds",
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "device_only": true
     },
     {
@@ -4962,7 +4962,7 @@
       "url": "https://www.bundestag.de/static/appdata/includes/rss/wirtschaft.rss",
       "site": "bundestag.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.bundestag.de/services/rss/",
       "link_hosts": [
         "bundestag.de"
@@ -4979,7 +4979,7 @@
       "site": "tagesschau.de",
       "url": "https://www.tagesschau.de/wirtschaft/konjunktur/index~rss2.xml",
       "evidence": "https://www.tagesschau.de/infoservices/rssfeeds",
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "device_only": true
     },
     {
@@ -4991,7 +4991,7 @@
       "url": "https://www.bundestag.de/static/appdata/includes/rss/entwicklung.rss",
       "site": "bundestag.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.bundestag.de/services/rss/",
       "link_hosts": [
         "bundestag.de"
@@ -5008,7 +5008,7 @@
       "site": "tagesschau.de",
       "url": "https://www.tagesschau.de/wissen/klima/index~rss2.xml",
       "evidence": "https://www.tagesschau.de/infoservices/rssfeeds",
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "device_only": true
     },
     {
@@ -5020,7 +5020,7 @@
       "url": "https://www.bundestag.de/static/appdata/includes/rss/bauwohnenstadtentwicklungkommunen.rss",
       "site": "bundestag.de",
       "enabled": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "directory_de": "https://www.bundestag.de/services/rss/",
       "link_hosts": [
         "bundestag.de"
@@ -5036,7 +5036,7 @@
       "enabled": true,
       "site": "ndr.de",
       "url": "https://www.ndr.de/nachrichten/hamburg/index~rss2.xml",
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.ndr.de/nachrichten/hamburg/index~rss2.xml",
       "device_only": true
     },
@@ -5049,7 +5049,7 @@
       "enabled": true,
       "site": "ndr.de",
       "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/index~rss2.xml",
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/index~rss2.xml",
       "device_only": true
     },
@@ -5062,7 +5062,7 @@
       "enabled": true,
       "site": "ndr.de",
       "url": "https://www.ndr.de/nachrichten/schleswig-holstein/index~rss2.xml",
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.ndr.de/nachrichten/schleswig-holstein/index~rss2.xml",
       "device_only": true
     },
@@ -5075,7 +5075,7 @@
       "enabled": true,
       "site": "ndr.de",
       "url": "https://www.ndr.de/nachrichten/niedersachsen/index~rss2.xml",
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.ndr.de/nachrichten/niedersachsen/index~rss2.xml",
       "device_only": true
     },
@@ -5088,7 +5088,7 @@
       "enabled": true,
       "site": "mdr.de",
       "url": "https://www.mdr.de/nachrichten/index-rss.xml",
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.mdr.de/nachrichten/index-rss.xml",
       "device_only": true
     },
@@ -5101,7 +5101,7 @@
       "enabled": true,
       "site": "hessenschau.de",
       "url": "https://www.hessenschau.de/index.rss",
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.hessenschau.de/index.rss",
       "device_only": true
     },
@@ -5114,7 +5114,7 @@
       "enabled": true,
       "site": "n-tv.de",
       "url": "https://www.n-tv.de/politik/rss",
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.n-tv.de/politik/rss",
       "device_only": true
     },
@@ -5127,7 +5127,7 @@
       "enabled": true,
       "site": "faz.net",
       "url": "https://www.faz.net/rss/aktuell/politik/",
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.faz.net/rss/aktuell/politik/",
       "device_only": true
     },
@@ -5265,7 +5265,7 @@
       "url": "https://www.zdfheute.de/rss/zdf/nachrichten",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.zdfheute.de"
     },
     {
@@ -5279,7 +5279,7 @@
       "url": "https://www.deutschlandfunknova.de/feeds/index",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.deutschlandfunknova.de"
     },
     {
@@ -5293,7 +5293,7 @@
       "url": "https://www.faz.net/rss/aktuell/",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.faz.net"
     },
     {
@@ -5307,7 +5307,7 @@
       "url": "https://www.spiegel.de/index.rss",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.spiegel.de"
     },
     {
@@ -5321,7 +5321,7 @@
       "url": "https://taz.de/!p4608;rss/",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://taz.de"
     },
     {
@@ -5335,7 +5335,7 @@
       "url": "https://www.freitag.de/@@RSS",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.freitag.de"
     },
     {
@@ -5349,7 +5349,7 @@
       "url": "https://www.n-tv.de/rss",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.n-tv.de"
     },
     {
@@ -5363,7 +5363,7 @@
       "url": "https://www.t-online.de/nachrichten/feed.rss",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.t-online.de/nachrichten/"
     },
     {
@@ -5377,7 +5377,7 @@
       "url": "https://www.capital.de/feed/standard/",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.capital.de"
     },
     {
@@ -5391,7 +5391,7 @@
       "url": "https://www.manager-magazin.de/index.rss",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.manager-magazin.de"
     },
     {
@@ -5405,7 +5405,7 @@
       "url": "https://www.jungewelt.de/feeds/newsticker.rss",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.jungewelt.de"
     },
     {
@@ -5419,7 +5419,7 @@
       "url": "https://www.nd-aktuell.de/rss/aktuell.php",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.nd-aktuell.de"
     },
     {
@@ -5433,7 +5433,7 @@
       "url": "https://www.domradio.de/rss-feeds/domradio-rss.xml",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.domradio.de"
     },
     {
@@ -5447,7 +5447,7 @@
       "url": "https://www.theeuropean.de/rss.xml",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.theeuropean.de"
     },
     {
@@ -5461,7 +5461,7 @@
       "url": "https://www.blaetter.de/rss.xml",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.blaetter.de"
     },
     {
@@ -5475,7 +5475,7 @@
       "url": "https://irights.info/feed",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://irights.info"
     },
     {
@@ -5489,7 +5489,7 @@
       "url": "https://www.cilip.de/feed/",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.cilip.de"
     },
     {
@@ -5503,7 +5503,7 @@
       "url": "https://verfassungsblog.de/feed/",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://verfassungsblog.de"
     },
     {
@@ -5517,7 +5517,7 @@
       "url": "https://www.lto.de/rss/nachrichten-rss/feed.xml",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.lto.de"
     },
     {
@@ -5531,7 +5531,7 @@
       "url": "https://www.lto.de/rss/hintergruende-rss/feed.xml",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.lto.de"
     },
     {
@@ -5545,7 +5545,7 @@
       "url": "https://www.lto.de/rss/meinung/feed.xml",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.lto.de"
     },
     {
@@ -5559,7 +5559,7 @@
       "url": "https://www.beck-aktuell.de/rss.xml",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://rsw.beck.de/aktuell"
     },
     {
@@ -5573,7 +5573,7 @@
       "url": "https://klimareporter.de/?format=feed&type=rss",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.klimareporter.de"
     },
     {
@@ -5587,7 +5587,7 @@
       "url": "https://www.klimafakten.plus/news/feed/rss.xml",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.klimafakten.de"
     },
     {
@@ -5601,7 +5601,7 @@
       "url": "https://www.behoerden-spiegel.de/feed/",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.behoerden-spiegel.de"
     },
     {
@@ -5615,7 +5615,7 @@
       "url": "https://publicus.boorberg.de/feed/",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://publicus.boorberg.de"
     },
     {
@@ -5629,7 +5629,7 @@
       "url": "https://www.kommune21.de/feed/k21atomfeed",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.kommune21.de"
     },
     {
@@ -5643,7 +5643,7 @@
       "url": "https://volksverpetzer.de/feed/",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.volksverpetzer.de"
     },
     {
@@ -5657,7 +5657,7 @@
       "url": "https://uebermedien.de/feed/",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://uebermedien.de"
     },
     {
@@ -5671,7 +5671,7 @@
       "url": "https://www.bmas.de/SiteGlobals/Functions/RSSFeed/DE/RSSNewsfeed/RSSNewsfeed.xml",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.bmas.de"
     },
     {
@@ -5685,7 +5685,7 @@
       "url": "https://www.bmleh.de/SiteGlobals/Functions/RSSFeed/RSSNewsfeed/RSSNewsfeed_NeueBeitraege.xml",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.bmleh.de"
     },
     {
@@ -5699,7 +5699,7 @@
       "url": "https://www.bmleh.de/SiteGlobals/Functions/RSSFeed/RSSNewsfeed/RSSNewsfeed_Pressemitteilungen.xml",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.bmleh.de"
     },
     {
@@ -5713,7 +5713,7 @@
       "url": "https://www.bundesumweltministerium.de/umwelt.rss",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.bundesumweltministerium.de"
     },
     {
@@ -5727,7 +5727,7 @@
       "url": "https://www.bundesumweltministerium.de/klimaschutz.rss",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.bundesumweltministerium.de"
     },
     {
@@ -5741,7 +5741,7 @@
       "url": "https://www.bundesumweltministerium.de/natur.rss",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.bundesumweltministerium.de"
     },
     {
@@ -5755,7 +5755,7 @@
       "url": "https://www.bundesumweltministerium.de/strahlenschutz.rss",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.bundesumweltministerium.de"
     },
     {
@@ -5769,7 +5769,7 @@
       "url": "https://www.bmz.de/de/feed.rss",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.bmz.de"
     },
     {
@@ -5783,7 +5783,7 @@
       "url": "https://www.bmwsb.bund.de/DE/tools-services/rssfeed/_functions/rssnewsfeed.xml",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.bmwsb.bund.de"
     },
     {
@@ -5797,7 +5797,7 @@
       "url": "https://www.bundeskartellamt.de/DE/Service/RSS/_documents/rssnewsfeed.xml",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.bundeskartellamt.de"
     },
     {
@@ -5811,7 +5811,7 @@
       "url": "https://www.BAMF.de/SiteGlobals/Functions/RSS/DE/Feed/RSSNewsfeed_Pressemitteilungen.xml",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.bamf.de"
     },
     {
@@ -5825,7 +5825,7 @@
       "url": "https://www.bbk.bund.de/DE/Infothek/Unsere-Meldungen/RSSNewsfeed/_functions/rssnewsfeed-bbk.xml",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.bbk.bund.de"
     },
     {
@@ -5839,7 +5839,7 @@
       "url": "https://www.sachverstaendigenrat-wirtschaft.de/rss.xml",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.sachverstaendigenrat-wirtschaft.de"
     },
     {
@@ -5853,7 +5853,7 @@
       "url": "https://www.dstgb.de/rss-feed/rss.xml",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.dstgb.de"
     },
     {
@@ -5867,7 +5867,7 @@
       "url": "https://www.bundesarbeitsgericht.de/feed/termine/neueste",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.bundesarbeitsgericht.de"
     },
     {
@@ -5881,7 +5881,7 @@
       "url": "https://www.bundesarbeitsgericht.de/feed/sitzungsergebnisse/neueste",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.bundesarbeitsgericht.de"
     },
     {
@@ -5895,7 +5895,7 @@
       "url": "https://www.bundesarbeitsgericht.de/feed/entscheidung/neueste",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.bundesarbeitsgericht.de"
     },
     {
@@ -5909,7 +5909,7 @@
       "url": "https://www.bundesarbeitsgericht.de/feed/presse/neueste",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.bundesarbeitsgericht.de"
     },
     {
@@ -5923,7 +5923,7 @@
       "url": "https://iab.de/feed/",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://iab.de"
     },
     {
@@ -5937,7 +5937,7 @@
       "url": "https://iab-forum.de/feed/",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.iab-forum.de"
     },
     {
@@ -5951,7 +5951,7 @@
       "url": "https://blog.prif.org/feed/",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://blog.prif.org"
     },
     {
@@ -5965,7 +5965,7 @@
       "url": "https://sciencemediacenter.de/feed.rss",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.sciencemediacenter.de"
     },
     {
@@ -5979,7 +5979,7 @@
       "url": "https://merics.org/en/rss",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://merics.org"
     },
     {
@@ -5993,7 +5993,7 @@
       "url": "https://www.gew.de/rss-news",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.gew.de"
     },
     {
@@ -6007,7 +6007,7 @@
       "url": "https://www.gew.de/rss-presse",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.gew.de"
     },
     {
@@ -6021,7 +6021,7 @@
       "url": "https://arbeitgeber.de/feed/",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://arbeitgeber.de"
     },
     {
@@ -6035,7 +6035,7 @@
       "url": "https://www.der-paritaetische.de/xml/rss2/",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.der-paritaetische.de"
     },
     {
@@ -6049,7 +6049,7 @@
       "url": "https://www.mehr-demokratie.de/?type=200",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.mehr-demokratie.de"
     },
     {
@@ -6063,7 +6063,7 @@
       "url": "https://www.mehr-demokratie.de/?type=201",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.mehr-demokratie.de"
     },
     {
@@ -6077,7 +6077,7 @@
       "url": "https://www.proasyl.de/news/feed/",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.proasyl.de"
     },
     {
@@ -6091,7 +6091,7 @@
       "url": "https://freiheitsrechte.org/feed.rss",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://freiheitsrechte.org"
     },
     {
@@ -6105,7 +6105,7 @@
       "url": "https://digitalcourage.de/rss.xml",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://digitalcourage.de"
     },
     {
@@ -6119,7 +6119,7 @@
       "url": "https://www.ccc.de/rss/updates.xml",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.ccc.de/de/"
     },
     {
@@ -6133,7 +6133,7 @@
       "url": "https://okfn.de/blog/atom.xml",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://okfn.de"
     },
     {
@@ -6147,7 +6147,7 @@
       "url": "https://algorithmwatch.org/de/feed/",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://algorithmwatch.org/de/"
     },
     {
@@ -6161,7 +6161,7 @@
       "url": "https://www.cdu.de/feed/",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.cdu.de"
     },
     {
@@ -6175,7 +6175,7 @@
       "url": "https://www.csu.de/rss/",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.csu.de"
     },
     {
@@ -6189,7 +6189,7 @@
       "url": "https://www.fdp.de/rss.xml",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.fdp.de"
     },
     {
@@ -6203,7 +6203,7 @@
       "url": "https://piratenpartei.de/feed/",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.piratenpartei.de"
     },
     {
@@ -6217,7 +6217,7 @@
       "url": "https://www.die-partei.de/feed/",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.die-partei.de"
     },
     {
@@ -6231,7 +6231,7 @@
       "url": "https://www.tierschutzpartei.de/feed/",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.tierschutzpartei.de"
     },
     {
@@ -6245,7 +6245,7 @@
       "url": "https://www.gruene-bundestag.de/fachtexte-rss-feed.xml",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.gruene-bundestag.de"
     },
     {
@@ -6259,7 +6259,7 @@
       "url": "https://www.gruene-bundestag.de/pressemitteilungen-rss-feed.xml",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.gruene-bundestag.de"
     },
     {
@@ -6273,7 +6273,7 @@
       "url": "https://afdbundestag.de/feed/",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://afdbundestag.de"
     },
     {
@@ -6287,7 +6287,7 @@
       "url": "https://www.boell.de/de/rss.xml",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.boell.de"
     },
     {
@@ -6301,7 +6301,7 @@
       "url": "https://www.rosalux.de/rss.xml",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.rosalux.de"
     },
     {
@@ -6315,7 +6315,7 @@
       "url": "https://www.rosalux.de/publication_rss.xml",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.rosalux.de"
     },
     {
@@ -6329,7 +6329,7 @@
       "url": "https://herzogtum-direkt.de/index.php/feed/",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://herzogtum-direkt.de"
     },
     {
@@ -6343,7 +6343,7 @@
       "url": "https://www.abendblatt.de/rss",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.abendblatt.de"
     },
     {
@@ -6357,7 +6357,7 @@
       "url": "https://www.mopo.de/?lab_viewport=rss",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.mopo.de"
     },
     {
@@ -6371,7 +6371,7 @@
       "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/index~rss2.xml",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/"
     },
     {
@@ -6385,7 +6385,7 @@
       "url": "https://www.hamburg1.de/rss/",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.hamburg1.de"
     },
     {
@@ -6399,7 +6399,7 @@
       "url": "https://www.hinzundkunzt.de/feed/",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.hinzundkunzt.de"
     },
     {
@@ -6413,7 +6413,7 @@
       "url": "https://fink.hamburg/feed/",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://fink.hamburg"
     },
     {
@@ -6427,7 +6427,7 @@
       "url": "https://www.braunschweiger-zeitung.de/rss",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.braunschweiger-zeitung.de"
     },
     {
@@ -6441,7 +6441,7 @@
       "url": "https://www.oldenburg.de/startseite/rss.xml",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.oldenburg.de"
     },
     {
@@ -6455,7 +6455,7 @@
       "url": "https://www.goettingen.de/portal/rss.xml",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.goettingen.de"
     },
     {
@@ -6469,7 +6469,7 @@
       "url": "https://www.weser-kurier.de/?view=rss",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.weser-kurier.de"
     },
     {
@@ -6483,7 +6483,7 @@
       "url": "https://www.butenunbinnen.de/feed/rss/neuste-inhalte100.xml",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.butenunbinnen.de"
     },
     {
@@ -6497,7 +6497,7 @@
       "url": "https://www1.wdr.de/uebersicht-100.feed",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www1.wdr.de"
     },
     {
@@ -6511,7 +6511,7 @@
       "url": "https://www.waz.de/rss",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.waz.de"
     },
     {
@@ -6525,7 +6525,7 @@
       "url": "https://rp-online.de/feed.rss",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://rp-online.de"
     },
     {
@@ -6539,7 +6539,7 @@
       "url": "https://www.ruhrnachrichten.de/feed/",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.ruhrnachrichten.de"
     },
     {
@@ -6553,7 +6553,7 @@
       "url": "https://www.wn.de/rss/feed",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.wn.de"
     },
     {
@@ -6567,7 +6567,7 @@
       "url": "https://www.wz.de/feed.rss",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.wz.de"
     },
     {
@@ -6581,7 +6581,7 @@
       "url": "https://ga.de/feed.rss",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://ga.de"
     },
     {
@@ -6595,7 +6595,7 @@
       "url": "https://www.wp.de/rss",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.wp.de"
     },
     {
@@ -6609,7 +6609,7 @@
       "url": "https://www.nrz.de/rss",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.nrz.de"
     },
     {
@@ -6623,7 +6623,7 @@
       "url": "https://www.nordstadtblogger.de/feed/",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.nordstadtblogger.de"
     },
     {
@@ -6637,7 +6637,7 @@
       "url": "https://krautreporter.de/feeds.rss",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://krautreporter.de"
     },
     {
@@ -6651,7 +6651,7 @@
       "url": "https://www.duesseldorf.de/rss/",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.duesseldorf.de"
     },
     {
@@ -6665,7 +6665,7 @@
       "url": "https://www.stadt-koeln.de/externe-dienste/rss/pressemeldungen.xml",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.stadt-koeln.de"
     },
     {
@@ -6679,7 +6679,7 @@
       "url": "https://www.wiesbaden.de/?sp%3Aout=rss",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.wiesbaden.de"
     },
     {
@@ -6693,7 +6693,7 @@
       "url": "https://www.marburg.de/portal/rss.xml",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.marburg.de"
     },
     {
@@ -6707,7 +6707,7 @@
       "url": "https://www.volksfreund.de/feed.rss",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.volksfreund.de"
     },
     {
@@ -6721,7 +6721,7 @@
       "url": "https://www.swr.de/~atom/swraktuell/rheinland-pfalz/index.xml",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.swr.de/swraktuell/rheinland-pfalz/"
     },
     {
@@ -6735,7 +6735,7 @@
       "url": "https://www.trier.de/rss",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.trier.de"
     },
     {
@@ -6749,7 +6749,7 @@
       "url": "https://www.swr.de/~atom/swraktuell/baden-wuerttemberg/index.xml",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.swr.de/swraktuell/baden-wuerttemberg/"
     },
     {
@@ -6763,7 +6763,7 @@
       "url": "https://bnn.de/feed",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://bnn.de"
     },
     {
@@ -6777,7 +6777,7 @@
       "url": "https://www.nn.de/?isRss=true",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.nn.de"
     },
     {
@@ -6791,7 +6791,7 @@
       "url": "https://www.wuerzburg.de/rss/index.xml",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.wuerzburg.de"
     },
     {
@@ -6805,7 +6805,7 @@
       "url": "https://www.saarbruecker-zeitung.de/feed.rss",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.saarbruecker-zeitung.de"
     },
     {
@@ -6819,7 +6819,7 @@
       "url": "https://www.saarnews.com/feed/",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.saarnews.com"
     },
     {
@@ -6833,7 +6833,7 @@
       "url": "https://www.rbb24.de/index.xml/feed=rss.xml",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.rbb24.de"
     },
     {
@@ -6847,7 +6847,7 @@
       "url": "https://www.morgenpost.de/rss",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.morgenpost.de"
     },
     {
@@ -6861,7 +6861,7 @@
       "url": "https://berliner-abendblatt.de/feed",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://berliner-abendblatt.de"
     },
     {
@@ -6875,7 +6875,7 @@
       "url": "https://www.niederlausitz-aktuell.de/feed",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.niederlausitz-aktuell.de"
     },
     {
@@ -6889,7 +6889,7 @@
       "url": "https://cottbus.de/feed/",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.cottbus.de"
     },
     {
@@ -6903,7 +6903,7 @@
       "url": "https://www.frankfurt-oder.de/media/rss/Pressemtteilungen.xml",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.frankfurt-oder.de"
     },
     {
@@ -6917,7 +6917,7 @@
       "url": "https://www.freiepresse.de/feed.atom",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.freiepresse.de"
     },
     {
@@ -6931,7 +6931,7 @@
       "url": "https://www.l-iz.de/feed",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.l-iz.de"
     },
     {
@@ -6945,7 +6945,7 @@
       "url": "https://www.mdr.de/nachrichten/sachsen/index~rss2.xml",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.mdr.de/nachrichten/sachsen/"
     },
     {
@@ -6959,7 +6959,7 @@
       "url": "https://www.dresden.de/konfiguration/rss/rss-feed-pressemitteilungen.rss",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.dresden.de"
     },
     {
@@ -6973,7 +6973,7 @@
       "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/index~rss2.xml",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.mdr.de/nachrichten/sachsen-anhalt/"
     },
     {
@@ -6987,7 +6987,7 @@
       "url": "https://hallespektrum.de/feed/",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://hallespektrum.de"
     },
     {
@@ -7001,7 +7001,7 @@
       "url": "https://www.magdeburg.de/media/rss/AktuelleMeldungen.xml",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.magdeburg.de"
     },
     {
@@ -7015,7 +7015,7 @@
       "url": "https://www.thueringer-allgemeine.de/rss",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.thueringer-allgemeine.de"
     },
     {
@@ -7029,7 +7029,7 @@
       "url": "https://www.otz.de/rss",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.otz.de"
     },
     {
@@ -7043,7 +7043,7 @@
       "url": "https://www.tlz.de/rss",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.tlz.de"
     },
     {
@@ -7057,7 +7057,7 @@
       "url": "https://www.mdr.de/nachrichten/thueringen/index~rss2.xml",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.mdr.de/nachrichten/thueringen/"
     },
     {
@@ -7071,7 +7071,7 @@
       "url": "https://www.insuedthueringen.de/.rss.feed",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.insuedthueringen.de"
     },
     {
@@ -7085,7 +7085,7 @@
       "url": "https://www.br.de/nachrichten/meldungen/nachrichten-bayerischer-rundfunk100~newsRss.xml",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.br.de/service/br-rss-feeds-100.html"
     },
     {
@@ -7099,7 +7099,7 @@
       "url": "https://nachrichtenfeeds.br.de/rss/nachrichten/seiten/QXAPqxI",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.br.de/service/br-rss-feeds-100.html"
     },
     {
@@ -7113,7 +7113,7 @@
       "url": "https://nachrichtenfeeds.br.de/rss/nachrichten/seiten/QXAPuSB",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.br.de/service/br-rss-feeds-100.html"
     },
     {
@@ -7127,7 +7127,7 @@
       "url": "https://nachrichtenfeeds.br.de/rss/nachrichten/seiten/QXAPvmL",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.br.de/service/br-rss-feeds-100.html"
     },
     {
@@ -7141,7 +7141,7 @@
       "url": "https://nachrichtenfeeds.br.de/rss/nachrichten/seiten/QXAPwyN",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.br.de/service/br-rss-feeds-100.html"
     },
     {
@@ -7155,7 +7155,7 @@
       "url": "https://nachrichtenfeeds.br.de/rss/nachrichten/seiten/QXAPyRp",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.br.de/service/br-rss-feeds-100.html"
     },
     {
@@ -7169,7 +7169,7 @@
       "url": "https://www.lfu.bayern.de/pressemitteilungen/rss/rss.htm",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.lfu.bayern.de/pressemitteilungen/rss/index.htm"
     },
     {
@@ -7183,7 +7183,7 @@
       "url": "https://www.statistik.rlp.de/service/rss-feeds/all_feeds.rss",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.statistik.rlp.de/ueber-uns/presse/rss-feed"
     },
     {
@@ -7197,7 +7197,7 @@
       "url": "https://www.bundesfinanzhof.de/de/news.rss",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.bundesfinanzhof.de/de/rss-feed/"
     },
     {
@@ -7211,7 +7211,7 @@
       "url": "https://www.bundesgesundheitsministerium.de/meldungen.xml",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.bundesgesundheitsministerium.de/service/rss-feed"
     },
     {
@@ -7225,7 +7225,7 @@
       "url": "https://www.bundesgesundheitsministerium.de/pressemitteilungen.xml",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.bundesgesundheitsministerium.de/service/rss-feed"
     },
     {
@@ -7239,7 +7239,7 @@
       "url": "https://www.bundesgesundheitsministerium.de/21legislaturperiode-reden.xml",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.bundesgesundheitsministerium.de/service/rss-feed"
     },
     {
@@ -7253,7 +7253,7 @@
       "url": "https://www.bundesgesundheitsministerium.de/21legislaturperiode-interviews.xml",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.bundesgesundheitsministerium.de/service/rss-feed"
     },
     {
@@ -7267,7 +7267,7 @@
       "url": "https://www.bundesbank.de/service/rss/de/633278/feed.rss",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.bundesbank.de/de/startseite/rss/rss-feed-der-deutschen-bundesbank-613688"
     },
     {
@@ -7281,7 +7281,7 @@
       "url": "https://www.bundesbank.de/service/rss/de/800838/feed.rss",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.bundesbank.de/de/startseite/rss/rss-feed-der-deutschen-bundesbank-613688"
     },
     {
@@ -7295,7 +7295,7 @@
       "url": "https://www.bundesbank.de/service/rss/de/633286/feed.rss",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.bundesbank.de/de/startseite/rss/rss-feed-der-deutschen-bundesbank-613688"
     },
     {
@@ -7309,7 +7309,7 @@
       "url": "https://www.bundesbank.de/service/rss/de/633282/feed.rss",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.bundesbank.de/de/startseite/rss/rss-feed-der-deutschen-bundesbank-613688"
     },
     {
@@ -7323,7 +7323,7 @@
       "url": "https://www.bundesbank.de/service/rss/de/633288/feed.rss",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.bundesbank.de/de/startseite/rss/rss-feed-der-deutschen-bundesbank-613688"
     },
     {
@@ -7337,7 +7337,7 @@
       "url": "https://www.bmbfsfj.bund.de/service/rss/bmbfsfj/108854/feed.rss",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.bmbfsfj.bund.de/bmbfsfj/aktuelles/rss"
     },
     {
@@ -7351,7 +7351,7 @@
       "url": "https://www.bmbfsfj.bund.de/service/rss/bmbfsfj/111102/feed.rss",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.bmbfsfj.bund.de/bmbfsfj/aktuelles/rss"
     },
     {
@@ -7365,7 +7365,7 @@
       "url": "https://www.bmbfsfj.bund.de/service/rss/bmbfsfj/111108/feed.rss",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.bmbfsfj.bund.de/bmbfsfj/aktuelles/rss"
     },
     {
@@ -7379,7 +7379,7 @@
       "url": "https://www.bmbfsfj.bund.de/service/rss/bmbfsfj/111110/feed.rss",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.bmbfsfj.bund.de/bmbfsfj/aktuelles/rss"
     },
     {
@@ -7393,7 +7393,7 @@
       "url": "https://www.bmbfsfj.bund.de/service/rss/bmbfsfj/111116/feed.rss",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.bmbfsfj.bund.de/bmbfsfj/aktuelles/rss"
     },
     {
@@ -7407,7 +7407,7 @@
       "url": "https://www.bmbfsfj.bund.de/service/rss/bmbfsfj/111122/feed.rss",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.bmbfsfj.bund.de/bmbfsfj/aktuelles/rss"
     },
     {
@@ -7421,7 +7421,7 @@
       "url": "https://www.bmbfsfj.bund.de/service/rss/bmbfsfj/111128/feed.rss",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.bmbfsfj.bund.de/bmbfsfj/aktuelles/rss"
     },
     {
@@ -7435,7 +7435,7 @@
       "url": "https://www.tagesschau.de/index~rss2.xml",
       "enabled": true,
       "device_only": true,
-      "rights_status": "private_reader_only",
+      "rights_status": "review_before_publication",
       "evidence": "https://www.tagesschau.de/infoservices/rssfeeds"
     }
   ]

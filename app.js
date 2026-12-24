@@ -258,6 +258,9 @@ function locationPanel(){
 function headline(title,small){const h=E("div","heading");append(h,E("h2","",title),E("span","note",small||""));return h}
 function stat(label,value,sub){const c=E("div","stat");append(c,E("div","label",label),E("div","num",value),E("div","micro",sub));return c}
 function card(title,description,tag){const c=E("article","card");if(tag)c.append(E("span","badge",tag));append(c,E("h3","",title),E("p","",description));return c}
+function newsTime(article,formatter=time){
+  return article.source_id==="de-aw-votes"&&article.published_at?new Date(article.published_at).toLocaleDateString(uiLocale(),{day:"numeric",month:"short",year:"numeric",timeZone:"UTC"}):formatter(article.published_at);
+}
 function time(value){if(!value)return L("unknownTime");const d=new Date(value);return Number.isNaN(d.getTime())?L("unknownTime"):d.toLocaleString(uiLocale(),{dateStyle:"short",timeStyle:"short"})}
 function badge(text,type="muted"){return E("span","badge "+type,text)}
 function searchUrl(terms){return "https://duckduckgo.com/?q="+encodeURIComponent(terms)}
@@ -484,7 +487,7 @@ function prioritizedTopicOverview(){
     if(topic.leading_score!==null)item.append(E("span","topic-overview-score","Erster Treffer: "+topic.leading_score+" relative Punkte"));
     else item.append(E("span","topic-overview-score","Nach Veröffentlichungsdatum"));
     item.append(A(topic.leading_article.title,topic.leading_article.url,"topic-overview-link"));
-    item.append(E("span","topic-overview-date",time(topic.leading_article.published_at)));
+    item.append(E("span","topic-overview-date",newsTime(topic.leading_article)));
     grid.append(item);
   }
   card.append(grid);
@@ -636,7 +639,7 @@ function articleItem(a,priorityInfo=null){
     topline.prepend(badge(window.DeskUI.t("mentions"),"de-mention"));
   }
   const source=catalogSource(a);
-  const title=E("h3");title.append(A(a.title,a.url,""));const meta=E("div","meta");append(meta,E("span","",articlePublisher(a,source)),E("span","","·"),E("span","",time(a.published_at)));
+  const title=E("h3");title.append(A(a.title,a.url,""));const meta=E("div","meta");append(meta,E("span","",articlePublisher(a,source)),E("span","","·"),E("span","",newsTime(a)));
   if(source?.attribution_name&&source.licence_url)meta.append(A(L("sourceUsageTerms"),source.licence_url));
   if(a.imported&&a.imported_at)meta.append(E("span","",L("feedLoadedAt",{time:time(a.imported_at)})));
   append(body,topline,title,meta);
@@ -1833,7 +1836,7 @@ function partyResearchPanel(entry,register,research){
     const titles=E("ul","research-evidence-list");
     for(const {article,name} of results){
       const item=E("li","research-headline");
-      item.append(A(article.title,article.url,"external"),info(articlePublisher(article,catalogSource(article))+" · "+time(article.published_at)),
+      item.append(A(article.title,article.url,"external"),info(articlePublisher(article,catalogSource(article))+" · "+newsTime(article)),
         info(L("partyResearchHeadlineName",{name})));titles.append(item);
     }
     if(results.length)mentions.append(titles);
@@ -2206,7 +2209,7 @@ function importUserFeed(item,online=false){
       result=window.PoliticsFeedImport.parse(xml,item,{country:country.value});
       if(online){result.source.fetched=true;for(const article of result.articles)article.fetched=true}
       status.textContent=L("feedPreviewCount",{count:result.articles.length,skipped:result.skipped});
-      for(const article of result.articles.slice(0,12)){const li=E("li");li.append(E("strong","",article.title),E("small","",new URL(article.url).hostname+" · "+time(article.published_at)));preview.append(li)}accept.hidden=false;
+      for(const article of result.articles.slice(0,12)){const li=E("li");li.append(E("strong","",article.title),E("small","",new URL(article.url).hostname+" · "+newsTime(article)));preview.append(li)}accept.hidden=false;
     }catch(error){if(dialog.isConnected&&revision===version)status.textContent=L(["feedTooLarge","feedEmpty","feedInvalid","feedTimeout","feedRateLimited","feedBlocked","feedFetchFailed","feedBrowserBlocked","feedCancelled","feedBusy"].includes(error.message)?error.message:"feedInvalid")}
     finally{if(dialog.isConnected&&revision===version)check.disabled=false}
   });
@@ -2633,6 +2636,7 @@ function render(){
   window.PoliticsUX.enhance();
   window.Press.enhance();
   window.PoliticsRefresh?.mount();
+  window.DeSources?.mount();
   catalogNeedsRender=false;paintLiveCatalog();
   renderNewsCache=null;renderSourceIndex=null;
 }

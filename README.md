@@ -2,11 +2,13 @@
 
 PoliticsFeed verbindet Nachrichten und Originalquellen mit Karten, Wahlstatistiken und Parlamentsdaten. Die App läuft auf Android und im Browser.
 
-**[PoliticsFeed-0.1.55-lab.apk](https://github.com/chekento/politicsfeed/releases/download/v0.1.55-lab/PoliticsFeed-0.1.55-lab.apk)** · [Privater Lab-Test mit Prüfsumme](https://github.com/chekento/politicsfeed/releases/tag/v0.1.55-lab) · [Änderungen](CHANGELOG.md)
+**[PoliticsFeed-0.1.56-lab.apk](https://github.com/chekento/politicsfeed/releases/download/v0.1.56-lab/PoliticsFeed-0.1.56-lab.apk)** · [Privater Lab-Test mit Prüfsumme](https://github.com/chekento/politicsfeed/releases/tag/v0.1.56-lab) · [Änderungen](CHANGELOG.md)
 
 Melden Sie sich mit dem GitHub-Konto an, das Zugriff auf dieses Repository hat. Öffnen Sie die APK unter Android, um eine vorhandene Lab-Installation mit übereinstimmender Signatur zu aktualisieren. Die [Alpha 0.1.25](https://github.com/chekento/politicsfeed/releases/tag/v0.1.25-alpha) ist eine eigene App.
 
-**Neu in Lab 0.1.55** · Tippen Sie auf **Aktualisieren**. Auf Android öffnen Sie die Abrufoptionen über den Pfeil daneben oder indem Sie am Seitenanfang die Überschrift nach unten ziehen. Im Newsroom finden Sie die Darstellung am Zahnrad. **Neu im Feed** öffnet die seit dem Abruf hinzugekommenen Titel.
+**Neu in Lab 0.1.56** · Öffnen Sie **Quellen für Deutschland**. Im Tab **Feeds** wählen Sie eine Region und einen Bereich. Auf Android können Sie einen einzelnen Kanal oder bis zu zwölf aktive Quellen der angezeigten Seite abrufen. Mit dem Stern setzen Sie Prioritäten für **Aktualisieren**.
+
+Die Lab-App enthält 289 deutsche RSS- und Atom-Kanäle für den privaten, nichtkommerziellen Direktabruf gemäß den Bedingungen der Anbieter. Die mitgelieferten deutschen Meldungen sind Abstimmungsdaten von [abgeordnetenwatch.de](https://www.abgeordnetenwatch.de/api) unter CC0. Über **Portale**, **Foren** und **Usenet** erreichen Sie externe Angebote. Die App übernimmt keine Diskussionsbeiträge.
 
 Öffnen Sie **Mein Feed → Anpassen**, um Themen und Quellenländer auszuwählen. Mit **⋯ → Quelle folgen** stellen Sie eine eigene Quellenauswahl zusammen. Auf der Startseite führt eine Themenkarte zu den Titeln der letzten 24 Stunden und zur Kartenansicht.
 
@@ -30,7 +32,7 @@ In der Weltkarte vergrößern Sie einen Bereich mit zwei Fingern. Tippen Sie ein
 
 Diese Aufnahmen zeigen das Dashboard und den Atlas aus Lab 0.1.49 im mobilen Chromium-Test mit 390 Pixeln Breite. Die Android-Funktionen wurden im Browser simuliert.
 
-Lab 0.1.55 ist ein privater Android-Teststand. Der Prüfnachweis gehört zur jeweiligen APK. Bitte verwenden Sie für ein Update denselben Lab-Kanal.
+Lab 0.1.56 ist ein privater Android-Teststand. Der Prüfnachweis gehört zur jeweiligen APK. Bitte verwenden Sie für ein Update denselben Lab-Kanal.
 
 ## Themen und Datenabdeckung
 

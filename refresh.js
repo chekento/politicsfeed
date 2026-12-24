@@ -22,6 +22,7 @@
     // Prefer working national alternatives for the default mix. An explicit
     // individual, regional or followed feed can always be retried.
     for(const id of featured)if(!ctx.unavailable?.has(id))take(id);
+    if(ctx.country==="DE")take("de-aw-votes");
     for(const s of pool)if(s.region===s.country&&!ctx.unavailable?.has(s.id))take(s.id);
     featured.forEach(take);
     for(const s of pool)if(s.region===s.country)take(s.id);
@@ -48,10 +49,10 @@
       "Selon le pays, la région, le type et les sources suivies. Vos recherches restent sur cet appareil.",
       "Según país, región, tipo de fuente y fuentes seguidas. Sus búsquedas permanecen en el dispositivo."],
     full:["Gesamten Katalog abrufen","Refresh entire catalog","Actualiser tout le catalogue","Actualizar todo el catálogo"],
-    cost:["Alle aktiven Katalogfeeds, auch ausgeblendete. Bis zu zwei Minuten und höherer Datenverbrauch.",
-      "All active catalog feeds, including hidden ones. Up to two minutes and more data.",
-      "Tous les flux actifs, même masqués. Jusqu’à deux minutes et plus de données.",
-      "Todos los canales activos, incluso ocultos. Hasta dos minutos y más datos."],
+    cost:["Alle aktiven Katalogfeeds, auch ausgeblendete. Mehrere Minuten und höherer Datenverbrauch möglich.",
+      "All active catalog feeds, including hidden ones. May take several minutes and use more data.",
+      "Tous les flux actifs, même masqués. Plusieurs minutes et davantage de données possibles.",
+      "Todos los canales activos, incluso ocultos. Puede tardar varios minutos y consumir más datos."],
     none:["Keine Katalogquelle für diesen Filter","No catalog source for this filter","Aucune source pour ce filtre","No hay fuentes para este filtro"],
     web:["Die Webversion prüft die neueste Ausgabe auf diesem Server. Die Android-App kann Quellen direkt abrufen.",
       "The web app checks for a newer edition on this server. Android can also contact publishers directly.",
@@ -95,8 +96,8 @@
       "M20.5 10A8.7 8.7 0 0 0 5 6.8L3.5 9m0-5v5h5m-5 5A8.7 8.7 0 0 0 19 17.2l1.5-2.2m0 5v-5h-5");
     s.append(p);return s;
   }
-  function command(cls,full=false,dialog=null){
-    const feeds=full?[]:scope(),link=E(android?"a":"button",cls);
+  function command(cls,full=false,dialog=null,selection=null){
+    const feeds=full?[]:(selection||scope()),link=E(android?"a":"button",cls);
     if(android){
       const params=new URLSearchParams({lang:uiLocale()});
       if(!full)params.set("ids",feeds.map(s=>s.id).join(","));
@@ -107,7 +108,7 @@
     link.append(icon(),E("span","",t(full?"full":"refresh")));
     link.addEventListener("click",event=>{
       if(busy()){event.preventDefault();return}
-      if(android&&!full&&!feeds.length){event.preventDefault();options();return}
+      if(android&&!full&&!(selection||scope()).length){event.preventDefault();options();return}
       if(dialog)dialog.close();
       if(!android){event.preventDefault();void refreshNewsSnapshot()}
     });
@@ -166,6 +167,9 @@
     const running=busy(),pending=!!pendingNewsSnapshot,rows=received.length?newRows():[];
     const label=running?t("loading"):t("refresh");
     for(const cmd of [bar.querySelector(".fr-action"),floating]){
+      if(android&&!running){
+        cmd.href="feeds-refresh?"+new URLSearchParams({lang:uiLocale(),ids:scope().map(s=>s.id).join(",")});
+      }
       cmd.classList.toggle("fr-running",running);
       cmd.setAttribute("aria-disabled",String(running));
       cmd.setAttribute("aria-busy",String(running));
@@ -309,5 +313,5 @@
   },{passive:false});
   document.addEventListener("touchcancel",cancel,{passive:true});
   root.addEventListener("scroll",onScroll,{passive:true});
-  root.PoliticsRefresh=Object.freeze({mount,nativeEvent,begin,finish,updated,paint,badge});
+  root.PoliticsRefresh=Object.freeze({command,mount,nativeEvent,begin,finish,updated,paint,badge});
 })(globalThis);

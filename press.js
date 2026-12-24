@@ -177,7 +177,7 @@
       function batch(){
         more.remove();
         for(const a of g.rows.slice(index,index+6)){
-          const hit=A("",a.url,"pf-hit");hit.append(E("strong","",a.title),E("small","",source(a)+" · "+shortTime(a.published_at)));output.append(hit);
+          const hit=A("",a.url,"pf-hit");hit.append(E("strong","",a.title),E("small","",source(a)+" · "+newsTime(a,shortTime)));output.append(hit);
         }
         index+=6;if(index<g.rows.length)output.append(more);
       }
@@ -218,7 +218,7 @@
       }else tag.append(label);
       const link=A(a.title,a.url,"ed-title");
       const sourceLine=E("div","ed-origin");
-      sourceLine.append(E("b","",flag(a.country)+" "+source(a)),E("time","",shortTime(a.published_at)));
+      sourceLine.append(E("b","",flag(a.country)+" "+source(a)),E("time","",newsTime(a,shortTime)));
       const title=E("h2");title.append(link);window.PoliticsRefresh?.badge(a,title);
       story.replaceChildren(sourceLine,title);
       if(a.stale)sourceLine.prepend(E("strong","",window.DeskUI.t("cache")));
@@ -271,7 +271,7 @@
     head.append(E("h2","",t("headline")),B(t("more")+" ↗",()=>changeView("news"),"ed-text"));
     for(const row of rows.slice(1,4)){
       const line=A("",row.url,"ed-line");
-      line.append(E("small","",flag(row.country)+" "+source(row)+"  ·  "+shortTime(row.published_at)),E("strong","",row.title));list.append(line);
+      line.append(E("small","",flag(row.country)+" "+source(row)+"  ·  "+newsTime(row,shortTime)),E("strong","",row.title));list.append(line);
     }
     panel.append(buttons);if(hasNews)panel.append(Brief.trail());
     if(rows.length>1)panel.append(head,list);
@@ -310,7 +310,7 @@
       place.title=EuroAtlas.tr("source")+" · "+region;
       place.setAttribute("aria-label",place.title);byline.append(place);
     }
-    byline.append(E("strong","",source(a)),E("small","",[area,label,shortTime(a.published_at)].filter(Boolean).join(" · ")));
+    byline.append(E("strong","",source(a)),E("small","",[area,label,newsTime(a,shortTime)].filter(Boolean).join(" · ")));
     if(catalogSource(a)?.attribution_name)box.querySelector(".meta>span")?.classList.add("ed-credit");
     byline.title=byline.textContent;box.append(byline);
   }

@@ -120,7 +120,7 @@
     for(const a of rows){
       const link=A("",a.url,"bf-link");
       const source=catalogSource(a);
-      link.append(E("strong","",a.source_name||a.source_id),E("small","",[source?.attribution_name,a.published_at?time(a.published_at):t("noDate")].filter(Boolean).join(" · ")));
+      link.append(E("strong","",a.source_name||a.source_id),E("small","",[source?.attribution_name,a.published_at?newsTime(a):t("noDate")].filter(Boolean).join(" · ")));
       d.append(link);
     }
     container.append(d);
@@ -140,7 +140,7 @@
       more.remove();
       for(const {first:a,others} of items.slice(cursor,cursor+10)){
         const row=E("article","bf-row"),link=A("",a.url,"bf-link");
-        const meta=[ISO.includes(a.country)?flag(a.country):"",a.source_name||a.source_id,a.published_at?time(a.published_at):t("noDate")].filter(Boolean).join(" · ");
+        const meta=[ISO.includes(a.country)?flag(a.country):"",a.source_name||a.source_id,a.published_at?newsTime(a):t("noDate")].filter(Boolean).join(" · ");
         link.append(E("small","",meta),E("strong","",a.title));
         row.append(link,DeskUI.tools(a));also(row,others);target.append(row);
       }

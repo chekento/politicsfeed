@@ -8,7 +8,7 @@ from pathlib import Path
 from threading import Thread
 from playwright.sync_api import sync_playwright,expect
 ROOT=Path(__file__).resolve().parents[1]
-rss_count=sum(s["enabled"] and s["country"]=="DE" for s in json.loads((ROOT/"config/sources.json").read_text())["sources"])
+rss_count=sum(s["enabled"] and s["country"]=="DE" and s.get("format")!="aw-polls" for s in json.loads((ROOT/"config/sources.json").read_text())["sources"])
 class Handler(SimpleHTTPRequestHandler):
     def log_message(self,*args): pass
 with ThreadingHTTPServer(('127.0.0.1',0),partial(Handler,directory=str(ROOT))) as server,sync_playwright() as pw:

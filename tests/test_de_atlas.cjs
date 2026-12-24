@@ -58,3 +58,22 @@ for(const race of races.states){
   assert.equal(new URL(race.url).hostname,"www.bundeswahlleiterin.de");
   assert.ok(race.date<=races.checked&&Number.isFinite(Date.parse(race.date)));
 }
+const extra=require("../data/de-media.json").links;
+const idsByType=type=>extra.filter(x=>x.kind===type);
+assert.ok(idsByType("forum").length>=21);
+assert.ok(idsByType("usenet").length>=14);
+assert.equal(extra.length,new Set(extra.map(x=>new URL(x.url).href)).size);
+for(const x of extra){
+ const u=new URL(x.url);
+ assert.ok(u.protocol==="https:"&&!u.username&&!u.password);
+ if(x.kind==="usenet")assert.equal(u.href,"https://groups.google.com/g/"+x.name);
+}
+const rss=live.filter(x=>!x.format);
+assert.ok(rss.length>=289);
+assert.ok(rss.every(s=>s.device_only&&s.rights_status==="review_before_publication"));
+assert.ok(rss.filter(s=>s.id.startsWith("de-rss-")).every(s=>new URL(s.evidence).protocol==="https:"));
+const votes=live.find(s=>s.id==="de-aw-votes");
+assert.equal(votes.rights_status,"CC0");
+assert.equal(votes.format,"aw-polls");
+const german=require("../data/news.json").articles.filter(a=>a.country==="DE");
+assert.ok(german.length>0&&german.every(a=>a.source_id===votes.id));

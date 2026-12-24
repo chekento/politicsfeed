@@ -1,3 +1,9 @@
+# Lab 0.1.56 · 24.12.2026
+
+- **Quellen für Deutschland** bietet die Suche nach Ort, Bundesland, Quelle und Bereich. Android lädt wahlweise einen Feed oder die sichtbare Gruppe mit höchstens zwölf aktiven Quellen. Favoriten werden beim Schnellabruf bevorzugt.
+- Der deutsche Katalog umfasst 289 RSS- und Atom-Kanäle sowie die CC0-Abstimmungsdaten von [abgeordnetenwatch.de](https://www.abgeordnetenwatch.de/api). Deutsche RSS-Titel werden erst auf dem Gerät abgerufen. Der private Abruf unterliegt den Bedingungen der Anbieter.
+- **Portale**, **Foren** und **Usenet** öffnen externe Seiten. Mitteilungen von Parteien und Verbänden sind in der Quellenwahl als solche gekennzeichnet. Forenbeiträge werden nicht übernommen.
+
 # Lab 0.1.55 · 23.12.2026
 
 - **Aktualisieren** ist auf Startseite und im Newsroom direkt erreichbar. Auf Android öffnet das Herunterziehen der Überschrift die Abrufoptionen. Über den Pfeil öffnen Sie die Quellenliste und den vollständigen Abruf.
