@@ -14882,14 +14882,61 @@
       "observed_new_titles": 394,
       "official_titles": 135,
       "without_publication_date": 3
+    },
+    "2026-12-24": {
+      "article_ids": [
+        "f1cb6754e6224ae1dabd427f",
+        "937f184d3cebadd60f97c27f",
+        "d41206312d357591f0abba83",
+        "50c4765167cabfa71c201e48",
+        "6f451490871adadff383f15f",
+        "b523b6f62a511719fe271fcb",
+        "ea6e1f8077fd168032d2dab2",
+        "7253dd3fa649e69a4a8b508a",
+        "6036e914fbb2988a8c48b830",
+        "f85f0f9b50d089539c7fa59c",
+        "e0a2c818ce9491adc27e9d50",
+        "fec276c6a0714cae2e2f28b5",
+        "04fa20146bbc43fc936922e3",
+        "30d5e832ef380e73491b6850",
+        "c2a8822ca274c3898bdbb403",
+        "385b72d2c68e8214ebdb6226",
+        "21c45e81274e03b68a0efc50"
+      ],
+      "collector_runs": 1,
+      "media_titles": 9,
+      "new_titles_by_country": {
+        "BR": 3,
+        "CA": 1,
+        "DE": 4,
+        "GB": 2,
+        "GLOBAL": 5,
+        "US": 2
+      },
+      "new_titles_by_source": {
+        "br-agencia-politica": 3,
+        "ca-government-news": 1,
+        "ts-europe": 1,
+        "ts-politics": 1,
+        "ts-state-he": 1,
+        "ts-state-nw": 2,
+        "ts-world": 1,
+        "uk-government-news": 2,
+        "un-world": 3,
+        "us-govinfo-presidential": 2
+      },
+      "new_titles_by_topic": {},
+      "observed_new_titles": 17,
+      "official_titles": 8,
+      "without_publication_date": 0
     }
   },
   "dedup_window_days": 180,
   "first_observed_date": "2026-11-10",
-  "last_run_new_titles": 80,
+  "last_run_new_titles": 17,
   "last_run_stale_skipped": 70,
   "notice": "Counts distinct new RSS URL hashes FIRST OBSERVED BY THIS COLLECTOR on each UTC date, not real-world event dates, election results, topic popularity, readers or total news output. Reappearing links after dedup window may be re-counted. Older days have aggregates but no individual URL hashes. Incomplete global RSS coverage.",
-  "observed_unique_title_count_in_retained_period": 12927,
+  "observed_unique_title_count_in_retained_period": 12944,
   "schema": 1,
-  "updated_at": "2026-12-23T21:15:40.162068Z"
+  "updated_at": "2026-12-24T01:49:46.893641Z"
 }
