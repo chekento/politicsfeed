@@ -1,0 +1,3014 @@
+[
+ {
+  "name": "Deutschlandfunk Politik",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.deutschlandfunk.de"
+ },
+ {
+  "name": "Deutsche Welle",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.dw.com/de/"
+ },
+ {
+  "name": "ZDFheute",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.zdfheute.de"
+ },
+ {
+  "name": "phoenix",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.phoenix.de"
+ },
+ {
+  "name": "ARD Hauptstadtstudio",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.tagesschau.de/inland/"
+ },
+ {
+  "name": "Deutschlandfunk Kultur",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.deutschlandfunkkultur.de"
+ },
+ {
+  "name": "Deutschlandfunk Nova",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.deutschlandfunknova.de"
+ },
+ {
+  "name": "Das Parlament",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.das-parlament.de"
+ },
+ {
+  "name": "Fluter",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.fluter.de"
+ },
+ {
+  "name": "Frankfurter Rundschau",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.fr.de"
+ },
+ {
+  "name": "Frankfurter Allgemeine",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.faz.net"
+ },
+ {
+  "name": "Süddeutsche Zeitung",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.sueddeutsche.de"
+ },
+ {
+  "name": "Der Spiegel",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.spiegel.de"
+ },
+ {
+  "name": "Die Zeit",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.zeit.de"
+ },
+ {
+  "name": "Tagesspiegel",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.tagesspiegel.de"
+ },
+ {
+  "name": "Die Welt",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.welt.de"
+ },
+ {
+  "name": "taz",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://taz.de"
+ },
+ {
+  "name": "Der Freitag",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.freitag.de"
+ },
+ {
+  "name": "stern",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.stern.de"
+ },
+ {
+  "name": "Focus Online",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.focus.de"
+ },
+ {
+  "name": "n-tv",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.n-tv.de"
+ },
+ {
+  "name": "t-online",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.t-online.de/nachrichten/"
+ },
+ {
+  "name": "RedaktionsNetzwerk Deutschland",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.rnd.de"
+ },
+ {
+  "name": "Handelsblatt",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.handelsblatt.com"
+ },
+ {
+  "name": "WirtschaftsWoche",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.wiwo.de"
+ },
+ {
+  "name": "Capital",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.capital.de"
+ },
+ {
+  "name": "Manager Magazin",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.manager-magazin.de"
+ },
+ {
+  "name": "Börsen-Zeitung",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.boersen-zeitung.de"
+ },
+ {
+  "name": "BILD",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.bild.de"
+ },
+ {
+  "name": "Junge Welt",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.jungewelt.de"
+ },
+ {
+  "name": "nd aktuell",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.nd-aktuell.de"
+ },
+ {
+  "name": "Jüdische Allgemeine",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.juedische-allgemeine.de"
+ },
+ {
+  "name": "evangelisch.de",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.evangelisch.de"
+ },
+ {
+  "name": "katholisch.de",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.katholisch.de"
+ },
+ {
+  "name": "DOMRADIO",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.domradio.de"
+ },
+ {
+  "name": "Euractiv Deutschland",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.euractiv.de"
+ },
+ {
+  "name": "Politico Deutschland",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.politico.eu/germany/"
+ },
+ {
+  "name": "Table.Media",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://table.media"
+ },
+ {
+  "name": "Cicero",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.cicero.de"
+ },
+ {
+  "name": "The European",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.theeuropean.de"
+ },
+ {
+  "name": "Berliner Republik – Blätter",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.blaetter.de"
+ },
+ {
+  "name": "MiGAZIN",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.migazin.de"
+ },
+ {
+  "name": "Mediendienst Integration",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://mediendienst-integration.de"
+ },
+ {
+  "name": "Deutschland.de",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.deutschland.de/de"
+ },
+ {
+  "name": "heise online",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.heise.de"
+ },
+ {
+  "name": "Golem",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.golem.de"
+ },
+ {
+  "name": "ComputerBase",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.computerbase.de"
+ },
+ {
+  "name": "iRights.info",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://irights.info"
+ },
+ {
+  "name": "netzpolitik.org",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://netzpolitik.org"
+ },
+ {
+  "name": "Bürgerrechte und Polizei CILIP",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.cilip.de"
+ },
+ {
+  "name": "Verfassungsblog",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://verfassungsblog.de"
+ },
+ {
+  "name": "Legal Tribune Online",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.lto.de"
+ },
+ {
+  "name": "beck-aktuell",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://rsw.beck.de/aktuell"
+ },
+ {
+  "name": "Klimareporter",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.klimareporter.de"
+ },
+ {
+  "name": "klimafakten.de",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.klimafakten.de"
+ },
+ {
+  "name": "Clean Energy Wire",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.cleanenergywire.org"
+ },
+ {
+  "name": "Spektrum der Wissenschaft",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.spektrum.de"
+ },
+ {
+  "name": "Forschung & Lehre",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.forschung-und-lehre.de"
+ },
+ {
+  "name": "Bildung.Table",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://table.media/bildung/"
+ },
+ {
+  "name": "Kommunal",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://kommunal.de"
+ },
+ {
+  "name": "der gemeinderat",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.dergemeinderat.de"
+ },
+ {
+  "name": "Behörden Spiegel",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.behoerden-spiegel.de"
+ },
+ {
+  "name": "Publicus",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://publicus.boorberg.de"
+ },
+ {
+  "name": "Kommune21",
+  "region": "DE",
+  "kind": "media",
+  "url": "https://www.kommune21.de"
+ },
+ {
+  "name": "CORRECTIV",
+  "region": "DE",
+  "kind": "check",
+  "url": "https://correctiv.org"
+ },
+ {
+  "name": "CORRECTIV Faktencheck",
+  "region": "DE",
+  "kind": "check",
+  "url": "https://correctiv.org/faktencheck/"
+ },
+ {
+  "name": "dpa Faktencheck",
+  "region": "DE",
+  "kind": "check",
+  "url": "https://dpa-factchecking.com/germany/"
+ },
+ {
+  "name": "AFP Faktencheck",
+  "region": "DE",
+  "kind": "check",
+  "url": "https://faktencheck.afp.com"
+ },
+ {
+  "name": "ARD Faktenfinder",
+  "region": "DE",
+  "kind": "check",
+  "url": "https://www.tagesschau.de/faktenfinder/"
+ },
+ {
+  "name": "Volksverpetzer",
+  "region": "DE",
+  "kind": "check",
+  "url": "https://www.volksverpetzer.de"
+ },
+ {
+  "name": "Übermedien",
+  "region": "DE",
+  "kind": "check",
+  "url": "https://uebermedien.de"
+ },
+ {
+  "name": "Bildblog",
+  "region": "DE",
+  "kind": "check",
+  "url": "https://bildblog.de"
+ },
+ {
+  "name": "LobbyControl",
+  "region": "DE",
+  "kind": "check",
+  "url": "https://www.lobbycontrol.de"
+ },
+ {
+  "name": "Transparency Deutschland",
+  "region": "DE",
+  "kind": "check",
+  "url": "https://www.transparency.de"
+ },
+ {
+  "name": "Bundespräsident",
+  "region": "DE",
+  "kind": "federal",
+  "url": "https://www.bundespraesident.de"
+ },
+ {
+  "name": "Bundesrat",
+  "region": "DE",
+  "kind": "federal",
+  "url": "https://www.bundesrat.de"
+ },
+ {
+  "name": "Bundeskanzler",
+  "region": "DE",
+  "kind": "federal",
+  "url": "https://www.bundeskanzler.de"
+ },
+ {
+  "name": "Auswärtiges Amt",
+  "region": "DE",
+  "kind": "federal",
+  "url": "https://www.auswaertiges-amt.de"
+ },
+ {
+  "name": "Bundesministerium der Finanzen",
+  "region": "DE",
+  "kind": "federal",
+  "url": "https://www.bundesfinanzministerium.de"
+ },
+ {
+  "name": "Bundesministerium des Innern",
+  "region": "DE",
+  "kind": "federal",
+  "url": "https://www.bmi.bund.de"
+ },
+ {
+  "name": "Bundesministerium für Wirtschaft und Energie",
+  "region": "DE",
+  "kind": "federal",
+  "url": "https://www.bundeswirtschaftsministerium.de"
+ },
+ {
+  "name": "Bundesministerium der Justiz und für Verbraucherschutz",
+  "region": "DE",
+  "kind": "federal",
+  "url": "https://www.bmjv.de"
+ },
+ {
+  "name": "Bundesministerium für Arbeit und Soziales",
+  "region": "DE",
+  "kind": "federal",
+  "url": "https://www.bmas.de"
+ },
+ {
+  "name": "Bundesministerium der Verteidigung",
+  "region": "DE",
+  "kind": "federal",
+  "url": "https://www.bmvg.de"
+ },
+ {
+  "name": "Bundesministerium für Landwirtschaft, Ernährung und Heimat",
+  "region": "DE",
+  "kind": "federal",
+  "url": "https://www.bmleh.de"
+ },
+ {
+  "name": "Bundesministerium für Bildung, Familie, Senioren, Frauen und Jugend",
+  "region": "DE",
+  "kind": "federal",
+  "url": "https://www.bmbfsfj.bund.de"
+ },
+ {
+  "name": "Bundesministerium für Gesundheit",
+  "region": "DE",
+  "kind": "federal",
+  "url": "https://www.bundesgesundheitsministerium.de"
+ },
+ {
+  "name": "Bundesministerium für Verkehr",
+  "region": "DE",
+  "kind": "federal",
+  "url": "https://www.bmv.de"
+ },
+ {
+  "name": "Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit",
+  "region": "DE",
+  "kind": "federal",
+  "url": "https://www.bundesumweltministerium.de"
+ },
+ {
+  "name": "Bundesministerium für Forschung, Technologie und Raumfahrt",
+  "region": "DE",
+  "kind": "federal",
+  "url": "https://www.bmftr.bund.de"
+ },
+ {
+  "name": "Bundesministerium für wirtschaftliche Zusammenarbeit und Entwicklung",
+  "region": "DE",
+  "kind": "federal",
+  "url": "https://www.bmz.de"
+ },
+ {
+  "name": "Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen",
+  "region": "DE",
+  "kind": "federal",
+  "url": "https://www.bmwsb.bund.de"
+ },
+ {
+  "name": "Bundesministerium für Digitales und Staatsmodernisierung",
+  "region": "DE",
+  "kind": "federal",
+  "url": "https://bmds.bund.de"
+ },
+ {
+  "name": "Bundesrechnungshof",
+  "region": "DE",
+  "kind": "federal",
+  "url": "https://www.bundesrechnungshof.de"
+ },
+ {
+  "name": "Bundesnetzagentur",
+  "region": "DE",
+  "kind": "federal",
+  "url": "https://www.bundesnetzagentur.de"
+ },
+ {
+  "name": "Bundeskartellamt",
+  "region": "DE",
+  "kind": "federal",
+  "url": "https://www.bundeskartellamt.de"
+ },
+ {
+  "name": "Bundesbank",
+  "region": "DE",
+  "kind": "federal",
+  "url": "https://www.bundesbank.de"
+ },
+ {
+  "name": "Statistisches Bundesamt",
+  "region": "DE",
+  "kind": "federal",
+  "url": "https://www.destatis.de"
+ },
+ {
+  "name": "Umweltbundesamt",
+  "region": "DE",
+  "kind": "federal",
+  "url": "https://www.umweltbundesamt.de"
+ },
+ {
+  "name": "Bundesamt für Naturschutz",
+  "region": "DE",
+  "kind": "federal",
+  "url": "https://www.bfn.de"
+ },
+ {
+  "name": "Bundesamt für Verbraucherschutz und Lebensmittelsicherheit",
+  "region": "DE",
+  "kind": "federal",
+  "url": "https://www.bvl.bund.de"
+ },
+ {
+  "name": "Bundesamt für Migration und Flüchtlinge",
+  "region": "DE",
+  "kind": "federal",
+  "url": "https://www.bamf.de"
+ },
+ {
+  "name": "Bundesamt für die Sicherheit in der Informationstechnik",
+  "region": "DE",
+  "kind": "federal",
+  "url": "https://www.bsi.bund.de"
+ },
+ {
+  "name": "Bundesbeauftragte für den Datenschutz",
+  "region": "DE",
+  "kind": "federal",
+  "url": "https://www.bfdi.bund.de"
+ },
+ {
+  "name": "Bundesamt für Bevölkerungsschutz und Katastrophenhilfe",
+  "region": "DE",
+  "kind": "federal",
+  "url": "https://www.bbk.bund.de"
+ },
+ {
+  "name": "Bundeskriminalamt",
+  "region": "DE",
+  "kind": "federal",
+  "url": "https://www.bka.de"
+ },
+ {
+  "name": "Bundespolizei",
+  "region": "DE",
+  "kind": "federal",
+  "url": "https://bundespolizei.de"
+ },
+ {
+  "name": "Bundesamt für Verfassungsschutz",
+  "region": "DE",
+  "kind": "federal",
+  "url": "https://www.verfassungsschutz.de"
+ },
+ {
+  "name": "Bundesagentur für Arbeit",
+  "region": "DE",
+  "kind": "federal",
+  "url": "https://www.arbeitsagentur.de"
+ },
+ {
+  "name": "Bundeszentrale für politische Bildung",
+  "region": "DE",
+  "kind": "federal",
+  "url": "https://www.bpb.de"
+ },
+ {
+  "name": "Bundeswahlleiterin",
+  "region": "DE",
+  "kind": "federal",
+  "url": "https://www.bundeswahlleiterin.de"
+ },
+ {
+  "name": "Antidiskriminierungsstelle des Bundes",
+  "region": "DE",
+  "kind": "federal",
+  "url": "https://www.antidiskriminierungsstelle.de"
+ },
+ {
+  "name": "Bundesarchiv",
+  "region": "DE",
+  "kind": "federal",
+  "url": "https://www.bundesarchiv.de"
+ },
+ {
+  "name": "BaFin",
+  "region": "DE",
+  "kind": "federal",
+  "url": "https://www.bafin.de"
+ },
+ {
+  "name": "Robert Koch-Institut",
+  "region": "DE",
+  "kind": "federal",
+  "url": "https://www.rki.de"
+ },
+ {
+  "name": "Paul-Ehrlich-Institut",
+  "region": "DE",
+  "kind": "federal",
+  "url": "https://www.pei.de"
+ },
+ {
+  "name": "Deutscher Wetterdienst",
+  "region": "DE",
+  "kind": "federal",
+  "url": "https://www.dwd.de"
+ },
+ {
+  "name": "Sachverständigenrat Wirtschaft",
+  "region": "DE",
+  "kind": "federal",
+  "url": "https://www.sachverstaendigenrat-wirtschaft.de"
+ },
+ {
+  "name": "Deutscher Ethikrat",
+  "region": "DE",
+  "kind": "federal",
+  "url": "https://www.ethikrat.org"
+ },
+ {
+  "name": "Bundesinstitut für Risikobewertung",
+  "region": "DE",
+  "kind": "federal",
+  "url": "https://www.bfr.bund.de"
+ },
+ {
+  "name": "Deutscher Städtetag",
+  "region": "DE",
+  "kind": "federal",
+  "url": "https://www.staedtetag.de"
+ },
+ {
+  "name": "Deutscher Landkreistag",
+  "region": "DE",
+  "kind": "federal",
+  "url": "https://www.landkreistag.de"
+ },
+ {
+  "name": "Deutscher Städte- und Gemeindebund",
+  "region": "DE",
+  "kind": "federal",
+  "url": "https://www.dstgb.de"
+ },
+ {
+  "name": "Bundesverfassungsgericht",
+  "region": "DE",
+  "kind": "law",
+  "url": "https://www.bundesverfassungsgericht.de"
+ },
+ {
+  "name": "Bundesgerichtshof",
+  "region": "DE",
+  "kind": "law",
+  "url": "https://www.bundesgerichtshof.de"
+ },
+ {
+  "name": "Bundesverwaltungsgericht",
+  "region": "DE",
+  "kind": "law",
+  "url": "https://www.bverwg.de"
+ },
+ {
+  "name": "Bundesarbeitsgericht",
+  "region": "DE",
+  "kind": "law",
+  "url": "https://www.bundesarbeitsgericht.de"
+ },
+ {
+  "name": "Bundessozialgericht",
+  "region": "DE",
+  "kind": "law",
+  "url": "https://www.bsg.bund.de"
+ },
+ {
+  "name": "Bundesfinanzhof",
+  "region": "DE",
+  "kind": "law",
+  "url": "https://www.bundesfinanzhof.de"
+ },
+ {
+  "name": "Bundespatentgericht",
+  "region": "DE",
+  "kind": "law",
+  "url": "https://www.bundespatentgericht.de"
+ },
+ {
+  "name": "Generalbundesanwalt",
+  "region": "DE",
+  "kind": "law",
+  "url": "https://www.generalbundesanwalt.de"
+ },
+ {
+  "name": "Bundesgesetzblatt",
+  "region": "DE",
+  "kind": "law",
+  "url": "https://www.recht.bund.de"
+ },
+ {
+  "name": "Gesetze im Internet · neue Verkündungen",
+  "region": "DE",
+  "kind": "law",
+  "url": "https://www.gesetze-im-internet.de/aktuDienst.html"
+ },
+ {
+  "name": "Verwaltungsvorschriften des Bundes",
+  "region": "DE",
+  "kind": "law",
+  "url": "https://www.verwaltungsvorschriften-im-internet.de"
+ },
+ {
+  "name": "Rechtsprechung im Internet",
+  "region": "DE",
+  "kind": "law",
+  "url": "https://www.rechtsprechung-im-internet.de"
+ },
+ {
+  "name": "Gesetzgebungsportal",
+  "region": "DE",
+  "kind": "law",
+  "url": "https://www.bundestag.de/dokumente/gesetzgebung"
+ },
+ {
+  "name": "Bundesanzeiger",
+  "region": "DE",
+  "kind": "law",
+  "url": "https://www.bundesanzeiger.de"
+ },
+ {
+  "name": "Justizportal des Bundes und der Länder",
+  "region": "DE",
+  "kind": "law",
+  "url": "https://www.justiz.de"
+ },
+ {
+  "name": "Wissenschaftszentrum Berlin",
+  "region": "DE",
+  "kind": "research",
+  "url": "https://www.wzb.eu"
+ },
+ {
+  "name": "DIW Berlin",
+  "region": "DE",
+  "kind": "research",
+  "url": "https://www.diw.de"
+ },
+ {
+  "name": "ifo Institut",
+  "region": "DE",
+  "kind": "research",
+  "url": "https://www.ifo.de"
+ },
+ {
+  "name": "Institut für Weltwirtschaft Kiel",
+  "region": "DE",
+  "kind": "research",
+  "url": "https://www.kielinstitut.de"
+ },
+ {
+  "name": "Leibniz-Institut für Wirtschaftsforschung Halle",
+  "region": "DE",
+  "kind": "research",
+  "url": "https://www.iwh-halle.de"
+ },
+ {
+  "name": "RWI Essen",
+  "region": "DE",
+  "kind": "research",
+  "url": "https://www.rwi-essen.de"
+ },
+ {
+  "name": "ZEW Mannheim",
+  "region": "DE",
+  "kind": "research",
+  "url": "https://www.zew.de"
+ },
+ {
+  "name": "Institut der deutschen Wirtschaft",
+  "region": "DE",
+  "kind": "research",
+  "url": "https://www.iwkoeln.de"
+ },
+ {
+  "name": "Institut für Arbeitsmarkt- und Berufsforschung",
+  "region": "DE",
+  "kind": "research",
+  "url": "https://iab.de"
+ },
+ {
+  "name": "IAB-Forum",
+  "region": "DE",
+  "kind": "research",
+  "url": "https://www.iab-forum.de"
+ },
+ {
+  "name": "Hans-Böckler-Stiftung",
+  "region": "DE",
+  "kind": "research",
+  "url": "https://www.boeckler.de"
+ },
+ {
+  "name": "Bertelsmann Stiftung",
+  "region": "DE",
+  "kind": "research",
+  "url": "https://www.bertelsmann-stiftung.de"
+ },
+ {
+  "name": "Stiftung Wissenschaft und Politik",
+  "region": "DE",
+  "kind": "research",
+  "url": "https://www.swp-berlin.org"
+ },
+ {
+  "name": "Deutsche Gesellschaft für Auswärtige Politik",
+  "region": "DE",
+  "kind": "research",
+  "url": "https://dgap.org"
+ },
+ {
+  "name": "Friedensforschung Frankfurt PRIF",
+  "region": "DE",
+  "kind": "research",
+  "url": "https://www.prif.org"
+ },
+ {
+  "name": "PRIF Blog",
+  "region": "DE",
+  "kind": "research",
+  "url": "https://blog.prif.org"
+ },
+ {
+  "name": "Mediendienst Wissenschaft · idw",
+  "region": "DE",
+  "kind": "research",
+  "url": "https://idw-online.de"
+ },
+ {
+  "name": "Science Media Center",
+  "region": "DE",
+  "kind": "research",
+  "url": "https://www.sciencemediacenter.de"
+ },
+ {
+  "name": "Deutsches Institut für Menschenrechte",
+  "region": "DE",
+  "kind": "research",
+  "url": "https://www.institut-fuer-menschenrechte.de"
+ },
+ {
+  "name": "Deutsches Institut für Urbanistik",
+  "region": "DE",
+  "kind": "research",
+  "url": "https://difu.de"
+ },
+ {
+  "name": "Öko-Institut",
+  "region": "DE",
+  "kind": "research",
+  "url": "https://www.oeko.de"
+ },
+ {
+  "name": "Agora Energiewende",
+  "region": "DE",
+  "kind": "research",
+  "url": "https://www.agora-energiewende.de"
+ },
+ {
+  "name": "Potsdam-Institut für Klimafolgenforschung",
+  "region": "DE",
+  "kind": "research",
+  "url": "https://www.pik-potsdam.de"
+ },
+ {
+  "name": "Wuppertal Institut",
+  "region": "DE",
+  "kind": "research",
+  "url": "https://wupperinst.org"
+ },
+ {
+  "name": "Deutsches Zentrum für Integrations- und Migrationsforschung",
+  "region": "DE",
+  "kind": "research",
+  "url": "https://www.dezim-institut.de"
+ },
+ {
+  "name": "Deutsche Gesellschaft für Demographie",
+  "region": "DE",
+  "kind": "research",
+  "url": "https://dgd-online.de"
+ },
+ {
+  "name": "Mercator-Institut für China-Studien",
+  "region": "DE",
+  "kind": "research",
+  "url": "https://merics.org"
+ },
+ {
+  "name": "Deutscher Gewerkschaftsbund",
+  "region": "DE",
+  "kind": "civil",
+  "url": "https://www.dgb.de"
+ },
+ {
+  "name": "ver.di",
+  "region": "DE",
+  "kind": "civil",
+  "url": "https://www.verdi.de"
+ },
+ {
+  "name": "IG Metall",
+  "region": "DE",
+  "kind": "civil",
+  "url": "https://www.igmetall.de"
+ },
+ {
+  "name": "GEW",
+  "region": "DE",
+  "kind": "civil",
+  "url": "https://www.gew.de"
+ },
+ {
+  "name": "Bundesvereinigung der Arbeitgeberverbände",
+  "region": "DE",
+  "kind": "civil",
+  "url": "https://arbeitgeber.de"
+ },
+ {
+  "name": "Bundesverband der Deutschen Industrie",
+  "region": "DE",
+  "kind": "civil",
+  "url": "https://bdi.eu"
+ },
+ {
+  "name": "DIHK",
+  "region": "DE",
+  "kind": "civil",
+  "url": "https://www.dihk.de"
+ },
+ {
+  "name": "Zentralverband des Deutschen Handwerks",
+  "region": "DE",
+  "kind": "civil",
+  "url": "https://www.zdh.de"
+ },
+ {
+  "name": "Deutscher Bauernverband",
+  "region": "DE",
+  "kind": "civil",
+  "url": "https://www.bauernverband.de"
+ },
+ {
+  "name": "Bund der Steuerzahler",
+  "region": "DE",
+  "kind": "civil",
+  "url": "https://www.steuerzahler.de"
+ },
+ {
+  "name": "Sozialverband VdK",
+  "region": "DE",
+  "kind": "civil",
+  "url": "https://www.vdk.de"
+ },
+ {
+  "name": "SoVD",
+  "region": "DE",
+  "kind": "civil",
+  "url": "https://www.sovd.de"
+ },
+ {
+  "name": "Der Paritätische",
+  "region": "DE",
+  "kind": "civil",
+  "url": "https://www.der-paritaetische.de"
+ },
+ {
+  "name": "Deutscher Caritasverband",
+  "region": "DE",
+  "kind": "civil",
+  "url": "https://www.caritas.de"
+ },
+ {
+  "name": "Diakonie Deutschland",
+  "region": "DE",
+  "kind": "civil",
+  "url": "https://www.diakonie.de"
+ },
+ {
+  "name": "Deutscher Mieterbund",
+  "region": "DE",
+  "kind": "civil",
+  "url": "https://mieterbund.de"
+ },
+ {
+  "name": "Verbraucherzentrale Bundesverband",
+  "region": "DE",
+  "kind": "civil",
+  "url": "https://www.vzbv.de"
+ },
+ {
+  "name": "Mehr Demokratie",
+  "region": "DE",
+  "kind": "civil",
+  "url": "https://www.mehr-demokratie.de"
+ },
+ {
+  "name": "Bund für Umwelt und Naturschutz Deutschland",
+  "region": "DE",
+  "kind": "civil",
+  "url": "https://www.bund.net"
+ },
+ {
+  "name": "NABU",
+  "region": "DE",
+  "kind": "civil",
+  "url": "https://www.nabu.de"
+ },
+ {
+  "name": "Deutsche Umwelthilfe",
+  "region": "DE",
+  "kind": "civil",
+  "url": "https://www.duh.de"
+ },
+ {
+  "name": "Greenpeace Deutschland",
+  "region": "DE",
+  "kind": "civil",
+  "url": "https://www.greenpeace.de"
+ },
+ {
+  "name": "Germanwatch",
+  "region": "DE",
+  "kind": "civil",
+  "url": "https://www.germanwatch.org"
+ },
+ {
+  "name": "Amnesty International Deutschland",
+  "region": "DE",
+  "kind": "civil",
+  "url": "https://www.amnesty.de"
+ },
+ {
+  "name": "PRO ASYL",
+  "region": "DE",
+  "kind": "civil",
+  "url": "https://www.proasyl.de"
+ },
+ {
+  "name": "Reporter ohne Grenzen",
+  "region": "DE",
+  "kind": "civil",
+  "url": "https://www.reporter-ohne-grenzen.de"
+ },
+ {
+  "name": "Gesellschaft für Freiheitsrechte",
+  "region": "DE",
+  "kind": "civil",
+  "url": "https://freiheitsrechte.org"
+ },
+ {
+  "name": "Digitalcourage",
+  "region": "DE",
+  "kind": "civil",
+  "url": "https://digitalcourage.de"
+ },
+ {
+  "name": "Chaos Computer Club",
+  "region": "DE",
+  "kind": "civil",
+  "url": "https://www.ccc.de/de/"
+ },
+ {
+  "name": "Wikimedia Deutschland",
+  "region": "DE",
+  "kind": "civil",
+  "url": "https://blog.wikimedia.de"
+ },
+ {
+  "name": "Open Knowledge Foundation Deutschland",
+  "region": "DE",
+  "kind": "civil",
+  "url": "https://okfn.de"
+ },
+ {
+  "name": "AlgorithmWatch",
+  "region": "DE",
+  "kind": "civil",
+  "url": "https://algorithmwatch.org/de/"
+ },
+ {
+  "name": "Bundesverband Bürgerinitiativen Umweltschutz",
+  "region": "DE",
+  "kind": "civil",
+  "url": "https://www.bbu-online.de"
+ },
+ {
+  "name": "CDU",
+  "region": "DE",
+  "kind": "party",
+  "url": "https://www.cdu.de"
+ },
+ {
+  "name": "CSU",
+  "region": "DE",
+  "kind": "party",
+  "url": "https://www.csu.de"
+ },
+ {
+  "name": "SPD",
+  "region": "DE",
+  "kind": "party",
+  "url": "https://www.spd.de"
+ },
+ {
+  "name": "Bündnis 90/Die Grünen",
+  "region": "DE",
+  "kind": "party",
+  "url": "https://www.gruene.de"
+ },
+ {
+  "name": "FDP",
+  "region": "DE",
+  "kind": "party",
+  "url": "https://www.fdp.de"
+ },
+ {
+  "name": "AfD",
+  "region": "DE",
+  "kind": "party",
+  "url": "https://www.afd.de"
+ },
+ {
+  "name": "Die Linke",
+  "region": "DE",
+  "kind": "party",
+  "url": "https://www.die-linke.de"
+ },
+ {
+  "name": "BSW",
+  "region": "DE",
+  "kind": "party",
+  "url": "https://bsw-vg.de"
+ },
+ {
+  "name": "SSW",
+  "region": "DE",
+  "kind": "party",
+  "url": "https://www.ssw.de"
+ },
+ {
+  "name": "Freie Wähler",
+  "region": "DE",
+  "kind": "party",
+  "url": "https://www.freiewaehler.eu"
+ },
+ {
+  "name": "Volt Deutschland",
+  "region": "DE",
+  "kind": "party",
+  "url": "https://voltdeutschland.org"
+ },
+ {
+  "name": "ÖDP",
+  "region": "DE",
+  "kind": "party",
+  "url": "https://www.oedp.de"
+ },
+ {
+  "name": "Piratenpartei",
+  "region": "DE",
+  "kind": "party",
+  "url": "https://www.piratenpartei.de"
+ },
+ {
+  "name": "Die PARTEI",
+  "region": "DE",
+  "kind": "party",
+  "url": "https://www.die-partei.de"
+ },
+ {
+  "name": "Tierschutzpartei",
+  "region": "DE",
+  "kind": "party",
+  "url": "https://www.tierschutzpartei.de"
+ },
+ {
+  "name": "CDU/CSU-Bundestagsfraktion",
+  "region": "DE",
+  "kind": "party",
+  "url": "https://www.cducsu.de"
+ },
+ {
+  "name": "SPD-Bundestagsfraktion",
+  "region": "DE",
+  "kind": "party",
+  "url": "https://www.spdfraktion.de"
+ },
+ {
+  "name": "Grüne Bundestagsfraktion",
+  "region": "DE",
+  "kind": "party",
+  "url": "https://www.gruene-bundestag.de"
+ },
+ {
+  "name": "AfD-Bundestagsfraktion",
+  "region": "DE",
+  "kind": "party",
+  "url": "https://afdbundestag.de"
+ },
+ {
+  "name": "Fraktion Die Linke im Bundestag",
+  "region": "DE",
+  "kind": "party",
+  "url": "https://www.dielinkebt.de"
+ },
+ {
+  "name": "Friedrich-Ebert-Stiftung",
+  "region": "DE",
+  "kind": "party",
+  "url": "https://www.fes.de"
+ },
+ {
+  "name": "Konrad-Adenauer-Stiftung",
+  "region": "DE",
+  "kind": "party",
+  "url": "https://www.kas.de"
+ },
+ {
+  "name": "Heinrich-Böll-Stiftung",
+  "region": "DE",
+  "kind": "party",
+  "url": "https://www.boell.de"
+ },
+ {
+  "name": "Friedrich-Naumann-Stiftung",
+  "region": "DE",
+  "kind": "party",
+  "url": "https://www.freiheit.org"
+ },
+ {
+  "name": "Rosa-Luxemburg-Stiftung",
+  "region": "DE",
+  "kind": "party",
+  "url": "https://www.rosalux.de"
+ },
+ {
+  "name": "Hanns-Seidel-Stiftung",
+  "region": "DE",
+  "kind": "party",
+  "url": "https://www.hss.de"
+ },
+ {
+  "name": "Politik-Forum · Innenpolitik und Verfassung",
+  "region": "DE",
+  "kind": "forum",
+  "url": "https://www.politik-forum.eu/viewforum.php?f=5"
+ },
+ {
+  "name": "Wahlrecht.de · Forum",
+  "region": "DE",
+  "kind": "forum",
+  "url": "https://www.wahlrecht.de/forum/"
+ },
+ {
+  "name": "Abgeordnetenwatch · Fragen und Antworten",
+  "region": "DE",
+  "kind": "forum",
+  "url": "https://www.abgeordnetenwatch.de"
+ },
+ {
+  "name": "FragDenStaat · Anfragen",
+  "region": "DE",
+  "kind": "forum",
+  "url": "https://fragdenstaat.de/anfragen/"
+ },
+ {
+  "name": "FragDenStaat · Forum",
+  "region": "DE",
+  "kind": "forum",
+  "url": "https://forum.fragdenstaat.de"
+ },
+ {
+  "name": "Bundestag · Öffentliche Petitionen",
+  "region": "DE",
+  "kind": "forum",
+  "url": "https://epetitionen.bundestag.de"
+ },
+ {
+  "name": "OpenPetition",
+  "region": "DE",
+  "kind": "forum",
+  "url": "https://www.openpetition.de"
+ },
+ {
+  "name": "Mitreden · Beteiligung des Bundes",
+  "region": "DE",
+  "kind": "forum",
+  "url": "https://beteiligung.bund.de"
+ },
+ {
+  "name": "Politik bei Reddit · Deutschland",
+  "region": "DE",
+  "kind": "forum",
+  "url": "https://www.reddit.com/r/de/"
+ },
+ {
+  "name": "Reddit · Deutsche Politik",
+  "region": "DE",
+  "kind": "forum",
+  "url": "https://www.reddit.com/r/Bundestag/"
+ },
+ {
+  "name": "Lemmy · Deutschland",
+  "region": "DE",
+  "kind": "forum",
+  "url": "https://feddit.org/c/deutschland"
+ },
+ {
+  "name": "Lemmy · Politik",
+  "region": "DE",
+  "kind": "forum",
+  "url": "https://feddit.org/c/politik"
+ },
+ {
+  "name": "Heise Foren",
+  "region": "DE",
+  "kind": "forum",
+  "url": "https://www.heise.de/forum/"
+ },
+ {
+  "name": "ZEIT Online · Debatte",
+  "region": "DE",
+  "kind": "forum",
+  "url": "https://www.zeit.de/gesellschaft/"
+ },
+ {
+  "name": "Forum Digitalcourage",
+  "region": "DE",
+  "kind": "forum",
+  "url": "https://forum.digitalcourage.de"
+ },
+ {
+  "name": "Forum Verkehrspolitik · Drehscheibe",
+  "region": "DE",
+  "kind": "forum",
+  "url": "https://www.drehscheibe-online.de/foren/"
+ },
+ {
+  "name": "HalloBundestag",
+  "region": "DE",
+  "kind": "forum",
+  "url": "https://www.hallobundestag.de"
+ },
+ {
+  "name": "Bürgerrat",
+  "region": "DE",
+  "kind": "forum",
+  "url": "https://www.buergerrat.de"
+ },
+ {
+  "name": "Wikimedia · Diskussion im Kurier",
+  "region": "DE",
+  "kind": "forum",
+  "url": "https://de.wikipedia.org/wiki/Wikipedia_Diskussion:Kurier"
+ },
+ {
+  "name": "Abgeordnetenwatch · API",
+  "region": "DE",
+  "kind": "api",
+  "url": "https://www.abgeordnetenwatch.de/api"
+ },
+ {
+  "name": "Bundestag · DIP-API",
+  "region": "DE",
+  "kind": "api",
+  "url": "https://dip.bundestag.de/über-dip/hilfe/api"
+ },
+ {
+  "name": "Deutscher Bundestag · offene Daten",
+  "region": "DE",
+  "kind": "api",
+  "url": "https://www.bundestag.de/services/opendata"
+ },
+ {
+  "name": "Offenes Parlament",
+  "region": "DE",
+  "kind": "api",
+  "url": "https://offenesparlament.de/daten/"
+ },
+ {
+  "name": "Lobbyregister",
+  "region": "DE",
+  "kind": "api",
+  "url": "https://www.lobbyregister.bundestag.de"
+ },
+ {
+  "name": "Bundeshaushalt",
+  "region": "DE",
+  "kind": "api",
+  "url": "https://www.bundeshaushalt.de"
+ },
+ {
+  "name": "Bundesgesetze · Rechtsinformationen",
+  "region": "DE",
+  "kind": "api",
+  "url": "https://testphase.rechtsinformationen.bund.de"
+ },
+ {
+  "name": "GovData",
+  "region": "DE",
+  "kind": "api",
+  "url": "https://www.govdata.de"
+ },
+ {
+  "name": "GENESIS-Online",
+  "region": "DE",
+  "kind": "api",
+  "url": "https://www-genesis.destatis.de"
+ },
+ {
+  "name": "Regionaldatenbank Deutschland",
+  "region": "DE",
+  "kind": "api",
+  "url": "https://www.regionalstatistik.de"
+ },
+ {
+  "name": "FragDenStaat · API",
+  "region": "DE",
+  "kind": "api",
+  "url": "https://fragdenstaat.de/api/"
+ },
+ {
+  "name": "Transparenzranking",
+  "region": "DE",
+  "kind": "api",
+  "url": "https://transparenzranking.de"
+ },
+ {
+  "name": "Wahlrecht.de",
+  "region": "DE",
+  "kind": "api",
+  "url": "https://www.wahlrecht.de"
+ },
+ {
+  "name": "Bundeswahlleiterin · Open Data",
+  "region": "DE",
+  "kind": "api",
+  "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2025/ergebnisse/opendata.html"
+ },
+ {
+  "name": "OParl · Ratsdaten",
+  "region": "DE",
+  "kind": "api",
+  "url": "https://oparl.org"
+ },
+ {
+  "name": "Open Data Blog des Bundes",
+  "region": "DE",
+  "kind": "api",
+  "url": "https://www.open-data-bund.de"
+ },
+ {
+  "name": "Open Knowledge · Kleine Anfragen",
+  "region": "DE",
+  "kind": "api",
+  "url": "https://kleineanfragen.de"
+ },
+ {
+  "name": "Datenportal des Bundes · Mobilithek",
+  "region": "DE",
+  "kind": "api",
+  "url": "https://mobilithek.info"
+ },
+ {
+  "name": "SMARD · Strommarkt",
+  "region": "DE",
+  "kind": "api",
+  "url": "https://www.smard.de"
+ },
+ {
+  "name": "Marktstammdatenregister",
+  "region": "DE",
+  "kind": "api",
+  "url": "https://www.marktstammdatenregister.de"
+ },
+ {
+  "name": "Bundesnetzagentur · Gigabit-Grundbuch",
+  "region": "DE",
+  "kind": "api",
+  "url": "https://gigabitgrundbuch.bund.de"
+ },
+ {
+  "name": "Beteiligung der Öffentlichkeit · UVP",
+  "region": "DE",
+  "kind": "api",
+  "url": "https://www.uvp-verbund.de"
+ },
+ {
+  "name": "Umweltdaten",
+  "region": "DE",
+  "kind": "api",
+  "url": "https://www.umwelt.info"
+ },
+ {
+  "name": "Hochwasserportal der Länder",
+  "region": "DE",
+  "kind": "api",
+  "url": "https://www.hochwasserzentralen.de"
+ },
+ {
+  "name": "Deutscher Wetterdienst · Open Data",
+  "region": "DE",
+  "kind": "api",
+  "url": "https://opendata.dwd.de"
+ },
+ {
+  "name": "Kommunalfinanzen · Wegweiser Kommune",
+  "region": "DE",
+  "kind": "api",
+  "url": "https://www.wegweiser-kommune.de"
+ },
+ {
+  "name": "Bundesatlas Deutschland",
+  "region": "DE",
+  "kind": "api",
+  "url": "https://atlas.bund.de"
+ },
+ {
+  "name": "Kieler Nachrichten",
+  "region": "SH",
+  "kind": "media",
+  "url": "https://www.kn-online.de"
+ },
+ {
+  "name": "Lübecker Nachrichten",
+  "region": "SH",
+  "kind": "media",
+  "url": "https://www.ln-online.de"
+ },
+ {
+  "name": "Schleswig-Holsteinischer Zeitungsverlag",
+  "region": "SH",
+  "kind": "media",
+  "url": "https://www.shz.de"
+ },
+ {
+  "name": "Nordschleswiger",
+  "region": "SH",
+  "kind": "media",
+  "url": "https://www.nordschleswiger.dk"
+ },
+ {
+  "name": "Flensborg Avis",
+  "region": "SH",
+  "kind": "media",
+  "url": "https://www.fla.de"
+ },
+ {
+  "name": "Stormarner Tageblatt",
+  "region": "SH",
+  "kind": "media",
+  "url": "https://www.shz.de/lokales/bad-oldesloe"
+ },
+ {
+  "name": "Ahrensburg24",
+  "region": "SH",
+  "kind": "media",
+  "url": "https://ahrensburg24.de"
+ },
+ {
+  "name": "Stormarnlive",
+  "region": "SH",
+  "kind": "media",
+  "url": "https://stormarnlive.de"
+ },
+ {
+  "name": "Herzogtum direkt",
+  "region": "SH",
+  "kind": "media",
+  "url": "https://herzogtum-direkt.de"
+ },
+ {
+  "name": "Norddeutsche Rundschau",
+  "region": "SH",
+  "kind": "media",
+  "url": "https://www.shz.de/lokales/itzehoe"
+ },
+ {
+  "name": "Kiel",
+  "region": "SH",
+  "kind": "civic",
+  "url": "https://www.kiel.de"
+ },
+ {
+  "name": "Lübeck",
+  "region": "SH",
+  "kind": "civic",
+  "url": "https://www.luebeck.de"
+ },
+ {
+  "name": "Kreis Stormarn",
+  "region": "SH",
+  "kind": "civic",
+  "url": "https://www.kreis-stormarn.de"
+ },
+ {
+  "name": "Ahrensburg",
+  "region": "SH",
+  "kind": "civic",
+  "url": "https://www.ahrensburg.de"
+ },
+ {
+  "name": "Flensburg",
+  "region": "SH",
+  "kind": "civic",
+  "url": "https://www.flensburg.de"
+ },
+ {
+  "name": "Open Data Schleswig-Holstein",
+  "region": "SH",
+  "kind": "api",
+  "url": "https://opendata.schleswig-holstein.de"
+ },
+ {
+  "name": "Beteiligung Schleswig-Holstein",
+  "region": "SH",
+  "kind": "forum",
+  "url": "https://bob-sh.de"
+ },
+ {
+  "name": "Hamburger Abendblatt",
+  "region": "HH",
+  "kind": "media",
+  "url": "https://www.abendblatt.de"
+ },
+ {
+  "name": "Hamburger Morgenpost",
+  "region": "HH",
+  "kind": "media",
+  "url": "https://www.mopo.de"
+ },
+ {
+  "name": "Hamburg Journal",
+  "region": "HH",
+  "kind": "media",
+  "url": "https://www.ndr.de/fernsehen/sendungen/hamburg_journal/"
+ },
+ {
+  "name": "Hamburg 1",
+  "region": "HH",
+  "kind": "media",
+  "url": "https://www.hamburg1.de"
+ },
+ {
+  "name": "Hamburger Wochenblatt",
+  "region": "HH",
+  "kind": "media",
+  "url": "https://www.hamburger-wochenblatt.de"
+ },
+ {
+  "name": "Hinzt und Kunzt",
+  "region": "HH",
+  "kind": "media",
+  "url": "https://www.hinzundkunzt.de"
+ },
+ {
+  "name": "FINK.HAMBURG",
+  "region": "HH",
+  "kind": "media",
+  "url": "https://fink.hamburg"
+ },
+ {
+  "name": "Hamburg · Stadtwerkstatt",
+  "region": "HH",
+  "kind": "forum",
+  "url": "https://www.hamburg.de/stadtwerkstatt/"
+ },
+ {
+  "name": "DIPAS Hamburg",
+  "region": "HH",
+  "kind": "forum",
+  "url": "https://www.dipas.org"
+ },
+ {
+  "name": "Transparenzportal Hamburg",
+  "region": "HH",
+  "kind": "api",
+  "url": "https://transparenz.hamburg.de"
+ },
+ {
+  "name": "Hannoversche Allgemeine",
+  "region": "NI",
+  "kind": "media",
+  "url": "https://www.haz.de"
+ },
+ {
+  "name": "Neue Osnabrücker Zeitung",
+  "region": "NI",
+  "kind": "media",
+  "url": "https://www.noz.de"
+ },
+ {
+  "name": "Nordwest-Zeitung",
+  "region": "NI",
+  "kind": "media",
+  "url": "https://www.nwzonline.de"
+ },
+ {
+  "name": "Braunschweiger Zeitung",
+  "region": "NI",
+  "kind": "media",
+  "url": "https://www.braunschweiger-zeitung.de"
+ },
+ {
+  "name": "Göttinger Tageblatt",
+  "region": "NI",
+  "kind": "media",
+  "url": "https://www.goettinger-tageblatt.de"
+ },
+ {
+  "name": "Wolfsburger Allgemeine",
+  "region": "NI",
+  "kind": "media",
+  "url": "https://www.waz-online.de"
+ },
+ {
+  "name": "Ostfriesen-Zeitung",
+  "region": "NI",
+  "kind": "media",
+  "url": "https://www.oz-online.de"
+ },
+ {
+  "name": "Celler Zeitung",
+  "region": "NI",
+  "kind": "media",
+  "url": "https://www.cz.de"
+ },
+ {
+  "name": "Landeszeitung Lüneburg",
+  "region": "NI",
+  "kind": "media",
+  "url": "https://www.landeszeitung.de"
+ },
+ {
+  "name": "Hildesheimer Allgemeine",
+  "region": "NI",
+  "kind": "media",
+  "url": "https://www.hildesheimer-allgemeine.de"
+ },
+ {
+  "name": "Hannover",
+  "region": "NI",
+  "kind": "civic",
+  "url": "https://www.hannover.de"
+ },
+ {
+  "name": "Osnabrück",
+  "region": "NI",
+  "kind": "civic",
+  "url": "https://www.osnabrueck.de"
+ },
+ {
+  "name": "Oldenburg",
+  "region": "NI",
+  "kind": "civic",
+  "url": "https://www.oldenburg.de"
+ },
+ {
+  "name": "Göttingen",
+  "region": "NI",
+  "kind": "civic",
+  "url": "https://www.goettingen.de"
+ },
+ {
+  "name": "Braunschweig",
+  "region": "NI",
+  "kind": "civic",
+  "url": "https://www.braunschweig.de"
+ },
+ {
+  "name": "Open Data Niedersachsen",
+  "region": "NI",
+  "kind": "api",
+  "url": "https://open.niedersachsen.de"
+ },
+ {
+  "name": "Weser-Kurier",
+  "region": "HB",
+  "kind": "media",
+  "url": "https://www.weser-kurier.de"
+ },
+ {
+  "name": "Nordsee-Zeitung",
+  "region": "HB",
+  "kind": "media",
+  "url": "https://www.nordsee-zeitung.de"
+ },
+ {
+  "name": "buten un binnen",
+  "region": "HB",
+  "kind": "media",
+  "url": "https://www.butenunbinnen.de"
+ },
+ {
+  "name": "Radio Bremen",
+  "region": "HB",
+  "kind": "media",
+  "url": "https://www.radiobremen.de"
+ },
+ {
+  "name": "Bremen · Senatspressestelle",
+  "region": "HB",
+  "kind": "civic",
+  "url": "https://www.senatspressestelle.bremen.de"
+ },
+ {
+  "name": "Bremerhaven",
+  "region": "HB",
+  "kind": "civic",
+  "url": "https://www.bremerhaven.de"
+ },
+ {
+  "name": "Transparenzportal Bremen",
+  "region": "HB",
+  "kind": "api",
+  "url": "https://www.transparenz.bremen.de"
+ },
+ {
+  "name": "WDR",
+  "region": "NW",
+  "kind": "media",
+  "url": "https://www1.wdr.de"
+ },
+ {
+  "name": "Westdeutsche Allgemeine",
+  "region": "NW",
+  "kind": "media",
+  "url": "https://www.waz.de"
+ },
+ {
+  "name": "Rheinische Post",
+  "region": "NW",
+  "kind": "media",
+  "url": "https://rp-online.de"
+ },
+ {
+  "name": "Kölner Stadt-Anzeiger",
+  "region": "NW",
+  "kind": "media",
+  "url": "https://www.ksta.de"
+ },
+ {
+  "name": "Kölnische Rundschau",
+  "region": "NW",
+  "kind": "media",
+  "url": "https://www.rundschau-online.de"
+ },
+ {
+  "name": "Ruhr Nachrichten",
+  "region": "NW",
+  "kind": "media",
+  "url": "https://www.ruhrnachrichten.de"
+ },
+ {
+  "name": "Westfälische Nachrichten",
+  "region": "NW",
+  "kind": "media",
+  "url": "https://www.wn.de"
+ },
+ {
+  "name": "Westdeutsche Zeitung",
+  "region": "NW",
+  "kind": "media",
+  "url": "https://www.wz.de"
+ },
+ {
+  "name": "Neue Westfälische",
+  "region": "NW",
+  "kind": "media",
+  "url": "https://www.nw.de"
+ },
+ {
+  "name": "Aachener Zeitung",
+  "region": "NW",
+  "kind": "media",
+  "url": "https://www.aachener-zeitung.de"
+ },
+ {
+  "name": "General-Anzeiger Bonn",
+  "region": "NW",
+  "kind": "media",
+  "url": "https://ga.de"
+ },
+ {
+  "name": "Westfalenpost",
+  "region": "NW",
+  "kind": "media",
+  "url": "https://www.wp.de"
+ },
+ {
+  "name": "NRZ",
+  "region": "NW",
+  "kind": "media",
+  "url": "https://www.nrz.de"
+ },
+ {
+  "name": "Siegener Zeitung",
+  "region": "NW",
+  "kind": "media",
+  "url": "https://www.siegener-zeitung.de"
+ },
+ {
+  "name": "rundum Dortmund",
+  "region": "NW",
+  "kind": "media",
+  "url": "https://www.nordstadtblogger.de"
+ },
+ {
+  "name": "Krautreporter",
+  "region": "NW",
+  "kind": "media",
+  "url": "https://krautreporter.de"
+ },
+ {
+  "name": "Düsseldorf",
+  "region": "NW",
+  "kind": "civic",
+  "url": "https://www.duesseldorf.de"
+ },
+ {
+  "name": "Köln",
+  "region": "NW",
+  "kind": "civic",
+  "url": "https://www.stadt-koeln.de"
+ },
+ {
+  "name": "Dortmund",
+  "region": "NW",
+  "kind": "civic",
+  "url": "https://www.dortmund.de"
+ },
+ {
+  "name": "Essen",
+  "region": "NW",
+  "kind": "civic",
+  "url": "https://www.essen.de"
+ },
+ {
+  "name": "Bochum",
+  "region": "NW",
+  "kind": "civic",
+  "url": "https://www.bochum.de"
+ },
+ {
+  "name": "Duisburg",
+  "region": "NW",
+  "kind": "civic",
+  "url": "https://www.duisburg.de"
+ },
+ {
+  "name": "Bonn",
+  "region": "NW",
+  "kind": "civic",
+  "url": "https://www.bonn.de"
+ },
+ {
+  "name": "Bielefeld",
+  "region": "NW",
+  "kind": "civic",
+  "url": "https://www.bielefeld.de"
+ },
+ {
+  "name": "Münster",
+  "region": "NW",
+  "kind": "civic",
+  "url": "https://www.stadt-muenster.de"
+ },
+ {
+  "name": "Aachen",
+  "region": "NW",
+  "kind": "civic",
+  "url": "https://www.aachen.de"
+ },
+ {
+  "name": "Wuppertal",
+  "region": "NW",
+  "kind": "civic",
+  "url": "https://www.wuppertal.de"
+ },
+ {
+  "name": "Beteiligung NRW",
+  "region": "NW",
+  "kind": "forum",
+  "url": "https://beteiligung.nrw.de/portal/hauptportal/startseite"
+ },
+ {
+  "name": "Köln · Beteiligung",
+  "region": "NW",
+  "kind": "forum",
+  "url": "https://www.meinungfuer.koeln"
+ },
+ {
+  "name": "Open.NRW",
+  "region": "NW",
+  "kind": "api",
+  "url": "https://open.nrw"
+ },
+ {
+  "name": "Offene Daten Köln",
+  "region": "NW",
+  "kind": "api",
+  "url": "https://www.offenedaten-koeln.de"
+ },
+ {
+  "name": "hessenschau",
+  "region": "HE",
+  "kind": "media",
+  "url": "https://www.hessenschau.de"
+ },
+ {
+  "name": "Hessische Niedersächsische Allgemeine",
+  "region": "HE",
+  "kind": "media",
+  "url": "https://www.hna.de"
+ },
+ {
+  "name": "Frankfurter Neue Presse",
+  "region": "HE",
+  "kind": "media",
+  "url": "https://www.fnp.de"
+ },
+ {
+  "name": "Wiesbadener Kurier",
+  "region": "HE",
+  "kind": "media",
+  "url": "https://www.wiesbadener-kurier.de"
+ },
+ {
+  "name": "Darmstädter Echo",
+  "region": "HE",
+  "kind": "media",
+  "url": "https://www.echo-online.de"
+ },
+ {
+  "name": "Gießener Allgemeine",
+  "region": "HE",
+  "kind": "media",
+  "url": "https://www.giessener-allgemeine.de"
+ },
+ {
+  "name": "Oberhessische Presse",
+  "region": "HE",
+  "kind": "media",
+  "url": "https://www.op-marburg.de"
+ },
+ {
+  "name": "Fuldaer Zeitung",
+  "region": "HE",
+  "kind": "media",
+  "url": "https://www.fuldaerzeitung.de"
+ },
+ {
+  "name": "Frankfurt am Main",
+  "region": "HE",
+  "kind": "civic",
+  "url": "https://frankfurt.de"
+ },
+ {
+  "name": "Wiesbaden",
+  "region": "HE",
+  "kind": "civic",
+  "url": "https://www.wiesbaden.de"
+ },
+ {
+  "name": "Darmstadt",
+  "region": "HE",
+  "kind": "civic",
+  "url": "https://www.darmstadt.de"
+ },
+ {
+  "name": "Kassel",
+  "region": "HE",
+  "kind": "civic",
+  "url": "https://www.kassel.de"
+ },
+ {
+  "name": "Marburg",
+  "region": "HE",
+  "kind": "civic",
+  "url": "https://www.marburg.de"
+ },
+ {
+  "name": "Frankfurt fragt mich",
+  "region": "HE",
+  "kind": "forum",
+  "url": "https://www.ffm.de"
+ },
+ {
+  "name": "Open Data Hessen",
+  "region": "HE",
+  "kind": "api",
+  "url": "https://opendata.hessen.de"
+ },
+ {
+  "name": "Rhein-Zeitung",
+  "region": "RP",
+  "kind": "media",
+  "url": "https://www.rhein-zeitung.de"
+ },
+ {
+  "name": "Die Rheinpfalz",
+  "region": "RP",
+  "kind": "media",
+  "url": "https://www.rheinpfalz.de"
+ },
+ {
+  "name": "Trierischer Volksfreund",
+  "region": "RP",
+  "kind": "media",
+  "url": "https://www.volksfreund.de"
+ },
+ {
+  "name": "Allgemeine Zeitung Mainz",
+  "region": "RP",
+  "kind": "media",
+  "url": "https://www.allgemeine-zeitung.de"
+ },
+ {
+  "name": "SWR Rheinland-Pfalz",
+  "region": "RP",
+  "kind": "media",
+  "url": "https://www.swr.de/swraktuell/rheinland-pfalz/"
+ },
+ {
+  "name": "Mainz",
+  "region": "RP",
+  "kind": "civic",
+  "url": "https://www.mainz.de"
+ },
+ {
+  "name": "Trier",
+  "region": "RP",
+  "kind": "civic",
+  "url": "https://www.trier.de"
+ },
+ {
+  "name": "Koblenz",
+  "region": "RP",
+  "kind": "civic",
+  "url": "https://www.koblenz.de"
+ },
+ {
+  "name": "Ludwigshafen",
+  "region": "RP",
+  "kind": "civic",
+  "url": "https://www.ludwigshafen.de"
+ },
+ {
+  "name": "Transparenz Rheinland-Pfalz",
+  "region": "RP",
+  "kind": "api",
+  "url": "https://tpp.rlp.de"
+ },
+ {
+  "name": "SWR Baden-Württemberg",
+  "region": "BW",
+  "kind": "media",
+  "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/"
+ },
+ {
+  "name": "Stuttgarter Zeitung",
+  "region": "BW",
+  "kind": "media",
+  "url": "https://www.stuttgarter-zeitung.de"
+ },
+ {
+  "name": "Stuttgarter Nachrichten",
+  "region": "BW",
+  "kind": "media",
+  "url": "https://www.stuttgarter-nachrichten.de"
+ },
+ {
+  "name": "Badische Zeitung",
+  "region": "BW",
+  "kind": "media",
+  "url": "https://www.badische-zeitung.de"
+ },
+ {
+  "name": "Südwest Presse",
+  "region": "BW",
+  "kind": "media",
+  "url": "https://www.swp.de"
+ },
+ {
+  "name": "Schwäbische Zeitung",
+  "region": "BW",
+  "kind": "media",
+  "url": "https://www.schwaebische.de"
+ },
+ {
+  "name": "Mannheimer Morgen",
+  "region": "BW",
+  "kind": "media",
+  "url": "https://www.mannheimer-morgen.de"
+ },
+ {
+  "name": "Badische Neueste Nachrichten",
+  "region": "BW",
+  "kind": "media",
+  "url": "https://bnn.de"
+ },
+ {
+  "name": "Südkurier",
+  "region": "BW",
+  "kind": "media",
+  "url": "https://www.suedkurier.de"
+ },
+ {
+  "name": "Rhein-Neckar-Zeitung",
+  "region": "BW",
+  "kind": "media",
+  "url": "https://www.rnz.de"
+ },
+ {
+  "name": "Kontext Wochenzeitung",
+  "region": "BW",
+  "kind": "media",
+  "url": "https://www.kontextwochenzeitung.de"
+ },
+ {
+  "name": "Schwarzwälder Bote",
+  "region": "BW",
+  "kind": "media",
+  "url": "https://www.schwarzwaelder-bote.de"
+ },
+ {
+  "name": "Stuttgart",
+  "region": "BW",
+  "kind": "civic",
+  "url": "https://www.stuttgart.de"
+ },
+ {
+  "name": "Karlsruhe",
+  "region": "BW",
+  "kind": "civic",
+  "url": "https://www.karlsruhe.de"
+ },
+ {
+  "name": "Freiburg im Breisgau",
+  "region": "BW",
+  "kind": "civic",
+  "url": "https://www.freiburg.de"
+ },
+ {
+  "name": "Mannheim",
+  "region": "BW",
+  "kind": "civic",
+  "url": "https://www.mannheim.de"
+ },
+ {
+  "name": "Heidelberg",
+  "region": "BW",
+  "kind": "civic",
+  "url": "https://www.heidelberg.de"
+ },
+ {
+  "name": "Ulm",
+  "region": "BW",
+  "kind": "civic",
+  "url": "https://www.ulm.de"
+ },
+ {
+  "name": "Konstanz",
+  "region": "BW",
+  "kind": "civic",
+  "url": "https://www.konstanz.de"
+ },
+ {
+  "name": "Daten BW",
+  "region": "BW",
+  "kind": "api",
+  "url": "https://www.daten-bw.de"
+ },
+ {
+  "name": "Beteiligungsportal Baden-Württemberg",
+  "region": "BW",
+  "kind": "forum",
+  "url": "https://beteiligungsportal.baden-wuerttemberg.de"
+ },
+ {
+  "name": "Stuttgart · Beteiligung",
+  "region": "BW",
+  "kind": "forum",
+  "url": "https://www.stuttgart-meine-stadt.de"
+ },
+ {
+  "name": "BR24",
+  "region": "BY",
+  "kind": "media",
+  "url": "https://www.br.de/nachrichten/"
+ },
+ {
+  "name": "Münchner Merkur",
+  "region": "BY",
+  "kind": "media",
+  "url": "https://www.merkur.de"
+ },
+ {
+  "name": "Abendzeitung München",
+  "region": "BY",
+  "kind": "media",
+  "url": "https://www.abendzeitung-muenchen.de"
+ },
+ {
+  "name": "Augsburger Allgemeine",
+  "region": "BY",
+  "kind": "media",
+  "url": "https://www.augsburger-allgemeine.de"
+ },
+ {
+  "name": "Nürnberger Nachrichten",
+  "region": "BY",
+  "kind": "media",
+  "url": "https://www.nn.de"
+ },
+ {
+  "name": "Main-Post",
+  "region": "BY",
+  "kind": "media",
+  "url": "https://www.mainpost.de"
+ },
+ {
+  "name": "Mittelbayerische Zeitung",
+  "region": "BY",
+  "kind": "media",
+  "url": "https://www.mittelbayerische.de"
+ },
+ {
+  "name": "Passauer Neue Presse",
+  "region": "BY",
+  "kind": "media",
+  "url": "https://www.pnp.de"
+ },
+ {
+  "name": "inFranken",
+  "region": "BY",
+  "kind": "media",
+  "url": "https://www.infranken.de"
+ },
+ {
+  "name": "Rosenheim24",
+  "region": "BY",
+  "kind": "media",
+  "url": "https://www.rosenheim24.de"
+ },
+ {
+  "name": "Allgäuer Zeitung",
+  "region": "BY",
+  "kind": "media",
+  "url": "https://www.allgaeuer-zeitung.de"
+ },
+ {
+  "name": "Nordbayerischer Kurier",
+  "region": "BY",
+  "kind": "media",
+  "url": "https://www.kurier.de"
+ },
+ {
+  "name": "Regensburg Digital",
+  "region": "BY",
+  "kind": "media",
+  "url": "https://www.regensburg-digital.de"
+ },
+ {
+  "name": "München",
+  "region": "BY",
+  "kind": "civic",
+  "url": "https://stadt.muenchen.de"
+ },
+ {
+  "name": "Nürnberg",
+  "region": "BY",
+  "kind": "civic",
+  "url": "https://www.nuernberg.de"
+ },
+ {
+  "name": "Augsburg",
+  "region": "BY",
+  "kind": "civic",
+  "url": "https://www.augsburg.de"
+ },
+ {
+  "name": "Regensburg",
+  "region": "BY",
+  "kind": "civic",
+  "url": "https://www.regensburg.de"
+ },
+ {
+  "name": "Würzburg",
+  "region": "BY",
+  "kind": "civic",
+  "url": "https://www.wuerzburg.de"
+ },
+ {
+  "name": "Ingolstadt",
+  "region": "BY",
+  "kind": "civic",
+  "url": "https://www.ingolstadt.de"
+ },
+ {
+  "name": "Erlangen",
+  "region": "BY",
+  "kind": "civic",
+  "url": "https://erlangen.de"
+ },
+ {
+  "name": "Open Data Bayern",
+  "region": "BY",
+  "kind": "api",
+  "url": "https://open.bydata.de"
+ },
+ {
+  "name": "Open Data München",
+  "region": "BY",
+  "kind": "api",
+  "url": "https://opendata.muenchen.de"
+ },
+ {
+  "name": "München · Beteiligung",
+  "region": "BY",
+  "kind": "forum",
+  "url": "https://unser.muenchen.de"
+ },
+ {
+  "name": "Saarländischer Rundfunk",
+  "region": "SL",
+  "kind": "media",
+  "url": "https://www.sr.de"
+ },
+ {
+  "name": "Saarbrücker Zeitung",
+  "region": "SL",
+  "kind": "media",
+  "url": "https://www.saarbruecker-zeitung.de"
+ },
+ {
+  "name": "SOL Saarland",
+  "region": "SL",
+  "kind": "media",
+  "url": "https://www.sol.de"
+ },
+ {
+  "name": "Saarnews",
+  "region": "SL",
+  "kind": "media",
+  "url": "https://www.saarnews.com"
+ },
+ {
+  "name": "Saarbrücken",
+  "region": "SL",
+  "kind": "civic",
+  "url": "https://www.saarbruecken.de"
+ },
+ {
+  "name": "Saarlouis",
+  "region": "SL",
+  "kind": "civic",
+  "url": "https://www.saarlouis.de"
+ },
+ {
+  "name": "Open Data Saarland",
+  "region": "SL",
+  "kind": "api",
+  "url": "https://opendata.saarland.de"
+ },
+ {
+  "name": "rbb24",
+  "region": "BE",
+  "kind": "media",
+  "url": "https://www.rbb24.de"
+ },
+ {
+  "name": "Berliner Zeitung",
+  "region": "BE",
+  "kind": "media",
+  "url": "https://www.berliner-zeitung.de"
+ },
+ {
+  "name": "Berliner Morgenpost",
+  "region": "BE",
+  "kind": "media",
+  "url": "https://www.morgenpost.de"
+ },
+ {
+  "name": "B.Z.",
+  "region": "BE",
+  "kind": "media",
+  "url": "https://www.bz-berlin.de"
+ },
+ {
+  "name": "Berliner Kurier",
+  "region": "BE",
+  "kind": "media",
+  "url": "https://www.berliner-kurier.de"
+ },
+ {
+  "name": "Berliner Woche",
+  "region": "BE",
+  "kind": "media",
+  "url": "https://www.berliner-woche.de"
+ },
+ {
+  "name": "Tagesspiegel Checkpoint",
+  "region": "BE",
+  "kind": "media",
+  "url": "https://checkpoint.tagesspiegel.de"
+ },
+ {
+  "name": "Berliner Abendblatt",
+  "region": "BE",
+  "kind": "media",
+  "url": "https://berliner-abendblatt.de"
+ },
+ {
+  "name": "Berlin · Presseportal",
+  "region": "BE",
+  "kind": "civic",
+  "url": "https://www.berlin.de/presse/"
+ },
+ {
+  "name": "meinBerlin",
+  "region": "BE",
+  "kind": "forum",
+  "url": "https://mein.berlin.de"
+ },
+ {
+  "name": "Berlin Open Data",
+  "region": "BE",
+  "kind": "api",
+  "url": "https://daten.berlin.de"
+ },
+ {
+  "name": "Märkische Allgemeine",
+  "region": "BB",
+  "kind": "media",
+  "url": "https://www.maz-online.de"
+ },
+ {
+  "name": "Märkische Oderzeitung",
+  "region": "BB",
+  "kind": "media",
+  "url": "https://www.moz.de"
+ },
+ {
+  "name": "Lausitzer Rundschau",
+  "region": "BB",
+  "kind": "media",
+  "url": "https://www.lr-online.de"
+ },
+ {
+  "name": "Potsdamer Neueste Nachrichten",
+  "region": "BB",
+  "kind": "media",
+  "url": "https://www.tagesspiegel.de/potsdam/"
+ },
+ {
+  "name": "Niederlausitz Aktuell",
+  "region": "BB",
+  "kind": "media",
+  "url": "https://www.niederlausitz-aktuell.de"
+ },
+ {
+  "name": "Potsdam",
+  "region": "BB",
+  "kind": "civic",
+  "url": "https://www.potsdam.de"
+ },
+ {
+  "name": "Cottbus",
+  "region": "BB",
+  "kind": "civic",
+  "url": "https://www.cottbus.de"
+ },
+ {
+  "name": "Frankfurt (Oder)",
+  "region": "BB",
+  "kind": "civic",
+  "url": "https://www.frankfurt-oder.de"
+ },
+ {
+  "name": "Daten Brandenburg",
+  "region": "BB",
+  "kind": "api",
+  "url": "https://datenadler.de"
+ },
+ {
+  "name": "Ostsee-Zeitung",
+  "region": "MV",
+  "kind": "media",
+  "url": "https://www.ostsee-zeitung.de"
+ },
+ {
+  "name": "Nordkurier",
+  "region": "MV",
+  "kind": "media",
+  "url": "https://www.nordkurier.de"
+ },
+ {
+  "name": "Schweriner Volkszeitung",
+  "region": "MV",
+  "kind": "media",
+  "url": "https://www.svz.de"
+ },
+ {
+  "name": "Norddeutsche Neueste Nachrichten",
+  "region": "MV",
+  "kind": "media",
+  "url": "https://www.nnn.de"
+ },
+ {
+  "name": "Schwerin",
+  "region": "MV",
+  "kind": "civic",
+  "url": "https://www.schwerin.de"
+ },
+ {
+  "name": "Rostock",
+  "region": "MV",
+  "kind": "civic",
+  "url": "https://rathaus.rostock.de"
+ },
+ {
+  "name": "Greifswald",
+  "region": "MV",
+  "kind": "civic",
+  "url": "https://www.greifswald.de"
+ },
+ {
+  "name": "Open Data Mecklenburg-Vorpommern",
+  "region": "MV",
+  "kind": "api",
+  "url": "https://www.opendata-mv.de"
+ },
+ {
+  "name": "Sächsische Zeitung",
+  "region": "SN",
+  "kind": "media",
+  "url": "https://www.saechsische.de"
+ },
+ {
+  "name": "Leipziger Volkszeitung",
+  "region": "SN",
+  "kind": "media",
+  "url": "https://www.lvz.de"
+ },
+ {
+  "name": "Freie Presse",
+  "region": "SN",
+  "kind": "media",
+  "url": "https://www.freiepresse.de"
+ },
+ {
+  "name": "Dresdner Neueste Nachrichten",
+  "region": "SN",
+  "kind": "media",
+  "url": "https://www.dnn.de"
+ },
+ {
+  "name": "Leipziger Zeitung",
+  "region": "SN",
+  "kind": "media",
+  "url": "https://www.l-iz.de"
+ },
+ {
+  "name": "MDR Sachsen",
+  "region": "SN",
+  "kind": "media",
+  "url": "https://www.mdr.de/nachrichten/sachsen/"
+ },
+ {
+  "name": "Dresden",
+  "region": "SN",
+  "kind": "civic",
+  "url": "https://www.dresden.de"
+ },
+ {
+  "name": "Leipzig",
+  "region": "SN",
+  "kind": "civic",
+  "url": "https://www.leipzig.de"
+ },
+ {
+  "name": "Chemnitz",
+  "region": "SN",
+  "kind": "civic",
+  "url": "https://www.chemnitz.de"
+ },
+ {
+  "name": "Zwickau",
+  "region": "SN",
+  "kind": "civic",
+  "url": "https://www.zwickau.de"
+ },
+ {
+  "name": "Open Data Sachsen",
+  "region": "SN",
+  "kind": "api",
+  "url": "https://www.opendata.sachsen.de"
+ },
+ {
+  "name": "Bürgerbeteiligung Sachsen",
+  "region": "SN",
+  "kind": "forum",
+  "url": "https://buergerbeteiligung.sachsen.de"
+ },
+ {
+  "name": "Mitteldeutsche Zeitung",
+  "region": "ST",
+  "kind": "media",
+  "url": "https://www.mz.de"
+ },
+ {
+  "name": "Volksstimme",
+  "region": "ST",
+  "kind": "media",
+  "url": "https://www.volksstimme.de"
+ },
+ {
+  "name": "MDR Sachsen-Anhalt",
+  "region": "ST",
+  "kind": "media",
+  "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/"
+ },
+ {
+  "name": "HalleSpektrum",
+  "region": "ST",
+  "kind": "media",
+  "url": "https://hallespektrum.de"
+ },
+ {
+  "name": "Magdeburg",
+  "region": "ST",
+  "kind": "civic",
+  "url": "https://www.magdeburg.de"
+ },
+ {
+  "name": "Halle (Saale)",
+  "region": "ST",
+  "kind": "civic",
+  "url": "https://halle.de"
+ },
+ {
+  "name": "Dessau-Roßlau",
+  "region": "ST",
+  "kind": "civic",
+  "url": "https://www.dessau-rosslau.de"
+ },
+ {
+  "name": "Open Data Sachsen-Anhalt",
+  "region": "ST",
+  "kind": "api",
+  "url": "https://opendata.sachsen-anhalt.de"
+ },
+ {
+  "name": "Beteiligung Sachsen-Anhalt",
+  "region": "ST",
+  "kind": "forum",
+  "url": "https://beteiligung.sachsen-anhalt.de"
+ },
+ {
+  "name": "Thüringer Allgemeine",
+  "region": "TH",
+  "kind": "media",
+  "url": "https://www.thueringer-allgemeine.de"
+ },
+ {
+  "name": "Ostthüringer Zeitung",
+  "region": "TH",
+  "kind": "media",
+  "url": "https://www.otz.de"
+ },
+ {
+  "name": "Thüringische Landeszeitung",
+  "region": "TH",
+  "kind": "media",
+  "url": "https://www.tlz.de"
+ },
+ {
+  "name": "MDR Thüringen",
+  "region": "TH",
+  "kind": "media",
+  "url": "https://www.mdr.de/nachrichten/thueringen/"
+ },
+ {
+  "name": "inSüdthüringen",
+  "region": "TH",
+  "kind": "media",
+  "url": "https://www.insuedthueringen.de"
+ },
+ {
+  "name": "Erfurt",
+  "region": "TH",
+  "kind": "civic",
+  "url": "https://www.erfurt.de"
+ },
+ {
+  "name": "Jena",
+  "region": "TH",
+  "kind": "civic",
+  "url": "https://www.jena.de"
+ },
+ {
+  "name": "Weimar",
+  "region": "TH",
+  "kind": "civic",
+  "url": "https://www.weimar.de"
+ },
+ {
+  "name": "Gera",
+  "region": "TH",
+  "kind": "civic",
+  "url": "https://www.gera.de"
+ },
+ {
+  "name": "Transparenzportal Thüringen",
+  "region": "TH",
+  "kind": "api",
+  "url": "https://transparenz.thueringen.de"
+ },
+ {
+  "name": "Beteiligung Thüringen",
+  "region": "TH",
+  "kind": "forum",
+  "url": "https://beteiligung.thueringen.de"
+ },
+ {
+  "name": "de.soc.arbeitslos",
+  "region": "DE",
+  "kind": "usenet",
+  "url": "https://groups.google.com/g/de.soc.arbeitslos"
+ },
+ {
+  "name": "de.soc.datenschutz",
+  "region": "DE",
+  "kind": "usenet",
+  "url": "https://groups.google.com/g/de.soc.datenschutz"
+ },
+ {
+  "name": "de.soc.politik.misc",
+  "region": "DE",
+  "kind": "usenet",
+  "url": "https://groups.google.com/g/de.soc.politik.misc"
+ },
+ {
+  "name": "de.soc.politik.texte",
+  "region": "DE",
+  "kind": "usenet",
+  "url": "https://groups.google.com/g/de.soc.politik.texte"
+ },
+ {
+  "name": "de.soc.recht.datennetze",
+  "region": "DE",
+  "kind": "usenet",
+  "url": "https://groups.google.com/g/de.soc.recht.datennetze"
+ },
+ {
+  "name": "de.soc.recht.misc",
+  "region": "DE",
+  "kind": "usenet",
+  "url": "https://groups.google.com/g/de.soc.recht.misc"
+ },
+ {
+  "name": "de.soc.recht.strafrecht",
+  "region": "DE",
+  "kind": "usenet",
+  "url": "https://groups.google.com/g/de.soc.recht.strafrecht"
+ },
+ {
+  "name": "de.soc.recht.strassenverkehr",
+  "region": "DE",
+  "kind": "usenet",
+  "url": "https://groups.google.com/g/de.soc.recht.strassenverkehr"
+ },
+ {
+  "name": "de.soc.recht.wohnen",
+  "region": "DE",
+  "kind": "usenet",
+  "url": "https://groups.google.com/g/de.soc.recht.wohnen"
+ },
+ {
+  "name": "de.soc.senioren",
+  "region": "DE",
+  "kind": "usenet",
+  "url": "https://groups.google.com/g/de.soc.senioren"
+ },
+ {
+  "name": "de.soc.umwelt",
+  "region": "DE",
+  "kind": "usenet",
+  "url": "https://groups.google.com/g/de.soc.umwelt"
+ },
+ {
+  "name": "de.soc.verkehr",
+  "region": "DE",
+  "kind": "usenet",
+  "url": "https://groups.google.com/g/de.soc.verkehr"
+ },
+ {
+  "name": "de.soc.wirtschaft",
+  "region": "DE",
+  "kind": "usenet",
+  "url": "https://groups.google.com/g/de.soc.wirtschaft"
+ },
+ {
+  "name": "de.soc.misc",
+  "region": "DE",
+  "kind": "usenet",
+  "url": "https://groups.google.com/g/de.soc.misc"
+ }
+]
