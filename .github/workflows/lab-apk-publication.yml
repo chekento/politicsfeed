@@ -1,0 +1,69 @@
+name: Publish verified private Lab 0.1.57
+on:
+  push:
+    branches: ['builds/publish-lab-57-1515742c08']
+permissions:
+  contents: write
+jobs:
+  verify:
+    if: github.event.repository.private && github.repository == 'chekento/politicsfeed'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 staging/join57.py
+      - name: Check signing certificate, APK alignment, variant, embedded content and checksums
+        run: |
+          set -eu
+          sdk="$ANDROID_HOME/build-tools/35.0.0"
+          if ! test -f "$sdk/apksigner"; then
+            "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --install "build-tools;35.0.0"
+          fi
+          apk=staging/PoliticsFeed-0.1.57-lab.apk
+          echo "df8ba8414229cdccd3ea68a11892a9d5cfc9fb10e71288a426af475709c9799a  $apk" | sha256sum --check
+          "$sdk/zipalign" -c 4 "$apk"
+          "$sdk/apksigner" verify --verbose --print-certs "$apk" | tee /tmp/check.txt
+          grep -q '60e7f6ab6625f841fb353ea88b7597bf31ecc75aa913bc47444994d6298da3ef' /tmp/check.txt
+          "$sdk/aapt" dump badging "$apk" > /tmp/metadata
+          head -1 /tmp/metadata
+          if grep -Eq 'application-debuggable|REQUEST_INSTALL_PACKAGES|INSTALL_PACKAGES' /tmp/metadata; then exit 1; fi
+          grep -q 'Verified using v2 scheme .*: true' /tmp/check.txt
+          python3 scripts/release_manifest.py --apk "$apk" --variant lab --aapt "$sdk/aapt" --commit 1515742c08c66f7d3d1734f05fdb80f3ffc1c9b0 --output staging/manifest.json
+          cat staging/manifest.json
+          python3 scripts/package_android_assets.py --output /tmp/embedded
+          python3 - <<'PY'
+          from zipfile import ZipFile
+          from pathlib import Path
+          root=Path("/tmp/embedded")
+          with ZipFile("staging/PoliticsFeed-0.1.57-lab.apk") as apk:
+              expected={'assets/politicsfeed/'+p.relative_to(root).as_posix():p for p in root.rglob('*') if p.is_file()}
+              assert set(expected)=={k for k in apk.namelist() if k.startswith('assets/politicsfeed/')}
+              for name,path in expected.items():
+                  assert path.read_bytes()==apk.read(name),name
+              print("Verified",len(expected),"assets against source")
+          PY
+      - name: Publish the checked APK to the existing private repository
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test "$(gh api "repos/$GITHUB_REPOSITORY" --jq .private)" = true
+          tag=v0.1.57-lab
+          if gh release view "$tag" > /dev/null 2>&1; then echo "Release exists, refusing to replace it"; exit 1; fi
+          cd staging
+          sha256sum PoliticsFeed-0.1.57-lab.apk > SHA256SUMS.txt
+          cat > /tmp/notes.md <<'END'
+          **Privates Android-Testupdate für PoliticsFeed Lab · Version 0.1.57 · Code 57**
+
+          Laden Sie die APK unter Assets herunter und öffnen Sie sie in Android. Eine vorhandene Lab-Installation mit übereinstimmender Signatur kann direkt aktualisiert werden. Die frühere Alpha hat eine andere Paketkennung.
+
+          - **Übersetzen** übernimmt die Geräte- oder App-Sprache. Für Deutsch prüfen Sie die Auswahl, aktivieren Sie **Sprachwahl auf diesem Gerät speichern** und tippen Sie im WLAN auf **Mit Google übersetzen**.
+          - Google ML Kit übersetzt sichtbare Schlagzeilen auf Ihrem Gerät. Beim Lesen können Sprachpakete mit etwa 30 MB pro Sprache über WLAN hinzukommen. Anschließend funktionieren geladene Sprachen auch offline. Google kann technische Nutzungsdaten empfangen.
+          - **Original** zeigt den Wortlaut. Die Suche findet auch bereits übersetzte Titel. Ganze Artikel öffnen Sie weiterhin beim Anbieter. Maschinelle Übersetzungen können Fehler enthalten.
+          - Über die Sprachtaste und **Sprachpakete und Datenschutz** können Sie Pakete löschen. [Google Translate](https://cloud.google.com/translate) · [Google ML Kit und Datenschutz](https://developers.google.com/ml-kit/terms)
+          - Die Versionsprüfung starten Sie im Menü. Kein automatischer Download und keine automatische Installation.
+
+          SHA-256 der APK · df8ba8414229cdccd3ea68a11892a9d5cfc9fb10e71288a426af475709c9799a
+          END
+          gh release create "$tag" --repo "$GITHUB_REPOSITORY" --target "1515742c08c66f7d3d1734f05fdb80f3ffc1c9b0" --prerelease --title "PoliticsFeed Lab 0.1.57 · Schlagzeilen in Ihrer Sprache" --notes-file /tmp/notes.md PoliticsFeed-0.1.57-lab.apk SHA256SUMS.txt manifest.json
