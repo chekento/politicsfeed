@@ -3,9 +3,44 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **834**
+Anzahl dokumentierter Commits: **837**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-12-25T00:39:27+01:00 · `f48651ddad88`
+
+**Commit:** Link Lab 0.1.57 APK, language settings and device checks
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/f48651ddad8872c8478c6f0a4d864cc6694e44c9)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `README.md` |
+| A | `docs/repository/lab57-choice.jpg` |
+| A | `docs/repository/lab57-liveTranslation.jpg` |
+| A | `docs/repository/lab57-phone.jpg` |
+
+## 2026-12-24T21:28:17Z · `d0f64b9fd885`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/d0f64b9fd885460cc4e91d6d126a5f537b7c7683)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news-history.json` |
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-12-24T18:29:11Z · `c925ca9f1e39`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/c925ca9f1e392f5e598de8162865b8a983f0b1ec)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-12-24T19:28:53+01:00 · `7ba7a5f7887d`
 
