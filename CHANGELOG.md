@@ -1,7 +1,7 @@
 # Lab 0.1.57 · 25.12.2026
 
 - **Übersetzen** übernimmt die Geräte- oder App-Sprache. Einmal aktiviert, übersetzt Android sichtbare Schlagzeilen lokal mit Google ML Kit. Sprachpakete werden im WLAN geladen. Die automatische Sprachwahl lässt sich speichern.
-- **Original** wechselt zwischen Übersetzung und Ausgangstext. Die Suche berücksichtigt bereits übersetzte Titel. Link, Herausgeber und Meldungsdatum bleiben erhalten.
+- **Original** wechselt zwischen Übersetzung und Ausgangstext. Die Suche berücksichtigt bereits übersetzte Titel. Vor der Übersetzung werden eindeutige englische Gesetzgebungsbegriffe präzisiert, damit „bill“ im parlamentarischen Kontext als Gesetzentwurf verstanden wird. Link, Herausgeber und Meldungsdatum bleiben erhalten.
 - Unterstützte Browser verwenden die eingebaute Translator-API. Einzelheiten stehen im [Lesemenü und Datenschutz](docs/NEWSROOM-RELEASE-DESK.md).
 
 # Lab 0.1.56 · 24.12.2026

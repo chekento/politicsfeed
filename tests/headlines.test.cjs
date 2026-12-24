@@ -19,3 +19,13 @@ test("translation invalidated for edited syndicated headlines and language chang
   for(const [b,to] of [[{...a,title:"Two"},"de"],[a,"en"],[{...a,source_id:"local"},"de"]])
     assert.notEqual(key(a,"de"),key(b,to));
 });
+
+test("legislative language is disambiguated without changing unrelated or quoted text",()=>{
+  const {translationInput}=require("../headlines.js");
+  const input="President signs climate bill into law";
+  assert.equal(translationInput(input,"en","de"),"President signs the new law on climate");
+  assert.equal(translationInput(input,"en","en"),input);
+  assert.equal(translationInput(input,"fr","de"),input);
+  for(const raw of ['Bill Smith speaks on trade','Unpaid electricity bill','Senator says “veto the bill”'])
+    assert.equal(translationInput(raw,"en","de"),raw);
+});

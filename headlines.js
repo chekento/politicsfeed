@@ -22,7 +22,19 @@
     return countries[a.country]||"";
   }
   const key=(a,to)=>JSON.stringify([to,a.source_id||"",a.url||a.id||"",a.title]);
-  if(typeof module!=="undefined"&&module.exports){module.exports={target,hint,key};return}
+  // Expand unambiguous English legislative shorthand before translation.
+  // Never rewrite the displayed original, quotes or a standalone "bill".
+  function translationInput(text,source,target){
+    if(source!=="en"||target==="en"||/["“”«»]/.test(text))return text;
+    return text
+      .replace(/\b(sign(?:ed|s|ing)?)\s+(?:(?:the|a)\s+)?((?:[\w-]+\s+){0,6})bill into law\b/gi,
+        (_,verb,subject)=>verb+" the new law"+(subject.trim()?" on "+subject.trim():""))
+      .replace(/\b(farm|export controls?|climate|defense|defence|immigration|health care|tax reform|spending|voting rights|border security) bill\b/gi,
+        (_,subject)=>"legislation on "+subject.toLowerCase())
+      .replace(/\b(veto(?:ed|es|ing)?|filibuster(?:ed|s|ing)?) (?:the |a )?bill\b/gi,
+        (_,verb)=>verb+" the proposed legislation");
+  }
+  if(typeof module!=="undefined"&&module.exports){module.exports={target,hint,key,translationInput};return}
   const android=location.hostname==="appassets.androidplatform.net";
   const bridge=android?root.PoliticsReader:null;
   const web=!android&&typeof root.Translator?.create==="function";
@@ -109,7 +121,7 @@
     const text=String(a.title).trim();
     if(!text||text.length>600)return {status:"unsupported"};
     let source=hint(a);
-    if(bridge)return local({op:"translate",text,hint:source,target},progress);
+    if(bridge)return local({op:"translate",text:translationInput(text,source,target),hint:source,target},progress);
     if(!web)return {status:"unsupported"};
     if(!detector&&root.LanguageDetector?.availability){
       try{if(await root.LanguageDetector.availability()==="available")detector=root.LanguageDetector.create().catch(()=>null)}catch{}
@@ -124,7 +136,7 @@
     if(source===target)return {status:"same",source};
     try{
       if(root.Translator.availability&&await root.Translator.availability({sourceLanguage:source,targetLanguage:target})==="unavailable")return {status:"unsupported",source};
-      const pair=await browserPair(source,target,progress),out=await pair.translate(text);
+      const pair=await browserPair(source,target,progress),out=await pair.translate(translationInput(text,source,target));
       if(!out?.trim())throw Error();
       return {status:"translated",source,text:out};
     }catch(e){return {status:e.name==="NotAllowedError"?"activate":e.name==="NotSupportedError"?"unsupported":"failed",source}}
@@ -236,7 +248,17 @@
     queueMicrotask(()=>{
       if(rec.epoch!==epoch||!el.isConnected)return;
       if(known)deliver(el,known);
-      else observer.observe(el);
+      else{
+        observer.observe(el);
+        // Some Android WebViews delay observer delivery on cold start.
+        requestAnimationFrame(()=>{
+          if(rec.last||rec.epoch!==epoch||!el.isConnected||document.hidden)return;
+          const box=el.getBoundingClientRect();
+          if(box.width&&box.height&&box.bottom>0&&box.top<innerHeight&&box.left<innerWidth&&box.right>0){
+            observer.unobserve(el);enqueue(el);
+          }
+        });
+      }
     });
     return el;
   }
