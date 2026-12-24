@@ -1,0 +1,24 @@
+name: Check official translation brand assets
+on:
+  push:
+    branches: ['builds/lab-57-attribution']
+permissions:
+  contents: read
+jobs:
+  attribution:
+    if: github.event.repository.private
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          curl -fLsS https://docs.cloud.google.com/static/translate/images/google-translate-attribution.zip > badge.zip
+          python - <<'PY'
+          import zipfile,base64,struct
+          z=zipfile.ZipFile("badge.zip")
+          for n in z.namelist():
+              if not n.endswith('.png') or '__MACOSX' in n:continue
+              data=z.read(n)
+              print(n,struct.unpack('>II',data[16:24]),len(data))
+              if len(data)<24000:
+                  raw=base64.b64encode(data).decode()
+                  for i in range(0,len(raw),2900):print("ATTR",n.replace(" ","_"),raw[i:i+2900])
+          PY
