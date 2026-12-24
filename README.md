@@ -2,11 +2,33 @@
 
 Mit PoliticsFeed kannst du politische Nachrichten bis zum ursprünglichen Herausgeber verfolgen, Wahlergebnisse vergleichen und nachsehen, welche Institution für ein Land zuständig ist. Die App läuft auf Android und im Browser.
 
-**[PoliticsFeed-0.1.55-lab.apk](https://github.com/chekento/politicsfeed/releases/download/v0.1.55-lab/PoliticsFeed-0.1.55-lab.apk)** · [Lab 0.1.55 mit Prüfsumme](https://github.com/chekento/politicsfeed/releases/tag/v0.1.55-lab) · [Quellstand](https://github.com/chekento/politicsfeed/tree/v0.1.55-lab) · [Anleitung](https://github.com/chekento/politicsfeed/blob/v0.1.55-lab/docs/NEWSROOM-RELEASE-DESK.md)
+**[PoliticsFeed-0.1.56-lab.apk](https://github.com/chekento/politicsfeed/releases/download/v0.1.56-lab/PoliticsFeed-0.1.56-lab.apk)** · [Lab 0.1.56 mit Prüfsumme](https://github.com/chekento/politicsfeed/releases/tag/v0.1.56-lab) · [Quellstand](https://github.com/chekento/politicsfeed/tree/v0.1.56-lab) · [Anleitung](https://github.com/chekento/politicsfeed/blob/v0.1.56-lab/docs/NEWSROOM-RELEASE-DESK.md)
 
-**Privater Android-Test vom 23. Dezember 2026.** Melde dich mit einem GitHub-Konto an, das auf dieses Repository zugreifen kann. Öffne die heruntergeladene APK unter Android, um eine vorhandene Lab-Installation mit gleicher Signatur direkt zu aktualisieren. Im Menü oben rechts findest du die Versionsnummer und die manuelle Updateprüfung.
+**Privater Android-Test vom 24. Dezember 2026.** Melde dich mit einem GitHub-Konto an, das auf dieses Repository zugreifen kann. Öffne die heruntergeladene APK unter Android, um eine vorhandene Lab-Installation mit gleicher Signatur direkt zu aktualisieren. Im Menü oben rechts findest du die Versionsnummer und die manuelle Updateprüfung.
 
-## Nachrichten auf Knopfdruck
+## Quellen für Deutschland
+
+Öffne **Quellen für Deutschland** direkt unter der Länderleiste. Über **Feeds** findest du alle 16 Bundesländer und bundesweite Quellen. Tippe auf **Abrufen** an einer Karte oder lade mit der oberen Schaltfläche die aktiven Kanäle dieser Seite. Über den Stern legst du fest, welche Quellen der Schnellabruf bevorzugt. Auch die Ortssuche führt zu den Quellen des jeweiligen Bundeslands.
+
+| Zugang | Umfang | Verwendung |
+| --- | ---: | --- |
+| RSS und Atom | 289 | 156 zusätzliche Kanäle für den direkten Privatabruf auf Android |
+| Abstimmungen | 1 API | [abgeordnetenwatch.de](https://www.abgeordnetenwatch.de/api) unter CC0 |
+| Portale | 587 | Medien, Behörden, Forschung, Parteien, Daten und Ratsinformationen |
+| Foren und Beteiligung | 21 | Externe Debatten, Petitionen und Bürgerbeteiligung |
+| Usenet | 14 | Verweise auf historische Diskussionsgruppen |
+
+Die App liefert deutsche Presseüberschriften erst nach dem bestätigten Abruf auf deinem Gerät. Die Bedingungen des Anbieters gelten. Beim Abruf wird deine IP-Adresse sichtbar. Beiträge aus Foren und Usenet bleiben beim jeweiligen Dienst. Nicht jeder Verweis ist ein aktiver Nachrichtendienst.
+
+<p>
+  <a href="docs/repository/lab56-home.jpg"><img src="docs/repository/lab56-home.jpg" alt="Startseite mit Aktualisieren und Quellenwahl" width="226"></a>
+  <a href="docs/repository/lab56-sources.jpg"><img src="docs/repository/lab56-sources.jpg" alt="Quellen nach Region und Bereich filtern" width="226"></a>
+  <a href="docs/repository/lab56-forum.jpg"><img src="docs/repository/lab56-forum.jpg" alt="Diskussionen und Bürgerbeteiligung" width="226"></a>
+</p>
+
+Diese Ansichten stammen aus dem mobilen Chromium-Test. Die Ausgabe vom 24. Dezember 2026 enthält insgesamt 1.500 Titel aus 223 Quellen. Bei der Erstellung waren 227 von 235 zentral abgefragten Kanälen erreichbar. Die deutschen RSS- und Atom-Feeds werden gesondert auf dem Gerät abgerufen.
+
+## Nachrichten aktualisieren
 
 Tippe auf **Aktualisieren**. Auf Android fragt der Schnellabruf bis zu zwölf passende Quellen ab. Tippe auf den Pfeil neben der Schaltfläche oder ziehe die Überschrift am Seitenanfang nach unten, um die Auswahl zu sehen. Dort kannst du auch **Gesamten Katalog abrufen** wählen. Das kostet mehr Daten und Zeit. Der Browser prüft die aktuelle Ausgabe des Webservers.
 
@@ -14,15 +36,7 @@ Tippe auf **Aktualisieren**. Auf Android fragt der Schnellabruf bis zu zwölf pa
 
 Auf der Startseite zeigt dir die Karte über der Schlagzeile, aus welchem Land die Quelle stammt. Tippe auf den Ländernamen, um die zugehörigen Meldungen auf der Karte zu öffnen.
 
-<p>
-  <a href="docs/repository/lab55-home.jpg"><img src="docs/repository/lab55-home.jpg" alt="Startseite mit Aktualisieren und Quellenland" width="226"></a>
-  <a href="docs/repository/lab55-refresh.jpg"><img src="docs/repository/lab55-refresh.jpg" alt="Schnellabruf und Gesamtkatalog" width="226"></a>
-  <a href="docs/repository/lab55-desk.jpg"><img src="docs/repository/lab55-desk.jpg" alt="Newsroom mit Nachrichten und Quellen" width="226"></a>
-</p>
-
-Diese Ansichten stammen aus dem mobilen Chromium-Test. Die Ausgabe vom 23. Dezember 2026 enthält 1.500 Titel aus 349 Feeds, davon 1.119 Titel aus allen 27 Mitgliedstaaten der EU. Von 367 Abrufen waren 358 erfolgreich. Beim Schnellabruf behalten die übrigen Quellen ihren vorherigen Stand.
-
-Das [Update von 0.1.54 im Android-15-Emulator](https://github.com/chekento/politicsfeed/actions/runs/51218997117), die [Browserprüfung](https://github.com/chekento/politicsfeed/actions/runs/51218935316) und die [Paketprüfung](https://github.com/chekento/politicsfeed/actions/runs/51218997128) sind auf GitHub dokumentiert. Die [Alpha 0.1.25](https://github.com/chekento/politicsfeed/releases/tag/v0.1.25-alpha) bleibt ein eigener Installationskanal. [Früherer Entwicklungszweig](https://github.com/chekento/politicsfeed/tree/development/election-archives-source-20261123)
+Die [Paketprüfung](https://github.com/chekento/politicsfeed/actions/runs/51643114334) und der [Browsertest](https://github.com/chekento/politicsfeed/actions/runs/51643065096) sind auf GitHub dokumentiert. Das [Update von 0.1.55 auf 0.1.56](https://github.com/chekento/politicsfeed/actions/runs/51643114214) wurde im Android-15-Emulator getestet. Die [Alpha 0.1.25](https://github.com/chekento/politicsfeed/releases/tag/v0.1.25-alpha) bleibt ein eigener Installationskanal. [Früherer Entwicklungszweig](https://github.com/chekento/politicsfeed/tree/development/election-archives-source-20261123)
 
 ## Weitere Ansichten vom 25. November 2026
 
