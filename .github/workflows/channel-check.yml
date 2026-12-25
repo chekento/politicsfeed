@@ -1,0 +1,16 @@
+name: Verify public channel names and Atom metadata
+on:
+  push:
+    branches: ['builds/youtube-check-58']
+permissions:
+  contents: read
+jobs:
+  check:
+    if: github.event.repository.private
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 yt58.py
