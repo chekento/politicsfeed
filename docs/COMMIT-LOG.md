@@ -3,9 +3,56 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **837**
+Anzahl dokumentierter Commits: **841**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-12-25T13:01:52+01:00 · `5021777057fe`
+
+**Commit:** Link Lab 0.1.58 APK, channels, headline translation and Android checks
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/5021777057fe66cdd03596c1539ed2b134f97453)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `README.md` |
+| A | `docs/repository/lab58-mediaHub.jpg` |
+| A | `docs/repository/lab58-phone.jpg` |
+| A | `docs/repository/lab58-videos.jpg` |
+
+## 2026-12-25T08:54:33Z · `68e67c52cbcd`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/68e67c52cbcd14ebf7b0a5250680a52e2326723b)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news-history.json` |
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-12-25T01:44:22Z · `9d3075c28742`
+
+**Commit:** data: refresh attributed RSS headlines
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/9d3075c28742706233816494052baa762e9ea15e)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `data/news-history.json` |
+| M | `data/news.json` |
+| M | `data/source-health-history.json` |
+
+## 2026-12-24T23:39:47Z · `5f1da30997c1`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/5f1da30997c12d33c04257128e942f824149f23d)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-12-25T00:39:27+01:00 · `f48651ddad88`
 
