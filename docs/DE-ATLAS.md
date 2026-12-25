@@ -1,6 +1,6 @@
-# Deutschlandatlas · PoliticsFeed Lab 0.1.57
+# Deutschlandatlas · PoliticsFeed Lab 0.1.58
 
-**Privates Testupdate vom 25. Dezember 2026.** Die Datei gehört zum Android-Testkanal PoliticsFeed Lab. Wer bereits Lab 0.1.56 installiert hat, kann das Paket als Update öffnen. Eine vorhandene Alpha hat eine eigene App-Kennung. Bitte behalten Sie Ihre bisherige Installation, falls Android eine abweichende Signatur meldet.
+**Privates Testupdate vom 25. Dezember 2026.** Die Datei gehört zum Android-Testkanal PoliticsFeed Lab. Wer bereits Lab 0.1.57 installiert hat, kann das Paket als Update öffnen. Eine vorhandene Alpha hat eine eigene App-Kennung. Bitte behalten Sie Ihre bisherige Installation, falls Android eine abweichende Signatur meldet.
 
 ## Deutschland erkunden
 
@@ -17,7 +17,7 @@
 | Gebiete | 31.01.2026. 16 Länder, 401 Kreise und kreisfreie Städte, 10.747 Gemeinden. Einträge aus dem [Gebietsregister](../config/regions.json). |
 | Demografie | Bevölkerung vom 31.12.2025. Summe 83.467.117. Flächen in Hektar, Anzeige in km². Gemeindefreie Gebiete fließen in übergeordnete Summen ein. PLZ des Verwaltungssitzes, keine vollständigen Postzustellgebiete. |
 | Letzte Landeswahlen | [Amtliche Länderübersicht](https://www.bundeswahlleiterin.de/service/landtagswahlen.html), 16 Ergebnisse von 2022 bis 2026, geprüft am 17.12.2026. Die Datensätze enthalten je Land den Wahltermin und einen Beleg. Für Rheinland-Pfalz ergeben 100 × Wählende / Wahlberechtigte gerundet 68,4 %. Die zusätzliche Quelle der Landeswahlleitung ist [im Datensatz](../data/elections/de-states.json) verlinkt. Spätere Fraktionswechsel bleiben außen vor. |
-| Deutsche Nachrichten | 289 RSS- und Atom-Kanäle für den direkten Privatabruf und eine CC0-Schnittstelle für parlamentarische Abstimmungen. In den Ortstreffern öffnet die Schaltfläche für das Bundesland die passenden Feeds. |
+| Deutsche Nachrichten | 331 RSS- und Atom-Kanäle für den direkten Privatabruf und eine CC0-Schnittstelle für parlamentarische Abstimmungen. In den Ortstreffern öffnet die Schaltfläche für das Bundesland die passenden Feeds. |
 | Deutschlandverzeichnis | Das Atlasverzeichnis enthält 233 externe Verweise, davon 117 historische [OParl-Endpunkte](https://github.com/OParl/resources/blob/main/endpoints.yml). Der Quellenbrowser ergänzt Medien, Forschung, Foren und Usenet-Archive. Ein Verweis ist kein aktiver Feed. |
 
 Das amtliche [Statistikportal](https://www.statistikportal.de/de/gemeindeverzeichnis) stellt Gemeindeprofile unter dem achtstelligen AGS bereit. Die App erzeugt diese Links aus den Gebietsschlüsseln. Einzelne Links wurden stichprobenartig geprüft. Diese Verknüpfungen sind in der Quellenzahl nicht enthalten. Die demografischen Daten beruhen auf GV-ISys der Statistischen Ämter des Bundes und der Länder, [CSV-Aufbereitung von Axel Pröger](https://github.com/aproeger/german-municipalities/blob/aa8c081ab5ce8e408d7e81d6357524d1fae7ee0e/german_municipalities.csv).

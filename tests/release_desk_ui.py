@@ -405,7 +405,7 @@ with ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Quiet,directory=str(r
             screenshot("home")
             page.locator(".ds-open").click()
             expect(page.locator(".ds-row")).to_have_count(12)
-            expect(page.locator(".ds-count")).to_contain_text("290")
+            expect(page.locator(".ds-count")).to_contain_text("332")
             batch=page.locator(".ds-batch").get_attribute("href")
             assert batch.startswith("feeds-refresh?lang=de&ids=") and batch.count("%2C")==11,batch
             for selector in (".ds-star",".ds-page",".ds-batch",".ds-single",".ds-tab"):
@@ -416,7 +416,7 @@ with ThreadingHTTPServer(("127.0.0.1",0),functools.partial(Quiet,directory=str(r
             expect(page.locator(".ds-count")).to_contain_text("13–24")
             page.locator(".ds-bar .ds-page").first.click()
             page.locator(".ds-controls select").first.select_option("NW")
-            expect(page.locator(".ds-count")).to_contain_text("14")
+            expect(page.locator(".ds-count")).to_contain_text("16")
             page.locator(".ds-find").fill("Koeln")
             expect(page.locator(".ds-row")).to_have_count(1)
             expect(page.locator(".ds-single")).to_have_attribute("href",page.locator(".ds-batch").get_attribute("href"))

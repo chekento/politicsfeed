@@ -108,7 +108,7 @@
       b.append(window.PoliticsDesign.icon(id==="germany"?"world":id),E("span","",label));
       b.dataset.destination=id;b.setAttribute("aria-current",id===state.view?"page":"false");grid.append(b);
     }
-    body.append(grid,HeadlineReader.openButton(),Press.tools(),updates(),Press.themeTools());d.showModal();
+    body.append(grid,HeadlineReader.openButton(),PoliticsVideo.button(),Press.tools(),updates(),Press.themeTools());d.showModal();
   }
   function newsFor(code,query=""){
     for(const entry of activeNewsFilters())if(entry.id!=="disabled")entry.clear();
@@ -171,7 +171,7 @@
     const topic=Press.subjects(a)[0];
     const compare=B(Press.t("compare")+(topic?" · "+Press.t(topic):""),()=>Press.compareDialog(topic||"all","",(releaseDesk.focus.includes(a.country)||EuroAtlas.isMember(a.country))?a.country:null),"pf-tool ed-from-article");
     compare.prepend(window.PoliticsDesign.icon("elections"));
-    body.append(E("small","",a.source_name),HeadlineReader.strong(a),...actions,compare);
+    body.append(E("small","",a.source_name),HeadlineReader.strong(a),PoliticsVideo.button(a),...actions,compare);
     if(!a.imported)body.insertBefore(Brief.follow(a),compare);
     if(ISO.includes(a.country))body.append(EuroAtlas.articleMap(a.country));
     body.addEventListener("click",e=>{if(e.target.closest(".pf-tool"))d.close()},true);

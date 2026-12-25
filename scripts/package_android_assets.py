@@ -7,9 +7,10 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-FILES = ("index.html", "headlines.css", "de-sources.css", "refresh.css", "brief.css", "europe.css", "press.css", "ux.css", "atlas.css", "styles.css", "design.css", "live-news.css", "extensions.css", "manifest.webmanifest", "CHANGELOG.md")
+FILES = ("index.html", "video.css", "headlines.css", "de-sources.css", "refresh.css", "brief.css", "europe.css", "press.css", "ux.css", "atlas.css", "styles.css", "design.css", "live-news.css", "extensions.css", "manifest.webmanifest", "CHANGELOG.md")
 DIRS = ("assets", "config", "data", "docs", "locales")
 REQUIRED = (
+    "video.js", "video.css",
     "headlines.js", "headlines.css", "assets/translate-color.png", "assets/translate-white.png",
     "de-sources.js", "de-sources.css", "data/de-media.json",
     "refresh.js", "refresh.css", "brief.js", "brief.css",

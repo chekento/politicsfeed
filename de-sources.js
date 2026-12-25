@@ -4,8 +4,8 @@
 window.DeSources=(()=>{
   const android=location.hostname==="appassets.androidplatform.net";
   const t=(de,en,fr,es)=>[de,en,fr,es][({de:0,en:1,fr:2,es:3})[uiLocale()]??1];
-  const title=()=>t("Quellen für Deutschland","German sources","Sources allemandes","Fuentes alemanas");
-  const feeds=()=>(localNewsEdition?.catalog?.sources||catalog.sources).filter(r=>r.country==="DE"&&r.enabled);
+  const title=()=>t("Quellen","Sources","Sources","Fuentes");
+  const feeds=()=>(localNewsEdition?.catalog?.sources||catalog.sources).filter(r=>r.enabled);
   const norm=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/([aou])e/g,"$1").replace(/ß/g,"ss");
   const domain=url=>new URL(url).hostname.replace(/^www\./,"");
   const kinds=()=>({
@@ -38,6 +38,15 @@ window.DeSources=(()=>{
     const batches=12;
     const sections={feeds:"Feeds",links:t("Portale","Sites","Sites","Portales"),forum:t("Foren","Forums","Forums","Foros"),usenet:"Usenet"};
     const items=feeds().map(r=>({...r,mode:"feeds"}));
+    const market=E("select","ds-market field"),markets=new Set(items.map(r=>r.country));
+    market.setAttribute("aria-label",t("Quellenland","Source country","Pays de la source","País de la fuente"));
+    const marketName=c=>c==="ALL"?t("Alle Länder","All countries","Tous les pays","Todos los países"):c==="GLOBAL"?t("International","International","International","Internacional"):countryName(c);
+    for(const c of ["ALL","DE","US","GB","CA","AU",...[...markets].filter(x=>!["DE","US","GB","CA","AU"].includes(x)).sort((a,b)=>marketName(a).localeCompare(marketName(b),uiLocale()))]){
+      const n=c==="ALL"?items.length:items.filter(i=>i.country===c).length;
+      if(n)market.append(new Option(marketName(c)+" · "+n,c));
+    }
+    market.value=typeof preferred==="string"||!markets.has(state.country)?"DE":state.country;
+    market.onchange=()=>{region.value="";search.value="";options();reset()};
     const status=new Map(news.sources.map(r=>[r.id,r.state]));
     const all=t("Alle Regionen","All regions","Toutes les régions","Todas las regiones");
     region.append(new Option(all,""));region.setAttribute("aria-label",all);
@@ -56,7 +65,8 @@ window.DeSources=(()=>{
       if(tab==="feeds")type.append(new Option("★ "+t("Meine Quellen","Following","Mes sources","Mis fuentes"),"stars"));
       for(const k of Object.keys(labels))if(items.some(x=>x.mode===tab&&group(x)===k))type.append(new Option(labels[k],k));
       type.hidden=["forum","usenet"].includes(tab);
-      region.hidden=tab==="usenet";
+      region.hidden=tab==="usenet"||(tab==="feeds"&&market.value!=="DE");
+      market.hidden=tab!=="feeds";
     }
     const buttons=Object.entries(sections).map(([id,label])=>{
       const b=B(label,()=>{
@@ -66,7 +76,9 @@ window.DeSources=(()=>{
       b.dataset.tab=id;tabs.append(b);return b;
     });
     controls.append(search,region,type);region.onchange=type.onchange=search.oninput=reset;
-    body.append(tabs,controls,top,hint,list,nav);
+    const scope=E("div","ds-scope");
+    scope.append(market,E("small","ds-scope-note",t("Portale, Foren und Usenet für Deutschland","German portals, forums and Usenet","Portails, forums et Usenet allemands","Portales, foros y Usenet de Alemania")));
+    body.append(tabs,scope,controls,top,hint,list,nav);
     d.showModal();
     function command(rows,label,cls){
       const a=PoliticsRefresh.command(cls,false,d,rows);
@@ -78,9 +90,9 @@ window.DeSources=(()=>{
     function paint(){
       buttons.forEach(b=>b.setAttribute("aria-pressed",String(tab===b.dataset.tab)));
       const terms=norm(search.value.trim()).split(/\s+/);
-      const matches=items.filter(r=>r.mode===tab&&(!region.value||region.hidden||r.region===region.value)
+      const matches=items.filter(r=>r.mode===tab&&(tab!=="feeds"||market.value==="ALL"||r.country===market.value)&&(!region.value||region.hidden||r.region===region.value)
         &&(!type.value||(type.value==="stars"?state.mySources.includes(r.id):type.value===group(r)))
-        &&terms.every(w=>norm([r.name,r.url,r.region,labels[group(r)],areas.get(r.region),r.kind,r.ags].join(" ")).includes(w)));
+        &&terms.every(w=>norm([r.name,r.url,r.region,r.country?marketName(r.country):"",labels[group(r)],areas.get(r.region),r.kind,r.ags].join(" ")).includes(w)));
       page=Math.min(page,Math.max(0,Math.ceil(matches.length/batches)-1));
       const from=page*batches,rows=matches.slice(from,from+batches);
       const num=matches.length;
@@ -107,7 +119,7 @@ window.DeSources=(()=>{
       for(const r of rows){
         const row=E("article","ds-row"),meta=E("div","ds-meta"),details=E("div","ds-info");
         const isFeed=r.mode==="feeds",kind=group(r),off=state.disabledSources.has(r.id);
-        const area=areas.get(r.region);
+        const area=r.country&&r.country!=="DE"?marketName(r.country):areas.get(r.region);
         const origin=r.evidence||r.publisher_feed_index||r.directory_de||r.url;
         const name=A(r.name+" ↗",origin,"ds-name");
         const label=r.kind==="OParl"?"OParl":labels[kind];
@@ -168,11 +180,11 @@ window.DeSources=(()=>{
     const anchor=view.querySelector(".ed-countries:not(.atlas-focus)")||view.querySelector(".hero");
     if(!anchor)return;
     const entry=B("",()=>show(),"ds-open");entry.setAttribute("aria-haspopup","dialog");
-    entry.append(E("span","ds-flag"),E("strong","",title()),E("span","ds-total",feeds().filter(x=>!x.format).length+" Feeds + API"),E("span","ds-chevron","›"));
+    entry.append(E("span","ds-stack","≡"),E("strong","",title()),E("span","ds-total",String(feeds().length)));
     anchor.after(entry);
   }
   function category(r){
-    if(!r||r.country!=="DE")return "";
+    if(!r)return "";
     const k=group(r);
     return ["vote","party","research","civil","check"].includes(k)?kinds()[k]:"";
   }

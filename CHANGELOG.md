@@ -1,3 +1,9 @@
+# Lab 0.1.58 · 25.12.2026
+
+- **YouTube** steht auf der Startseite, im Newsroom und im Menü einer Meldung bereit. 50 ausgewählte Kanäle, Videotitel auf Abruf in Android und eigene Suchvorlagen.
+- **Quellen** öffnet die Länderauswahl mit 611 aktiven Einträgen. 87 neue Feeds werden ausschließlich auf dem Gerät abgerufen.
+- **Übersetzen** bietet auf Wunsch das Original direkt unter der Übersetzung. Alternativ können Sie den Feed nach der üblichen Sprache der Quellen filtern.
+
 # Lab 0.1.57 · 25.12.2026
 
 - **Übersetzen** übernimmt die Geräte- oder App-Sprache. Einmal aktiviert, übersetzt Android sichtbare Schlagzeilen lokal mit Google ML Kit. Sprachpakete werden im WLAN geladen. Die automatische Sprachwahl lässt sich speichern.

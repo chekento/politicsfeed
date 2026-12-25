@@ -2,15 +2,17 @@
 
 PoliticsFeed verbindet Nachrichten und Originalquellen mit Karten, Wahlstatistiken und Parlamentsdaten. Die App läuft auf Android und im Browser.
 
-**[PoliticsFeed-0.1.57-lab.apk](https://github.com/chekento/politicsfeed/releases/download/v0.1.57-lab/PoliticsFeed-0.1.57-lab.apk)** · [Privater Lab-Test mit Prüfsumme](https://github.com/chekento/politicsfeed/releases/tag/v0.1.57-lab) · [Änderungen](CHANGELOG.md)
+**[PoliticsFeed-0.1.58-lab.apk](https://github.com/chekento/politicsfeed/releases/download/v0.1.58-lab/PoliticsFeed-0.1.58-lab.apk)** · [Privater Lab-Test mit Prüfsumme](https://github.com/chekento/politicsfeed/releases/tag/v0.1.58-lab) · [Änderungen](CHANGELOG.md)
 
 Melden Sie sich mit dem GitHub-Konto an, das Zugriff auf dieses Repository hat. Öffnen Sie die APK unter Android, um eine vorhandene Lab-Installation mit übereinstimmender Signatur zu aktualisieren. Die [Alpha 0.1.25](https://github.com/chekento/politicsfeed/releases/tag/v0.1.25-alpha) ist eine eigene App.
 
-**Neu in Lab 0.1.57** · Tippen Sie im WLAN auf **Übersetzen**, prüfen Sie die Zielsprache und wählen Sie **Mit Google übersetzen**. Die App übersetzt sichtbare Schlagzeilen direkt auf dem Gerät. Über **Original** vergleichen Sie den Wortlaut. [Anleitung und Datenschutz](docs/NEWSROOM-RELEASE-DESK.md)
+**Neu in Lab 0.1.58** · Unter **YouTube** stehen 50 Kanäle zur Auswahl. Im Menü einer Meldung recherchieren Sie mit dem übersetzten Titel oder dem Original. Die aktualisierte Quellenwahl enthält 87 zusätzliche Feeds für den Privatabruf.
 
-**Quellenauswahl** · Öffnen Sie **Quellen für Deutschland**. Im Tab **Feeds** wählen Sie eine Region und einen Bereich. Auf Android können Sie einen einzelnen Kanal oder bis zu zwölf aktive Quellen der angezeigten Seite abrufen. Mit dem Stern setzen Sie Prioritäten für **Aktualisieren**.
+**Sprachen** · Tippen Sie im WLAN auf **Übersetzen**, prüfen Sie die Zielsprache und wählen Sie **Mit Google übersetzen**. Die App übersetzt sichtbare Schlagzeilen direkt auf dem Gerät. Über **Original** vergleichen Sie den Wortlaut. [Anleitung und Datenschutz](docs/NEWSROOM-RELEASE-DESK.md)
 
-Die Lab-App enthält 289 deutsche RSS- und Atom-Kanäle für den privaten, nichtkommerziellen Direktabruf gemäß den Bedingungen der Anbieter. Die mitgelieferten deutschen Meldungen sind Abstimmungsdaten von [abgeordnetenwatch.de](https://www.abgeordnetenwatch.de/api) unter CC0. Über **Portale**, **Foren** und **Usenet** erreichen Sie externe Angebote. Die App übernimmt keine Diskussionsbeiträge.
+**Quellenauswahl** · Öffnen Sie **Quellen**. Im Tab **Feeds** wählen Sie eine Region und einen Bereich. Auf Android können Sie einen einzelnen Kanal oder bis zu zwölf aktive Quellen der angezeigten Seite abrufen. Mit dem Stern setzen Sie Prioritäten für **Aktualisieren**.
+
+Die Lab-App enthält 331 deutsche RSS- und Atom-Kanäle für den privaten, nichtkommerziellen Direktabruf gemäß den Bedingungen der Anbieter. Die mitgelieferten deutschen Meldungen sind Abstimmungsdaten von [abgeordnetenwatch.de](https://www.abgeordnetenwatch.de/api) unter CC0. Über **Portale**, **Foren** und **Usenet** erreichen Sie externe Angebote. Die App übernimmt keine Diskussionsbeiträge.
 
 Öffnen Sie **Mein Feed → Anpassen**, um Themen und Quellenländer auszuwählen. Mit **⋯ → Quelle folgen** stellen Sie eine eigene Quellenauswahl zusammen. Auf der Startseite führt eine Themenkarte zu den Titeln der letzten 24 Stunden und zur Kartenansicht.
 
@@ -34,13 +36,13 @@ In der Weltkarte vergrößern Sie einen Bereich mit zwei Fingern. Tippen Sie ein
 
 Diese Aufnahmen zeigen das Dashboard und den Atlas aus Lab 0.1.49 im mobilen Chromium-Test mit 390 Pixeln Breite. Die Android-Funktionen wurden im Browser simuliert.
 
-Lab 0.1.57 ist ein privater Android-Teststand. Der Prüfnachweis gehört zur jeweiligen APK. Bitte verwenden Sie für ein Update denselben Lab-Kanal.
+Lab 0.1.58 ist ein privater Android-Teststand. Der Prüfnachweis gehört zur jeweiligen APK. Bitte verwenden Sie für ein Update denselben Lab-Kanal.
 
 ## Themen und Datenabdeckung
 
 | Bereich | Was du im Entwicklungsstand findest |
 | --- | --- |
-| Nachrichten | Weltweit 524 aktive Kanäle einschließlich 289 deutscher RSS- und Atom-Kanäle und einer deutschen Abstimmungs-API. Die Ausgabe vom 25.12.2026 enthält 1.500 Titel. Deutsche RSS-Feeds werden erst auf Android nach Bestätigung geladen. |
+| Nachrichten | Weltweit 611 aktive Kanäle einschließlich 331 deutscher RSS- und Atom-Kanäle und einer deutschen Abstimmungs-API. Die Ausgabe vom 25.12.2026 enthält 1.500 Titel. Deutsche RSS-Feeds werden erst auf Android nach Bestätigung geladen. |
 | Parlamente und Regierungen | Amtliche Institutionsquellen in 195 Projektländern, dazu 278 Kammern in 193 Ländern. Bei Mitgliederzahlen stehen Quelle und Datenstand. Die Bezeichnung der Behörde zeigt, ob ein Link etwa zum Kabinett, zum Präsidialamt oder zu einem Ministerium führt. |
 | Wahlen und Parteien | Zehn Europawahlen seit 1979, nationale Parlamentswahlberichte für 193 Länder und 1.672 quellenbelegte Einträge im Parteienkatalog aus 149 Ländern. Der Wahlkalender umfasst 25 belegte Termine in 13 Ländern. Historische Wahlbezeichnungen bleiben als solche erkennbar. |
 | Internationale Institutionen | 20 Profile in Nachrichten und Wahlzentrum, darunter EU-Parlament, UNO, NATO, G7, G20, G24 und G77. Wahlen, Sitzungen und Gipfel lassen sich getrennt auswählen. |

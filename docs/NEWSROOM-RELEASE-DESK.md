@@ -1,4 +1,4 @@
-# PoliticsFeed Lab 0.1.57
+# PoliticsFeed Lab 0.1.58
 
 ## Schlagzeilen übersetzen
 
@@ -10,6 +10,16 @@
 Android verwendet [Google Translate](https://cloud.google.com/translate) über [Google ML Kit](https://developers.google.com/ml-kit/language/translation/android). Die Texte werden auf dem Gerät verarbeitet. Für fehlende Sprachpakete benötigt die App WLAN und etwa 30 MB pro Sprache. Google kann technische Nutzungsdaten empfangen. [Hinweise zum Datenschutz](https://developers.google.com/ml-kit/terms). Übersetzte Titel bleiben nur im Arbeitsspeicher. Wenn ein Paket fehlt, können Sie den Originaltitel einblenden oder den Vorgang erneut versuchen.
 
 Im Web ist ein Browser mit integrierter Translator-API erforderlich. Je nach Browser kann pro Sprachpaar ein weiterer Klick nötig sein. Die App sendet Schlagzeilen an keinen externen Übersetzungsdienst.
+
+Mit **Original unter der Übersetzung anzeigen** vergleichen Sie beide Versionen direkt. **Feed nach Quellensprache filtern** beschränkt den Feed ohne Übersetzung auf Anbieter, die üblicherweise in der gewählten Sprache publizieren. Fremdsprachige Ausnahmen sind möglich. **Alle zeigen** hebt den Filter auf.
+
+## YouTube und Quellen
+
+Tippen Sie auf **YouTube** oder im Menü einer Meldung auf **Auf YouTube recherchieren**. Wählen Sie den übersetzten Titel oder das Original, bearbeiten Sie den Text und ergänzen Sie etwa „Shorts“ oder „Debatte“. Das sind Suchwörter. Welche Treffer erscheinen, bestimmt YouTube. Die Suche wird erst beim Öffnen übertragen. **Suche merken** nutzt die vorhandenen 24 Kurzbefehle und die bestehende Speicherwahl.
+
+Über **Kanäle** wählen Sie aus 50 geprüften Kanaladressen. Der Abruf von bis zu 15 Videotiteln erfordert auf Android einen eigenen Tastendruck. YouTube sieht Ihre IP-Adresse und den Kanal. Geladene Titel stehen für diese Sitzung zur Verfügung. Die Übersetzung funktioniert auch für Videotitel. Die Videos selbst und die Webansichten öffnen sich bei YouTube. Keine automatische Wiedergabe. [YouTube-Kanalfeeds](https://developers.google.com/youtube/data/guides/push_notifications)
+
+Unter **Quellen** wählen Sie das Quellenland und suchen nach Anbieter oder Thema. Die 611 aktiven Nachrichtenzugänge enthalten 87 neue Feeds für den bestätigten Privatabruf. Auf Deutschland entfallen 42, auf die USA 33, auf Großbritannien 7, auf Australien 3 und auf Kanada 2. Die 50 YouTube-Kanäle sind separat. Bei allen neuen Feeds wurden abrufbare Titel und Links geprüft. Die Bedingungen des Anbieters gelten.
 
 ## Nachrichten aktualisieren
 
@@ -69,14 +79,14 @@ Mit dem Lesezeichen oben rechts merken Sie einen Beitrag. Die Merkliste umfasst 
 
 ## Deutschland am 25. Dezember 2026
 
-**Quellen für Deutschland** öffnet die Auswahl für alle 16 Länder und bundesweite Angebote. Filtern Sie nach Bundesland, Bereich, Ort oder Name. Der obere Abrufknopf lädt die aktiven Quellen der sichtbaren Seite, höchstens zwölf. Eine einzelne Quelle lässt sich über den Knopf an ihrer Karte abrufen. Der Stern gibt ihr beim allgemeinen Schnellabruf Vorrang.
+**Quellen** öffnet die Auswahl für alle 16 Länder und bundesweite Angebote. Filtern Sie nach Bundesland, Bereich, Ort oder Name. Der obere Abrufknopf lädt die aktiven Quellen der sichtbaren Seite, höchstens zwölf. Eine einzelne Quelle lässt sich über den Knopf an ihrer Karte abrufen. Der Stern gibt ihr beim allgemeinen Schnellabruf Vorrang.
 
-- 289 RSS- und Atom-Kanäle sind für den privaten, nichtkommerziellen Abruf auf Android hinterlegt. Bei den 156 Ergänzungen enthielt der Stichprobentest jeweils mindestens einen Eintrag mit einem Link auf eine zugelassene Domain. Weder dauerhafte Erreichbarkeit noch ein politischer Bezug jedes Titels sind gewährleistet. Es gelten die jeweiligen Bedingungen, etwa die [RSS-Hinweise der Tagesschau](https://www.tagesschau.de/infoservices/rssfeeds).
+- 331 RSS- und Atom-Kanäle sind für den privaten, nichtkommerziellen Abruf auf Android hinterlegt. Bei den 42 neuen deutschen Feeds enthielt der Stichprobentest jeweils mindestens einen Eintrag mit einem Link auf eine zugelassene Domain. Weder dauerhafte Erreichbarkeit noch ein politischer Bezug jedes Titels sind gewährleistet. Es gelten die jeweiligen Bedingungen, etwa die [RSS-Hinweise der Tagesschau](https://www.tagesschau.de/infoservices/rssfeeds).
 - Das Verzeichnis ergänzt 406 Links. Davon gehören 21 zu Foren und Beteiligungsangeboten und 14 zu historischen Usenet-Gruppen. Inhalte, Nutzernamen und Kommentare werden nicht eingelesen. Unter **Portale** finden Sie auch Links zu Datenangeboten. Zugangs- und Lizenzbedingungen gelten je Datensatz.
 - Die mitgelieferten deutschen Nachrichten stammen ausschließlich aus der [Abstimmungs-API von abgeordnetenwatch.de](https://www.abgeordnetenwatch.de/api) unter [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Die App zeigt Abstimmungstag, Bezeichnung und Verweis. Andere Inhalte der Website sind nicht Teil dieser Freigabe.
 - Deutsche Presseüberschriften werden weder im zentralen Abruf verarbeitet noch mit der APK ausgeliefert. Im privaten Abruf speichert die App Titel, Verweis, Datum und Herkunft auf dem Gerät. Eine technische Erreichbarkeitsprüfung ist keine Nutzungserlaubnis. Für eine öffentliche Fassung ist die Einzelprüfung der Rechte offen.
 
-Bei der Erstellung der Ausgabe am 25. Dezember 2026 um 00.05 Uhr MEZ antworteten 227 von 235 zentral abgefragten Kanälen erfolgreich. 224 Quellen trugen zu den 1.500 gespeicherten Titeln bei. Die 289 deutschen Privatfeeds sind in dieser Quote nicht enthalten.
+Bei der Erstellung der Ausgabe am 25. Dezember 2026 um 12.39 Uhr MEZ antworteten 225 von 235 zentral abgefragten Kanälen erfolgreich. 224 Quellen trugen zu den 1.500 gespeicherten Titeln bei. Die 331 deutschen Privatfeeds sind in dieser Quote nicht enthalten.
 
 Bei mehr als 1.500 Titeln reserviert die Auswahl zunächst nationale Meldungen und anschließend einen aktuellen Titel je lieferndem Feed. Danach berücksichtigt sie je Quellenland die bis zu zwölf neuesten Titel aus den sieben Tagen vor der jüngsten datierten Meldung, soweit vorhanden. Weitere Plätze werden nach Zeitstempel vergeben. Diese Regel garantiert keine Mindestzahl.
 

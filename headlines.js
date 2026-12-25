@@ -13,6 +13,7 @@
   }
   const countries={DE:"de",AT:"de",GB:"en",IE:"en",US:"en",AU:"en",CA:"en",ZA:"en",IN:"en",MT:"en",IT:"it",ES:"es",PT:"pt",BR:"pt",FR:"fr",BE:"fr",FI:"fi",GR:"el",HU:"hu",RO:"ro",EE:"et",LT:"lt",LV:"lv",PL:"pl",BG:"bg",NL:"nl",HR:"hr",ID:"id",JP:"ja",DK:"da",CZ:"cs",SK:"sk",SI:"sl",NO:"no",SE:"sv",GLOBAL:"en"};
   function hint(a){
+    if(a.videoLanguage&&languages.includes(a.videoLanguage))return a.videoLanguage;
     const id=a.source_id||"";
     if(/^(ts-|eu-rat-de-|lu-gouv-de|de-aw-votes)/.test(id))return "de";
     if(/^(ca-ircc-fr|be-lalibre|be-vif|lu-government-news)$/.test(id))return "fr";
@@ -42,8 +43,8 @@
   let opts={mode:"ready",language:"auto",remember:false};
   try{
     const saved=JSON.parse(localStorage.getItem(storeKey));
-    if(saved?.remember===true&&["ready","auto","original"].includes(saved.mode)&&
-      ["auto",...languages].includes(saved.language))opts={mode:saved.mode,language:saved.language,remember:true};
+    if(saved?.remember===true&&["ready","auto","original","local"].includes(saved.mode)&&
+      ["auto",...languages].includes(saved.language))opts={mode:saved.mode,language:saved.language,remember:true,dual:saved.dual===true};
   }catch{}
   const to=()=>target(opts.language,state.preferredLocale,navigator.languages||[navigator.language],uiLocale());
   const t=(de,en,fr,es)=>[de,en,fr,es][({de:0,en:1,fr:2,es:3})[uiLocale()]??1];
@@ -171,6 +172,7 @@
     el.setAttribute("dir","auto");
     el.lang=done?target+"-x-mtfrom-"+(r.source||"und"):plain?(r.source||hint(a)||"und"):uiLocale();
     el.dataset.read=done?"translated":plain?"original":r.status;
+    rec.second?.remove();rec.second=null;
     if(plain)return;
     const tools=controls(el);
     if(done){
@@ -193,7 +195,11 @@
       rec.raw=true;el.lang=r.source||hint(a)||"und";el.textContent=prefix+a.title;
       toggle.textContent=name(target);el.dataset.read="original";toggle.setAttribute("aria-pressed","true");
     },"hr-text hr-toggle");
-    toggle.setAttribute("aria-pressed","false");tools.append(toggle);
+    toggle.setAttribute("aria-pressed","false");
+    if(done&&opts.dual){
+      const second=rec.second=E("span","hr-second",a.title);
+      second.dir="auto";second.lang=r.source||"und";tools.before(second);
+    }else tools.append(toggle);
   }
   function deliver(el,r){
     const rec=nodes.get(el);if(!rec)return;
@@ -204,7 +210,10 @@
     if(cache.has(rec.key)){deliver(el,cache.get(rec.key));return}
     let group=pending.get(rec.key);
     if(!group){group=new Set();pending.set(rec.key,group)}
-    group.add(el);deliver(el,{status:"loading"});pump();
+    group.add(el);
+    if(hint(rec.a)!==rec.target)deliver(el,{status:"loading"});
+    else{rec.last={status:"loading"};el.dataset.read="original"}
+    pump();
   }
   async function pump(){
     if(active||document.hidden||opts.mode!=="auto")return;
@@ -225,6 +234,7 @@
         if(res.status==="translated"||res.status==="same"){
           if(cache.size>=2000)cache.delete(cache.keys().next().value);
           cache.set(id,res);
+          if(res.status==="translated")document.dispatchEvent(new Event("pf-title-ready"));
         }else if(from&&["model","wifi","activate"].includes(res.status))failures.set(from,res);
         notify(res);pending.delete(id);
       }
@@ -237,7 +247,7 @@
     }
   },{rootMargin:"90px 0px"});
   function bind(el,a,prefix=""){
-    const target=to(),source=hint(a),id=key(a,target),pass=opts.mode==="original"||opts.mode==="ready";
+    const target=to(),source=hint(a),id=key(a,target),pass=opts.mode!=="auto";
     el.dir="auto";
     if(pass){el.textContent=prefix+a.title;return el}
     const known=cache.get(id);
@@ -287,7 +297,7 @@
   }
   function openButton(){
     const b=B("",()=>panel(),"hr-open");
-    const text=opts.mode==="auto"?name(to()):opts.mode==="original"?original():readyLabel();
+    const text=opts.mode==="auto"?name(to()):opts.mode==="local"?name(to()):opts.mode==="original"?original():readyLabel();
     b.append(glyph(),E("span","",text));
     b.setAttribute("aria-haspopup","dialog");b.setAttribute("aria-label",label()+" · "+text);
     b.classList.toggle("hr-enabled",opts.mode==="auto");return b;
@@ -299,7 +309,13 @@
       return;
     }
     const holder=E("div","hr-row");
-    entry.before(holder);holder.append(entry,openButton());
+    entry.before(holder);holder.append(entry,openButton(),PoliticsVideo.button());
+    if(opts.mode==="local"){
+      const note=E("div","hr-filter");
+      note.append(E("span","",t("Quellensprache","Source language","Langue des sources","Idioma de origen")+" · "+name(to())),
+        B(t("Alle zeigen","Show all","Tout afficher","Mostrar todo"),()=>{opts.mode="original";save();render()},"hr-all"));
+      holder.after(note);
+    }
   }
   function panel(){
     const {d,body}=PoliticsUX.dialog(label(),"hr-dialog");
@@ -320,9 +336,12 @@
       "Visible headlines are translated as you read. Compare the original at any time. Articles open at the publisher.",
       "Les titres visibles sont traduits pendant la lecture. Comparez les originaux à tout moment. Les articles s’ouvrent chez l’éditeur.",
       "Los titulares visibles se traducen al leer. Puede consultar el original. Los artículos se abren en el sitio del editor."));
+    const dual=E("input"),compare=E("label","hr-remember hr-dual");
+    dual.type="checkbox";dual.checked=Boolean(opts.dual);
+    compare.append(dual,E("span","",t("Original unter der Übersetzung anzeigen","Show original below translation","Afficher l’original sous la traduction","Mostrar original debajo de la traducción")));
     function change(mode){
       const lang=dest();stop();
-      opts={mode,language:select.value,remember:check.checked};save();
+      opts={mode,language:select.value,remember:check.checked,dual:dual.checked};save();
       if(web&&mode==="auto"){
         const a=rankedNews(visibleNews()).map(row=>row.article).find(x=>hint(x)&&hint(x)!==lang);
         activateWeb(a?hint(a):lang==="en"?"de":"en",lang);
@@ -346,9 +365,12 @@
       "Solo wifi · unos 30 MB por idioma. Al desplazarse pueden descargarse más paquetes. Funcionan sin conexión."):
       t("Der Browser kann für jedes Sprachpaar einen Download und eine Bestätigung verlangen.","Your browser may request a download and a click for each language pair.","Le navigateur peut demander un téléchargement et un clic pour chaque combinaison.","El navegador puede pedir una descarga y confirmación por combinación."));
     body.append(intro,select,ask);
-    if(bridge||web)body.append(note,remember,start);
+    if(bridge||web)body.append(note,remember,compare,start);
     else body.append(info(t("Hier ist keine lokale Übersetzung verfügbar. Nutzen Sie die aktuelle Android-App oder einen Browser mit integrierter Translator-API.","Local translation is unavailable. Use the Android app or a browser with the Translator API.","La traduction locale est indisponible. Utilisez l’application Android ou un navigateur compatible.","La traducción local no está disponible. Use Android o un navegador compatible.")));
-    body.append(off);
+    if(!bridge&&!web)body.append(remember);
+    const filter=B(t("Feed nach Quellensprache filtern","Filter feed by source language","Filtrer le fil par langue","Filtrar por idioma de origen"),()=>change("local"),"btn outline hr-local");
+    const help=E("small","hr-privacy",t("Ohne Übersetzung. Die übliche Sprache der Quelle entscheidet. Einzelne Titel können abweichen.","Without translation. Based on usual source language. Some titles may differ.","Sans traduction, selon la langue habituelle de la source. Des écarts sont possibles.","Sin traducción, según el idioma habitual de la fuente. Algunos títulos pueden variar."));
+    body.append(off,filter,help);
     if(android){
       body.append(E("small","hr-privacy",infoText));
       details.append(A("Google Translate ↗","https://cloud.google.com/translate"),A(t("Datenschutz","Privacy","Confidentialité","Privacidad")+" ↗","https://developers.google.com/ml-kit/terms"));
@@ -379,6 +401,8 @@
     body.append(details);d.showModal();
   }
   root.HeadlineReader=Object.freeze({bind,openButton,mount,reset,sync,prefer,lookup,panel,language:to,
+    active:()=>opts.mode==="auto",same:a=>cache.get(key(a,to()))?.status==="same"||hint(a)===to(),
+    filter:rows=>{if(opts.mode!=="local")return rows;const lang=to();return rows.filter(a=>hint(a)===lang)},
     link:(a,cls="external",prefix="")=>bind(A("",a.url,cls),a,prefix),
     strong:a=>bind(E("strong"),a)});
 })(globalThis);
