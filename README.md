@@ -2,31 +2,43 @@
 
 Mit PoliticsFeed kannst du politische Nachrichten bis zum ursprünglichen Herausgeber verfolgen, Wahlergebnisse vergleichen und nachsehen, welche Institution für ein Land zuständig ist. Die App läuft auf Android und im Browser.
 
-**[PoliticsFeed-0.1.57-lab.apk](https://github.com/chekento/politicsfeed/releases/download/v0.1.57-lab/PoliticsFeed-0.1.57-lab.apk)** · [Lab 0.1.57 mit Prüfsumme](https://github.com/chekento/politicsfeed/releases/tag/v0.1.57-lab) · [Quellstand](https://github.com/chekento/politicsfeed/tree/v0.1.57-lab) · [Anleitung](https://github.com/chekento/politicsfeed/blob/v0.1.57-lab/docs/NEWSROOM-RELEASE-DESK.md)
+**[PoliticsFeed-0.1.58-lab.apk](https://github.com/chekento/politicsfeed/releases/download/v0.1.58-lab/PoliticsFeed-0.1.58-lab.apk)** · [Lab 0.1.58 mit Prüfsumme](https://github.com/chekento/politicsfeed/releases/tag/v0.1.58-lab) · [Quellstand](https://github.com/chekento/politicsfeed/tree/v0.1.58-lab) · [Anleitung](https://github.com/chekento/politicsfeed/blob/v0.1.58-lab/docs/NEWSROOM-RELEASE-DESK.md)
 
 **Privater Android-Test vom 25. Dezember 2026.** Melde dich mit einem GitHub-Konto an, das auf dieses Repository zugreifen kann. Öffne die heruntergeladene APK unter Android, um eine vorhandene Lab-Installation mit gleicher Signatur direkt zu aktualisieren. Im Menü oben rechts findest du die Versionsnummer und die manuelle Updateprüfung.
 
+## YouTube und aktuelle Videotitel
+
+Tippe unter der Länderauswahl auf **YouTube**. Unter **Kanäle** findest du 50 Einträge aus Deutschland, den USA, Großbritannien, Kanada, Australien und weiteren europäischen Ländern. Mit **Videotitel laden** ruft Android auf deinen Wunsch bis zu 15 Titel beim Anbieter ab. Die App überträgt dabei die Kanalauswahl und YouTube sieht deine IP-Adresse. Videos öffnen sich bei YouTube.
+
+Über **••• → Auf YouTube recherchieren** übernimmst du eine Schlagzeile oder ihre Übersetzung. Ändere die Suchbegriffe, ergänze zum Beispiel „Shorts“ oder „Debatte“ und öffne YouTube. Die Stichworte sind Suchhilfen. **Suche merken** nutzt die vorhandenen 24 Kurzbefehle.
+
+<p>
+  <a href="docs/repository/lab58-phone.jpg"><img src="docs/repository/lab58-phone.jpg" alt="Startseite mit Quellen, Übersetzung und YouTube" width="226"></a>
+  <a href="docs/repository/lab58-mediaHub.jpg"><img src="docs/repository/lab58-mediaHub.jpg" alt="YouTube-Kanäle nach Ländern" width="226"></a>
+  <a href="docs/repository/lab58-videos.jpg"><img src="docs/repository/lab58-videos.jpg" alt="Aktuelle Videotitel der Tagesschau in der App" width="226"></a>
+</p>
+
 ## Schlagzeilen in deiner Sprache
 
-1. Tippe auf **Übersetzen** neben **Quellen für Deutschland**. Prüfe, ob **Deutsch** angezeigt wird. Die App übernimmt die Geräte- oder App-Sprache. Du kannst sie für Schlagzeilen auch separat wählen.
+1. Tippe auf **Übersetzen** neben **Quellen**. Prüfe, ob **Deutsch** angezeigt wird. Die App übernimmt die Geräte- oder App-Sprache. Du kannst sie für Schlagzeilen auch separat wählen.
 2. Aktiviere **Sprachwahl auf diesem Gerät speichern** und tippe im WLAN auf **Mit Google übersetzen**. Android lädt fehlende Sprachpakete beim Lesen. Rechne pro Sprache mit etwa 30 MB. Geladene Pakete funktionieren offline.
 3. Über **Original** vergleichst du den Wortlaut, über **Deutsch** kehrst du zur Übersetzung zurück. Die Suche findet bereits übersetzte Titel. Ganze Artikel öffnen sich beim Herausgeber.
 
-<p>
-  <a href="docs/repository/lab57-phone.jpg"><img src="docs/repository/lab57-phone.jpg" alt="Startseite mit der Schaltfläche Übersetzen" width="226"></a>
-  <a href="docs/repository/lab57-choice.jpg"><img src="docs/repository/lab57-choice.jpg" alt="Deutsch als Sprache für Schlagzeilen wählen" width="226"></a>
-  <a href="docs/repository/lab57-liveTranslation.jpg"><img src="docs/repository/lab57-liveTranslation.jpg" alt="Deutsche Übersetzung einer US-Meldung mit Schaltfläche für den Originaltext" width="226"></a>
-</p>
+**Original unter der Übersetzung anzeigen** zeigt beide Fassungen zum Vergleich. Mit **Feed nach Quellensprache filtern** wählst du alternativ die übliche Sprache der Nachrichtenquellen, auch ohne Sprachpakete. Einzelne Meldungen können abweichen.
 
 Google ML Kit übersetzt sichtbare Schlagzeilen auf dem Gerät. Google kann technische Nutzungsdaten erhalten. Prüfe bei Zitaten und Namen das Original. Unter **Sprachpakete und Datenschutz** kannst du Pakete löschen. Im Browser ist die integrierte Translator-API erforderlich. [Google Translate](https://cloud.google.com/translate) · [Google ML Kit und Datenschutz](https://developers.google.com/ml-kit/terms)
 
-## Quellen für Deutschland
+## Quellen aus aller Welt
 
-Öffne **Quellen für Deutschland** direkt unter der Länderleiste. Über **Feeds** findest du alle 16 Bundesländer und bundesweite Quellen. Tippe auf **Abrufen** an einer Karte oder lade mit der oberen Schaltfläche die aktiven Kanäle dieser Seite. Über den Stern legst du fest, welche Quellen der Schnellabruf bevorzugt. Auch die Ortssuche führt zu den Quellen des jeweiligen Bundeslands.
+Der Katalog enthält 611 aktive Nachrichtenzugänge. Von 87 neuen Feeds kommen 42 aus Deutschland, 33 aus den USA, 7 aus Großbritannien, 3 aus Australien und 2 aus Kanada. Die neuen Feeds werden privat nach Bestätigung auf dem Gerät abgerufen. Die 50 YouTube-Kanäle sind separat.
+
+### Deutschland
+
+Öffne **Quellen** direkt unter der Länderleiste. Über **Feeds** findest du alle 16 Bundesländer und bundesweite Quellen. Tippe auf **Abrufen** an einer Karte oder lade mit der oberen Schaltfläche die aktiven Kanäle dieser Seite. Über den Stern legst du fest, welche Quellen der Schnellabruf bevorzugt. Auch die Ortssuche führt zu den Quellen des jeweiligen Bundeslands.
 
 | Zugang | Umfang | Verwendung |
 | --- | ---: | --- |
-| RSS und Atom | 289 | 156 zusätzliche Kanäle für den direkten Privatabruf auf Android |
+| RSS und Atom | 331 | 42 zusätzliche deutsche Kanäle für den direkten Privatabruf auf Android |
 | Abstimmungen | 1 API | [abgeordnetenwatch.de](https://www.abgeordnetenwatch.de/api) unter CC0 |
 | Portale | 587 | Medien, Behörden, Forschung, Parteien, Daten und Ratsinformationen |
 | Foren und Beteiligung | 21 | Externe Debatten, Petitionen und Bürgerbeteiligung |
@@ -34,7 +46,7 @@ Google ML Kit übersetzt sichtbare Schlagzeilen auf dem Gerät. Google kann tech
 
 Die App liefert deutsche Presseüberschriften erst nach dem bestätigten Abruf auf deinem Gerät. Die Bedingungen des Anbieters gelten. Beim Abruf wird deine IP-Adresse sichtbar. Beiträge aus Foren und Usenet bleiben beim jeweiligen Dienst. Nicht jeder Verweis ist ein aktiver Nachrichtendienst.
 
-Die Ausgabe vom 25. Dezember 2026 enthält insgesamt 1.500 Titel aus 224 Quellen. Bei der Erstellung waren 227 von 235 zentral abgefragten Kanälen erreichbar. Die deutschen RSS- und Atom-Feeds werden gesondert auf dem Gerät abgerufen.
+Die Ausgabe vom 25. Dezember 2026 enthält insgesamt 1.500 Titel aus 224 Quellen. Bei der Erstellung waren 225 von 235 zentral abgefragten Kanälen erreichbar. Die deutschen RSS- und Atom-Feeds werden gesondert auf dem Gerät abgerufen.
 
 ## Nachrichten aktualisieren
 
@@ -44,7 +56,7 @@ Tippe auf **Aktualisieren**. Auf Android fragt der Schnellabruf bis zu zwölf pa
 
 Auf der Startseite zeigt dir die Karte über der Schlagzeile, aus welchem Land die Quelle stammt. Tippe auf den Ländernamen, um die zugehörigen Meldungen auf der Karte zu öffnen.
 
-Die [Paketprüfung](https://github.com/chekento/politicsfeed/actions/runs/51686967632) und der [Browsertest](https://github.com/chekento/politicsfeed/actions/runs/51686933487) sind auf GitHub dokumentiert. Das [Update von 0.1.56 auf 0.1.57](https://github.com/chekento/politicsfeed/actions/runs/51686967720) wurde im Android-15-Emulator getestet. Die [Alpha 0.1.25](https://github.com/chekento/politicsfeed/releases/tag/v0.1.25-alpha) bleibt ein eigener Installationskanal. [Früherer Entwicklungszweig](https://github.com/chekento/politicsfeed/tree/development/election-archives-source-20261123)
+Die [Paketprüfung](https://github.com/chekento/politicsfeed/actions/runs/51780410594) und der [Browsertest](https://github.com/chekento/politicsfeed/actions/runs/51780269251) sind auf GitHub dokumentiert. Beim [Android-Kanaltest](https://github.com/chekento/politicsfeed/actions/runs/51781214129) wurden 15 Titel der Tagesschau in der App angezeigt. Das [Update von 0.1.57 auf 0.1.58](https://github.com/chekento/politicsfeed/actions/runs/51780410631) wurde im Android-15-Emulator getestet. Die [Alpha 0.1.25](https://github.com/chekento/politicsfeed/releases/tag/v0.1.25-alpha) bleibt ein eigener Installationskanal. [Früherer Entwicklungszweig](https://github.com/chekento/politicsfeed/tree/development/election-archives-source-20261123)
 
 ## Weitere Ansichten vom 25. November 2026
 
@@ -60,7 +72,7 @@ Vom **Dashboard** gelangst du in den Newsroom oder zur Karte. Im **Wahlzentrum**
 
 | Bereich | Was du im Entwicklungsstand findest |
 | --- | --- |
-| Nachrichten | Suche nach Land, Quelle und Stichwort. Jeder Titel führt zum Herausgeber. Die Ausgabe vom 25. Dezember enthält 1.465 aktuelle und 35 ältere, gekennzeichnete Titel. |
+| Nachrichten | Suche nach Land, Quelle und Stichwort. Jeder Titel führt zum Herausgeber. Die Ausgabe vom 25. Dezember enthält 1.447 aktuelle und 53 ältere, gekennzeichnete Titel. |
 | Parlamente und Regierungen | Amtliche Institutionsquellen in 195 Projektländern, dazu 278 Kammern in 193 Ländern. Bei Mitgliederzahlen stehen Quelle und Datenstand. Die Bezeichnung der Behörde zeigt, ob ein Link etwa zum Kabinett, zum Präsidialamt oder zu einem Ministerium führt. |
 | Wahlen und Parteien | Zehn Europawahlen seit 1979, nationale Parlamentswahlberichte für 193 Länder und 1.672 quellenbelegte Einträge im Parteienkatalog aus 149 Ländern. Historische Wahlbezeichnungen bleiben als solche erkennbar. |
 | Internationale Institutionen | 20 Profile in Nachrichten und Wahlzentrum, darunter EU-Parlament, UNO, NATO, G7, G20, G24 und G77. Wahlen, Sitzungen und Gipfel lassen sich getrennt auswählen. |
