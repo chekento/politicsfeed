@@ -47,7 +47,7 @@ public final class NativeFeedRefresh {
             connection.setUseCaches(false);
             connection.setInstanceFollowRedirects(false);
             connection.setConnectTimeout(10000);connection.setReadTimeout(10000);
-            connection.setRequestProperty("User-Agent","PoliticsFeed/0.1.58-lab (+https://kosch.cloud)");
+            connection.setRequestProperty("User-Agent","PoliticsFeed/0.1.59-lab (+https://kosch.cloud)");
             connection.setRequestProperty("Accept","aw-polls".equals(source.optString("format"))?"application/json":"application/rss+xml, application/atom+xml, application/xml, text/xml");
             try {
                 int code=connection.getResponseCode();
