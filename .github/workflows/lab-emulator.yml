@@ -1,7 +1,7 @@
-name: Android 15 upgrade, translation and YouTube channel titles
+name: Android 15 device channel preview and search
 on:
   push:
-    branches: ['builds/verify-lab-58-fb37f805d2']
+    branches: ['builds/channels-58-fb37f805d2']
 permissions:
   contents: read
 jobs:
@@ -135,61 +135,25 @@ jobs:
           de='translate' not in xml and 'german sources' not in xml
           print("German locale",de,len(xml),flush=True)
           capture("phone")
-          # Activate a source market with headlines in the opposite language.
-          tap('',[],360 if de else 261,403)
-          xml=dump()
-          capture('foreign')
-          tap(xml,['übersetzen','translate','headline language','sprache der schlagzeilen'],357,517)
-          xml=dump()
-          capture("deviceLanguage")
-          tap(xml,['sprachwahl auf diesem gerät speichern','remember on this device'],55,775)
-          time.sleep(1)
-          capture("choice")
-          tap(xml,['mit google übersetzen','translate with google'],360,1055)
-          capture("liveStart")
-          for i,wait in enumerate([12,32,50]):
-              time.sleep(wait)
-              xml=dump().lower()
-              print("Translation indicators",i,[w for w in ['powered by google','original','wi-fi','wlan','failed','fehlgeschlagen','unavailable','sprache','download','paket'] if w in xml],flush=True)
-              capture('live'+str(i))
-              if 'powered by google' in xml or 'text="original"' in xml and 'erneut versuchen' not in xml:break
-              if i==0 and ('erneut versuchen' in xml or 'try again' in xml):tap(xml,['erneut versuchen','try again'],117,1000)
-          capture('liveTranslation')
-          if 'powered by google' in xml or 'text="original"' in xml and 'erneut versuchen' not in xml:
-              tap(xml,['original'],455,1024)
-              capture('deviceOriginal')
-              xml=dump()
-              tap(xml,['deutsch' if de else 'english'],455,1024)
-              capture('deviceRestored')
+          time.sleep(4)
           tap('',[],600,518)
           time.sleep(2)
           capture("mediaHub")
           xml=dump()
-          tap(xml,['videos ›'],581,737)
+          tap(xml,['tagesschau'],270,595)
           capture("channel")
           xml=dump()
-          if 'videotitel laden' in xml.lower() or 'load video titles' in xml.lower():
-              tap(xml,['videotitel laden','load video titles'],360,1310)
-              time.sleep(12)
-              capture("videos")
+          assert 'videotitel laden' in xml.lower() or 'load video titles' in xml.lower(), 'Video channel not selected'
+          tap(xml,['videotitel laden','load video titles'],360,1310)
+          for n in range(4):
+              time.sleep(6)
               vid=dump().lower()
-              print("Video indicators",[w for w in ['videos ·','nicht möglich','could not load','www.youtube.com/watch','videotitel laden','powered by google'] if w in vid],flush=True)
-          adb('shell','svc','wifi','disable')
-          adb('shell','svc','data','disable')
-          time.sleep(3)
-          adb('shell','am','force-stop','cloud.kosch.politicsfeed.lab')
-          time.sleep(2)
-          adb('shell','am','start','-W','-n','cloud.kosch.politicsfeed.lab/cloud.kosch.politicsfeed.MainActivity')
-          time.sleep(13)
-          tap('',[],360 if de else 261,403)
-          for n in range(5):
-              time.sleep(7)
-              xml=dump().lower()
-              print("Offline status",n,[w for w in ['powered by google','original','wi-fi','wlan','failed','fehlgeschlagen','übersetzung läuft','paket'] if w in xml],flush=True)
-              if 'powered by google' in xml:break
-          capture("coldOffline")
-          xml=dump().lower()
-          print("Offline translation indicators",[w for w in ['powered by google','original','wi-fi','wlan','failed','fehlgeschlagen','unavailable','sprache','download','paket'] if w in xml],flush=True)
+              print("Video indicators",n,[w for w in ['videos ·','nicht möglich','could not load','www.youtube.com/watch','videotitel laden','wird geladen'] if w in vid],flush=True)
+              if 'videos ·' in vid or 'nicht möglich' in vid:break
+          capture('videos')
+          assert 'videos ·' in vid,'Video preview not loaded'
+          tap(vid,['schließen','close'],650,177)
+          capture("returnVideo")
           PY
           adb shell pidof cloud.kosch.politicsfeed.lab
           adb logcat -d -s 'chromium:E' 'AndroidRuntime:E' 'TranslationModelDownloadManager:E' 'ModelDownloadManager:E' | tail -15
