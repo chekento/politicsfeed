@@ -15154,14 +15154,41 @@
       "observed_new_titles": 214,
       "official_titles": 76,
       "without_publication_date": 1
+    },
+    "2026-12-25": {
+      "article_ids": [
+        "daa57a4603e9ee676c1712aa",
+        "61e51d83080c9d7b0981db12",
+        "35dc7719aaf6cc5038d22b1a",
+        "d6c0274cb09471cc035a677b",
+        "27948abd70224b70596afef7"
+      ],
+      "collector_runs": 1,
+      "media_titles": 4,
+      "new_titles_by_country": {
+        "BR": 1,
+        "DE": 3,
+        "GLOBAL": 1
+      },
+      "new_titles_by_source": {
+        "br-agencia-politica": 1,
+        "bt-topics": 1,
+        "ts-europe": 1,
+        "ts-state-bw": 1,
+        "ts-state-rp": 1
+      },
+      "new_titles_by_topic": {},
+      "observed_new_titles": 5,
+      "official_titles": 1,
+      "without_publication_date": 0
     }
   },
   "dedup_window_days": 180,
   "first_observed_date": "2026-11-10",
-  "last_run_new_titles": 22,
-  "last_run_stale_skipped": 70,
+  "last_run_new_titles": 5,
+  "last_run_stale_skipped": 75,
   "notice": "Counts distinct new RSS URL hashes FIRST OBSERVED BY THIS COLLECTOR on each UTC date, not real-world event dates, election results, topic popularity, readers or total news output. Reappearing links after dedup window may be re-counted. Older days have aggregates but no individual URL hashes. Incomplete global RSS coverage.",
-  "observed_unique_title_count_in_retained_period": 13141,
+  "observed_unique_title_count_in_retained_period": 13146,
   "schema": 1,
-  "updated_at": "2026-12-24T21:28:15.226431Z"
+  "updated_at": "2026-12-25T01:44:19.296086Z"
 }
