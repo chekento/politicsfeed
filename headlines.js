@@ -16,6 +16,7 @@
     if(a.videoLanguage&&languages.includes(a.videoLanguage))return a.videoLanguage;
     const id=a.source_id||"";
     if(/^(ts-|eu-rat-de-|lu-gouv-de|de-aw-votes)/.test(id))return "de";
+    if(id==="be-rss-ed87f3ca57cbc2")return "nl";
     if(/^(ca-ircc-fr|be-lalibre|be-vif|lu-government-news)$/.test(id))return "fr";
     if(/^(parlatino-news|es-cabinet-news)$/.test(id))return "es";
     if(/^(be-politico|nl-dutch|sk-spectator|pl-notes|hu-today|hr-total|bg-novinite|cy-mail|fi-yle|lt-gov|ee-parl|ee-err|lu-rtl|fi-government-releases|be-federal-news|jp-digital-agency-en)$/.test(id))return "en";
@@ -57,7 +58,7 @@
   const waiting=()=>t("Übersetzung läuft …","Translating…","Traduction…","Traduciendo…");
   const retry=()=>t("Erneut versuchen","Try again","Réessayer","Reintentar");
   const cache=new Map(),pending=new Map(),requests=new Map(),nodes=new WeakMap(),failures=new Map();
-  let active=0,epoch=0,serial=0,language="",detector=null;
+  let active=0,epoch=0,serial=0,language="",detector=null,queryJob=null;
   const webPairs=new Map();
   function save(){
     try{
@@ -65,7 +66,7 @@
     }catch{opts.remember=false}
   }
   function stop(){
-    epoch++;active=0;pending.clear();failures.clear();cache.clear();observer.disconnect();
+    epoch++;active=0;if(queryJob){queryJob.resolve({status:"paused"});queryJob=null}pending.clear();failures.clear();cache.clear();observer.disconnect();
     for(const entry of requests.values()){clearTimeout(entry.timer);entry.resolve({status:"paused"})}
     requests.clear();
     if(bridge)try{bridge.postMessage(JSON.stringify({op:"reset",id:++serial}))}catch{}
@@ -216,10 +217,20 @@
     pump();
   }
   async function pump(){
-    if(active||document.hidden||opts.mode!=="auto")return;
+    if(active||document.hidden||(!queryJob&&opts.mode!=="auto"))return;
     const token=epoch;active=1;
     try{
-      while(token===epoch&&pending.size&&!document.hidden){
+      while(token===epoch&&(queryJob||(opts.mode==="auto"&&pending.size))&&!document.hidden){
+        if(queryJob){
+          const job=queryJob;
+          let result;
+          try{result=await translate({title:job.text,videoLanguage:job.source,source_id:"local-query"},job.target,(source,pct)=>{
+            if(token===epoch&&queryJob===job)job.progress?.(statusText({status:"download",source,pct},job.target));
+          })}catch{result={status:"failed"}}
+          if(token!==epoch)return;
+          if(queryJob===job){queryJob=null;job.resolve(result||{status:"failed"})}
+          continue;
+        }
         const [id,group]=pending.entries().next().value;
         const el=[...group].find(e=>e.isConnected&&e.getClientRects().length);
         if(!el){pending.delete(id);continue}
@@ -279,8 +290,20 @@
     return rows.slice().sort((a,b)=>bucket(a)-bucket(b));
   }
   function lookup(a){return opts.mode==="auto"?cache.get(key(a,to()))?.text||"":""}
+  // Explicit search translation uses the same serial queue as visible titles.
+  // Never send a search phrase to a remote translation service.
+  function query(text,dest,progress){
+    const source=to();text=String(text).trim();
+    if(!text||text.length>160||!languages.includes(dest)||(!bridge&&!web))return Promise.resolve({status:"unsupported"});
+    if(dest===source)return Promise.resolve({status:"same",source});
+    if(queryJob||document.hidden)return Promise.resolve({status:"paused"});
+    if(web)activateWeb(source,dest);
+    return new Promise(resolve=>{queryJob={text,source,target:dest,resolve,progress};pump()});
+  }
   function retryWaiting(){
-    if(opts.mode!=="auto"||document.hidden)return;
+    if(document.hidden)return;
+    if(queryJob)pump();
+    if(opts.mode!=="auto")return;
     failures.clear();document.querySelectorAll('[data-read="wifi"],[data-read="paused"],[data-read="model"]').forEach(enqueue);pump();
   }
   document.addEventListener("visibilitychange",retryWaiting);
@@ -400,7 +423,7 @@
     }
     body.append(details);d.showModal();
   }
-  root.HeadlineReader=Object.freeze({bind,openButton,mount,reset,sync,prefer,lookup,panel,language:to,
+  root.HeadlineReader=Object.freeze({bind,openButton,mount,reset,sync,prefer,lookup,panel,language:to,query,statusText,available:()=>Boolean(bridge||web),languageName:name,
     active:()=>opts.mode==="auto",same:a=>cache.get(key(a,to()))?.status==="same"||hint(a)===to(),
     filter:rows=>{if(opts.mode!=="local")return rows;const lang=to();return rows.filter(a=>hint(a)===lang)},
     link:(a,cls="external",prefix="")=>bind(A("",a.url,cls),a,prefix),

@@ -1,3 +1,10 @@
+# Lab 0.1.59 · 25.12.2026
+
+- **Internationale Suche** ergänzt einen einfachen Suchbegriff um eine lokal übersetzte zweite Sprache. Die Originalsuche bleibt erhalten; Sie bestätigen die Erweiterung selbst.
+- **YouTube** bietet Kanalfavoriten und eine Suche innerhalb eines ausgewählten Kanals. Favoriten werden nur bei aktivierter lokaler Speicherung dauerhaft gespeichert.
+- **Quellen**: 12 zusätzliche europäische Feeds nach Live-Check (Titel und Originalverweise, Privatabruf). 623 aktive Einträge insgesamt.
+- Zentrales Nachrichtenpaket aktualisiert.
+
 # Lab 0.1.58 · 25.12.2026
 
 - **YouTube** steht auf der Startseite, im Newsroom und im Menü einer Meldung bereit. 50 ausgewählte Kanäle, Videotitel auf Abruf in Android und eigene Suchvorlagen.

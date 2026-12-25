@@ -163,7 +163,38 @@
     q.addEventListener("keydown",ev=>{if(ev.key==="Escape"){ev.preventDefault();d.close()}});
     q.addEventListener("input",()=>{clearTimeout(timer);timer=setTimeout(paint,130)});
     d.addEventListener("close",()=>clearTimeout(timer));
-    form.append(q,submit);body.append(form,info(tr("across")),status,results);
+    form.append(q,submit);body.append(form,info(tr("across")));
+    if(HeadlineReader.available()){
+      const mt=(de,en,fr,es)=>[de,en,fr,es][({de:0,en:1,fr:2,es:3})[uiLocale()]??1];
+      const international=E("details","pf-translate"),row=E("div","pf-translate-row"),lang=E("select","field"),note=E("p","pf-count"),preview=E("div","pf-translate-preview");
+      international.append(E("summary","",mt("International suchen","Search internationally","Recherche internationale","Búsqueda internacional")));
+      lang.setAttribute("aria-label",mt("Weitere Suchsprache","Additional search language","Langue de recherche supplémentaire","Idioma de búsqueda adicional"));
+      const target=HeadlineReader.language();
+      for(const code of ["en","de","fr","es","it","pl","nl","pt","cs","sv","da","fi","el","ro","hu","uk"].filter(code=>code!==target))lang.append(new Option(HeadlineReader.languageName(code),code));
+      note.setAttribute("role","status");
+      const translate=B(mt("Übersetzen","Translate","Traduire","Traducir"),async()=>{
+        const raw=q.value.trim();
+        if(!PoliticsNewsFilters.expandSearch(raw,raw)){note.textContent=mt("Bitte zuerst einen einfachen Suchbegriff ohne Operatoren eingeben (max. 160 Zeichen).","Enter a simple search term without operators (max 160 characters).","Saisissez un terme simple sans opérateurs (160 caractères max.).","Introduzca un término simple sin operadores (máx. 160 caracteres).");return}
+        translate.disabled=true;preview.replaceChildren();note.textContent=mt("Übersetzung läuft …","Translating…","Traduction…","Traduciendo…");
+        try{
+          const result=await HeadlineReader.query(raw,lang.value,message=>{if(d.open)note.textContent=message});
+          if(!d.open)return;
+          if(raw!==q.value.trim()){note.textContent=mt("Suchbegriff geändert. Bitte erneut übersetzen.","Search term changed. Translate again.","Terme modifié. Traduisez à nouveau.","Término modificado. Traduzca de nuevo.");return}
+          const extended=result.status==="translated"?PoliticsNewsFilters.expandSearch(raw,result.text):"";
+          if(extended&&extended!==raw){
+            note.textContent="";preview.append(E("strong","",result.text),B(mt("Zur Suche hinzufügen","Add to search","Ajouter à la recherche","Añadir a búsqueda"),()=>{
+              if(q.value.trim()!==raw)return;
+              q.value=extended;preview.replaceChildren();paint();
+            },"btn outline"));
+          }else if(result.status==="same"||extended===raw)note.textContent=mt("Keine zusätzliche Übersetzung nötig.","No additional translation needed.","Aucune traduction supplémentaire nécessaire.","No se necesita otra traducción.");
+          else note.textContent=HeadlineReader.statusText(result,lang.value);
+        }finally{translate.disabled=false}
+      },"btn outline pf-translate-action");
+      q.addEventListener("input",()=>preview.replaceChildren());
+      international.append(E("small","",mt("Ergänzt den Suchbegriff in einer weiteren Sprache. Übersetzung auf dem Gerät; ggf. Sprachpaket über WLAN.","Adds the search term in another language. On-device translation; a model may require Wi-Fi.","Ajoute une langue à la recherche. Traduction locale ; téléchargement éventuel via Wi-Fi.","Añade otro idioma a la búsqueda. Traducción local; el modelo puede requerir Wi-Fi.")),row,note,preview);
+      row.append(lang,translate);body.append(international);
+    }
+    body.append(status,results);
     d.showModal();q.focus();q.select();paint();
   }
   function article(a,actions){

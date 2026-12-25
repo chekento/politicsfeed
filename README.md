@@ -6,6 +6,8 @@ PoliticsFeed verbindet Nachrichten und Originalquellen mit Karten, Wahlstatistik
 
 Melden Sie sich mit dem GitHub-Konto an, das Zugriff auf dieses Repository hat. Öffnen Sie die APK unter Android, um eine vorhandene Lab-Installation mit übereinstimmender Signatur zu aktualisieren. Die [Alpha 0.1.25](https://github.com/chekento/politicsfeed/releases/tag/v0.1.25-alpha) ist eine eigene App.
 
+**Neu in Lab 0.1.59** · Internationale Suche mit lokaler Übersetzung, YouTube-Kanalfavoriten und Kanalsuche, zwölf zusätzliche europäische RSS-Feeds.
+
 **Neu in Lab 0.1.58** · Unter **YouTube** stehen 50 Kanäle zur Auswahl. Im Menü einer Meldung recherchieren Sie mit dem übersetzten Titel oder dem Original. Die aktualisierte Quellenwahl enthält 87 zusätzliche Feeds für den Privatabruf.
 
 **Sprachen** · Tippen Sie im WLAN auf **Übersetzen**, prüfen Sie die Zielsprache und wählen Sie **Mit Google übersetzen**. Die App übersetzt sichtbare Schlagzeilen direkt auf dem Gerät. Über **Original** vergleichen Sie den Wortlaut. [Anleitung und Datenschutz](docs/NEWSROOM-RELEASE-DESK.md)

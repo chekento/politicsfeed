@@ -64,3 +64,10 @@
 }
 @media(min-width:570px){#view .hr-row{grid-template-columns:1fr 1fr 1fr;gap:10px}}
 @media(prefers-reduced-motion:reduce){#view :is(.yt-sheet button,.yt-sheet a,.hr-row button){transition:none!important;transform:none!important}}
+
+#view .yt-sheet .yt-pin{font-size:23px;min-width:42px;width:42px;min-height:44px;padding:3px;border-radius:12px}
+#view .yt-sheet .yt-pin[aria-pressed=true]{color:var(--active);border-color:var(--active)}
+#view .yt-sheet .yt-favorites{justify-self:start;min-height:44px}
+#view .yt-sheet .yt-channel-search{display:flex;gap:7px;align-items:center;margin-top:8px}
+#view .yt-sheet .yt-channel-search input{flex:1}
+#view .yt-sheet .yt-channel-search a{flex-shrink:0;min-height:44px}

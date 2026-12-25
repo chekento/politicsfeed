@@ -32,6 +32,16 @@
       return clauses.some(group=>group.every(({terms,exclude})=>fields.some(field=>terms.some(term=>acronyms.has(term)?field.split(/[^\p{L}\p{N}]+/u).includes(term):field.includes(term)))!==exclude));
     };
   }
+  // Keep the original search and join each safe literal translation word with AND.
+  // Advanced queries are intentionally excluded: rewriting their logic would be ambiguous.
+  function expandSearch(query,translation){
+    const q=String(query??"").trim(),t=String(translation??"").trim();
+    if(!q||q.length>160||/["|]|(?:^|\s)-|(?:^|\s)(?:OR|ODER)(?:$|\s)/u.test(q)||!t||t.length>240)return "";
+    if(forms(q)[0]===forms(t)[0])return q;
+    const words=t.replace(/["|]/g," ").split(/\s+/u).filter(Boolean).map(w=>'"'+w+'"');
+    const out=q+" ODER "+words.join(" ");
+    return words.length&&out.length<=500?out:"";
+  }
   const acronyms=new Set(["ki","ai","eu","uk","us","usa","un","uno","afd","spd","cdu","csu","fdp","bsw","gop","nato"]);
   const officialPolitics=/^(?:bt-|parl-de-|breg(?:-|$)|us-(?:congress-|govinfo-|(?:npr|pbs|cbs)-politics)|gb-(?:parliament-|uk-legislation|uk-parliament|bbc-politics)|(?:gb|us|au)-guardian-politics|ca-cbc-politics|ts-politics)/;
   const policyWords=/\b(?:politik\w*|politic\w*|politique\w*|bundestag\w*|bundesrat\w*|kanzler\w*|[a-z]*regierung\w*|[a-z]*minister\w*|[a-z]*gesetz\w*|[a-z]*parlament\w*|[a-z]*wahl(?:en|kampf|recht)?|landtag\w*|abgeordnet\w*|koalition\w*|stadtrat\w*|gemeinderat\w*|haushalt\w*|opposition|demokrati\w*|geopolit\w*|prasident\w*|gouvernement|gobierno|government\w*|president\w*|congress\w*|congres\w*|parliament\w*|senat\w*|election\w*|electoral|elecciones|legislat\w*|governor\w*|cabinet|white house|house of commons|policy|diploma[ct]\w*|coalition|referendum|nato|eu|spd|cdu|csu|afd|fdp|bsw|grunen?|labour|republicans?|democrats?)\b/;
@@ -118,7 +128,7 @@
     }
     return featured.concat(rows.filter(r=>!featured.includes(r)));
   }
-  const api=Object.freeze({briefing,PERIODS,FRESHNESS,normalize,dateRange,matches,filter,compileSearch,related,political});
+  const api=Object.freeze({briefing,PERIODS,FRESHNESS,normalize,dateRange,matches,filter,compileSearch,expandSearch,related,political});
   if(typeof window!=="undefined")window.PoliticsNewsFilters=api;
   if(typeof module!=="undefined"&&module.exports)module.exports=api;
 })();

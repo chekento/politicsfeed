@@ -29,3 +29,14 @@ test("legislative language is disambiguated without changing unrelated or quoted
   for(const raw of ['Bill Smith speaks on trade','Unpaid electricity bill','Senator says “veto the bill”'])
     assert.equal(translationInput(raw,"en","de"),raw);
 });
+
+test("international query expansion preserves original query and adds literal translated words",()=>{
+ const {compileSearch,expandSearch}=require("../news-filter.js");
+ const q=expandSearch("Klimapolitik","climate policy");
+ assert.equal(q,'Klimapolitik ODER "climate" "policy"');
+ assert.ok(compileSearch(q)({title:"Climate and energy policy"}));
+ assert.ok(compileSearch(q)({title:"Die Klimapolitik"}));
+ assert.ok(!compileSearch(q)({title:"Climate conference"}));
+ for(const q of ['A OR B','-tax','"tax policy"','a|b',''])assert.equal(expandSearch(q,"test"),"");
+ assert.equal(expandSearch("Klima","Klima"),"Klima");
+});

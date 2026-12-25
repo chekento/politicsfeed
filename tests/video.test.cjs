@@ -1,6 +1,6 @@
 const {test}=require("node:test");
 const assert=require("node:assert/strict");
-const {channels,clean,videoUrl}=require('../video.js');
+const {channels,clean,videoUrl,normalizePins}=require('../video.js');
 test("only public YouTube watch, live and shorts URLs resolve to video IDs",()=>{
  for(const url of ['https://www.youtube.com/watch?v=abcde-1234_&utm=hello','https://www.youtube.com/shorts/abcde-1234_','https://www.youtube.com/live/abcde-1234_'])
    assert.equal(videoUrl(url),'https://www.youtube.com/watch?v=abcde-1234_');
@@ -16,7 +16,7 @@ test("channel identity, markets, search terms and optional suffix",()=>{
 test("all newly added feeds have an evidence URL and are opt-in only",()=>{
  const sources=require('../config/sources.json').sources;
  const added=sources.filter(x=>/^[a-z]{2}-rss-[a-f0-9]{14}$/.test(x.id));
- assert.equal(added.length,87);assert.ok(sources.length<=640);
+ assert.equal(added.length,96);assert.ok(sources.length<=640);
  assert.equal(new Set(sources.map(x=>x.id)).size,sources.length);
  for(const a of added){
   assert.ok(a.enabled&&a.device_only&&a.rights_status==="review_before_publication");
@@ -24,4 +24,8 @@ test("all newly added feeds have an evidence URL and are opt-in only",()=>{
   const host=new URL(a.url).hostname;
   assert.ok(host===a.site||host.endsWith("."+a.site));
  }
+});
+
+test("pinned channels only retain distinct public channel IDs",()=>{
+ const id=channels[0][2];assert.deepEqual(normalizePins([id,id,"javascript:alert(1)",null]),[id]);assert.deepEqual(normalizePins(null),[]);
 });

@@ -46,7 +46,7 @@ const electionSelection={country:"ALL",state:"DE",constituency:"",search:"",vote
 const state={...Brief.restore({}),atlasQuery:Brief.defaults(),newsBriefing:true,autoNewsRefresh:false,view:"dashboard",country:"ALL",region:"DE",land:"",locationCity:"",locationMethod:"none",userSources:[],locale:"de",search:"",newsParty:"",sourceType:"all",disabledSources:new Set(),watch:[],countryWatch:[],persist:false,worldSearch:"",partySearch:"",partyCountry:"ALL",partyFocus:null,priorityMode:"latest",
  priorityTopics:[],priorityKeywords:[],priorityCountry:"ALL",
  priorityWeights:{freshness:4,breadth:2,official:1,topics:4,locality:2},
- priorityOpen:false,partySubtab:"catalog",partyEvidenceKind:"all",partyReview:"all",partyResearchId:null,youtubeShortcuts:window.PoliticsShortcuts?.defaults()||[],shortcutEditing:null,
+ priorityOpen:false,partySubtab:"catalog",partyEvidenceKind:"all",partyReview:"all",partyResearchId:null,youtubeShortcuts:window.PoliticsShortcuts?.defaults()||[],youtubeChannels:[],shortcutEditing:null,
  newsDensity:"research",newsVisibleCount:null,setupComplete:false,setupStep:0,setupDraft:null,governmentCountry:"ALL",cabinetSearch:"",dashboardLayout:window.PoliticsSetup.dashboardLayout(),
  newsPeriod:"any",newsDateFrom:"",newsDateTo:"",newsFeed:"ALL",newsTopic:"ALL",newsFreshness:"all",newsFiltersOpen:false,sourceToolsOpen:false,sourceRegistryStatus:"all",sourceRegistrySearch:"",sourceRegistryCountry:"ALL",sourceRegistrySort:"name",governmentSearch:"",governmentSort:"country",sourceChartPeriod:7};
 const view=document.getElementById("view");
@@ -93,6 +93,7 @@ try{
     if(prior.priorityCountry==="ALL"||ISO.includes(prior.priorityCountry))state.priorityCountry=prior.priorityCountry;
     if(["light","dark","system"].includes(prior.theme))state.theme=prior.theme;
     state.reduceMotion=prior.reduceMotion===true;
+    state.youtubeChannels=PoliticsVideo.normalizePins(prior.youtubeChannels);
     if(Array.isArray(prior.youtubeShortcuts)&&window.PoliticsShortcuts)
       state.youtubeShortcuts=window.PoliticsShortcuts.normalize(prior.youtubeShortcuts);
     if(window.PoliticsSetup?.DENSITIES.includes(prior.newsDensity))state.newsDensity=prior.newsDensity;
@@ -107,7 +108,7 @@ try{
     }
   }
 }catch{ /* corrupt preferences are ignored */ }
-function preferenceSnapshot(){return {consent:true,...Brief.restore(state),theme:state.theme||"dark",reduceMotion:Boolean(state.reduceMotion),country:state.country,region:state.region,land:state.land,sourceType:state.sourceType,disabledSources:[...state.disabledSources],watch:state.watch,countryWatch:state.countryWatch,newsBriefing:state.newsBriefing,priorityMode:state.priorityMode,priorityTopics:state.priorityTopics,priorityKeywords:state.priorityKeywords,priorityWeights:state.priorityWeights,priorityCountry:state.priorityCountry,youtubeShortcuts:state.youtubeShortcuts,newsDensity:state.newsDensity,setupComplete:state.setupComplete,dashboardLayout:state.dashboardLayout,newsFilters:{source:state.newsFeed,period:state.newsPeriod,topic:state.newsTopic,freshness:state.newsFreshness},location:{country:state.country,city:state.locationCity,method:state.locationMethod},userSources:state.userSources,locale:state.locale,localeMode:state.preferredLocale?"manual":"auto",autoNewsRefresh:state.autoNewsRefresh}}
+function preferenceSnapshot(){return {consent:true,...Brief.restore(state),theme:state.theme||"dark",reduceMotion:Boolean(state.reduceMotion),country:state.country,region:state.region,land:state.land,sourceType:state.sourceType,disabledSources:[...state.disabledSources],watch:state.watch,countryWatch:state.countryWatch,newsBriefing:state.newsBriefing,priorityMode:state.priorityMode,priorityTopics:state.priorityTopics,priorityKeywords:state.priorityKeywords,priorityWeights:state.priorityWeights,priorityCountry:state.priorityCountry,youtubeShortcuts:state.youtubeShortcuts,youtubeChannels:state.youtubeChannels,newsDensity:state.newsDensity,setupComplete:state.setupComplete,dashboardLayout:state.dashboardLayout,newsFilters:{source:state.newsFeed,period:state.newsPeriod,topic:state.newsTopic,freshness:state.newsFreshness},location:{country:state.country,city:state.locationCity,method:state.locationMethod},userSources:state.userSources,locale:state.locale,localeMode:state.preferredLocale?"manual":"auto",autoNewsRefresh:state.autoNewsRefresh}}
 function persist(){
   if(!state.persist)return;
   try{localStorage.setItem(storageKey,JSON.stringify(preferenceSnapshot()))}catch{}

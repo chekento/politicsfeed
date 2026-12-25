@@ -147,3 +147,11 @@ body:has(.pf-sheet[open]){overflow:hidden}
 #view .news-main .item>.news-origin-art img{display:none}
 #view .news-main .item>.news-origin-art .news-origin-code{position:static;display:flex;align-items:center;font-size:13px;border:1px solid var(--stroke);border-radius:8px;min-height:32px}
 #view .pf-news-desk .pf-layout button{display:inline-flex;justify-content:center;align-items:center;text-align:center}
+
+#view .pf-translate{padding:10px 12px;border:1px solid var(--edge);border-radius:12px;margin:6px 0}
+#view .pf-translate summary{cursor:pointer;font-weight:650}
+#view .pf-translate small{display:block;margin:8px 0;line-height:1.45}
+#view .pf-translate-row,#view .pf-translate-preview{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+#view .pf-translate-row select{min-width:0;flex:1}
+#view .pf-translate-preview strong{overflow-wrap:anywhere;flex:1}
+#view .pf-translate-row button,#view .pf-translate-preview button{min-height:44px}

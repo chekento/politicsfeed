@@ -65,7 +65,8 @@
     const suffix=tail?" "+tail:"";
     return (term.slice(0,180-suffix.length).replace(/[\ud800-\udbff]$/,"").trim()+suffix).normalize("NFC");
   };
-  if(typeof module!=="undefined"&&module.exports){module.exports={channels,videoUrl,clean};return}
+  const normalizePins=value=>Array.isArray(value)?[...new Set(value.filter(id=>channels.some(row=>row[2]===id)))]:[];
+  if(typeof module!=="undefined"&&module.exports){module.exports={channels,videoUrl,clean,normalizePins};return}
   const t=(de,en,fr,es)=>[de,en,fr,es][({de:0,en:1,fr:2,es:3})[uiLocale()]??1];
   const channelTitle=()=>t("Kanäle","Channels","Chaînes","Canales");
   const vids=()=>t("Videos","Videos","Vidéos","Vídeos");
@@ -84,7 +85,15 @@
     let mode=article||state.search?"search":"channels",controller=null,current=article?.country||state.country;
     let country=channels.some(x=>x[0]===current)?current:uiLocale()==="de"?"DE":"ALL";
     let query=clean(article?(HeadlineReader.lookup(article)||(!HeadlineReader.active()||HeadlineReader.same(article)?article.title:"")):state.search);
-    let kind=0,term="",picked=null,dirty=false;
+    let kind=0,term="",picked=null,dirty=false,onlyPins=false;
+    const favoriteLabel=()=>t("Meine Kanäle","My channels","Mes chaînes","Mis canales");
+    const isPinned=id=>state.youtubeChannels.includes(id);
+    function pinButton(id,repaint){
+      const b=B("",()=>{state.youtubeChannels=isPinned(id)?state.youtubeChannels.filter(x=>x!==id):normalizePins([...state.youtubeChannels,id]);persist();repaint()},"yt-pin");
+      b.textContent=isPinned(id)?"★":"☆";
+      b.setAttribute("aria-label",isPinned(id)?t("Kanal nicht mehr merken","Unpin channel","Retirer la chaîne","Quitar canal"):t("Kanal merken","Pin channel","Épingler la chaîne","Guardar canal"));
+      b.title=b.getAttribute("aria-label");b.setAttribute("aria-pressed",String(isPinned(id)));return b;
+    }
     const types=[["search",t("Suche","Search","Recherche","Buscar")],["channels",channelTitle()],["saved",t("Kurzbefehle","Shortcuts","Raccourcis","Atajos")]];
     for(const [key,label] of types){
       const b=B(label,()=>{mode=key;picked=null;paint()},"yt-tab");
@@ -172,18 +181,23 @@
       }
       select.value=country;
       const total=E("strong","yt-count");
-      filters.append(field,select);content.append(filters,total,list);
+      const favorites=B("",()=>{onlyPins=!onlyPins;results()},"yt-chip yt-favorites");
+      filters.append(field,select);content.append(filters,favorites,total,list);
       function results(){
         list.replaceChildren();
-        const rows=channels.filter(([c,n])=>(country==="ALL"||country===c)&&n.toLocaleLowerCase().includes(term.trim().toLocaleLowerCase()));
+        favorites.textContent=favoriteLabel()+" · "+state.youtubeChannels.length;
+        favorites.setAttribute("aria-pressed",String(onlyPins));
+        select.disabled=onlyPins;
+        const rows=channels.filter(([c,n,id])=>(onlyPins?isPinned(id):country==="ALL"||country===c)&&n.toLocaleLowerCase().includes(term.trim().toLocaleLowerCase()))
+          .sort((a,b)=>Number(isPinned(b[2]))-Number(isPinned(a[2])));
         total.textContent=channelTitle()+" · "+rows.length+" / "+channels.length;
-        if(!rows.length)list.append(B(t("Alle Kanäle anzeigen","All channels","Toutes les chaînes","Todos los canales"),()=>{country="ALL";term="";paint()},"btn outline"));
+        if(!rows.length)list.append(B(t("Alle Kanäle anzeigen","All channels","Toutes les chaînes","Todos los canales"),()=>{onlyPins=false;country="ALL";term="";paint()},"btn outline"));
         for(const row of rows){
           const [c,n,id,lang,group]=row;
           const card=E("article","yt-card"),b=B("",()=>{picked=row;paint()},"yt-pick");
           const source=group==="official"?t("Institution","Institution","Institution","Institución"):group==="civil"?t("Initiative","Initiative","Initiative","Iniciativa"):t("Medien","Media","Média","Medios");
           b.append(E("strong","",n),E("small","",c+" · "+source+" · "+lang.toUpperCase()));
-          card.append(b,B(vids()+" ›",()=>{picked=row;paint()},"yt-view"));list.append(card);
+          card.append(b,pinButton(id,results),B(vids()+" ›",()=>{picked=row;paint()},"yt-view"));list.append(card);
         }
       }
       field.oninput=()=>{term=field.value;results()};select.onchange=()=>{country=select.value;results()};results();
@@ -195,7 +209,21 @@
       const head=E("div","yt-intro"),intro=E("section","yt-channel"),actions=E("div","yt-tags");
       head.append(B("‹ "+channelTitle(),()=>{picked=null;paint()},"yt-back"),E("small","",c+" · "+lang.toUpperCase()));
       actions.append(go(vids(),base+"/videos","yt-external"),go("Shorts",base+"/shorts","yt-external"),go("Live",base+"/streams","yt-external"));
-      intro.append(E("h3","",n),actions);
+      const heading=E("div","yt-intro");
+      heading.append(E("h3","",n),pinButton(id,()=>paint()));intro.append(heading,actions);
+      // YouTube's standard channel search URL; queries leave the app only when opened.
+      const search=E("form","yt-channel-search"),field=E("input","field");
+      field.type="search";field.maxLength=180;field.placeholder=t("In diesem Kanal suchen","Search this channel","Chercher dans cette chaîne","Buscar en este canal");
+      field.setAttribute("aria-label",field.placeholder);field.value=clean(query);
+      const searchLink=go(t("Suchen","Search","Chercher","Buscar"),base+"/search","yt-external");
+      const updateSearch=()=>{
+        const value=clean(field.value);
+        if(value)searchLink.href=base+"/search?query="+encodeURIComponent(value);
+        else searchLink.removeAttribute("href");
+        searchLink.setAttribute("aria-disabled",String(!value));
+      };
+      field.oninput=updateSearch;search.onsubmit=e=>{e.preventDefault();if(searchLink.hasAttribute("href"))searchLink.click()};updateSearch();
+      search.append(field,searchLink);intro.append(search);
       const note=E("p","yt-note",t("Beim Abruf erhält YouTube Ihre IP-Adresse und die Kanalauswahl. Videos öffnen sich bei YouTube.","Fetching sends your IP and channel selection to YouTube. Videos open there.","Le chargement transmet votre adresse IP et la chaîne à YouTube. Les vidéos s’y ouvrent.","La carga envía su IP y el canal a YouTube. Los vídeos se abren allí."));
       const status=E("small","yt-count"),list=E("section","yt-video-list");status.setAttribute("role","status");
       function display(rows){
@@ -235,5 +263,5 @@
     }
     d.addEventListener("close",cleanup,{once:true});body.append(tabs,content);paint();d.showModal();
   }
-  root.PoliticsVideo=Object.freeze({button,open,clear:()=>session.clear()});
+  root.PoliticsVideo=Object.freeze({button,open,normalizePins,clear:()=>{session.clear();state.youtubeChannels=[]}});
 })(globalThis);

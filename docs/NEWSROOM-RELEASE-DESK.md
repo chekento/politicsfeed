@@ -1,4 +1,4 @@
-# PoliticsFeed Lab 0.1.58
+# PoliticsFeed Lab 0.1.59
 
 ## Schlagzeilen übersetzen
 
@@ -104,3 +104,11 @@ Die App liest die Sprachen des Browsers oder der Android-WebView in ihrer Reihen
 ## Export privately hosted metadata
 Run `python3 scripts/export_app_release_index.py /path/to/served/data/app-releases.json` on an authorised web host. Supply `GITHUB_TOKEN` there via its secret manager with read-only Contents access to this private repository. Do not copy the token into the app, configuration checked into Git, or release notes. The script emits only tag, channel, publication time and matching APK metadata, excludes drafts, refuses redirects, and preserves the previous file if no published release is returned. For Android, place `app-releases.json` directly in the already configured catalog directory (beside `news.json`), not in the APK. For the browser, serve it at `data/app-releases.json` relative to the app. Its presence does not indicate the host is deployed.
 
+
+## Internationale Suche und Videokanäle
+
+Öffnen Sie die globale Suche (auch Strg+K). Unter **International suchen** wählen Sie eine zusätzliche Suchsprache. Ein einfacher Suchbegriff wird lokal übersetzt, danach können Sie die Übersetzung zur Originalsuche hinzufügen. Bereits formulierte Suchoperatoren werden nicht automatisch verändert. Fehlende Sprachmodelle können einen WLAN-Download erfordern.
+
+Im YouTube-Bereich merken Sie Kanäle per Stern und zeigen sie unter **Meine Kanäle** unabhängig vom Land an. Die Suche im ausgewählten Kanal öffnet YouTube mit dem Suchbegriff. Nur bei aktivierter lokaler Speicherung bleiben Favoriten erhalten.
+
+12 weitere europäische RSS-Zugänge wurden am 25.12.2026 auf abrufbare Titel und passende Original-URLs geprüft. Sie sind standardmäßig nur für den ausdrücklich bestätigten Privatabruf verfügbar. Eine öffentliche Weiterverbreitung von Meldungsinhalten wurde nicht freigegeben. Insgesamt 623 aktive Zugänge.
