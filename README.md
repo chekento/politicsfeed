@@ -8,6 +8,27 @@ Mit PoliticsFeed kannst du politische Nachrichten bis zum ursprünglichen Heraus
 
 **Privater Android-Test vom 25. Dezember 2026.** Melde dich mit einem GitHub-Konto an, das auf dieses Repository zugreifen kann. Öffne die heruntergeladene APK unter Android, um eine vorhandene Lab-Installation mit gleicher Signatur direkt zu aktualisieren. Im Menü oben rechts findest du die Versionsnummer und die manuelle Updateprüfung.
 
+## PoliticsFeed im Überblick
+
+<p align="center"><a href="docs/repository/dashboard.webp"><img src="docs/repository/dashboard.webp" width="320" alt="PoliticsFeed Dashboard mit Weltkarte und Nachrichten"></a></p>
+
+<table>
+<tr><td align="center"><a href="docs/repository/lab58-phone.jpg"><img src="docs/repository/lab58-phone.jpg" width="230" alt="Android Newsroom"></a><br><b>Newsroom</b><br>Quellen, Suche und Übersetzung</td><td align="center"><a href="docs/repository/lab59-channels.jpg"><img src="docs/repository/lab59-channels.jpg" width="230" alt="YouTube-Kanalauswahl"></a><br><b>Medien</b><br>Kanäle und Favoriten</td><td align="center"><a href="docs/repository/lab58-videos.jpg"><img src="docs/repository/lab58-videos.jpg" width="230" alt="Videotitel in Android"></a><br><b>Video-News</b><br>Aktuelle Titel auf Abruf</td></tr>
+<tr><td align="center"><a href="docs/repository/europawahlen.webp"><img src="docs/repository/europawahlen.webp" width="230" alt="Europawahlen"></a><br><b>Wahlzentrum</b><br>Historische Vergleiche</td><td align="center"><a href="docs/repository/kammern.webp"><img src="docs/repository/kammern.webp" width="230" alt="Parlamentskammern"></a><br><b>Institutionen</b><br>Parlamente und Quellen</td><td align="center"><a href="docs/repository/dashboard.webp"><img src="docs/repository/dashboard.webp" width="230" alt="Weltatlas im Dashboard"></a><br><b>Weltatlas</b><br>Geografischer Nachrichtenüberblick</td></tr>
+</table>
+
+*Vorhandene App-Aufnahmen: Android Lab 0.1.58/0.1.59 sowie dokumentierte Ansichten vom 25. November 2026. Bilder zum Vergrößern antippen.*
+
+| Nachrichten | Institutionen | Parteien | Medien |
+| :---: | :---: | :---: | :---: |
+| **623** aktive Zugänge | **195** Projektländer | **1.672** Katalogeinträge | **50** YouTube-Kanäle |
+
+*Dokumentierter Stand: 25. Dezember 2026.*
+
+**[Entwicklungsplan](docs/repository/todo.html)** · **[Versionsarchiv](docs/repository/versions.html)** · **[Android-Releases](https://github.com/chekento/politicsfeed/releases)**
+
+---
+
 ## Neu in Lab 0.1.59
 
 - Öffne die Lupe und **International suchen**. Wähle eine weitere Sprache, übersetze deinen Suchbegriff lokal und bestätige **Zur Suche hinzufügen**. So bleiben die ursprünglichen Wörter in der Suche erhalten. Mehrsprachige Treffer können weiterhin in deiner Gerätesprache angezeigt werden.
@@ -19,12 +40,6 @@ Mit PoliticsFeed kannst du politische Nachrichten bis zum ursprünglichen Heraus
 Tippe unter der Länderauswahl auf **YouTube**. Unter **Kanäle** findest du 50 Einträge aus Deutschland, den USA, Großbritannien, Kanada, Australien und weiteren europäischen Ländern. Mit **Videotitel laden** ruft Android auf deinen Wunsch bis zu 15 Titel beim Anbieter ab. Die App überträgt dabei die Kanalauswahl und YouTube sieht deine IP-Adresse. Videos öffnen sich bei YouTube.
 
 Über **••• → Auf YouTube recherchieren** übernimmst du eine Schlagzeile oder ihre Übersetzung. Ändere die Suchbegriffe, ergänze zum Beispiel „Shorts“ oder „Debatte“ und öffne YouTube. Die Stichworte sind Suchhilfen. **Suche merken** nutzt die vorhandenen 24 Kurzbefehle.
-
-<p>
-  <a href="docs/repository/lab58-phone.jpg"><img src="docs/repository/lab58-phone.jpg" alt="Startseite mit Quellen, Übersetzung und YouTube" width="226"></a>
-  <a href="docs/repository/lab59-channels.jpg"><img src="docs/repository/lab59-channels.jpg" alt="YouTube-Kanäle nach Ländern" width="226"></a>
-  <a href="docs/repository/lab58-videos.jpg"><img src="docs/repository/lab58-videos.jpg" alt="Aktuelle Videotitel der Tagesschau in der App" width="226"></a>
-</p>
 
 ## Schlagzeilen in deiner Sprache
 
@@ -67,12 +82,6 @@ Auf der Startseite zeigt dir die Karte über der Schlagzeile, aus welchem Land d
 Die [Paketprüfung](https://github.com/chekento/politicsfeed/actions/runs/51808336285) und der [Browsertest](https://github.com/chekento/politicsfeed/actions/runs/51808214158) sind auf GitHub dokumentiert. Beim [Android-Kanaltest](https://github.com/chekento/politicsfeed/actions/runs/51781214129) wurden 15 Titel der Tagesschau in der App angezeigt. Der [Android-15-Testlauf für das Update von 0.1.58 auf 0.1.59](https://github.com/chekento/politicsfeed/actions/runs/51808336132) dokumentiert die Installationsprüfung. Die [Alpha 0.1.25](https://github.com/chekento/politicsfeed/releases/tag/v0.1.25-alpha) bleibt ein eigener Installationskanal. [Früherer Entwicklungszweig](https://github.com/chekento/politicsfeed/tree/development/election-archives-source-20261123)
 
 ## Weitere Ansichten vom 25. November 2026
-
-<p>
-  <a href="docs/repository/dashboard.webp"><img src="docs/repository/dashboard.webp" alt="Dashboard mit Nachrichtenquellen, Regierungsregister, Weltkarte und aktuellen Titeln" width="212"></a>
-  <a href="docs/repository/europawahlen.webp"><img src="docs/repository/europawahlen.webp" alt="Europawahlen im Vergleich mit der Wahlbeteiligung Deutschlands und der EU seit 1979" width="195"></a>
-  <a href="docs/repository/kammern.webp"><img src="docs/repository/kammern.webp" alt="Kammerprofil für Deutschland mit Bundestag, Bundesrat, Mitgliederzahlen und Quellenlinks" width="195"></a>
-</p>
 
 Vom **Dashboard** gelangst du in den Newsroom oder zur Karte. Im **Wahlzentrum** kannst du beispielsweise die deutsche Wahlbeteiligung mit dem EU-Wert desselben Jahres vergleichen. Ein nationaler Wahlbericht führt weiter zu den **Parlamentskammern** und zu den Regierungsquellen des gewählten Landes. Alle drei Ansichten lassen sich per Klick vergrößern.
 
