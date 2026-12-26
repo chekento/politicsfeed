@@ -1,9 +1,540 @@
 {
   "schema": 3,
   "status": "partial",
-  "last_success_at": "2026-12-26T01:41:59.887684Z",
-  "checked_at": "2026-12-26T01:41:59.887684Z",
+  "last_success_at": "2026-12-26T08:32:10.215175Z",
+  "checked_at": "2026-12-26T08:32:10.215175Z",
   "articles": [
+    {
+      "id": "6b1a6f76597e554935dd279b",
+      "title": "Schweriner Zoo zieht durchwachsene Jahresbilanz",
+      "url": "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/schweriner-zoo-zieht-durchwachsene-jahresbilanz,mvregioschwerin-7090.html",
+      "source_id": "ts-state-mv",
+      "source_name": "tagesschau · Mecklenburg-Vorpommern",
+      "type": "media",
+      "country": "DE",
+      "region": "MV",
+      "published_at": "2026-12-26T08:28:33Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "a8dc624f40090d1ba16d1352",
+      "title": "Brand in Hofgeismar: Nachbarn retten 88-Jährigen aus brennendem Haus",
+      "url": "https://www.tagesschau.de/inland/regional/hessen/hr-brand-in-hofgeismar-nachbarn-retten-88-jaehrigen-aus-brennendem-haus-100.html",
+      "source_id": "ts-state-he",
+      "source_name": "tagesschau · Hessen",
+      "type": "media",
+      "country": "DE",
+      "region": "HE",
+      "published_at": "2026-12-26T08:26:26Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "720f4a0b53840d5a68403b28",
+      "title": "Mehr Trickbetrug in MV: Schaden steigt auf fast 6,7 Millionen Euro",
+      "url": "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/mehr-trickbetrug-in-mv-schaden-steigt-auf-fast-67-millionen-euro,trickbetrugmv-100.html",
+      "source_id": "ts-state-mv",
+      "source_name": "tagesschau · Mecklenburg-Vorpommern",
+      "type": "media",
+      "country": "DE",
+      "region": "MV",
+      "published_at": "2026-12-26T08:16:26Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "0ed265e5d839f887cecbc5f1",
+      "title": "12-Jähriger schwer an der Hand verletzt",
+      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-boeller-explodiert-in-brake-12-jaehriger-erleidet-schwere-handverletzung-100.html",
+      "source_id": "ts-state-nw",
+      "source_name": "tagesschau · Nordrhein-Westfalen",
+      "type": "media",
+      "country": "DE",
+      "region": "NW",
+      "published_at": "2026-12-26T08:15:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "e26f6f5c919ed6aca58eec62",
+      "title": "Wismar: Millionenprojekte trotz hoher Haushaltsdefizite",
+      "url": "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/wismar-millionenprojekte-trotz-hoher-haushaltsdefizite,mvregioschwerin-7086.html",
+      "source_id": "ts-state-mv",
+      "source_name": "tagesschau · Mecklenburg-Vorpommern",
+      "type": "media",
+      "country": "DE",
+      "region": "MV",
+      "published_at": "2026-12-26T08:10:03Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "c9311e5594a3ad1718b09245",
+      "title": "E-Scooter-Unfälle: Drei Tote und Hunderte Verletzte",
+      "url": "https://www.tagesschau.de/inland/regional/rheinlandpfalz/swr-e-scooter-unfaelle-drei-tote-und-hunderte-verletzte-100.html",
+      "source_id": "ts-state-rp",
+      "source_name": "tagesschau · Rheinland-Pfalz",
+      "type": "media",
+      "country": "DE",
+      "region": "RP",
+      "published_at": "2026-12-26T08:01:02Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "c0fecb963493a481dbd76a89",
+      "title": "DSDS-Star aus Rheda-Wiedenbrück: Judith Lefeber mit nur 45 Jahren gestorben",
+      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-dsds-star-aus-rheda-wiedenbrueck-judith-lefeber-mit-nur-45-jahren-gestorben-100.html",
+      "source_id": "ts-state-nw",
+      "source_name": "tagesschau · Nordrhein-Westfalen",
+      "type": "media",
+      "country": "DE",
+      "region": "NW",
+      "published_at": "2026-12-26T07:52:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "f5113c384ac9ef4663ca9751",
+      "title": "Fracking-Boom wird zum Risiko für Argentiniens Umwelt",
+      "url": "https://www.tagesschau.de/ausland/amerika/argentinien-umwelt-fracking-lng-100.html",
+      "source_id": "ts-world",
+      "source_name": "tagesschau · Ausland",
+      "type": "media",
+      "country": "GLOBAL",
+      "region": "GLOBAL",
+      "published_at": "2026-12-26T07:49:44Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "e55f7bd4917c37f3e9f07af4",
+      "title": "Nur 16 Kilometer Radwege - Berlin verpasst Ziel weit",
+      "url": "https://www.tagesschau.de/inland/regional/berlin/rbb-nur-16-kilometer-radwege-berlin-verpasst-ziel-weit-100.html",
+      "source_id": "ts-state-be",
+      "source_name": "tagesschau · Berlin",
+      "type": "media",
+      "country": "DE",
+      "region": "BE",
+      "published_at": "2026-12-26T07:45:30Z",
+      "stale": false,
+      "geo_mentions": [
+        {
+          "id": "DE-BE",
+          "name": "Berlin",
+          "level": "federal_state",
+          "basis": "literal_headline_mention"
+        }
+      ],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "5140bd7ac0e4aeb72e36eb7e",
+      "title": "Immer mehr Wohnungslose haben Postadresse bei der Diakonie",
+      "url": "https://www.tagesschau.de/inland/regional/saarland/sr-immer-mehr-wohnungslose-haben-postadresse-bei-der-diakonie-102.html",
+      "source_id": "ts-state-sl",
+      "source_name": "tagesschau · Saarland",
+      "type": "media",
+      "country": "DE",
+      "region": "SL",
+      "published_at": "2026-12-26T07:45:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "af0f963d85668fed85f9ae54",
+      "title": "Stadt genehmigt 15.000 Euro extra für Güstrower SC 09",
+      "url": "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/stadt-genehmigt-15000-euro-extra-fuer-guestrower-sc-09,mvregiorostock-5834.html",
+      "source_id": "ts-state-mv",
+      "source_name": "tagesschau · Mecklenburg-Vorpommern",
+      "type": "media",
+      "country": "DE",
+      "region": "MV",
+      "published_at": "2026-12-26T07:41:12Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "ee9544bf27017f6c87b208a4",
+      "title": "Bäckereien sind zu: Wo es an Weihnachten noch Brot und Brötchen gibt",
+      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-einkaufen-zwischen-den-jahren-oeffnungszeiten-an-weihnachten-und-silvester-100.html",
+      "source_id": "ts-state-nw",
+      "source_name": "tagesschau · Nordrhein-Westfalen",
+      "type": "media",
+      "country": "DE",
+      "region": "NW",
+      "published_at": "2026-12-26T07:41:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "b98401dbd33cb98e59cd1c13",
+      "title": "Österreich: Schneefall sorgt für Lawinengefahr und abgeschnittene Orte",
+      "url": "https://www.tagesschau.de/ausland/europa/oesterreich-lawinen-schnee-100.html",
+      "source_id": "ts-europe",
+      "source_name": "tagesschau · Europa",
+      "type": "media",
+      "country": "GLOBAL",
+      "region": "GLOBAL",
+      "published_at": "2026-12-26T07:21:56Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "e535ad5aaa93c169f781cff7",
+      "title": "Schwerer Unfall auf Rügen: Polizei untersucht Kindersitz",
+      "url": "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/schwerer-unfall-auf-ruegen-polizei-untersucht-kindersitz,unfall-2428.html",
+      "source_id": "ts-state-mv",
+      "source_name": "tagesschau · Mecklenburg-Vorpommern",
+      "type": "media",
+      "country": "DE",
+      "region": "MV",
+      "published_at": "2026-12-26T07:10:35Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "72dc017bd0cb1f3d6e2409d9",
+      "title": "Celebrate responsibly, urges SALGA",
+      "url": "https://www.sanews.gov.za/south-africa/celebrate-responsibly-urges-salga",
+      "source_id": "za-sanews",
+      "source_name": "SAnews · South African Government",
+      "type": "official",
+      "country": "ZA",
+      "region": "ZA",
+      "published_at": "2026-12-26T07:09:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "54030f58cdc1f8bb3c64cd77",
+      "title": "Mehr Urlauber, neue Angebote: Das Lausitzer Seenland legt zu",
+      "url": "https://www.tagesschau.de/inland/regional/sachsen/bilanz-ausblick-lausitzer-seenland-100.html",
+      "source_id": "ts-state-sn",
+      "source_name": "tagesschau · Sachsen",
+      "type": "media",
+      "country": "DE",
+      "region": "SN",
+      "published_at": "2026-12-26T07:00:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "bdb9d4ca88d54fdf8bee5fc8",
+      "title": "Bei Mönchengladbach: Auto bleibt auf Gleis stehen und kollidiert mit Zug",
+      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-bei-moenchengladbach-zug-kollidiert-mit-auto-in-wickrathhahn-100.html",
+      "source_id": "ts-state-nw",
+      "source_name": "tagesschau · Nordrhein-Westfalen",
+      "type": "media",
+      "country": "DE",
+      "region": "NW",
+      "published_at": "2026-12-26T06:49:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "d3dafa97c5e7afd9eb736a9f",
+      "title": "Künstliche Intelligenz: Wildberger warnt vor Abhängigkeit von USA und China",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/wildberger-ki-regulierung-100.html",
+      "source_id": "ts-politics",
+      "source_name": "tagesschau · Innenpolitik",
+      "type": "media",
+      "country": "DE",
+      "region": "DE",
+      "published_at": "2026-12-26T06:21:22Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "6fac5f690e74c003a9305689",
+      "title": "Wenig rollstuhlgerechte Angebote: Wie barrierefrei ist die Berliner Obdachlosenhilfe?",
+      "url": "https://www.tagesschau.de/inland/regional/berlin/rbb-wenig-rollstuhlgerechte-angebote-wie-barrierefrei-ist-die-berliner-obdachlosenhilfe-100.html",
+      "source_id": "ts-state-be",
+      "source_name": "tagesschau · Berlin",
+      "type": "media",
+      "country": "DE",
+      "region": "BE",
+      "published_at": "2026-12-26T06:19:51Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "92ad3d91f881a95177a4e1df",
+      "title": "Zwei Tornados in Baden-Württemberg 2026 bestätigt",
+      "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/swr-zwei-tornados-in-baden-wuerttemberg-2026-bestaetigt-100.html",
+      "source_id": "ts-state-bw",
+      "source_name": "tagesschau · Baden-Württemberg",
+      "type": "media",
+      "country": "DE",
+      "region": "BW",
+      "published_at": "2026-12-26T06:13:42Z",
+      "stale": false,
+      "geo_mentions": [
+        {
+          "id": "DE-BW",
+          "name": "Baden-Württemberg",
+          "level": "federal_state",
+          "basis": "literal_headline_mention"
+        }
+      ],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "6b708563af8d30e3f591b553",
+      "title": "Guten Morgen, NRW: Der Nachrichtenüberblick",
+      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-guten-morgen-nrw-der-nachrichtenueberblick-508.html",
+      "source_id": "ts-state-nw",
+      "source_name": "tagesschau · Nordrhein-Westfalen",
+      "type": "media",
+      "country": "DE",
+      "region": "NW",
+      "published_at": "2026-12-26T05:55:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "4ddc8a5a795cfa055c5753cd",
+      "title": "Moya urges Tshwane metro police to enforce law without fear",
+      "url": "https://www.sanews.gov.za/south-africa/moya-urges-tshwane-metro-police-enforce-law-without-fear",
+      "source_id": "za-sanews",
+      "source_name": "SAnews · South African Government",
+      "type": "official",
+      "country": "ZA",
+      "region": "ZA",
+      "published_at": "2026-12-26T05:07:19Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "10b941244f499a30129ffacf",
+      "title": "Millionen in NRW förderberechtigt: Was das neue Altersvorsorgedepot kann",
+      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-millionen-in-nrw-foerderberechtigt-was-das-neue-altersvorsorgedepot-kann-100.html",
+      "source_id": "ts-state-nw",
+      "source_name": "tagesschau · Nordrhein-Westfalen",
+      "type": "media",
+      "country": "DE",
+      "region": "NW",
+      "published_at": "2026-12-26T05:01:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "79cec58c41ad741b8c4fc208",
+      "title": "Von Prora bis Heringsdorf: Museen, Wintermarkt und Lichterzauber",
+      "url": "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/von-prora-bis-heringsdorf-museen-wintermarkt-und-lichterzauber,mvregiogreifswald-6982.html",
+      "source_id": "ts-state-mv",
+      "source_name": "tagesschau · Mecklenburg-Vorpommern",
+      "type": "media",
+      "country": "DE",
+      "region": "MV",
+      "published_at": "2026-12-26T05:00:01Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "a7942de2f77282e3047d3284",
+      "title": "Silvester-Reisewelle: Volle Autobahnen, Fähren und Züge erwartet",
+      "url": "https://www.tagesschau.de/inland/regional/schleswigholstein/silvester-reisewelle-volle-autobahnen-faehren-und-zuege-erwartet,anreise-108.html",
+      "source_id": "ts-sh",
+      "source_name": "tagesschau · Schleswig-Holstein",
+      "type": "media",
+      "country": "DE",
+      "region": "SH",
+      "published_at": "2026-12-26T05:00:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "05fb4ddeb9fe45f8b0d455a1",
+      "title": "Diese Weihnachtsmärkte in Baden-Württemberg haben auch nach Weihnachten noch geöffnet",
+      "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/swr-diese-weihnachtsmaerkte-in-baden-wuerttemberg-haben-auch-nach-weihnachten-noch-geoeffnet-100.html",
+      "source_id": "ts-state-bw",
+      "source_name": "tagesschau · Baden-Württemberg",
+      "type": "media",
+      "country": "DE",
+      "region": "BW",
+      "published_at": "2026-12-26T04:36:25Z",
+      "stale": false,
+      "geo_mentions": [
+        {
+          "id": "DE-BW",
+          "name": "Baden-Württemberg",
+          "level": "federal_state",
+          "basis": "literal_headline_mention"
+        }
+      ],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "cb15ad536a6c9a08c6f21e5a",
+      "title": "Hier gibt es auch nach Weihnachten noch Glühwein",
+      "url": "https://www.tagesschau.de/inland/regional/rheinlandpfalz/swr-lichterglanz-und-gluehweinduft-die-schoensten-weihnachtsmaerkte-in-rheinland-pfalz-100.html",
+      "source_id": "ts-state-rp",
+      "source_name": "tagesschau · Rheinland-Pfalz",
+      "type": "media",
+      "country": "DE",
+      "region": "RP",
+      "published_at": "2026-12-26T04:18:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "07057d24b41096be111f8512",
+      "title": "Polizei im Großeinsatz: Drei Verletzte nach Gewalt in Karlsruhe-Mühlburg",
+      "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/swr-polizei-im-grosseinsatz-drei-verletzte-nach-gewalt-in-karlsruhe-muehlburg-100.html",
+      "source_id": "ts-state-bw",
+      "source_name": "tagesschau · Baden-Württemberg",
+      "type": "media",
+      "country": "DE",
+      "region": "BW",
+      "published_at": "2026-12-26T03:56:53Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "71ea9bf9a8b946218bd31b7f",
+      "title": "Chile schließt Kupfermine wegen Umweltzerstörung",
+      "url": "https://www.tagesschau.de/ausland/amerika/chile-umweltverschmutzung-kupfermine-100.html",
+      "source_id": "ts-world",
+      "source_name": "tagesschau · Ausland",
+      "type": "media",
+      "country": "GLOBAL",
+      "region": "GLOBAL",
+      "published_at": "2026-12-26T02:51:34Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "46c50fccae79b8aed9b5ebf1",
+      "title": "Finnland meldet Luftraumverletzung durch Russland",
+      "url": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html",
+      "source_id": "ts-europe",
+      "source_name": "tagesschau · Europa",
+      "type": "media",
+      "country": "GLOBAL",
+      "region": "GLOBAL",
+      "published_at": "2026-12-26T02:51:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "278fe18001f5dbced6e19605",
+      "title": "Nach Ende der Waffenruhe: Ukraine meldet neue Angriffe auf Kiew",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-106.html",
+      "source_id": "ts-europe",
+      "source_name": "tagesschau · Europa",
+      "type": "media",
+      "country": "GLOBAL",
+      "region": "GLOBAL",
+      "published_at": "2026-12-26T02:50:56Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "28fbfc5f50156b0644d7f4d1",
+      "title": "Christliche Gottesdienste an Weihnachten in RLP",
+      "url": "https://www.tagesschau.de/inland/regional/rheinlandpfalz/swr-christliche-gottesdienste-an-weihnachten-in-rlp-100.html",
+      "source_id": "ts-state-rp",
+      "source_name": "tagesschau · Rheinland-Pfalz",
+      "type": "media",
+      "country": "DE",
+      "region": "RP",
+      "published_at": "2026-12-26T02:00:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "0514049d75345305cc1244c9",
+      "title": "Weihnachten im Erzgebirge: \"Weihnachtsgans Auguste\" begeistert ganze Familien",
+      "url": "https://www.tagesschau.de/inland/regional/sachsen/theater-weihnachten-2026-theater-,buchholz-weihnachtsgans-auguste-kultur-news-100.html",
+      "source_id": "ts-state-sn",
+      "source_name": "tagesschau · Sachsen",
+      "type": "media",
+      "country": "DE",
+      "region": "SN",
+      "published_at": "2026-12-26T02:00:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "45fab99977a853c796c39567",
+      "title": "Innehalten zu Weihnachten: Wie eine Thüringer Meisterin die Krippe neu erfindet",
+      "url": "https://www.tagesschau.de/inland/regional/thueringen/krippe-weihnachten-jesus-christlich-handwerk,krippenbau-kloster-volkenroda-kultur-news-100.html",
+      "source_id": "ts-state-th",
+      "source_name": "tagesschau · Thüringen",
+      "type": "media",
+      "country": "DE",
+      "region": "TH",
+      "published_at": "2026-12-26T02:00:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
     {
       "id": "508b99f4533ca5bd939733c8",
       "title": "Auto versinkt im Geiseltalsee: Zwei Tote und eine Verletzte",
@@ -14,21 +545,6 @@
       "country": "DE",
       "region": "ST",
       "published_at": "2026-12-26T00:46:36Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "bdb9d4ca88d54fdf8bee5fc8",
-      "title": "Bei Mönchengladbach: Zug kollidiert mit Auto in Wickrathhahn",
-      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-bei-moenchengladbach-zug-kollidiert-mit-auto-in-wickrathhahn-100.html",
-      "source_id": "ts-state-nw",
-      "source_name": "tagesschau · Nordrhein-Westfalen",
-      "type": "media",
-      "country": "DE",
-      "region": "NW",
-      "published_at": "2026-12-26T00:45:00Z",
       "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
@@ -59,36 +575,6 @@
       "country": "GB",
       "region": "GB",
       "published_at": "2026-12-26T00:01:04Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "b98401dbd33cb98e59cd1c13",
-      "title": "Österreich: Schneefall sorgt für Lawinengefahr und abgeschnittene Orte",
-      "url": "https://www.tagesschau.de/ausland/europa/oesterreich-lawinen-schnee-100.html",
-      "source_id": "ts-europe",
-      "source_name": "tagesschau · Europa",
-      "type": "media",
-      "country": "GLOBAL",
-      "region": "GLOBAL",
-      "published_at": "2026-12-25T23:53:00Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "cb15ad536a6c9a08c6f21e5a",
-      "title": "Hier gibt es auch nach Weihnachten noch Glühwein",
-      "url": "https://www.tagesschau.de/inland/regional/rheinlandpfalz/swr-lichterglanz-und-gluehweinduft-die-schoensten-weihnachtsmaerkte-in-rheinland-pfalz-100.html",
-      "source_id": "ts-state-rp",
-      "source_name": "tagesschau · Rheinland-Pfalz",
-      "type": "media",
-      "country": "DE",
-      "region": "RP",
-      "published_at": "2026-12-25T23:00:00Z",
       "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
@@ -185,21 +671,6 @@
       "source_scope_is_event_location": false
     },
     {
-      "id": "0ed265e5d839f887cecbc5f1",
-      "title": "Böller explodiert in Brake: 12-Jähriger erleidet schwere Handverletzung",
-      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-boeller-explodiert-in-brake-12-jaehriger-erleidet-schwere-handverletzung-100.html",
-      "source_id": "ts-state-nw",
-      "source_name": "tagesschau · Nordrhein-Westfalen",
-      "type": "media",
-      "country": "DE",
-      "region": "NW",
-      "published_at": "2026-12-25T19:29:00Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
       "id": "16f79f34b112641fe7e18def",
       "title": "EU: Sorgenvoller Blick auf viele Wahlen",
       "url": "https://www.tagesschau.de/ausland/europa/eu-wahlen-2027-100.html",
@@ -216,7 +687,7 @@
     },
     {
       "id": "987bcccb437be0f022a4d55f",
-      "title": "Erinnerungen an Gelsenkirchen: Einbruchversuch in Sparkasse-Rheinberg an Weihnachten",
+      "title": "Erinnerungen an Gelsenkirchen: Einbruchsversuch in Rheinberger Sparkasse an Weihnachten",
       "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-wie-gelsenkirchen-einbruchversuch-in-sparkasse-rheinberg-an-weihnachten-100.html",
       "source_id": "ts-state-nw",
       "source_name": "tagesschau · Nordrhein-Westfalen",
@@ -351,21 +822,6 @@
       "country": "DE",
       "region": "SN",
       "published_at": "2026-12-25T17:23:43Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "c0fecb963493a481dbd76a89",
-      "title": "DSDS-Star aus Rheda-Wiedenbrück: Judith Lefeber mit nur 45 Jahren gestorben",
-      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-dsds-star-aus-rheda-wiedenbrueck-judith-lefeber-mit-nur-45-jahren-gestorben-100.html",
-      "source_id": "ts-state-nw",
-      "source_name": "tagesschau · Nordrhein-Westfalen",
-      "type": "media",
-      "country": "DE",
-      "region": "NW",
-      "published_at": "2026-12-25T17:21:00Z",
       "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
@@ -545,7 +1001,7 @@
     },
     {
       "id": "9a6e680acf77faef245b8a99",
-      "title": "Bischof warnt vor \"Shitstorm\" und \"Deathstorm\"",
+      "title": "Weihnachtspredigt: Bischof warnt vor \"Shitstorm\" und \"Deathstorm\"",
       "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-weihnachtspredigt-bischof-warnt-vor-shitstorm-und-deathstorm-100.html",
       "source_id": "ts-state-nw",
       "source_name": "tagesschau · Nordrhein-Westfalen",
@@ -1003,7 +1459,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-25T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -1018,7 +1474,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-25T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -1189,21 +1645,6 @@
       "source_scope_is_event_location": false
     },
     {
-      "id": "be62ac3ae3929851b0455d5b",
-      "title": "Greifswald: Katholische Kirche lädt an den Festtagen zum Beisammensein ein",
-      "url": "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/greifswald-katholische-kirche-laedt-an-festtagen-zu-beisammensein-ein,mvregiogreifswald-7004.html",
-      "source_id": "ts-state-mv",
-      "source_name": "tagesschau · Mecklenburg-Vorpommern",
-      "type": "media",
-      "country": "DE",
-      "region": "MV",
-      "published_at": "2026-12-25T10:00:00Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
       "id": "a3b72ace4d42d99015a663ee",
       "title": "BVB 2026: Kobel glänzt, Ryerson enttäuscht",
       "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-bvb-2026-kobel-glaenzt-ryerson-enttaeuscht-100.html",
@@ -1265,36 +1706,6 @@
       "country": "DE",
       "region": "BW",
       "published_at": "2026-12-25T09:31:35Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "5439d04d627473e21dadd689",
-      "title": "Teterow nimmt weniger Kredite auf als geplant",
-      "url": "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/teterow-nimmt-weniger-kredite-auf-als-geplant,mvregiorostock-5848.html",
-      "source_id": "ts-state-mv",
-      "source_name": "tagesschau · Mecklenburg-Vorpommern",
-      "type": "media",
-      "country": "DE",
-      "region": "MV",
-      "published_at": "2026-12-25T09:26:34Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "af18bc1a91ff977b978d3e99",
-      "title": "Ludwigslust-Parchim: Verkehrsgesellschaft baut Flotte aus",
-      "url": "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/ludwigslust-parchim-verkehrsgesellschaft-baut-flotte-aus,mvregioschwerin-7082.html",
-      "source_id": "ts-state-mv",
-      "source_name": "tagesschau · Mecklenburg-Vorpommern",
-      "type": "media",
-      "country": "DE",
-      "region": "MV",
-      "published_at": "2026-12-25T09:22:06Z",
       "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
@@ -1496,21 +1907,6 @@
       "source_scope_is_event_location": false
     },
     {
-      "id": "6a8ded73d36d72af9f26d86a",
-      "title": "Erfolgreiches Jahr für Kinos in Westmecklenburg",
-      "url": "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/erfolgreiches-jahr-fuer-kinos-in-westmecklenburg,mvregioschwerin-7080.html",
-      "source_id": "ts-state-mv",
-      "source_name": "tagesschau · Mecklenburg-Vorpommern",
-      "type": "media",
-      "country": "DE",
-      "region": "MV",
-      "published_at": "2026-12-25T07:46:17Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
       "id": "90ea7b9df128470416ec655c",
       "title": "Trump will Gesetz zu KI-Chipexporten zustimmen - China droht mit Gegenmaßnahmen",
       "url": "https://www.tagesschau.de/ausland/amerika/usa-china-streit-gesetz-ki-chips-100.html",
@@ -1520,21 +1916,6 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-25T07:40:55Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "ee9544bf27017f6c87b208a4",
-      "title": "Öffnungszeiten von Tankstelle und Bäckerei: Was hat an Weihnachten auf?",
-      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-einkaufen-zwischen-den-jahren-oeffnungszeiten-an-weihnachten-und-silvester-100.html",
-      "source_id": "ts-state-nw",
-      "source_name": "tagesschau · Nordrhein-Westfalen",
-      "type": "media",
-      "country": "DE",
-      "region": "NW",
-      "published_at": "2026-12-25T07:40:00Z",
       "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
@@ -1572,21 +1953,6 @@
       "country": "DE",
       "region": "SH",
       "published_at": "2026-12-25T07:24:01Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "28fbfc5f50156b0644d7f4d1",
-      "title": "Christliche Gottesdienste an Weihnachten in RLP",
-      "url": "https://www.tagesschau.de/inland/regional/rheinlandpfalz/swr-christliche-gottesdienste-an-weihnachten-in-rlp-100.html",
-      "source_id": "ts-state-rp",
-      "source_name": "tagesschau · Rheinland-Pfalz",
-      "type": "media",
-      "country": "DE",
-      "region": "RP",
-      "published_at": "2026-12-25T07:23:00Z",
       "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
@@ -2521,21 +2887,6 @@
       "source_scope_is_event_location": false
     },
     {
-      "id": "c696cf1e981950d2ede35f3f",
-      "title": "Heiligabend im Stall: Lammzeit auf dem Schäferhof Pranke",
-      "url": "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/heiligabend-im-stall-lammzeit-auf-dem-schaeferhof-pranke,weihnachten-724.html",
-      "source_id": "ts-state-mv",
-      "source_name": "tagesschau · Mecklenburg-Vorpommern",
-      "type": "media",
-      "country": "DE",
-      "region": "MV",
-      "published_at": "2026-12-24T13:48:58Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
       "id": "c6ac7f341456657725e2f631",
       "title": "In der Nacht zu Heiligabend: Großbrand zerstört Turnhalle im Münsterland",
       "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-grossbrand-in-metelen-turnhalle-an-in-der-nacht-zu-heiligabend-abgebrannt-100.html",
@@ -2639,21 +2990,6 @@
       "source_scope_is_event_location": false
     },
     {
-      "id": "9b28a0764e29408066390877",
-      "title": "Wieder mehrere Brände in Aachener Innenstadt",
-      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-verdacht-auf-brandstiftung-wieder-mehrere-braende-in-aachener-innenstadt-100.html",
-      "source_id": "ts-state-nw",
-      "source_name": "tagesschau · Nordrhein-Westfalen",
-      "type": "media",
-      "country": "DE",
-      "region": "NW",
-      "published_at": "2026-12-24T13:33:00Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
       "id": "a908d052eab64958c950b0ac",
       "title": "Forschungszentrum DESY plant weltweit stärkste Röntgenlichtquelle",
       "url": "https://www.tagesschau.de/inland/regional/hamburg/forschungszentrum-desy-plant-weltweit-staerkste-roentgenlichtquelle,desy-108.html",
@@ -2738,21 +3074,6 @@
       "country": "DE",
       "region": "BB",
       "published_at": "2026-12-24T12:54:44Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "5e81fb6b13732036e3356d20",
-      "title": "Lkw-Fahrer bewirft Tesla mit Eiern und blockiert Autobahn",
-      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-wildwest-auf-a2-lkw-fahrer-bewirft-tesla-mit-eiern-und-blockiert-autobahn-100.html",
-      "source_id": "ts-state-nw",
-      "source_name": "tagesschau · Nordrhein-Westfalen",
-      "type": "media",
-      "country": "DE",
-      "region": "NW",
-      "published_at": "2026-12-24T12:47:00Z",
       "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
@@ -2858,7 +3179,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-24T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -2873,7 +3194,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-24T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -2888,7 +3209,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-24T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -2903,7 +3224,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-24T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -2918,7 +3239,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-24T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -3650,21 +3971,6 @@
       "source_scope_is_event_location": false
     },
     {
-      "id": "74691556b5fa7981bb8c35d2",
-      "title": "Deputy President calls for hope and unity in Christmas message",
-      "url": "https://www.sanews.gov.za/south-africa/deputy-president-calls-hope-and-unity-christmas-message",
-      "source_id": "za-sanews",
-      "source_name": "SAnews · South African Government",
-      "type": "official",
-      "country": "ZA",
-      "region": "ZA",
-      "published_at": "2026-12-24T07:16:04Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
       "id": "5443350858eeb7f80aa3ccda",
       "title": "S. Res. 763 (ATS) - Recognizing the strategic importance of the Arctic region and supporting continued congressional engagement with Arctic allies and partners.",
       "url": "https://www.govinfo.gov/app/details/BILLS-119sres763ats",
@@ -3743,21 +4049,6 @@
           "basis": "literal_headline_mention"
         }
       ],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "fcda8ce4fed36531f181244d",
-      "title": "Keep safe this festive season: Tips for drivers, passengers and pedestrians",
-      "url": "https://www.sanews.gov.za/south-africa/keep-safe-festive-season-tips-drivers-passengers-and-pedestrians",
-      "source_id": "za-sanews",
-      "source_name": "SAnews · South African Government",
-      "type": "official",
-      "country": "ZA",
-      "region": "ZA",
-      "published_at": "2026-12-24T06:56:00Z",
-      "stale": false,
-      "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
     },
@@ -4271,21 +4562,6 @@
       "source_scope_is_event_location": false
     },
     {
-      "id": "3dd2fd2bd88d1f6482e732a1",
-      "title": "Amoktat an Thüringer Schule: Verdächtiger aus SH soll rechtsextrem sein",
-      "url": "https://www.tagesschau.de/inland/regional/schleswigholstein/amoktat-an-thueringer-schule-verdaechtiger-aus-sh-soll-rechtsextrem-sein,gewalttat-128.html",
-      "source_id": "ts-sh",
-      "source_name": "tagesschau · Schleswig-Holstein",
-      "type": "media",
-      "country": "DE",
-      "region": "SH",
-      "published_at": "2026-12-23T19:29:54Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
       "id": "3c88bcb546bbbf2e20563ac8",
       "title": "Kretschmann: \"Eigentlich würde ich gerne mal mit Bundeskanzler Merz reden\"",
       "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/swr-kretschmann-eigentlich-wuerde-ich-gerne-mal-mit-bundeskanzler-merz-reden-100.html",
@@ -4741,21 +5017,6 @@
       "source_scope_is_event_location": false
     },
     {
-      "id": "4b12819f4a1626586218a624",
-      "title": "\"Ernstzunehmende Gefahr\": Hornisgrinde-Wolf darf doch wieder geschossen werden",
-      "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/swr-hornisgrinde-wolf-darf-vorerst-nicht-erschossen-werden-100.html",
-      "source_id": "ts-state-bw",
-      "source_name": "tagesschau · Baden-Württemberg",
-      "type": "media",
-      "country": "DE",
-      "region": "BW",
-      "published_at": "2026-12-23T16:33:00Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
       "id": "9006634953965116d568b5cb",
       "title": "Mordanklage nach Angriff auf das Jugendamt Finsterwalde",
       "url": "https://www.tagesschau.de/inland/regional/brandenburg/rbb-mordanklage-nach-angriff-auf-das-jugendamt-finsterwalde-102.html",
@@ -4937,36 +5198,6 @@
       "country": "BR",
       "region": "BR",
       "published_at": "2026-12-23T15:56:00Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "73ace5d73c1a3d210fbff0a0",
-      "title": "Heidenheimer Fechtertage abgesagt: \"Ich bin etwas in Schockstarre\"",
-      "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/swr-heidenheimer-fechtertage-abgesagt-ich-bin-etwas-in-schockstarre-102.html",
-      "source_id": "ts-state-bw",
-      "source_name": "tagesschau · Baden-Württemberg",
-      "type": "media",
-      "country": "DE",
-      "region": "BW",
-      "published_at": "2026-12-23T15:55:43Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "fb58dbd85569fd6a6eb97887",
-      "title": "Gewürgt bis zur Bewusstlosigkeit: Zwölfjähriger in Aalen bei \"Blackout Challenge\" verletzt",
-      "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/swr-gewuergt-bis-zur-bewusstlosigkeit-zwoelfjaehriger-in-aalen-bei-blackout-challenge-verletzt-100.html",
-      "source_id": "ts-state-bw",
-      "source_name": "tagesschau · Baden-Württemberg",
-      "type": "media",
-      "country": "DE",
-      "region": "BW",
-      "published_at": "2026-12-23T15:49:00Z",
       "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
@@ -5977,7 +6208,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-23T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -5992,7 +6223,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-23T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -6007,7 +6238,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-23T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -6022,7 +6253,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-23T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -6037,7 +6268,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-23T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -6052,7 +6283,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-23T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -6076,8 +6307,8 @@
       "id": "483b32d61f711e09895a85dc",
       "title": "Serbiens Studentenliste nominiert Wirtschaftsprofessor als Premier",
       "url": "https://www.tagesschau.de/ausland/europa/soskic-neuer-premier-in-serbien-100.html",
-      "source_id": "ts-europe",
-      "source_name": "tagesschau · Europa",
+      "source_id": "ts-world",
+      "source_name": "tagesschau · Ausland",
       "type": "media",
       "country": "GLOBAL",
       "region": "GLOBAL",
@@ -6576,8 +6807,8 @@
       "id": "1916959d73fa7350a018dfd1",
       "title": "Serbien: Studentische Liste nominiert Dejan Soskic als Regierungschef",
       "url": "https://www.tagesschau.de/ausland/europa/serbien-ministerpraesident-100.html",
-      "source_id": "ts-europe",
-      "source_name": "tagesschau · Europa",
+      "source_id": "ts-world",
+      "source_name": "tagesschau · Ausland",
       "type": "media",
       "country": "GLOBAL",
       "region": "GLOBAL",
@@ -7829,21 +8060,6 @@
       "source_scope_is_event_location": false
     },
     {
-      "id": "18d562cf53c844d5d5ae838a",
-      "title": "Unfall auf A67: Reisebus fährt am Darmstädter Kreuz auf Autos auf",
-      "url": "https://www.tagesschau.de/inland/regional/hessen/hr-mehrere-leichtverletzte-unfall-mit-reisebus-am-darmstaedter-kreuz-100.html",
-      "source_id": "ts-state-he",
-      "source_name": "tagesschau · Hessen",
-      "type": "media",
-      "country": "DE",
-      "region": "HE",
-      "published_at": "2026-12-22T16:11:33Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
       "id": "16f5d41259fcafed8c77b91a",
       "title": "Keine Sternsinger bei der AfD-Regierung: Bistum zieht klare Grenze",
       "url": "https://www.tagesschau.de/inland/regional/sachsenanhalt/kein-besuch-afd-staatskanzlei-kirche,sternsinger-siegmund-100.html",
@@ -8428,7 +8644,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-22T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -8443,7 +8659,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-22T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -8458,7 +8674,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-22T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -8473,7 +8689,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-22T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -8488,7 +8704,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-22T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -8503,7 +8719,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-22T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -8965,21 +9181,6 @@
       "source_scope_is_event_location": false
     },
     {
-      "id": "4d9f6329eff872fd6592bf7f",
-      "title": "Spanien: Rekord für Tourismus - Rund 100 Millionen Besucher in 2026",
-      "url": "https://www.tagesschau.de/ausland/europa/spanien-tourismus-rekord-100.html",
-      "source_id": "ts-world",
-      "source_name": "tagesschau · Ausland",
-      "type": "media",
-      "country": "GLOBAL",
-      "region": "GLOBAL",
-      "published_at": "2026-12-22T08:29:09Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
       "id": "36a10a731de6528a94b5155c",
       "title": "Iran meldet neue Angriffe auf US-Ziele in Kuwait",
       "url": "https://www.tagesschau.de/ausland/asien/angriffe-kuwait-irak-100.html",
@@ -9151,21 +9352,6 @@
       "source_scope_is_event_location": false
     },
     {
-      "id": "6f4ca9d4969fd3908dd29ab0",
-      "title": "Großbrand in Mittelsachsen: Vier Verletzte nach Feuer in Landwirtschaftsbetrieb",
-      "url": "https://www.tagesschau.de/inland/regional/sachsen/feuer-verletzte,brand-landwirtschaft-rosswein-100.html",
-      "source_id": "ts-state-sn",
-      "source_name": "tagesschau · Sachsen",
-      "type": "media",
-      "country": "DE",
-      "region": "SN",
-      "published_at": "2026-12-22T06:30:43Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
       "id": "a5ad254d9c1beb383abb863d",
       "title": "Bremer Beschäftigte von Thermo Fisher streiken weiter",
       "url": "https://www.tagesschau.de/inland/regional/bremen/rb-bremer-beschaeftigte-von-thermo-fisher-streiken-weiter-100.html",
@@ -9175,21 +9361,6 @@
       "country": "DE",
       "region": "HB",
       "published_at": "2026-12-22T06:14:00Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "e75cbfc0bd78a41b5665d78e",
-      "title": "EU-Asylpolitik: Italien nimmt Asylbewerber zurück - und dann?",
-      "url": "https://www.tagesschau.de/ausland/europa/italien-ruecknahme-asylbewerber-odyssee-100.html",
-      "source_id": "ts-world",
-      "source_name": "tagesschau · Ausland",
-      "type": "media",
-      "country": "GLOBAL",
-      "region": "GLOBAL",
-      "published_at": "2026-12-22T06:11:22Z",
       "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
@@ -9280,21 +9451,6 @@
       "country": "DE",
       "region": "SL",
       "published_at": "2026-12-22T04:26:00Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "00d38aec603f8b8c414a18a5",
-      "title": "Auch an Weihnachten: Bestatter Niklas Leuschen ist für Familien da",
-      "url": "https://www.tagesschau.de/inland/regional/rheinlandpfalz/swr-auch-an-weihnachten-bestatter-niklas-leuschen-ist-fuer-familien-da-100.html",
-      "source_id": "ts-state-rp",
-      "source_name": "tagesschau · Rheinland-Pfalz",
-      "type": "media",
-      "country": "DE",
-      "region": "RP",
-      "published_at": "2026-12-22T04:00:27Z",
       "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
@@ -10274,7 +10430,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-21T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -10289,7 +10445,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-21T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -10304,7 +10460,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-21T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -10319,7 +10475,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-21T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -10334,7 +10490,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-21T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -10349,7 +10505,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-21T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -10471,28 +10627,6 @@
       "published_at": "2026-12-21T10:00:00Z",
       "stale": false,
       "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "19c52672979628a899ee8d95",
-      "title": "Wieder keine „weiße Weihnacht” im Saarland",
-      "url": "https://www.tagesschau.de/inland/regional/saarland/sr-wieder-keine-weisse-weihnacht-im-saarland-102.html",
-      "source_id": "ts-state-sl",
-      "source_name": "tagesschau · Saarland",
-      "type": "media",
-      "country": "DE",
-      "region": "SL",
-      "published_at": "2026-12-21T09:31:00Z",
-      "stale": false,
-      "geo_mentions": [
-        {
-          "id": "DE-SL",
-          "name": "Saarland",
-          "level": "federal_state",
-          "basis": "literal_headline_mention"
-        }
-      ],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
     },
@@ -10628,28 +10762,6 @@
       "published_at": "2026-12-21T07:47:29Z",
       "stale": false,
       "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "93282bd6b776eabeb33e3d38",
-      "title": "Staatsanwaltschaft in Berlin ist überfordert",
-      "url": "https://www.tagesschau.de/inland/regional/berlin/rbb-staatsanwaltschaft-in-berlin-ist-ueberfordert-100.html",
-      "source_id": "ts-state-be",
-      "source_name": "tagesschau · Berlin",
-      "type": "media",
-      "country": "DE",
-      "region": "BE",
-      "published_at": "2026-12-21T07:46:19Z",
-      "stale": false,
-      "geo_mentions": [
-        {
-          "id": "DE-BE",
-          "name": "Berlin",
-          "level": "federal_state",
-          "basis": "literal_headline_mention"
-        }
-      ],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
     },
@@ -10864,21 +10976,6 @@
       "source_scope_is_event_location": false
     },
     {
-      "id": "c5f72c1edad9632ae2d94299",
-      "title": "A100-Verlängerung nach Friedrichshain: Machbarkeitsstudie verzögert sich",
-      "url": "https://www.tagesschau.de/inland/regional/berlin/rbb-a100-verlaengerung-nach-friedrichshain-machbarkeitsstudie-verzoegert-sich-102.html",
-      "source_id": "ts-state-be",
-      "source_name": "tagesschau · Berlin",
-      "type": "media",
-      "country": "DE",
-      "region": "BE",
-      "published_at": "2026-12-20T12:04:51Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
       "id": "9199ce4f1228fdf544011b65",
       "title": "‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169037",
@@ -10888,7 +10985,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-20T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -10903,7 +11000,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-20T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -10963,21 +11060,6 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-20T08:17:01Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "5f36f0ea64ac29bed5b4a3ab",
-      "title": "Angriffe auf Ecuadors Fischer: \"Das Meer ist zum Schlachtfeld geworden\"",
-      "url": "https://www.tagesschau.de/ausland/amerika/ecuador-fischer-us-kampf-gegen-drogen-100.html",
-      "source_id": "ts-americas",
-      "source_name": "tagesschau · Amerika",
-      "type": "media",
-      "country": "GLOBAL",
-      "region": "GLOBAL",
-      "published_at": "2026-12-20T07:46:03Z",
       "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
@@ -11073,21 +11155,6 @@
       "source_scope_is_event_location": false
     },
     {
-      "id": "4974e3e26abf7d3014c8585c",
-      "title": "Nach überstimmtem Trump-Veto - Oklahoma klagt wegen Epstein-Akten",
-      "url": "https://www.tagesschau.de/ausland/amerika/oklahoma-reicht-klage-wegen-epstein-akten-an-100.html",
-      "source_id": "ts-americas",
-      "source_name": "tagesschau · Amerika",
-      "type": "media",
-      "country": "GLOBAL",
-      "region": "GLOBAL",
-      "published_at": "2026-12-19T14:36:27Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
       "id": "aa3d03ff453fe4c1b2292a4c",
       "title": "Kappt Israel die \"Lebensader\" palästinensischer Banken?",
       "url": "https://www.tagesschau.de/ausland/asien/westjordanland-israel-banken-100.html",
@@ -11118,28 +11185,6 @@
       "source_scope_is_event_location": false
     },
     {
-      "id": "d4a95556a6f67c384edf04fc",
-      "title": "AfD Sachsen-Anhalt: Innenminister bestätigt Kurs zum Waffenentzug",
-      "url": "https://www.tagesschau.de/inland/regional/sachsenanhalt/update-afd-waffen-gericht-erlaubnis-waffenentzug,landesregierung-verfassungsschutz-oberverwaltungsgericht-100.html",
-      "source_id": "ts-state-st",
-      "source_name": "tagesschau · Sachsen-Anhalt",
-      "type": "media",
-      "country": "DE",
-      "region": "ST",
-      "published_at": "2026-12-19T12:04:35Z",
-      "stale": false,
-      "geo_mentions": [
-        {
-          "id": "DE-ST",
-          "name": "Sachsen-Anhalt",
-          "level": "federal_state",
-          "basis": "literal_headline_mention"
-        }
-      ],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
       "id": "2d8f7da674f803c04c9dd88f",
       "title": "Deepfakes: When proving the truth becomes harder than creating a lie",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169022",
@@ -11149,7 +11194,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-19T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -11644,7 +11689,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-18T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -11659,7 +11704,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-18T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -11764,21 +11809,6 @@
       "country": "LU",
       "region": "LU",
       "published_at": "2026-12-18T10:00:00Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "ffc7abb9731b8a3b1cedf002",
-      "title": "Länder-Antrag im Bundesrat zur AfD: Dobrindt legt Gegenvorschlag vor",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-afd-gegenvorschlag-dobrindt-100.html",
-      "source_id": "ts-politics",
-      "source_name": "tagesschau · Innenpolitik",
-      "type": "media",
-      "country": "DE",
-      "region": "DE",
-      "published_at": "2026-12-18T09:49:53Z",
       "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
@@ -11891,21 +11921,6 @@
       "country": "DE",
       "region": "HB",
       "published_at": "2026-12-18T05:58:00Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "f8c388c7ceeddd68cec3ef3f",
-      "title": "Musical in Suhl feiert Rennsteiglied-Schöpfer Herbert Roth",
-      "url": "https://www.tagesschau.de/inland/regional/thueringen/premiere-musical-rennsteiglied-ddr,herbert-roth-kultur-news-100.html",
-      "source_id": "ts-state-th",
-      "source_name": "tagesschau · Thüringen",
-      "type": "media",
-      "country": "DE",
-      "region": "TH",
-      "published_at": "2026-12-18T02:00:00Z",
       "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
@@ -12281,21 +12296,6 @@
       "country": "DE",
       "region": "DE",
       "published_at": "2026-12-17T05:00:38Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "281bc429e07122c732a1f90f",
-      "title": "EU-Gipfel: Beitrittsverhandlungen mit Ukraine sollen weiter vorangehen",
-      "url": "https://www.tagesschau.de/ausland/europa/eu-ukraine-beitritt-100.html",
-      "source_id": "ts-world",
-      "source_name": "tagesschau · Ausland",
-      "type": "media",
-      "country": "GLOBAL",
-      "region": "GLOBAL",
-      "published_at": "2026-12-17T04:41:32Z",
       "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
@@ -19198,40 +19198,40 @@
       "state": "ok",
       "count": 15,
       "attempts": 1,
-      "last_success_at": "2026-12-26T01:41:59.887684Z",
+      "last_success_at": "2026-12-26T08:32:10.215175Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 186
+      "observed_checks": 187
     },
     {
       "id": "bt-hib",
       "state": "ok",
       "count": 15,
       "attempts": 1,
-      "last_success_at": "2026-12-26T01:41:59.887684Z",
+      "last_success_at": "2026-12-26T08:32:10.215175Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 186
+      "observed_checks": 187
     },
     {
       "id": "bt-press",
       "state": "ok",
       "count": 15,
       "attempts": 1,
-      "last_success_at": "2026-12-26T01:41:59.887684Z",
+      "last_success_at": "2026-12-26T08:32:10.215175Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 186
+      "observed_checks": 187
     },
     {
       "id": "breg",
       "state": "ok",
       "count": 20,
       "attempts": 1,
-      "last_success_at": "2026-12-26T01:41:59.887684Z",
+      "last_success_at": "2026-12-26T08:32:10.215175Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 186
+      "observed_checks": 187
     },
     {
       "id": "sh-press",
@@ -19239,9 +19239,9 @@
       "count": 0,
       "attempts": 2,
       "error": "URLError",
-      "consecutive_failures": 45,
+      "consecutive_failures": 46,
       "observed_success_pct": 3.2,
-      "observed_checks": 186,
+      "observed_checks": 187,
       "last_success_at": "2026-12-13T14:59:25.693453Z"
     },
     {
@@ -19250,9 +19250,9 @@
       "count": 0,
       "attempts": 2,
       "error": "URLError",
-      "consecutive_failures": 45,
+      "consecutive_failures": 46,
       "observed_success_pct": 2.7,
-      "observed_checks": 186,
+      "observed_checks": 187,
       "last_success_at": "2026-12-13T14:59:25.693453Z"
     },
     {
@@ -19260,61 +19260,60 @@
       "state": "ok",
       "count": 26,
       "attempts": 1,
-      "last_success_at": "2026-12-26T01:41:59.887684Z",
+      "last_success_at": "2026-12-26T08:32:10.215175Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 186
+      "observed_checks": 187
     },
     {
       "id": "ts-europe",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-12-26T01:41:59.887684Z",
+      "last_success_at": "2026-12-26T08:32:10.215175Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 186
+      "observed_checks": 187
     },
     {
       "id": "ts-world",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-26T01:41:59.887684Z",
+      "last_success_at": "2026-12-26T08:32:10.215175Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 186
+      "observed_checks": 187
     },
     {
       "id": "ts-sh",
       "state": "ok",
       "count": 18,
-      "attempts": 2,
-      "last_success_at": "2026-12-26T01:41:59.887684Z",
+      "attempts": 1,
+      "last_success_at": "2026-12-26T08:32:10.215175Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 186
+      "observed_checks": 187
     },
     {
       "id": "ts-fact",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-26T01:41:59.887684Z",
+      "last_success_at": "2026-12-26T08:32:10.215175Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 186
+      "observed_checks": 187
     },
     {
       "id": "un-world",
-      "state": "failed",
-      "count": 0,
+      "state": "ok",
+      "count": 30,
       "attempts": 1,
-      "error": "ParseError",
-      "consecutive_failures": 1,
-      "observed_success_pct": 60.2,
-      "observed_checks": 186,
-      "last_success_at": "2026-12-25T21:32:47.919127Z"
+      "last_success_at": "2026-12-26T08:32:10.215175Z",
+      "consecutive_failures": 0,
+      "observed_success_pct": 60.4,
+      "observed_checks": 187
     },
     {
       "id": "un-geneva",
@@ -19330,230 +19329,230 @@
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-26T01:41:59.887684Z",
+      "last_success_at": "2026-12-26T08:32:10.215175Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 186
+      "observed_checks": 187
     },
     {
       "id": "ts-state-by",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-26T01:41:59.887684Z",
+      "last_success_at": "2026-12-26T08:32:10.215175Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 186
+      "observed_checks": 187
     },
     {
       "id": "ts-state-be",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-26T01:41:59.887684Z",
+      "last_success_at": "2026-12-26T08:32:10.215175Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 186
+      "observed_checks": 187
     },
     {
       "id": "ts-state-bb",
       "state": "ok",
       "count": 35,
-      "attempts": 2,
-      "last_success_at": "2026-12-26T01:41:59.887684Z",
+      "attempts": 1,
+      "last_success_at": "2026-12-26T08:32:10.215175Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 186
+      "observed_checks": 187
     },
     {
       "id": "ts-state-hb",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-12-26T01:41:59.887684Z",
+      "last_success_at": "2026-12-26T08:32:10.215175Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 186
+      "observed_checks": 187
     },
     {
       "id": "ts-state-hh",
       "state": "ok",
       "count": 11,
       "attempts": 1,
-      "last_success_at": "2026-12-26T01:41:59.887684Z",
+      "last_success_at": "2026-12-26T08:32:10.215175Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 186
+      "observed_checks": 187
     },
     {
       "id": "ts-state-he",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-26T01:41:59.887684Z",
+      "last_success_at": "2026-12-26T08:32:10.215175Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 186
+      "observed_checks": 187
     },
     {
       "id": "ts-state-mv",
       "state": "ok",
-      "count": 14,
+      "count": 15,
       "attempts": 1,
-      "last_success_at": "2026-12-26T01:41:59.887684Z",
+      "last_success_at": "2026-12-26T08:32:10.215175Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 186
+      "observed_checks": 187
     },
     {
       "id": "ts-state-ni",
       "state": "ok",
       "count": 26,
       "attempts": 1,
-      "last_success_at": "2026-12-26T01:41:59.887684Z",
+      "last_success_at": "2026-12-26T08:32:10.215175Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 186
+      "observed_checks": 187
     },
     {
       "id": "ts-state-nw",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-26T01:41:59.887684Z",
+      "last_success_at": "2026-12-26T08:32:10.215175Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 186
+      "observed_checks": 187
     },
     {
       "id": "ts-state-rp",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-26T01:41:59.887684Z",
+      "last_success_at": "2026-12-26T08:32:10.215175Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 186
+      "observed_checks": 187
     },
     {
       "id": "ts-state-sl",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-26T01:41:59.887684Z",
+      "last_success_at": "2026-12-26T08:32:10.215175Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 186
+      "observed_checks": 187
     },
     {
       "id": "ts-state-sn",
       "state": "ok",
-      "count": 17,
+      "count": 18,
       "attempts": 1,
-      "last_success_at": "2026-12-26T01:41:59.887684Z",
+      "last_success_at": "2026-12-26T08:32:10.215175Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 186
+      "observed_checks": 187
     },
     {
       "id": "ts-state-st",
       "state": "ok",
-      "count": 16,
+      "count": 15,
       "attempts": 1,
-      "last_success_at": "2026-12-26T01:41:59.887684Z",
+      "last_success_at": "2026-12-26T08:32:10.215175Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 186
+      "observed_checks": 187
     },
     {
       "id": "ts-state-th",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-26T01:41:59.887684Z",
+      "last_success_at": "2026-12-26T08:32:10.215175Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 186
+      "observed_checks": 187
     },
     {
       "id": "ts-inland",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-26T01:41:59.887684Z",
+      "last_success_at": "2026-12-26T08:32:10.215175Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 186
+      "observed_checks": 187
     },
     {
       "id": "ts-investigativ",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-26T01:41:59.887684Z",
+      "last_success_at": "2026-12-26T08:32:10.215175Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 186
+      "observed_checks": 187
     },
     {
       "id": "ts-africa",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-12-26T01:41:59.887684Z",
+      "last_success_at": "2026-12-26T08:32:10.215175Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 186
+      "observed_checks": 187
     },
     {
       "id": "ts-asia",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-12-26T01:41:59.887684Z",
+      "last_success_at": "2026-12-26T08:32:10.215175Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 186
+      "observed_checks": 187
     },
     {
       "id": "ts-americas",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-12-26T01:41:59.887684Z",
+      "last_success_at": "2026-12-26T08:32:10.215175Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 186
+      "observed_checks": 187
     },
     {
       "id": "ts-oceania",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-12-26T01:41:59.887684Z",
+      "last_success_at": "2026-12-26T08:32:10.215175Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 186
+      "observed_checks": 187
     },
     {
       "id": "eu-commission-en",
       "state": "ok",
       "count": 10,
       "attempts": 1,
-      "last_success_at": "2026-12-26T01:41:59.887684Z",
+      "last_success_at": "2026-12-26T08:32:10.215175Z",
       "consecutive_failures": 0,
       "observed_success_pct": 97.3,
-      "observed_checks": 186
+      "observed_checks": 187
     },
     {
       "id": "eu-council-en",
       "state": "ok",
       "count": 20,
       "attempts": 1,
-      "last_success_at": "2026-12-26T01:41:59.887684Z",
+      "last_success_at": "2026-12-26T08:32:10.215175Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 186
+      "observed_checks": 187
     },
     {
       "id": "ndr-sh",
@@ -19697,130 +19696,130 @@
       "state": "ok",
       "count": 10,
       "attempts": 1,
-      "last_success_at": "2026-12-26T01:41:59.887684Z",
+      "last_success_at": "2026-12-26T08:32:10.215175Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 181
+      "observed_checks": 182
     },
     {
       "id": "uk-government-news",
       "state": "ok",
       "count": 20,
       "attempts": 1,
-      "last_success_at": "2026-12-26T01:41:59.887684Z",
+      "last_success_at": "2026-12-26T08:32:10.215175Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 92
+      "observed_checks": 93
     },
     {
       "id": "lu-government-news",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-26T01:41:59.887684Z",
+      "last_success_at": "2026-12-26T08:32:10.215175Z",
       "consecutive_failures": 0,
       "observed_success_pct": 98.9,
-      "observed_checks": 92
+      "observed_checks": 93
     },
     {
       "id": "no-government-news",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-26T01:41:59.887684Z",
+      "last_success_at": "2026-12-26T08:32:10.215175Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 92
+      "observed_checks": 93
     },
     {
       "id": "br-agencia-politica",
       "state": "ok",
       "count": 10,
       "attempts": 1,
-      "last_success_at": "2026-12-26T01:41:59.887684Z",
+      "last_success_at": "2026-12-26T08:32:10.215175Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 92
+      "observed_checks": 93
     },
     {
       "id": "us-govinfo-bills",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-26T01:41:59.887684Z",
+      "last_success_at": "2026-12-26T08:32:10.215175Z",
       "consecutive_failures": 0,
       "observed_success_pct": 98.9,
-      "observed_checks": 92
+      "observed_checks": 93
     },
     {
       "id": "us-govinfo-presidential",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-26T01:41:59.887684Z",
+      "last_success_at": "2026-12-26T08:32:10.215175Z",
       "consecutive_failures": 0,
       "observed_success_pct": 98.9,
-      "observed_checks": 92
+      "observed_checks": 93
     },
     {
       "id": "ca-government-news",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-26T01:41:59.887684Z",
+      "last_success_at": "2026-12-26T08:32:10.215175Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 92
+      "observed_checks": 93
     },
     {
       "id": "es-cabinet-news",
       "state": "ok",
       "count": 4,
       "attempts": 1,
-      "last_success_at": "2026-12-26T01:41:59.887684Z",
+      "last_success_at": "2026-12-26T08:32:10.215175Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 92
+      "observed_checks": 93
     },
     {
       "id": "ie-parliament-press",
       "state": "ok",
       "count": 30,
       "attempts": 1,
-      "last_success_at": "2026-12-26T01:41:59.887684Z",
+      "last_success_at": "2026-12-26T08:32:10.215175Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 92
+      "observed_checks": 93
     },
     {
       "id": "se-riksdag-bills",
       "state": "ok",
       "count": 20,
       "attempts": 1,
-      "last_success_at": "2026-12-26T01:41:59.887684Z",
+      "last_success_at": "2026-12-26T08:32:10.215175Z",
       "consecutive_failures": 0,
       "observed_success_pct": 98.8,
-      "observed_checks": 85
+      "observed_checks": 86
     },
     {
       "id": "se-riksdag-decisions",
       "state": "ok",
       "count": 20,
       "attempts": 1,
-      "last_success_at": "2026-12-26T01:41:59.887684Z",
+      "last_success_at": "2026-12-26T08:32:10.215175Z",
       "consecutive_failures": 0,
       "observed_success_pct": 98.8,
-      "observed_checks": 85
+      "observed_checks": 86
     },
     {
       "id": "no-storting-news",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-26T01:41:59.887684Z",
+      "last_success_at": "2026-12-26T08:32:10.215175Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 85
+      "observed_checks": 86
     },
     {
       "id": "dk-folketing-sessions",
@@ -19836,20 +19835,20 @@
       "state": "ok",
       "count": 20,
       "attempts": 1,
-      "last_success_at": "2026-12-26T01:41:59.887684Z",
+      "last_success_at": "2026-12-26T08:32:10.215175Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 85
+      "observed_checks": 86
     },
     {
       "id": "za-sanews",
       "state": "ok",
       "count": 10,
       "attempts": 1,
-      "last_success_at": "2026-12-26T01:41:59.887684Z",
+      "last_success_at": "2026-12-26T08:32:10.215175Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 73
+      "observed_checks": 74
     },
     {
       "id": "be-federal-news",
@@ -19857,9 +19856,9 @@
       "count": 0,
       "attempts": 1,
       "error": "HTTP 403",
-      "consecutive_failures": 70,
+      "consecutive_failures": 71,
       "observed_success_pct": 4.1,
-      "observed_checks": 73,
+      "observed_checks": 74,
       "last_success_at": "2026-11-17T19:51:46.389885Z"
     },
     {
@@ -19867,10 +19866,10 @@
       "state": "ok",
       "count": 2,
       "attempts": 1,
-      "last_success_at": "2026-12-26T01:41:59.887684Z",
+      "last_success_at": "2026-12-26T08:32:10.215175Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 73
+      "observed_checks": 74
     },
     {
       "id": "gr-civilprotection",
@@ -19878,9 +19877,9 @@
       "count": 0,
       "attempts": 1,
       "error": "HTTP 403",
-      "consecutive_failures": 70,
+      "consecutive_failures": 71,
       "observed_success_pct": 4.1,
-      "observed_checks": 73,
+      "observed_checks": 74,
       "last_success_at": "2026-11-17T19:51:46.389885Z"
     },
     {
@@ -19888,30 +19887,30 @@
       "state": "ok",
       "count": 5,
       "attempts": 1,
-      "last_success_at": "2026-12-26T01:41:59.887684Z",
+      "last_success_at": "2026-12-26T08:32:10.215175Z",
       "consecutive_failures": 0,
-      "observed_success_pct": 67.1,
-      "observed_checks": 73
+      "observed_success_pct": 67.6,
+      "observed_checks": 74
     },
     {
       "id": "fr-service-public",
       "state": "ok",
       "count": 10,
       "attempts": 1,
-      "last_success_at": "2026-12-26T01:41:59.887684Z",
+      "last_success_at": "2026-12-26T08:32:10.215175Z",
       "consecutive_failures": 0,
       "observed_success_pct": 98.6,
-      "observed_checks": 73
+      "observed_checks": 74
     },
     {
       "id": "id-cabinet-news",
       "state": "ok",
       "count": 10,
       "attempts": 1,
-      "last_success_at": "2026-12-26T01:41:59.887684Z",
+      "last_success_at": "2026-12-26T08:32:10.215175Z",
       "consecutive_failures": 0,
       "observed_success_pct": 97.3,
-      "observed_checks": 73
+      "observed_checks": 74
     }
   ],
   "errors": [
@@ -19926,11 +19925,6 @@
       "attempts": 2
     },
     {
-      "id": "un-world",
-      "error": "ParseError",
-      "attempts": 1
-    },
-    {
       "id": "be-federal-news",
       "error": "HTTP 403",
       "attempts": 1
@@ -19943,11 +19937,11 @@
   ],
   "summary": {
     "active": 56,
-    "ok": 51,
-    "retried": 4,
-    "failed": 5,
-    "fresh_articles": 1136,
-    "stale_articles": 100,
+    "ok": 52,
+    "retried": 2,
+    "failed": 4,
+    "fresh_articles": 1166,
+    "stale_articles": 70,
     "headline_similarity_groups": 2,
     "literal_geo_mentions": 88
   },
