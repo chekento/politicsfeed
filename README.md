@@ -2,15 +2,20 @@
 
 **[To-do-Liste (HTML)](docs/repository/todo.html)** · **[Versionsarchiv & Changelog (HTML)](docs/repository/versions.html)** · [Offene Tickets](https://github.com/chekento/politicsfeed/issues)
 
-Mit PoliticsFeed kannst du politische Nachrichten bis zum ursprünglichen Herausgeber verfolgen, Wahlergebnisse vergleichen und nachsehen, welche Institution für ein Land zuständig ist. Die App läuft auf Android und im Browser.
+<h2 align="center">Politik verstehen. Weltweit recherchieren.</h2>
+<p align="center">Politische Nachrichten · Weltatlas · Wahlarchiv · Parlamente · Medien</p>
+
+PoliticsFeed verbindet internationale politische Nachrichten mit quellenbelegten Wahldaten und institutionellen Informationen. Die App läuft auf Android und im Browser. Originalquellen, Datenstand und nachvollziehbare Recherche stehen im Mittelpunkt.
+
+| Plattform | Aktueller Teststand | Veröffentlichung |
+| --- | --- | --- |
+| Android und Browser | Lab 0.1.59 · 25.12.2026 | Privater Test; öffentliche Version 1.0 in Vorbereitung |
 
 **[PoliticsFeed-0.1.59-lab.apk](https://github.com/chekento/politicsfeed/releases/download/v0.1.59-lab/PoliticsFeed-0.1.59-lab.apk)** · [Lab 0.1.59 mit Prüfsumme](https://github.com/chekento/politicsfeed/releases/tag/v0.1.59-lab) · [Quellstand](https://github.com/chekento/politicsfeed/tree/v0.1.59-lab) · [Anleitung](https://github.com/chekento/politicsfeed/blob/v0.1.59-lab/docs/NEWSROOM-RELEASE-DESK.md)
 
 **Privater Android-Test vom 25. Dezember 2026.** Melde dich mit einem GitHub-Konto an, das auf dieses Repository zugreifen kann. Öffne die heruntergeladene APK unter Android, um eine vorhandene Lab-Installation mit gleicher Signatur direkt zu aktualisieren. Im Menü oben rechts findest du die Versionsnummer und die manuelle Updateprüfung.
 
 ## PoliticsFeed im Überblick
-
-<p align="center"><a href="docs/repository/dashboard.webp"><img src="docs/repository/dashboard.webp" width="320" alt="PoliticsFeed Dashboard mit Weltkarte und Nachrichten"></a></p>
 
 <table>
 <tr><td align="center"><a href="docs/repository/lab58-phone.jpg"><img src="docs/repository/lab58-phone.jpg" width="230" alt="Android Newsroom"></a><br><b>Newsroom</b><br>Quellen, Suche und Übersetzung</td><td align="center"><a href="docs/repository/lab59-channels.jpg"><img src="docs/repository/lab59-channels.jpg" width="230" alt="YouTube-Kanalauswahl"></a><br><b>Medien</b><br>Kanäle und Favoriten</td><td align="center"><a href="docs/repository/lab58-videos.jpg"><img src="docs/repository/lab58-videos.jpg" width="230" alt="Videotitel in Android"></a><br><b>Video-News</b><br>Aktuelle Titel auf Abruf</td></tr>
@@ -81,7 +86,7 @@ Auf der Startseite zeigt dir die Karte über der Schlagzeile, aus welchem Land d
 
 Die [Paketprüfung](https://github.com/chekento/politicsfeed/actions/runs/51808336285) und der [Browsertest](https://github.com/chekento/politicsfeed/actions/runs/51808214158) sind auf GitHub dokumentiert. Beim [Android-Kanaltest](https://github.com/chekento/politicsfeed/actions/runs/51781214129) wurden 15 Titel der Tagesschau in der App angezeigt. Der [Android-15-Testlauf für das Update von 0.1.58 auf 0.1.59](https://github.com/chekento/politicsfeed/actions/runs/51808336132) dokumentiert die Installationsprüfung. Die [Alpha 0.1.25](https://github.com/chekento/politicsfeed/releases/tag/v0.1.25-alpha) bleibt ein eigener Installationskanal. [Früherer Entwicklungszweig](https://github.com/chekento/politicsfeed/tree/development/election-archives-source-20261123)
 
-## Weitere Ansichten vom 25. November 2026
+## Orientierung in der App
 
 Vom **Dashboard** gelangst du in den Newsroom oder zur Karte. Im **Wahlzentrum** kannst du beispielsweise die deutsche Wahlbeteiligung mit dem EU-Wert desselben Jahres vergleichen. Ein nationaler Wahlbericht führt weiter zu den **Parlamentskammern** und zu den Regierungsquellen des gewählten Landes. Alle drei Ansichten lassen sich per Klick vergrößern.
 
@@ -97,6 +102,30 @@ Vom **Dashboard** gelangst du in den Newsroom oder zur Karte. Im **Wahlzentrum**
 | Deutschland vor Ort | Vom Bundesland über den Kreis bis zur Gemeinde. Das Verzeichnis umfasst 16 Länder, 401 Kreise und 10.747 Gemeinden. Die Region lässt sich manuell wählen. |
 
 Die mitgelieferten Register und Wahlarchive lassen sich offline lesen. Über einen verbundenen Datenserver kann die App neuere Datenpakete übernehmen. Zur Veröffentlichungsreife gehören noch der produktive Datenserver, die Quellenfreigaben und die Prüfung auf einem physischen Android-Gerät. [Fortschritt aller 92 Teilziele](https://github.com/chekento/politicsfeed/blob/development/election-archives-source-20261123/docs/PROGRESS-DETAIL.md) · [Datenherkunft der Kammerprofile](https://github.com/chekento/politicsfeed/blob/113366ba63a6c4aed7ab2b1d7c287089d64013b7/docs/PARLINE.md)
+
+## Ausblick auf PoliticsFeed 1.0
+
+Die folgenden Vorhaben sind **geplant**, nicht Bestandteil der bestätigten Lab-Version 0.1.59.
+
+| Entwicklungsbereich | Ziel | Planung |
+| --- | --- | --- |
+| Dynamic Core | Wahltermine, Ergebnisse und Quellen unabhängig von APK-Updates aktualisieren; historische Daten erhalten | [#60](https://github.com/chekento/politicsfeed/issues/60) |
+| Weltatlas | Interaktive politische Karte mit Ebenen, Regionen und Zeitfiltern | [#59](https://github.com/chekento/politicsfeed/issues/59) |
+| Persönlicher Radar | Suchalarme, native Android-Benachrichtigungen und konfigurierbare Widgets | [#59](https://github.com/chekento/politicsfeed/issues/59) |
+| Media Hub | Eigener YouTube-Haupttab, politische Bildung, globale Videosuche und internationaler Kanalkatalog | [#60](https://github.com/chekento/politicsfeed/issues/60), [#62](https://github.com/chekento/politicsfeed/issues/62) |
+| PoliticsFeed Assist | Intuitive Navigation, kontextbezogene Hilfe und Expertenoptionen | [#61](https://github.com/chekento/politicsfeed/issues/61) |
+
+Der Ausbau des YouTube-Katalogs auf zunächst bis zu 500 geprüfte Kanäle ist ein Ziel, kein aktueller Bestand. Die globale YouTube-Suche soll unabhängig vom Katalog verfügbar sein. Langfristig wird eine wartungsarme Architektur angestrebt; externe Schnittstellen und Sicherheitsänderungen können weiterhin Wartung erfordern.
+
+## Transparenz und Release-Qualität
+
+- Nachrichten verlinken zum ursprünglichen Herausgeber; Quellenbedingungen bleiben maßgeblich.
+- Vorläufige, historische und amtliche Daten sollen klar unterscheidbar bleiben.
+- Politische Bildung dient der eigenständigen Meinungsbildung, nicht der Wahlempfehlung.
+- Die manuelle APK-Updateprüfung bleibt von Datenaktualisierungen getrennt.
+- Öffentliche Freigabe erst nach den noch offenen Geräte-, Datenschutz- und Infrastrukturprüfungen.
+
+[Entwicklungsplan](docs/repository/todo.html) · [Versionsarchiv](docs/repository/versions.html) · [Alle offenen Tickets](https://github.com/chekento/politicsfeed/issues)
 
 ## Entwicklungsstand lokal öffnen
 
