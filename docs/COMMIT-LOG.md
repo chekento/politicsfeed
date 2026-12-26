@@ -3,9 +3,39 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **855**
+Anzahl dokumentierter Commits: **858**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-12-26T16:54:13+01:00 · `0db07e50695b`
+
+**Commit:** Synchronize roadmap with global YouTube search requirements
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/0db07e50695b44a0f2a0340e57a9d75872f92be5)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/repository/todo.html` |
+
+## 2026-12-26T16:54:02+01:00 · `b1c58d31371c`
+
+**Commit:** Polish product homepage and distinguish verified features from 1.0 roadmap
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/b1c58d31371c04a04a1b48e1b620be5131afd43b)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `README.md` |
+
+## 2026-12-26T15:52:36Z · `0331b3f41f97`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/0331b3f41f97166dd7eb40d6bbf1ea856f0e8ba8)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-12-26T16:52:18+01:00 · `d87287112a25`
 
