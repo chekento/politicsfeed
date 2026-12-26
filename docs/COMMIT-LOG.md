@@ -3,9 +3,39 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **859**
+Anzahl dokumentierter Commits: **862**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-12-26T16:55:41+01:00 · `0f46a579f0cf`
+
+**Commit:** Add prominent progress starburst and Android download call to action
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/0f46a579f0cf39ce546138d7a0c5ed8a2c176e92)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `README.md` |
+
+## 2026-12-26T16:55:39+01:00 · `f92c8b724e2e`
+
+**Commit:** Add dated estimated development progress starburst
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/f92c8b724e2e55ffcaf35f8d55ca38aec3f81b5d)
+
+| Änderung | Pfad |
+|:--|:--|
+| A | `docs/repository/development-burst.svg` |
+
+## 2026-12-26T15:54:43Z · `e655324d870d`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/e655324d870daee73eb08592b620cedeb95dacc8)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-12-26T15:54:22Z · `eee3003cb510`
 
