@@ -15471,26 +15471,32 @@
         "e891d2f27fd7b8abab1b58ff",
         "6e5fa0596691efd853481c34",
         "02ce0c0305e9d2f5ea8ed5fd",
-        "53f96dcce62203922b56cef7"
+        "53f96dcce62203922b56cef7",
+        "0957e835de45f69e9f0fd9d4",
+        "9d62a405defdf663d8319831",
+        "c4db87df80d55014630a915a",
+        "4a5f27ab15e16ccca4789eb4"
       ],
-      "collector_runs": 5,
-      "media_titles": 101,
+      "collector_runs": 6,
+      "media_titles": 104,
       "new_titles_by_country": {
         "BR": 1,
-        "DE": 86,
+        "CZ": 1,
+        "DE": 87,
         "GB": 2,
-        "GLOBAL": 15,
+        "GLOBAL": 17,
         "ZA": 2
       },
       "new_titles_by_source": {
         "br-agencia-politica": 1,
+        "cz-government": 1,
         "ts-europe": 6,
         "ts-politics": 3,
         "ts-sh": 6,
         "ts-state-bb": 2,
         "ts-state-be": 8,
         "ts-state-bw": 10,
-        "ts-state-he": 8,
+        "ts-state-he": 9,
         "ts-state-hh": 3,
         "ts-state-mv": 14,
         "ts-state-ni": 5,
@@ -15500,7 +15506,7 @@
         "ts-state-sn": 3,
         "ts-state-st": 4,
         "ts-state-th": 5,
-        "ts-world": 8,
+        "ts-world": 10,
         "uk-government-news": 2,
         "un-world": 1,
         "za-sanews": 2
@@ -15510,17 +15516,17 @@
         "employment_ai": 1,
         "parliament": 1
       },
-      "observed_new_titles": 106,
-      "official_titles": 5,
+      "observed_new_titles": 110,
+      "official_titles": 6,
       "without_publication_date": 0
     }
   },
   "dedup_window_days": 180,
   "first_observed_date": "2026-11-10",
-  "last_run_new_titles": 15,
-  "last_run_stale_skipped": 70,
+  "last_run_new_titles": 4,
+  "last_run_stale_skipped": 100,
   "notice": "Counts distinct new RSS URL hashes FIRST OBSERVED BY THIS COLLECTOR on each UTC date, not real-world event dates, election results, topic popularity, readers or total news output. Reappearing links after dedup window may be re-counted. Older days have aggregates but no individual URL hashes. Incomplete global RSS coverage.",
-  "observed_unique_title_count_in_retained_period": 13402,
+  "observed_unique_title_count_in_retained_period": 13406,
   "schema": 1,
-  "updated_at": "2026-12-26T19:40:07.338895Z"
+  "updated_at": "2026-12-26T23:36:28.586968Z"
 }
