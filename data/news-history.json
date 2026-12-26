@@ -15363,14 +15363,43 @@
       "observed_new_titles": 155,
       "official_titles": 45,
       "without_publication_date": 0
+    },
+    "2026-12-26": {
+      "article_ids": [
+        "508b99f4533ca5bd939733c8",
+        "bdb9d4ca88d54fdf8bee5fc8",
+        "09ab1c20c1a1b5be95707c6d",
+        "334739f7cbe10198b7dfc29d",
+        "b98401dbd33cb98e59cd1c13",
+        "4ca297046c12808e54932fdd",
+        "f925ca9c8baf5c748273fa01"
+      ],
+      "collector_runs": 1,
+      "media_titles": 5,
+      "new_titles_by_country": {
+        "DE": 3,
+        "GB": 2,
+        "GLOBAL": 2
+      },
+      "new_titles_by_source": {
+        "ts-europe": 2,
+        "ts-state-bw": 1,
+        "ts-state-nw": 1,
+        "ts-state-st": 1,
+        "uk-government-news": 2
+      },
+      "new_titles_by_topic": {},
+      "observed_new_titles": 7,
+      "official_titles": 2,
+      "without_publication_date": 0
     }
   },
   "dedup_window_days": 180,
   "first_observed_date": "2026-11-10",
-  "last_run_new_titles": 21,
-  "last_run_stale_skipped": 70,
+  "last_run_new_titles": 7,
+  "last_run_stale_skipped": 100,
   "notice": "Counts distinct new RSS URL hashes FIRST OBSERVED BY THIS COLLECTOR on each UTC date, not real-world event dates, election results, topic popularity, readers or total news output. Reappearing links after dedup window may be re-counted. Older days have aggregates but no individual URL hashes. Incomplete global RSS coverage.",
-  "observed_unique_title_count_in_retained_period": 13296,
+  "observed_unique_title_count_in_retained_period": 13303,
   "schema": 1,
-  "updated_at": "2026-12-25T21:32:47.919127Z"
+  "updated_at": "2026-12-26T01:41:59.887684Z"
 }
