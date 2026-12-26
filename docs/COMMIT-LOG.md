@@ -3,9 +3,39 @@
 > Automatisch generiert aus dem Git-Verlauf; jeder Commit einschließlich kleinster Code-, Daten- und Dokumentationsänderungen ist mit Diff-Link und Dateien gelistet.
 > Der automatisierte Commit, der dieses Dokument publiziert, erscheint auf Grund seiner Selbstreferenz erst bei der nächsten Aktualisierung.
 
-Anzahl dokumentierter Commits: **863**
+Anzahl dokumentierter Commits: **866**
 
 Versionserläuterungen: [CHANGELOG.md](../CHANGELOG.md) · Fortschritt: [STATUS.md](STATUS.md)
+
+## 2026-12-26T17:14:23+01:00 · `d95bcade080a`
+
+**Commit:** Check repository progress metadata automatically in CI
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/d95bcade080a5d8b9c28fbfba7a881873d55ee17)
+
+| Änderung | Pfad |
+|:--|:--|
+| A | `.github/workflows/repository-progress.yml` |
+
+## 2026-12-26T17:14:11+01:00 · `6a4b4e56fc56`
+
+**Commit:** Add validated progress badge and README synchronization utility
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/6a4b4e56fc56c667713f3e615f826d60d487847c)
+
+| Änderung | Pfad |
+|:--|:--|
+| A | `scripts/sync_repository_progress.py` |
+
+## 2026-12-26T15:56:18Z · `8fadbd469a47`
+
+**Commit:** docs(history): regenerate complete commit log [skip ci]
+
+[Diff und vollständige Git-Informationen](https://github.com/chekento/politicsfeed/commit/8fadbd469a47c937ff12c7a545d0b3af507d9044)
+
+| Änderung | Pfad |
+|:--|:--|
+| M | `docs/COMMIT-LOG.md` |
 
 ## 2026-12-26T15:55:57Z · `9a2a666d36cd`
 
