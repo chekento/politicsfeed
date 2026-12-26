@@ -1,5 +1,7 @@
 # ![PoliticsFeed – Nachrichten, Parlamente und Wahlen weltweit](docs/repository/titel.webp)
 
+**[To-do-Liste (HTML)](docs/repository/todo.html)** · **[Versionsarchiv & Changelog (HTML)](docs/repository/versions.html)** · [Offene Tickets](https://github.com/chekento/politicsfeed/issues)
+
 Mit PoliticsFeed kannst du politische Nachrichten bis zum ursprünglichen Herausgeber verfolgen, Wahlergebnisse vergleichen und nachsehen, welche Institution für ein Land zuständig ist. Die App läuft auf Android und im Browser.
 
 **[PoliticsFeed-0.1.59-lab.apk](https://github.com/chekento/politicsfeed/releases/download/v0.1.59-lab/PoliticsFeed-0.1.59-lab.apk)** · [Lab 0.1.59 mit Prüfsumme](https://github.com/chekento/politicsfeed/releases/tag/v0.1.59-lab) · [Quellstand](https://github.com/chekento/politicsfeed/tree/v0.1.59-lab) · [Anleitung](https://github.com/chekento/politicsfeed/blob/v0.1.59-lab/docs/NEWSROOM-RELEASE-DESK.md)
