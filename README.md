@@ -1,3 +1,5 @@
+<img align="right" width="160" src="docs/repository/development-burst.svg" alt="Geschätzter Entwicklungsstand: 85,00 Prozent, 26.12.2026">
+
 # ![PoliticsFeed – Nachrichten, Parlamente und Wahlen weltweit](docs/repository/titel.webp)
 
 **[To-do-Liste (HTML)](docs/repository/todo.html)** · **[Versionsarchiv & Changelog (HTML)](docs/repository/versions.html)** · [Offene Tickets](https://github.com/chekento/politicsfeed/issues)
@@ -14,6 +16,12 @@ PoliticsFeed verbindet internationale politische Nachrichten mit quellenbelegten
 **[PoliticsFeed-0.1.59-lab.apk](https://github.com/chekento/politicsfeed/releases/download/v0.1.59-lab/PoliticsFeed-0.1.59-lab.apk)** · [Lab 0.1.59 mit Prüfsumme](https://github.com/chekento/politicsfeed/releases/tag/v0.1.59-lab) · [Quellstand](https://github.com/chekento/politicsfeed/tree/v0.1.59-lab) · [Anleitung](https://github.com/chekento/politicsfeed/blob/v0.1.59-lab/docs/NEWSROOM-RELEASE-DESK.md)
 
 **Privater Android-Test vom 25. Dezember 2026.** Melde dich mit einem GitHub-Konto an, das auf dieses Repository zugreifen kann. Öffne die heruntergeladene APK unter Android, um eine vorhandene Lab-Installation mit gleicher Signatur direkt zu aktualisieren. Im Menü oben rechts findest du die Versionsnummer und die manuelle Updateprüfung.
+
+<p align="center"><a href="https://github.com/chekento/politicsfeed/releases/download/v0.1.59-lab/PoliticsFeed-0.1.59-lab.apk"><b>▶ Android-Testversion herunterladen</b></a> · <a href="https://github.com/chekento/politicsfeed/releases/tag/v0.1.59-lab">Release-Details</a></p>
+
+**Entdecken Sie Politik aus neuen Perspektiven:** vom lokalen Nachrichtenthema bis zum internationalen Wahlvergleich. Recherchieren Sie Quellen, erkunden Sie Länder und finden Sie ergänzende Videoinhalte.
+
+*Die Prozentangabe im Eckbanner ist eine qualitative Gesamtschätzung vom 26.12.2026, keine gemessene Testabdeckung. Zwei Nachkommastellen dienen der einheitlichen Darstellung. Der private APK-Download erfordert Repository-Zugriff.*
 
 ## PoliticsFeed im Überblick
 
