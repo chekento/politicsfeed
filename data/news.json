@@ -1,9 +1,39 @@
 {
   "schema": 3,
   "status": "partial",
-  "last_success_at": "2026-12-26T23:36:28.586968Z",
-  "checked_at": "2026-12-26T23:36:28.586968Z",
+  "last_success_at": "2026-12-27T02:51:05.888639Z",
+  "checked_at": "2026-12-27T02:51:05.888639Z",
   "articles": [
+    {
+      "id": "d5b8a5bce0b3d1fac734ed8d",
+      "title": "Eine tote Person und mehrere Verletzte nach Unfall auf A8 bei Leonberg",
+      "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/swr-sechs-verletzte-bei-unfall-auf-a8-bei-leonberg-100.html",
+      "source_id": "ts-state-bw",
+      "source_name": "tagesschau · Baden-Württemberg",
+      "type": "media",
+      "country": "DE",
+      "region": "BW",
+      "published_at": "2026-12-27T02:10:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "f433ac3df5b3f1c255aa2791",
+      "title": "Halle: Elke Richter verlässt Neues Theater nach 43 Jahren und 100 Rollen",
+      "url": "https://www.tagesschau.de/inland/regional/sachsenanhalt/neues-theater-schauspielerin-abschied-buehne-,elke-richter-kultur-news-100.html",
+      "source_id": "ts-state-st",
+      "source_name": "tagesschau · Sachsen-Anhalt",
+      "type": "media",
+      "country": "DE",
+      "region": "ST",
+      "published_at": "2026-12-27T02:00:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
     {
       "id": "0957e835de45f69e9f0fd9d4",
       "title": "Erneut Proteste gegen Regierung in Israel",
@@ -13,7 +43,52 @@
       "type": "media",
       "country": "GLOBAL",
       "region": "GLOBAL",
-      "published_at": "2026-12-26T21:00:34Z",
+      "published_at": "2026-12-27T01:54:06Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "f59b20c6218d4474b8ff416b",
+      "title": "OSZE einigt sich auf Vorsitzstaaten für die kommenden vier Jahre",
+      "url": "https://www.tagesschau.de/ausland/europa/osze-vorsitz-102.html",
+      "source_id": "ts-europe",
+      "source_name": "tagesschau · Europa",
+      "type": "media",
+      "country": "GLOBAL",
+      "region": "GLOBAL",
+      "published_at": "2026-12-27T01:45:48Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "ab3765657f1a09a3a490151c",
+      "title": "Brand in Lagerhalle in Calw: Feuerwehrmann verletzt",
+      "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/swr-brand-in-lagerhalle-in-calw-feuerwehrmann-verletzt-100.html",
+      "source_id": "ts-state-bw",
+      "source_name": "tagesschau · Baden-Württemberg",
+      "type": "media",
+      "country": "DE",
+      "region": "BW",
+      "published_at": "2026-12-27T00:18:09Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "f5a399897dc6ebda42313f94",
+      "title": "Erstmals seit Monaten wieder israelischer Luftangriff nahe Beirut",
+      "url": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html",
+      "source_id": "ts-world",
+      "source_name": "tagesschau · Ausland",
+      "type": "media",
+      "country": "GLOBAL",
+      "region": "GLOBAL",
+      "published_at": "2026-12-26T23:53:19Z",
       "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
@@ -134,6 +209,21 @@
       "country": "CZ",
       "region": "CZ",
       "published_at": "2026-12-26T19:15:07Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "6e3bbe734835fef48a98c5d4",
+      "title": "Ratiopharm Ulm besiegt die Gladiators Trier in einem engen Spiel",
+      "url": "https://www.tagesschau.de/inland/regional/rheinlandpfalz/swr-ratiopharm-ulm-besiegt-die-gladiators-trier-in-einem-engen-spiel-102.html",
+      "source_id": "ts-state-rp",
+      "source_name": "tagesschau · Rheinland-Pfalz",
+      "type": "media",
+      "country": "DE",
+      "region": "RP",
+      "published_at": "2026-12-26T19:08:31Z",
       "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
@@ -933,7 +1023,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-26T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -2571,7 +2661,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-25T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -2586,7 +2676,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-25T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -4038,7 +4128,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-24T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -4053,7 +4143,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-24T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -4068,7 +4158,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-24T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -4083,7 +4173,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-24T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -4098,7 +4188,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-24T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -4897,21 +4987,6 @@
       "source_scope_is_event_location": false
     },
     {
-      "id": "9b21b24107370a0584ce96e3",
-      "title": "Brand in Gebäude daneben: Schwimmbad in Ludwigsburg evakuiert",
-      "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/swr-brand-in-gebaeude-daneben-schwimmbad-in-ludwigsburg-evakuiert-100.html",
-      "source_id": "ts-state-bw",
-      "source_name": "tagesschau · Baden-Württemberg",
-      "type": "media",
-      "country": "DE",
-      "region": "BW",
-      "published_at": "2026-12-24T05:44:42Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
       "id": "aff5e9563fbdbe5f11844b9f",
       "title": "Außenhandel: USA und China verlängern Pause im Zollstreit",
       "url": "https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html",
@@ -4921,21 +4996,6 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-24T05:26:01Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "189817cc84afe5517d6fdd9a",
-      "title": "SPD in BW fordert Stadionverbot für Unterhaltsverweigerer",
-      "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/swr-spd-in-bw-fordert-stadionverbot-fuer-unterhaltsverweigerer-100.html",
-      "source_id": "ts-state-bw",
-      "source_name": "tagesschau · Baden-Württemberg",
-      "type": "media",
-      "country": "DE",
-      "region": "BW",
-      "published_at": "2026-12-24T05:20:04Z",
       "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
@@ -5678,8 +5738,8 @@
       "id": "363e10f9bae722750f4326ca",
       "title": "Christen in Syrien: \"Hindert uns, Weihnachtsfreude zu empfinden\"",
       "url": "https://www.tagesschau.de/ausland/asien/syrien-christen-sorgen-weihnachten-100.html",
-      "source_id": "ts-world",
-      "source_name": "tagesschau · Ausland",
+      "source_id": "ts-asia",
+      "source_name": "tagesschau · Asien",
       "type": "media",
       "country": "GLOBAL",
       "region": "GLOBAL",
@@ -5760,8 +5820,8 @@
       "id": "9e156ea21053bc8e634acda9",
       "title": "Finnische Luftwaffe schießt Flugobjekt ab",
       "url": "https://www.tagesschau.de/ausland/europa/finnland-schiesst-drohne-ab-100.html",
-      "source_id": "ts-europe",
-      "source_name": "tagesschau · Europa",
+      "source_id": "ts-world",
+      "source_name": "tagesschau · Ausland",
       "type": "media",
       "country": "GLOBAL",
       "region": "GLOBAL",
@@ -6836,7 +6896,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-23T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -6851,7 +6911,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-23T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -6866,7 +6926,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-23T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -6881,7 +6941,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-23T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -6896,7 +6956,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-23T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -6911,7 +6971,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-23T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -9040,7 +9100,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-22T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -9055,7 +9115,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-22T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -9070,7 +9130,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-22T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -9085,7 +9145,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-22T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -9100,7 +9160,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-22T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -9115,7 +9175,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-22T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -9787,21 +9847,6 @@
       "country": "DE",
       "region": "RP",
       "published_at": "2026-12-22T05:19:17Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "0221dd721ee960c8651998c8",
-      "title": "Mann aus Hillesheim wegen versuchten Totschlags angeklagt",
-      "url": "https://www.tagesschau.de/inland/regional/rheinlandpfalz/swr-mann-aus-hillesheim-wegen-versuchten-totschlags-angeklagt-100.html",
-      "source_id": "ts-state-rp",
-      "source_name": "tagesschau · Rheinland-Pfalz",
-      "type": "media",
-      "country": "DE",
-      "region": "RP",
-      "published_at": "2026-12-22T05:19:08Z",
       "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
@@ -10647,7 +10692,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-21T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -10662,7 +10707,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-21T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -10677,7 +10722,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-21T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -10692,7 +10737,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-21T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -10707,7 +10752,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-21T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -10722,7 +10767,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-21T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -11142,7 +11187,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-20T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -11157,7 +11202,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-20T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -11299,7 +11344,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-19T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -11749,7 +11794,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-18T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -12326,21 +12371,6 @@
       "country": "DE",
       "region": "BY",
       "published_at": "2026-12-17T04:08:27Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "eca97d8b86aa78f315ada0c5",
-      "title": "UN-Soldaten bei israelischem Beschuss getötet",
-      "url": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html",
-      "source_id": "ts-asia",
-      "source_name": "tagesschau · Asien",
-      "type": "media",
-      "country": "GLOBAL",
-      "region": "GLOBAL",
-      "published_at": "2026-12-16T23:08:28Z",
       "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
@@ -19123,40 +19153,40 @@
       "state": "ok",
       "count": 15,
       "attempts": 1,
-      "last_success_at": "2026-12-26T23:36:28.586968Z",
+      "last_success_at": "2026-12-27T02:51:05.888639Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 191
+      "observed_checks": 192
     },
     {
       "id": "bt-hib",
       "state": "ok",
       "count": 15,
       "attempts": 1,
-      "last_success_at": "2026-12-26T23:36:28.586968Z",
+      "last_success_at": "2026-12-27T02:51:05.888639Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 191
+      "observed_checks": 192
     },
     {
       "id": "bt-press",
       "state": "ok",
       "count": 15,
       "attempts": 1,
-      "last_success_at": "2026-12-26T23:36:28.586968Z",
+      "last_success_at": "2026-12-27T02:51:05.888639Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 191
+      "observed_checks": 192
     },
     {
       "id": "breg",
       "state": "ok",
       "count": 20,
       "attempts": 1,
-      "last_success_at": "2026-12-26T23:36:28.586968Z",
+      "last_success_at": "2026-12-27T02:51:05.888639Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 191
+      "observed_checks": 192
     },
     {
       "id": "sh-press",
@@ -19164,9 +19194,9 @@
       "count": 0,
       "attempts": 2,
       "error": "URLError",
-      "consecutive_failures": 50,
+      "consecutive_failures": 51,
       "observed_success_pct": 3.1,
-      "observed_checks": 191,
+      "observed_checks": 192,
       "last_success_at": "2026-12-13T14:59:25.693453Z"
     },
     {
@@ -19175,9 +19205,9 @@
       "count": 0,
       "attempts": 2,
       "error": "URLError",
-      "consecutive_failures": 50,
+      "consecutive_failures": 51,
       "observed_success_pct": 2.6,
-      "observed_checks": 191,
+      "observed_checks": 192,
       "last_success_at": "2026-12-13T14:59:25.693453Z"
     },
     {
@@ -19185,61 +19215,60 @@
       "state": "ok",
       "count": 26,
       "attempts": 1,
-      "last_success_at": "2026-12-26T23:36:28.586968Z",
+      "last_success_at": "2026-12-27T02:51:05.888639Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 191
+      "observed_checks": 192
     },
     {
       "id": "ts-europe",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-12-26T23:36:28.586968Z",
+      "last_success_at": "2026-12-27T02:51:05.888639Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 191
+      "observed_checks": 192
     },
     {
       "id": "ts-world",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-26T23:36:28.586968Z",
+      "last_success_at": "2026-12-27T02:51:05.888639Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 191
+      "observed_checks": 192
     },
     {
       "id": "ts-sh",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-12-26T23:36:28.586968Z",
+      "last_success_at": "2026-12-27T02:51:05.888639Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 191
+      "observed_checks": 192
     },
     {
       "id": "ts-fact",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-26T23:36:28.586968Z",
+      "last_success_at": "2026-12-27T02:51:05.888639Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 191
+      "observed_checks": 192
     },
     {
       "id": "un-world",
-      "state": "failed",
-      "count": 0,
+      "state": "ok",
+      "count": 30,
       "attempts": 1,
-      "error": "ParseError",
-      "consecutive_failures": 1,
-      "observed_success_pct": 60.2,
-      "observed_checks": 191,
-      "last_success_at": "2026-12-26T19:40:07.338895Z"
+      "last_success_at": "2026-12-27T02:51:05.888639Z",
+      "consecutive_failures": 0,
+      "observed_success_pct": 60.4,
+      "observed_checks": 192
     },
     {
       "id": "un-geneva",
@@ -19255,230 +19284,230 @@
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-26T23:36:28.586968Z",
+      "last_success_at": "2026-12-27T02:51:05.888639Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 191
+      "observed_checks": 192
     },
     {
       "id": "ts-state-by",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-26T23:36:28.586968Z",
+      "last_success_at": "2026-12-27T02:51:05.888639Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 191
+      "observed_checks": 192
     },
     {
       "id": "ts-state-be",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-26T23:36:28.586968Z",
+      "last_success_at": "2026-12-27T02:51:05.888639Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 191
+      "observed_checks": 192
     },
     {
       "id": "ts-state-bb",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-26T23:36:28.586968Z",
+      "last_success_at": "2026-12-27T02:51:05.888639Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 191
+      "observed_checks": 192
     },
     {
       "id": "ts-state-hb",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-12-26T23:36:28.586968Z",
+      "last_success_at": "2026-12-27T02:51:05.888639Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 191
+      "observed_checks": 192
     },
     {
       "id": "ts-state-hh",
       "state": "ok",
       "count": 11,
       "attempts": 1,
-      "last_success_at": "2026-12-26T23:36:28.586968Z",
+      "last_success_at": "2026-12-27T02:51:05.888639Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 191
+      "observed_checks": 192
     },
     {
       "id": "ts-state-he",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-26T23:36:28.586968Z",
+      "last_success_at": "2026-12-27T02:51:05.888639Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 191
+      "observed_checks": 192
     },
     {
       "id": "ts-state-mv",
       "state": "ok",
       "count": 16,
       "attempts": 1,
-      "last_success_at": "2026-12-26T23:36:28.586968Z",
+      "last_success_at": "2026-12-27T02:51:05.888639Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 191
+      "observed_checks": 192
     },
     {
       "id": "ts-state-ni",
       "state": "ok",
       "count": 17,
       "attempts": 1,
-      "last_success_at": "2026-12-26T23:36:28.586968Z",
+      "last_success_at": "2026-12-27T02:51:05.888639Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 191
+      "observed_checks": 192
     },
     {
       "id": "ts-state-nw",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-26T23:36:28.586968Z",
+      "last_success_at": "2026-12-27T02:51:05.888639Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 191
+      "observed_checks": 192
     },
     {
       "id": "ts-state-rp",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-26T23:36:28.586968Z",
+      "last_success_at": "2026-12-27T02:51:05.888639Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 191
+      "observed_checks": 192
     },
     {
       "id": "ts-state-sl",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-26T23:36:28.586968Z",
+      "last_success_at": "2026-12-27T02:51:05.888639Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 191
+      "observed_checks": 192
     },
     {
       "id": "ts-state-sn",
       "state": "ok",
       "count": 18,
       "attempts": 1,
-      "last_success_at": "2026-12-26T23:36:28.586968Z",
+      "last_success_at": "2026-12-27T02:51:05.888639Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 191
+      "observed_checks": 192
     },
     {
       "id": "ts-state-st",
       "state": "ok",
-      "count": 17,
+      "count": 18,
       "attempts": 1,
-      "last_success_at": "2026-12-26T23:36:28.586968Z",
+      "last_success_at": "2026-12-27T02:51:05.888639Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 191
+      "observed_checks": 192
     },
     {
       "id": "ts-state-th",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-26T23:36:28.586968Z",
+      "last_success_at": "2026-12-27T02:51:05.888639Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 191
+      "observed_checks": 192
     },
     {
       "id": "ts-inland",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-26T23:36:28.586968Z",
+      "last_success_at": "2026-12-27T02:51:05.888639Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 191
+      "observed_checks": 192
     },
     {
       "id": "ts-investigativ",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-26T23:36:28.586968Z",
+      "last_success_at": "2026-12-27T02:51:05.888639Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 191
+      "observed_checks": 192
     },
     {
       "id": "ts-africa",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-12-26T23:36:28.586968Z",
+      "last_success_at": "2026-12-27T02:51:05.888639Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 191
+      "observed_checks": 192
     },
     {
       "id": "ts-asia",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-12-26T23:36:28.586968Z",
+      "last_success_at": "2026-12-27T02:51:05.888639Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 191
+      "observed_checks": 192
     },
     {
       "id": "ts-americas",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-12-26T23:36:28.586968Z",
+      "last_success_at": "2026-12-27T02:51:05.888639Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 191
+      "observed_checks": 192
     },
     {
       "id": "ts-oceania",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-12-26T23:36:28.586968Z",
+      "last_success_at": "2026-12-27T02:51:05.888639Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 191
+      "observed_checks": 192
     },
     {
       "id": "eu-commission-en",
       "state": "ok",
       "count": 10,
       "attempts": 1,
-      "last_success_at": "2026-12-26T23:36:28.586968Z",
+      "last_success_at": "2026-12-27T02:51:05.888639Z",
       "consecutive_failures": 0,
       "observed_success_pct": 97.4,
-      "observed_checks": 191
+      "observed_checks": 192
     },
     {
       "id": "eu-council-en",
       "state": "ok",
       "count": 20,
       "attempts": 1,
-      "last_success_at": "2026-12-26T23:36:28.586968Z",
+      "last_success_at": "2026-12-27T02:51:05.888639Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 191
+      "observed_checks": 192
     },
     {
       "id": "ndr-sh",
@@ -19622,130 +19651,130 @@
       "state": "ok",
       "count": 10,
       "attempts": 1,
-      "last_success_at": "2026-12-26T23:36:28.586968Z",
+      "last_success_at": "2026-12-27T02:51:05.888639Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 186
+      "observed_checks": 187
     },
     {
       "id": "uk-government-news",
       "state": "ok",
       "count": 20,
       "attempts": 1,
-      "last_success_at": "2026-12-26T23:36:28.586968Z",
+      "last_success_at": "2026-12-27T02:51:05.888639Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 97
+      "observed_checks": 98
     },
     {
       "id": "lu-government-news",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-26T23:36:28.586968Z",
+      "last_success_at": "2026-12-27T02:51:05.888639Z",
       "consecutive_failures": 0,
       "observed_success_pct": 99.0,
-      "observed_checks": 97
+      "observed_checks": 98
     },
     {
       "id": "no-government-news",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-26T23:36:28.586968Z",
+      "last_success_at": "2026-12-27T02:51:05.888639Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 97
+      "observed_checks": 98
     },
     {
       "id": "br-agencia-politica",
       "state": "ok",
       "count": 10,
       "attempts": 1,
-      "last_success_at": "2026-12-26T23:36:28.586968Z",
+      "last_success_at": "2026-12-27T02:51:05.888639Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 97
+      "observed_checks": 98
     },
     {
       "id": "us-govinfo-bills",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-26T23:36:28.586968Z",
+      "last_success_at": "2026-12-27T02:51:05.888639Z",
       "consecutive_failures": 0,
       "observed_success_pct": 99.0,
-      "observed_checks": 97
+      "observed_checks": 98
     },
     {
       "id": "us-govinfo-presidential",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-26T23:36:28.586968Z",
+      "last_success_at": "2026-12-27T02:51:05.888639Z",
       "consecutive_failures": 0,
       "observed_success_pct": 99.0,
-      "observed_checks": 97
+      "observed_checks": 98
     },
     {
       "id": "ca-government-news",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-26T23:36:28.586968Z",
+      "last_success_at": "2026-12-27T02:51:05.888639Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 97
+      "observed_checks": 98
     },
     {
       "id": "es-cabinet-news",
       "state": "ok",
       "count": 4,
       "attempts": 1,
-      "last_success_at": "2026-12-26T23:36:28.586968Z",
+      "last_success_at": "2026-12-27T02:51:05.888639Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 97
+      "observed_checks": 98
     },
     {
       "id": "ie-parliament-press",
       "state": "ok",
       "count": 30,
       "attempts": 1,
-      "last_success_at": "2026-12-26T23:36:28.586968Z",
+      "last_success_at": "2026-12-27T02:51:05.888639Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 97
+      "observed_checks": 98
     },
     {
       "id": "se-riksdag-bills",
       "state": "ok",
       "count": 20,
       "attempts": 1,
-      "last_success_at": "2026-12-26T23:36:28.586968Z",
+      "last_success_at": "2026-12-27T02:51:05.888639Z",
       "consecutive_failures": 0,
       "observed_success_pct": 98.9,
-      "observed_checks": 90
+      "observed_checks": 91
     },
     {
       "id": "se-riksdag-decisions",
       "state": "ok",
       "count": 20,
       "attempts": 1,
-      "last_success_at": "2026-12-26T23:36:28.586968Z",
+      "last_success_at": "2026-12-27T02:51:05.888639Z",
       "consecutive_failures": 0,
       "observed_success_pct": 98.9,
-      "observed_checks": 90
+      "observed_checks": 91
     },
     {
       "id": "no-storting-news",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-26T23:36:28.586968Z",
+      "last_success_at": "2026-12-27T02:51:05.888639Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 90
+      "observed_checks": 91
     },
     {
       "id": "dk-folketing-sessions",
@@ -19761,20 +19790,20 @@
       "state": "ok",
       "count": 20,
       "attempts": 1,
-      "last_success_at": "2026-12-26T23:36:28.586968Z",
+      "last_success_at": "2026-12-27T02:51:05.888639Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 90
+      "observed_checks": 91
     },
     {
       "id": "za-sanews",
       "state": "ok",
       "count": 10,
       "attempts": 1,
-      "last_success_at": "2026-12-26T23:36:28.586968Z",
+      "last_success_at": "2026-12-27T02:51:05.888639Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 78
+      "observed_checks": 79
     },
     {
       "id": "be-federal-news",
@@ -19782,9 +19811,9 @@
       "count": 0,
       "attempts": 1,
       "error": "HTTP 403",
-      "consecutive_failures": 75,
+      "consecutive_failures": 76,
       "observed_success_pct": 3.8,
-      "observed_checks": 78,
+      "observed_checks": 79,
       "last_success_at": "2026-11-17T19:51:46.389885Z"
     },
     {
@@ -19792,10 +19821,10 @@
       "state": "ok",
       "count": 2,
       "attempts": 1,
-      "last_success_at": "2026-12-26T23:36:28.586968Z",
+      "last_success_at": "2026-12-27T02:51:05.888639Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 78
+      "observed_checks": 79
     },
     {
       "id": "gr-civilprotection",
@@ -19803,40 +19832,40 @@
       "count": 0,
       "attempts": 1,
       "error": "HTTP 403",
-      "consecutive_failures": 75,
+      "consecutive_failures": 76,
       "observed_success_pct": 3.8,
-      "observed_checks": 78,
+      "observed_checks": 79,
       "last_success_at": "2026-11-17T19:51:46.389885Z"
     },
     {
       "id": "ro-anaf-releases",
       "state": "ok",
       "count": 5,
-      "attempts": 1,
-      "last_success_at": "2026-12-26T23:36:28.586968Z",
+      "attempts": 2,
+      "last_success_at": "2026-12-27T02:51:05.888639Z",
       "consecutive_failures": 0,
-      "observed_success_pct": 69.2,
-      "observed_checks": 78
+      "observed_success_pct": 69.6,
+      "observed_checks": 79
     },
     {
       "id": "fr-service-public",
       "state": "ok",
       "count": 10,
       "attempts": 1,
-      "last_success_at": "2026-12-26T23:36:28.586968Z",
+      "last_success_at": "2026-12-27T02:51:05.888639Z",
       "consecutive_failures": 0,
       "observed_success_pct": 98.7,
-      "observed_checks": 78
+      "observed_checks": 79
     },
     {
       "id": "id-cabinet-news",
       "state": "ok",
       "count": 10,
       "attempts": 1,
-      "last_success_at": "2026-12-26T23:36:28.586968Z",
+      "last_success_at": "2026-12-27T02:51:05.888639Z",
       "consecutive_failures": 0,
-      "observed_success_pct": 97.4,
-      "observed_checks": 78
+      "observed_success_pct": 97.5,
+      "observed_checks": 79
     }
   ],
   "errors": [
@@ -19851,11 +19880,6 @@
       "attempts": 2
     },
     {
-      "id": "un-world",
-      "error": "ParseError",
-      "attempts": 1
-    },
-    {
       "id": "be-federal-news",
       "error": "HTTP 403",
       "attempts": 1
@@ -19868,11 +19892,11 @@
   ],
   "summary": {
     "active": 56,
-    "ok": 51,
-    "retried": 2,
-    "failed": 5,
-    "fresh_articles": 1131,
-    "stale_articles": 100,
+    "ok": 52,
+    "retried": 3,
+    "failed": 4,
+    "fresh_articles": 1163,
+    "stale_articles": 70,
     "headline_similarity_groups": 2,
     "literal_geo_mentions": 88
   },
