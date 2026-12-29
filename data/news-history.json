@@ -16005,14 +16005,61 @@
       "observed_new_titles": 260,
       "official_titles": 40,
       "without_publication_date": 0
+    },
+    "2026-12-29": {
+      "article_ids": [
+        "4ea2efe5bbcdabd6583465b6",
+        "d2cb3bda437b3920a4f922d0",
+        "3225b7ac0f56f1b9ede148f2",
+        "189404d3a25e96b95d951337",
+        "88b084a581216861c9423332",
+        "b1f8d248c8ffa4d7d92440b1",
+        "c0fe210711e3716af10912fd",
+        "e40245bf563f79dad6f62cea",
+        "fcaf9561ccac355f6ca5e2b5",
+        "6389182d7b71c600d118e73f",
+        "46f08adc24600772f4cb63a6",
+        "e0c886a1b1ad1d82ea8903c6",
+        "753c157aa3989de2ee34d915",
+        "33e30bad69c346ba13d1b37a",
+        "146bdd27adf05b6efcdc0579",
+        "65bd86e4d7dc96da3b8d49d5",
+        "1603751f42659878430d18b9",
+        "8f21ca6f853453fabbfa9817",
+        "323a4eb57a05599c836d96cd",
+        "3f34100179f2a16cea2a80e5",
+        "97dfae6c45961686c898fe50",
+        "acc6dad9f9d4da17defcfe16"
+      ],
+      "collector_runs": 1,
+      "media_titles": 5,
+      "new_titles_by_country": {
+        "CA": 2,
+        "DE": 2,
+        "GLOBAL": 8,
+        "US": 10
+      },
+      "new_titles_by_source": {
+        "ca-government-news": 2,
+        "ts-europe": 1,
+        "ts-state-be": 1,
+        "ts-state-th": 1,
+        "ts-world": 2,
+        "un-world": 5,
+        "us-govinfo-bills": 10
+      },
+      "new_titles_by_topic": {},
+      "observed_new_titles": 22,
+      "official_titles": 17,
+      "without_publication_date": 0
     }
   },
   "dedup_window_days": 180,
   "first_observed_date": "2026-11-10",
-  "last_run_new_titles": 166,
-  "last_run_stale_skipped": 110,
+  "last_run_new_titles": 22,
+  "last_run_stale_skipped": 85,
   "notice": "Counts distinct new RSS URL hashes FIRST OBSERVED BY THIS COLLECTOR on each UTC date, not real-world event dates, election results, topic popularity, readers or total news output. Reappearing links after dedup window may be re-counted. Older days have aggregates but no individual URL hashes. Incomplete global RSS coverage.",
-  "observed_unique_title_count_in_retained_period": 13797,
+  "observed_unique_title_count_in_retained_period": 13819,
   "schema": 1,
-  "updated_at": "2026-12-28T20:45:36.314055Z"
+  "updated_at": "2026-12-29T03:37:26.785842Z"
 }

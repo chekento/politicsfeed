@@ -1,9 +1,99 @@
 {
   "schema": 3,
   "status": "partial",
-  "last_success_at": "2026-12-28T20:45:36.314055Z",
-  "checked_at": "2026-12-28T20:45:36.314055Z",
+  "last_success_at": "2026-12-29T03:37:26.785842Z",
+  "checked_at": "2026-12-29T03:37:26.785842Z",
   "articles": [
+    {
+      "id": "4ea2efe5bbcdabd6583465b6",
+      "title": "Jedes zwölfte Kind benötigt laut UNICEF humanitäre Hilfe",
+      "url": "https://www.tagesschau.de/ausland/unicef-kinder-humanitaere-hilfe-100.html",
+      "source_id": "ts-world",
+      "source_name": "tagesschau · Ausland",
+      "type": "media",
+      "country": "GLOBAL",
+      "region": "GLOBAL",
+      "published_at": "2026-12-29T03:12:51Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "e3042ce552ad95461591618e",
+      "title": "Liveblog: Einsatzkräfte hoffen nach Hauseinsturz in Leverkusen weiter auf Überlebende",
+      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html",
+      "source_id": "ts-state-nw",
+      "source_name": "tagesschau · Nordrhein-Westfalen",
+      "type": "media",
+      "country": "DE",
+      "region": "NW",
+      "published_at": "2026-12-29T02:27:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "d2cb3bda437b3920a4f922d0",
+      "title": "Theater Nordhausen eröffnet 2027 neues Spielhaus",
+      "url": "https://www.tagesschau.de/inland/regional/thueringen/sanierung-buehne-bau-neu-eroeffnung,theater-nordhausen-kultur-news-100.html",
+      "source_id": "ts-state-th",
+      "source_name": "tagesschau · Thüringen",
+      "type": "media",
+      "country": "DE",
+      "region": "TH",
+      "published_at": "2026-12-29T02:00:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "3225b7ac0f56f1b9ede148f2",
+      "title": "Kein leichtes Jahr für die britische Königsfamilie",
+      "url": "https://www.tagesschau.de/ausland/europa/royals-grossbritannien-100.html",
+      "source_id": "ts-europe",
+      "source_name": "tagesschau · Europa",
+      "type": "media",
+      "country": "GLOBAL",
+      "region": "GLOBAL",
+      "published_at": "2026-12-29T01:52:48Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "189404d3a25e96b95d951337",
+      "title": "Kubas Präsident schließt nach US-Angriffen Gespräche unter Zwang aus",
+      "url": "https://www.tagesschau.de/ausland/amerika/kuba-reaktion-auf-us-angriff-100.html",
+      "source_id": "ts-world",
+      "source_name": "tagesschau · Ausland",
+      "type": "media",
+      "country": "GLOBAL",
+      "region": "GLOBAL",
+      "published_at": "2026-12-29T01:33:06Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "88b084a581216861c9423332",
+      "title": "Joint statement by the foreign ministers of Canada, Brazil, and Mexico on the situation in Cuba",
+      "url": "https://www.canada.ca/en/global-affairs/news/2026/12/joint-statement-by-the-foreign-ministers-of-canada-brazil-and-mexico-on-the-situation-in-cuba.html",
+      "source_id": "ca-government-news",
+      "source_name": "Kanada · Regierung Nationale Nachrichten",
+      "type": "official",
+      "country": "CA",
+      "region": "CA",
+      "published_at": "2026-12-28T22:48:03Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
     {
       "id": "ca840daa0cb9a13fcd43708d",
       "title": "Hunderte Menschen demonstrieren in Hessen gegen US-Angriff auf Kuba",
@@ -13,7 +103,7 @@
       "type": "media",
       "country": "DE",
       "region": "HE",
-      "published_at": "2026-12-28T20:35:50Z",
+      "published_at": "2026-12-28T22:34:35Z",
       "stale": false,
       "geo_mentions": [
         {
@@ -23,6 +113,36 @@
           "basis": "literal_headline_mention"
         }
       ],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "b1f8d248c8ffa4d7d92440b1",
+      "title": "Statement from the Department of National Defence and the Canadian Armed Forces",
+      "url": "https://www.canada.ca/en/department-national-defence/news/2026/12/statement-from-the-department-of-national-defence-and-the-canadian-armed-forces.html",
+      "source_id": "ca-government-news",
+      "source_name": "Kanada · Regierung Nationale Nachrichten",
+      "type": "official",
+      "country": "CA",
+      "region": "CA",
+      "published_at": "2026-12-28T22:08:28Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "c0fe210711e3716af10912fd",
+      "title": "Bund Deutscher Kriminalbeamter fordert schärfere Gesetze gegen illegale Waffen",
+      "url": "https://www.tagesschau.de/inland/regional/berlin/rbb-bund-deutscher-kriminalbeamter-fordert-schaerfere-gesetze-gegen-illegale-waffen-102.html",
+      "source_id": "ts-state-be",
+      "source_name": "tagesschau · Berlin",
+      "type": "media",
+      "country": "DE",
+      "region": "BE",
+      "published_at": "2026-12-28T20:50:59Z",
+      "stale": false,
+      "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
     },
@@ -51,21 +171,6 @@
       "country": "DE",
       "region": "NW",
       "published_at": "2026-12-28T20:04:00Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "e3042ce552ad95461591618e",
-      "title": "Liveblog: Ermittler gehen nach Hauseinsturz in Leverkusen von Vorsatz oder Fahrlässigkeit aus",
-      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html",
-      "source_id": "ts-state-nw",
-      "source_name": "tagesschau · Nordrhein-Westfalen",
-      "type": "media",
-      "country": "DE",
-      "region": "NW",
-      "published_at": "2026-12-28T19:58:00Z",
       "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
@@ -1902,8 +2007,8 @@
       "id": "3a9a4a772c13ce01d0d4aead",
       "title": "Slowakischer Regierungschef Fico trifft Putin in Moskau",
       "url": "https://www.tagesschau.de/ausland/asien/russland-putin-fico-100.html",
-      "source_id": "ts-world",
-      "source_name": "tagesschau · Ausland",
+      "source_id": "ts-asia",
+      "source_name": "tagesschau · Asien",
       "type": "media",
       "country": "GLOBAL",
       "region": "GLOBAL",
@@ -2341,6 +2446,81 @@
           "basis": "literal_headline_mention"
         }
       ],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "e40245bf563f79dad6f62cea",
+      "title": "Afghanistan faces deepening humanitarian crisis in 2027",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169082",
+      "source_id": "un-world",
+      "source_name": "UN News · Global",
+      "type": "official",
+      "country": "GLOBAL",
+      "region": "GLOBAL",
+      "published_at": "2026-12-28T12:00:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "fcaf9561ccac355f6ca5e2b5",
+      "title": "US military attack on Cuba violates international law says UN chief",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169081",
+      "source_id": "un-world",
+      "source_name": "UN News · Global",
+      "type": "official",
+      "country": "GLOBAL",
+      "region": "GLOBAL",
+      "published_at": "2026-12-28T12:00:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "6389182d7b71c600d118e73f",
+      "title": "Increasing attacks against LGBTIQ+ people harm us all: UN rights chief",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169080",
+      "source_id": "un-world",
+      "source_name": "UN News · Global",
+      "type": "official",
+      "country": "GLOBAL",
+      "region": "GLOBAL",
+      "published_at": "2026-12-28T12:00:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "46f08adc24600772f4cb63a6",
+      "title": "UN envoy urges stronger protection for children caught in armed conflict",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169079",
+      "source_id": "un-world",
+      "source_name": "UN News · Global",
+      "type": "official",
+      "country": "GLOBAL",
+      "region": "GLOBAL",
+      "published_at": "2026-12-28T12:00:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "e0c886a1b1ad1d82ea8903c6",
+      "title": "12 reasons to be optimistic about global health in 2027",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169075",
+      "source_id": "un-world",
+      "source_name": "UN News · Global",
+      "type": "official",
+      "country": "GLOBAL",
+      "region": "GLOBAL",
+      "published_at": "2026-12-28T12:00:00Z",
+      "stale": false,
+      "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
     },
@@ -4273,7 +4453,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-27T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -4288,7 +4468,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-27T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -4303,7 +4483,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-27T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -4446,8 +4626,8 @@
       "id": "f5a399897dc6ebda42313f94",
       "title": "Hisbollah bestätigt Tod eines Kommandeurs durch Israel",
       "url": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html",
-      "source_id": "ts-world",
-      "source_name": "tagesschau · Ausland",
+      "source_id": "ts-asia",
+      "source_name": "tagesschau · Asien",
       "type": "media",
       "country": "GLOBAL",
       "region": "GLOBAL",
@@ -4483,8 +4663,8 @@
       "id": "2594e9bdb16f447657b62922",
       "title": "Spekulationen über Militäreinsatz: US-Luftwaffe verlegt Tankflugzeuge nahe Kuba",
       "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html",
-      "source_id": "ts-world",
-      "source_name": "tagesschau · Ausland",
+      "source_id": "ts-americas",
+      "source_name": "tagesschau · Amerika",
       "type": "media",
       "country": "GLOBAL",
       "region": "GLOBAL",
@@ -5391,7 +5571,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-26T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -6205,7 +6385,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-25T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -6220,7 +6400,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-25T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -6580,21 +6760,6 @@
       "country": "DE",
       "region": "TH",
       "published_at": "2026-12-25T02:00:00Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "daa57a4603e9ee676c1712aa",
-      "title": "Papst Leo XIV. ruft bei Christmette zu Frieden in der Welt auf",
-      "url": "https://www.tagesschau.de/ausland/europa/papst-christmette-136.html",
-      "source_id": "ts-europe",
-      "source_name": "tagesschau · Europa",
-      "type": "media",
-      "country": "GLOBAL",
-      "region": "GLOBAL",
-      "published_at": "2026-12-25T01:00:15Z",
       "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
@@ -7088,7 +7253,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-24T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -7103,7 +7268,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-24T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -7118,7 +7283,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-24T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -7133,7 +7298,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-24T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -7148,7 +7313,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-24T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -7521,9 +7686,159 @@
       "source_scope_is_event_location": false
     },
     {
+      "id": "753c157aa3989de2ee34d915",
+      "title": "H.R. 11578 (IH) - Next-Gen Tools for Wildfire Resilience Act",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11578ih",
+      "source_id": "us-govinfo-bills",
+      "source_name": "USA · GovInfo Kongressvorlagen",
+      "type": "official",
+      "country": "US",
+      "region": "US",
+      "published_at": "2026-12-24T07:18:07Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "33e30bad69c346ba13d1b37a",
+      "title": "S. 5904 (IS) - Federal Public Defense Commission Act of 2026",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119s5904is",
+      "source_id": "us-govinfo-bills",
+      "source_name": "USA · GovInfo Kongressvorlagen",
+      "type": "official",
+      "country": "US",
+      "region": "US",
+      "published_at": "2026-12-24T07:17:06Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "146bdd27adf05b6efcdc0579",
+      "title": "S. 5900 (IS) - Invent Here, Make Here Act of 2026",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119s5900is",
+      "source_id": "us-govinfo-bills",
+      "source_name": "USA · GovInfo Kongressvorlagen",
+      "type": "official",
+      "country": "US",
+      "region": "US",
+      "published_at": "2026-12-24T07:17:06Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
       "id": "f4e6699734a6610ae0bd1eb5",
       "title": "S. 6088 (CPS) - Export Controls Modernization Act of 2026",
       "url": "https://www.govinfo.gov/app/details/BILLS-119s6088cps",
+      "source_id": "us-govinfo-bills",
+      "source_name": "USA · GovInfo Kongressvorlagen",
+      "type": "official",
+      "country": "US",
+      "region": "US",
+      "published_at": "2026-12-24T07:15:04Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "65bd86e4d7dc96da3b8d49d5",
+      "title": "S. Res. 1010 (IS) - Commemorating the 150th anniversary of the American Library Association.",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119sres1010is",
+      "source_id": "us-govinfo-bills",
+      "source_name": "USA · GovInfo Kongressvorlagen",
+      "type": "official",
+      "country": "US",
+      "region": "US",
+      "published_at": "2026-12-24T07:15:04Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "1603751f42659878430d18b9",
+      "title": "S. Res. 1007 (IS) - Amending the Standing Rules of the Senate to expedite consideration of matters on which cloture has been filed.",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119sres1007is",
+      "source_id": "us-govinfo-bills",
+      "source_name": "USA · GovInfo Kongressvorlagen",
+      "type": "official",
+      "country": "US",
+      "region": "US",
+      "published_at": "2026-12-24T07:15:04Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "8f21ca6f853453fabbfa9817",
+      "title": "S. 5906 (IS) - Raúl M. Grijalva and A. Donald McEachin Environmental Justice For All Act",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119s5906is",
+      "source_id": "us-govinfo-bills",
+      "source_name": "USA · GovInfo Kongressvorlagen",
+      "type": "official",
+      "country": "US",
+      "region": "US",
+      "published_at": "2026-12-24T07:15:04Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "323a4eb57a05599c836d96cd",
+      "title": "S. Res. 1009 (IS) - Recognizing December 15, 2026, as a \"Congressional Day of Prayer and Fasting\" and calling on believers across the United States to pray and fast for the United States.",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119sres1009is",
+      "source_id": "us-govinfo-bills",
+      "source_name": "USA · GovInfo Kongressvorlagen",
+      "type": "official",
+      "country": "US",
+      "region": "US",
+      "published_at": "2026-12-24T07:15:04Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "3f34100179f2a16cea2a80e5",
+      "title": "S. 5902 (IS) - Veteran Travel Reimbursement In-advance Program Act of 2026",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119s5902is",
+      "source_id": "us-govinfo-bills",
+      "source_name": "USA · GovInfo Kongressvorlagen",
+      "type": "official",
+      "country": "US",
+      "region": "US",
+      "published_at": "2026-12-24T07:15:04Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "97dfae6c45961686c898fe50",
+      "title": "S. 5899 (IS) - Department of Defense Civilian Protection Enhancement Act",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119s5899is",
+      "source_id": "us-govinfo-bills",
+      "source_name": "USA · GovInfo Kongressvorlagen",
+      "type": "official",
+      "country": "US",
+      "region": "US",
+      "published_at": "2026-12-24T07:15:04Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "acc6dad9f9d4da17defcfe16",
+      "title": "S. 5901 (IS) - Stillbirth Paid Leave Act",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119s5901is",
       "source_id": "us-govinfo-bills",
       "source_name": "USA · GovInfo Kongressvorlagen",
       "type": "official",
@@ -7627,21 +7942,6 @@
       "country": "DE",
       "region": "BB",
       "published_at": "2026-12-24T05:53:48Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "aff5e9563fbdbe5f11844b9f",
-      "title": "Außenhandel: USA und China verlängern Pause im Zollstreit",
-      "url": "https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html",
-      "source_id": "ts-americas",
-      "source_name": "tagesschau · Amerika",
-      "type": "media",
-      "country": "GLOBAL",
-      "region": "GLOBAL",
-      "published_at": "2026-12-24T05:26:01Z",
       "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
@@ -8958,7 +9258,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-23T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -8973,7 +9273,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-23T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -8988,7 +9288,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-23T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -9003,7 +9303,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-23T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -9018,7 +9318,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-23T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -9033,7 +9333,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-23T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -9606,96 +9906,6 @@
       "source_scope_is_event_location": false
     },
     {
-      "id": "93f6909719b1ded695259036",
-      "title": "H.R. 11527 (IH) - EXIM Commercial Maritime Vessels Strategy Act",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11527ih",
-      "source_id": "us-govinfo-bills",
-      "source_name": "USA · GovInfo Kongressvorlagen",
-      "type": "official",
-      "country": "US",
-      "region": "US",
-      "published_at": "2026-12-23T06:37:02Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "663757cfbd67c22e3d2b53f8",
-      "title": "H.R. 11364 (IH) - Surveillance Camera Risk Evaluation and Examination of Network Vulnerabilities Act",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11364ih",
-      "source_id": "us-govinfo-bills",
-      "source_name": "USA · GovInfo Kongressvorlagen",
-      "type": "official",
-      "country": "US",
-      "region": "US",
-      "published_at": "2026-12-23T06:37:02Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "3a5c882d5edc223a9c677ad8",
-      "title": "H.R. 11485 (IH) - Quantum Grid Utility Assurance and Resilient Defense Act of 2026",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11485ih",
-      "source_id": "us-govinfo-bills",
-      "source_name": "USA · GovInfo Kongressvorlagen",
-      "type": "official",
-      "country": "US",
-      "region": "US",
-      "published_at": "2026-12-23T06:37:02Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "86e7659574e0583627c2e4df",
-      "title": "H.R. 11518 (IH) - Medical Innovation Act of 2026",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11518ih",
-      "source_id": "us-govinfo-bills",
-      "source_name": "USA · GovInfo Kongressvorlagen",
-      "type": "official",
-      "country": "US",
-      "region": "US",
-      "published_at": "2026-12-23T06:37:02Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "5ee2957a4d2b37d3886f5eb0",
-      "title": "H.R. 11464 (IH) - Combatting Veteran Isolation Act",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11464ih",
-      "source_id": "us-govinfo-bills",
-      "source_name": "USA · GovInfo Kongressvorlagen",
-      "type": "official",
-      "country": "US",
-      "region": "US",
-      "published_at": "2026-12-23T06:37:02Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "cb61172becf48c270b60068b",
-      "title": "H.R. 11520 (IH) - Empty Cells to Community Assets Act",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11520ih",
-      "source_id": "us-govinfo-bills",
-      "source_name": "USA · GovInfo Kongressvorlagen",
-      "type": "official",
-      "country": "US",
-      "region": "US",
-      "published_at": "2026-12-23T06:37:02Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
       "id": "1c79ffa533ae23f609c0445e",
       "title": "H.R. 11524 (IH) - Advancing Grid Storage Act of 2026",
       "url": "https://www.govinfo.gov/app/details/BILLS-119hr11524ih",
@@ -9750,66 +9960,6 @@
       "country": "US",
       "region": "US",
       "published_at": "2026-12-23T06:37:02Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "0fc15022c5a4336ed96ed8e4",
-      "title": "H.R. 11530 (IH) - Boosting EXIM In Sub-Saharan Africa Act",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11530ih",
-      "source_id": "us-govinfo-bills",
-      "source_name": "USA · GovInfo Kongressvorlagen",
-      "type": "official",
-      "country": "US",
-      "region": "US",
-      "published_at": "2026-12-23T06:34:00Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "76e847bc4fb78e684d481d11",
-      "title": "H.R. 11531 (IH) - EXIM Bank Reauthorization Act of 2026",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11531ih",
-      "source_id": "us-govinfo-bills",
-      "source_name": "USA · GovInfo Kongressvorlagen",
-      "type": "official",
-      "country": "US",
-      "region": "US",
-      "published_at": "2026-12-23T06:34:00Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "7939956f8b7a1c6578306e02",
-      "title": "H.R. 5688 (RH) - Dalilah’s Law",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr5688rh",
-      "source_id": "us-govinfo-bills",
-      "source_name": "USA · GovInfo Kongressvorlagen",
-      "type": "official",
-      "country": "US",
-      "region": "US",
-      "published_at": "2026-12-23T06:34:00Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "a630a73273b408d0cb6d9257",
-      "title": "S. 282 (RH) - Katahdin Woods and Waters National Monument Access Act",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119s282rh",
-      "source_id": "us-govinfo-bills",
-      "source_name": "USA · GovInfo Kongressvorlagen",
-      "type": "official",
-      "country": "US",
-      "region": "US",
-      "published_at": "2026-12-23T06:34:00Z",
       "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
@@ -10376,28 +10526,6 @@
       "source_scope_is_event_location": false
     },
     {
-      "id": "4f1b1f8e47ba006312b069eb",
-      "title": "Berlin: 83-jähriger Radfahrer stirbt einige Tage nach Verkehrsunfall",
-      "url": "https://www.tagesschau.de/inland/regional/berlin/rbb-berlin-83-jaehriger-radfahrer-stirbt-einige-tage-nach-verkehrsunfall-102.html",
-      "source_id": "ts-state-be",
-      "source_name": "tagesschau · Berlin",
-      "type": "media",
-      "country": "DE",
-      "region": "BE",
-      "published_at": "2026-12-22T15:30:55Z",
-      "stale": false,
-      "geo_mentions": [
-        {
-          "id": "DE-BE",
-          "name": "Berlin",
-          "level": "federal_state",
-          "basis": "literal_headline_mention"
-        }
-      ],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
       "id": "e163f93a58ebe16be141d749",
       "title": "Milliardenbewertung für Rüstungs-Start-up – eine riskante Wette",
       "url": "https://www.tagesschau.de/inland/regional/bayern/br-milliardenbewertung-fuer-ruestungs-start-up--eine-riskante-wette-102.html",
@@ -10586,7 +10714,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-22T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -10601,7 +10729,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-22T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -10616,7 +10744,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-22T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -10631,7 +10759,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-22T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -10646,7 +10774,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-22T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -10661,7 +10789,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-22T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -11363,36 +11491,6 @@
       "source_scope_is_event_location": false
     },
     {
-      "id": "2d98ef6441e19a16f0188d58",
-      "title": "Canadian Armed Forces Highlight 2026 Northern and Arctic Operations",
-      "url": "https://www.canada.ca/en/department-national-defence/news/2026/12/canadian-armed-forces-highlight-2026-northern-and-arctic-operations.html",
-      "source_id": "ca-government-news",
-      "source_name": "Kanada · Regierung Nationale Nachrichten",
-      "type": "official",
-      "country": "CA",
-      "region": "CA",
-      "published_at": "2026-12-21T16:14:13Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "17f82371a97e3f138727950a",
-      "title": "Minister of Justice orders new trial in Ontario case following conviction review",
-      "url": "https://www.canada.ca/en/department-justice/news/2026/12/minister-of-justice-orders-new-trial-in-ontario-case-following-conviction-review.html",
-      "source_id": "ca-government-news",
-      "source_name": "Kanada · Regierung Nationale Nachrichten",
-      "type": "official",
-      "country": "CA",
-      "region": "CA",
-      "published_at": "2026-12-21T16:00:47Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
       "id": "f85ed7eb45cd82124cee017c",
       "title": "Im Visier des Geheimdienstes: Alice Weidels dubioser Kontakt nach China",
       "url": "https://www.tagesschau.de/investigativ/br-recherche/weidel-china-100.html",
@@ -11582,7 +11680,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-21T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -11597,67 +11695,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-21T12:00:00Z",
-      "stale": true,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "55acd0a65e10124a898435c8",
-      "title": "‘Real’ risk of security vacuum as UN peacekeepers prepare to leave Lebanon",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169041",
-      "source_id": "un-world",
-      "source_name": "UN News · Global",
-      "type": "official",
-      "country": "GLOBAL",
-      "region": "GLOBAL",
-      "published_at": "2026-12-21T12:00:00Z",
-      "stale": true,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "1bcbfb9876590979947e44c9",
-      "title": "Famine projected in three areas of South Sudan by March",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169040",
-      "source_id": "un-world",
-      "source_name": "UN News · Global",
-      "type": "official",
-      "country": "GLOBAL",
-      "region": "GLOBAL",
-      "published_at": "2026-12-21T12:00:00Z",
-      "stale": true,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "73906b938b0db2ef386aebdc",
-      "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169038",
-      "source_id": "un-world",
-      "source_name": "UN News · Global",
-      "type": "official",
-      "country": "GLOBAL",
-      "region": "GLOBAL",
-      "published_at": "2026-12-21T12:00:00Z",
-      "stale": true,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "64d7d5a0ae6351605f6c1831",
-      "title": "More than a game: How basketball is helping young people find hope, belonging and a future",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169036",
-      "source_id": "un-world",
-      "source_name": "UN News · Global",
-      "type": "official",
-      "country": "GLOBAL",
-      "region": "GLOBAL",
-      "published_at": "2026-12-21T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -12018,21 +12056,6 @@
       "region": "DE",
       "published_at": "2026-12-20T14:15:49Z",
       "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "9199ce4f1228fdf544011b65",
-      "title": "‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169037",
-      "source_id": "un-world",
-      "source_name": "UN News · Global",
-      "type": "official",
-      "country": "GLOBAL",
-      "region": "GLOBAL",
-      "published_at": "2026-12-20T12:00:00Z",
-      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -14413,7 +14436,7 @@
       "country": "RO",
       "region": "RO",
       "published_at": "2026-12-09T22:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -15678,7 +15701,7 @@
       "country": "RO",
       "region": "RO",
       "published_at": "2026-11-24T22:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -15693,7 +15716,7 @@
       "country": "RO",
       "region": "RO",
       "published_at": "2026-11-24T22:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -15888,7 +15911,7 @@
       "country": "RO",
       "region": "RO",
       "published_at": "2026-11-19T22:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -15948,7 +15971,7 @@
       "country": "RO",
       "region": "RO",
       "published_at": "2026-11-17T22:00:00Z",
-      "stale": false,
+      "stale": true,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -19467,40 +19490,40 @@
       "state": "ok",
       "count": 15,
       "attempts": 1,
-      "last_success_at": "2026-12-28T20:45:36.314055Z",
+      "last_success_at": "2026-12-29T03:37:26.785842Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 198
+      "observed_checks": 199
     },
     {
       "id": "bt-hib",
       "state": "ok",
       "count": 15,
       "attempts": 1,
-      "last_success_at": "2026-12-28T20:45:36.314055Z",
+      "last_success_at": "2026-12-29T03:37:26.785842Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 198
+      "observed_checks": 199
     },
     {
       "id": "bt-press",
       "state": "ok",
       "count": 15,
       "attempts": 1,
-      "last_success_at": "2026-12-28T20:45:36.314055Z",
+      "last_success_at": "2026-12-29T03:37:26.785842Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 198
+      "observed_checks": 199
     },
     {
       "id": "breg",
       "state": "ok",
       "count": 20,
       "attempts": 1,
-      "last_success_at": "2026-12-28T20:45:36.314055Z",
+      "last_success_at": "2026-12-29T03:37:26.785842Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 198
+      "observed_checks": 199
     },
     {
       "id": "sh-press",
@@ -19508,9 +19531,9 @@
       "count": 0,
       "attempts": 2,
       "error": "URLError",
-      "consecutive_failures": 57,
+      "consecutive_failures": 58,
       "observed_success_pct": 3.0,
-      "observed_checks": 198,
+      "observed_checks": 199,
       "last_success_at": "2026-12-13T14:59:25.693453Z"
     },
     {
@@ -19519,9 +19542,9 @@
       "count": 0,
       "attempts": 2,
       "error": "URLError",
-      "consecutive_failures": 57,
+      "consecutive_failures": 58,
       "observed_success_pct": 2.5,
-      "observed_checks": 198,
+      "observed_checks": 199,
       "last_success_at": "2026-12-13T14:59:25.693453Z"
     },
     {
@@ -19529,61 +19552,60 @@
       "state": "ok",
       "count": 26,
       "attempts": 1,
-      "last_success_at": "2026-12-28T20:45:36.314055Z",
+      "last_success_at": "2026-12-29T03:37:26.785842Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 198
+      "observed_checks": 199
     },
     {
       "id": "ts-europe",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-12-28T20:45:36.314055Z",
+      "last_success_at": "2026-12-29T03:37:26.785842Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 198
+      "observed_checks": 199
     },
     {
       "id": "ts-world",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-28T20:45:36.314055Z",
+      "last_success_at": "2026-12-29T03:37:26.785842Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 198
+      "observed_checks": 199
     },
     {
       "id": "ts-sh",
       "state": "ok",
       "count": 20,
       "attempts": 1,
-      "last_success_at": "2026-12-28T20:45:36.314055Z",
+      "last_success_at": "2026-12-29T03:37:26.785842Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 198
+      "observed_checks": 199
     },
     {
       "id": "ts-fact",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-28T20:45:36.314055Z",
+      "last_success_at": "2026-12-29T03:37:26.785842Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 198
+      "observed_checks": 199
     },
     {
       "id": "un-world",
-      "state": "failed",
-      "count": 0,
+      "state": "ok",
+      "count": 30,
       "attempts": 1,
-      "error": "ParseError",
-      "consecutive_failures": 1,
-      "observed_success_pct": 61.1,
-      "observed_checks": 198,
-      "last_success_at": "2026-12-28T09:41:22.231396Z"
+      "last_success_at": "2026-12-29T03:37:26.785842Z",
+      "consecutive_failures": 0,
+      "observed_success_pct": 61.3,
+      "observed_checks": 199
     },
     {
       "id": "un-geneva",
@@ -19599,230 +19621,230 @@
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-28T20:45:36.314055Z",
+      "last_success_at": "2026-12-29T03:37:26.785842Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 198
+      "observed_checks": 199
     },
     {
       "id": "ts-state-by",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-28T20:45:36.314055Z",
+      "last_success_at": "2026-12-29T03:37:26.785842Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 198
+      "observed_checks": 199
     },
     {
       "id": "ts-state-be",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-28T20:45:36.314055Z",
+      "last_success_at": "2026-12-29T03:37:26.785842Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 198
+      "observed_checks": 199
     },
     {
       "id": "ts-state-bb",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-28T20:45:36.314055Z",
+      "last_success_at": "2026-12-29T03:37:26.785842Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 198
+      "observed_checks": 199
     },
     {
       "id": "ts-state-hb",
       "state": "ok",
       "count": 20,
       "attempts": 1,
-      "last_success_at": "2026-12-28T20:45:36.314055Z",
+      "last_success_at": "2026-12-29T03:37:26.785842Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 198
+      "observed_checks": 199
     },
     {
       "id": "ts-state-hh",
       "state": "ok",
       "count": 12,
       "attempts": 1,
-      "last_success_at": "2026-12-28T20:45:36.314055Z",
+      "last_success_at": "2026-12-29T03:37:26.785842Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 198
+      "observed_checks": 199
     },
     {
       "id": "ts-state-he",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-28T20:45:36.314055Z",
+      "last_success_at": "2026-12-29T03:37:26.785842Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 198
+      "observed_checks": 199
     },
     {
       "id": "ts-state-mv",
       "state": "ok",
       "count": 16,
       "attempts": 1,
-      "last_success_at": "2026-12-28T20:45:36.314055Z",
+      "last_success_at": "2026-12-29T03:37:26.785842Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 198
+      "observed_checks": 199
     },
     {
       "id": "ts-state-ni",
       "state": "ok",
       "count": 30,
       "attempts": 1,
-      "last_success_at": "2026-12-28T20:45:36.314055Z",
+      "last_success_at": "2026-12-29T03:37:26.785842Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 198
+      "observed_checks": 199
     },
     {
       "id": "ts-state-nw",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-28T20:45:36.314055Z",
+      "last_success_at": "2026-12-29T03:37:26.785842Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 198
+      "observed_checks": 199
     },
     {
       "id": "ts-state-rp",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-28T20:45:36.314055Z",
+      "last_success_at": "2026-12-29T03:37:26.785842Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 198
+      "observed_checks": 199
     },
     {
       "id": "ts-state-sl",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-28T20:45:36.314055Z",
+      "last_success_at": "2026-12-29T03:37:26.785842Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 198
+      "observed_checks": 199
     },
     {
       "id": "ts-state-sn",
       "state": "ok",
       "count": 24,
       "attempts": 1,
-      "last_success_at": "2026-12-28T20:45:36.314055Z",
+      "last_success_at": "2026-12-29T03:37:26.785842Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 198
+      "observed_checks": 199
     },
     {
       "id": "ts-state-st",
       "state": "ok",
       "count": 19,
       "attempts": 1,
-      "last_success_at": "2026-12-28T20:45:36.314055Z",
+      "last_success_at": "2026-12-29T03:37:26.785842Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 198
+      "observed_checks": 199
     },
     {
       "id": "ts-state-th",
       "state": "ok",
-      "count": 34,
+      "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-28T20:45:36.314055Z",
+      "last_success_at": "2026-12-29T03:37:26.785842Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 198
+      "observed_checks": 199
     },
     {
       "id": "ts-inland",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-28T20:45:36.314055Z",
+      "last_success_at": "2026-12-29T03:37:26.785842Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 198
+      "observed_checks": 199
     },
     {
       "id": "ts-investigativ",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-28T20:45:36.314055Z",
+      "last_success_at": "2026-12-29T03:37:26.785842Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 198
+      "observed_checks": 199
     },
     {
       "id": "ts-africa",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-12-28T20:45:36.314055Z",
+      "last_success_at": "2026-12-29T03:37:26.785842Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 198
+      "observed_checks": 199
     },
     {
       "id": "ts-asia",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-12-28T20:45:36.314055Z",
+      "last_success_at": "2026-12-29T03:37:26.785842Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 198
+      "observed_checks": 199
     },
     {
       "id": "ts-americas",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-12-28T20:45:36.314055Z",
+      "last_success_at": "2026-12-29T03:37:26.785842Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 198
+      "observed_checks": 199
     },
     {
       "id": "ts-oceania",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-12-28T20:45:36.314055Z",
+      "last_success_at": "2026-12-29T03:37:26.785842Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 198
+      "observed_checks": 199
     },
     {
       "id": "eu-commission-en",
       "state": "ok",
       "count": 10,
       "attempts": 1,
-      "last_success_at": "2026-12-28T20:45:36.314055Z",
+      "last_success_at": "2026-12-29T03:37:26.785842Z",
       "consecutive_failures": 0,
       "observed_success_pct": 97.5,
-      "observed_checks": 198
+      "observed_checks": 199
     },
     {
       "id": "eu-council-en",
       "state": "ok",
       "count": 20,
       "attempts": 1,
-      "last_success_at": "2026-12-28T20:45:36.314055Z",
+      "last_success_at": "2026-12-29T03:37:26.785842Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 198
+      "observed_checks": 199
     },
     {
       "id": "ndr-sh",
@@ -19966,130 +19988,130 @@
       "state": "ok",
       "count": 10,
       "attempts": 1,
-      "last_success_at": "2026-12-28T20:45:36.314055Z",
+      "last_success_at": "2026-12-29T03:37:26.785842Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 193
+      "observed_checks": 194
     },
     {
       "id": "uk-government-news",
       "state": "ok",
       "count": 20,
       "attempts": 1,
-      "last_success_at": "2026-12-28T20:45:36.314055Z",
+      "last_success_at": "2026-12-29T03:37:26.785842Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 104
+      "observed_checks": 105
     },
     {
       "id": "lu-government-news",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-28T20:45:36.314055Z",
+      "last_success_at": "2026-12-29T03:37:26.785842Z",
       "consecutive_failures": 0,
       "observed_success_pct": 99.0,
-      "observed_checks": 104
+      "observed_checks": 105
     },
     {
       "id": "no-government-news",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-28T20:45:36.314055Z",
+      "last_success_at": "2026-12-29T03:37:26.785842Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 104
+      "observed_checks": 105
     },
     {
       "id": "br-agencia-politica",
       "state": "ok",
       "count": 10,
       "attempts": 1,
-      "last_success_at": "2026-12-28T20:45:36.314055Z",
+      "last_success_at": "2026-12-29T03:37:26.785842Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 104
+      "observed_checks": 105
     },
     {
       "id": "us-govinfo-bills",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-28T20:45:36.314055Z",
+      "last_success_at": "2026-12-29T03:37:26.785842Z",
       "consecutive_failures": 0,
       "observed_success_pct": 99.0,
-      "observed_checks": 104
+      "observed_checks": 105
     },
     {
       "id": "us-govinfo-presidential",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-28T20:45:36.314055Z",
+      "last_success_at": "2026-12-29T03:37:26.785842Z",
       "consecutive_failures": 0,
       "observed_success_pct": 99.0,
-      "observed_checks": 104
+      "observed_checks": 105
     },
     {
       "id": "ca-government-news",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-28T20:45:36.314055Z",
+      "last_success_at": "2026-12-29T03:37:26.785842Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 104
+      "observed_checks": 105
     },
     {
       "id": "es-cabinet-news",
       "state": "ok",
       "count": 4,
       "attempts": 1,
-      "last_success_at": "2026-12-28T20:45:36.314055Z",
+      "last_success_at": "2026-12-29T03:37:26.785842Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 104
+      "observed_checks": 105
     },
     {
       "id": "ie-parliament-press",
       "state": "ok",
       "count": 30,
       "attempts": 1,
-      "last_success_at": "2026-12-28T20:45:36.314055Z",
+      "last_success_at": "2026-12-29T03:37:26.785842Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 104
+      "observed_checks": 105
     },
     {
       "id": "se-riksdag-bills",
       "state": "ok",
       "count": 20,
       "attempts": 1,
-      "last_success_at": "2026-12-28T20:45:36.314055Z",
+      "last_success_at": "2026-12-29T03:37:26.785842Z",
       "consecutive_failures": 0,
       "observed_success_pct": 99.0,
-      "observed_checks": 97
+      "observed_checks": 98
     },
     {
       "id": "se-riksdag-decisions",
       "state": "ok",
       "count": 20,
       "attempts": 1,
-      "last_success_at": "2026-12-28T20:45:36.314055Z",
+      "last_success_at": "2026-12-29T03:37:26.785842Z",
       "consecutive_failures": 0,
       "observed_success_pct": 99.0,
-      "observed_checks": 97
+      "observed_checks": 98
     },
     {
       "id": "no-storting-news",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-28T20:45:36.314055Z",
+      "last_success_at": "2026-12-29T03:37:26.785842Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 97
+      "observed_checks": 98
     },
     {
       "id": "dk-folketing-sessions",
@@ -20105,20 +20127,20 @@
       "state": "ok",
       "count": 20,
       "attempts": 1,
-      "last_success_at": "2026-12-28T20:45:36.314055Z",
+      "last_success_at": "2026-12-29T03:37:26.785842Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 97
+      "observed_checks": 98
     },
     {
       "id": "za-sanews",
       "state": "ok",
       "count": 10,
       "attempts": 1,
-      "last_success_at": "2026-12-28T20:45:36.314055Z",
+      "last_success_at": "2026-12-29T03:37:26.785842Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 85
+      "observed_checks": 86
     },
     {
       "id": "be-federal-news",
@@ -20126,9 +20148,9 @@
       "count": 0,
       "attempts": 1,
       "error": "HTTP 403",
-      "consecutive_failures": 82,
+      "consecutive_failures": 83,
       "observed_success_pct": 3.5,
-      "observed_checks": 85,
+      "observed_checks": 86,
       "last_success_at": "2026-11-17T19:51:46.389885Z"
     },
     {
@@ -20136,10 +20158,10 @@
       "state": "ok",
       "count": 1,
       "attempts": 1,
-      "last_success_at": "2026-12-28T20:45:36.314055Z",
+      "last_success_at": "2026-12-29T03:37:26.785842Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 85
+      "observed_checks": 86
     },
     {
       "id": "gr-civilprotection",
@@ -20147,30 +20169,31 @@
       "count": 0,
       "attempts": 1,
       "error": "HTTP 403",
-      "consecutive_failures": 82,
+      "consecutive_failures": 83,
       "observed_success_pct": 3.5,
-      "observed_checks": 85,
+      "observed_checks": 86,
       "last_success_at": "2026-11-17T19:51:46.389885Z"
     },
     {
       "id": "ro-anaf-releases",
-      "state": "ok",
-      "count": 5,
-      "attempts": 1,
-      "last_success_at": "2026-12-28T20:45:36.314055Z",
-      "consecutive_failures": 0,
-      "observed_success_pct": 70.6,
-      "observed_checks": 85
+      "state": "failed",
+      "count": 0,
+      "attempts": 2,
+      "error": "TimeoutError",
+      "consecutive_failures": 1,
+      "observed_success_pct": 69.8,
+      "observed_checks": 86,
+      "last_success_at": "2026-12-28T20:45:36.314055Z"
     },
     {
       "id": "fr-service-public",
       "state": "ok",
       "count": 10,
       "attempts": 1,
-      "last_success_at": "2026-12-28T20:45:36.314055Z",
+      "last_success_at": "2026-12-29T03:37:26.785842Z",
       "consecutive_failures": 0,
       "observed_success_pct": 98.8,
-      "observed_checks": 85
+      "observed_checks": 86
     },
     {
       "id": "id-cabinet-news",
@@ -20178,9 +20201,9 @@
       "count": 0,
       "attempts": 2,
       "error": "HTTP 500",
-      "consecutive_failures": 1,
-      "observed_success_pct": 96.5,
-      "observed_checks": 85,
+      "consecutive_failures": 2,
+      "observed_success_pct": 95.3,
+      "observed_checks": 86,
       "last_success_at": "2026-12-28T09:41:22.231396Z"
     }
   ],
@@ -20196,11 +20219,6 @@
       "attempts": 2
     },
     {
-      "id": "un-world",
-      "error": "ParseError",
-      "attempts": 1
-    },
-    {
       "id": "be-federal-news",
       "error": "HTTP 403",
       "attempts": 1
@@ -20211,6 +20229,11 @@
       "attempts": 1
     },
     {
+      "id": "ro-anaf-releases",
+      "error": "TimeoutError",
+      "attempts": 2
+    },
+    {
       "id": "id-cabinet-news",
       "error": "HTTP 500",
       "attempts": 2
@@ -20219,12 +20242,12 @@
   "summary": {
     "active": 56,
     "ok": 50,
-    "retried": 3,
+    "retried": 4,
     "failed": 6,
-    "fresh_articles": 1140,
-    "stale_articles": 110,
+    "fresh_articles": 1167,
+    "stale_articles": 85,
     "headline_similarity_groups": 1,
-    "literal_geo_mentions": 99
+    "literal_geo_mentions": 98
   },
   "notice": "RSS titles and outbound publisher links only. Fresh vs stale marked. Title-based place mentions and similarity groups are unverified leads, NOT event locations or confirmed event identities. No verified election results. Source usage rights pending review."
 }
