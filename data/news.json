@@ -1,9 +1,331 @@
 {
   "schema": 3,
   "status": "partial",
-  "last_success_at": "2026-12-30T22:26:04.862110Z",
-  "checked_at": "2026-12-30T22:26:04.862110Z",
+  "last_success_at": "2026-12-31T03:00:45.687582Z",
+  "checked_at": "2026-12-31T03:00:45.687582Z",
   "articles": [
+    {
+      "id": "2446d8c8c09f35a4ef3a87a3",
+      "title": "Kalifornien kämpft mit Sturzfluten und Sturmböen",
+      "url": "https://www.tagesschau.de/ausland/amerika/kalifornien-sturm-102.html",
+      "source_id": "ts-world",
+      "source_name": "tagesschau · Ausland",
+      "type": "media",
+      "country": "GLOBAL",
+      "region": "GLOBAL",
+      "published_at": "2026-12-31T02:44:43Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "f3b0e27278199fc57c8a37cd",
+      "title": "Regen, Schnee und Wind zum Jahreswechsel in RLP",
+      "url": "https://www.tagesschau.de/inland/regional/rheinlandpfalz/swr-wolken-regen-und-wind-zum-jahreswechsel-in-rlp-100.html",
+      "source_id": "ts-state-rp",
+      "source_name": "tagesschau · Rheinland-Pfalz",
+      "type": "media",
+      "country": "DE",
+      "region": "RP",
+      "published_at": "2026-12-31T02:42:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "cb1afe88bc8fbf0a92c8c6c7",
+      "title": "Leipzig: Gewandhaus verbindet Techno mit Klassik",
+      "url": "https://www.tagesschau.de/inland/regional/sachsen/musik-klassik-techno-konzert-dj,gewandhaus-confusion-kultur-news-100.html",
+      "source_id": "ts-state-sn",
+      "source_name": "tagesschau · Sachsen",
+      "type": "media",
+      "country": "DE",
+      "region": "SN",
+      "published_at": "2026-12-31T02:00:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "5bef05e2485c3a91c79d56f4",
+      "title": "Besondere Silvester-Tradition in Leipzig: Hier trifft Japan auf den Schwarzwald",
+      "url": "https://www.tagesschau.de/inland/regional/sachsen/tradition-essen-glueck-symbol-,deutsch-japanisch-silvester-kultur-news-100.html",
+      "source_id": "ts-state-sn",
+      "source_name": "tagesschau · Sachsen",
+      "type": "media",
+      "country": "DE",
+      "region": "SN",
+      "published_at": "2026-12-31T02:00:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "cbc206123dd7a6b21ffd1a57",
+      "title": "Lula diz que buscará posto para Marina Silva a nível internacional",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-buscara-posto-para-marina-silva-nivel-internacional",
+      "source_id": "br-agencia-politica",
+      "source_name": "Brasilien · Agência Brasil Politik",
+      "type": "media",
+      "country": "BR",
+      "region": "BR",
+      "published_at": "2026-12-31T00:45:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "b4272ae6c5dbe82c652006e9",
+      "title": "UNHCR-Statistik für 2026: Tausende Vermisste und Tote auf Fluchtrouten über das Meer",
+      "url": "https://www.tagesschau.de/ausland/amerika/fluchtroute-meer-tote-unhcr-100.html",
+      "source_id": "ts-world",
+      "source_name": "tagesschau · Ausland",
+      "type": "media",
+      "country": "GLOBAL",
+      "region": "GLOBAL",
+      "published_at": "2026-12-31T00:03:17Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "0fb416be1d199b2b5ec8dcb3",
+      "title": "Douglas Alexander: 2027 Will Deliver for Scotland",
+      "url": "https://www.gov.uk/government/news/douglas-alexander-2027-will-deliver-for-scotland",
+      "source_id": "uk-government-news",
+      "source_name": "Vereinigtes Königreich · GOV.UK Nachrichten",
+      "type": "official",
+      "country": "GB",
+      "region": "GB",
+      "published_at": "2026-12-31T00:01:04Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "4eca1b411ad14dd391ee34e8",
+      "title": "Prime Minister Petteri Orpo’s New Year’s message, 31 December 2026",
+      "url": "https://valtioneuvosto.fi/en/-/prime-minister-petteri-orpo-s-new-year-s-message-31-december-2026-1",
+      "source_id": "fi-government-releases",
+      "source_name": "Finnish Government · Press releases",
+      "type": "official",
+      "country": "FI",
+      "region": "FI",
+      "published_at": "2026-12-31T00:00:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "2ca2db8b29a4998f07e006ac",
+      "title": "Neujahrsansprache: Woidke dankt Feuerwehren, Sportvereinen und Nachbarschaften",
+      "url": "https://www.tagesschau.de/inland/regional/brandenburg/rbb-neujahrsansprache-woidke-dankt-feuerwehren-sportvereinen-und-nachbarschaften-100.html",
+      "source_id": "ts-state-bb",
+      "source_name": "tagesschau · Brandenburg",
+      "type": "media",
+      "country": "DE",
+      "region": "BB",
+      "published_at": "2026-12-30T23:01:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "acd6c31bb4bce3e21ab885da",
+      "title": "Letzte \"Gen-Z-regelt\"-Demo dieses Jahr an Silvester in Hamburg",
+      "url": "https://www.tagesschau.de/inland/regional/hamburg/letzte-gen-z-regelt-demo-dieses-jahr-an-silvester-in-hamburg,genz-324.html",
+      "source_id": "ts-state-hh",
+      "source_name": "tagesschau · Hamburg",
+      "type": "media",
+      "country": "DE",
+      "region": "HH",
+      "published_at": "2026-12-30T23:01:00Z",
+      "stale": false,
+      "geo_mentions": [
+        {
+          "id": "DE-HH",
+          "name": "Hamburg",
+          "level": "federal_state",
+          "basis": "literal_headline_mention"
+        }
+      ],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "7bf58a81dbe6451dd79a4ae3",
+      "title": "Neujahrsansprache von Merz: \"Mit Selbstbewusstsein auch die Erfolge sehen\"",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html",
+      "source_id": "ts-politics",
+      "source_name": "tagesschau · Innenpolitik",
+      "type": "media",
+      "country": "DE",
+      "region": "DE",
+      "published_at": "2026-12-30T23:00:35Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "ce5aaee48a3aa4f86d0b5c6e",
+      "title": "Neujahrsansprache: Wegner ruft zum Zusammenhalt auf",
+      "url": "https://www.tagesschau.de/inland/regional/berlin/rbb-neujahrsansprache-wegner-ruft-zum-zusammenhalt-auf-100.html",
+      "source_id": "ts-state-be",
+      "source_name": "tagesschau · Berlin",
+      "type": "media",
+      "country": "DE",
+      "region": "BE",
+      "published_at": "2026-12-30T23:00:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "aa76a9fba5537c912285392a",
+      "title": "Lula anuncia mais 21 nomes para compor ministério; veja lista completa",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-mais-21-nomes-para-compor-ministerio-veja-lista-completa",
+      "source_id": "br-agencia-politica",
+      "source_name": "Brasilien · Agência Brasil Politik",
+      "type": "media",
+      "country": "BR",
+      "region": "BR",
+      "published_at": "2026-12-30T22:51:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "66f196e5b5eeceaa10c31aa9",
+      "title": "MHRA colleague recognised in 2027 New Year Honours for services to public health",
+      "url": "https://www.gov.uk/government/news/mhra-colleague-recognised-in-2027-new-year-honours-for-services-to-public-health",
+      "source_id": "uk-government-news",
+      "source_name": "Vereinigtes Königreich · GOV.UK Nachrichten",
+      "type": "official",
+      "country": "GB",
+      "region": "GB",
+      "published_at": "2026-12-30T22:40:37Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "980e0cd5bb02620d5d574ae2",
+      "title": "UK celebrates recipients from Northern Ireland in HM The King's New Year Honours List",
+      "url": "https://www.gov.uk/government/news/uk-celebrates-recipients-from-northern-ireland-in-hm-the-kings-new-year-honours-list",
+      "source_id": "uk-government-news",
+      "source_name": "Vereinigtes Königreich · GOV.UK Nachrichten",
+      "type": "official",
+      "country": "GB",
+      "region": "GB",
+      "published_at": "2026-12-30T22:30:01Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "47005b00e91717a941343167",
+      "title": "Dstl scientists recognised in King's New Year Honours 2026",
+      "url": "https://www.gov.uk/government/news/dstl-scientists-recognised-in-kings-new-year-honours-2026",
+      "source_id": "uk-government-news",
+      "source_name": "Vereinigtes Königreich · GOV.UK Nachrichten",
+      "type": "official",
+      "country": "GB",
+      "region": "GB",
+      "published_at": "2026-12-30T22:30:01Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "abf6f55a682cea4bca743414",
+      "title": "Former SFO Director made a CBE in New Year Honours",
+      "url": "https://www.gov.uk/government/news/former-sfo-director-made-a-cbe-in-new-year-honours",
+      "source_id": "uk-government-news",
+      "source_name": "Vereinigtes Königreich · GOV.UK Nachrichten",
+      "type": "official",
+      "country": "GB",
+      "region": "GB",
+      "published_at": "2026-12-30T22:30:01Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "27c9c293e0c4645d9b076574",
+      "title": "The Military and Civilian Divisions of the New Year Honours 2027",
+      "url": "https://www.gov.uk/government/news/the-military-and-civilian-divisions-of-the-new-year-honours-2027",
+      "source_id": "uk-government-news",
+      "source_name": "Vereinigtes Königreich · GOV.UK Nachrichten",
+      "type": "official",
+      "country": "GB",
+      "region": "GB",
+      "published_at": "2026-12-30T22:30:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "36f565bf7a168c3fde245c44",
+      "title": "Scots celebrated in HM The King's New Year Honours List",
+      "url": "https://www.gov.uk/government/news/scots-celebrated-in-hm-the-kings-new-year-honours-list",
+      "source_id": "uk-government-news",
+      "source_name": "Vereinigtes Königreich · GOV.UK Nachrichten",
+      "type": "official",
+      "country": "GB",
+      "region": "GB",
+      "published_at": "2026-12-30T22:30:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "62e570a55945d18e0b341a27",
+      "title": "UK celebrates recipients from Wales in HM The King's New Year Honours List",
+      "url": "https://www.gov.uk/government/news/uk-celebrates-recipients-from-wales-in-hm-the-kings-new-year-honours-list--2",
+      "source_id": "uk-government-news",
+      "source_name": "Vereinigtes Königreich · GOV.UK Nachrichten",
+      "type": "official",
+      "country": "GB",
+      "region": "GB",
+      "published_at": "2026-12-30T22:30:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "d2edac46743e8d2516687651",
+      "title": "UK celebrates change-makers and campaigners from across the UK in HM The King's New Year Honours list",
+      "url": "https://www.gov.uk/government/news/uk-celebrates-change-makers-and-campaigners-from-across-the-uk-in-hm-the-kings-new-year-honours-list",
+      "source_id": "uk-government-news",
+      "source_name": "Vereinigtes Königreich · GOV.UK Nachrichten",
+      "type": "official",
+      "country": "GB",
+      "region": "GB",
+      "published_at": "2026-12-30T22:30:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
     {
       "id": "ced36c2378b63331b572bb35",
       "title": "Reizgase jetzt auch in Essen: Lagerhalle in Mülheim-Heißen brennt noch immer",
@@ -173,21 +495,6 @@
           "basis": "literal_headline_mention"
         }
       ],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "f3b0e27278199fc57c8a37cd",
-      "title": "Regen, Schnee und Wind zum Jahreswechsel in RLP",
-      "url": "https://www.tagesschau.de/inland/regional/rheinlandpfalz/swr-wolken-regen-und-wind-zum-jahreswechsel-in-rlp-100.html",
-      "source_id": "ts-state-rp",
-      "source_name": "tagesschau · Rheinland-Pfalz",
-      "type": "media",
-      "country": "DE",
-      "region": "RP",
-      "published_at": "2026-12-30T20:26:00Z",
-      "stale": false,
-      "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
     },
@@ -1746,28 +2053,6 @@
       "source_scope_is_event_location": false
     },
     {
-      "id": "acd6c31bb4bce3e21ab885da",
-      "title": "Letzte \"Gen-Z-regelt\"-Demo dieses Jahr an Silvester in Hamburg",
-      "url": "https://www.tagesschau.de/inland/regional/hamburg/letzte-gen-z-regelt-demo-dieses-jahr-an-silvester-in-hamburg,genz-324.html",
-      "source_id": "ts-state-hh",
-      "source_name": "tagesschau · Hamburg",
-      "type": "media",
-      "country": "DE",
-      "region": "HH",
-      "published_at": "2026-12-30T14:59:01Z",
-      "stale": false,
-      "geo_mentions": [
-        {
-          "id": "DE-HH",
-          "name": "Hamburg",
-          "level": "federal_state",
-          "basis": "literal_headline_mention"
-        }
-      ],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
       "id": "856b65390bc0999820813353",
       "title": "Hundebesitzer fordern ihre Wiese zurück",
       "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-langenfeld-in-der-kritik-hundebesitzer-fordern-ihre-wiese-zurueck-100.html",
@@ -2494,6 +2779,51 @@
       "country": "DE",
       "region": "NI",
       "published_at": "2026-12-30T12:00:21Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "47aa49cbd5026fc780aeecd9",
+      "title": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169090",
+      "source_id": "un-world",
+      "source_name": "UN News · Global",
+      "type": "official",
+      "country": "GLOBAL",
+      "region": "GLOBAL",
+      "published_at": "2026-12-30T12:00:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "0057ef84423c92ef4268200a",
+      "title": "UN agencies assist 240 people rescued off southern Thailand amid trafficking concerns",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169089",
+      "source_id": "un-world",
+      "source_name": "UN News · Global",
+      "type": "official",
+      "country": "GLOBAL",
+      "region": "GLOBAL",
+      "published_at": "2026-12-30T12:00:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
+      "id": "38b3bde889806717938a96af",
+      "title": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169088",
+      "source_id": "un-world",
+      "source_name": "UN News · Global",
+      "type": "official",
+      "country": "GLOBAL",
+      "region": "GLOBAL",
+      "published_at": "2026-12-30T12:00:00Z",
       "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
@@ -3661,7 +3991,7 @@
       "country": "ID",
       "region": "ID",
       "published_at": "2026-12-30T02:16:49Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -5225,6 +5555,21 @@
       "source_scope_is_event_location": false
     },
     {
+      "id": "875877349a0c0e880acf17ae",
+      "title": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169087",
+      "source_id": "un-world",
+      "source_name": "UN News · Global",
+      "type": "official",
+      "country": "GLOBAL",
+      "region": "GLOBAL",
+      "published_at": "2026-12-29T12:00:00Z",
+      "stale": false,
+      "geo_mentions": [],
+      "geo_basis": "title_only",
+      "source_scope_is_event_location": false
+    },
+    {
       "id": "784fb157d7e93626a6b93b07",
       "title": "Sudan: WFP reaches fewer people as funding falls short",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169086",
@@ -5234,7 +5579,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-29T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -5249,7 +5594,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-29T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -5264,7 +5609,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-29T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -5330,21 +5675,6 @@
       "source_scope_is_event_location": false
     },
     {
-      "id": "61ad3edccd3a7cb958d41141",
-      "title": "Thousands wrap up their tax returns over Christmas",
-      "url": "https://www.gov.uk/government/news/thousands-wrap-up-their-tax-returns-over-christmas",
-      "source_id": "uk-government-news",
-      "source_name": "Vereinigtes Königreich · GOV.UK Nachrichten",
-      "type": "official",
-      "country": "GB",
-      "region": "GB",
-      "published_at": "2026-12-29T10:59:15Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
       "id": "fecb5f07e5503cd89a5518cc",
       "title": "Regen und Wind in Hessen: Das Wetter an Silvester wird kein Kracher",
       "url": "https://www.tagesschau.de/inland/regional/hessen/hr-regen-und-wind-in-hessen-das-wetter-an-silvester-wird-kein-kracher-100.html",
@@ -5363,21 +5693,6 @@
           "basis": "literal_headline_mention"
         }
       ],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "4c6d84c848d7d7da5e10af62",
-      "title": "Civil Service Pension Recovery Plan Updates",
-      "url": "https://www.gov.uk/government/publications/civil-service-pension-recovery-plan-updates",
-      "source_id": "uk-government-news",
-      "source_name": "Vereinigtes Königreich · GOV.UK Nachrichten",
-      "type": "official",
-      "country": "GB",
-      "region": "GB",
-      "published_at": "2026-12-29T10:34:13Z",
-      "stale": false,
-      "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
     },
@@ -5540,21 +5855,6 @@
       "country": "DE",
       "region": "TH",
       "published_at": "2026-12-29T10:09:02Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "af557740486641d60ea113d2",
-      "title": "Don't let weight-loss quick fixes be a fast track to dangerous side-effects",
-      "url": "https://www.gov.uk/government/news/dont-let-weight-loss-quick-fixes-be-a-fast-track-to-dangerous-side-effects",
-      "source_id": "uk-government-news",
-      "source_name": "Vereinigtes Königreich · GOV.UK Nachrichten",
-      "type": "official",
-      "country": "GB",
-      "region": "GB",
-      "published_at": "2026-12-29T10:07:04Z",
       "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
@@ -6202,7 +6502,7 @@
       "country": "ID",
       "region": "ID",
       "published_at": "2026-12-29T02:20:46Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -6241,8 +6541,8 @@
       "id": "189404d3a25e96b95d951337",
       "title": "Kubas Präsident schließt nach US-Angriffen Gespräche unter Zwang aus",
       "url": "https://www.tagesschau.de/ausland/amerika/kuba-reaktion-auf-us-angriff-100.html",
-      "source_id": "ts-world",
-      "source_name": "tagesschau · Ausland",
+      "source_id": "ts-americas",
+      "source_name": "tagesschau · Amerika",
       "type": "media",
       "country": "GLOBAL",
       "region": "GLOBAL",
@@ -6748,7 +7048,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-28T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -6763,7 +7063,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-28T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -6778,7 +7078,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-28T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -6793,7 +7093,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-28T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -6808,7 +7108,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-28T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -7010,7 +7310,7 @@
       "country": "ID",
       "region": "ID",
       "published_at": "2026-12-28T10:25:04Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -7514,21 +7814,6 @@
       "source_scope_is_event_location": false
     },
     {
-      "id": "9876aa31d558f4f307b54d25",
-      "title": "A greener and more resilient Britain in 2026: New bathing waters, record rooftop solar and flood defences",
-      "url": "https://www.gov.uk/government/news/a-greener-and-more-resilient-britain-in-2026-new-bathing-waters-record-rooftop-solar-and-flood-defences",
-      "source_id": "uk-government-news",
-      "source_name": "Vereinigtes Königreich · GOV.UK Nachrichten",
-      "type": "official",
-      "country": "GB",
-      "region": "GB",
-      "published_at": "2026-12-28T00:01:02Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
       "id": "46de922ff8028bb9bfbd5f30",
       "title": "Saicic gewinnt laut Teilergebnis Serbiens Präsidentenwahl",
       "url": "https://www.tagesschau.de/ausland/europa/serbien-praesident-wahl-100.html",
@@ -7807,7 +8092,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-27T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -7822,7 +8107,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-27T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -7837,7 +8122,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-27T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -8291,7 +8576,7 @@
       "country": "ID",
       "region": "ID",
       "published_at": "2026-12-26T16:29:30Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -8507,7 +8792,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-26T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -8586,21 +8871,6 @@
       "source_scope_is_event_location": false
     },
     {
-      "id": "2312986ed5be121e24770134",
-      "title": "Mindestens 17 Tote durch Erdrutsche nach Starkregen in Ecuador",
-      "url": "https://www.tagesschau.de/ausland/amerika/ecuador-el-nino-104.html",
-      "source_id": "ts-americas",
-      "source_name": "tagesschau · Amerika",
-      "type": "media",
-      "country": "GLOBAL",
-      "region": "GLOBAL",
-      "published_at": "2026-12-26T09:03:27Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
       "id": "fc4bd142b818bcbbbf61c24d",
       "title": "Viele Tote bei Gefechten mit Boko Haram im Tschad",
       "url": "https://www.tagesschau.de/ausland/afrika/boko-haram-tschad-102.html",
@@ -8610,21 +8880,6 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-26T08:38:19Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "f5113c384ac9ef4663ca9751",
-      "title": "Fracking-Boom wird zum Risiko für Argentiniens Umwelt",
-      "url": "https://www.tagesschau.de/ausland/amerika/argentinien-umwelt-fracking-lng-100.html",
-      "source_id": "ts-americas",
-      "source_name": "tagesschau · Amerika",
-      "type": "media",
-      "country": "GLOBAL",
-      "region": "GLOBAL",
-      "published_at": "2026-12-26T07:49:44Z",
       "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
@@ -8700,7 +8955,7 @@
       "country": "ID",
       "region": "ID",
       "published_at": "2026-12-26T05:33:18Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -8730,36 +8985,6 @@
       "country": "DE",
       "region": "TH",
       "published_at": "2026-12-26T02:00:00Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "09ab1c20c1a1b5be95707c6d",
-      "title": "Millions of people set to benefit from new National River Walks",
-      "url": "https://www.gov.uk/government/news/millions-of-people-set-to-benefit-from-new-national-river-walks",
-      "source_id": "uk-government-news",
-      "source_name": "Vereinigtes Königreich · GOV.UK Nachrichten",
-      "type": "official",
-      "country": "GB",
-      "region": "GB",
-      "published_at": "2026-12-26T00:01:04Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "334739f7cbe10198b7dfc29d",
-      "title": "Unlicensed gambling firms to be kicked out of sport in time for the 2027/28 football season",
-      "url": "https://www.gov.uk/government/news/unlicensed-gambling-firms-to-be-kicked-out-of-sport-in-time-for-the-202728-football-season",
-      "source_id": "uk-government-news",
-      "source_name": "Vereinigtes Königreich · GOV.UK Nachrichten",
-      "type": "official",
-      "country": "GB",
-      "region": "GB",
-      "published_at": "2026-12-26T00:01:04Z",
       "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
@@ -8826,21 +9051,6 @@
       "source_scope_is_event_location": false
     },
     {
-      "id": "992b6cdadeb1d0d91806fd8b",
-      "title": "Finnischer Grenzschutz: \"Es handelt sich um einen russischen Marschflugkörper\"",
-      "url": "https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html",
-      "source_id": "ts-world",
-      "source_name": "tagesschau · Ausland",
-      "type": "media",
-      "country": "GLOBAL",
-      "region": "GLOBAL",
-      "published_at": "2026-12-25T18:09:04Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
       "id": "863622642fccfec59982a6f6",
       "title": "Stromnetz Berlin meldet Versorgungsausfall: Mehere Straßen in Wilmersdorf ohne Strom",
       "url": "https://www.tagesschau.de/inland/regional/berlin/rbb-stromnetz-berlin-meldet-versorgungsausfall-mehere-strassen-in-wilmersdorf-ohne-strom-100.html",
@@ -8859,21 +9069,6 @@
           "basis": "literal_headline_mention"
         }
       ],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "654dc1c6039918a11532b80d",
-      "title": "UK statement in support of Finland",
-      "url": "https://www.gov.uk/government/news/statement-in-support-of-finland",
-      "source_id": "uk-government-news",
-      "source_name": "Vereinigtes Königreich · GOV.UK Nachrichten",
-      "type": "official",
-      "country": "GB",
-      "region": "GB",
-      "published_at": "2026-12-25T16:41:00Z",
-      "stale": false,
-      "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
     },
@@ -9007,7 +9202,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-25T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -9022,7 +9217,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-25T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -9097,7 +9292,7 @@
       "country": "ID",
       "region": "ID",
       "published_at": "2026-12-25T10:37:08Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -9142,21 +9337,6 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-25T06:12:52Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "58759747356301c9973b112f",
-      "title": "Die Berliner Markthallen - ein Stück Geschichte",
-      "url": "https://www.tagesschau.de/inland/regional/berlin/rbb-die-berliner-markthallen-ein-stueck-geschichte-100.html",
-      "source_id": "ts-state-be",
-      "source_name": "tagesschau · Berlin",
-      "type": "media",
-      "country": "DE",
-      "region": "BE",
-      "published_at": "2026-12-25T06:12:50Z",
       "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
@@ -9951,7 +10131,7 @@
       "country": "ID",
       "region": "ID",
       "published_at": "2026-12-24T14:41:58Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -9987,21 +10167,6 @@
       "source_scope_is_event_location": false
     },
     {
-      "id": "49f9956293a21e3a09194d65",
-      "title": "Latest weekly winter virus surveillance data",
-      "url": "https://www.gov.uk/government/news/latest-ukhsa-weekly-winter-virus-surveillance-data",
-      "source_id": "uk-government-news",
-      "source_name": "Vereinigtes Königreich · GOV.UK Nachrichten",
-      "type": "official",
-      "country": "GB",
-      "region": "GB",
-      "published_at": "2026-12-24T14:00:03Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
       "id": "792e169bccf944bd9aa4b342",
       "title": "Presiden Prabowo Ucapkan Selamat Natal 2026, Ajak Rakyat Perkokoh Persatuan Bangsa",
       "url": "https://setkab.go.id/presiden-prabowo-ucapkan-selamat-natal-2026-ajak-rakyat-perkokoh-persatuan-bangsa/",
@@ -10011,7 +10176,7 @@
       "country": "ID",
       "region": "ID",
       "published_at": "2026-12-24T13:45:57Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -10062,21 +10227,6 @@
       "source_scope_is_event_location": false
     },
     {
-      "id": "0a134e73a2cab9a187438e74",
-      "title": "Over 150 defence sites become 'anti-drone zones' as part of enhanced base security measures",
-      "url": "https://www.gov.uk/government/news/over-150-defence-sites-become-anti-drone-zones-as-part-of-enhanced-base-security-measures",
-      "source_id": "uk-government-news",
-      "source_name": "Vereinigtes Königreich · GOV.UK Nachrichten",
-      "type": "official",
-      "country": "GB",
-      "region": "GB",
-      "published_at": "2026-12-24T12:04:49Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
       "id": "bf97a929b28cc83fd70e77c4",
       "title": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169073",
@@ -10086,7 +10236,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-24T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -10101,7 +10251,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-24T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -10116,7 +10266,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-24T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -10131,7 +10281,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-24T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -10146,7 +10296,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-24T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -10401,7 +10551,7 @@
       "country": "ID",
       "region": "ID",
       "published_at": "2026-12-24T02:50:07Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -10452,21 +10602,6 @@
       "source_scope_is_event_location": false
     },
     {
-      "id": "7253dd3fa649e69a4a8b508a",
-      "title": "Wellington Dias deixará ministério para ser líder do governo no Senado",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/wellington-dias-deixara-ministerio-para-ser-lider-do-governo-no-senado",
-      "source_id": "br-agencia-politica",
-      "source_name": "Brasilien · Agência Brasil Politik",
-      "type": "media",
-      "country": "BR",
-      "region": "BR",
-      "published_at": "2026-12-23T22:44:00Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
       "id": "fec276c6a0714cae2e2f28b5",
       "title": "Federal government invests in transit services for the Town of Hinton",
       "url": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/federal-government-invests-in-transit-services-for-the-town-of-hinton.html",
@@ -10476,21 +10611,6 @@
       "country": "CA",
       "region": "CA",
       "published_at": "2026-12-23T21:45:47Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "c6ecf1688232b758030b3f7a",
-      "title": "Lula assina indulto de Natal que exclui crimes contra a democracia",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-assina-indulto-de-natal-que-exclui-crimes-contra-a-democracia",
-      "source_id": "br-agencia-politica",
-      "source_name": "Brasilien · Agência Brasil Politik",
-      "type": "media",
-      "country": "BR",
-      "region": "BR",
-      "published_at": "2026-12-23T20:39:00Z",
       "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
@@ -10553,28 +10673,6 @@
       "published_at": "2026-12-23T17:33:49Z",
       "stale": false,
       "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "1820d59ce3955869faeee7fb",
-      "title": "Brandenburg will ab April verdeckte Grenzfahnder einsetzen",
-      "url": "https://www.tagesschau.de/inland/regional/brandenburg/rbb-brandenburg-will-ab-april-verdeckte-grenzfahnder-einsetzen-100.html",
-      "source_id": "ts-state-bb",
-      "source_name": "tagesschau · Brandenburg",
-      "type": "media",
-      "country": "DE",
-      "region": "BB",
-      "published_at": "2026-12-23T17:18:16Z",
-      "stale": false,
-      "geo_mentions": [
-        {
-          "id": "DE-BB",
-          "name": "Brandenburg",
-          "level": "federal_state",
-          "basis": "literal_headline_mention"
-        }
-      ],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
     },
@@ -10723,7 +10821,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-23T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -10738,7 +10836,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-23T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -10753,7 +10851,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-23T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -10768,7 +10866,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-23T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -10783,7 +10881,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-23T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -10798,7 +10896,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-23T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -10888,7 +10986,7 @@
       "country": "ID",
       "region": "ID",
       "published_at": "2026-12-23T09:00:04Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -11163,21 +11261,6 @@
       "source_scope_is_event_location": false
     },
     {
-      "id": "27e9b6407f8a52dfa4f4c332",
-      "title": "Absage an Prüfung von AfD-Verbotsverfahren: Kritik an Kanzler Merz",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-kritik-100.html",
-      "source_id": "ts-politics",
-      "source_name": "tagesschau · Innenpolitik",
-      "type": "media",
-      "country": "DE",
-      "region": "DE",
-      "published_at": "2026-12-22T17:55:17Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
       "id": "3d5ec6bb7575624c64d24ffd",
       "title": "BayWa: Anleihegläubiger lehnen drastischen Schuldenschnitt ab",
       "url": "https://www.tagesschau.de/inland/regional/bayern/br-baywa-anleiheglaeubiger-lehnen-drastischen-schuldenschnitt-ab-102.html",
@@ -11382,67 +11465,7 @@
       "country": "GLOBAL",
       "region": "GLOBAL",
       "published_at": "2026-12-22T12:00:00Z",
-      "stale": true,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "5ac4cc25fd3dfcc2fbeb56f5",
-      "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169058",
-      "source_id": "un-world",
-      "source_name": "UN News · Global",
-      "type": "official",
-      "country": "GLOBAL",
-      "region": "GLOBAL",
-      "published_at": "2026-12-22T12:00:00Z",
-      "stale": true,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "a8a7e2e064546aed1b223514",
-      "title": "Catherine Pollard: A career behind the scenes at the United Nations",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169057",
-      "source_id": "un-world",
-      "source_name": "UN News · Global",
-      "type": "official",
-      "country": "GLOBAL",
-      "region": "GLOBAL",
-      "published_at": "2026-12-22T12:00:00Z",
-      "stale": true,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "e096fc0acb310a4dd390b2ff",
-      "title": "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169054",
-      "source_id": "un-world",
-      "source_name": "UN News · Global",
-      "type": "official",
-      "country": "GLOBAL",
-      "region": "GLOBAL",
-      "published_at": "2026-12-22T12:00:00Z",
-      "stale": true,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "faf236ef1307f39fb2b1fbbe",
-      "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169046",
-      "source_id": "un-world",
-      "source_name": "UN News · Global",
-      "type": "official",
-      "country": "GLOBAL",
-      "region": "GLOBAL",
-      "published_at": "2026-12-22T12:00:00Z",
-      "stale": true,
+      "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
       "source_scope_is_event_location": false
@@ -12011,21 +12034,6 @@
       "country": "FI",
       "region": "FI",
       "published_at": "2026-12-21T13:01:00Z",
-      "stale": false,
-      "geo_mentions": [],
-      "geo_basis": "title_only",
-      "source_scope_is_event_location": false
-    },
-    {
-      "id": "62fa3cb96af4371caf3a9d73",
-      "title": "Finland to sign UN Convention against Cybercrime",
-      "url": "https://valtioneuvosto.fi/en/-/1410853/finland-to-sign-un-convention-against-cybercrime",
-      "source_id": "fi-government-releases",
-      "source_name": "Finnish Government · Press releases",
-      "type": "official",
-      "country": "FI",
-      "region": "FI",
-      "published_at": "2026-12-21T12:56:00Z",
       "stale": false,
       "geo_mentions": [],
       "geo_basis": "title_only",
@@ -19140,40 +19148,40 @@
       "state": "ok",
       "count": 15,
       "attempts": 1,
-      "last_success_at": "2026-12-30T22:26:04.862110Z",
+      "last_success_at": "2026-12-31T03:00:45.687582Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 205
+      "observed_checks": 206
     },
     {
       "id": "bt-hib",
       "state": "ok",
       "count": 15,
       "attempts": 1,
-      "last_success_at": "2026-12-30T22:26:04.862110Z",
+      "last_success_at": "2026-12-31T03:00:45.687582Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 205
+      "observed_checks": 206
     },
     {
       "id": "bt-press",
       "state": "ok",
       "count": 15,
       "attempts": 1,
-      "last_success_at": "2026-12-30T22:26:04.862110Z",
+      "last_success_at": "2026-12-31T03:00:45.687582Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 205
+      "observed_checks": 206
     },
     {
       "id": "breg",
       "state": "ok",
       "count": 20,
       "attempts": 1,
-      "last_success_at": "2026-12-30T22:26:04.862110Z",
+      "last_success_at": "2026-12-31T03:00:45.687582Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 205
+      "observed_checks": 206
     },
     {
       "id": "sh-press",
@@ -19181,9 +19189,9 @@
       "count": 0,
       "attempts": 2,
       "error": "URLError",
-      "consecutive_failures": 64,
+      "consecutive_failures": 65,
       "observed_success_pct": 2.9,
-      "observed_checks": 205,
+      "observed_checks": 206,
       "last_success_at": "2026-12-13T14:59:25.693453Z"
     },
     {
@@ -19192,9 +19200,9 @@
       "count": 0,
       "attempts": 2,
       "error": "URLError",
-      "consecutive_failures": 64,
+      "consecutive_failures": 65,
       "observed_success_pct": 2.4,
-      "observed_checks": 205,
+      "observed_checks": 206,
       "last_success_at": "2026-12-13T14:59:25.693453Z"
     },
     {
@@ -19202,61 +19210,60 @@
       "state": "ok",
       "count": 26,
       "attempts": 1,
-      "last_success_at": "2026-12-30T22:26:04.862110Z",
+      "last_success_at": "2026-12-31T03:00:45.687582Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 205
+      "observed_checks": 206
     },
     {
       "id": "ts-europe",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-12-30T22:26:04.862110Z",
+      "last_success_at": "2026-12-31T03:00:45.687582Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 205
+      "observed_checks": 206
     },
     {
       "id": "ts-world",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-30T22:26:04.862110Z",
+      "last_success_at": "2026-12-31T03:00:45.687582Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 205
+      "observed_checks": 206
     },
     {
       "id": "ts-sh",
       "state": "ok",
       "count": 22,
       "attempts": 1,
-      "last_success_at": "2026-12-30T22:26:04.862110Z",
+      "last_success_at": "2026-12-31T03:00:45.687582Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 205
+      "observed_checks": 206
     },
     {
       "id": "ts-fact",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-30T22:26:04.862110Z",
+      "last_success_at": "2026-12-31T03:00:45.687582Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 205
+      "observed_checks": 206
     },
     {
       "id": "un-world",
-      "state": "failed",
-      "count": 0,
+      "state": "ok",
+      "count": 30,
       "attempts": 1,
-      "error": "ParseError",
-      "consecutive_failures": 2,
-      "observed_success_pct": 61.5,
-      "observed_checks": 205,
-      "last_success_at": "2026-12-30T08:34:29.790249Z"
+      "last_success_at": "2026-12-31T03:00:45.687582Z",
+      "consecutive_failures": 0,
+      "observed_success_pct": 61.7,
+      "observed_checks": 206
     },
     {
       "id": "un-geneva",
@@ -19272,230 +19279,230 @@
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-30T22:26:04.862110Z",
+      "last_success_at": "2026-12-31T03:00:45.687582Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 205
+      "observed_checks": 206
     },
     {
       "id": "ts-state-by",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-30T22:26:04.862110Z",
+      "last_success_at": "2026-12-31T03:00:45.687582Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 205
+      "observed_checks": 206
     },
     {
       "id": "ts-state-be",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-30T22:26:04.862110Z",
+      "last_success_at": "2026-12-31T03:00:45.687582Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 205
+      "observed_checks": 206
     },
     {
       "id": "ts-state-bb",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-30T22:26:04.862110Z",
+      "last_success_at": "2026-12-31T03:00:45.687582Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 205
+      "observed_checks": 206
     },
     {
       "id": "ts-state-hb",
       "state": "ok",
       "count": 19,
       "attempts": 1,
-      "last_success_at": "2026-12-30T22:26:04.862110Z",
+      "last_success_at": "2026-12-31T03:00:45.687582Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 205
+      "observed_checks": 206
     },
     {
       "id": "ts-state-hh",
       "state": "ok",
       "count": 10,
       "attempts": 1,
-      "last_success_at": "2026-12-30T22:26:04.862110Z",
+      "last_success_at": "2026-12-31T03:00:45.687582Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 205
+      "observed_checks": 206
     },
     {
       "id": "ts-state-he",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-30T22:26:04.862110Z",
+      "last_success_at": "2026-12-31T03:00:45.687582Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 205
+      "observed_checks": 206
     },
     {
       "id": "ts-state-mv",
       "state": "ok",
       "count": 15,
       "attempts": 1,
-      "last_success_at": "2026-12-30T22:26:04.862110Z",
+      "last_success_at": "2026-12-31T03:00:45.687582Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 205
+      "observed_checks": 206
     },
     {
       "id": "ts-state-ni",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-30T22:26:04.862110Z",
+      "last_success_at": "2026-12-31T03:00:45.687582Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 205
+      "observed_checks": 206
     },
     {
       "id": "ts-state-nw",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-30T22:26:04.862110Z",
+      "last_success_at": "2026-12-31T03:00:45.687582Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 205
+      "observed_checks": 206
     },
     {
       "id": "ts-state-rp",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-30T22:26:04.862110Z",
+      "last_success_at": "2026-12-31T03:00:45.687582Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 205
+      "observed_checks": 206
     },
     {
       "id": "ts-state-sl",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-30T22:26:04.862110Z",
+      "last_success_at": "2026-12-31T03:00:45.687582Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 205
+      "observed_checks": 206
     },
     {
       "id": "ts-state-sn",
       "state": "ok",
-      "count": 13,
+      "count": 15,
       "attempts": 1,
-      "last_success_at": "2026-12-30T22:26:04.862110Z",
+      "last_success_at": "2026-12-31T03:00:45.687582Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 205
+      "observed_checks": 206
     },
     {
       "id": "ts-state-st",
       "state": "ok",
       "count": 13,
       "attempts": 1,
-      "last_success_at": "2026-12-30T22:26:04.862110Z",
+      "last_success_at": "2026-12-31T03:00:45.687582Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 205
+      "observed_checks": 206
     },
     {
       "id": "ts-state-th",
       "state": "ok",
       "count": 23,
       "attempts": 1,
-      "last_success_at": "2026-12-30T22:26:04.862110Z",
+      "last_success_at": "2026-12-31T03:00:45.687582Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 205
+      "observed_checks": 206
     },
     {
       "id": "ts-inland",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-30T22:26:04.862110Z",
+      "last_success_at": "2026-12-31T03:00:45.687582Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 205
+      "observed_checks": 206
     },
     {
       "id": "ts-investigativ",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-30T22:26:04.862110Z",
+      "last_success_at": "2026-12-31T03:00:45.687582Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 205
+      "observed_checks": 206
     },
     {
       "id": "ts-africa",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-12-30T22:26:04.862110Z",
+      "last_success_at": "2026-12-31T03:00:45.687582Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 205
+      "observed_checks": 206
     },
     {
       "id": "ts-asia",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-12-30T22:26:04.862110Z",
+      "last_success_at": "2026-12-31T03:00:45.687582Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 205
+      "observed_checks": 206
     },
     {
       "id": "ts-americas",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-12-30T22:26:04.862110Z",
+      "last_success_at": "2026-12-31T03:00:45.687582Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 205
+      "observed_checks": 206
     },
     {
       "id": "ts-oceania",
       "state": "ok",
       "count": 21,
       "attempts": 1,
-      "last_success_at": "2026-12-30T22:26:04.862110Z",
+      "last_success_at": "2026-12-31T03:00:45.687582Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 205
+      "observed_checks": 206
     },
     {
       "id": "eu-commission-en",
       "state": "ok",
       "count": 10,
       "attempts": 1,
-      "last_success_at": "2026-12-30T22:26:04.862110Z",
+      "last_success_at": "2026-12-31T03:00:45.687582Z",
       "consecutive_failures": 0,
       "observed_success_pct": 97.6,
-      "observed_checks": 205
+      "observed_checks": 206
     },
     {
       "id": "eu-council-en",
       "state": "ok",
       "count": 20,
       "attempts": 1,
-      "last_success_at": "2026-12-30T22:26:04.862110Z",
+      "last_success_at": "2026-12-31T03:00:45.687582Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 205
+      "observed_checks": 206
     },
     {
       "id": "ndr-sh",
@@ -19639,130 +19646,130 @@
       "state": "ok",
       "count": 10,
       "attempts": 1,
-      "last_success_at": "2026-12-30T22:26:04.862110Z",
+      "last_success_at": "2026-12-31T03:00:45.687582Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 200
+      "observed_checks": 201
     },
     {
       "id": "uk-government-news",
       "state": "ok",
       "count": 20,
       "attempts": 1,
-      "last_success_at": "2026-12-30T22:26:04.862110Z",
+      "last_success_at": "2026-12-31T03:00:45.687582Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 111
+      "observed_checks": 112
     },
     {
       "id": "lu-government-news",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-30T22:26:04.862110Z",
+      "last_success_at": "2026-12-31T03:00:45.687582Z",
       "consecutive_failures": 0,
       "observed_success_pct": 99.1,
-      "observed_checks": 111
+      "observed_checks": 112
     },
     {
       "id": "no-government-news",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-30T22:26:04.862110Z",
+      "last_success_at": "2026-12-31T03:00:45.687582Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 111
+      "observed_checks": 112
     },
     {
       "id": "br-agencia-politica",
       "state": "ok",
       "count": 10,
       "attempts": 1,
-      "last_success_at": "2026-12-30T22:26:04.862110Z",
+      "last_success_at": "2026-12-31T03:00:45.687582Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 111
+      "observed_checks": 112
     },
     {
       "id": "us-govinfo-bills",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-30T22:26:04.862110Z",
+      "last_success_at": "2026-12-31T03:00:45.687582Z",
       "consecutive_failures": 0,
       "observed_success_pct": 99.1,
-      "observed_checks": 111
+      "observed_checks": 112
     },
     {
       "id": "us-govinfo-presidential",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-30T22:26:04.862110Z",
+      "last_success_at": "2026-12-31T03:00:45.687582Z",
       "consecutive_failures": 0,
       "observed_success_pct": 99.1,
-      "observed_checks": 111
+      "observed_checks": 112
     },
     {
       "id": "ca-government-news",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-30T22:26:04.862110Z",
+      "last_success_at": "2026-12-31T03:00:45.687582Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 111
+      "observed_checks": 112
     },
     {
       "id": "es-cabinet-news",
       "state": "ok",
       "count": 4,
       "attempts": 1,
-      "last_success_at": "2026-12-30T22:26:04.862110Z",
+      "last_success_at": "2026-12-31T03:00:45.687582Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 111
+      "observed_checks": 112
     },
     {
       "id": "ie-parliament-press",
       "state": "ok",
       "count": 30,
       "attempts": 1,
-      "last_success_at": "2026-12-30T22:26:04.862110Z",
+      "last_success_at": "2026-12-31T03:00:45.687582Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 111
+      "observed_checks": 112
     },
     {
       "id": "se-riksdag-bills",
       "state": "ok",
       "count": 20,
       "attempts": 1,
-      "last_success_at": "2026-12-30T22:26:04.862110Z",
+      "last_success_at": "2026-12-31T03:00:45.687582Z",
       "consecutive_failures": 0,
       "observed_success_pct": 99.0,
-      "observed_checks": 104
+      "observed_checks": 105
     },
     {
       "id": "se-riksdag-decisions",
       "state": "ok",
       "count": 20,
       "attempts": 1,
-      "last_success_at": "2026-12-30T22:26:04.862110Z",
+      "last_success_at": "2026-12-31T03:00:45.687582Z",
       "consecutive_failures": 0,
       "observed_success_pct": 99.0,
-      "observed_checks": 104
+      "observed_checks": 105
     },
     {
       "id": "no-storting-news",
       "state": "ok",
       "count": 35,
       "attempts": 1,
-      "last_success_at": "2026-12-30T22:26:04.862110Z",
+      "last_success_at": "2026-12-31T03:00:45.687582Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 104
+      "observed_checks": 105
     },
     {
       "id": "dk-folketing-sessions",
@@ -19778,20 +19785,20 @@
       "state": "ok",
       "count": 20,
       "attempts": 1,
-      "last_success_at": "2026-12-30T22:26:04.862110Z",
+      "last_success_at": "2026-12-31T03:00:45.687582Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 104
+      "observed_checks": 105
     },
     {
       "id": "za-sanews",
       "state": "ok",
       "count": 10,
       "attempts": 1,
-      "last_success_at": "2026-12-30T22:26:04.862110Z",
+      "last_success_at": "2026-12-31T03:00:45.687582Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 92
+      "observed_checks": 93
     },
     {
       "id": "be-federal-news",
@@ -19799,9 +19806,9 @@
       "count": 0,
       "attempts": 1,
       "error": "HTTP 403",
-      "consecutive_failures": 89,
-      "observed_success_pct": 3.3,
-      "observed_checks": 92,
+      "consecutive_failures": 90,
+      "observed_success_pct": 3.2,
+      "observed_checks": 93,
       "last_success_at": "2026-11-17T19:51:46.389885Z"
     },
     {
@@ -19809,10 +19816,10 @@
       "state": "ok",
       "count": 0,
       "attempts": 1,
-      "last_success_at": "2026-12-30T22:26:04.862110Z",
+      "last_success_at": "2026-12-31T03:00:45.687582Z",
       "consecutive_failures": 0,
       "observed_success_pct": 100.0,
-      "observed_checks": 92
+      "observed_checks": 93
     },
     {
       "id": "gr-civilprotection",
@@ -19820,9 +19827,9 @@
       "count": 0,
       "attempts": 1,
       "error": "HTTP 403",
-      "consecutive_failures": 89,
-      "observed_success_pct": 3.3,
-      "observed_checks": 92,
+      "consecutive_failures": 90,
+      "observed_success_pct": 3.2,
+      "observed_checks": 93,
       "last_success_at": "2026-11-17T19:51:46.389885Z"
     },
     {
@@ -19830,31 +19837,30 @@
       "state": "ok",
       "count": 5,
       "attempts": 1,
-      "last_success_at": "2026-12-30T22:26:04.862110Z",
+      "last_success_at": "2026-12-31T03:00:45.687582Z",
       "consecutive_failures": 0,
-      "observed_success_pct": 71.7,
-      "observed_checks": 92
+      "observed_success_pct": 72.0,
+      "observed_checks": 93
     },
     {
       "id": "fr-service-public",
       "state": "ok",
       "count": 10,
       "attempts": 1,
-      "last_success_at": "2026-12-30T22:26:04.862110Z",
+      "last_success_at": "2026-12-31T03:00:45.687582Z",
       "consecutive_failures": 0,
       "observed_success_pct": 98.9,
-      "observed_checks": 92
+      "observed_checks": 93
     },
     {
       "id": "id-cabinet-news",
-      "state": "failed",
-      "count": 0,
-      "attempts": 2,
-      "error": "RemoteDisconnected",
-      "consecutive_failures": 1,
+      "state": "ok",
+      "count": 10,
+      "attempts": 1,
+      "last_success_at": "2026-12-31T03:00:45.687582Z",
+      "consecutive_failures": 0,
       "observed_success_pct": 93.5,
-      "observed_checks": 92,
-      "last_success_at": "2026-12-30T16:29:29.935643Z"
+      "observed_checks": 93
     }
   ],
   "errors": [
@@ -19869,11 +19875,6 @@
       "attempts": 2
     },
     {
-      "id": "un-world",
-      "error": "ParseError",
-      "attempts": 1
-    },
-    {
       "id": "be-federal-news",
       "error": "HTTP 403",
       "attempts": 1
@@ -19882,22 +19883,17 @@
       "id": "gr-civilprotection",
       "error": "HTTP 403",
       "attempts": 1
-    },
-    {
-      "id": "id-cabinet-news",
-      "error": "RemoteDisconnected",
-      "attempts": 2
     }
   ],
   "summary": {
     "active": 56,
-    "ok": 50,
-    "retried": 3,
-    "failed": 6,
-    "fresh_articles": 1117,
-    "stale_articles": 110,
+    "ok": 52,
+    "retried": 2,
+    "failed": 4,
+    "fresh_articles": 1158,
+    "stale_articles": 70,
     "headline_similarity_groups": 1,
-    "literal_geo_mentions": 102
+    "literal_geo_mentions": 101
   },
   "notice": "RSS titles and outbound publisher links only. Fresh vs stale marked. Title-based place mentions and similarity groups are unverified leads, NOT event locations or confirmed event identities. No verified election results. Source usage rights pending review."
 }

@@ -16779,14 +16779,64 @@
       "observed_new_titles": 337,
       "official_titles": 91,
       "without_publication_date": 0
+    },
+    "2026-12-31": {
+      "article_ids": [
+        "2446d8c8c09f35a4ef3a87a3",
+        "cb1afe88bc8fbf0a92c8c6c7",
+        "cbc206123dd7a6b21ffd1a57",
+        "b4272ae6c5dbe82c652006e9",
+        "0fb416be1d199b2b5ec8dcb3",
+        "4eca1b411ad14dd391ee34e8",
+        "2ca2db8b29a4998f07e006ac",
+        "7bf58a81dbe6451dd79a4ae3",
+        "ce5aaee48a3aa4f86d0b5c6e",
+        "aa76a9fba5537c912285392a",
+        "66f196e5b5eeceaa10c31aa9",
+        "980e0cd5bb02620d5d574ae2",
+        "47005b00e91717a941343167",
+        "abf6f55a682cea4bca743414",
+        "27c9c293e0c4645d9b076574",
+        "36f565bf7a168c3fde245c44",
+        "62e570a55945d18e0b341a27",
+        "d2edac46743e8d2516687651",
+        "47aa49cbd5026fc780aeecd9",
+        "0057ef84423c92ef4268200a",
+        "38b3bde889806717938a96af",
+        "875877349a0c0e880acf17ae"
+      ],
+      "collector_runs": 1,
+      "media_titles": 8,
+      "new_titles_by_country": {
+        "BR": 2,
+        "DE": 4,
+        "FI": 1,
+        "GB": 9,
+        "GLOBAL": 6
+      },
+      "new_titles_by_source": {
+        "br-agencia-politica": 2,
+        "fi-government-releases": 1,
+        "ts-politics": 1,
+        "ts-state-bb": 1,
+        "ts-state-be": 1,
+        "ts-state-sn": 1,
+        "ts-world": 2,
+        "uk-government-news": 9,
+        "un-world": 4
+      },
+      "new_titles_by_topic": {},
+      "observed_new_titles": 22,
+      "official_titles": 14,
+      "without_publication_date": 0
     }
   },
   "dedup_window_days": 180,
   "first_observed_date": "2026-11-10",
-  "last_run_new_titles": 57,
-  "last_run_stale_skipped": 110,
+  "last_run_new_titles": 22,
+  "last_run_stale_skipped": 70,
   "notice": "Counts distinct new RSS URL hashes FIRST OBSERVED BY THIS COLLECTOR on each UTC date, not real-world event dates, election results, topic popularity, readers or total news output. Reappearing links after dedup window may be re-counted. Older days have aggregates but no individual URL hashes. Incomplete global RSS coverage.",
-  "observed_unique_title_count_in_retained_period": 14455,
+  "observed_unique_title_count_in_retained_period": 14477,
   "schema": 1,
-  "updated_at": "2026-12-30T22:26:04.862110Z"
+  "updated_at": "2026-12-31T03:00:45.687582Z"
 }
