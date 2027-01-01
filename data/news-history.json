@@ -17095,14 +17095,76 @@
       "observed_new_titles": 256,
       "official_titles": 128,
       "without_publication_date": 0
+    },
+    "2027-01-01": {
+      "article_ids": [
+        "3400e40806fa59069e4c1eb5",
+        "f0b7ce3d12de2f4818ffa575",
+        "97efbb3dfedd832182606805",
+        "0f62bf31f4fde34f8663c30b",
+        "b4cd11ce7449ed120bce967e",
+        "161a6903aee61321afd658d7",
+        "60877b2878512639ff2fe81e",
+        "03764f5c9d5357bedd389d3b",
+        "ec55945ea48ec481ff8e846f",
+        "e832def5200550d60cd7d2b2",
+        "83c711ee4e94e663c41366b4",
+        "bb2dbd09a0e5b03a332b6f7a",
+        "92cd87a487f21cecd19a5283",
+        "085ab1b8142211e2fa6d945f",
+        "80e8e1c2bfc7844da076e3c2",
+        "86d477d45ee485d9b12324ab",
+        "4af73b3430f86cb586c4ce7e",
+        "15b71904db0d57ee71e61222",
+        "2fef836c89ae3175fb6c90c6",
+        "8b02c60cb43408e9f008b2ae",
+        "a00120fb9c5ab5d75bd7a348",
+        "3a4ec75c73402aa136ad858a",
+        "85ef4ec384910bdaaaf7e610",
+        "d032df0df8d1b9da2adbacac",
+        "fad2bd43ff56dc895cf59228",
+        "640fb29fa9191a90fb4d93f5",
+        "db19e2e2086a6b2bf339ac25",
+        "bdf299445dd5106904f0432d",
+        "6fd5ba8e246395156ee20566"
+      ],
+      "collector_runs": 1,
+      "media_titles": 15,
+      "new_titles_by_country": {
+        "DE": 15,
+        "GB": 3,
+        "US": 10,
+        "ZA": 1
+      },
+      "new_titles_by_source": {
+        "ts-sh": 1,
+        "ts-state-be": 1,
+        "ts-state-bw": 2,
+        "ts-state-hh": 1,
+        "ts-state-mv": 1,
+        "ts-state-ni": 1,
+        "ts-state-nw": 4,
+        "ts-state-rp": 2,
+        "ts-state-sn": 1,
+        "ts-state-th": 1,
+        "uk-government-news": 3,
+        "us-govinfo-bills": 10,
+        "za-sanews": 1
+      },
+      "new_titles_by_topic": {
+        "parliament": 1
+      },
+      "observed_new_titles": 29,
+      "official_titles": 14,
+      "without_publication_date": 0
     }
   },
   "dedup_window_days": 180,
   "first_observed_date": "2026-11-10",
-  "last_run_new_titles": 50,
+  "last_run_new_titles": 29,
   "last_run_stale_skipped": 70,
   "notice": "Counts distinct new RSS URL hashes FIRST OBSERVED BY THIS COLLECTOR on each UTC date, not real-world event dates, election results, topic popularity, readers or total news output. Reappearing links after dedup window may be re-counted. Older days have aggregates but no individual URL hashes. Incomplete global RSS coverage.",
-  "observed_unique_title_count_in_retained_period": 14711,
+  "observed_unique_title_count_in_retained_period": 14740,
   "schema": 1,
-  "updated_at": "2026-12-31T23:52:29.654220Z"
+  "updated_at": "2027-01-01T06:38:05.270787Z"
 }
